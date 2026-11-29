@@ -1,0 +1,2357 @@
+{
+ "courseCode": "BIO101",
+ "topics": [
+  {
+   "id": "cells-and-microscopy",
+   "intro": "This lesson covers how to use and read a light microscope, what the main organelles do, and how plant, animal and prokaryotic cells differ.",
+   "sections": [
+    {
+     "id": "microscope",
+     "title": "The compound light microscope and magnification",
+     "body": [
+      "A **compound light microscope** has an **eyepiece (ocular lens)**, **objective lenses**, a **stage** with clips to hold the slide, a **condenser** and **light source** that light the specimen, and two focusing knobs: the **coarse** and **fine adjustment** knobs. All of these are parts of a compound microscope. The specimen sits on the stage **closest to the objective lens**, and high-power objectives have **short focal lengths**.",
+      "**Total magnification = eyepiece power × objective power.** An **electron gun** belongs to an **electron microscope**, not to a light microscope. In **fluorescence microscopy** a stained specimen absorbs light and **re-emits it at a longer wavelength**.",
+      "Cells are measured in micrometres. **1 mm = 1,000 µm**, so to change mm to µm you multiply by 1,000. Specimens for the microscope are prepared by **fixing, embedding, sectioning and staining**."
+     ],
+     "keyPoints": [
+      "Magnification = eyepiece × objective.",
+      "Parts: eyepiece, objectives, stage, condenser, coarse and fine knobs.",
+      "Electron gun = electron microscope.",
+      "1 mm = 1,000 µm."
+     ],
+     "example": {
+      "problem": "A student uses a ×10 eyepiece and a ×40 objective to view a cell. A cell chain measures 0.5 mm; what is this in µm and how many 25 µm cells fit along it?",
+      "steps": [
+       "Total magnification = 10 × 40 = ×400.",
+       "0.5 mm × 1,000 = 500 µm.",
+       "Number of cells = 500 ÷ 25 = 20."
+      ],
+      "answer": "×400 magnification; 500 µm; 20 cells"
+     },
+     "exercises": [
+      {
+       "prompt": "Total magnification of a microscope is found by ________.",
+       "options": [
+        "adding eyepiece and objective powers",
+        "using the condenser power only",
+        "dividing objective power by eyepiece power",
+        "multiplying eyepiece and objective powers"
+       ],
+       "correctIndex": 3,
+       "explanation": "Total magnification = eyepiece × objective."
+      },
+      {
+       "prompt": "The two knobs used to focus a compound microscope are the ________.",
+       "options": [
+        "condenser and stage knobs",
+        "ocular and objective knobs",
+        "coarse and fine adjustment knobs",
+        "light and iris knobs"
+       ],
+       "correctIndex": 2,
+       "explanation": "Coarse adjustment gives rough focus and fine adjustment sharpens it."
+      },
+      {
+       "prompt": "Which of these belongs to an electron microscope and not to a light microscope?",
+       "options": [
+        "Electron gun",
+        "Eyepiece",
+        "Stage",
+        "Condenser"
+       ],
+       "correctIndex": 0,
+       "explanation": "An electron gun produces the beam of electrons."
+      },
+      {
+       "prompt": "How many micrometres (µm) are in 0.5 mm?",
+       "options": [
+        "5",
+        "500",
+        "5,000",
+        "50"
+       ],
+       "correctIndex": 1,
+       "explanation": "1 mm = 1,000 µm, so 0.5 mm = 500 µm.",
+       "hint": "Multiply by 1,000."
+      },
+      {
+       "prompt": "In fluorescence microscopy the stained specimen ________.",
+       "options": [
+        "emits electrons",
+        "is viewed without any light",
+        "reflects all light unchanged",
+        "absorbs light and re-emits it at a longer wavelength"
+       ],
+       "correctIndex": 3,
+       "explanation": "It absorbs light and re-emits it at a longer wavelength."
+      }
+     ]
+    },
+    {
+     "id": "organelles",
+     "title": "Organelles and their jobs",
+     "body": [
+      "Each **organelle** has its own job. The **cell (plasma) membrane** controls what enters and leaves. The **nucleus** holds the DNA and controls the cell. **Mitochondria** carry out **aerobic respiration** and make most of the cell's ATP. **Ribosomes** make **proteins**.",
+      "The **rough ER** carries ribosomes and so makes proteins; the **smooth ER** has no ribosomes and makes **lipids** and **detoxifies** drugs and poisons. The **Golgi body** **packages** materials. **Lysosomes** hold **digestive (hydrolytic) enzymes** that break down waste and worn-out parts. **Peroxisomes** break down **fatty acids** and make **hydrogen peroxide**, which the enzyme catalase then breaks down. **Vacuoles** store water, food and wastes.",
+      "The **cytoplasm** is the gel-like material inside the cell, outside the nucleus, where most cell processes take place."
+     ],
+     "keyPoints": [
+      "Mitochondria: aerobic respiration. Ribosomes: proteins.",
+      "Rough ER (ribosomes) vs smooth ER (lipids, detox).",
+      "Golgi: packaging. Lysosome: digestion. Peroxisome: fatty acids and H₂O₂."
+     ],
+     "example": {
+      "problem": "A liver cell must detoxify drugs and also release packaged proteins. Which two organelles are especially busy?",
+      "steps": [
+       "Detoxifying drugs and making lipids is the job of the smooth ER.",
+       "Packaging materials for release is the job of the Golgi body."
+      ],
+      "answer": "Smooth ER and Golgi body"
+     },
+     "exercises": [
+      {
+       "prompt": "Which organelle is the site of aerobic respiration?",
+       "options": [
+        "Lysosome",
+        "Ribosome",
+        "Mitochondrion",
+        "Golgi body"
+       ],
+       "correctIndex": 2,
+       "explanation": "Mitochondria carry out aerobic respiration."
+      },
+      {
+       "prompt": "Lipid synthesis and detoxification are carried out by the ________.",
+       "options": [
+        "lysosomes",
+        "smooth ER",
+        "rough ER",
+        "ribosomes"
+       ],
+       "correctIndex": 1,
+       "explanation": "Smooth ER has no ribosomes and makes lipids and detoxifies."
+      },
+      {
+       "prompt": "Which organelle breaks down fatty acids and produces hydrogen peroxide?",
+       "options": [
+        "Vacuole",
+        "Lysosome",
+        "Peroxisome",
+        "Golgi body"
+       ],
+       "correctIndex": 2,
+       "explanation": "That is the job of peroxisomes."
+      },
+      {
+       "prompt": "Lysosomes are best described as organelles that ________.",
+       "options": [
+        "contain digestive enzymes",
+        "package materials",
+        "make proteins",
+        "carry out photosynthesis"
+       ],
+       "correctIndex": 0,
+       "explanation": "Lysosomes hold hydrolytic enzymes."
+      },
+      {
+       "prompt": "Proteins are made by the ________.",
+       "options": [
+        "ribosomes",
+        "smooth ER",
+        "Golgi body",
+        "vacuoles"
+       ],
+       "correctIndex": 0,
+       "explanation": "Ribosomes make proteins."
+      }
+     ]
+    },
+    {
+     "id": "cell-types",
+     "title": "Plant, animal and prokaryotic cells",
+     "body": [
+      "A typical **plant cell** has a **cellulose cell wall**, **chloroplasts** (photosynthesis) and a **large central vacuole**. **Higher plant cells lack centrioles.** Animal cells have no cell wall. **Fungal walls** are made of **chitin** and **bacterial walls** of **peptidoglycan**.",
+      "**Prokaryotes** (bacteria and archaea) have **no nucleus**. Their DNA lies in a region called the **nucleoid**, and they have **no membrane-bound organelles**. The **nucleoid** is unique to prokaryotes.",
+      "**Every cell**, prokaryote or eukaryote, has a **plasma membrane, cytoplasm and ribosomes**. **Animals, plants and fungi are all eukaryotes**, so they share a **defined nucleus**."
+     ],
+     "keyPoints": [
+      "Plant cell: cellulose wall, chloroplasts, large vacuole, no centrioles.",
+      "Prokaryote: nucleoid, no nucleus, no membrane-bound organelles.",
+      "All cells: plasma membrane, cytoplasm, ribosomes.",
+      "Walls: plant cellulose, fungi chitin, bacteria peptidoglycan."
+     ],
+     "example": {
+      "problem": "A cell has ribosomes and a cell wall but no nucleus and no mitochondria. Is it more likely a bacterium, a plant cell or a fungal cell?",
+      "steps": [
+       "No nucleus and no membrane-bound organelles means a prokaryote.",
+       "Bacteria are prokaryotes with a wall of peptidoglycan; plant and fungal cells are eukaryotes with nuclei."
+      ],
+      "answer": "A bacterium"
+     },
+     "exercises": [
+      {
+       "prompt": "Which of these is NOT a feature of a typical plant cell?",
+       "options": [
+        "Centriole",
+        "Large vacuole",
+        "Cell wall",
+        "Chloroplast"
+       ],
+       "correctIndex": 0,
+       "explanation": "Higher plant cells lack centrioles."
+      },
+      {
+       "prompt": "The region where prokaryotic DNA lies, with no nuclear membrane, is the ________.",
+       "options": [
+        "nucleolus",
+        "chromoplast",
+        "nucleoid",
+        "nucleus"
+       ],
+       "correctIndex": 2,
+       "explanation": "The nucleoid is unique to prokaryotes."
+      },
+      {
+       "prompt": "What is common to animals, plants and fungi?",
+       "options": [
+        "Ability to make their own food",
+        "A cell wall of cellulose",
+        "No membrane-bound organelles",
+        "A defined nucleus"
+       ],
+       "correctIndex": 3,
+       "explanation": "All are eukaryotes with a true nucleus."
+      },
+      {
+       "prompt": "Fungal cell walls are made of ________.",
+       "options": [
+        "cellulose",
+        "chitin",
+        "peptidoglycan",
+        "starch"
+       ],
+       "correctIndex": 1,
+       "explanation": "Fungal walls contain chitin."
+      },
+      {
+       "prompt": "Which structure is found in every kind of cell?",
+       "options": [
+        "Cell wall",
+        "Chloroplast",
+        "Nucleus",
+        "Ribosome"
+       ],
+       "correctIndex": 3,
+       "explanation": "Plasma membrane, cytoplasm and ribosomes are in all cells."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Magnification = eyepiece × objective;  1 mm = 1,000 µm;  prokaryotes: nucleoid, no nucleus"
+  },
+  {
+   "id": "microbes-fungi-and-algae",
+   "intro": "This lesson covers bacteria and their groups, viruses, the structure, divisions and partnerships of fungi, and how algae are sorted into divisions.",
+   "sections": [
+    {
+     "id": "bacteria",
+     "title": "Bacteria: wall, Gram stain and binary fission",
+     "body": [
+      "**Bacteria** are prokaryotes. They were first seen by **Antonie van Leeuwenhoek**. Most have a cell wall of **peptidoglycan (murein)**, found only in bacterial walls. Many also carry **plasmids**: small circular DNA molecules separate from the main chromosome.",
+      "The **Gram stain** separates bacteria by their cell wall. **Gram-positive** cells have a **thick** peptidoglycan wall and **stay purple**. **Gram-negative** cells have a **thin** wall plus an outer membrane and stain **pink**. **Penicillin** kills **growing** bacteria by blocking the building of the peptidoglycan wall.",
+      "Bacteria multiply by **binary fission**, and there is **no alternation of generations**. After **n** divisions one cell gives **2ⁿ** cells. Number of divisions = total time ÷ doubling time."
+     ],
+     "keyPoints": [
+      "Eubacterial wall = peptidoglycan (murein).",
+      "Gram+ = thick wall = purple; Gram− = thin wall + outer membrane = pink.",
+      "Penicillin blocks wall building.",
+      "Binary fission: cells = 2ⁿ."
+     ],
+     "example": {
+      "problem": "One bacterium divides every 30 minutes. How many cells are there after 3 hours?",
+      "steps": [
+       "3 hours = 180 minutes.",
+       "Divisions = 180 ÷ 30 = 6.",
+       "Cells = 2⁶ = 64."
+      ],
+      "answer": "64 cells"
+     },
+     "exercises": [
+      {
+       "prompt": "Which macromolecule is found in the walls of bacteria?",
+       "options": [
+        "Cellulose",
+        "Glycogen",
+        "Chitin",
+        "Peptidoglycan"
+       ],
+       "correctIndex": 3,
+       "explanation": "Peptidoglycan (murein) is the bacterial wall molecule."
+      },
+      {
+       "prompt": "Gram-positive bacteria stain ________ because of a ________ wall.",
+       "options": [
+        "purple, thick",
+        "purple, thin",
+        "pink, thin",
+        "pink, thick"
+       ],
+       "correctIndex": 0,
+       "explanation": "A thick peptidoglycan wall holds the purple dye."
+      },
+      {
+       "prompt": "Small circular DNA molecules separate from the main bacterial chromosome are ________.",
+       "options": [
+        "capsids",
+        "hyphae",
+        "virions",
+        "plasmids"
+       ],
+       "correctIndex": 3,
+       "explanation": "Plasmids are extra circular DNA."
+      },
+      {
+       "prompt": "Penicillin kills growing bacteria by ________.",
+       "options": [
+        "copying their DNA",
+        "feeding them",
+        "destroying their ribosomes",
+        "blocking peptidoglycan wall synthesis"
+       ],
+       "correctIndex": 3,
+       "explanation": "It stops the wall from being built."
+      },
+      {
+       "prompt": "One bacterium divides every 20 minutes. How many cells are there after 2 hours?",
+       "options": [
+        "36",
+        "120",
+        "12",
+        "64"
+       ],
+       "correctIndex": 3,
+       "explanation": "2 hours = 6 divisions, and 2⁶ = 64.",
+       "hint": "Doubling each time, not adding."
+      }
+     ]
+    },
+    {
+     "id": "prokaryote-groups",
+     "title": "Domains and groups of prokaryotes",
+     "body": [
+      "Life is placed in **three domains**: **Archaea, Bacteria and Eukarya**. Archaea include the **halophiles** (salt-lovers), **methanogens** (make methane) and **thermoacidophiles** such as **Sulfolobus**. **Cyanobacteria and chloroxybacteria are true bacteria (eubacteria), not archaebacteria.**",
+      "**Actinomycetes** are filamentous bacteria. Their branching **mycelium** led people to think they were fungi, but they are prokaryotes. **Rickettsias** and **chlamydias** are tiny prokaryotes placed in **Kingdom Monera**.",
+      "**Cyanobacteria** are **photosynthetic eubacteria** and were the **first organisms to carry out oxygenic photosynthesis**. **Gloeocapsa** is unicellular or colonial; **Anabaena, Nostoc and Oscillatoria** are filamentous. **Heterocysts** contain **nitrogenase** and **fix nitrogen**; **akinetes** are thick-walled resting cells that store food."
+     ],
+     "keyPoints": [
+      "Domains: Archaea, Bacteria, Eukarya.",
+      "Archaea: halophiles, methanogens, thermoacidophiles. Cyanobacteria are not Archaea.",
+      "Actinomycetes are bacteria, not fungi.",
+      "Heterocyst fixes N; akinete is a resting cell."
+     ],
+     "example": {
+      "problem": "Place Sulfolobus, Nostoc and a methane-producing microbe into Archaea or Bacteria.",
+      "steps": [
+       "Sulfolobus is a thermoacidophile, so it is an archaebacterium.",
+       "Nostoc is a cyanobacterium, and cyanobacteria are eubacteria.",
+       "A methane producer is a methanogen, so it is an archaebacterium."
+      ],
+      "answer": "Archaea: Sulfolobus and the methanogen. Bacteria: Nostoc"
+     },
+     "exercises": [
+      {
+       "prompt": "Which of these is NOT an archaebacterium?",
+       "options": [
+        "Methanogen",
+        "Halophile",
+        "Cyanobacterium",
+        "Sulfolobus"
+       ],
+       "correctIndex": 2,
+       "explanation": "Cyanobacteria are eubacteria."
+      },
+      {
+       "prompt": "Choose the domain that holds primitive prokaryotes living in extreme environments.",
+       "options": [
+        "Protista",
+        "Eukarya",
+        "Archaea",
+        "Fungi"
+       ],
+       "correctIndex": 2,
+       "explanation": "Archaea include extremophiles. Protista is a kingdom, not a domain."
+      },
+      {
+       "prompt": "Actinomycetes were once mistaken for fungi because they ________.",
+       "options": [
+        "form a branching mycelium",
+        "make spores only",
+        "have chitin walls",
+        "have a nucleus"
+       ],
+       "correctIndex": 0,
+       "explanation": "The branching mycelium looked fungal, but they are prokaryotes."
+      },
+      {
+       "prompt": "Which cells of a filamentous cyanobacterium contain nitrogenase?",
+       "options": [
+        "Akinetes",
+        "Hyphae",
+        "Virions",
+        "Heterocysts"
+       ],
+       "correctIndex": 3,
+       "explanation": "Heterocysts fix nitrogen."
+      },
+      {
+       "prompt": "Cyanobacteria were the first organisms to ________.",
+       "options": [
+        "live on land",
+        "carry out oxygenic photosynthesis",
+        "make chitin",
+        "form seeds"
+       ],
+       "correctIndex": 1,
+       "explanation": "They began oxygenic photosynthesis."
+      }
+     ]
+    },
+    {
+     "id": "viruses",
+     "title": "Viruses",
+     "body": [
+      "**Viruses are not cells.** Each has a **protein coat (capsid)** around a core of **either DNA or RNA, never both**. Some also have an envelope, spikes or tail fibres. Outside a host cell the particle is called a **virion**.",
+      "Viruses **lack ribosomes**, so they can **replicate only inside living host cells**. They **cannot divide** (unlike bacteria, they do not use binary fission). **Retroviruses** use **reverse transcriptase** to make DNA from their RNA."
+     ],
+     "keyPoints": [
+      "Virus = capsid + DNA or RNA, never both.",
+      "No ribosomes; replicates only in living host cells.",
+      "Virion = particle outside a host cell.",
+      "Retrovirus: reverse transcriptase."
+     ],
+     "example": {
+      "problem": "A particle has a protein coat, RNA and reverse transcriptase, and will not grow in nutrient broth. What is it likely to be?",
+      "steps": [
+       "A protein coat with one kind of nucleic acid fits a virus.",
+       "Reverse transcriptase makes DNA from RNA, so it is a retrovirus.",
+       "It will not grow in broth because it needs living host cells."
+      ],
+      "answer": "A retrovirus"
+     },
+     "exercises": [
+      {
+       "prompt": "A virus contains ________.",
+       "options": [
+        "ribosomes and DNA",
+        "both DNA and RNA",
+        "neither DNA nor RNA",
+        "DNA only or RNA only"
+       ],
+       "correctIndex": 3,
+       "explanation": "A virus has either DNA or RNA, never both."
+      },
+      {
+       "prompt": "The protein coat around the core of a virus is the ________.",
+       "options": [
+        "hypha",
+        "capsid",
+        "plasmid",
+        "pellicle"
+       ],
+       "correctIndex": 1,
+       "explanation": "The capsid is the protein coat."
+      },
+      {
+       "prompt": "Viruses can replicate only ________.",
+       "options": [
+        "in nutrient broth",
+        "in soil",
+        "in sunlight",
+        "inside living host cells"
+       ],
+       "correctIndex": 3,
+       "explanation": "They lack ribosomes and need a living host."
+      },
+      {
+       "prompt": "Reverse transcriptase makes ________.",
+       "options": [
+        "RNA from sugar",
+        "protein from DNA",
+        "DNA from RNA",
+        "RNA from protein"
+       ],
+       "correctIndex": 2,
+       "explanation": "Retroviruses copy RNA into DNA."
+      }
+     ]
+    },
+    {
+     "id": "fungi-body",
+     "title": "Fungi: structure and feeding",
+     "body": [
+      "**Fungi** are **eukaryotic heterotrophs** that feed by **absorption**: they **secrete enzymes onto their food** (extracellular digestion) and absorb the products. Cell walls are made of **chitin** and the food reserve is **glycogen**. Fungi have **no chlorophyll** and no true roots, stems or leaves. They are the **main decomposers** on land.",
+      "The body is made of threads called **hyphae**, which together form a **mycelium**. Hyphae with cross-walls are **septate**; hyphae without them are **coenocytic**. **Parasitic** fungi absorb food from their host through **haustoria**. **Yeasts** are **unicellular**."
+     ],
+     "keyPoints": [
+      "Absorptive heterotrophs; chitin wall; glycogen store.",
+      "Hyphae form a mycelium; septate or coenocytic.",
+      "Haustoria in parasites; yeasts are unicellular.",
+      "Main decomposers on land."
+     ],
+     "example": {
+      "problem": "A mould on bread has threads with no cross-walls. Describe its hyphae and how it feeds.",
+      "steps": [
+       "Hyphae with no cross-walls are coenocytic.",
+       "It secretes enzymes onto the bread and absorbs the digested food, so it is a saprophyte."
+      ],
+      "answer": "Coenocytic hyphae; absorptive saprophyte"
+     },
+     "exercises": [
+      {
+       "prompt": "Fungi feed by ________.",
+       "options": [
+        "photosynthesis",
+        "chemosynthesis",
+        "ingesting food particles",
+        "absorption after external digestion"
+       ],
+       "correctIndex": 3,
+       "explanation": "They secrete enzymes and absorb the digested food."
+      },
+      {
+       "prompt": "The food reserve of fungi is ________.",
+       "options": [
+        "laminarin",
+        "glycogen",
+        "paramylon",
+        "starch"
+       ],
+       "correctIndex": 1,
+       "explanation": "Fungi store glycogen."
+      },
+      {
+       "prompt": "Hyphae without cross-walls are called ________.",
+       "options": [
+        "coenocytic",
+        "haustoria",
+        "septate",
+        "pellicles"
+       ],
+       "correctIndex": 0,
+       "explanation": "Coenocytic hyphae have no cross-walls."
+      },
+      {
+       "prompt": "Which organisms are mostly responsible for decomposing organic matter on land?",
+       "options": [
+        "Saprophytic fungi",
+        "Methanogens",
+        "Green algae",
+        "Nitrifying bacteria"
+       ],
+       "correctIndex": 0,
+       "explanation": "Fungi such as Trichoderma are the main decomposers."
+      },
+      {
+       "prompt": "Parasitic fungi take food from the host using ________.",
+       "options": [
+        "akinetes",
+        "capsids",
+        "heterocysts",
+        "haustoria"
+       ],
+       "correctIndex": 3,
+       "explanation": "Haustoria absorb from the host."
+      }
+     ]
+    },
+    {
+     "id": "fungi-groups",
+     "title": "Fungal divisions, sexual cycle and partnerships",
+     "body": [
+      "The main divisions are **Zygomycota** (Mucor and Rhizopus, the black bread mould), **Ascomycota** (**sac fungi**, including the yeast **Saccharomyces cerevisiae**), **Basidiomycota** (**club fungi**: mushrooms and puffballs) and **Deuteromycota** (no known sexual stage, the **imperfect fungi**). **Pyrophilous** fungi grow on burnt ground. Plasmodium falciparum is a protist, not a fungus.",
+      "Ascomycota make asci inside a fruiting body, the **ascocarp**. It may be cup-shaped and open (**apothecium**), flask-shaped with an opening called an **ostiole** (**perithecium**) or closed and spherical (**cleistothecium**).",
+      "In the **sexual cycle**, **plasmogamy** (cytoplasm fuses) gives a **heterokaryotic** phase, then **karyogamy** (nuclei fuse) gives a **diploid zygote**, which undergoes **meiosis** to give **haploid spores**.",
+      "A **lichen** is a partnership between a fungus and an **alga or cyanobacterium**; lichens are very sensitive to **SO₂**, so they indicate **air pollution**. A **mycorrhiza** is a symbiosis between a fungus and the **roots of a higher plant**."
+     ],
+     "keyPoints": [
+      "Zygomycota, Ascomycota (sac), Basidiomycota (club), Deuteromycota (imperfect).",
+      "Ascocarps: apothecium (open cup), perithecium (flask, ostiole), cleistothecium (closed).",
+      "Plasmogamy → heterokaryotic → karyogamy → diploid zygote → meiosis → haploid spores.",
+      "Lichen = fungus + alga or cyanobacterium; mycorrhiza = fungus + roots."
+     ],
+     "example": {
+      "problem": "A fungus has no known sexual stage. Which division is it placed in, and what is it informally called?",
+      "steps": [
+       "Fungi with no known sexual stage are placed in Deuteromycota.",
+       "Because the sexual stage is unknown they are called the imperfect fungi."
+      ],
+      "answer": "Deuteromycota, the imperfect fungi"
+     },
+     "exercises": [
+      {
+       "prompt": "The club fungi and the sac fungi are ________ and ________ respectively.",
+       "options": [
+        "Deuteromycota and Zygomycota",
+        "Basidiomycota and Ascomycota",
+        "Ascomycota and Basidiomycota",
+        "Zygomycota and Deuteromycota"
+       ],
+       "correctIndex": 1,
+       "explanation": "Club fungi are Basidiomycota, sac fungi Ascomycota."
+      },
+      {
+       "prompt": "Which of these is NOT a member of Kingdom Fungi?",
+       "options": [
+        "Plasmodium falciparum",
+        "Agaricus bisporus",
+        "Rhizopus stolonifer",
+        "Aspergillus niger"
+       ],
+       "correctIndex": 0,
+       "explanation": "Plasmodium falciparum is a protist, the malaria parasite."
+      },
+      {
+       "prompt": "In the fungal sexual cycle, fusion of nuclei is called ________.",
+       "options": [
+        "budding",
+        "fragmentation",
+        "plasmogamy",
+        "karyogamy"
+       ],
+       "correctIndex": 3,
+       "explanation": "Plasmogamy fuses cytoplasm; karyogamy fuses nuclei."
+      },
+      {
+       "prompt": "Lichens are used as indicators of ________.",
+       "options": [
+        "noise",
+        "water salinity",
+        "soil acidity",
+        "air pollution (SO₂)"
+       ],
+       "correctIndex": 3,
+       "explanation": "Lichens are very sensitive to SO₂."
+      },
+      {
+       "prompt": "A mycorrhiza is a partnership between a fungus and ________.",
+       "options": [
+        "an alga",
+        "the roots of a higher plant",
+        "a cyanobacterium",
+        "a virus"
+       ],
+       "correctIndex": 1,
+       "explanation": "Mycorrhiza = fungus + plant roots. A fungus with an alga or cyanobacterium makes a lichen."
+      },
+      {
+       "prompt": "An ascocarp that is flask-shaped with an ostiole is a ________.",
+       "options": [
+        "cleistothecium",
+        "haustorium",
+        "apothecium",
+        "perithecium"
+       ],
+       "correctIndex": 3,
+       "explanation": "Perithecium is flask-shaped with an ostiole."
+      }
+     ]
+    },
+    {
+     "id": "algae",
+     "title": "Algae",
+     "body": [
+      "Algae are placed in divisions mainly by their **pigments, storage product, flagella** (number and position) and **cell wall**. **How an alga reproduces is not one of the criteria.**",
+      "**Chlorophyta** (green algae) have chlorophylls **a and b** and store **starch**; **Chlamydomonas** and **Volvox** are motile green algae. **Phaeophyta** (brown algae) store **laminarin**. **Rhodophyta** (red algae) store **floridean starch** and yield **agar and carrageenan**. **Euglenophyta** (Euglena) have chlorophylls a and b, store **paramylon** and have a flexible **pellicle** instead of a cell wall.",
+      "**Alginates** come from the cell walls of **brown algae**. **Carrageenan** comes from **red algae**, not green. Green algae and land plants share chlorophylls a and b, carotenoids and starch storage, which is the **evidence that land plants arose from green algae**."
+     ],
+     "keyPoints": [
+      "Divisions: pigments, storage, flagella, wall (not mode of reproduction).",
+      "Green = chl a, b + starch; brown = laminarin; red = floridean starch; Euglena = paramylon.",
+      "Alginate: brown; agar and carrageenan: red.",
+      "Land plants arose from green algae."
+     ],
+     "example": {
+      "problem": "A seaweed yields carrageenan and stores floridean starch. Which division is it, and is it a green alga?",
+      "steps": [
+       "Carrageenan and floridean starch both point to red algae.",
+       "Red algae are Rhodophyta, not Chlorophyta, so it is not a green alga."
+      ],
+      "answer": "Rhodophyta (red alga), not green"
+     },
+     "exercises": [
+      {
+       "prompt": "The algal divisions are based on all of these EXCEPT ________.",
+       "options": [
+        "mode of reproduction",
+        "pigments",
+        "storage product",
+        "flagella"
+       ],
+       "correctIndex": 0,
+       "explanation": "Pigments, storage products, flagella and wall are used, not the mode of reproduction."
+      },
+      {
+       "prompt": "Brown algae store food as ________.",
+       "options": [
+        "starch",
+        "laminarin",
+        "floridean starch",
+        "paramylon"
+       ],
+       "correctIndex": 1,
+       "explanation": "Phaeophyta store laminarin."
+      },
+      {
+       "prompt": "Which division yields agar and carrageenan?",
+       "options": [
+        "Rhodophyta",
+        "Phaeophyta",
+        "Euglenophyta",
+        "Chlorophyta"
+       ],
+       "correctIndex": 0,
+       "explanation": "Red algae (Rhodophyta) give agar and carrageenan."
+      },
+      {
+       "prompt": "Euglena has a flexible ________ instead of a cell wall.",
+       "options": [
+        "pellicle",
+        "ascocarp",
+        "capsule",
+        "mycelium"
+       ],
+       "correctIndex": 0,
+       "explanation": "The pellicle is flexible."
+      },
+      {
+       "prompt": "Which shared features suggest land plants arose from green algae?",
+       "options": [
+        "Chitin walls and glycogen",
+        "Pellicle and paramylon",
+        "Laminarin and fucoxanthin",
+        "Chlorophylls a and b and starch storage"
+       ],
+       "correctIndex": 3,
+       "explanation": "Green algae and land plants share chlorophylls a and b, carotenoids and starch."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Virus = capsid + DNA or RNA;  fungi: chitin wall, glycogen store;  algae storage: green = starch, brown = laminarin, red = floridean starch"
+  },
+  {
+   "id": "nutrition-and-symbiosis",
+   "intro": "This lesson covers how organisms get food and how species interact: mutualism, commensalism, parasitism, predation and competition.",
+   "sections": [
+    {
+     "id": "nutrition-modes",
+     "title": "Modes of nutrition",
+     "body": [
+      "**Autotrophs** make their own food. **Photoautotrophs** use **light** energy; **chemoautotrophs** use energy from **chemical reactions**. Organisms get their energy either as light or as chemical energy.",
+      "**Heterotrophs** feed on organic matter made by others. There are three main kinds: **holozoic** (ingesting food and digesting it inside the body, as animals do), **saprophytic or saprotrophic** (feeding on dead and decaying matter) and **parasitic** (feeding on a living host).",
+      "**Saprophytes digest food outside the body** and absorb the products. Examples are mushrooms, moulds, Bacillus and Pseudomonas. **Mutualism is a relationship between organisms, not a mode of nutrition.** Saprotrophs are useful in bioremediation, agriculture and medicine."
+     ],
+     "keyPoints": [
+      "Autotrophs: photo (light) or chemo (chemical energy).",
+      "Heterotrophs: holozoic, saprophytic, parasitic.",
+      "Saprophytes digest outside the body and absorb.",
+      "Mutualism is not a mode of nutrition."
+     ],
+     "example": {
+      "problem": "A mould grows on rotting yam, a lion eats a zebra and a tick feeds on a goat. Name the mode of nutrition of each.",
+      "steps": [
+       "The mould feeds on dead and decaying matter outside its body: saprophytic.",
+       "The lion ingests and digests its prey inside the body: holozoic.",
+       "The tick feeds on a living host: parasitic."
+      ],
+      "answer": "Saprophytic, holozoic, parasitic"
+     },
+     "exercises": [
+      {
+       "prompt": "Organisms that make food using energy from chemical reactions are ________.",
+       "options": [
+        "chemoautotrophs",
+        "holozoic",
+        "saprophytes",
+        "photoautotrophs"
+       ],
+       "correctIndex": 0,
+       "explanation": "Chemoautotrophs use chemical energy."
+      },
+      {
+       "prompt": "Which of these is a saprophytic organism?",
+       "options": [
+        "Tick",
+        "Mushroom",
+        "Clownfish",
+        "Lion"
+       ],
+       "correctIndex": 1,
+       "explanation": "Mushrooms feed on dead and decaying matter."
+      },
+      {
+       "prompt": "Which of these is NOT a saprotroph?",
+       "options": [
+        "Flea",
+        "Pseudomonas",
+        "Bacillus",
+        "Mould"
+       ],
+       "correctIndex": 0,
+       "explanation": "Fleas are blood-feeding parasites."
+      },
+      {
+       "prompt": "Which one is NOT a mode of nutrition?",
+       "options": [
+        "Parasitic",
+        "Holozoic",
+        "Saprophytic",
+        "Mutualism"
+       ],
+       "correctIndex": 3,
+       "explanation": "Mutualism is a relationship between organisms."
+      },
+      {
+       "prompt": "Animals feed holozoically, which means they ________.",
+       "options": [
+        "ingest food and digest it internally",
+        "absorb food after digesting it outside",
+        "feed only on dead matter",
+        "make food from light"
+       ],
+       "correctIndex": 0,
+       "explanation": "Holozoic = ingestion and internal digestion."
+      }
+     ]
+    },
+    {
+     "id": "interactions",
+     "title": "Symbiotic and predatory interactions",
+     "body": [
+      "Interactions between species are **interspecific**; those within one species are **intraspecific**. Organisms of different species living together in close association exhibit **symbiosis**.",
+      "**Mutualism** (+/+): both benefit, for example **clownfish and sea anemone**, or **coral and zooxanthellae**. Types of mutualism include **obligatory, facultative and diffuse**. **Commensalism** (+/0): one benefits and the other is unaffected. **Parasitism** (+/−): one benefits and the other is harmed. **Predation**: the predator **kills and eats** its prey, as a lion does a zebra.",
+      "Closely linked partners adapt to each other over time. This is **co-evolution**."
+     ],
+     "keyPoints": [
+      "Mutualism +/+; commensalism +/0; parasitism +/−.",
+      "Predation: kills and eats.",
+      "Mutualism types: obligatory, facultative, diffuse.",
+      "Long-term partners co-evolve."
+     ],
+     "example": {
+      "problem": "Sort these into mutualism, commensalism, parasitism or predation: a clownfish living among anemone tentacles, a tapeworm in a dog's gut, a hawk catching a chick.",
+      "steps": [
+       "Clownfish and anemone both gain protection and cleaning, so this is mutualism.",
+       "The tapeworm benefits while the dog is harmed: parasitism.",
+       "The hawk kills and eats the chick: predation."
+      ],
+      "answer": "Mutualism, parasitism, predation"
+     },
+     "exercises": [
+      {
+       "prompt": "In commensalism ________.",
+       "options": [
+        "both partners benefit",
+        "one benefits and the other is harmed",
+        "both are unaffected",
+        "one benefits and the other is unaffected"
+       ],
+       "correctIndex": 3,
+       "explanation": "Commensalism is +/0."
+      },
+      {
+       "prompt": "Corals and zooxanthellae show ________.",
+       "options": [
+        "parasitism",
+        "mutualism",
+        "competition",
+        "commensalism"
+       ],
+       "correctIndex": 1,
+       "explanation": "The coral shelters the algae and the algae supply food: both benefit."
+      },
+      {
+       "prompt": "A lion hunting a zebra is an example of ________.",
+       "options": [
+        "parasitism",
+        "predation",
+        "mutualism",
+        "commensalism"
+       ],
+       "correctIndex": 1,
+       "explanation": "The predator kills and eats its prey."
+      },
+      {
+       "prompt": "The characteristics of organisms in a long-term symbiosis develop through ________.",
+       "options": [
+        "co-evolution",
+        "character displacement",
+        "resource partitioning",
+        "chance only"
+       ],
+       "correctIndex": 0,
+       "explanation": "Partners adapt to each other: co-evolution."
+      },
+      {
+       "prompt": "Which of these is NOT a type of mutualism?",
+       "options": [
+        "Facultative",
+        "Diffuse",
+        "Inquilinism",
+        "Obligatory"
+       ],
+       "correctIndex": 2,
+       "explanation": "Inquilinism is a type of commensalism."
+      }
+     ]
+    },
+    {
+     "id": "commensalism-parasites",
+     "title": "Kinds of commensalism and parasites",
+     "body": [
+      "There are three types of **commensalism**. **Phoresy** is a temporary attachment of one organism to another for **transport** (hitching a ride). **Metabiosis** is the use of the **remains** of another organism, for example a **hermit crab in an empty gastropod shell**. **Inquilinism** is living in another species' **shelter**.",
+      "**Endoparasites** live **inside** the host (tapeworms in the intestine; **Plasmodium**, which lives inside red blood cells and liver cells and so is an **intracellular** parasite). **Ectoparasites** live on the **outside** (fleas, ticks). **Cuscuta** (dodder) is a **parasitic plant**. Parasites trigger an **immune response** in the host, and they are found in **all habitats** where hosts live."
+     ],
+     "keyPoints": [
+      "Commensalism: phoresy, metabiosis, inquilinism.",
+      "Endoparasite = inside (tapeworm, Plasmodium); ectoparasite = outside.",
+      "Cuscuta is a parasitic plant.",
+      "Parasites cause an immune response and occur in all habitats."
+     ],
+     "example": {
+      "problem": "A tick feeds on a goat's skin while Plasmodium lives inside the goat's red blood cells. Classify each parasite.",
+      "steps": [
+       "The tick lives on the outside of its host, so it is an ectoparasite.",
+       "Plasmodium lives inside cells, so it is an endoparasite (intracellular)."
+      ],
+      "answer": "Tick: ectoparasite; Plasmodium: endoparasite"
+     },
+     "exercises": [
+      {
+       "prompt": "Hermit crabs using empty gastropod shells show ________.",
+       "options": [
+        "metabiosis",
+        "phoresy",
+        "parasitism",
+        "predation"
+       ],
+       "correctIndex": 0,
+       "explanation": "Metabiosis is use of another organism's remains."
+      },
+      {
+       "prompt": "Phoresy is best described as ________.",
+       "options": [
+        "living in another's shelter",
+        "temporary attachment for transport",
+        "using another's remains",
+        "killing and eating prey"
+       ],
+       "correctIndex": 1,
+       "explanation": "In phoresy one organism hitches a ride on another."
+      },
+      {
+       "prompt": "Tapeworms in a host's intestine are ________.",
+       "options": [
+        "endoparasites",
+        "ectoparasites",
+        "mutualists",
+        "saprophytes"
+       ],
+       "correctIndex": 0,
+       "explanation": "They live inside the host."
+      },
+      {
+       "prompt": "Which of these is a parasitic plant?",
+       "options": [
+        "Mushroom",
+        "Nostoc",
+        "Zea mays",
+        "Cuscuta"
+       ],
+       "correctIndex": 3,
+       "explanation": "Cuscuta (dodder) is a parasitic flowering plant."
+      },
+      {
+       "prompt": "Which of these typically causes an immune response in its host?",
+       "options": [
+        "A scavenger",
+        "A commensal",
+        "A predator",
+        "A parasite"
+       ],
+       "correctIndex": 3,
+       "explanation": "Parasites live in or on a host and trigger its immune response."
+      }
+     ]
+    },
+    {
+     "id": "competition",
+     "title": "Competition between organisms",
+     "body": [
+      "**Competition** can be **intraspecific** (within the same species) or **interspecific** (between different species). By the way it works it can also be **exploitative** or **interference**.",
+      "In **exploitative competition** organisms compete **indirectly**: one uses up a shared resource and so leaves less for the other. In **interference (contest) competition** one organism **directly blocks** another from a resource, for example the ant Novomessor cockerelli plugging the entrance of the harvester ants' nest with small rocks."
+     ],
+     "keyPoints": [
+      "Intraspecific = same species; interspecific = different species.",
+      "Exploitative = indirect, using up a shared resource.",
+      "Interference (contest) = direct blocking."
+     ],
+     "example": {
+      "problem": "Two trees of the same kind in a forest shade each other and use the same soil water. Name the competition by species and by method.",
+      "steps": [
+       "Both trees are the same species, so it is intraspecific.",
+       "They use up shared light and water without blocking each other directly, so it is exploitative."
+      ],
+      "answer": "Intraspecific, exploitative competition"
+     },
+     "exercises": [
+      {
+       "prompt": "Competition between members of the same species is ________.",
+       "options": [
+        "interspecific",
+        "intraspecific",
+        "apparent",
+        "exploitative only"
+       ],
+       "correctIndex": 1,
+       "explanation": "Intra means within one species."
+      },
+      {
+       "prompt": "When a resource used by one organism reduces the amount available to another, this is ________ competition.",
+       "options": [
+        "exploitative",
+        "interference",
+        "predatory",
+        "parasitic"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is indirect competition through a shared resource."
+      },
+      {
+       "prompt": "Plugging a rival's nest entrance with stones to stop its foraging is an example of ________.",
+       "options": [
+        "commensalism",
+        "interference competition",
+        "mutualism",
+        "exploitative competition"
+       ],
+       "correctIndex": 1,
+       "explanation": "Directly blocking a rival is interference (contest) competition."
+      },
+      {
+       "prompt": "Two different species fighting for the same food are in ________ competition.",
+       "options": [
+        "interspecific",
+        "interference only",
+        "exploitative only",
+        "intraspecific"
+       ],
+       "correctIndex": 0,
+       "explanation": "Different species means interspecific."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Mutualism +/+;  commensalism +/0;  parasitism +/−;  predation kills and eats"
+  },
+  {
+   "id": "habitats-and-ecology",
+   "intro": "This lesson covers the words habitat, niche and population, and the main features of the rainforest, tundra, taiga and coral reef.",
+   "sections": [
+    {
+     "id": "habitat-niche",
+     "title": "Habitat, niche and population",
+     "body": [
+      "A **habitat** is **where** an organism lives (its place). A **niche** is its **functional role** there: what it eats, where it lives and how it interacts with other organisms. A **population** is a group of **one species** living in one area.",
+      "Interactions within a species are **intraspecific**; interactions between species are **interspecific**. A **biome** is a large region with a characteristic climate and community, such as a rainforest or tundra."
+     ],
+     "keyPoints": [
+      "Habitat = place; niche = role.",
+      "Population = one species in one area.",
+      "Intraspecific = within a species; interspecific = between species."
+     ],
+     "example": {
+      "problem": "A frog lives in a pond, eats insects at night and is eaten by snakes. Which part describes its habitat and which its niche?",
+      "steps": [
+       "The pond is the place where it lives: its habitat.",
+       "Eating insects at night and being prey for snakes is its role: its niche."
+      ],
+      "answer": "Habitat: the pond; niche: nocturnal insect-eater and prey"
+     },
+     "exercises": [
+      {
+       "prompt": "The functional role of an organism in its environment is its ________.",
+       "options": [
+        "biome",
+        "niche",
+        "habitat",
+        "population"
+       ],
+       "correctIndex": 1,
+       "explanation": "The niche is the role; the habitat is the place."
+      },
+      {
+       "prompt": "A group of individuals of the same species living in one area is a ________.",
+       "options": [
+        "population",
+        "biome",
+        "habitat",
+        "niche"
+       ],
+       "correctIndex": 0,
+       "explanation": "That is a population."
+      },
+      {
+       "prompt": "Interaction between organisms of the same species is ________.",
+       "options": [
+        "commensal",
+        "symbiotic",
+        "intraspecific",
+        "interspecific"
+       ],
+       "correctIndex": 2,
+       "explanation": "Intraspecific means within a species."
+      },
+      {
+       "prompt": "The place where an organism lives is its ________.",
+       "options": [
+        "trophic level",
+        "niche",
+        "speciation",
+        "habitat"
+       ],
+       "correctIndex": 3,
+       "explanation": "Habitat means place."
+      }
+     ]
+    },
+    {
+     "id": "land-biomes",
+     "title": "Land biomes: rainforest, tundra and taiga",
+     "body": [
+      "**Tropical rainforests** are warm and wet all year. They are the **most biologically diverse land habitat** and have the **highest net primary productivity** of the land biomes.",
+      "The **Arctic tundra** is cold, with **permafrost** (permanently frozen soil) and **low, sparse vegetation**. The **boreal forest (taiga)** is cold, in **northern regions**, and dominated by **conifers**; it does not have a tropical climate."
+     ],
+     "keyPoints": [
+      "Rainforest: highest diversity and productivity on land.",
+      "Tundra: cold, permafrost, little vegetation.",
+      "Taiga: cold, northern, conifers."
+     ],
+     "example": {
+      "problem": "A region has permanently frozen soil, no trees and only low mosses and small plants. Is it more likely tundra, taiga or rainforest?",
+      "steps": [
+       "Permanently frozen soil is permafrost, which marks the tundra.",
+       "The taiga has conifers and the rainforest is warm, so neither fits."
+      ],
+      "answer": "Arctic tundra"
+     },
+     "exercises": [
+      {
+       "prompt": "Which biome has the highest net primary productivity on land?",
+       "options": [
+        "Tundra",
+        "Desert",
+        "Taiga",
+        "Tropical rainforest"
+       ],
+       "correctIndex": 3,
+       "explanation": "Warm, wet and sunny all year."
+      },
+      {
+       "prompt": "Which habitat is characterised by permafrost?",
+       "options": [
+        "Grassland",
+        "Desert",
+        "Rainforest",
+        "Arctic tundra"
+       ],
+       "correctIndex": 3,
+       "explanation": "Permafrost is permanently frozen soil."
+      },
+      {
+       "prompt": "All of these describe the taiga EXCEPT ________.",
+       "options": [
+        "coniferous trees",
+        "northern location",
+        "cold climate",
+        "tropical climate"
+       ],
+       "correctIndex": 3,
+       "explanation": "The taiga is cold, northern and conifer-dominated."
+      },
+      {
+       "prompt": "Which land habitat is the most biologically diverse?",
+       "options": [
+        "Mountain top",
+        "Tundra",
+        "Taiga",
+        "Rainforest"
+       ],
+       "correctIndex": 3,
+       "explanation": "Tropical rainforests hold the most species on land."
+      }
+     ]
+    },
+    {
+     "id": "marine-and-everywhere",
+     "title": "Marine habitats and life in every habitat",
+     "body": [
+      "**Coral reefs** are **marine** (sea) habitats. Other habitats may be freshwater or terrestrial (on land).",
+      "Living things interact in every habitat. **Parasites occur wherever their hosts live**, so they are found in rainforest, tundra, desert and every other habitat. Interactions inside a habitat may be **intraspecific** (within a species) or **interspecific** (between species)."
+     ],
+     "keyPoints": [
+      "Coral reef: marine habitat.",
+      "Parasites occur wherever their hosts live.",
+      "Interactions: intraspecific or interspecific."
+     ],
+     "example": {
+      "problem": "Animals in a rainforest, a desert and the Arctic tundra can all carry worms or ticks. Does a habitat have to be warm and wet to hold parasites?",
+      "steps": [
+       "Parasites live in or on hosts, so they follow their hosts.",
+       "Wherever hosts live, parasites can occur, in cold or dry habitats too."
+      ],
+      "answer": "No, parasites occur in all habitats where their hosts live"
+     },
+     "exercises": [
+      {
+       "prompt": "Coral reefs are examples of ________ habitats.",
+       "options": [
+        "marine",
+        "urban",
+        "terrestrial",
+        "freshwater"
+       ],
+       "correctIndex": 0,
+       "explanation": "Coral reefs are in the sea."
+      },
+      {
+       "prompt": "In which habitats are parasites found?",
+       "options": [
+        "Only the tundra",
+        "Only the rainforest",
+        "Only the sea",
+        "Wherever their hosts live"
+       ],
+       "correctIndex": 3,
+       "explanation": "Parasites occur wherever hosts live."
+      },
+      {
+       "prompt": "Competition between two different species in a habitat is ________.",
+       "options": [
+        "interspecific",
+        "phoresy",
+        "intraspecific",
+        "metabiosis"
+       ],
+       "correctIndex": 0,
+       "explanation": "Different species means interspecific."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Habitat = place;  niche = role;  rainforest = highest diversity and productivity"
+  },
+  {
+   "id": "classification-and-naming",
+   "intro": "This lesson covers how organisms are named and ranked, the systems of classification, and the five kingdoms.",
+   "sections": [
+    {
+     "id": "binomial",
+     "title": "Binomial names and the ranks",
+     "body": [
+      "**Carolus Linnaeus** introduced **binomial nomenclature**: a **genus name** followed by a **species epithet**, such as **Aspergillus niger**. Linnaeus made the first widely accepted plant classification and used the binomial system consistently. Trichoderma viride, Aureobasidium pullulans and Aspergillus niger are all valid binomials.",
+      "The ranks from highest to lowest are **Domain, Kingdom, Phylum (Division in plants), Class, Order, Family, Genus, Species**. **Species** is the lowest major rank. **Plant family names end in -aceae**, for example Convolvulaceae (sweet potato) and Musaceae (plantain).",
+      "Life is divided into **three domains**: **Archaea, Bacteria and Eukarya**. Examples of names: **Zea mays** (maize, a plant), **Saccharomyces cerevisiae** (a fungus), **Triticum aestivum** (bread wheat), **Oryza sativa** (rice)."
+     ],
+     "keyPoints": [
+      "Binomial = genus + species epithet (Linnaeus).",
+      "Domain → Kingdom → Phylum → Class → Order → Family → Genus → Species.",
+      "Species is the lowest major rank.",
+      "Plant families end in -aceae. Three domains: Archaea, Bacteria, Eukarya."
+     ],
+     "example": {
+      "problem": "Write Aspergillus niger as a binomial and name the genus, the species epithet and the lowest major rank it represents.",
+      "steps": [
+       "The genus is Aspergillus and the species epithet is niger.",
+       "The full name (genus + epithet) identifies one species.",
+       "Species is the lowest major rank."
+      ],
+      "answer": "Genus Aspergillus, epithet niger; the rank is species"
+     },
+     "exercises": [
+      {
+       "prompt": "Binomial nomenclature was introduced by ________.",
+       "options": [
+        "Mendel",
+        "Darwin",
+        "Lamarck",
+        "Linnaeus"
+       ],
+       "correctIndex": 3,
+       "explanation": "Carolus Linnaeus introduced it."
+      },
+      {
+       "prompt": "Which shows the correct order from highest to lowest?",
+       "options": [
+        "Order, Class, Family, Genus, Species",
+        "Family, Genus, Species, Order, Class",
+        "Species, Genus, Family, Order, Class",
+        "Class, Order, Family, Genus, Species"
+       ],
+       "correctIndex": 3,
+       "explanation": "Class, Order, Family, Genus, Species goes from higher to lower."
+      },
+      {
+       "prompt": "The highest taxonomic rank is the ________, followed by the ________.",
+       "options": [
+        "phylum, class",
+        "domain, kingdom",
+        "kingdom, domain",
+        "kingdom, phylum"
+       ],
+       "correctIndex": 1,
+       "explanation": "Domain, Kingdom, Phylum, Class, Order, Family, Genus, Species."
+      },
+      {
+       "prompt": "Which is the scientific name of bread wheat?",
+       "options": [
+        "Oryza sativa",
+        "Aspergillus niger",
+        "Triticum aestivum",
+        "Zea mays"
+       ],
+       "correctIndex": 2,
+       "explanation": "Zea mays is maize and Oryza sativa is rice."
+      },
+      {
+       "prompt": "Plant family names end in ________.",
+       "options": [
+        "-ae only",
+        "-ales",
+        "-aceae",
+        "-idae"
+       ],
+       "correctIndex": 2,
+       "explanation": "For example Musaceae and Convolvulaceae."
+      }
+     ]
+    },
+    {
+     "id": "systems",
+     "title": "Systems and purposes of classification",
+     "body": [
+      "The **artificial system** (Linnaeus) uses a few convenient characters. The **natural system** groups plants by **overall similarity in morphological and reproductive characters**. The **phylogenetic system** reflects **evolutionary relationships**.",
+      "**Modern classification** uses **morphology, genetics and phylogenetics**, but **not the old doctrine of signatures**, the belief that a plant's shape shows its use. Classification gives each organism a **unique name**, **aids memory** and **shows relationships**."
+     ],
+     "keyPoints": [
+      "Artificial: a few convenient characters.",
+      "Natural: overall similarity of form and reproduction.",
+      "Phylogenetic: evolutionary relationships.",
+      "Doctrine of signatures is not modern."
+     ],
+     "example": {
+      "problem": "A botanist groups plants by whether their roots look like parts of the body. Which system is this nearer to, and is it modern?",
+      "steps": [
+       "Using appearance to guess a plant's use is the doctrine of signatures.",
+       "It is not part of modern classification, which uses morphology, genetics and phylogenetics."
+      ],
+      "answer": "The doctrine of signatures; not modern"
+     },
+     "exercises": [
+      {
+       "prompt": "Grouping plants by overall similarity of form and reproductive structures is the ________ system.",
+       "options": [
+        "phylogenetic",
+        "medicinal",
+        "artificial",
+        "natural"
+       ],
+       "correctIndex": 3,
+       "explanation": "That describes the natural system."
+      },
+      {
+       "prompt": "Which system reflects evolutionary relationships?",
+       "options": [
+        "Natural",
+        "Artificial",
+        "Phylogenetic",
+        "Doctrine of signatures"
+       ],
+       "correctIndex": 2,
+       "explanation": "Phylogenetic classification follows evolutionary relationships."
+      },
+      {
+       "prompt": "Modern classification uses all of these EXCEPT ________.",
+       "options": [
+        "phylogenetics",
+        "genetic analysis",
+        "the doctrine of signatures",
+        "morphology"
+       ],
+       "correctIndex": 2,
+       "explanation": "The doctrine of signatures is an old belief, not a method."
+      },
+      {
+       "prompt": "Classification is useful because it ________.",
+       "options": [
+        "replaces genetics",
+        "hides relationships",
+        "gives each organism a unique name",
+        "removes the need for names"
+       ],
+       "correctIndex": 2,
+       "explanation": "It gives unique names, aids memory and shows relationships."
+      }
+     ]
+    },
+    {
+     "id": "kingdoms",
+     "title": "Five kingdoms, protists and plant groups",
+     "body": [
+      "The **five-kingdom system** has **Monera, Protista, Fungi, Plantae and Animalia**. **Bacteria and cyanobacteria (and actinomycetes) are in Monera**. In this course **algae are placed in Protista**. **Protista is a mixed (polyphyletic) group**, and not all protists are algae.",
+      "**Plasmodium, Amoeba, Paramecium and Euglena** are protists. **Saccharomyces cerevisiae** is a yeast, so it is a fungus. Fungi are not plants, although mosses and ferns are.",
+      "**Cryptogams** are non-flowering plants and **phanerogams** are seed plants. **Growth habits** are **herb, shrub, tree and climber**. A **herbaceous biennial** is a soft-stemmed plant that takes **two growing seasons** to complete its life cycle. A tuber is a storage organ, not a growth habit."
+     ],
+     "keyPoints": [
+      "Five kingdoms: Monera, Protista, Fungi, Plantae, Animalia.",
+      "Bacteria and cyanobacteria: Monera; algae: Protista (this course).",
+      "Protists include Plasmodium, Amoeba, Euglena; yeast is a fungus.",
+      "Growth habits: herb, shrub, tree, climber."
+     ],
+     "example": {
+      "problem": "Place Nostoc, Euglena, Rhizopus and Zea mays into the five kingdoms.",
+      "steps": [
+       "Nostoc is a cyanobacterium, so it is in Monera.",
+       "Euglena is a protist, so it is in Protista.",
+       "Rhizopus is a black bread mould, so it is in Fungi.",
+       "Zea mays is maize, so it is in Plantae."
+      ],
+      "answer": "Monera, Protista, Fungi, Plantae"
+     },
+     "exercises": [
+      {
+       "prompt": "In the five-kingdom system, bacteria and cyanobacteria are placed in ________.",
+       "options": [
+        "Fungi",
+        "Plantae",
+        "Monera",
+        "Protista"
+       ],
+       "correctIndex": 2,
+       "explanation": "They are prokaryotes: Monera."
+      },
+      {
+       "prompt": "Which of these is NOT a protist?",
+       "options": [
+        "Euglena gracilis",
+        "Plasmodium falciparum",
+        "Saccharomyces cerevisiae",
+        "Amoeba proteus"
+       ],
+       "correctIndex": 2,
+       "explanation": "Saccharomyces cerevisiae is a yeast, a fungus."
+      },
+      {
+       "prompt": "Which is the odd one out?",
+       "options": [
+        "Rattus norvegicus",
+        "Zea mays",
+        "Mus musculus",
+        "Panthera leo"
+       ],
+       "correctIndex": 1,
+       "explanation": "Zea mays is a plant; the others are mammals."
+      },
+      {
+       "prompt": "Which of these is NOT a growth habit of a plant?",
+       "options": [
+        "Tuber",
+        "Herb",
+        "Tree",
+        "Shrub"
+       ],
+       "correctIndex": 0,
+       "explanation": "A tuber is a storage organ."
+      },
+      {
+       "prompt": "Non-flowering plants are called ________.",
+       "options": [
+        "biennials",
+        "phanerogams",
+        "climbers",
+        "cryptogams"
+       ],
+       "correctIndex": 3,
+       "explanation": "Cryptogams do not flower; phanerogams are seed plants."
+      },
+      {
+       "prompt": "A herbaceous biennial completes its life cycle in ________.",
+       "options": [
+        "one week",
+        "two growing seasons",
+        "ten years",
+        "one growing season"
+       ],
+       "correctIndex": 1,
+       "explanation": "Biennial means two growing seasons."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Domain → Kingdom → Phylum → Class → Order → Family → Genus → Species"
+  },
+  {
+   "id": "life-processes-and-reproduction",
+   "intro": "This lesson covers what living things do, how metabolism is divided into anabolism and catabolism, and the main ways organisms reproduce.",
+   "sections": [
+    {
+     "id": "characteristics-life",
+     "title": "Characteristics of living things",
+     "body": [
+      "Living things show a set of features that **non-living things do not have**: **cellular organisation, metabolism, energy use, response to stimuli (sensitivity), homeostasis, feeding, respiration, excretion, growth and reproduction**.",
+      "**Homeostasis** is the maintenance of a **stable internal environment** despite changes outside. Living things are **sensitive** (they respond to stimuli); **insensitivity** does not distinguish living from non-living. Excretion, reproduction, respiration and feeding are all characteristics of living things, so none of them describes non-living things."
+     ],
+     "keyPoints": [
+      "Living things: organisation, metabolism, response, homeostasis, feeding, respiration, excretion, growth, reproduction.",
+      "Homeostasis = stable internal environment.",
+      "Sensitivity (response to stimuli) is a feature of life."
+     ],
+     "example": {
+      "problem": "A rock and a goat are both warm after a hot afternoon. Name two features that show the goat is alive and the rock is not.",
+      "steps": [
+       "The goat responds to stimuli, for example moving into the shade.",
+       "The goat feeds, respires and excretes; the rock does none of these."
+      ],
+      "answer": "Response to stimuli and feeding, respiration and excretion (any two)"
+     },
+     "exercises": [
+      {
+       "prompt": "Which of these does NOT distinguish a living organism from a non-living thing?",
+       "options": [
+        "Insensitivity",
+        "Homeostasis",
+        "Cellular organisation",
+        "Energy utilisation"
+       ],
+       "correctIndex": 0,
+       "explanation": "Living things respond to stimuli; insensitivity is not a feature of life."
+      },
+      {
+       "prompt": "Maintenance of a stable internal environment despite external changes is ________.",
+       "options": [
+        "homeostasis",
+        "mutation",
+        "excretion",
+        "adaptation"
+       ],
+       "correctIndex": 0,
+       "explanation": "That is homeostasis."
+      },
+      {
+       "prompt": "Which of these is a characteristic of living things only?",
+       "options": [
+        "Respiration",
+        "Having a mass",
+        "Taking up space",
+        "Being made of atoms"
+       ],
+       "correctIndex": 0,
+       "explanation": "Respiration is a feature of life; mass, space and atoms apply to non-living things too."
+      },
+      {
+       "prompt": "Getting rid of metabolic wastes is ________.",
+       "options": [
+        "reproduction",
+        "growth",
+        "feeding",
+        "excretion"
+       ],
+       "correctIndex": 3,
+       "explanation": "That is excretion."
+      }
+     ]
+    },
+    {
+     "id": "metabolism",
+     "title": "Metabolism: anabolism and catabolism",
+     "body": [
+      "**Metabolism** is the **total of all chemical reactions** in an organism. It has two parts. **Anabolism** **builds up** complex molecules from simpler ones. **Catabolism** **breaks down** complex molecules into simpler ones.",
+      "Building a protein from amino acids is anabolism; digesting starch into glucose is catabolism."
+     ],
+     "keyPoints": [
+      "Metabolism = all reactions.",
+      "Anabolism builds up; catabolism breaks down."
+     ],
+     "example": {
+      "problem": "Is making a protein from amino acids anabolism or catabolism? Is breaking glucose to release energy?",
+      "steps": [
+       "Joining small units into a large molecule is building up: anabolism.",
+       "Breaking glucose down into smaller molecules is catabolism."
+      ],
+      "answer": "Protein making: anabolism; glucose breakdown: catabolism"
+     },
+     "exercises": [
+      {
+       "prompt": "The total of all chemical reactions in an organism is called ________.",
+       "options": [
+        "anabolism",
+        "catabolism",
+        "homeostasis",
+        "metabolism"
+       ],
+       "correctIndex": 3,
+       "explanation": "Metabolism includes both building up and breaking down."
+      },
+      {
+       "prompt": "Processes that build complex materials from simpler ones are ________.",
+       "options": [
+        "excretion",
+        "catabolism",
+        "anabolism",
+        "regulation"
+       ],
+       "correctIndex": 2,
+       "explanation": "Anabolism builds up."
+      },
+      {
+       "prompt": "Digesting starch into glucose is an example of ________.",
+       "options": [
+        "photosynthesis only",
+        "catabolism",
+        "anabolism",
+        "growth"
+       ],
+       "correctIndex": 1,
+       "explanation": "Breaking a large molecule into smaller ones is catabolism."
+      }
+     ]
+    },
+    {
+     "id": "asexual",
+     "title": "Asexual reproduction",
+     "body": [
+      "**Asexual reproduction** needs **one parent** and gives **identical offspring**. Four ways are **binary fission** (one cell divides into two), **budding** (a new individual grows out of the parent), **fragmentation** (a piece breaks off and grows) and **spore formation**. All four are asexual.",
+      "Because the offspring are identical to the parent, asexual reproduction gives **no genetic variation**."
+     ],
+     "keyPoints": [
+      "One parent, identical offspring.",
+      "Binary fission, budding, fragmentation, spore formation."
+     ],
+     "example": {
+      "problem": "A bacterium divides into two identical cells. Which type of reproduction is this and why is there no variation?",
+      "steps": [
+       "One cell splitting into two is binary fission, an asexual method.",
+       "Only one parent is involved, so the offspring copy the parent."
+      ],
+      "answer": "Asexual (binary fission); no variation"
+     },
+     "exercises": [
+      {
+       "prompt": "Asexual reproduction involves ________.",
+       "options": [
+        "two parents",
+        "gametes from two parents",
+        "meiosis only",
+        "one parent"
+       ],
+       "correctIndex": 3,
+       "explanation": "It needs a single parent."
+      },
+      {
+       "prompt": "Which of these is NOT an asexual means of reproduction?",
+       "options": [
+        "Fragmentation",
+        "Budding",
+        "Binary fission",
+        "Fertilisation of an egg by a sperm"
+       ],
+       "correctIndex": 3,
+       "explanation": "Fertilisation joins two gametes, which is sexual reproduction."
+      },
+      {
+       "prompt": "Offspring of asexual reproduction are usually ________.",
+       "options": [
+        "very different from the parent",
+        "produced from gametes",
+        "identical to the parent",
+        "always larger"
+       ],
+       "correctIndex": 2,
+       "explanation": "They are genetically identical."
+      }
+     ]
+    },
+    {
+     "id": "sexual",
+     "title": "Sexual reproduction, meiosis and strategies",
+     "body": [
+      "**Sexual reproduction** joins **two gametes** (male and female). Gametes are made by **meiosis**, a cell division that **halves the chromosome number** and gives **four daughter cells**. Sexual reproduction results in **genetic variation and diversity**. Its steps include gamete formation, fertilisation and development.",
+      "**Reproductive strategies** include **semelparity** (breeding **once**), **iteroparity** (breeding **repeatedly**), **parental care** and **seasonal reproduction**."
+     ],
+     "keyPoints": [
+      "Sexual: two gametes, variation.",
+      "Meiosis: 2n → four cells with n.",
+      "Semelparity = once; iteroparity = repeatedly."
+     ],
+     "example": {
+      "problem": "A human body cell has 46 chromosomes. How many chromosomes does each gamete from meiosis have, and how many gametes come from one dividing cell?",
+      "steps": [
+       "Meiosis halves the number: 46 ÷ 2 = 23.",
+       "One meiosis gives four daughter cells."
+      ],
+      "answer": "23 chromosomes in each of four cells"
+     },
+     "exercises": [
+      {
+       "prompt": "Which reproduction gives genetic variation among offspring?",
+       "options": [
+        "Sexual",
+        "Budding",
+        "Fragmentation",
+        "Binary fission"
+       ],
+       "correctIndex": 0,
+       "explanation": "Mixing genes from two parents makes offspring vary."
+      },
+      {
+       "prompt": "Cell division that halves the chromosome number and gives four cells is ________.",
+       "options": [
+        "budding",
+        "mitosis",
+        "meiosis",
+        "binary fission"
+       ],
+       "correctIndex": 2,
+       "explanation": "That is meiosis."
+      },
+      {
+       "prompt": "Breeding only once in a lifetime is called ________.",
+       "options": [
+        "seasonal reproduction",
+        "iteroparity",
+        "semelparity",
+        "parental care"
+       ],
+       "correctIndex": 2,
+       "explanation": "Semelparity means breeding once."
+      },
+      {
+       "prompt": "Sexual reproduction needs ________.",
+       "options": [
+        "only one type of sex cell",
+        "no fertilisation",
+        "no gametes",
+        "two types of gamete"
+       ],
+       "correctIndex": 3,
+       "explanation": "Male and female gametes are needed."
+      },
+      {
+       "prompt": "Which of these is a reproductive strategy?",
+       "options": [
+        "Anabolism",
+        "Homeostasis",
+        "Iteroparity",
+        "Excretion"
+       ],
+       "correctIndex": 2,
+       "explanation": "Iteroparity is breeding repeatedly."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Anabolism builds up;  catabolism breaks down;  meiosis: 2n → four n cells"
+  },
+  {
+   "id": "genetics-and-heredity",
+   "intro": "This lesson covers DNA, genes and chromosomes, Mendel's peas and crosses, sex determination and sex-linked traits, and how genes are expressed.",
+   "sections": [
+    {
+     "id": "dna-genes",
+     "title": "DNA, genes and chromosomes",
+     "body": [
+      "**DNA** is a **double helix** that carries the genetic code. Its four bases pair as **adenine with thymine (A–T)** and **cytosine with guanine (C–G)**. **Thiamine is a vitamin, not a DNA base.**",
+      "A **gene** is a segment of DNA that codes for a protein. **Chromosomes** are thread-like structures of DNA and protein, and genes lie on them. Different forms of a gene at the same **locus** are **alleles**.",
+      "**Humans have 46 chromosomes (23 pairs)**; the **pig 2n = 38** and the **elephant 2n = 56**. The **haploid number n is half of 2n**, so n is 23 for humans, 19 for pigs and 28 for elephants."
+     ],
+     "keyPoints": [
+      "A–T and C–G.",
+      "Gene = DNA segment coding for a protein; alleles = forms of a gene.",
+      "Humans 2n = 46 (23 pairs).",
+      "n = ½ of 2n."
+     ],
+     "example": {
+      "problem": "A DNA strand reads A-T-G-C. Write the complementary strand and find n for an animal with 2n = 38.",
+      "steps": [
+       "A pairs with T, T with A, G with C and C with G.",
+       "Complementary strand: T-A-C-G.",
+       "n = 38 ÷ 2 = 19."
+      ],
+      "answer": "T-A-C-G; n = 19"
+     },
+     "exercises": [
+      {
+       "prompt": "Which pairing of DNA bases is correct?",
+       "options": [
+        "Adenine–Guanine",
+        "Cytosine–Adenine",
+        "Cytosine–Thymine",
+        "Adenine–Thymine"
+       ],
+       "correctIndex": 3,
+       "explanation": "A–T and C–G."
+      },
+      {
+       "prompt": "Which is NOT a DNA base?",
+       "options": [
+        "Thymine",
+        "Cytosine",
+        "Thiamine",
+        "Guanine"
+       ],
+       "correctIndex": 2,
+       "explanation": "Thiamine is vitamin B₁."
+      },
+      {
+       "prompt": "Different forms of a gene at one locus are called ________.",
+       "options": [
+        "alleles",
+        "ribosomes",
+        "genomes",
+        "chromosomes"
+       ],
+       "correctIndex": 0,
+       "explanation": "Alleles are alternative forms of a gene."
+      },
+      {
+       "prompt": "The haploid number of the pig (2n = 38) is ________.",
+       "options": [
+        "9",
+        "19",
+        "38",
+        "76"
+       ],
+       "correctIndex": 1,
+       "explanation": "38 ÷ 2 = 19."
+      },
+      {
+       "prompt": "The haploid number of the elephant (2n = 56) is ________.",
+       "options": [
+        "56",
+        "28",
+        "14",
+        "112"
+       ],
+       "correctIndex": 1,
+       "explanation": "56 ÷ 2 = 28."
+      }
+     ]
+    },
+    {
+     "id": "mendel",
+     "title": "Mendel and the laws of inheritance",
+     "body": [
+      "**Gregor Mendel**, the father of genetics, worked on **peas (Pisum sativum)**. Peas are easy to grow in large numbers, have **both sexes in one flower** and can be **crossed under control** (self- or cross-pollinated). Fixing nitrogen was not a reason.",
+      "He studied **seven traits**: **seed shape and colour, pod shape and colour, flower colour and position, and stem height**. Stem colour was not one of them.",
+      "His laws: **segregation** (the two alleles separate so each gamete gets one), **independent assortment** and **dominance**. Genes close together on a chromosome show **linkage** and tend to be inherited together. Mendel's work was **rediscovered in 1900** by **Correns, Tschermak and de Vries**, after Mendel's death."
+     ],
+     "keyPoints": [
+      "Mendel: peas; seven traits (not stem colour).",
+      "Laws: segregation, independent assortment, dominance.",
+      "Linkage: close genes inherited together.",
+      "Rediscovered in 1900."
+     ],
+     "example": {
+      "problem": "Mendel crossed a tall (TT) pea with a dwarf (tt) pea. What are the F1 plants, and what law explains why all look tall?",
+      "steps": [
+       "Each parent gives one allele, so every F1 plant is Tt.",
+       "T is dominant over t, so all Tt plants look tall: law of dominance."
+      ],
+      "answer": "All Tt, all tall (law of dominance)"
+     },
+     "exercises": [
+      {
+       "prompt": "Which was NOT one of Mendel's traits?",
+       "options": [
+        "Seed colour",
+        "Flower colour",
+        "Stem colour",
+        "Pod colour"
+       ],
+       "correctIndex": 2,
+       "explanation": "He studied stem height, not stem colour."
+      },
+      {
+       "prompt": "Which law says each gamete receives only one of the two alleles?",
+       "options": [
+        "Law of Dominance",
+        "Law of Independent Assortment",
+        "Law of Segregation",
+        "Law of Linkage"
+       ],
+       "correctIndex": 2,
+       "explanation": "Alleles separate when gametes form."
+      },
+      {
+       "prompt": "Which of these was NOT a reason for choosing Pisum sativum?",
+       "options": [
+        "It is easy to grow in large numbers",
+        "It has both male and female parts in one flower",
+        "It can be crossed under control",
+        "It fixes nitrogen independently"
+       ],
+       "correctIndex": 3,
+       "explanation": "Nitrogen fixation was not a reason."
+      },
+      {
+       "prompt": "The tendency of genes close together on a chromosome to be inherited together is ________.",
+       "options": [
+        "linkage",
+        "mutation",
+        "segregation",
+        "expression"
+       ],
+       "correctIndex": 0,
+       "explanation": "That is genetic linkage."
+      },
+      {
+       "prompt": "The experiments of Correns, Tschermak and de Vries were done ________.",
+       "options": [
+        "after Mendel's death",
+        "during Mendel's experiments",
+        "before Mendel was born",
+        "in Darwin's boyhood"
+       ],
+       "correctIndex": 0,
+       "explanation": "They rediscovered Mendel's work in 1900."
+      }
+     ]
+    },
+    {
+     "id": "crosses",
+     "title": "Monohybrid crosses and the test cross",
+     "body": [
+      "In a cross of two heterozygous plants (**Tt × Tt**) the offspring are **1 TT : 2 Tt : 1 tt**, which is **3 dominant : 1 recessive** in appearance.",
+      "A **test cross** crosses an individual of unknown genotype with a **homozygous recessive** parent (**tt**). If the unknown parent is TT all offspring look dominant; if it is Tt about **half** the offspring are recessive (**1 Tt : 1 tt**). This is why the known parent must be homozygous recessive."
+     ],
+     "keyPoints": [
+      "Tt × Tt: 1 TT : 2 Tt : 1 tt (3 : 1).",
+      "Test cross uses tt.",
+      "Tt × tt: 1 : 1."
+     ],
+     "example": {
+      "problem": "A tall pea of unknown genotype is crossed with a dwarf (tt). Half the offspring are dwarf. What is the unknown genotype?",
+      "steps": [
+       "Dwarf offspring (tt) need a t allele from each parent.",
+       "So the unknown parent carried t and is Tt, and Tt × tt gives 1 Tt : 1 tt."
+      ],
+      "answer": "Tt (heterozygous)"
+     },
+     "exercises": [
+      {
+       "prompt": "Tt × Tt gives a phenotype ratio of ________.",
+       "options": [
+        "1 : 1",
+        "9 : 3 : 3 : 1",
+        "1 : 2 : 1",
+        "3 : 1"
+       ],
+       "correctIndex": 3,
+       "explanation": "1 TT : 2 Tt : 1 tt is 3 dominant : 1 recessive."
+      },
+      {
+       "prompt": "For a test cross to work, one parent must be ________.",
+       "options": [
+        "homozygous dominant",
+        "heterozygous",
+        "homozygous recessive",
+        "a hybrid of unknown genotype"
+       ],
+       "correctIndex": 2,
+       "explanation": "Then offspring reveal the other parent's genotype."
+      },
+      {
+       "prompt": "A test cross gives all dominant offspring. The unknown parent was probably ________.",
+       "options": [
+        "tt",
+        "Tt",
+        "Xt",
+        "TT"
+       ],
+       "correctIndex": 3,
+       "explanation": "A TT parent can only pass T."
+      },
+      {
+       "prompt": "Tt × tt gives offspring in the ratio ________.",
+       "options": [
+        "3 Tt : 1 tt",
+        "1 Tt : 1 tt",
+        "all tt",
+        "all Tt"
+       ],
+       "correctIndex": 1,
+       "explanation": "Tt × tt gives half Tt and half tt."
+      }
+     ]
+    },
+    {
+     "id": "sex-linkage",
+     "title": "Sex determination and sex-linked traits",
+     "body": [
+      "**Humans** have **XY males and XX females**; in **birds the male is ZZ**; **male grasshoppers are XO** (an X chromosome but no Y). The **Y chromosome is relatively gene-poor.**",
+      "**Sex-linked traits** include **red-white eye colour in Drosophila** and **hemophilia**. A **male inherits his X chromosome from his mother**, so X-linked traits pass to sons from mothers, not fathers. Premature balding is sex-influenced. **Height** is controlled by many genes and is **not** sex-linked.",
+      "**XXY is Klinefelter syndrome**; Turner syndrome is XO; Down syndrome is trisomy 21."
+     ],
+     "keyPoints": [
+      "XY male (human); ZZ male (birds); XO male (grasshopper).",
+      "Males inherit X from mothers.",
+      "Sex-linked: hemophilia, Drosophila eye colour. Height is not.",
+      "XXY = Klinefelter."
+     ],
+     "example": {
+      "problem": "A carrier mother (XᴴXʰ) marries a normal man (XᴴY). List the four possible children.",
+      "steps": [
+       "Mother gives Xᴴ or Xʰ; father gives Xᴴ or Y.",
+       "Children: XᴴXᴴ (normal girl), XᴴXʰ (carrier girl), XᴴY (normal boy), XʰY (hemophilic boy).",
+       "So half of the sons are affected, and no daughter is affected."
+      ],
+      "answer": "Four types, 1/2 of the sons affected, no daughters affected"
+     },
+     "exercises": [
+      {
+       "prompt": "A male inherits his X chromosome from his ________.",
+       "options": [
+        "neither parent",
+        "mother",
+        "both parents",
+        "father"
+       ],
+       "correctIndex": 1,
+       "explanation": "His father gives him the Y."
+      },
+      {
+       "prompt": "Which statement is UNTRUE?",
+       "options": [
+        "Male grasshoppers have no Y chromosome",
+        "Male birds are ZZ",
+        "Males inherit X-linked traits only from their fathers",
+        "The Y chromosome is relatively gene-poor"
+       ],
+       "correctIndex": 2,
+       "explanation": "Males inherit their X from their mothers."
+      },
+      {
+       "prompt": "Which of these is NOT sex-linked?",
+       "options": [
+        "Hemophilia",
+        "Red-white eye colour in Drosophila",
+        "Height",
+        "None of the others"
+       ],
+       "correctIndex": 2,
+       "explanation": "Height is controlled by many autosomal genes."
+      },
+      {
+       "prompt": "XXY is ________.",
+       "options": [
+        "Turner syndrome",
+        "Down syndrome",
+        "Huntington's disease",
+        "Klinefelter syndrome"
+       ],
+       "correctIndex": 3,
+       "explanation": "XXY is Klinefelter; XO is Turner."
+      },
+      {
+       "prompt": "A carrier mother (XᴴXʰ) and normal father (XᴴY) have a son. The chance that the son has hemophilia is ________.",
+       "options": [
+        "1/4",
+        "1",
+        "1/2",
+        "0"
+       ],
+       "correctIndex": 2,
+       "explanation": "Half of her sons receive Xʰ, so the chance for a son is 1/2."
+      }
+     ]
+    },
+    {
+     "id": "expression",
+     "title": "Gene expression, mutation and variation",
+     "body": [
+      "**Gene expression** is **transcription** (DNA to RNA) followed by **translation** (RNA to protein). **Mutations** are changes in the DNA sequence that introduce new genetic variations. **Polymorphisms** are common variants in a population that need not harm health or development.",
+      "**Independent assortment and crossing over** during meiosis cause genetic variation and recombination. **DNA** is where genetic information is encoded."
+     ],
+     "keyPoints": [
+      "Expression: transcription then translation.",
+      "Mutation = DNA sequence change.",
+      "Polymorphism = common harmless variant."
+     ],
+     "example": {
+      "problem": "A DNA change occurs in 40% of a population and has no effect on health. Is it best called a mutation or a polymorphism?",
+      "steps": [
+       "It is a DNA sequence variation, but it is common and harmless.",
+       "Common, harmless variants in a population are polymorphisms."
+      ],
+      "answer": "A polymorphism"
+     },
+     "exercises": [
+      {
+       "prompt": "Changes in the DNA sequence that introduce new variation are ________.",
+       "options": [
+        "polymorphisms only",
+        "alleles",
+        "mutations",
+        "linkages"
+       ],
+       "correctIndex": 2,
+       "explanation": "That is a mutation."
+      },
+      {
+       "prompt": "Gene expression is ________.",
+       "options": [
+        "replication followed by mitosis",
+        "translation followed by replication",
+        "transcription followed by translation",
+        "karyotyping"
+       ],
+       "correctIndex": 2,
+       "explanation": "DNA to RNA to protein."
+      },
+      {
+       "prompt": "Common variations in a population that do not necessarily affect health are ________.",
+       "options": [
+        "mutations only",
+        "sickle cell anaemia",
+        "polymorphisms",
+        "cystic fibrosis"
+       ],
+       "correctIndex": 2,
+       "explanation": "Those are polymorphisms."
+      },
+      {
+       "prompt": "Genetic information is encoded in ________.",
+       "options": [
+        "DNA",
+        "ADP",
+        "water",
+        "ATP"
+       ],
+       "correctIndex": 0,
+       "explanation": "The base sequence of DNA carries the code."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "A–T and C–G;  humans 2n = 46;  haploid n = ½ of 2n"
+  },
+  {
+   "id": "evolution",
+   "intro": "This lesson covers evolution and natural selection, the ideas of Lamarck and Darwin, speciation, extinction and spontaneous generation.",
+   "sections": [
+    {
+     "id": "evolution-selection",
+     "title": "Evolution and natural selection",
+     "body": [
+      "**Evolution** is the **gradual change in a population over time**. **Natural selection** is the process by which individuals with **advantageous features** have a **higher chance of surviving and reproducing**, so those features become more common.",
+      "**Charles Darwin** proposed natural selection. Adaptations that help organisms survive may be **structural**, **physiological** or **behavioural**."
+     ],
+     "keyPoints": [
+      "Evolution = gradual change in a population.",
+      "Natural selection: advantageous features → more survival and reproduction.",
+      "Adaptations: structural, physiological, behavioural."
+     ],
+     "example": {
+      "problem": "In a population of insects some are darker and are less often eaten by birds. What happens to the proportion of dark insects, and why?",
+      "steps": [
+       "Dark insects are hidden better, so more of them survive.",
+       "They reproduce more and pass the trait on, so the proportion rises over time."
+      ],
+      "answer": "The dark form becomes more common by natural selection"
+     },
+     "exercises": [
+      {
+       "prompt": "The gradual change in a population over time is ________.",
+       "options": [
+        "mutation",
+        "revolution",
+        "evolution",
+        "genetic crossing"
+       ],
+       "correctIndex": 2,
+       "explanation": "That is evolution."
+      },
+      {
+       "prompt": "Individuals with advantageous features survive and reproduce more. This is ________.",
+       "options": [
+        "mitosis",
+        "speciation",
+        "natural selection",
+        "extinction"
+       ],
+       "correctIndex": 2,
+       "explanation": "That is natural selection."
+      },
+      {
+       "prompt": "Which is NOT a kind of adaptation?",
+       "options": [
+        "Metamorphic",
+        "Structural",
+        "Behavioural",
+        "Physiological"
+       ],
+       "correctIndex": 0,
+       "explanation": "Adaptations are structural, physiological or behavioural."
+      },
+      {
+       "prompt": "Natural selection was proposed by ________.",
+       "options": [
+        "Lamarck",
+        "Linnaeus",
+        "Mendel",
+        "Darwin"
+       ],
+       "correctIndex": 3,
+       "explanation": "Charles Darwin proposed it."
+      }
+     ]
+    },
+    {
+     "id": "lamarck",
+     "title": "Lamarck and Darwin",
+     "body": [
+      "**Jean-Baptiste Lamarck** wrote **Philosophie Zoologique** (1809). He proposed the **inheritance of acquired characteristics**, based on **use and disuse**: organs that are used grow stronger and those not used weaken, and the changes are passed on. Another name for Lamarckism is the **theory of inheritance of acquired characteristics**.",
+      "**Darwin's** idea, **natural selection**, differs: variation already exists in a population and the individuals with advantageous features leave more offspring."
+     ],
+     "keyPoints": [
+      "Lamarck: Philosophie Zoologique, use and disuse, acquired characteristics inherited.",
+      "Darwin: natural selection."
+     ],
+     "example": {
+      "problem": "A blacksmith builds strong arms by work. Under Lamarck's idea, what would his children be like, and what does Darwin's idea say?",
+      "steps": [
+       "Lamarck: the acquired strong arms would be inherited.",
+       "Darwin: natural selection works on inherited variation in a population, not on changes gained through use."
+      ],
+      "answer": "Lamarck: children inherit strong arms; Darwin: selection acts on inherited variation"
+     },
+     "exercises": [
+      {
+       "prompt": "Who wrote Philosophie Zoologique?",
+       "options": [
+        "de Vries",
+        "Lamarck",
+        "Correns",
+        "Darwin"
+       ],
+       "correctIndex": 1,
+       "explanation": "Lamarck published it in 1809."
+      },
+      {
+       "prompt": "Use and disuse are terms linked to ________.",
+       "options": [
+        "Lamarckism",
+        "Linnaean naming",
+        "Mendelism",
+        "Darwinism"
+       ],
+       "correctIndex": 0,
+       "explanation": "Lamarck's idea."
+      },
+      {
+       "prompt": "Lamarckism is also called the theory of ________.",
+       "options": [
+        "genetic drift",
+        "inheritance of acquired characteristics",
+        "possession",
+        "dominance"
+       ],
+       "correctIndex": 1,
+       "explanation": "Acquired characteristics were thought to be inherited."
+      },
+      {
+       "prompt": "Which idea is Darwin's?",
+       "options": [
+        "Binomial nomenclature",
+        "Use and disuse",
+        "Natural selection",
+        "Spontaneous generation"
+       ],
+       "correctIndex": 2,
+       "explanation": "Darwin proposed natural selection."
+      }
+     ]
+    },
+    {
+     "id": "speciation-extinction",
+     "title": "Speciation, extinction and the origin of life",
+     "body": [
+      "**Speciation** forms a new species. **Sympatric speciation** happens when a new species evolves from an ancestral species while both remain in the **same geographic area**. Speciation after **geographic separation** is **allopatric**.",
+      "**Extinction** can be caused by **invasive (exotic) species, disease-causing organisms, significant environmental changes** and **exceptionally powerful predators**.",
+      "**Spontaneous generation** is the old theory that **life arises from non-living matter without a pre-existing life form**."
+     ],
+     "keyPoints": [
+      "Sympatric = same area; allopatric = geographic separation.",
+      "Extinction causes: invasive species, disease, environmental change, powerful predators.",
+      "Spontaneous generation: life from non-living matter."
+     ],
+     "example": {
+      "problem": "A river changes course and splits a beetle population into two groups that later become separate species. Is this sympatric or allopatric?",
+      "steps": [
+       "The groups were separated by a geographic barrier.",
+       "Speciation after geographic separation is allopatric."
+      ],
+      "answer": "Allopatric speciation"
+     },
+     "exercises": [
+      {
+       "prompt": "A new species arising from an ancestor while both stay in the same area is ________.",
+       "options": [
+        "sympatric speciation",
+        "allopatric speciation",
+        "adaptation",
+        "extinction"
+       ],
+       "correctIndex": 0,
+       "explanation": "Same area means sympatric."
+      },
+      {
+       "prompt": "Which is NOT a cause of extinction?",
+       "options": [
+        "Natural selection of useful traits",
+        "Disease-causing organisms",
+        "Invasive species",
+        "Significant environmental change"
+       ],
+       "correctIndex": 0,
+       "explanation": "Natural selection of useful traits is not a cause of extinction."
+      },
+      {
+       "prompt": "The theory that life arises from non-living matter is ________.",
+       "options": [
+        "spontaneous generation",
+        "Lamarckism",
+        "natural selection",
+        "binary fission"
+       ],
+       "correctIndex": 0,
+       "explanation": "That is spontaneous generation."
+      },
+      {
+       "prompt": "Speciation caused by geographic separation is ________.",
+       "options": [
+        "phylogenetic",
+        "allopatric",
+        "parasitic",
+        "sympatric"
+       ],
+       "correctIndex": 1,
+       "explanation": "Allopatric means in different places."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Natural selection: advantageous features → more survival and reproduction"
+  }
+ ]
+}

@@ -22,8 +22,22 @@ const COURSE_CATALOG = [
   { code: 'PHY101', title: 'General Physics I', faculty: 'Sciences' },
   { code: 'CHM101', title: 'General Chemistry I', faculty: 'Sciences' },
   { code: 'ENG102', title: 'Engineering Drawing', faculty: 'Engineering' },
-  { code: 'ECO101', title: 'Principles of Economics I', faculty: 'Social Sciences' },
-  { code: 'ACC101', title: 'Introduction to Financial Accounting', faculty: 'Management Sciences' }
+  // Actuarial Science, 100 level (content to be added)
+  { code: 'GST111', title: 'Communication in English', faculty: 'General Studies', dept: 'Actuarial Science · 1st semester' },
+  { code: 'GST112', title: 'Nigerian Peoples and Culture', faculty: 'General Studies', dept: 'Actuarial Science · 1st semester' },
+  { code: 'AMS101', title: 'Principles of Management', faculty: 'Management Sciences', dept: 'Actuarial Science · 1st semester' },
+  { code: 'AMS102', title: 'Basic Mathematics', faculty: 'Management Sciences', dept: 'Actuarial Science · 1st semester' },
+  { code: 'FIN103', title: 'Computing for Data Analysis', faculty: 'Management Sciences', dept: 'Actuarial Science · 1st semester' },
+  { code: 'ACC101', title: 'Introduction to Financial Accounting I', faculty: 'Management Sciences', dept: 'Actuarial Science · 1st semester' },
+  { code: 'ECO101', title: 'Principles of Economics I', faculty: 'Management Sciences', dept: 'Actuarial Science · 1st semester' },
+  { code: 'ACS104', title: 'Elements of Actuarial Statistics', faculty: 'Management Sciences', dept: 'Actuarial Science · 1st semester' },
+  { code: 'ACS101', title: 'Introduction to Actuarial Science', faculty: 'Management Sciences', dept: 'Actuarial Science · 2nd semester' },
+  { code: 'ACS102', title: 'Basic Mathematics for Actuarial Science', faculty: 'Management Sciences', dept: 'Actuarial Science · 2nd semester' },
+  { code: 'ACC102', title: 'Introduction to Financial Accounting II', faculty: 'Management Sciences', dept: 'Actuarial Science · 2nd semester' },
+  { code: 'ECO102', title: 'Principles of Economics II', faculty: 'Management Sciences', dept: 'Actuarial Science · 2nd semester' },
+  { code: 'FIN101', title: 'Introduction to Finance', faculty: 'Management Sciences', dept: 'Actuarial Science · 2nd semester' },
+  { code: 'AMS103', title: 'Introduction to Computer', faculty: 'Management Sciences', dept: 'Actuarial Science · 2nd semester' },
+  { code: 'AMS104', title: 'Project Management', faculty: 'Management Sciences', dept: 'Actuarial Science · 2nd semester' }
 ]
 
 export default function AddCourses() {
@@ -37,7 +51,10 @@ export default function AddCourses() {
     const q = query.trim().toLowerCase()
     if (!q) return COURSE_CATALOG
     return COURSE_CATALOG.filter(
-      (c) => c.code.toLowerCase().includes(q) || c.title.toLowerCase().includes(q)
+      (c) =>
+        c.code.toLowerCase().includes(q) ||
+        c.title.toLowerCase().includes(q) ||
+        (c.dept || '').toLowerCase().includes(q)
     )
   }, [query])
 
@@ -89,6 +106,7 @@ export default function AddCourses() {
                 <div>
                   <div className="font-mono text-xs text-cobalt-deep font-medium mb-0.5">{course.code}</div>
                   <div className="text-sm font-medium">{course.title}</div>
+                  {course.dept && <div className="text-[11px] text-graphite/50 mt-0.5">{course.dept}</div>}
                   {!getCourse(course.code) && (
                     <div className="text-[11px] text-graphite/50 mt-0.5">Content coming soon</div>
                   )}

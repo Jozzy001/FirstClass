@@ -1,0 +1,2608 @@
+{
+ "courseCode": "ZOO101",
+ "topics": [
+  {
+   "id": "cell-and-organelles",
+   "intro": "By the end of this lesson you will know what makes something alive, name the organelles and their jobs, tell eukaryotes from prokaryotes and calculate real sizes from a magnified image.",
+   "sections": [
+    {
+     "id": "life-molecules",
+     "title": "Features of life and the macromolecules",
+     "body": [
+      "The **cell** is the basic structural, functional and organizational unit of life. All living systems share some **general features**: a particular **chemical composition** (built from macromolecules), **metabolism**, **development**, **reproduction**, and a **relationship with the environment** (they respond to it). **Breathing is not on this list**, because it belongs only to some animals. Metabolism is the set of chemical reactions that deal with food, so it is the feature that helps nutrition.",
+      "There are four **biological macromolecules**: **carbohydrates, lipids, proteins and nucleic acids.** Each big molecule is built from smaller units. **Amino acids** are the monomers (building units) of proteins. **Glucose** is a monosaccharide: it is a small unit that builds carbohydrate polymers, so glucose itself is **not** a macromolecule.",
+      "Two **unifying theories** guide zoology: **evolution** and **inheritance**."
+     ],
+     "keyPoints": [
+      "Features of life: chemical composition, metabolism, development, reproduction, response to the environment.",
+      "Macromolecules: carbohydrates, lipids, proteins, nucleic acids.",
+      "Glucose is a small unit, not a macromolecule. Breathing is not a general feature."
+     ],
+     "example": {
+      "problem": "Starch, glucose, haemoglobin and DNA are listed. Which are macromolecules?",
+      "steps": [
+       "Starch is a polymer of glucose units, so it is a carbohydrate macromolecule.",
+       "Glucose is a single small sugar unit, so it is not.",
+       "Haemoglobin is a protein (a chain of amino acids), and DNA is a nucleic acid. Both are macromolecules."
+      ],
+      "answer": "Starch, haemoglobin and DNA (not glucose)"
+     },
+     "exercises": [
+      {
+       "prompt": "Which of these is NOT a general feature of living systems?",
+       "options": [
+        "Metabolism",
+        "Development",
+        "Breathing",
+        "Response to the environment"
+       ],
+       "correctIndex": 2,
+       "explanation": "Breathing belongs only to some animals. Metabolism, development, reproduction and response to the environment are general features."
+      },
+      {
+       "prompt": "Which of these is NOT a biological macromolecule?",
+       "options": [
+        "Protein",
+        "Glucose",
+        "Nucleic acid",
+        "Lipid"
+       ],
+       "correctIndex": 1,
+       "explanation": "Glucose is a small monosaccharide. Proteins, lipids, carbohydrates and nucleic acids are the macromolecules."
+      },
+      {
+       "prompt": "The monomers (subunits) of protein are the ________.",
+       "options": [
+        "amino acids",
+        "simple sugars",
+        "fatty acids",
+        "nucleotides"
+       ],
+       "correctIndex": 0,
+       "explanation": "Proteins are chains of amino acids."
+      },
+      {
+       "prompt": "Which feature of living systems covers the chemical reactions that deal with food?",
+       "options": [
+        "Reproduction",
+        "Metabolism",
+        "Development",
+        "Inheritance"
+       ],
+       "correctIndex": 1,
+       "explanation": "Metabolism includes digestion, absorption and use of food."
+      }
+     ]
+    },
+    {
+     "id": "organelles",
+     "title": "Organelles and their jobs",
+     "body": [
+      "Each organelle has a job. **Nucleus:** holds the DNA, so it is the **information center**. It is the **largest and most easily seen organelle**. **Ribosomes:** the **protein workbenches**, where amino acids are joined. A group of ribosomes is a **polysome (polyribosome)**. **Rough ER** carries ribosomes and makes proteins. **Smooth ER** has no ribosomes and makes **lipids and steroid hormones**.",
+      "**Golgi body:** packages and exports, the **export center**. **Mitochondria:** the **energy house**. **Lysosomes:** hold digestive enzymes and can act as **suicide bags** if they burst. **Centrioles:** small **barrel-shaped** organelles made of microtubules, found in animal cells and most protists. A pair of centrioles forms a centrosome.",
+      "The **outer membrane of the nuclear envelope is continuous with the endoplasmic reticulum.** **Food reserves are stored in the cytoplasm.** **Chromosomes** carry the hereditary material (genes)."
+     ],
+     "keyPoints": [
+      "Nucleus = information center; Golgi = export center; mitochondrion = energy house.",
+      "Rough ER makes proteins; smooth ER makes lipids and steroid hormones.",
+      "Lysosome = suicide bag; centrioles are barrel-shaped."
+     ],
+     "example": {
+      "problem": "A gland cell makes a protein hormone and sends it out of the cell. Trace the organelles involved.",
+      "steps": [
+       "The nucleus holds the DNA instruction (the gene).",
+       "Ribosomes on the rough ER build the protein.",
+       "The Golgi body packages it into vesicles for export.",
+       "Mitochondria supply the energy for the whole process."
+      ],
+      "answer": "Nucleus, then rough ER with ribosomes, then Golgi body, then out of the cell"
+     },
+     "exercises": [
+      {
+       "prompt": "Which organelle is called the \"protein workbench\" of the cell?",
+       "options": [
+        "Ribosome",
+        "Golgi body",
+        "Mitochondrion",
+        "Lysosome"
+       ],
+       "correctIndex": 0,
+       "explanation": "Ribosomes join amino acids into proteins."
+      },
+      {
+       "prompt": "Which organelle is known as the \"suicide bag\"?",
+       "options": [
+        "Nucleus",
+        "Centriole",
+        "Lysosome",
+        "Ribosome"
+       ],
+       "correctIndex": 2,
+       "explanation": "Lysosomes hold digestive enzymes that can digest the cell if they burst."
+      },
+      {
+       "prompt": "What does the smooth endoplasmic reticulum make?",
+       "options": [
+        "Proteins",
+        "Lipids and steroid hormones",
+        "ATP",
+        "DNA"
+       ],
+       "correctIndex": 1,
+       "explanation": "Smooth ER lacks ribosomes and makes lipids and steroid hormones."
+      },
+      {
+       "prompt": "The outer nuclear membrane is continuous with the ________.",
+       "options": [
+        "Golgi body",
+        "lysosome",
+        "endoplasmic reticulum",
+        "centriole"
+       ],
+       "correctIndex": 2,
+       "explanation": "The nuclear envelope and the ER form one connected membrane system."
+      },
+      {
+       "prompt": "Another functional name for the nucleus is the ________.",
+       "options": [
+        "information center",
+        "export center",
+        "energy house",
+        "digestion center"
+       ],
+       "correctIndex": 0,
+       "explanation": "The nucleus holds the DNA, the genetic information."
+      }
+     ]
+    },
+    {
+     "id": "cell-types",
+     "title": "Eukaryotes, prokaryotes and animal cells",
+     "body": [
+      "**Eukaryotic cells** have a **membrane-bound nucleus.** Their DNA is **wrapped around histone proteins**, they hold **more DNA than prokaryotes**, and they usually divide by **mitosis.** They also contain RNA.",
+      "A **prokaryote** has no nucleus. Its chromosome lies in a region of the cytoplasm called the **nucleoid.**",
+      "**Animal cells** have centrioles, pinocytotic vesicles, microvilli and lysosomes, but **no plastids** (plastids such as chloroplasts belong to plant cells and some protists).",
+      "**Mature mammalian red blood cells (erythrocytes) have no nucleus.** They lose it as they mature, which leaves more room for haemoglobin."
+     ],
+     "keyPoints": [
+      "Eukaryote: membrane-bound nucleus, DNA with histones, usually mitosis.",
+      "Prokaryote: chromosome in the nucleoid, no nucleus.",
+      "Animal cells have no plastids; mature mammalian red cells have no nucleus."
+     ],
+     "example": {
+      "problem": "A cell has no nucleus, its DNA lies in a nucleoid and it has no membrane-bound organelles. Is it a prokaryote, a eukaryote or a mature mammalian red cell?",
+      "steps": [
+       "A nucleoid with no membrane-bound nucleus points to a prokaryote.",
+       "A mature mammalian red cell also lacks a nucleus, but it has no nucleoid and no DNA to organize.",
+       "A eukaryote would have a membrane-bound nucleus."
+      ],
+      "answer": "A prokaryote"
+     },
+     "exercises": [
+      {
+       "prompt": "Which statement is FALSE about eukaryotic cells?",
+       "options": [
+        "They have membrane-bound nuclei.",
+        "Their DNA is not associated with histones.",
+        "They usually divide by mitosis.",
+        "They contain more DNA than prokaryotes."
+       ],
+       "correctIndex": 1,
+       "explanation": "Eukaryotic DNA is wrapped around histone proteins."
+      },
+      {
+       "prompt": "Where is the chromosome of a prokaryote found?",
+       "options": [
+        "In the nucleoid region",
+        "In a nucleus",
+        "In the Golgi body",
+        "In the lysosome"
+       ],
+       "correctIndex": 0,
+       "explanation": "A prokaryote has no nucleus. Its DNA is in the nucleoid."
+      },
+      {
+       "prompt": "Animal cells have all of these EXCEPT:",
+       "options": [
+        "centrioles",
+        "lysosomes",
+        "plastids",
+        "microvilli"
+       ],
+       "correctIndex": 2,
+       "explanation": "Plastids belong to plant cells and some protists."
+      },
+      {
+       "prompt": "How many nuclei does a mature mammalian red blood cell have?",
+       "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+       ],
+       "correctIndex": 0,
+       "explanation": "Mammalian red cells lose their nuclei as they mature."
+      }
+     ]
+    },
+    {
+     "id": "histology",
+     "title": "Seeing cells: histology, stains and tissues",
+     "body": [
+      "**Antonie van Leeuwenhoek** (1632 to 1723) was the first to see bacteria and protozoa with his lenses. **Histology** is the study of the **detailed (microscopic) structure** of cells and tissues.",
+      "Tissue sections are stained so the parts show up. **Hematoxylin** stains nuclei blue-purple. **Eosin** stains the **cytoplasm pink.**",
+      "The **four basic animal tissues** are **epithelial, connective, muscle and nervous tissue.** \"Serous\" describes a type of secretion, not a tissue.",
+      "**Actual size = size in the image ÷ magnification.** Convert units first: 1 mm = 1,000 µm."
+     ],
+     "keyPoints": [
+      "Leeuwenhoek lived 1632 to 1723 and first saw bacteria and protozoa.",
+      "Eosin = pink cytoplasm; hematoxylin = blue-purple nuclei.",
+      "Four basic tissues: epithelial, connective, muscle, nervous.",
+      "Actual size = image size ÷ magnification."
+     ],
+     "example": {
+      "problem": "A nucleus measures 45 mm in a micrograph with magnification ×900. What is its real size?",
+      "steps": [
+       "Actual size = image size ÷ magnification.",
+       "Convert: 45 mm = 45,000 µm.",
+       "45,000 ÷ 900 = 50."
+      ],
+      "answer": "50 µm"
+     },
+     "exercises": [
+      {
+       "prompt": "Which stain colours the cytoplasm of a cell pink?",
+       "options": [
+        "Hematoxylin",
+        "Eosin",
+        "Iodine",
+        "Methylene blue"
+       ],
+       "correctIndex": 1,
+       "explanation": "Eosin stains cytoplasm pink, while hematoxylin stains nuclei blue-purple."
+      },
+      {
+       "prompt": "Which of these is NOT a basic animal tissue?",
+       "options": [
+        "Epithelial",
+        "Serous",
+        "Connective",
+        "Nervous"
+       ],
+       "correctIndex": 1,
+       "explanation": "Serous describes a type of secretion. The four tissues are epithelial, connective, muscle and nervous."
+      },
+      {
+       "prompt": "Histology is the study of the ________ of cells and tissues.",
+       "options": [
+        "history",
+        "chemical reactions",
+        "microscopic structure",
+        "behaviour"
+       ],
+       "correctIndex": 2,
+       "explanation": "Histology is microscopic anatomy."
+      },
+      {
+       "prompt": "A cell appears 20 mm wide in a photo taken at ×500 magnification. What is its actual width?",
+       "options": [
+        "4 µm",
+        "40 µm",
+        "25 µm",
+        "10 µm"
+       ],
+       "correctIndex": 1,
+       "explanation": "20 mm = 20,000 µm, and 20,000 ÷ 500 = 40 µm.",
+       "hint": "Convert mm to µm first."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "membrane-and-transport",
+   "intro": "By the end of this lesson you will describe the plasma membrane, separate passive from active transport and say how motor proteins move cargo along microtubules.",
+   "sections": [
+    {
+     "id": "membrane",
+     "title": "The plasma membrane",
+     "body": [
+      "The **plasma membrane** is a **phospholipid bilayer** with proteins embedded in it. All biological membranes are made mainly of **lipids and proteins.** The membrane is **selectively permeable**: it acts as a **gatekeeper** that controls which substances enter and leave the cell.",
+      "**Myelin**, the membrane that wraps nerve fibres, is very rich in lipid: about **76% lipid and 18% protein.** The high lipid content makes it a good insulator."
+     ],
+     "keyPoints": [
+      "Plasma membrane = phospholipid bilayer with embedded proteins.",
+      "Selectively permeable gatekeeper.",
+      "Myelin: about 76% lipid, 18% protein."
+     ],
+     "example": {
+      "problem": "Myelin is 76% lipid and 18% protein. What percentage is neither lipid nor protein?",
+      "steps": [
+       "Add the two known parts: 76 + 18 = 94.",
+       "Subtract from 100: 100 − 94."
+      ],
+      "answer": "6%"
+     },
+     "exercises": [
+      {
+       "prompt": "What is the basic structure of the plasma membrane?",
+       "options": [
+        "Phospholipid bilayer",
+        "Centriole ring",
+        "Single protein sheet",
+        "Layer of DNA"
+       ],
+       "correctIndex": 0,
+       "explanation": "The plasma membrane is a phospholipid bilayer with proteins embedded in it."
+      },
+      {
+       "prompt": "Biological membranes mainly contain ________.",
+       "options": [
+        "proteins and lipids",
+        "carbohydrates and mineral salts",
+        "proteins and mineral salts",
+        "carbohydrates and nucleic acids"
+       ],
+       "correctIndex": 0,
+       "explanation": "Lipids and proteins are the main components."
+      },
+      {
+       "prompt": "Which structure acts as the gatekeeper for substances entering and leaving the cell?",
+       "options": [
+        "Plasma membrane",
+        "Lysosome",
+        "Centriole",
+        "Golgi body"
+       ],
+       "correctIndex": 0,
+       "explanation": "The plasma membrane is selectively permeable."
+      },
+      {
+       "prompt": "Which membrane contains roughly 18% protein and 76% lipid?",
+       "options": [
+        "Myelin",
+        "Mitochondrial membrane",
+        "Nuclear envelope",
+        "Red cell membrane"
+       ],
+       "correctIndex": 0,
+       "explanation": "Myelin is very lipid-rich."
+      }
+     ]
+    },
+    {
+     "id": "passive",
+     "title": "Passive transport",
+     "body": [
+      "**Passive transport needs no chemical energy (no ATP).** Substances move **down their concentration gradient**, from high to low. The types are **simple diffusion, osmosis, filtration and facilitated diffusion.**",
+      "**Osmosis** is the diffusion of water across a selectively permeable membrane. **Facilitated diffusion** is **carrier-mediated** transport: transport proteins embedded in the membrane carry molecules across, still down the gradient and still without ATP."
+     ],
+     "keyPoints": [
+      "Passive = no ATP, down the gradient.",
+      "Types: simple diffusion, osmosis, filtration, facilitated diffusion.",
+      "Facilitated diffusion uses carrier proteins but no ATP."
+     ],
+     "example": {
+      "problem": "A potato cylinder of 5.0 g is left in a strong salt solution and weighs 4.5 g later. What is the percentage change in mass?",
+      "steps": [
+       "Change = 4.5 − 5.0 = −0.5 g.",
+       "Percentage = −0.5 ÷ 5.0 × 100.",
+       "This equals −10%, so water left the potato by osmosis."
+      ],
+      "answer": "A 10% loss in mass"
+     },
+     "exercises": [
+      {
+       "prompt": "Which statement describes passive transport?",
+       "options": [
+        "It needs no chemical energy.",
+        "It always needs ATP.",
+        "It moves molecules against the gradient.",
+        "It is the same as exocytosis."
+       ],
+       "correctIndex": 0,
+       "explanation": "Passive transport follows the gradient and uses no ATP."
+      },
+      {
+       "prompt": "Carrier-mediated transport that uses transport proteins in the membrane is called ________.",
+       "options": [
+        "osmosis",
+        "facilitated diffusion",
+        "filtration",
+        "pinocytosis"
+       ],
+       "correctIndex": 1,
+       "explanation": "Facilitated diffusion uses carrier or channel proteins and is passive."
+      },
+      {
+       "prompt": "Which of these is a passive process?",
+       "options": [
+        "Exocytosis",
+        "Endocytosis",
+        "Facilitated diffusion",
+        "Active transport"
+       ],
+       "correctIndex": 2,
+       "explanation": "The others all need energy."
+      },
+      {
+       "prompt": "Which of these needs cellular energy (ATP)?",
+       "options": [
+        "Osmosis",
+        "Filtration",
+        "Simple diffusion",
+        "Active transport"
+       ],
+       "correctIndex": 3,
+       "explanation": "Active transport uses ATP."
+      }
+     ]
+    },
+    {
+     "id": "active-bulk",
+     "title": "Active transport and bulk transport",
+     "body": [
+      "**Active transport** uses **ATP** and moves substances **against** their gradient, from low to high concentration.",
+      "**Bulk transport** moves large amounts in vesicles and also needs energy. **Endocytosis** brings material **into** the cell. **Exocytosis** is bulk transport **out of** the cell: a vesicle fuses with the membrane and releases its contents.",
+      "To decide quickly: if the question says \"against the gradient\" or \"requires ATP\", think active. Endocytosis and exocytosis are not passive, so they do **not** rely on simple permeability along a gradient."
+     ],
+     "keyPoints": [
+      "Active transport: ATP, against the gradient.",
+      "Endocytosis = in; exocytosis = out; both need energy."
+     ],
+     "example": {
+      "problem": "Sort these into passive and active: osmosis, exocytosis, facilitated diffusion, endocytosis.",
+      "steps": [
+       "Osmosis needs no ATP, so passive.",
+       "Facilitated diffusion needs carriers but no ATP, so passive.",
+       "Exocytosis and endocytosis are bulk transport and need energy, so active."
+      ],
+      "answer": "Passive: osmosis, facilitated diffusion. Energy-requiring: exocytosis, endocytosis"
+     },
+     "exercises": [
+      {
+       "prompt": "Bulk transport of material out of a cell is called ________.",
+       "options": [
+        "osmosis",
+        "diffusion",
+        "exocytosis",
+        "filtration"
+       ],
+       "correctIndex": 2,
+       "explanation": "Exocytosis moves material out in vesicles."
+      },
+      {
+       "prompt": "Which process does NOT rely solely on passive permeability along a gradient?",
+       "options": [
+        "Osmosis",
+        "Endocytosis",
+        "Simple diffusion",
+        "Filtration"
+       ],
+       "correctIndex": 1,
+       "explanation": "Endocytosis is energy-requiring bulk transport."
+      },
+      {
+       "prompt": "Active transport moves substances ________.",
+       "options": [
+        "down the gradient without energy",
+        "against the gradient using ATP",
+        "only out of the cell",
+        "only by osmosis"
+       ],
+       "correctIndex": 1,
+       "explanation": "Active transport uses ATP to move substances against the gradient."
+      }
+     ]
+    },
+    {
+     "id": "microtubules",
+     "title": "Microtubules and motor proteins",
+     "body": [
+      "**Microtubules** are protein tubes that guide movement inside the cell. A **GTP (guanosine triphosphate) cap** bound at each end **stops depolymerization** (the tube falling apart).",
+      "Motor proteins walk along microtubules carrying organelles. **Kinesins** move organelles toward the **plus end.** **Dyneins** move them toward the **minus end**, near the **center of the cell.**"
+     ],
+     "keyPoints": [
+      "GTP cap = no depolymerization.",
+      "Kinesin = plus end; dynein = minus end (toward the center)."
+     ],
+     "example": {
+      "problem": "A vesicle is seen moving from the cell edge toward the center along a microtubule. Which motor protein is likely carrying it?",
+      "steps": [
+       "Movement toward the center is toward the minus end.",
+       "Dyneins move cargo toward the minus end.",
+       "Kinesins would take it the other way, to the plus end."
+      ],
+      "answer": "Dynein"
+     },
+     "exercises": [
+      {
+       "prompt": "Which molecule bound to each end of a microtubule prevents depolymerization?",
+       "options": [
+        "GTP",
+        "DNA",
+        "Glucose",
+        "Deoxyribose phosphate"
+       ],
+       "correctIndex": 0,
+       "explanation": "A GTP cap at the ends stabilizes the microtubule."
+      },
+      {
+       "prompt": "Which proteins move organelles toward the center (minus end) of the cell?",
+       "options": [
+        "Kinesins",
+        "Dyneins",
+        "Amino acids",
+        "Histones"
+       ],
+       "correctIndex": 1,
+       "explanation": "Dyneins walk toward the minus end."
+      },
+      {
+       "prompt": "Kinesins move organelles toward the ________ end of microtubules.",
+       "options": [
+        "minus",
+        "plus",
+        "middle",
+        "nuclear"
+       ],
+       "correctIndex": 1,
+       "explanation": "Kinesins go toward the plus end."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Passive = no ATP;  active = ATP;  facilitated diffusion = carrier proteins;  exocytosis = out of the cell"
+  },
+  {
+   "id": "cell-division",
+   "intro": "By the end of this lesson you will place events in interphase, mitosis and meiosis, count chromosomes and chromatids, and explain where genetic variation comes from.",
+   "sections": [
+    {
+     "id": "cycle",
+     "title": "The cell cycle and interphase",
+     "body": [
+      "Before a cell divides it passes through **interphase.** Interphase comes **before** mitosis and is **not part of mitosis.** DNA is copied in the **S (synthesis) phase**; G1 and G2 are growth phases.",
+      "When a chromosome is copied it makes two identical **sister chromatids** joined at the **centromere.** The cell still counts one chromosome, not two. A **pair of centrioles** is a **centrosome**, which helps organize the spindle."
+     ],
+     "keyPoints": [
+      "Interphase is before mitosis and is not part of it.",
+      "DNA is copied in S phase.",
+      "Sister chromatids are held at the centromere; a pair of centrioles is a centrosome."
+     ],
+     "example": {
+      "problem": "A human cell in G1 has 46 chromosomes. How many chromosomes and chromatids does it have after S phase?",
+      "steps": [
+       "Copying does not change the chromosome count: still 46.",
+       "Each chromosome now has 2 chromatids.",
+       "46 × 2 = 92 chromatids."
+      ],
+      "answer": "46 chromosomes and 92 chromatids"
+     },
+     "exercises": [
+      {
+       "prompt": "During which phase of interphase are chromosomes replicated?",
+       "options": [
+        "S phase",
+        "G1 phase",
+        "G2 phase",
+        "Telophase"
+       ],
+       "correctIndex": 0,
+       "explanation": "DNA is copied in the S (synthesis) phase."
+      },
+      {
+       "prompt": "Which of these is NOT part of mitosis?",
+       "options": [
+        "Prophase",
+        "Metaphase",
+        "Interphase",
+        "Telophase"
+       ],
+       "correctIndex": 2,
+       "explanation": "Interphase comes before mitosis."
+      },
+      {
+       "prompt": "Each replicated chromosome consists of two identical ________.",
+       "options": [
+        "sister chromatids",
+        "sister centromeres",
+        "sister centrosomes",
+        "homologous chromosomes"
+       ],
+       "correctIndex": 0,
+       "explanation": "Replication gives two sister chromatids."
+      },
+      {
+       "prompt": "A pair of centrioles is called a ________.",
+       "options": [
+        "centromere",
+        "centrosome",
+        "chromatid",
+        "chromatin"
+       ],
+       "correctIndex": 1,
+       "explanation": "A centrosome is a pair of centrioles with surrounding material."
+      }
+     ]
+    },
+    {
+     "id": "mitosis",
+     "title": "Mitosis and why it matters",
+     "body": [
+      "Mitosis has four stages. **Prophase** (usually the **longest**): chromosomes condense. **Metaphase:** chromosomes line up at the **equator of the spindle.** **Anaphase:** sister chromatids are pulled apart to opposite poles. **Telophase:** the nuclear membranes re-form.",
+      "Mitosis gives two **genetically identical** cells. Its roles are **growth, cell replacement, regeneration and genetic stability.** **Genetic variation is not a result of mitosis**: it comes from meiosis."
+     ],
+     "keyPoints": [
+      "Order: prophase, metaphase, anaphase, telophase.",
+      "Prophase is usually the longest.",
+      "Mitosis gives identical cells: growth, replacement, regeneration, stability."
+     ],
+     "example": {
+      "problem": "A cell undergoes three rounds of mitosis. How many cells result, and how do they compare genetically?",
+      "steps": [
+       "Each division doubles the number: 1, 2, 4, 8.",
+       "That is 2³ = 8 cells.",
+       "Mitosis copies the DNA exactly, so all are genetically identical."
+      ],
+      "answer": "8 identical cells"
+     },
+     "exercises": [
+      {
+       "prompt": "In which phase do chromosomes line up at the equator of the spindle?",
+       "options": [
+        "Prophase",
+        "Metaphase",
+        "Anaphase",
+        "Telophase"
+       ],
+       "correctIndex": 1,
+       "explanation": "Metaphase aligns chromosomes on the metaphase plate."
+      },
+      {
+       "prompt": "Which phase of mitosis is usually the longest?",
+       "options": [
+        "Prophase",
+        "Metaphase",
+        "Anaphase",
+        "Telophase"
+       ],
+       "correctIndex": 0,
+       "explanation": "Prophase is usually the longest stage."
+      },
+      {
+       "prompt": "Which of these is NOT a significance of mitosis?",
+       "options": [
+        "Cell replacement",
+        "Regeneration",
+        "Genetic stability",
+        "Genetic variation"
+       ],
+       "correctIndex": 3,
+       "explanation": "Variation comes from meiosis. Mitosis gives identical cells."
+      },
+      {
+       "prompt": "The nuclear membranes re-form in ________.",
+       "options": [
+        "telophase",
+        "prophase",
+        "metaphase",
+        "anaphase"
+       ],
+       "correctIndex": 0,
+       "explanation": "Telophase rebuilds the nuclei."
+      }
+     ]
+    },
+    {
+     "id": "meiosis",
+     "title": "Meiosis, crossing over and variation",
+     "body": [
+      "In **prophase I** of meiosis, **homologous chromosomes pair** in a process called **synapsis.** A large protein structure, the **synaptonemal complex**, holds them together.",
+      "A **chiasma** is the point of contact where **non-sister chromatids cross over** and swap genetic material. **Crossing over takes place in prophase I.**",
+      "**Independent assortment** of chromosomes and crossing over cause **genetic variation (recombination).**",
+      "In the **second meiotic division of oogenesis**, the secondary oocyte divides into a **large ootid** (which becomes the ovum) and a **very small second polar body.**"
+     ],
+     "keyPoints": [
+      "Synapsis and the synaptonemal complex: prophase I.",
+      "Chiasma = crossing over between non-sister chromatids.",
+      "Meiosis gives variation. Second division of oogenesis: ootid + second polar body."
+     ],
+     "example": {
+      "problem": "A human cell has 23 pairs of chromosomes. Ignoring crossing over, how many different chromosome combinations can one gamete have by independent assortment?",
+      "steps": [
+       "Each of the 23 pairs can sort in 2 ways.",
+       "Multiply: 2 × 2 × ... 23 times = 2²³.",
+       "2²³ = 8,388,608."
+      ],
+      "answer": "About 8.4 million combinations"
+     },
+     "exercises": [
+      {
+       "prompt": "At which stage of meiosis does crossing over take place?",
+       "options": [
+        "Prophase I",
+        "Metaphase II",
+        "Telophase II",
+        "Anaphase II"
+       ],
+       "correctIndex": 0,
+       "explanation": "Crossing over occurs in prophase I."
+      },
+      {
+       "prompt": "What is the point of contact where crossing over occurs between non-sister chromatids?",
+       "options": [
+        "Chiasma",
+        "Centromere",
+        "Centrosome",
+        "Spindle"
+       ],
+       "correctIndex": 0,
+       "explanation": "A chiasma is where non-sister chromatids have crossed over."
+      },
+      {
+       "prompt": "Which structure holds homologous chromosomes together during meiotic prophase?",
+       "options": [
+        "Synaptonemal complex",
+        "Nucleolus",
+        "Centriole",
+        "Plasma membrane"
+       ],
+       "correctIndex": 0,
+       "explanation": "The synaptonemal complex holds them during synapsis."
+      },
+      {
+       "prompt": "Synapsis allows ________.",
+       "options": [
+        "exchange of genetic material",
+        "cell growth",
+        "DNA copying",
+        "protein synthesis"
+       ],
+       "correctIndex": 0,
+       "explanation": "Synapsis pairs homologues so crossing over can happen."
+      },
+      {
+       "prompt": "Which division produces a large ootid and a very small second polar body?",
+       "options": [
+        "Second meiotic division",
+        "Mitosis",
+        "First mitotic division",
+        "S phase"
+       ],
+       "correctIndex": 0,
+       "explanation": "The second meiotic division splits the secondary oocyte unequally."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "After S phase: 46 chromosomes = 92 chromatids;  crossing over = prophase I"
+  },
+  {
+   "id": "dna-and-inheritance",
+   "intro": "By the end of this lesson you will describe DNA, predict simple crosses, recognise sex-linked traits and recall key human numbers.",
+   "sections": [
+    {
+     "id": "dna",
+     "title": "Heredity and the structure of DNA",
+     "body": [
+      "**Heredity** is the transmission of traits from parents to offspring. The hereditary material is **DNA**, carried on chromosomes.",
+      "**DNA** is a very long, linear chain of **nucleotides.** Each nucleotide has a **sugar (deoxyribose), a phosphate group and a nitrogenous base.** The **sugar-phosphate backbone** carries the bases. **Adenine, cytosine and guanine** (and thymine) are only individual bases, not the whole molecule.",
+      "The **genetic code** is the correspondence between the sequence of bases in DNA/RNA and the sequence of amino acids in a protein. Three bases (a **codon**) specify one amino acid."
+     ],
+     "keyPoints": [
+      "Heredity = passing traits from parents to offspring.",
+      "Nucleotide = deoxyribose + phosphate + nitrogenous base.",
+      "Genetic code: base triplets specify amino acids."
+     ],
+     "example": {
+      "problem": "A coding stretch of DNA has 300 bases. About how many amino acids does it specify (ignoring the stop signal)?",
+      "steps": [
+       "Three bases make one codon.",
+       "One codon specifies one amino acid.",
+       "300 ÷ 3 = 100."
+      ],
+      "answer": "About 100 amino acids"
+     },
+     "exercises": [
+      {
+       "prompt": "The transmission of traits from parents to offspring is called ________.",
+       "options": [
+        "heredity",
+        "phylogeny",
+        "generation",
+        "transmission"
+       ],
+       "correctIndex": 0,
+       "explanation": "That is the definition of heredity."
+      },
+      {
+       "prompt": "DNA is made of linear chains of subunits called ________.",
+       "options": [
+        "nucleotides",
+        "nucleoproteins",
+        "amino acids",
+        "fatty acids"
+       ],
+       "correctIndex": 0,
+       "explanation": "Nucleotides are the DNA subunits."
+      },
+      {
+       "prompt": "Which of these is the very long chain of nucleotides, not just a base?",
+       "options": [
+        "DNA",
+        "Adenine",
+        "Guanine",
+        "Cytosine"
+       ],
+       "correctIndex": 0,
+       "explanation": "Adenine, cytosine and guanine are single bases."
+      },
+      {
+       "prompt": "The link between base sequence and amino acid sequence is the ________.",
+       "options": [
+        "genetic code",
+        "genetic drift",
+        "genetic transfer",
+        "genetic force"
+       ],
+       "correctIndex": 0,
+       "explanation": "The genetic code links codons to amino acids."
+      }
+     ]
+    },
+    {
+     "id": "dominance",
+     "title": "Dominant and recessive traits",
+     "body": [
+      "When parents with different traits are crossed, the trait that appears in the **F1 generation is dominant.** The trait that seems to disappear is **recessive.** It can reappear in F2.",
+      "In a cross between two hybrids (**Tt × Tt**), the offspring genotypes are TT, Tt, tT, tt. Three of the four show the dominant trait, so the phenotype ratio is **3 dominant : 1 recessive.**"
+     ],
+     "keyPoints": [
+      "F1 trait = dominant; the hidden one = recessive.",
+      "Tt × Tt gives 3 dominant : 1 recessive."
+     ],
+     "example": {
+      "problem": "Two heterozygous tall pea plants (Tt) are crossed and give 200 seeds. How many tall and how many dwarf are expected?",
+      "steps": [
+       "Tt × Tt gives TT, Tt, tT, tt.",
+       "3 of 4 are tall: 200 × 3/4 = 150.",
+       "1 of 4 is dwarf: 200 × 1/4 = 50."
+      ],
+      "answer": "150 tall and 50 dwarf"
+     },
+     "exercises": [
+      {
+       "prompt": "Traits that appear in the F1 generation of a cross between different parents are ________.",
+       "options": [
+        "dominant",
+        "recessive",
+        "resistant",
+        "significant"
+       ],
+       "correctIndex": 0,
+       "explanation": "The F1 trait is dominant."
+      },
+      {
+       "prompt": "In a Tt × Tt cross, what fraction of the offspring show the dominant trait?",
+       "options": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "All"
+       ],
+       "correctIndex": 2,
+       "explanation": "TT, Tt and tT are dominant; only tt is recessive."
+      },
+      {
+       "prompt": "In a Tt × Tt cross with 200 offspring, about how many show the recessive trait?",
+       "options": [
+        "50",
+        "100",
+        "150",
+        "200"
+       ],
+       "correctIndex": 0,
+       "explanation": "One quarter are tt, and 200 ÷ 4 = 50."
+      }
+     ]
+    },
+    {
+     "id": "sexlinked",
+     "title": "Sex-linked and sex-influenced traits",
+     "body": [
+      "Genes carried on the **sex chromosomes** are **sex-linked.** Examples are **red-white eye colour in Drosophila, hemophilia and red-green colour blindness in humans.**",
+      "**Premature baldness** is **sex-influenced** (its expression depends on sex hormones). **Height** is controlled by many genes and is **not sex-linked.** **Albinism** is carried on an autosome.",
+      "Because males have one X, an X-linked recessive allele shows up more easily in sons."
+     ],
+     "keyPoints": [
+      "Sex-linked: Drosophila eye colour, hemophilia, red-green colour blindness.",
+      "Premature baldness is sex-influenced; height is not sex-linked."
+     ],
+     "example": {
+      "problem": "A carrier mother (one normal X and one X carrying the colour-blindness allele) and a normal-vision father have children. What fraction of their sons are colour-blind?",
+      "steps": [
+       "Mother's two X chromosomes: one normal and one carrying the allele.",
+       "A son gets Y from father and one X from mother.",
+       "Half of the sons get the allele-carrying X, so 1/2 of sons are colour-blind."
+      ],
+      "answer": "Half of the sons"
+     },
+     "exercises": [
+      {
+       "prompt": "Genes carried on the sex chromosomes are said to be ________.",
+       "options": [
+        "sex-linked",
+        "resistant",
+        "dominant",
+        "sister chromatids"
+       ],
+       "correctIndex": 0,
+       "explanation": "That is the meaning of sex-linked."
+      },
+      {
+       "prompt": "Which of these is NOT sex-linked or sex-influenced?",
+       "options": [
+        "Hemophilia",
+        "Red-green colour blindness",
+        "Premature balding",
+        "Height"
+       ],
+       "correctIndex": 3,
+       "explanation": "Height is controlled by many genes and is not sex-linked."
+      },
+      {
+       "prompt": "Which of these is a sex-linked trait in humans?",
+       "options": [
+        "Hemophilia",
+        "Albinism",
+        "Height",
+        "ABO blood group"
+       ],
+       "correctIndex": 0,
+       "explanation": "Hemophilia is X-linked."
+      }
+     ]
+    },
+    {
+     "id": "numbers",
+     "title": "Human numbers and hormones",
+     "body": [
+      "Human somatic cells have **23 pairs (46) of chromosomes.** The human skeleton has **206 bones**: the **axial skeleton has 80** and the **appendicular skeleton has 126.**",
+      "**Testosterone and estrogen are steroid hormones.** FSH and LH are not steroids: they are protein (glycoprotein) hormones."
+     ],
+     "keyPoints": [
+      "23 pairs = 46 chromosomes.",
+      "206 bones = 80 axial + 126 appendicular.",
+      "Testosterone and estrogen are steroids; FSH and LH are not."
+     ],
+     "example": {
+      "problem": "The appendicular skeleton has 126 bones out of 206. What is the axial total?",
+      "steps": [
+       "Subtract: 206 − 126 = 80."
+      ],
+      "answer": "80 bones"
+     },
+     "exercises": [
+      {
+       "prompt": "How many pairs of chromosomes are in human somatic cells?",
+       "options": [
+        "21",
+        "22",
+        "23",
+        "46"
+       ],
+       "correctIndex": 2,
+       "explanation": "46 chromosomes make 23 pairs."
+      },
+      {
+       "prompt": "How many bones are in the axial and appendicular skeletons respectively?",
+       "options": [
+        "80 and 126",
+        "126 and 80",
+        "206 and 80",
+        "80 and 206"
+       ],
+       "correctIndex": 0,
+       "explanation": "80 + 126 = 206."
+      },
+      {
+       "prompt": "Which of these is a steroid hormone?",
+       "options": [
+        "Testosterone",
+        "FSH",
+        "LH",
+        "Inhibin"
+       ],
+       "correctIndex": 0,
+       "explanation": "Testosterone and estrogen are steroids."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Humans: 23 pairs = 46;  206 bones = 80 axial + 126 appendicular"
+  },
+  {
+   "id": "gametes-and-embryology",
+   "intro": "By the end of this lesson you will count gametes, describe fertilization, tell the cleavage types apart and match tissues to their germ layers.",
+   "sections": [
+    {
+     "id": "gametogenesis",
+     "title": "Making sperm and eggs",
+     "body": [
+      "**Spermatogenesis:** one primary spermatocyte gives **four** spermatids, and so **four sperm.** **Oogenesis:** one primary oocyte gives **one** functional ovum (plus polar bodies). **Oogonia are produced during fetal development.**",
+      "A man makes roughly **120 million sperm per day** (the figure used in this course).",
+      "**Spermatogenesis is controlled by the hypothalamus and the anterior pituitary gland together.** The hypothalamus releases GnRH, and the anterior pituitary releases **FSH and LH**, the **gonadotropins.** **Inhibin** from the testis (Sertoli cells) **inhibits and regulates** spermatogenesis. **Testosterone and inhibin are not gonadotropins.**"
+     ],
+     "keyPoints": [
+      "1 primary spermatocyte gives 4 sperm; 1 primary oocyte gives 1 ovum.",
+      "Oogonia form during fetal development.",
+      "Hypothalamus + anterior pituitary control spermatogenesis; inhibin regulates it.",
+      "FSH and LH are gonadotropins."
+     ],
+     "example": {
+      "problem": "25 primary spermatocytes and 25 primary oocytes complete meiosis. How many sperm and how many ova result?",
+      "steps": [
+       "Sperm: 25 × 4 = 100.",
+       "Ova: 25 × 1 = 25."
+      ],
+      "answer": "100 sperm and 25 functional ova"
+     },
+     "exercises": [
+      {
+       "prompt": "How many functional ova result from one primary oocyte?",
+       "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "correctIndex": 0,
+       "explanation": "Only one functional ovum forms, with polar bodies."
+      },
+      {
+       "prompt": "How many sperm result from one primary spermatocyte?",
+       "options": [
+        "1",
+        "2",
+        "4",
+        "6"
+       ],
+       "correctIndex": 2,
+       "explanation": "One primary spermatocyte makes four spermatids."
+      },
+      {
+       "prompt": "Which glands together control spermatogenesis?",
+       "options": [
+        "Hypothalamus and anterior pituitary",
+        "Thyroid and hypothalamus",
+        "Medulla and anterior pituitary",
+        "Adrenal and thyroid"
+       ],
+       "correctIndex": 0,
+       "explanation": "The hypothalamus and anterior pituitary control it."
+      },
+      {
+       "prompt": "Which hormone inhibits and regulates spermatogenesis?",
+       "options": [
+        "Inhibin",
+        "FSH",
+        "LH",
+        "Kinesin"
+       ],
+       "correctIndex": 0,
+       "explanation": "Inhibin gives negative feedback."
+      },
+      {
+       "prompt": "Which of these is NOT a gonadotropin?",
+       "options": [
+        "FSH",
+        "LH",
+        "Inhibin",
+        "None of these"
+       ],
+       "correctIndex": 2,
+       "explanation": "FSH and LH are gonadotropins; testosterone and inhibin are not."
+      }
+     ]
+    },
+    {
+     "id": "fertilization",
+     "title": "Fertilization and the corpus luteum",
+     "body": [
+      "Sperm are **activated in the female genital tract** by **capacitation**, which takes a few hours (about 7 in the course notes). Then a sperm can fertilize the secondary oocyte.",
+      "After a sperm enters, the **cortical reaction** occurs. Its visible sign is the **raising and thickening of the vitelline membrane into the fertilization membrane**, which blocks other sperm.",
+      "After ovulation the ruptured follicle becomes the **corpus luteum**, a **temporary (transitory) endocrine gland** that makes **progesterone and estrogen.** If fertilization does not happen it degenerates after roughly two weeks."
+     ],
+     "keyPoints": [
+      "Capacitation activates sperm in the female tract (a few hours).",
+      "Cortical reaction = fertilization membrane.",
+      "Corpus luteum: temporary gland making progesterone and estrogen."
+     ],
+     "example": {
+      "problem": "A man makes 120 million sperm per day. About how many in one week?",
+      "steps": [
+       "One week is 7 days.",
+       "120 million × 7 = 840 million."
+      ],
+      "answer": "About 840 million"
+     },
+     "exercises": [
+      {
+       "prompt": "The activation of sperm inside the female genital tract is called ________.",
+       "options": [
+        "capacitation",
+        "gastrulation",
+        "the cortical reaction",
+        "cleavage"
+       ],
+       "correctIndex": 0,
+       "explanation": "Capacitation makes sperm able to fertilize."
+      },
+      {
+       "prompt": "What is the visible sign of the cortical reaction?",
+       "options": [
+        "The vitelline membrane lifts and thickens into the fertilization membrane",
+        "The egg divides",
+        "Chromosomes duplicate",
+        "Lysosomes multiply"
+       ],
+       "correctIndex": 0,
+       "explanation": "The fertilization membrane forms after sperm entry."
+      },
+      {
+       "prompt": "What forms from the ruptured follicle after ovulation?",
+       "options": [
+        "Corpus luteum",
+        "Blastula",
+        "Gastrula",
+        "Ovarian cortex"
+       ],
+       "correctIndex": 0,
+       "explanation": "The corpus luteum is a temporary endocrine gland."
+      },
+      {
+       "prompt": "The corpus luteum secretes ________.",
+       "options": [
+        "progesterone and estrogen",
+        "FSH and LH",
+        "inhibin only",
+        "testosterone"
+       ],
+       "correctIndex": 0,
+       "explanation": "It makes progesterone and estrogen."
+      }
+     ]
+    },
+    {
+     "id": "cleavage",
+     "title": "Cleavage and the blastula",
+     "body": [
+      "**Cleavage** divides the zygote into many cells, forming a ball of cells, the **blastula.**",
+      "Cleavage types based on **yolk** are **isolecithal, telolecithal and discoidal.** **Radial** and **spiral** describe the **plane of division**, not the yolk. **Eggs with little or no yolk divide completely and equally: equal, holoblastic cleavage.** **Molluscs, annelids, nemerteans and some flatworms show spiral cleavage.**"
+     ],
+     "keyPoints": [
+      "Cleavage gives the blastula.",
+      "Yolk types: isolecithal, telolecithal, discoidal. Radial/spiral are patterns of division.",
+      "Little yolk = equal, holoblastic cleavage; spiral in molluscs and annelids."
+     ],
+     "example": {
+      "problem": "An egg has very little yolk and divides completely into equal cells. Name the cleavage and the result.",
+      "steps": [
+       "Little yolk allows complete division: holoblastic.",
+       "The cells are equal in size: equal cleavage.",
+       "The result is a blastula."
+      ],
+      "answer": "Equal, holoblastic cleavage giving a blastula"
+     },
+     "exercises": [
+      {
+       "prompt": "Cleavage results in a mass of cells called a ________.",
+       "options": [
+        "blastula",
+        "gastrula",
+        "mesenchyme",
+        "ectoderm"
+       ],
+       "correctIndex": 0,
+       "explanation": "The ball of cells is the blastula."
+      },
+      {
+       "prompt": "Which of these is NOT a cleavage type based on yolk content?",
+       "options": [
+        "Isolecithal",
+        "Telolecithal",
+        "Discoidal",
+        "Radial"
+       ],
+       "correctIndex": 3,
+       "explanation": "Radial refers to the plane of division."
+      },
+      {
+       "prompt": "An egg with little or no yolk shows ________ cleavage.",
+       "options": [
+        "holoblastic",
+        "meroblastic",
+        "no",
+        "discoidal"
+       ],
+       "correctIndex": 0,
+       "explanation": "Little yolk lets the whole egg divide."
+      },
+      {
+       "prompt": "Molluscs, annelids, nemerteans and some flatworms show ________ cleavage.",
+       "options": [
+        "spiral",
+        "radial",
+        "bilateral",
+        "biradial"
+       ],
+       "correctIndex": 0,
+       "explanation": "These animals have spiral cleavage."
+      }
+     ]
+    },
+    {
+     "id": "germ-layers",
+     "title": "Gastrulation and the germ layers",
+     "body": [
+      "**Gastrulation** (morphogenetic movement) transforms the blastula into the **gastrula.** Triploblastic animals have three **primary germ layers: ectoderm, mesoderm and endoderm.**",
+      "**Ectoderm** gives the **epidermis, nervous system, receptors and nose.** **Mesoderm** gives **connective tissue, muscle, the circulatory system and the excretory system.** **Endoderm** lines the gut and gives organs such as the **liver.** **Epithelial tissues can come from all three germ layers.**"
+     ],
+     "keyPoints": [
+      "Blastula becomes gastrula by gastrulation.",
+      "Ectoderm: epidermis, nervous system, receptors, nose.",
+      "Mesoderm: connective tissue, muscle, circulatory and excretory systems.",
+      "Epithelia arise from all three layers."
+     ],
+     "example": {
+      "problem": "Assign each to a germ layer: skin epidermis, heart muscle, brain, kidney.",
+      "steps": [
+       "Epidermis: ectoderm.",
+       "Heart muscle: mesoderm.",
+       "Brain (nervous system): ectoderm.",
+       "Kidney (excretory system): mesoderm."
+      ],
+      "answer": "Epidermis and brain: ectoderm. Heart muscle and kidney: mesoderm"
+     },
+     "exercises": [
+      {
+       "prompt": "Which germ layer gives the epidermis?",
+       "options": [
+        "Ectoderm",
+        "Mesoderm",
+        "Endoderm",
+        "Protoplasm"
+       ],
+       "correctIndex": 0,
+       "explanation": "The epidermis is ectodermal."
+      },
+      {
+       "prompt": "Which tissues come from mesoderm?",
+       "options": [
+        "Connective and muscular tissue",
+        "Connective and nervous tissue",
+        "Epithelial and nervous tissue",
+        "Nervous tissue only"
+       ],
+       "correctIndex": 0,
+       "explanation": "Nervous tissue is ectodermal."
+      },
+      {
+       "prompt": "The circulatory system forms from ________.",
+       "options": [
+        "mesoderm",
+        "ectoderm",
+        "the epidermis",
+        "hypomere only"
+       ],
+       "correctIndex": 0,
+       "explanation": "The heart, blood and vessels develop from mesoderm."
+      },
+      {
+       "prompt": "From which germ layer(s) can epithelial tissue arise?",
+       "options": [
+        "Only endoderm",
+        "Only ectoderm",
+        "Only mesoderm",
+        "All three"
+       ],
+       "correctIndex": 3,
+       "explanation": "Epithelia come from all three layers."
+      },
+      {
+       "prompt": "Morphogenetic movement changes the blastula into a ________.",
+       "options": [
+        "gastrula",
+        "zygote",
+        "egg",
+        "blastocoel"
+       ],
+       "correctIndex": 0,
+       "explanation": "Gastrulation produces the gastrula."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "1 oocyte → 1 ovum;  1 spermatocyte → 4 sperm;  blastula → gastrula;  epidermis = ectoderm"
+  },
+  {
+   "id": "epithelium-and-glands",
+   "intro": "By the end of this lesson you will recognise epithelial types, separate exocrine from endocrine glands and classify secretion as merocrine, apocrine or holocrine.",
+   "sections": [
+    {
+     "id": "features",
+     "title": "What epithelial tissue is",
+     "body": [
+      "**Epithelial tissue** is one or more layers of cells covering the outer surface or lining the hollow spaces of the body. Its features are **cellularity** (cells packed tightly), **polarity**, **avascularity** (**no blood vessels**; it is fed by diffusion from tissue below) and it rests on a **basement membrane (basal lamina)**. It may have **surface modifications**, such as **microvilli**, which **increase surface area without increasing cell size.**",
+      "Its functions include **protection, secretion and reducing friction.** In glands it secretes enzymes, hormones and lubricating fluids."
+     ],
+     "keyPoints": [
+      "Epithelium covers surfaces and lines cavities.",
+      "Cellular, polarized, avascular, on a basement membrane.",
+      "Microvilli raise surface area."
+     ],
+     "example": {
+      "problem": "A tissue has tightly packed cells, no blood vessels and sits on a basement membrane. Which tissue class fits?",
+      "steps": [
+       "Tight cells with little matrix suggest epithelium.",
+       "No blood vessels (avascular) matches epithelium.",
+       "A basement membrane under it confirms it."
+      ],
+      "answer": "Epithelial tissue"
+     },
+     "exercises": [
+      {
+       "prompt": "Which is NOT a characteristic of epithelial tissue?",
+       "options": [
+        "Cellularity",
+        "Polarity",
+        "Vascularity",
+        "Surface modifications"
+       ],
+       "correctIndex": 2,
+       "explanation": "Epithelia are avascular."
+      },
+      {
+       "prompt": "What supports all epithelial tissues?",
+       "options": [
+        "Basement membrane",
+        "Bone",
+        "Cartilage",
+        "Muscle"
+       ],
+       "correctIndex": 0,
+       "explanation": "Epithelia rest on a basement membrane."
+      },
+      {
+       "prompt": "Which surface modification increases surface area without increasing cell size?",
+       "options": [
+        "Microvilli",
+        "Basement membrane",
+        "Nerve endings",
+        "Collagen"
+       ],
+       "correctIndex": 0,
+       "explanation": "Microvilli are tiny finger-like folds."
+      },
+      {
+       "prompt": "Which is a function of epithelial tissue?",
+       "options": [
+        "Protection",
+        "Secretion",
+        "Reduction of friction",
+        "All of the above"
+       ],
+       "correctIndex": 3,
+       "explanation": "All three are functions."
+      }
+     ]
+    },
+    {
+     "id": "types",
+     "title": "Shapes of epithelial cells and where they occur",
+     "body": [
+      "**Squamous** cells are flat. **Cuboidal** cells have a **round (spherical) nucleus in the center.** **Columnar** cells have an **oval nucleus near the base.** Lining epithelia are classified by **number of layers, shape of surface cells and special surface specializations.**",
+      "**Simple columnar epithelium** lines the **stomach and intestine** (secretion and absorption). **Stratified squamous epithelium** resists wear and lines the **mouth, oesophagus and vagina.** **Goblet cells** are single mucus-secreting cells among the columnar cells of the intestine."
+     ],
+     "keyPoints": [
+      "Squamous flat; cuboidal round central nucleus; columnar oval basal nucleus.",
+      "Simple columnar: stomach and intestine; stratified squamous: mouth, oesophagus, vagina.",
+      "Goblet cells secrete mucus."
+     ],
+     "example": {
+      "problem": "A section shows tall cells with oval nuclei near the base, lining the small intestine. Name the epithelium.",
+      "steps": [
+       "Tall cells are columnar.",
+       "Oval basal nuclei fit columnar cells.",
+       "One layer means simple."
+      ],
+      "answer": "Simple columnar epithelium"
+     },
+     "exercises": [
+      {
+       "prompt": "Which cell type is flattened?",
+       "options": [
+        "Squamous",
+        "Cuboidal",
+        "Columnar",
+        "Goblet"
+       ],
+       "correctIndex": 0,
+       "explanation": "Squamous cells are flat."
+      },
+      {
+       "prompt": "Which epithelium has a round nucleus in the center of each cell?",
+       "options": [
+        "Cuboidal",
+        "Squamous",
+        "Columnar",
+        "Stratified"
+       ],
+       "correctIndex": 0,
+       "explanation": "Cuboidal cells have a central spherical nucleus."
+      },
+      {
+       "prompt": "Which epithelium lines the stomach and intestine?",
+       "options": [
+        "Simple columnar",
+        "Simple squamous",
+        "Stratified squamous",
+        "Simple cuboidal"
+       ],
+       "correctIndex": 0,
+       "explanation": "Simple columnar lines the digestive tract."
+      },
+      {
+       "prompt": "Stratified squamous epithelium lines the ________.",
+       "options": [
+        "mouth, oesophagus and vagina",
+        "air sacs of the lungs",
+        "stomach",
+        "small intestine"
+       ],
+       "correctIndex": 0,
+       "explanation": "It resists wear."
+      },
+      {
+       "prompt": "What are single mucus-secreting cells among intestinal columnar cells called?",
+       "options": [
+        "Goblet cells",
+        "Acinar cells",
+        "Fibroblasts",
+        "Mast cells"
+       ],
+       "correctIndex": 0,
+       "explanation": "Goblet cells are unicellular glands."
+      }
+     ]
+    },
+    {
+     "id": "glands",
+     "title": "Exocrine and endocrine glands",
+     "body": [
+      "**Exocrine glands** release their products through a **duct.** **Endocrine glands** are **ductless** and release hormones into the **tissue fluid and blood.** Examples of exocrine glands: ceruminous glands (earwax, in the **ear**), sebaceous glands, seminal vesicles. \"Acinar\" describes **gland shape**, not what is secreted.",
+      "The **crypts of Lieberkühn** (in the intestine) are **simple straight tubular glands.**"
+     ],
+     "keyPoints": [
+      "Exocrine = duct; endocrine = ductless.",
+      "Ceruminous glands in the ear; crypts of Lieberkühn are simple straight tubular.",
+      "Acinar = shape."
+     ],
+     "example": {
+      "problem": "A gland has no duct and its product enters the blood. Exocrine or endocrine?",
+      "steps": [
+       "No duct rules out exocrine.",
+       "Product into blood means endocrine."
+      ],
+      "answer": "Endocrine"
+     },
+     "exercises": [
+      {
+       "prompt": "Which glands are ductless and release hormones into tissue fluid and blood?",
+       "options": [
+        "Endocrine",
+        "Exocrine",
+        "Sebaceous",
+        "Merocrine"
+       ],
+       "correctIndex": 0,
+       "explanation": "Endocrine glands are ductless."
+      },
+      {
+       "prompt": "Ceruminous glands are found in the ________.",
+       "options": [
+        "ear",
+        "eye",
+        "nose",
+        "throat"
+       ],
+       "correctIndex": 0,
+       "explanation": "They make earwax."
+      },
+      {
+       "prompt": "Crypts of Lieberkühn are ________.",
+       "options": [
+        "simple straight tubular glands",
+        "simple coiled tubular glands",
+        "simple branched saccular glands",
+        "simple branched tubular glands"
+       ],
+       "correctIndex": 0,
+       "explanation": "The intestinal crypts are simple straight tubular glands."
+      },
+      {
+       "prompt": "Which word describes the shape of a gland, not its secretion?",
+       "options": [
+        "Acinar",
+        "Sebaceous",
+        "Ceruminous",
+        "Endocrine"
+       ],
+       "correctIndex": 0,
+       "explanation": "Acinar is a shape."
+      }
+     ]
+    },
+    {
+     "id": "secretion",
+     "title": "Merocrine, apocrine and holocrine secretion",
+     "body": [
+      "**Merocrine:** the product leaves by **exocytosis** and the cell stays **intact** (**salivary glands**; eccrine sweat glands). **Apocrine:** the **tip (apical part) of the cell is pinched off** with the secretion (**mammary glands**; **apocrine sweat glands** of the armpit and genital area, whose secretion gives pheromonal body odour). **Holocrine:** the **whole cell breaks down** and becomes the secretion (**sebaceous glands**, **Meibomian/tarsal glands** of the eyelid).",
+      "**Exocytosis** occurs in merocrine (and endocrine) secretion."
+     ],
+     "keyPoints": [
+      "Merocrine = exocytosis, cell intact (salivary).",
+      "Apocrine = tip lost (mammary, armpit sweat).",
+      "Holocrine = whole cell lost (sebaceous, Meibomian)."
+     ],
+     "example": {
+      "problem": "A gland's secretory cells die and break up to form the secretion. Which type is it, and name one example?",
+      "steps": [
+       "Whole cell lost means holocrine.",
+       "The sebaceous gland of the skin is the classic example."
+      ],
+      "answer": "Holocrine, e.g. sebaceous gland"
+     },
+     "exercises": [
+      {
+       "prompt": "Which secretion type releases products without damaging the cell?",
+       "options": [
+        "Merocrine",
+        "Apocrine",
+        "Holocrine",
+        "None"
+       ],
+       "correctIndex": 0,
+       "explanation": "Merocrine secretion uses exocytosis."
+      },
+      {
+       "prompt": "Which gland is holocrine?",
+       "options": [
+        "Sebaceous gland",
+        "Salivary gland",
+        "Mammary gland",
+        "Pituitary gland"
+       ],
+       "correctIndex": 0,
+       "explanation": "Sebaceous cells break down to form sebum."
+      },
+      {
+       "prompt": "In which glands is part of the cell cytoplasm pinched off with the secretion?",
+       "options": [
+        "Apocrine",
+        "Merocrine",
+        "Holocrine",
+        "Endocrine"
+       ],
+       "correctIndex": 0,
+       "explanation": "Apocrine."
+      },
+      {
+       "prompt": "Sweat glands of the armpit and genital area are ________.",
+       "options": [
+        "apocrine sweat glands",
+        "eccrine sweat glands",
+        "sebaceous glands",
+        "ceruminous glands"
+       ],
+       "correctIndex": 0,
+       "explanation": "They give pheromonal body odour."
+      },
+      {
+       "prompt": "The tarsal (Meibomian) glands are ________.",
+       "options": [
+        "holocrine",
+        "merocrine",
+        "apocrine",
+        "eccrine"
+       ],
+       "correctIndex": 0,
+       "explanation": "They are modified sebaceous glands."
+      }
+     ]
+    },
+    {
+     "id": "serous-mucous",
+     "title": "Serous and mucous cells",
+     "body": [
+      "**Serous cells** make watery, enzyme-rich secretions. Their nuclei are **round and central.** Their basal region is strongly **basophilic** (stains with basic dyes) because it holds a large amount of **rough ER and free ribosomes.**",
+      "**Mucous cells** have **flattened nuclei pushed to the base** by mucus droplets. The **sublingual glands are mainly mucous**; the **parotid glands and pancreas are mainly serous.**"
+     ],
+     "keyPoints": [
+      "Serous: round central nucleus, rough ER, enzymes.",
+      "Mucous: flattened basal nucleus.",
+      "Sublingual = mucous; parotid and pancreas = serous."
+     ],
+     "example": {
+      "problem": "A cell has a flattened nucleus pressed against its base and pale cytoplasm. Serous or mucous? A likely gland?",
+      "steps": [
+       "Flattened basal nucleus is typical of a mucous cell.",
+       "The sublingual gland is mainly mucous."
+      ],
+      "answer": "Mucous cell, e.g. sublingual gland"
+     },
+     "exercises": [
+      {
+       "prompt": "Serous cells have nuclei that are ________.",
+       "options": [
+        "central",
+        "basal and flattened",
+        "apical",
+        "absent"
+       ],
+       "correctIndex": 0,
+       "explanation": "Round and central."
+      },
+      {
+       "prompt": "Mucous cell nuclei are ________.",
+       "options": [
+        "basally located",
+        "centrally located",
+        "laterally located",
+        "apical"
+       ],
+       "correctIndex": 0,
+       "explanation": "Flattened at the base."
+      },
+      {
+       "prompt": "Basal basophilia in serous cells is due to ________.",
+       "options": [
+        "rough ER and free ribosomes",
+        "Golgi body and plastids",
+        "lysosomes",
+        "centrioles"
+       ],
+       "correctIndex": 0,
+       "explanation": "Protein-making machinery stains with basic dyes."
+      },
+      {
+       "prompt": "Which gland is mainly mucous?",
+       "options": [
+        "Sublingual",
+        "Parotid",
+        "Pancreas",
+        "None"
+       ],
+       "correctIndex": 0,
+       "explanation": "The sublingual glands are mainly mucous."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Merocrine = exocytosis;  apocrine = tip lost;  holocrine = whole cell lost (sebaceous)"
+  },
+  {
+   "id": "connective-tissue",
+   "intro": "By the end of this lesson you will name the parts of connective tissue, match collagen types to their roles and recognise cartilage, fat and dense tissues.",
+   "sections": [
+    {
+     "id": "matrix-cells",
+     "title": "Matrix and cells",
+     "body": [
+      "**Connective tissue** has cells in an **extracellular matrix** made of **ground substance and fibers.** The highly viscous ground substance owes its character to **glycosaminoglycans** (bound to protein as proteoglycans).",
+      "The most common **resident cell** is the **fibroblast.** **Adipocytes** are **fixed (resident)** cells. **Macrophages** arise from **monocytes** that leave the blood. **Bone, cartilage, blood and fat** are connective tissues. Platelets are tiny cell fragments, the smallest of the blood cell types."
+     ],
+     "keyPoints": [
+      "Matrix = ground substance + fibers.",
+      "Fibroblast: commonest resident cell; adipocytes are fixed cells.",
+      "Macrophages from monocytes; bone, cartilage, blood, fat are connective."
+     ],
+     "example": {
+      "problem": "A tissue has widely spaced cells in a matrix of ground substance and fibers. Epithelial or connective?",
+      "steps": [
+       "Epithelia are mostly cells with little matrix.",
+       "Cells scattered in a matrix indicate connective tissue."
+      ],
+      "answer": "Connective tissue"
+     },
+     "exercises": [
+      {
+       "prompt": "The matrix of connective tissue consists of ________.",
+       "options": [
+        "ground substance and fibers",
+        "cells and fibers",
+        "cells and ground substance",
+        "sheath and fibers"
+       ],
+       "correctIndex": 0,
+       "explanation": "Matrix = ground substance + fibers."
+      },
+      {
+       "prompt": "The most common resident cell of connective tissue is the ________.",
+       "options": [
+        "fibroblast",
+        "adipocyte",
+        "mast cell",
+        "histiocyte"
+       ],
+       "correctIndex": 0,
+       "explanation": "Fibroblasts."
+      },
+      {
+       "prompt": "Macrophages arise from ________.",
+       "options": [
+        "monocytes",
+        "macrocytes",
+        "lymphocytes",
+        "platelets"
+       ],
+       "correctIndex": 0,
+       "explanation": "Monocytes leave the blood."
+      },
+      {
+       "prompt": "Adipocytes are ________ cells.",
+       "options": [
+        "fixed (resident)",
+        "wandering",
+        "slimy",
+        "meandering"
+       ],
+       "correctIndex": 0,
+       "explanation": "They stay in place."
+      },
+      {
+       "prompt": "Bone is a ________.",
+       "options": [
+        "connective tissue",
+        "epithelial tissue",
+        "nervous tissue",
+        "muscle tissue"
+       ],
+       "correctIndex": 0,
+       "explanation": "Specialised connective tissue."
+      }
+     ]
+    },
+    {
+     "id": "fibers",
+     "title": "Collagen and fibers",
+     "body": [
+      "**Collagen** is the **main structural protein of the dermis.** Its function is to add **tensile strength.** **Type I** collagen forms **coarse fibers** (dermis, tendon, bone). **Type IV** is the key collagen of the **basal lamina.**",
+      "**Elastic fibers** give elasticity. The **ligamentum flavum** is **dense elastic** connective tissue."
+     ],
+     "keyPoints": [
+      "Collagen = tensile strength; main protein of dermis.",
+      "Type I coarse fibers; Type IV basal lamina.",
+      "Ligamentum flavum is dense elastic."
+     ],
+     "example": {
+      "problem": "A tissue gives great resistance to pulling and is basically coarse fibers. Which collagen type and which property?",
+      "steps": [
+       "Coarse fibers are Type I collagen.",
+       "Resisting pulling is tensile strength."
+      ],
+      "answer": "Type I collagen, tensile strength"
+     },
+     "exercises": [
+      {
+       "prompt": "The main structural protein of the dermis is ________.",
+       "options": [
+        "collagen",
+        "elastin",
+        "keratin",
+        "fibrin"
+       ],
+       "correctIndex": 0,
+       "explanation": "Collagen."
+      },
+      {
+       "prompt": "Collagen mainly adds ________ to connective tissue.",
+       "options": [
+        "tensile strength",
+        "elasticity",
+        "ductility",
+        "colour"
+       ],
+       "correctIndex": 0,
+       "explanation": "It resists pulling."
+      },
+      {
+       "prompt": "Which collagen type is important in the basal lamina?",
+       "options": [
+        "Type IV",
+        "Type I",
+        "Type II",
+        "Type III"
+       ],
+       "correctIndex": 0,
+       "explanation": "Type IV."
+      },
+      {
+       "prompt": "Coarse collagen fibers are mainly made of which type?",
+       "options": [
+        "Type I",
+        "Type II",
+        "Type III",
+        "Type IV"
+       ],
+       "correctIndex": 0,
+       "explanation": "Type I."
+      },
+      {
+       "prompt": "The ligamentum flavum is ________ connective tissue.",
+       "options": [
+        "dense elastic",
+        "loose fibrous",
+        "dense fibrous",
+        "loose elastic"
+       ],
+       "correctIndex": 0,
+       "explanation": "Rich in elastic fibers."
+      }
+     ]
+    },
+    {
+     "id": "types",
+     "title": "Types of connective tissue and fat",
+     "body": [
+      "**Cartilage** is fibrous connective tissue with collagen fibers in a firm **chondrin** matrix. In the skin, the **papillary dermis and hypodermis** have loose connective tissue, while the **reticular dermis** is **dense irregular** connective tissue.",
+      "**Adipose tissue** also acts as an endocrine organ: it secretes **leptin**, which gives feedback about fat stores and **reduces appetite.** **Partly movable cartilaginous joints** are found between the **vertebrae.**"
+     ],
+     "keyPoints": [
+      "Cartilage: collagen in chondrin matrix.",
+      "Leptin from adipocytes reduces appetite.",
+      "Vertebral joints are cartilaginous; reticular dermis is dense irregular."
+     ],
+     "example": {
+      "problem": "Fat cells release a hormone that tells the brain fat reserves are adequate. Which hormone, and effect on appetite?",
+      "steps": [
+       "Adipose tissue secretes leptin.",
+       "Leptin signals fat stores and reduces appetite."
+      ],
+      "answer": "Leptin, appetite reduced"
+     },
+     "exercises": [
+      {
+       "prompt": "Cartilage has collagen fibers in a ________ matrix.",
+       "options": [
+        "chondrin",
+        "calcium phosphate",
+        "gelatin",
+        "blood"
+       ],
+       "correctIndex": 0,
+       "explanation": "Chondrin."
+      },
+      {
+       "prompt": "Which hormone from adipose tissue signals fat stores?",
+       "options": [
+        "Leptin",
+        "Ghrelin",
+        "Leucine",
+        "Insulin"
+       ],
+       "correctIndex": 0,
+       "explanation": "Leptin."
+      },
+      {
+       "prompt": "Where are partly movable cartilaginous joints found?",
+       "options": [
+        "Vertebral column",
+        "Skull",
+        "Elbow",
+        "Knee"
+       ],
+       "correctIndex": 0,
+       "explanation": "Between vertebrae."
+      },
+      {
+       "prompt": "The reticular layer of the dermis is ________.",
+       "options": [
+        "dense irregular connective tissue",
+        "simple squamous epithelium",
+        "adipose tissue",
+        "cartilage"
+       ],
+       "correctIndex": 0,
+       "explanation": "Dense irregular."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Matrix = ground substance + fibers;  collagen = strength;  Type I coarse, Type IV basal lamina"
+  },
+  {
+   "id": "muscle-nerve-and-skeleton",
+   "intro": "By the end of this lesson you will tell the muscle types apart, explain sarcomere contraction, describe neurons and recognise the main types of skeleton.",
+   "sections": [
+    {
+     "id": "muscle",
+     "title": "Muscle types and the sarcomere",
+     "body": [
+      "**Nervous and muscular tissues are excitable tissues.** The three muscle types are skeletal, cardiac and smooth. **Cardiac and smooth muscle are both involuntary**; smooth muscle has no cross-striations. **Smooth muscle forms the wall of the stomach and intestine** (and blood vessels and urinary bladder). **Purkinje fibers** are found in the **heart.**",
+      "A skeletal muscle fiber is built from myofibrils. The repeating arrangement of **actin and myosin filaments** is the **sarcomere**, the contractile unit. When a muscle **contracts**, the filaments slide: the **H zone shortens and the Z-lines move closer**, so the sarcomere shortens."
+     ],
+     "keyPoints": [
+      "Excitable tissues: nervous and muscle.",
+      "Cardiac and smooth muscle are involuntary; smooth is non-striated.",
+      "Sarcomere = actin + myosin; contraction shortens the H zone and moves Z-lines closer."
+     ],
+     "example": {
+      "problem": "A resting sarcomere is 2.5 µm long and shortens to 2.0 µm on contraction. By what percentage did it shorten?",
+      "steps": [
+       "Change = 2.5 − 2.0 = 0.5 µm.",
+       "0.5 ÷ 2.5 × 100 = 20."
+      ],
+      "answer": "20% shorter"
+     },
+     "exercises": [
+      {
+       "prompt": "Which tissues are excitable?",
+       "options": [
+        "Nervous and muscular",
+        "Epithelial and connective",
+        "Epithelial and nervous",
+        "Connective and muscular"
+       ],
+       "correctIndex": 0,
+       "explanation": "Nervous and muscle tissue are excitable."
+      },
+      {
+       "prompt": "What do cardiac and smooth muscle have in common?",
+       "options": [
+        "Both are involuntary",
+        "Both are voluntary",
+        "Both are striated",
+        "Both are attached to bone"
+       ],
+       "correctIndex": 0,
+       "explanation": "Both are involuntary."
+      },
+      {
+       "prompt": "Which muscle type is in the wall of the stomach and intestine?",
+       "options": [
+        "Smooth",
+        "Skeletal",
+        "Cardiac",
+        "None"
+       ],
+       "correctIndex": 0,
+       "explanation": "Smooth muscle."
+      },
+      {
+       "prompt": "The arrangement of actin and myosin in a muscle fiber forms a ________.",
+       "options": [
+        "sarcomere",
+        "sarcolemma",
+        "sarcoplasm",
+        "synapse"
+       ],
+       "correctIndex": 0,
+       "explanation": "The sarcomere."
+      },
+      {
+       "prompt": "A shortened H zone and closer Z-lines show a ________ myofibril.",
+       "options": [
+        "contracted",
+        "resting",
+        "scarred",
+        "stretched"
+       ],
+       "correctIndex": 0,
+       "explanation": "Filaments have slid together."
+      },
+      {
+       "prompt": "Purkinje fibers are found in the ________.",
+       "options": [
+        "heart",
+        "skull",
+        "elbow",
+        "skin"
+       ],
+       "correctIndex": 0,
+       "explanation": "They conduct impulses in the heart."
+      }
+     ]
+    },
+    {
+     "id": "nerve",
+     "title": "Neurons, synapses and receptors",
+     "body": [
+      "A **motor neuron** carries impulses from the **central nervous system to effector organs** (muscles and glands). Motor neurons have many dendrites and one axon, so they are **multipolar.** **Neurons connect to each other at synapses.**",
+      "The **epineurium** is a sheath of dense connective tissue around a **whole peripheral nerve.** **Merkel cells** in the skin are **touch (mechanoreceptor)** receptors."
+     ],
+     "keyPoints": [
+      "Motor neuron: CNS to effector; multipolar.",
+      "Synapse = junction between neurons.",
+      "Epineurium wraps the nerve; Merkel cells detect touch."
+     ],
+     "example": {
+      "problem": "A signal travels from the spinal cord to a leg muscle. Which neuron type carries it, and what is its shape?",
+      "steps": [
+       "Signals from the CNS to an effector travel on motor neurons.",
+       "Motor neurons have many dendrites and one axon: multipolar."
+      ],
+      "answer": "A multipolar motor neuron"
+     },
+     "exercises": [
+      {
+       "prompt": "Which neuron conducts impulses from the CNS to effector organs?",
+       "options": [
+        "Motor neuron",
+        "Sensory neuron",
+        "Interneuron",
+        "Afferent neuron"
+       ],
+       "correctIndex": 0,
+       "explanation": "Motor (efferent)."
+      },
+      {
+       "prompt": "Motor neurons are ________.",
+       "options": [
+        "multipolar",
+        "unipolar",
+        "bipolar",
+        "tripolar"
+       ],
+       "correctIndex": 0,
+       "explanation": "Many dendrites, one axon."
+      },
+      {
+       "prompt": "Neurons functionally connect at ________.",
+       "options": [
+        "synapses",
+        "dendrites",
+        "polar regions",
+        "connector endings"
+       ],
+       "correctIndex": 0,
+       "explanation": "Synapses."
+      },
+      {
+       "prompt": "The epineurium surrounds a ________.",
+       "options": [
+        "whole peripheral nerve",
+        "single nerve fiber",
+        "skeleton",
+        "muscle"
+       ],
+       "correctIndex": 0,
+       "explanation": "The entire nerve."
+      },
+      {
+       "prompt": "Merkel cells function as ________ receptors.",
+       "options": [
+        "touch",
+        "heat",
+        "cold",
+        "taste"
+       ],
+       "correctIndex": 0,
+       "explanation": "Light touch."
+      }
+     ]
+    },
+    {
+     "id": "skeleton",
+     "title": "Types of skeleton",
+     "body": [
+      "A **hydrostatic skeleton** uses fluid pressure against muscle. It is found in **sea anemones and worms**, including the earthworm (**Lumbricus**), which uses its fluid-filled coelom. The **sea anemone** has **circular muscle in the inner layer and longitudinal muscle in the outer layer.**",
+      "A **spider** combines an **exoskeleton** (protection) with **hydraulic (blood) pressure** to extend its legs. The human skeleton is an endoskeleton of 206 bones (80 axial + 126 appendicular)."
+     ],
+     "keyPoints": [
+      "Hydrostatic skeleton: anemones and worms (earthworm).",
+      "Anemone: circular inner, longitudinal outer.",
+      "Spider: exoskeleton plus hydraulic pressure."
+     ],
+     "example": {
+      "problem": "An animal has a soft body with no hard parts and moves by squeezing a fluid-filled cavity. What skeleton does it have?",
+      "steps": [
+       "No hard parts rules out exo- and endoskeleton.",
+       "Fluid pressure acting on muscle is a hydrostatic skeleton."
+      ],
+      "answer": "Hydrostatic skeleton"
+     },
+     "exercises": [
+      {
+       "prompt": "Which skeleton is found in sea anemones and worms?",
+       "options": [
+        "Hydrostatic",
+        "Chitinous exoskeleton",
+        "Bony endoskeleton",
+        "Cartilaginous endoskeleton"
+       ],
+       "correctIndex": 0,
+       "explanation": "Fluid pressure."
+      },
+      {
+       "prompt": "Lumbricus terrestris has a ________ skeleton.",
+       "options": [
+        "hydrostatic",
+        "bony",
+        "exo",
+        "cartilaginous"
+       ],
+       "correctIndex": 0,
+       "explanation": "Earthworm."
+      },
+      {
+       "prompt": "Which animal combines an exoskeleton with hydraulic pressure for movement?",
+       "options": [
+        "Spider",
+        "Earthworm",
+        "Sea anemone",
+        "Fish"
+       ],
+       "correctIndex": 0,
+       "explanation": "Spider."
+      },
+      {
+       "prompt": "A sea anemone has ________ muscle in its inner layer and ________ in its outer layer.",
+       "options": [
+        "circular / longitudinal",
+        "longitudinal / circular",
+        "circular / lateral",
+        "lateral / longitudinal"
+       ],
+       "correctIndex": 0,
+       "explanation": "Circular inner, longitudinal outer."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Sarcomere = actin + myosin;  motor neuron = multipolar;  hydrostatic skeleton = worms and anemones"
+  },
+  {
+   "id": "skin",
+   "intro": "By the end of this lesson you will name the skin layers, identify epidermal cells and derivatives and link skin glands to secretion types.",
+   "sections": [
+    {
+     "id": "layers",
+     "title": "Layers of the skin",
+     "body": [
+      "The skin has an **epidermis**, a **dermis** and a **subcutaneous layer (hypodermis).** The **epidermis comes from ectoderm.** The **dermis** is mainly **collagen**; its upper papillary part is loose and its **reticular layer is dense irregular** connective tissue. The epidermis and dermis are anchored by the **basement membrane.**"
+     ],
+     "keyPoints": [
+      "Epidermis, dermis, hypodermis.",
+      "Epidermis = ectoderm; dermis = collagen.",
+      "Basement membrane anchors them."
+     ],
+     "example": {
+      "problem": "List the skin layers from the outside inward.",
+      "steps": [
+       "Outermost is the epidermis.",
+       "Then the dermis.",
+       "Deepest is the subcutaneous layer (hypodermis)."
+      ],
+      "answer": "Epidermis, dermis, hypodermis"
+     },
+     "exercises": [
+      {
+       "prompt": "Which structure anchors the epidermis to the dermis?",
+       "options": [
+        "Basement membrane",
+        "Subcutaneous layer",
+        "Sebaceous gland",
+        "Nail"
+       ],
+       "correctIndex": 0,
+       "explanation": "Basement membrane."
+      },
+      {
+       "prompt": "The epidermis comes from which germ layer?",
+       "options": [
+        "Ectoderm",
+        "Mesoderm",
+        "Endoderm",
+        "None"
+       ],
+       "correctIndex": 0,
+       "explanation": "Ectoderm."
+      },
+      {
+       "prompt": "The dermis is mainly made of ________.",
+       "options": [
+        "collagen",
+        "keratin",
+        "fat",
+        "melanin"
+       ],
+       "correctIndex": 0,
+       "explanation": "Collagen."
+      }
+     ]
+    },
+    {
+     "id": "epidermis",
+     "title": "Epidermal cells and derivatives",
+     "body": [
+      "**Most cells in the epidermis are keratinocytes.** **Hair, hooves and nails are made from epidermal cells.** The **lunula** is the pale **half-moon at the base of the nail.** **Merkel cells** in the epidermis detect touch."
+     ],
+     "keyPoints": [
+      "Keratinocytes are the main epidermal cells.",
+      "Hair, hooves, nails come from the epidermis.",
+      "Lunula = half-moon at the nail base."
+     ],
+     "example": {
+      "problem": "Which layer would a hair follicle's keratinised hair shaft be traced back to?",
+      "steps": [
+       "Hair is a derivative of epidermal cells.",
+       "So its origin is the epidermis (ectoderm)."
+      ],
+      "answer": "The epidermis"
+     },
+     "exercises": [
+      {
+       "prompt": "Most cells in the epidermis are ________.",
+       "options": [
+        "keratinocytes",
+        "melanocytes",
+        "fibroblasts",
+        "adipocytes"
+       ],
+       "correctIndex": 0,
+       "explanation": "Keratinocytes."
+      },
+      {
+       "prompt": "Hooves and hairs are produced by cells of the ________.",
+       "options": [
+        "epidermis",
+        "dermis",
+        "subcutaneous layer",
+        "sebaceous gland"
+       ],
+       "correctIndex": 0,
+       "explanation": "Epidermis."
+      },
+      {
+       "prompt": "The semicircular area at the base of a nail is the ________.",
+       "options": [
+        "lunula",
+        "lanula",
+        "janular",
+        "lanular"
+       ],
+       "correctIndex": 0,
+       "explanation": "Lunula."
+      }
+     ]
+    },
+    {
+     "id": "skin-links",
+     "title": "Connecting the skin to glands and fat",
+     "body": [
+      "Skin glands connect to earlier topics: **sebaceous glands are holocrine**; **apocrine sweat glands** (armpit, genital area) give pheromonal odour; **eccrine sweat glands** are merocrine. The subcutaneous layer contains loose connective tissue and **fat (adipose) tissue**, which secretes leptin."
+     ],
+     "keyPoints": [
+      "Sebaceous = holocrine; apocrine sweat in armpit.",
+      "Hypodermis holds loose tissue and fat."
+     ],
+     "example": {
+      "problem": "A skin gland's whole cells break down to make an oily product. Name it and its mechanism.",
+      "steps": [
+       "Whole cells lost means holocrine.",
+       "The skin's oily gland is the sebaceous gland."
+      ],
+      "answer": "Sebaceous gland, holocrine"
+     },
+     "exercises": [
+      {
+       "prompt": "Sebaceous glands of the skin are ________.",
+       "options": [
+        "holocrine",
+        "merocrine",
+        "apocrine",
+        "endocrine"
+       ],
+       "correctIndex": 0,
+       "explanation": "Holocrine."
+      },
+      {
+       "prompt": "Which skin glands are in the armpit and give pheromonal odour?",
+       "options": [
+        "Apocrine sweat glands",
+        "Eccrine glands",
+        "Sebaceous glands",
+        "Ceruminous glands"
+       ],
+       "correctIndex": 0,
+       "explanation": "Apocrine."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Epidermis = ectoderm, keratinocytes;  dermis = collagen"
+  },
+  {
+   "id": "digestion-and-nutrition",
+   "intro": "By the end of this lesson you will link enzymes to foods, explain protein digestion, recall appetite hormones and match vitamins to deficiencies.",
+   "sections": [
+    {
+     "id": "enzymes",
+     "title": "Digestive enzymes",
+     "body": [
+      "The main classes of digestive enzyme are **proteases** (proteins), **carbohydrases** (carbohydrates) and **lipases** (fats). **Amylases** digest starch. **Peptidases** split short peptides into amino acids, while proteases split proteins. Nucleosidases are not a major class."
+     ],
+     "keyPoints": [
+      "Proteases = protein; carbohydrases = carbohydrate; lipases = fat.",
+      "Amylase = starch."
+     ],
+     "example": {
+      "problem": "A meal of bread, egg and butter: which enzyme classes act on each?",
+      "steps": [
+       "Bread is starch: amylase (a carbohydrase).",
+       "Egg is protein: protease.",
+       "Butter is fat: lipase."
+      ],
+      "answer": "Carbohydrase, protease, lipase"
+     },
+     "exercises": [
+      {
+       "prompt": "Which is NOT a major class of digestive enzyme?",
+       "options": [
+        "Nucleosidases",
+        "Proteases",
+        "Carbohydrases",
+        "Lipases"
+       ],
+       "correctIndex": 0,
+       "explanation": "Not major."
+      },
+      {
+       "prompt": "Enzymes that break down starch are ________.",
+       "options": [
+        "amylases",
+        "proteases",
+        "lipases",
+        "triglycerides"
+       ],
+       "correctIndex": 0,
+       "explanation": "Amylases."
+      },
+      {
+       "prompt": "Which enzymes digest proteins?",
+       "options": [
+        "Proteases",
+        "Amylases",
+        "Lipases",
+        "Carbohydrases"
+       ],
+       "correctIndex": 0,
+       "explanation": "Proteases."
+      }
+     ]
+    },
+    {
+     "id": "stomach",
+     "title": "Protein digestion and the stomach",
+     "body": [
+      "**Digestion of protein starts in the stomach.** **HCl activates pepsinogen** into pepsin and provides the **acid environment** pepsin needs."
+     ],
+     "keyPoints": [
+      "Protein digestion begins in the stomach.",
+      "HCl: activates pepsinogen, sets acid pH."
+     ],
+     "example": {
+      "problem": "If the stomach made no HCl, what would happen to pepsin?",
+      "steps": [
+       "HCl converts pepsinogen to pepsin.",
+       "Without it, little pepsin forms and the pH is wrong, so protein digestion would be poor."
+      ],
+      "answer": "Protein digestion would be poor"
+     },
+     "exercises": [
+      {
+       "prompt": "Where does protein digestion start?",
+       "options": [
+        "Stomach",
+        "Mouth",
+        "Large intestine",
+        "Colon"
+       ],
+       "correctIndex": 0,
+       "explanation": "Stomach."
+      },
+      {
+       "prompt": "How does HCl help protein digestion?",
+       "options": [
+        "Activates pepsinogen and gives acidity",
+        "Cleaves peptide bonds at the ends",
+        "Makes lipase",
+        "Absorbs amino acids"
+       ],
+       "correctIndex": 0,
+       "explanation": "Activates pepsinogen."
+      }
+     ]
+    },
+    {
+     "id": "appetite",
+     "title": "Hormones of appetite",
+     "body": [
+      "**Ghrelin** from the stomach and upper intestine **stimulates appetite** when the stomach is empty (the hunger hormone). After a meal **CCK (cholecystokinin) and peptide YY reduce appetite.** Leptin from fat also reduces appetite."
+     ],
+     "keyPoints": [
+      "Ghrelin = hunger.",
+      "CCK, peptide YY, leptin reduce appetite."
+     ],
+     "example": {
+      "problem": "Two hours after eating, a person feels hungry. Which hormone is rising?",
+      "steps": [
+       "The stomach is emptying.",
+       "Ghrelin rises when it is empty."
+      ],
+      "answer": "Ghrelin"
+     },
+     "exercises": [
+      {
+       "prompt": "Which hormone is made when there is no food and stimulates appetite?",
+       "options": [
+        "Ghrelin",
+        "CCK",
+        "Peptide YY",
+        "Leptin"
+       ],
+       "correctIndex": 0,
+       "explanation": "Ghrelin."
+      },
+      {
+       "prompt": "Which hormone reduces appetite after a meal?",
+       "options": [
+        "Peptide YY",
+        "Ghrelin",
+        "Amylase",
+        "Pepsin"
+       ],
+       "correctIndex": 0,
+       "explanation": "Peptide YY (and CCK)."
+      }
+     ]
+    },
+    {
+     "id": "vitamins",
+     "title": "Vitamins and minerals",
+     "body": [
+      "**Riboflavin is vitamin B2** and **ascorbic acid (vitamin C)** is water-soluble. **Vitamin D deficiency causes rickets in children and osteomalacia in adults.** **Vitamin B6 deficiency can cause glossitis** (sore tongue); **beriberi is B1 deficiency.** **Zinc, iron, iodine and copper are trace elements**; **magnesium is a macromineral.**"
+     ],
+     "keyPoints": [
+      "B2 riboflavin; C water-soluble.",
+      "Vit D: rickets (child), osteomalacia (adult).",
+      "Trace: Zn, Fe, I, Cu; Mg is macro."
+     ],
+     "example": {
+      "problem": "A child has soft, bowed bones. Which vitamin deficiency, and what is the adult form called?",
+      "steps": [
+       "Soft bowed bones in a child is rickets.",
+       "It is caused by low vitamin D.",
+       "In adults it is osteomalacia."
+      ],
+      "answer": "Vitamin D; osteomalacia"
+     },
+     "exercises": [
+      {
+       "prompt": "Riboflavin is vitamin ________.",
+       "options": [
+        "B2",
+        "B1",
+        "B3",
+        "B6"
+       ],
+       "correctIndex": 0,
+       "explanation": "B2."
+      },
+      {
+       "prompt": "Vitamin D deficiency in adults causes ________.",
+       "options": [
+        "osteomalacia",
+        "rickets",
+        "scurvy",
+        "beriberi"
+       ],
+       "correctIndex": 0,
+       "explanation": "Osteomalacia."
+      },
+      {
+       "prompt": "Vitamin B6 deficiency can lead to ________.",
+       "options": [
+        "glossitis",
+        "beriberi",
+        "tooth decay",
+        "fever"
+       ],
+       "correctIndex": 0,
+       "explanation": "Glossitis."
+      },
+      {
+       "prompt": "Which is NOT a trace element?",
+       "options": [
+        "Magnesium",
+        "Zinc",
+        "Iron",
+        "Iodine"
+       ],
+       "correctIndex": 0,
+       "explanation": "Macromineral."
+      },
+      {
+       "prompt": "Ascorbic acid is a ________ vitamin.",
+       "options": [
+        "water-soluble",
+        "fat-soluble",
+        "oil-soluble",
+        "none"
+       ],
+       "correctIndex": 0,
+       "explanation": "Water-soluble."
+      }
+     ]
+    },
+    {
+     "id": "feeding",
+     "title": "Feeding and intracellular digestion",
+     "body": [
+      "**Microphagous feeders** eat small particles (the **acorn worm**). **Amoeba and Paramecium** digest food **inside food vacuoles** (intracellular digestion), while **snakes** digest in a gut cavity (extracellular). **Platelets** are the smallest blood cells listed."
+     ],
+     "keyPoints": [
+      "Microphagous = small particles.",
+      "Protozoa digest in food vacuoles.",
+      "Platelets are smallest."
+     ],
+     "example": {
+      "problem": "A single-celled organism engulfs food and digests it in a vacuole. Intracellular or extracellular?",
+      "steps": [
+       "Digestion inside a vacuole is within the cell."
+      ],
+      "answer": "Intracellular"
+     },
+     "exercises": [
+      {
+       "prompt": "Which is a microphagous feeder?",
+       "options": [
+        "Acorn worm",
+        "Tapeworm",
+        "Hookworm",
+        "Liver fluke"
+       ],
+       "correctIndex": 0,
+       "explanation": "Acorn worm."
+      },
+      {
+       "prompt": "Where do Amoeba and Paramecium digest food?",
+       "options": [
+        "Food vacuoles",
+        "A stomach",
+        "A gut cavity",
+        "Salivary glands"
+       ],
+       "correctIndex": 0,
+       "explanation": "Food vacuoles."
+      },
+      {
+       "prompt": "Which is the smallest of these blood cells?",
+       "options": [
+        "Platelets",
+        "Erythrocytes",
+        "Monocytes",
+        "Lymphocytes"
+       ],
+       "correctIndex": 0,
+       "explanation": "Platelets."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Protease = protein;  amylase = starch;  ghrelin = hunger;  rickets (child) / osteomalacia (adult)"
+  }
+ ]
+}

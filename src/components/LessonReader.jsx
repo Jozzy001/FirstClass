@@ -94,9 +94,12 @@ export default function LessonReader({ course, topic, lesson, prevTopic, nextTop
 
           {section.figure && (
             <figure className="my-6" data-testid="lesson-figure">
-              <img src={`${import.meta.env.BASE_URL}figures/${section.figure.file}`} alt={section.figure.alt}
-                   loading="lazy" className="w-full max-w-xl mx-auto rounded-lg border border-line bg-white" />
-              {section.figure.caption && <figcaption className="text-[13px] text-graphite/60 text-center mt-2">{section.figure.caption}</figcaption>}
+              <div className="overflow-x-auto rounded-lg border border-line bg-white" data-testid="figure-scroll">
+                <img src={`${import.meta.env.BASE_URL}figures/${section.figure.file}`} alt={section.figure.alt}
+                     loading="lazy" className="block w-full min-w-[640px] sm:min-w-0 sm:max-w-xl sm:mx-auto" />
+              </div>
+              <p className="text-[12px] text-graphite/50 text-center mt-1.5 sm:hidden">Swipe sideways to see the whole diagram</p>
+              {section.figure.caption && <figcaption className="text-[13px] text-graphite/60 text-center mt-1">{section.figure.caption}</figcaption>}
             </figure>
           )}
 
