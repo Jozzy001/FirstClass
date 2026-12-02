@@ -4,6 +4,7 @@ import { doc, setDoc } from 'firebase/firestore'
 import { db } from '../lib/firebase.js'
 import { useAuth } from '../context/AuthContext.jsx'
 import { getCourse } from '../data/courseData.js'
+import { ENS211 } from '../data/ens211_meta.js'
 
 // Placeholder catalog — swap for a Firestore `courses` query, filtered
 // by the student's faculty (with an option to add courses outside it,
@@ -22,6 +23,7 @@ const COURSE_CATALOG = [
   { code: 'PHY101', title: 'General Physics I', faculty: 'Sciences' },
   { code: 'CHM101', title: 'General Chemistry I', faculty: 'Sciences' },
   { code: 'ENG102', title: 'Engineering Drawing', faculty: 'Engineering' },
+  { code: ENS211.code, title: ENS211.title, faculty: ENS211.faculty, dept: ENS211.dept },
   // Actuarial Science, 100 level (content to be added)
   { code: 'GST111', title: 'Communication in English', faculty: 'General Studies', dept: 'Actuarial Science · 1st semester' },
   { code: 'GST112', title: 'Nigerian Peoples and Culture', faculty: 'General Studies', dept: 'Actuarial Science · 1st semester' },

@@ -1,4 +1,4 @@
-import { getLesson, courseHasLessons } from './lessons.js'
+import { getLessonSections, courseHasLessons } from './lessons.js'
 import { getLessonAnswers, getStudied, getTopicStats } from './store.js'
 
 /**
@@ -19,14 +19,16 @@ export function getCourseProgress(course) {
   let nextTopic = null
 
   for (const topic of course.topics) {
-    const lesson = getLesson(course.code, topic.id)
+    const lesson = getLessonSections(course.code, topic.id)
     let tDone = 0
     let tTotal = 0
     if (lesson) {
-      for (const s of lesson.sections) {
+      for (const s of lesson) {
         tTotal += 1
         const rec = answers[`${course.code}::${topic.id}::${s.id}`] || {}
-        if (s.exercises.every((_, i) => rec[i])) tDone += 1
+        let all = true
+        for (let i = 0; i < s.exerciseCount; i++) if (!rec[i]) { all = false; break }
+        if (all) tDone += 1
       }
     } else {
       tTotal = 1

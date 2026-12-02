@@ -1,10 +1,13 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
-import { getCourse } from '../data/courseData.js'
+import { getCourse, loadCourseQuestions } from '../data/courseData.js'
+import { useLoaded } from '../lib/useLoaded.js'
+import LoadingBlock from '../components/LoadingBlock.jsx'
 import { buildTest, scoreTest, TEST_MINUTES, TEST_SIZE } from '../lib/testEngine.js'
 import { scoreToGrade } from '../lib/grading.js'
 import { useCountUp } from '../lib/useMotion.js'
 import { recordTest, saveDraft, loadDraft, clearDraft } from '../lib/store.js'
+import { QuestionImage, OptionBody } from '../components/QuestionMedia.jsx'
 
 const LIMIT_MS = TEST_MINUTES * 60 * 1000
 
@@ -15,7 +18,10 @@ function formatClock(ms) {
 
 export default function Test() {
   const { code } = useParams()
-  const course = getCourse(code)
+  const meta = getCourse(code)
+  // the question bank is downloaded when the test page opens (not with the first page load)
+  const loaded = useLoaded(meta ? () => loadCourseQuestions(code) : null, code)
+  const course = loaded.data || null
 
   // questions are looked up by id when resuming a saved test
   const questionIndex = useMemo(() => {
@@ -73,7 +79,7 @@ export default function Test() {
     saveDraft(course.code, { ids: questions.map((q) => q.id), answers, flags, current, startedAt })
   }, [phase, course, questions, answers, flags, current, startedAt])
 
-  if (!course) {
+  if (!meta) {
     return (
       <div className="max-w-[720px] mx-auto px-5 sm:px-7 py-16 text-center">
         <p className="text-graphite/60">This course isn't loaded yet.</p>
@@ -81,6 +87,7 @@ export default function Test() {
       </div>
     )
   }
+  if (!course) return <LoadingBlock state={loaded} label="Loading the test" />
 
   const totalAvailable = course.topics.reduce((s, t) => s + t.questions.length, 0)
 
@@ -284,10 +291,11 @@ export default function Test() {
                 <div key={question.id} className="bg-white border border-line rounded-lg p-5">
                   <div className="font-mono text-[11px] text-cobalt-deep mb-2">{question.topicTitle}</div>
                   <div className="text-[15px] font-medium mb-3 whitespace-pre-wrap">{question.prompt}</div>
+                  <QuestionImage question={question} />
                   <div className="text-sm space-y-1.5">
                     <div className="rounded px-3 py-2 bg-mint-pale">
                       <span className="font-mono text-xs mr-2">{String.fromCharCode(65 + question.correctIndex)}</span>
-                      {question.options[question.correctIndex]}
+                      <OptionBody opt={question.options[question.correctIndex]} letter={String.fromCharCode(65 + question.correctIndex)} compact className="inline-block align-top" />
                       <span className="text-mint font-medium ml-2">correct</span>
                     </div>
                     <div className="rounded px-3 py-2 bg-rose-pale">
@@ -296,7 +304,7 @@ export default function Test() {
                       ) : (
                         <>
                           <span className="font-mono text-xs mr-2">{String.fromCharCode(65 + chosen)}</span>
-                          {question.options[chosen]}
+                          <OptionBody opt={question.options[chosen]} letter={String.fromCharCode(65 + chosen)} compact className="inline-block align-top" />
                           <span className="text-rose font-medium ml-2">your answer</span>
                         </>
                       )}
@@ -348,6 +356,8 @@ export default function Test() {
           </button>
         </div>
 
+        <QuestionImage question={q} />
+
         <div className="space-y-2.5">
           {q.options.map((opt, i) => (
             <button
@@ -364,7 +374,7 @@ export default function Test() {
               >
                 {String.fromCharCode(65 + i)}
               </span>
-              <span>{opt}</span>
+              <OptionBody opt={opt} letter={String.fromCharCode(65 + i)} />
             </button>
           ))}
         </div>

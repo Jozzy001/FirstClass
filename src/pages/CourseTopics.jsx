@@ -76,7 +76,7 @@ export default function CourseTopics() {
                   return (
                     <>
                       {status && <span className={st.state === 'done' ? 'text-mint font-medium' : ''}>{status} · </span>}
-                      {topic.questions.length} practice question{topic.questions.length === 1 ? '' : 's'}
+                      {topic.questionCount} practice question{topic.questionCount === 1 ? '' : 's'}
                     </>
                   )
                 })()}

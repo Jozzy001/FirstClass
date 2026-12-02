@@ -1,8 +1,10 @@
 import React, { useEffect } from 'react'
 import { useParams, Link } from 'react-router-dom'
-import { getCourse } from '../data/courseData.js'
+import { getCourse, loadCourseNotes } from '../data/courseData.js'
 import { markStudied } from '../lib/store.js'
-import { getLesson } from '../lib/lessons.js'
+import { topicHasLesson, loadLesson } from '../lib/lessons.js'
+import { useLoaded } from '../lib/useLoaded.js'
+import LoadingBlock from '../components/LoadingBlock.jsx'
 import LessonReader from '../components/LessonReader.jsx'
 
 export default function Reader() {
@@ -10,6 +12,11 @@ export default function Reader() {
   const course = getCourse(code)
   const topicIndex = course?.topics.findIndex((t) => t.id === topicId) ?? -1
   const topic = topicIndex >= 0 ? course.topics[topicIndex] : null
+
+  // Only what this topic needs is downloaded: the full lesson, or (no lesson) the short notes.
+  const hasLesson = !!topic && topicHasLesson(course.code, topic.id)
+  const lessonState = useLoaded(topic && hasLesson ? () => loadLesson(course.code, topic.id) : null, `${code}/${topicId}`)
+  const notesState = useLoaded(topic && !hasLesson ? () => loadCourseNotes(course.code) : null, code)
 
   useEffect(() => {
     if (course && topic) markStudied(course.code, topic.id)
@@ -27,12 +34,19 @@ export default function Reader() {
   const prevTopic = topicIndex > 0 ? course.topics[topicIndex - 1] : null
   const nextTopic = topicIndex < course.topics.length - 1 ? course.topics[topicIndex + 1] : null
 
-  const lesson = getLesson(course.code, topic.id)
-  if (lesson) {
+  if (hasLesson) {
+    const lesson = lessonState.data
+    if (!lesson) {
+      // a lesson the index lists but the file lacks should never happen; show the retry message, not a spinner forever
+      const broken = lessonState.status === 'ready' ? { status: 'error', retry: () => window.location.reload() } : lessonState
+      return <LoadingBlock state={broken} label="Loading the lesson" />
+    }
     return <LessonReader key={topic.id} course={course} topic={topic} lesson={lesson} prevTopic={prevTopic} nextTopic={nextTopic} />
   }
 
-  const paragraphs = topic.notes.split('\n\n').filter((p) => !p.startsWith('KEY FORMULA'))
+  const fullTopic = notesState.data?.topics.find((t) => t.id === topic.id)
+  if (!fullTopic) return <LoadingBlock state={notesState} label="Loading the notes" />
+  const paragraphs = fullTopic.notes.split('\n\n').filter((p) => !p.startsWith('KEY FORMULA'))
 
   return (
     <div className="max-w-[820px] mx-auto px-7 py-10">
@@ -58,12 +72,12 @@ export default function Reader() {
             </p>
           ))}
 
-          {topic.keyFormula && (
+          {fullTopic.keyFormula && (
             <div className="bg-graphite text-white rounded-lg px-6 py-5 my-8">
               <div className="text-flame text-[11px] font-mono uppercase tracking-wide mb-2">
                 Key formula
               </div>
-              <div className="font-mono text-lg">{topic.keyFormula}</div>
+              <div className="font-mono text-lg">{fullTopic.keyFormula}</div>
             </div>
           )}
 

@@ -4,7 +4,10 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "build-indexes": "node scripts/build-indexes.mjs",
+    "predev": "node scripts/build-indexes.mjs",
     "dev": "vite",
+    "prebuild": "node scripts/build-indexes.mjs",
     "build": "vite build",
     "preview": "vite preview"
   },

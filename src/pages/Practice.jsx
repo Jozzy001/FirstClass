@@ -1,12 +1,19 @@
 import React, { useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
-import { getCourse } from '../data/courseData.js'
+import { getCourse, loadCourseQuestions } from '../data/courseData.js'
+import { useLoaded } from '../lib/useLoaded.js'
+import LoadingBlock from '../components/LoadingBlock.jsx'
 import { recordTopicPractice } from '../lib/store.js'
 import { useCountUp } from '../lib/useMotion.js'
+import { QuestionImage, OptionBody } from '../components/QuestionMedia.jsx'
 
 export default function Practice() {
   const { code, topicId } = useParams()
-  const course = getCourse(code)
+  const meta = getCourse(code)
+  const metaTopic = meta?.topics.find((t) => t.id === topicId)
+  // this course's question bank is downloaded when practice opens (not with the first page load)
+  const loaded = useLoaded(metaTopic ? () => loadCourseQuestions(code) : null, code)
+  const course = loaded.data || null
   const topic = course?.topics.find((t) => t.id === topicId)
 
   const [qIndex, setQIndex] = useState(0)
@@ -15,7 +22,7 @@ export default function Practice() {
   const [finished, setFinished] = useState(false)
   const percentShown = useCountUp(finished && topic?.questions.length ? Math.round((correctCount / topic.questions.length) * 100) : 0, { duration: 1000 })
 
-  if (!course || !topic) {
+  if (!meta || !metaTopic) {
     return (
       <div className="max-w-[720px] mx-auto px-7 py-16 text-center">
         <p className="text-graphite/60">Topic not found.</p>
@@ -23,6 +30,8 @@ export default function Practice() {
       </div>
     )
   }
+
+  if (!course || !topic) return <LoadingBlock state={loaded} label="Loading questions" />
 
   if (topic.questions.length === 0) {
     return (
@@ -97,6 +106,7 @@ export default function Practice() {
         <div className="font-display text-lg font-semibold mb-6 leading-relaxed whitespace-pre-wrap">
           {question.prompt}
         </div>
+        <QuestionImage question={question} />
 
         <div className="space-y-2.5">
           {question.options.map((opt, i) => {
@@ -110,12 +120,12 @@ export default function Practice() {
               <button
                 key={i}
                 onClick={() => handleSelect(i)}
-                className={`press w-full flex items-center gap-3.5 border rounded-lg px-4 py-3.5 text-left text-sm transition-colors ${cls} ${selected !== null && isSelected && !isCorrect ? 'shake' : ''}`}
+                className={`press w-full flex items-center gap-3.5 border rounded-lg px-4 py-3.5 text-left text-sm transition-colors min-h-[48px] ${cls} ${selected !== null && isSelected && !isCorrect ? 'shake' : ''}`}
               >
                 <span className="w-6 h-6 rounded flex items-center justify-center font-mono text-xs border border-line flex-shrink-0">
                   {String.fromCharCode(65 + i)}
                 </span>
-                <span className="flex-1">{opt}</span>
+                <OptionBody opt={opt} letter={String.fromCharCode(65 + i)} />
                 {selected !== null && isCorrect && <span className="text-mint font-bold pop-now" aria-hidden="true">✓</span>}
                 {selected !== null && isSelected && !isCorrect && <span className="text-rose font-bold" aria-hidden="true">✗</span>}
               </button>

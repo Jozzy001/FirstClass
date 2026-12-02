@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext.jsx'
 import { getCourse } from '../data/courseData.js'
 import { getCourseProgress } from '../lib/progress.js'
-import { getLesson } from '../lib/lessons.js'
+import { topicHasLesson } from '../lib/lessons.js'
 import { reducedMotion, useCountUp } from '../lib/useMotion.js'
 import { getMotionChoice, setMotionChoice, systemPrefersReduced } from '../lib/motionPref.js'
 import { calculateGPA, classify, findWeakTopics, overallAccuracy, scoreToGrade } from '../lib/grading.js'
@@ -92,7 +92,7 @@ export default function Dashboard() {
     if (activity.last && mine.has(activity.last.courseCode)) {
       const c = getCourse(activity.last.courseCode)
       const t = c?.topics.find((x) => x.id === activity.last.topicId)
-      if (c && t) resume = { courseCode: c.code, topicId: t.id, topicTitle: t.title, kind: activity.last.kind, hasLesson: !!getLesson(c.code, t.id) }
+      if (c && t) resume = { courseCode: c.code, topicId: t.id, topicTitle: t.title, kind: activity.last.kind, hasLesson: topicHasLesson(c.code, t.id) }
     }
 
     return {

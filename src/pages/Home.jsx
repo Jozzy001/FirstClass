@@ -33,7 +33,7 @@ const FAQ = [
 export default function Home() {
   const courses = getAllCourses()
   const topicCount = courses.reduce((s, c) => s + c.topics.length, 0)
-  const questionCount = courses.reduce((s, c) => s + c.topics.reduce((a, t) => a + t.questions.length, 0), 0)
+  const questionCount = courses.reduce((s, c) => s + c.topics.reduce((a, t) => a + t.questionCount, 0), 0)
 
   return (
     <div>
