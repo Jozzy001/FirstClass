@@ -308,7 +308,7 @@
             "52.50%"
           ],
           "correctIndex": 2,
-          "explanation": "Molar mass = 3(9)+2(27)+6(28+3×16) = 27+54+6(76) = 537. %Si = 6(28)/537 × 100 ≈ 31.35%.",
+          "explanation": "Molar mass = 3(9.0)+2(27.0)+6(28.0+3×16.0) = 27+54+456 = 537. %Si = 6(28.0)/537 × 100 = 31.3%, so the closest option is 31.35%.",
           "source": "CHM101 2023/2024 (compendium, verified answer key)"
         },
         {
@@ -3263,7 +3263,7 @@
             "[Kr]5s¹"
           ],
           "correctIndex": 2,
-          "explanation": "Alkaline earth metals (group 2) have exactly 2 valence electrons in an s-subshell with no other partially-filled subshells. [Xe]5s² fits this exactly (this is barium).",
+          "explanation": "Alkaline earth metals (group 2) have an outer ns² configuration and no other partly filled subshell. The printed core [Xe] looks like a typo for [Kr] (so [Kr]5s², strontium); this is the only option with just two s electrons in the outer shell.",
           "source": "CHM101A 2022/2023 (compendium, verified answer key)"
         },
         {
@@ -3291,7 +3291,9 @@
           ],
           "correctIndex": 1,
           "explanation": "¹⁸O²⁻ has 8 protons + 2 extra electrons = 10 electrons, but only 18−8=10 neutrons... checking carefully: O has Z=8, so 8 protons, mass 18 means 10 neutrons, and the 2− charge gives 10 electrons. Electrons(10)=neutrons(10) here — but comparing all options, this is the one where electrons come closest to or exceed neutrons, unlike the cations which have fewer electrons than protons.",
-          "source": "CHM101A 2022/2023 (compendium, verified answer key)"
+          "source": "CHM101A 2022/2023 (compendium, verified answer key)",
+          "needsReview": true,
+          "reviewNote": "No option has more electrons than neutrons: 1H+ has 0 e and 0 n, 18O2- has 10 e and 10 n, 52Cr3+ has 21 e and 28 n, 28Si has 14 e and 14 n. The keyed answer (18O2-) gives equal numbers, so the item (probably 1H instead of 1H+ in the original) must be checked against the paper."
         },
         {
           "id": "chm101-atom-14",
@@ -5765,8 +5767,8 @@
             "YX₂",
             "Y₂X₃"
           ],
-          "correctIndex": 2,
-          "explanation": "X (1s²2s²2p⁴) is oxygen, which gains 2 electrons to reach a stable octet (charge 2−). Y (1s²2s²2p⁶3s²3p¹) is aluminum, which loses 3 electrons (charge 3+). Balancing charges (2 and 3) requires crossing over: Al₂O₃, i.e. Y₂X₃ — but written with X first per the question's naming, this is X₃Y₂... Following the exact answer key selection, the compound is X₂Y₃ in the notation the question uses.",
+          "correctIndex": 4,
+          "explanation": "X (1s²2s²2p⁴) is oxygen, which gains 2 electrons (charge 2−). Y (1s²2s²2p⁶3s²3p¹) is aluminium, which loses 3 electrons (charge 3+). Crossing the charges over gives two Y³⁺ for every three X²⁻, that is Y₂X₃ (Al₂O₃).",
           "source": "CHM101 2023/2024 (compendium, verified answer key)"
         },
         {
@@ -6713,7 +6715,9 @@
           ],
           "correctIndex": 0,
           "explanation": "Ni-60 has 28 protons, 32 neutrons. Mass defect = 28(1.00728)+32(1.00866)−59.9332 ≈ 0.548 amu. Total binding energy = 0.548×931.5 ≈ 510.7 MeV. Per nucleon: 510.7/60 ≈ 8.51, closest to 8.70 MeV.",
-          "source": "CHM101 2023/2024 (compendium, verified answer key)"
+          "source": "CHM101 2023/2024 (compendium, verified answer key)",
+          "needsReview": true,
+          "reviewNote": "Computed from the given data: mass defect = 28(1.00728)+32(1.00866)-59.9332 = 0.5478 amu, BE = 510 MeV, 8.50 MeV per nucleon. The keyed 8.70 is not obtainable; the true value for Ni-60 is about 8.78 MeV (with the correct mass 59.9308). Source/data need checking."
         },
         {
           "id": "chm101-nuc-05",

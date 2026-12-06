@@ -1,2368 +1,2423 @@
 {
- "courseCode": "BOT101",
- "topics": [
-  {
-   "id": "cells-and-microscopy",
-   "intro": "This lesson starts with what a cell is and ends with how plant, animal and bacterial cells differ. No background needed.",
-   "sections": [
+  "courseCode": "BOT101",
+  "topics": [
     {
-     "id": "cell-basics",
-     "title": "What is a cell, and how small is small?",
-     "body": [
-      "A **cell** is the smallest unit of life that can carry out all the activities of a living thing. Your body, a mango tree and a bacterium are all made of cells. Some living things, such as bacteria, are a single cell. Others, like humans, are made of trillions.",
-      "The **cell theory** has three simple ideas: (1) all living things are made of one or more cells, (2) the cell is the basic unit of structure and function, and (3) all cells come from cells that already existed.",
-      "Cells are too small to see with the naked eye, so biologists use tiny units. Remember this ladder: **1 mm = 1,000 µm** (micrometres) and **1 µm = 1,000 nm** (nanometres). To go from a bigger unit to a smaller one, multiply. To go the other way, divide."
-     ],
-     "keyPoints": [
-      "Cell theory: living things are made of cells; the cell is the basic unit; cells come from cells.",
-      "1 mm = 1,000 µm; 1 µm = 1,000 nm."
-     ],
-     "example": {
-      "problem": "Convert 0.5 mm into micrometres (µm).",
-      "steps": [
-       "We are going from a bigger unit (mm) to a smaller one (µm), so we multiply.",
-       "1 mm = 1,000 µm, so 0.5 mm = 0.5 × 1,000 µm.",
-       "0.5 × 1,000 = 500."
+      "id": "cells-and-microscopy",
+      "intro": "This lesson starts with what a cell is and ends with how plant, animal and bacterial cells differ. No background needed.",
+      "sections": [
+        {
+          "id": "cell-basics",
+          "title": "What is a cell, and how small is small?",
+          "body": [
+            "A **cell** is the smallest unit of life that can carry out all the activities of a living thing. Your body, a mango tree and a bacterium are all made of cells. Some living things, such as bacteria, are a single cell. Others, like humans, are made of trillions.",
+            "The **cell theory** has three simple ideas: (1) all living things are made of one or more cells, (2) the cell is the basic unit of structure and function, and (3) all cells come from cells that already existed.",
+            "Cells are too small to see with the naked eye, so biologists use tiny units. Remember this ladder: **1 mm = 1,000 µm** (micrometres) and **1 µm = 1,000 nm** (nanometres). To go from a bigger unit to a smaller one, multiply. To go the other way, divide."
+          ],
+          "keyPoints": [
+            "Cell theory: living things are made of cells; the cell is the basic unit; cells come from cells.",
+            "1 mm = 1,000 µm; 1 µm = 1,000 nm."
+          ],
+          "example": {
+            "problem": "Convert 0.5 mm into micrometres (µm).",
+            "steps": [
+              "We are going from a bigger unit (mm) to a smaller one (µm), so we multiply.",
+              "1 mm = 1,000 µm, so 0.5 mm = 0.5 × 1,000 µm.",
+              "0.5 × 1,000 = 500."
+            ],
+            "answer": "500 µm"
+          },
+          "exercises": [
+            {
+              "prompt": "Which of these is NOT part of the cell theory?",
+              "options": [
+                "All living things are made of cells",
+                "The cell is the basic unit of life",
+                "All cells come from pre-existing cells",
+                "All cells have a cell wall"
+              ],
+              "correctIndex": 3,
+              "explanation": "Cell walls are found in plants, fungi and bacteria, but animal cells have none. It is not part of the cell theory."
+            },
+            {
+              "prompt": "Convert 2.5 mm into µm.",
+              "options": [
+                "25 µm",
+                "250 µm",
+                "2,500 µm",
+                "25,000 µm"
+              ],
+              "correctIndex": 2,
+              "explanation": "Going from mm to µm we multiply by 1,000: 2.5 × 1,000 = 2,500 µm.",
+              "hint": "1 mm is 1,000 µm."
+            }
+          ]
+        },
+        {
+          "id": "light-microscope",
+          "title": "The light microscope and magnification",
+          "body": [
+            "A **compound light microscope** uses glass lenses and light to make small things look bigger. Learn its main parts and what each one does:",
+            "**Eyepiece (ocular lens):** the lens you look through. **Objective lenses:** the lenses closest to the specimen, usually low, medium and high power. **Stage:** the flat platform that holds the slide, with clips to keep it still. **Condenser:** focuses light on the specimen. **Light source:** the lamp or mirror at the bottom. **Coarse and fine adjustment knobs:** the two focusing knobs. Use coarse first to bring the image into view, then fine to make it sharp.",
+            "**Total magnification = eyepiece power × objective power.** If the eyepiece is ×10 and the objective is ×40, the specimen looks 10 × 40 = 400 times larger.",
+            "An **electron microscope** is different. It uses a beam of electrons from an electron gun instead of light, and it can show much finer detail. A light microscope has no electron gun. In **fluorescence microscopy** the specimen is stained with a dye that absorbs light and then gives it off again at a longer wavelength."
+          ],
+          "keyPoints": [
+            "Total magnification = eyepiece power × objective power.",
+            "Coarse knob first, fine knob to sharpen.",
+            "Electron gun = electron microscope, not a light microscope."
+          ],
+          "example": {
+            "problem": "A student uses a ×10 eyepiece and a ×20 objective lens. What is the total magnification?",
+            "steps": [
+              "Write the rule: total magnification = eyepiece × objective.",
+              "Put in the numbers: 10 × 20.",
+              "Multiply: 200."
+            ],
+            "answer": "×200"
+          },
+          "exercises": [
+            {
+              "prompt": "A microscope has a ×10 eyepiece and a ×40 objective. What is the total magnification?",
+              "options": [
+                "×4",
+                "×50",
+                "×400",
+                "×4,000"
+              ],
+              "correctIndex": 2,
+              "explanation": "Total magnification = 10 × 40 = 400."
+            },
+            {
+              "prompt": "Which part of a light microscope focuses light on the specimen?",
+              "options": [
+                "Condenser",
+                "Eyepiece",
+                "Stage",
+                "Fine adjustment knob"
+              ],
+              "correctIndex": 0,
+              "explanation": "The condenser gathers and focuses light on the specimen. The eyepiece magnifies, the stage holds the slide and the knobs focus the image."
+            },
+            {
+              "prompt": "Which of these belongs to an electron microscope and NOT to a light microscope?",
+              "options": [
+                "Condenser",
+                "Objective lens",
+                "Electron gun",
+                "Stage"
+              ],
+              "correctIndex": 2,
+              "explanation": "An electron microscope makes its image with a beam of electrons from an electron gun. A light microscope uses light."
+            }
+          ]
+        },
+        {
+          "id": "organelles",
+          "title": "Organelles: the cell's tiny organs",
+          "body": [
+            "Inside a cell are small structures called **organelles**. Each has its own job, just like the organs in your body. Learn each organelle together with its job:",
+            "**Cell membrane:** a thin skin that controls what enters and leaves the cell. **Nucleus:** holds the DNA and controls the cell. **Mitochondria:** carry out aerobic respiration, which releases energy. **Ribosomes:** build proteins.",
+            "**Rough ER:** a network of membranes covered in ribosomes. **Smooth ER:** has no ribosomes. It makes lipids and helps to detoxify harmful substances. **Golgi body:** packages and sends out materials. **Lysosomes:** bags of digestive enzymes that break down waste. **Peroxisomes:** break down fatty acids and make hydrogen peroxide. **Vacuoles:** store water, food and wastes."
+          ],
+          "keyPoints": [
+            "Mitochondria → aerobic respiration (energy).",
+            "Ribosomes → make proteins. Golgi → package. Lysosomes → digest.",
+            "Rough ER has ribosomes; smooth ER makes lipids and detoxifies."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which organelle carries out aerobic respiration?",
+              "options": [
+                "Ribosome",
+                "Mitochondrion",
+                "Golgi body",
+                "Lysosome"
+              ],
+              "correctIndex": 1,
+              "explanation": "Mitochondria release energy from food using oxygen (aerobic respiration)."
+            },
+            {
+              "prompt": "What do ribosomes do?",
+              "options": [
+                "Make proteins",
+                "Store water",
+                "Hold the DNA",
+                "Package materials"
+              ],
+              "correctIndex": 0,
+              "explanation": "Ribosomes are the protein factories of the cell."
+            },
+            {
+              "prompt": "Which organelle contains digestive enzymes?",
+              "options": [
+                "Nucleus",
+                "Smooth ER",
+                "Lysosome",
+                "Vacuole"
+              ],
+              "correctIndex": 2,
+              "explanation": "Lysosomes hold enzymes that digest waste and worn-out parts."
+            }
+          ]
+        },
+        {
+          "id": "plant-animal",
+          "title": "Plant cells and animal cells compared",
+          "body": [
+            "Plant and animal cells share most organelles (nucleus, mitochondria, ribosomes, membrane and so on), but a plant cell has **three extra features** an animal cell lacks:",
+            "**1. A cell wall made of cellulose** outside the membrane, which gives the cell a firm shape. **2. Chloroplasts**, where photosynthesis takes place. **3. A large central vacuole** that stores water and keeps the cell firm.",
+            "Higher plants also lack **centrioles**, which animal cells use when they divide. Other living groups have their own wall materials: **fungi** have walls of **chitin**, and **bacteria** have walls of **peptidoglycan**."
+          ],
+          "keyPoints": [
+            "Plant cell extras: cellulose cell wall, chloroplasts, large central vacuole.",
+            "Fungi: chitin walls. Bacteria: peptidoglycan walls.",
+            "Higher plants have no centrioles."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which structure is found in plant cells but NOT in animal cells?",
+              "options": [
+                "Mitochondrion",
+                "Nucleus",
+                "Chloroplast",
+                "Ribosome"
+              ],
+              "correctIndex": 2,
+              "explanation": "Chloroplasts carry out photosynthesis and are found in plant cells only."
+            },
+            {
+              "prompt": "The cell walls of fungi are made of:",
+              "options": [
+                "Cellulose",
+                "Chitin",
+                "Peptidoglycan",
+                "Starch"
+              ],
+              "correctIndex": 1,
+              "explanation": "Fungal walls are chitin. Plant walls are cellulose and bacterial walls are peptidoglycan."
+            },
+            {
+              "prompt": "Which of these is lacking in higher plant cells?",
+              "options": [
+                "Centrioles",
+                "Cell wall",
+                "Vacuole",
+                "Chloroplasts"
+              ],
+              "correctIndex": 0,
+              "explanation": "Higher plants do not have centrioles."
+            }
+          ]
+        },
+        {
+          "id": "prokaryote-eukaryote",
+          "title": "Prokaryotes and eukaryotes",
+          "body": [
+            "Cells fall into two big groups. **Prokaryotes** (bacteria and archaea) have **no nucleus**. Their DNA lies loose in a region called the **nucleoid**, and they have no membrane-bound organelles. **Eukaryotes** (animals, plants, fungi and protists) have a true nucleus and membrane-bound organelles.",
+            "Some things are shared by every cell, prokaryote or eukaryote: a **plasma (cell) membrane**, **cytoplasm** and **ribosomes**. Because animals, plants and fungi are all eukaryotes, they all have a defined nucleus."
+          ],
+          "keyPoints": [
+            "Prokaryote: no nucleus, DNA in the nucleoid, no membrane-bound organelles.",
+            "Every cell has a plasma membrane, cytoplasm and ribosomes."
+          ],
+          "exercises": [
+            {
+              "prompt": "Where is the DNA found in a bacterial cell?",
+              "options": [
+                "In the nucleus",
+                "In the nucleoid",
+                "In the mitochondrion",
+                "In the Golgi body"
+              ],
+              "correctIndex": 1,
+              "explanation": "Bacteria have no nucleus. Their DNA sits in the nucleoid region."
+            },
+            {
+              "prompt": "Which structure is found in EVERY type of cell?",
+              "options": [
+                "Nucleus",
+                "Mitochondrion",
+                "Cell wall",
+                "Ribosome"
+              ],
+              "correctIndex": 3,
+              "explanation": "All cells have a plasma membrane, cytoplasm and ribosomes. Not all have a nucleus, mitochondria or a cell wall."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bacteria-and-viruses",
+      "intro": "This lesson covers how bacteria are built and grouped, what makes cyanobacteria special, and why viruses are not cells.",
+      "sections": [
+        {
+          "id": "bacteria-wall",
+          "title": "Bacteria: the wall, plasmids and the Gram stain",
+          "body": [
+            "**Bacteria** are prokaryotes: single cells with no membrane-bound nucleus. They were first seen by **Antonie van Leeuwenhoek** with his simple microscopes. Most true bacteria (eubacteria) have a cell wall made of **peptidoglycan** (also called **murein**), a macromolecule found in the walls of bacteria and nowhere else.",
+            "The **Gram stain** sorts bacteria by the make-up of their **cell wall**. **Gram-positive** cells have a **thick** peptidoglycan wall and **stay purple** (they hold the crystal violet dye). **Gram-negative** cells have a **thin** wall plus an outer membrane, lose the purple dye and take up the **pink** counterstain.",
+            "Many bacteria also carry **plasmids**: small, circular DNA molecules separate from the main chromosome. **Penicillin** kills **growing** bacteria by blocking the building of the peptidoglycan wall."
+          ],
+          "keyPoints": [
+            "Eubacterial wall = peptidoglycan (murein).",
+            "Gram+ = thick wall = purple; Gram− = thin wall + outer membrane = pink.",
+            "Plasmids = small circular extra DNA.",
+            "Penicillin blocks wall building."
+          ],
+          "example": {
+            "problem": "A smear stays purple after the Gram stain. What does this tell you about the cell wall, and why can penicillin harm it?",
+            "steps": [
+              "Cells that keep the purple dye are Gram-positive.",
+              "So the wall is thick, with plenty of peptidoglycan.",
+              "Penicillin blocks the making of peptidoglycan, so a growing cell cannot build its wall properly."
+            ],
+            "answer": "Gram-positive with a thick peptidoglycan wall; penicillin blocks wall building"
+          },
+          "exercises": [
+            {
+              "prompt": "The difference between Gram-positive and Gram-negative bacteria lies in their ________.",
+              "options": [
+                "cell wall",
+                "plasmids",
+                "cytoplasm",
+                "ribosomes"
+              ],
+              "correctIndex": 0,
+              "explanation": "The wall structure decides whether the purple dye is held or lost."
+            },
+            {
+              "prompt": "Which unique macromolecule is found in the cell walls of most bacteria?",
+              "options": [
+                "Chitin",
+                "Peptidoglycan",
+                "Cellulose",
+                "Starch"
+              ],
+              "correctIndex": 1,
+              "explanation": "Peptidoglycan (murein) is a bacterial wall molecule."
+            },
+            {
+              "prompt": "Small circular DNA molecules in bacteria, separate from the main chromosome, are called ________.",
+              "options": [
+                "akinetes",
+                "capsids",
+                "pellicles",
+                "plasmids"
+              ],
+              "correctIndex": 3,
+              "explanation": "Plasmids are extra circular DNA."
+            },
+            {
+              "prompt": "Penicillin kills growing bacteria by ________.",
+              "options": [
+                "blocking wall (peptidoglycan) synthesis",
+                "copying their DNA",
+                "feeding them",
+                "dissolving the ribosomes"
+              ],
+              "correctIndex": 0,
+              "explanation": "It stops the wall being built, so the growing cell is damaged."
+            }
+          ]
+        },
+        {
+          "id": "bacteria-groups",
+          "title": "Domains and groups of prokaryotes",
+          "body": [
+            "Life is placed in **three domains**: **Archaea, Bacteria and Eukarya**. The **archaebacteria** (Archaea) include the **halophiles** (salt-lovers), the **methanogens** (make methane) and the **thermoacidophiles** such as **Sulfolobus** (hot, acid places). **Cyanobacteria are not archaebacteria**: they are true bacteria (eubacteria). So are the chloroxybacteria.",
+            "**Actinomycetes** are filamentous bacteria. Their branching **mycelium** made people think they were fungi, but they are **prokaryotes**. **Rickettsias** and **chlamydias** are tiny prokaryotes placed in **Kingdom Monera**, the kingdom of bacteria and cyanobacteria.",
+            "**Rickettsias** are cells, so like all cells they contain **both DNA and RNA**. This is different from a virus, which has only one kind of nucleic acid, either DNA or RNA."
+          ],
+          "keyPoints": [
+            "Domains: Archaea, Bacteria, Eukarya.",
+            "Archaebacteria: halophiles, methanogens, thermoacidophiles (Sulfolobus).",
+            "Cyanobacteria and chloroxybacteria are eubacteria.",
+            "Actinomycetes are bacteria, not fungi.",
+            "Rickettsias are cells with both DNA and RNA; a virus has only one."
+          ],
+          "example": {
+            "problem": "Sort Sulfolobus, Nostoc and Methanobacterium (a methane producer) into Archaea or Bacteria.",
+            "steps": [
+              "Sulfolobus is a thermoacidophile, so it is an archaebacterium.",
+              "Nostoc is a cyanobacterium, and cyanobacteria are eubacteria.",
+              "A methane producer is a methanogen, so it is an archaebacterium."
+            ],
+            "answer": "Archaea: Sulfolobus and the methanogen. Bacteria: Nostoc"
+          },
+          "exercises": [
+            {
+              "prompt": "Which of these is NOT an archaebacterium?",
+              "options": [
+                "Cyanobacterium",
+                "Sulfolobus",
+                "Halophile",
+                "Methanogen"
+              ],
+              "correctIndex": 0,
+              "explanation": "Cyanobacteria are eubacteria."
+            },
+            {
+              "prompt": "Rickettsias and chlamydias belong to the kingdom ________.",
+              "options": [
+                "Plantae",
+                "Animalia",
+                "Monera",
+                "Fungi"
+              ],
+              "correctIndex": 2,
+              "explanation": "They are tiny prokaryotes in Monera."
+            },
+            {
+              "prompt": "Actinomycetes were once mistaken for fungi because they ________.",
+              "options": [
+                "have chitin walls",
+                "form a branching mycelium",
+                "make chlorophyll",
+                "have a nucleus"
+              ],
+              "correctIndex": 1,
+              "explanation": "The branching mycelium looked fungal, but the cells are prokaryotic."
+            },
+            {
+              "prompt": "The three domains of life are ________.",
+              "options": [
+                "Bacteria, Viruses and Eukarya",
+                "Monera, Protista and Fungi",
+                "Plantae, Animalia and Fungi",
+                "Archaea, Bacteria and Eukarya"
+              ],
+              "correctIndex": 3,
+              "explanation": "These are the three domains."
+            }
+          ]
+        },
+        {
+          "id": "cyanobacteria",
+          "title": "Cyanobacteria",
+          "body": [
+            "**Cyanobacteria** are **photosynthetic eubacteria**. They were the **first organisms to carry out oxygenic photosynthesis**, releasing oxygen into the air.",
+            "Body forms differ. **Gloeocapsa** is **unicellular or colonial**. **Anabaena, Nostoc and Oscillatoria** are **filamentous**.",
+            "Two special structures: **heterocysts** are special cells that contain the enzyme **nitrogenase** and **fix nitrogen**; **akinetes** are **thick-walled resting cells** that store food and survive harsh conditions."
+          ],
+          "keyPoints": [
+            "Cyanobacteria: photosynthetic eubacteria; first oxygenic photosynthesis.",
+            "Gloeocapsa = unicellular/colonial; Anabaena, Nostoc, Oscillatoria = filamentous.",
+            "Heterocyst = nitrogenase, fixes N; akinete = thick-walled resting cell."
+          ],
+          "example": {
+            "problem": "A filamentous cyanobacterium in a poor soil has occasional special cells with nitrogenase and some thick-walled cells full of food. Name both and say what each does.",
+            "steps": [
+              "The cells with nitrogenase are heterocysts: they fix nitrogen, which is why the organism survives in soil poor in nitrogen.",
+              "The thick-walled cells full of food are akinetes: resting cells that survive harsh conditions."
+            ],
+            "answer": "Heterocysts fix nitrogen; akinetes store food and rest"
+          },
+          "exercises": [
+            {
+              "prompt": "Which cyanobacterium is unicellular or colonial?",
+              "options": [
+                "Anabaena",
+                "Nostoc",
+                "Gloeocapsa",
+                "Oscillatoria"
+              ],
+              "correctIndex": 2,
+              "explanation": "The other three are filamentous."
+            },
+            {
+              "prompt": "Which cells of Nostoc contain nitrogenase?",
+              "options": [
+                "Akinetes",
+                "Gametes",
+                "Heterocysts",
+                "Spores"
+              ],
+              "correctIndex": 2,
+              "explanation": "Heterocysts fix nitrogen."
+            },
+            {
+              "prompt": "Thick-walled cells that store food and survive harsh conditions are ________.",
+              "options": [
+                "akinetes",
+                "virions",
+                "heterocysts",
+                "plasmids"
+              ],
+              "correctIndex": 0,
+              "explanation": "Akinetes are resting cells."
+            },
+            {
+              "prompt": "Cyanobacteria were the first organisms to ________.",
+              "options": [
+                "live on land",
+                "form lichens",
+                "carry out oxygenic photosynthesis",
+                "make seeds"
+              ],
+              "correctIndex": 2,
+              "explanation": "They began oxygenic photosynthesis."
+            }
+          ]
+        },
+        {
+          "id": "viruses",
+          "title": "Viruses",
+          "body": [
+            "**Viruses are not cells.** Each particle has a **protein coat (capsid)** around a core of **either DNA or RNA, never both**. Some viruses also have an **envelope, spikes or tail fibres**, but the **capsid and the nucleic acid** are the parts found in all of them. Outside a host, the whole particle is called a **virion**.",
+            "Viruses have **no ribosomes** and cannot make their own proteins, so they can **replicate only inside living host cells**. They **cannot divide** (no binary fission). **Retroviruses** carry RNA and use **reverse transcriptase** to make DNA from it."
+          ],
+          "keyPoints": [
+            "Virus = capsid (protein) + DNA or RNA, never both.",
+            "No ribosomes; replicate only in living host cells.",
+            "Reverse transcriptase: RNA to DNA (retroviruses)."
+          ],
+          "example": {
+            "problem": "A particle has a protein coat, RNA, and the enzyme reverse transcriptase. It cannot grow in nutrient broth. Interpret these facts.",
+            "steps": [
+              "The coat plus one kind of nucleic acid fits a virus.",
+              "Reverse transcriptase makes DNA from RNA, so it is a retrovirus.",
+              "It cannot grow in broth because it needs living host cells."
+            ],
+            "answer": "A retrovirus, which needs a living host"
+          },
+          "exercises": [
+            {
+              "prompt": "Which parts are found in every virus?",
+              "options": [
+                "Ribosomes and DNA",
+                "Capsid and nucleic acid",
+                "Spikes and cell wall",
+                "Envelope and tail"
+              ],
+              "correctIndex": 1,
+              "explanation": "Envelope, spikes and tails are optional."
+            },
+            {
+              "prompt": "A virus needs ________ to replicate.",
+              "options": [
+                "dead cells",
+                "living host cells",
+                "sunlight",
+                "soil"
+              ],
+              "correctIndex": 1,
+              "explanation": "It cannot reproduce outside a host."
+            },
+            {
+              "prompt": "Reverse transcriptase is useful to a virus that ________.",
+              "options": [
+                "converts its RNA to DNA",
+                "makes spikes",
+                "has no host",
+                "has DNA only"
+              ],
+              "correctIndex": 0,
+              "explanation": "It copies RNA into DNA."
+            },
+            {
+              "prompt": "A virus particle outside the host cell is called a ________.",
+              "options": [
+                "hypha",
+                "thallus",
+                "plasmid",
+                "virion"
+              ],
+              "correctIndex": 3,
+              "explanation": "Virion is the free particle."
+            }
+          ]
+        },
+        {
+          "id": "binary-fission",
+          "title": "How bacteria multiply",
+          "body": [
+            "Bacteria multiply by **binary fission**: one cell divides into two, then those two into four, and so on. After **n** divisions one cell gives **2ⁿ** cells.",
+            "Number of divisions = total time ÷ doubling time (the time for one division). Bacteria have **no alternation of generations**, and viruses, unlike bacteria, **do not divide**."
+          ],
+          "keyPoints": [
+            "Binary fission: 1 → 2 → 4 → 8.",
+            "Cells after n divisions = 2ⁿ.",
+            "Divisions = total time ÷ doubling time."
+          ],
+          "example": {
+            "problem": "One bacterium divides every 30 minutes. How many cells after 4 hours?",
+            "steps": [
+              "4 hours = 240 minutes.",
+              "Divisions = 240 ÷ 30 = 8.",
+              "Cells = 2⁸ = 256."
+            ],
+            "answer": "256 cells"
+          },
+          "exercises": [
+            {
+              "prompt": "After 3 divisions, one bacterium gives how many cells?",
+              "options": [
+                "6",
+                "8",
+                "16",
+                "9"
+              ],
+              "correctIndex": 1,
+              "explanation": "2³ = 8.",
+              "hint": "Doubling each time, not adding."
+            },
+            {
+              "prompt": "Which statement is correct?",
+              "options": [
+                "Bacteria divide by binary fission",
+                "Bacteria divide by meiosis",
+                "Bacteria show alternation of generations",
+                "Viruses divide by binary fission"
+              ],
+              "correctIndex": 0,
+              "explanation": "Bacteria divide by binary fission; viruses cannot divide."
+            },
+            {
+              "prompt": "A bacterium divides every 20 minutes. How many divisions occur in 1 hour?",
+              "options": [
+                "4",
+                "6",
+                "3",
+                "2"
+              ],
+              "correctIndex": 2,
+              "explanation": "60 ÷ 20 = 3."
+            }
+          ]
+        }
       ],
-      "answer": "500 µm"
-     },
-     "exercises": [
-      {
-       "prompt": "Which of these is NOT part of the cell theory?",
-       "options": [
-        "All living things are made of cells",
-        "The cell is the basic unit of life",
-        "All cells come from pre-existing cells",
-        "All cells have a cell wall"
-       ],
-       "correctIndex": 3,
-       "explanation": "Cell walls are found in plants, fungi and bacteria, but animal cells have none. It is not part of the cell theory."
-      },
-      {
-       "prompt": "Convert 2.5 mm into µm.",
-       "options": [
-        "25 µm",
-        "250 µm",
-        "2,500 µm",
-        "25,000 µm"
-       ],
-       "correctIndex": 2,
-       "explanation": "Going from mm to µm we multiply by 1,000: 2.5 × 1,000 = 2,500 µm.",
-       "hint": "1 mm is 1,000 µm."
-      }
-     ]
+      "keyFormula": "Virus = capsid (protein) + DNA or RNA;  Gram+ = thick peptidoglycan = purple"
     },
     {
-     "id": "light-microscope",
-     "title": "The light microscope and magnification",
-     "body": [
-      "A **compound light microscope** uses glass lenses and light to make small things look bigger. Learn its main parts and what each one does:",
-      "**Eyepiece (ocular lens):** the lens you look through. **Objective lenses:** the lenses closest to the specimen, usually low, medium and high power. **Stage:** the flat platform that holds the slide, with clips to keep it still. **Condenser:** focuses light on the specimen. **Light source:** the lamp or mirror at the bottom. **Coarse and fine adjustment knobs:** the two focusing knobs. Use coarse first to bring the image into view, then fine to make it sharp.",
-      "**Total magnification = eyepiece power × objective power.** If the eyepiece is ×10 and the objective is ×40, the specimen looks 10 × 40 = 400 times larger.",
-      "An **electron microscope** is different. It uses a beam of electrons from an electron gun instead of light, and it can show much finer detail. A light microscope has no electron gun. In **fluorescence microscopy** the specimen is stained with a dye that absorbs light and then gives it off again at a longer wavelength."
-     ],
-     "keyPoints": [
-      "Total magnification = eyepiece power × objective power.",
-      "Coarse knob first, fine knob to sharpen.",
-      "Electron gun = electron microscope, not a light microscope."
-     ],
-     "example": {
-      "problem": "A student uses a ×10 eyepiece and a ×20 objective lens. What is the total magnification?",
-      "steps": [
-       "Write the rule: total magnification = eyepiece × objective.",
-       "Put in the numbers: 10 × 20.",
-       "Multiply: 200."
+      "id": "fungi-and-lichens",
+      "intro": "This lesson shows how fungi feed and grow, names their main divisions and fruiting bodies, and follows their sexual cycle.",
+      "sections": [
+        {
+          "id": "fungal-body",
+          "title": "The fungal body and how fungi feed",
+          "body": [
+            "**Fungi** are **eukaryotic heterotrophs**: they cannot make their own food, and they have **no chlorophyll** and **no true roots, stems or leaves**. They feed by **absorption**: they release enzymes onto the food (**extracellular digestion**) and then absorb the digested products. This is why fungi are the main **decomposers** on land, recycling nutrients.",
+            "The **cell wall is made of chitin** and the **food reserve is glycogen** (not cellulose and starch as in plants).",
+            "The body is made of thread-like **hyphae**, which together form a **mycelium**. Hyphae with cross-walls are **septate**; hyphae without them are **coenocytic**. **Parasitic fungi** absorb food from their host through **haustoria**. **Yeasts** are **unicellular**."
+          ],
+          "keyPoints": [
+            "Fungi: eukaryotic heterotrophs, absorption, extracellular digestion.",
+            "Wall = chitin; reserve = glycogen.",
+            "Hyphae form a mycelium; septate vs coenocytic; haustoria in parasites.",
+            "Yeast is unicellular."
+          ],
+          "example": {
+            "problem": "A fungus grows on a dead log. Explain how it feeds and why this makes it useful in nature.",
+            "steps": [
+              "It has no chlorophyll, so it is a heterotroph.",
+              "It releases enzymes onto the log (extracellular digestion).",
+              "It absorbs the digested products.",
+              "Breaking down dead matter returns nutrients to the soil: it is a decomposer."
+            ],
+            "answer": "By absorption after extracellular digestion; it is a decomposer"
+          },
+          "exercises": [
+            {
+              "prompt": "Fungi are best described as ________.",
+              "options": [
+                "heterotrophs",
+                "chemoautotrophs",
+                "autotrophs",
+                "photosynthetic"
+              ],
+              "correctIndex": 0,
+              "explanation": "They cannot make their own food."
+            },
+            {
+              "prompt": "Fungal cell walls are made of ________ and the food is stored as ________.",
+              "options": [
+                "cellulose, starch",
+                "chitin, glycogen",
+                "chitin, starch",
+                "peptidoglycan, glycogen"
+              ],
+              "correctIndex": 1,
+              "explanation": "Chitin and glycogen."
+            },
+            {
+              "prompt": "Hyphae without cross-walls are ________.",
+              "options": [
+                "unicellular",
+                "coenocytic",
+                "septate",
+                "haustoria"
+              ],
+              "correctIndex": 1,
+              "explanation": "No septa means coenocytic."
+            },
+            {
+              "prompt": "Parasitic fungi absorb nutrients from the host through ________.",
+              "options": [
+                "haustoria",
+                "plasmids",
+                "rhizoids",
+                "stomata"
+              ],
+              "correctIndex": 0,
+              "explanation": "Haustoria penetrate the host."
+            }
+          ]
+        },
+        {
+          "id": "fungal-divisions",
+          "title": "The main divisions of fungi",
+          "body": [
+            "**Zygomycota:** includes **Mucor** and **Rhizopus** (the black bread mould). **Ascomycota:** the **sac fungi**, including the yeast **Saccharomyces cerevisiae**. **Basidiomycota:** the **club fungi**: mushrooms and puffballs. **Deuteromycota:** the **imperfect fungi**, called this because **no sexual stage is known**.",
+            "**Pyrophilous fungi** grow on burnt ground and burnt grasses.",
+            "Ascomycota make their spore sacs (asci) inside a fruiting body called an **ascocarp**. The three types are: **apothecium** (open and **cup-shaped**), **perithecium** (**flask-shaped**, with an opening called the **ostiole**) and **cleistothecium** (**completely closed and spherical**)."
+          ],
+          "keyPoints": [
+            "Zygomycota: Mucor, Rhizopus. Ascomycota: sac fungi, yeast. Basidiomycota: club fungi, mushrooms, puffballs. Deuteromycota: imperfect fungi.",
+            "Ascocarps: apothecium (cup), perithecium (flask, ostiole), cleistothecium (closed sphere).",
+            "Pyrophilous fungi grow on burnt ground."
+          ],
+          "example": {
+            "problem": "A fungus has a flask-shaped fruiting body with a small opening at the top. Name the fruiting body and the division.",
+            "steps": [
+              "A flask shape with an opening (ostiole) is a perithecium.",
+              "Perithecia are ascocarps.",
+              "Ascocarps belong to the Ascomycota."
+            ],
+            "answer": "Perithecium, in the Ascomycota"
+          },
+          "exercises": [
+            {
+              "prompt": "Which division is called the club fungi?",
+              "options": [
+                "Basidiomycota",
+                "Ascomycota",
+                "Deuteromycota",
+                "Zygomycota"
+              ],
+              "correctIndex": 0,
+              "explanation": "Mushrooms and puffballs are club fungi."
+            },
+            {
+              "prompt": "Saccharomyces cerevisiae belongs to ________.",
+              "options": [
+                "Ascomycota",
+                "Basidiomycota",
+                "Deuteromycota",
+                "Zygomycota"
+              ],
+              "correctIndex": 0,
+              "explanation": "Yeast is a sac fungus."
+            },
+            {
+              "prompt": "Which ascocarp is cup-shaped with exposed asci?",
+              "options": [
+                "Ostiole",
+                "Cleistothecium",
+                "Apothecium",
+                "Perithecium"
+              ],
+              "correctIndex": 2,
+              "explanation": "Apothecium is open and cup-shaped."
+            },
+            {
+              "prompt": "Why are Deuteromycota called imperfect fungi?",
+              "options": [
+                "They have no hyphae",
+                "They are poisonous",
+                "They are unhealthy",
+                "No sexual stage is known"
+              ],
+              "correctIndex": 3,
+              "explanation": "Only asexual reproduction is known."
+            }
+          ]
+        },
+        {
+          "id": "fungal-cycle",
+          "title": "The sexual cycle of fungi",
+          "body": [
+            "Sexual reproduction in fungi has three steps in a fixed order: **plasmogamy** (the **cytoplasm** of two cells fuses), **karyogamy** (the **nuclei** fuse) and **meiosis**.",
+            "After plasmogamy the cell holds two separate nuclei: this is the **heterokaryotic** phase. Karyogamy makes a **diploid zygote**. The zygote undergoes **meiosis** to give **haploid spores**."
+          ],
+          "keyPoints": [
+            "Plasmogamy → heterokaryotic phase → karyogamy → diploid zygote → meiosis → haploid spores."
+          ],
+          "example": {
+            "problem": "Haploid hyphae of a fungus have n = 8. Give the chromosome number at each stage.",
+            "steps": [
+              "After plasmogamy there are two haploid nuclei, each with 8 chromosomes (heterokaryotic).",
+              "Karyogamy fuses them: 8 + 8 = 16, a diploid zygote.",
+              "Meiosis halves 16 back to 8 in each spore."
+            ],
+            "answer": "Heterokaryon: two nuclei of 8; zygote 16; spores 8"
+          },
+          "exercises": [
+            {
+              "prompt": "Which is the correct order?",
+              "options": [
+                "Meiosis, karyogamy, plasmogamy",
+                "Plasmogamy, meiosis, karyogamy",
+                "Karyogamy, plasmogamy, meiosis",
+                "Plasmogamy, karyogamy, meiosis"
+              ],
+              "correctIndex": 3,
+              "explanation": "Cytoplasm fuses, then nuclei, then meiosis."
+            },
+            {
+              "prompt": "Karyogamy results in a ________ cell.",
+              "options": [
+                "hypha",
+                "spore",
+                "haploid",
+                "diploid"
+              ],
+              "correctIndex": 3,
+              "explanation": "Two haploid nuclei fuse to give 2n."
+            },
+            {
+              "prompt": "Plasmogamy is the fusion of ________.",
+              "options": [
+                "nuclei",
+                "spores",
+                "cytoplasm",
+                "chromosomes"
+              ],
+              "correctIndex": 2,
+              "explanation": "Plasma means cytoplasm."
+            },
+            {
+              "prompt": "Meiosis in the fungal cycle produces ________.",
+              "options": [
+                "a heterokaryon",
+                "haploid spores",
+                "gametes of 2n",
+                "diploid zygotes"
+              ],
+              "correctIndex": 1,
+              "explanation": "Meiosis halves the chromosome number."
+            }
+          ]
+        },
+        {
+          "id": "lichens",
+          "title": "Lichens and mycorrhizae",
+          "body": [
+            "A **lichen** is a partnership (symbiosis) between a **fungus** and a **green alga or a cyanobacterium**. Lichens are very **sensitive to SO₂**, so they disappear in polluted air and are used as **indicators of air pollution**.",
+            "A **mycorrhiza** is a symbiosis between a **fungus and the roots of a higher plant** (for example pine)."
+          ],
+          "keyPoints": [
+            "Lichen = fungus + alga/cyanobacterium; SO₂ indicator.",
+            "Mycorrhiza = fungus + roots of a higher plant."
+          ],
+          "example": {
+            "problem": "Lichens are plentiful on trees in a village but absent near a factory in town. What do you conclude?",
+            "steps": [
+              "Lichens are sensitive to SO₂.",
+              "Their absence near the factory suggests higher SO₂ in the air there.",
+              "Their presence in the village suggests cleaner air."
+            ],
+            "answer": "The factory area has more SO₂ pollution"
+          },
+          "exercises": [
+            {
+              "prompt": "A lichen is an association between a fungus and ________.",
+              "options": [
+                "an alga or cyanobacterium",
+                "a root",
+                "a moss",
+                "a virus"
+              ],
+              "correctIndex": 0,
+              "explanation": "The partner makes food by photosynthesis."
+            },
+            {
+              "prompt": "Which organisms indicate SO₂ air pollution?",
+              "options": [
+                "Lichens",
+                "Mushrooms",
+                "Yeasts",
+                "Puffballs"
+              ],
+              "correctIndex": 0,
+              "explanation": "Lichens are SO₂-sensitive."
+            },
+            {
+              "prompt": "A mycorrhiza is a symbiosis between fungi and ________.",
+              "options": [
+                "algae",
+                "bacteria",
+                "roots of higher plants",
+                "bats"
+              ],
+              "correctIndex": 2,
+              "explanation": "The fungus grows with the roots."
+            }
+          ]
+        }
       ],
-      "answer": "×200"
-     },
-     "exercises": [
-      {
-       "prompt": "A microscope has a ×10 eyepiece and a ×40 objective. What is the total magnification?",
-       "options": [
-        "×4",
-        "×50",
-        "×400",
-        "×4,000"
-       ],
-       "correctIndex": 2,
-       "explanation": "Total magnification = 10 × 40 = 400."
-      },
-      {
-       "prompt": "Which part of a light microscope focuses light on the specimen?",
-       "options": [
-        "Condenser",
-        "Eyepiece",
-        "Stage",
-        "Fine adjustment knob"
-       ],
-       "correctIndex": 0,
-       "explanation": "The condenser gathers and focuses light on the specimen. The eyepiece magnifies, the stage holds the slide and the knobs focus the image."
-      },
-      {
-       "prompt": "Which of these belongs to an electron microscope and NOT to a light microscope?",
-       "options": [
-        "Condenser",
-        "Objective lens",
-        "Electron gun",
-        "Stage"
-       ],
-       "correctIndex": 2,
-       "explanation": "An electron microscope makes its image with a beam of electrons from an electron gun. A light microscope uses light."
-      }
-     ]
+      "keyFormula": "Fungi: chitin wall, glycogen store;  plasmogamy → karyogamy → meiosis"
     },
     {
-     "id": "organelles",
-     "title": "Organelles: the cell's tiny organs",
-     "body": [
-      "Inside a cell are small structures called **organelles**. Each has its own job, just like the organs in your body. Learn each organelle together with its job:",
-      "**Cell membrane:** a thin skin that controls what enters and leaves the cell. **Nucleus:** holds the DNA and controls the cell. **Mitochondria:** carry out aerobic respiration, which releases energy. **Ribosomes:** build proteins.",
-      "**Rough ER:** a network of membranes covered in ribosomes. **Smooth ER:** has no ribosomes. It makes lipids and helps to detoxify harmful substances. **Golgi body:** packages and sends out materials. **Lysosomes:** bags of digestive enzymes that break down waste. **Peroxisomes:** break down fatty acids and make hydrogen peroxide. **Vacuoles:** store water, food and wastes."
-     ],
-     "keyPoints": [
-      "Mitochondria → aerobic respiration (energy).",
-      "Ribosomes → make proteins. Golgi → package. Lysosomes → digest.",
-      "Rough ER has ribosomes; smooth ER makes lipids and detoxifies."
-     ],
-     "exercises": [
-      {
-       "prompt": "Which organelle carries out aerobic respiration?",
-       "options": [
-        "Ribosome",
-        "Mitochondrion",
-        "Golgi body",
-        "Lysosome"
-       ],
-       "correctIndex": 1,
-       "explanation": "Mitochondria release energy from food using oxygen (aerobic respiration)."
-      },
-      {
-       "prompt": "What do ribosomes do?",
-       "options": [
-        "Make proteins",
-        "Store water",
-        "Hold the DNA",
-        "Package materials"
-       ],
-       "correctIndex": 0,
-       "explanation": "Ribosomes are the protein factories of the cell."
-      },
-      {
-       "prompt": "Which organelle contains digestive enzymes?",
-       "options": [
-        "Nucleus",
-        "Smooth ER",
-        "Lysosome",
-        "Vacuole"
-       ],
-       "correctIndex": 2,
-       "explanation": "Lysosomes hold enzymes that digest waste and worn-out parts."
-      }
-     ]
+      "id": "algae",
+      "intro": "This lesson teaches how to tell the algal divisions apart by pigment and storage product, and why green algae are linked to land plants.",
+      "sections": [
+        {
+          "id": "algae-criteria",
+          "title": "How algae are divided",
+          "body": [
+            "Algae are placed in divisions mainly by their **pigments**, their **storage product**, their **flagella** (number and position) and their **cell wall**. **The way an alga reproduces is not one of these criteria**, and colour alone is not the only criterion.",
+            "In this course algae are placed in Kingdom **Protista**."
+          ],
+          "keyPoints": [
+            "Criteria: pigments, storage product, flagella, cell wall.",
+            "Not reproduction, and not colour only."
+          ],
+          "example": {
+            "problem": "Two algae both look green, but one stores starch and the other stores paramylon. Can colour alone separate their divisions?",
+            "steps": [
+              "Colour alone is not the only criterion.",
+              "Storage product is another: starch points to Chlorophyta, paramylon to Euglenophyta.",
+              "So the storage product gives the answer."
+            ],
+            "answer": "No; storage product separates them"
+          },
+          "exercises": [
+            {
+              "prompt": "Which is NOT used to place algae in divisions?",
+              "options": [
+                "Mode of reproduction",
+                "Pigments",
+                "Storage product",
+                "Flagella number and position"
+              ],
+              "correctIndex": 0,
+              "explanation": "Reproduction is not one of the criteria."
+            },
+            {
+              "prompt": "Algae are classified on colour (pigmentation) only.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "Pigments, storage, flagella and wall are also used."
+            },
+            {
+              "prompt": "In this course, algae are placed in Kingdom ________.",
+              "options": [
+                "Fungi",
+                "Protista",
+                "Monera",
+                "Plantae"
+              ],
+              "correctIndex": 1,
+              "explanation": "Algae are Protista here."
+            }
+          ]
+        },
+        {
+          "id": "algae-divisions",
+          "title": "Pigments and storage products",
+          "body": [
+            "**Chlorophyta (green algae):** chlorophylls **a and b**, store **starch**. **Phaeophyta (brown algae):** store **laminarin**. **Rhodophyta (red algae):** store **floridean starch**. **Euglenophyta (Euglena):** chlorophylls **a and b**, store **paramylon**, and have a flexible **pellicle** instead of a cell wall.",
+            "Remember the storage list: green = starch, brown = laminarin, red = floridean starch, Euglena = paramylon."
+          ],
+          "keyPoints": [
+            "Green: a, b, starch. Brown: laminarin. Red: floridean starch. Euglena: a, b, paramylon, pellicle."
+          ],
+          "example": {
+            "problem": "An alga lacks a cell wall, has a flexible pellicle, chlorophylls a and b, and stores paramylon. Which division?",
+            "steps": [
+              "Pellicle instead of a wall points to Euglenophyta.",
+              "Paramylon storage confirms it.",
+              "Chlorophylls a and b alone would also fit green algae, so the paramylon and pellicle decide."
+            ],
+            "answer": "Euglenophyta"
+          },
+          "exercises": [
+            {
+              "prompt": "Floridean starch is stored in ________.",
+              "options": [
+                "Phaeophyta",
+                "Euglenophyta",
+                "Rhodophyta",
+                "Chlorophyta"
+              ],
+              "correctIndex": 2,
+              "explanation": "Red algae."
+            },
+            {
+              "prompt": "Laminarin is characteristic of ________.",
+              "options": [
+                "Euglenophyta",
+                "Rhodophyta",
+                "Chlorophyta",
+                "Phaeophyta"
+              ],
+              "correctIndex": 3,
+              "explanation": "Brown algae."
+            },
+            {
+              "prompt": "Which division has a pellicle, chlorophylls a and b and paramylon?",
+              "options": [
+                "Chlorophyta",
+                "Phaeophyta",
+                "Euglenophyta",
+                "Rhodophyta"
+              ],
+              "correctIndex": 2,
+              "explanation": "Euglena."
+            },
+            {
+              "prompt": "Green algae store food as ________.",
+              "options": [
+                "paramylon",
+                "glycogen",
+                "laminarin",
+                "starch"
+              ],
+              "correctIndex": 3,
+              "explanation": "Starch, as land plants do."
+            }
+          ]
+        },
+        {
+          "id": "algae-examples",
+          "title": "Examples and uses of algae",
+          "body": [
+            "**Chlamydomonas** and **Volvox** are both **motile green algae** (Chlorophyta). Each cell of **Oedogonium** has **one net-like chloroplast with several pyrenoids**.",
+            "Some algal cell-wall products are useful. **Alginates** come from the walls of **brown algae**. **Carrageenan** and **agar** come from **red algae**, and are used in food and culture media. Carrageenan does **not** come from green algae.",
+            "**Calcium carbonate** (lime) is laid down in the walls of some **red algae** (for example **Corallina**) and some **green algae** (for example **Halimeda**), which makes them hard and chalky. **Brown algae** do not typically lay down calcium carbonate."
+          ],
+          "keyPoints": [
+            "Chlamydomonas, Volvox: motile Chlorophyta.",
+            "Oedogonium: one chloroplast, several pyrenoids.",
+            "Alginates: brown algae. Carrageenan and agar: red algae.",
+            "Red algae (Corallina) and green algae (Halimeda) deposit calcium carbonate; brown algae typically do not."
+          ],
+          "example": {
+            "problem": "A food company wants a thickener from seaweed for jelly and a culture medium for a lab. Which algal group supplies both carrageenan and agar?",
+            "steps": [
+              "Carrageenan and agar are products of red algae.",
+              "Red algae are the division Rhodophyta."
+            ],
+            "answer": "Rhodophyta (red algae)"
+          },
+          "exercises": [
+            {
+              "prompt": "Alginates come from the cell walls of ________.",
+              "options": [
+                "Euglena",
+                "red algae",
+                "brown algae",
+                "green algae"
+              ],
+              "correctIndex": 2,
+              "explanation": "Phaeophyta."
+            },
+            {
+              "prompt": "Carrageenan comes from ________.",
+              "options": [
+                "Euglenophyta",
+                "Rhodophyta",
+                "Chlorophyta",
+                "Phaeophyta"
+              ],
+              "correctIndex": 1,
+              "explanation": "Red algae."
+            },
+            {
+              "prompt": "Chlamydomonas and Volvox are alike because both ________.",
+              "options": [
+                "are motile and belong to Chlorophyta",
+                "store laminarin",
+                "have a pellicle",
+                "are brown algae"
+              ],
+              "correctIndex": 0,
+              "explanation": "Motile green algae."
+            }
+          ]
+        },
+        {
+          "id": "algae-plants",
+          "title": "Algae and the origin of land plants",
+          "body": [
+            "**Green algae and land plants** share chlorophylls **a and b**, **carotenoids** and **starch** storage. These shared features are the evidence that **land plants arose from green algae**.",
+            "Bryophytes and green algae also have the same photosynthetic pigments."
+          ],
+          "keyPoints": [
+            "Shared: chlorophylls a and b, carotenoids, starch → land plants arose from green algae."
+          ],
+          "example": {
+            "problem": "Which alga is the best candidate ancestor of land plants: a red alga storing floridean starch, a brown alga storing laminarin, or a green alga storing starch with chlorophylls a and b?",
+            "steps": [
+              "Land plants have chlorophylls a and b and store starch.",
+              "Only the green alga matches both."
+            ],
+            "answer": "The green alga"
+          },
+          "exercises": [
+            {
+              "prompt": "Which feature do green algae and land plants share?",
+              "options": [
+                "Chlorophylls a and b",
+                "Floridean starch",
+                "Laminarin",
+                "Paramylon"
+              ],
+              "correctIndex": 0,
+              "explanation": "Chlorophylls a and b, carotenoids and starch."
+            },
+            {
+              "prompt": "Shared pigments and starch suggest that land plants arose from ________.",
+              "options": [
+                "red algae",
+                "fungi",
+                "green algae",
+                "brown algae"
+              ],
+              "correctIndex": 2,
+              "explanation": "Green algae."
+            }
+          ]
+        }
+      ],
+      "keyFormula": "Storage: green = starch, brown = laminarin, red = floridean starch, Euglena = paramylon"
     },
     {
-     "id": "plant-animal",
-     "title": "Plant cells and animal cells compared",
-     "body": [
-      "Plant and animal cells share most organelles (nucleus, mitochondria, ribosomes, membrane and so on), but a plant cell has **three extra features** an animal cell lacks:",
-      "**1. A cell wall made of cellulose** outside the membrane, which gives the cell a firm shape. **2. Chloroplasts**, where photosynthesis takes place. **3. A large central vacuole** that stores water and keeps the cell firm.",
-      "Higher plants also lack **centrioles**, which animal cells use when they divide. Other living groups have their own wall materials: **fungi** have walls of **chitin**, and **bacteria** have walls of **peptidoglycan**."
-     ],
-     "keyPoints": [
-      "Plant cell extras: cellulose cell wall, chloroplasts, large central vacuole.",
-      "Fungi: chitin walls. Bacteria: peptidoglycan walls.",
-      "Higher plants have no centrioles."
-     ],
-     "exercises": [
-      {
-       "prompt": "Which structure is found in plant cells but NOT in animal cells?",
-       "options": [
-        "Mitochondrion",
-        "Nucleus",
-        "Chloroplast",
-        "Ribosome"
-       ],
-       "correctIndex": 2,
-       "explanation": "Chloroplasts carry out photosynthesis and are found in plant cells only."
-      },
-      {
-       "prompt": "The cell walls of fungi are made of:",
-       "options": [
-        "Cellulose",
-        "Chitin",
-        "Peptidoglycan",
-        "Starch"
-       ],
-       "correctIndex": 1,
-       "explanation": "Fungal walls are chitin. Plant walls are cellulose and bacterial walls are peptidoglycan."
-      },
-      {
-       "prompt": "Which of these is lacking in higher plant cells?",
-       "options": [
-        "Centrioles",
-        "Cell wall",
-        "Vacuole",
-        "Chloroplasts"
-       ],
-       "correctIndex": 0,
-       "explanation": "Higher plants do not have centrioles."
-      }
-     ]
+      "id": "bryophytes-and-pteridophytes",
+      "intro": "This lesson contrasts bryophytes and pteridophytes: which phase dominates, who has vascular tissue, and the key structures and divisions.",
+      "sections": [
+        {
+          "id": "bryophytes",
+          "title": "Bryophytes: simple land plants",
+          "body": [
+            "**Bryophytes** are liverworts, hornworts and mosses. They are **simple terrestrial plants** with **no xylem or phloem**, so they have no true vascular (conducting) system and no stele. Only some mosses have simple conducting cells, **leptoids and hydroids**. Bryophytes and green algae have the **same photosynthetic pigments**.",
+            "The **gametophyte is the dominant**, leafy or thalloid phase. The **sporophyte grows on the gametophyte** and depends on it for food. The sperm **swim in a film of water** to reach the egg, so bryophytes need **dew or rain** to reproduce."
+          ],
+          "keyPoints": [
+            "Bryophytes: liverworts, hornworts, mosses; no xylem or phloem, no stele.",
+            "Gametophyte dominant; sporophyte depends on it.",
+            "Sperm need a film of water."
+          ],
+          "example": {
+            "problem": "A flat green plant on a damp wall has spore capsules attached to its body and no vascular tissue. Which phase is the flat body, and why does it need damp conditions?",
+            "steps": [
+              "No vascular tissue and capsules growing on the body point to a bryophyte.",
+              "The flat, dominant body is the gametophyte; the capsules are the sporophyte.",
+              "Sperm swim in water to the egg, so a damp place is needed."
+            ],
+            "answer": "The gametophyte; sperm need water"
+          },
+          "exercises": [
+            {
+              "prompt": "Which statement about bryophytes is true?",
+              "options": [
+                "They need external water for sperm to swim",
+                "The sporophyte is dominant",
+                "They produce seeds",
+                "They have xylem and phloem"
+              ],
+              "correctIndex": 0,
+              "explanation": "Sperm swim in a film of water."
+            },
+            {
+              "prompt": "In bryophytes the sporophyte ________.",
+              "options": [
+                "is the dominant phase",
+                "depends on the gametophyte for food",
+                "has a stele",
+                "feeds itself completely"
+              ],
+              "correctIndex": 1,
+              "explanation": "It grows on the gametophyte."
+            },
+            {
+              "prompt": "The dominant phase of a bryophyte is the ________.",
+              "options": [
+                "zygote",
+                "seed",
+                "gametophyte",
+                "sporophyte"
+              ],
+              "correctIndex": 2,
+              "explanation": "Leafy or thalloid gametophyte."
+            }
+          ]
+        },
+        {
+          "id": "bryophyte-structures",
+          "title": "Mosses and liverworts: key structures",
+          "body": [
+            "A **monoecious** moss bears **antheridia and archegonia on the same plant**. The moss **capsule** has a central **columella**. A moss **spore** grows into a thread-like **protonema**.",
+            "In the liverwort **Marchantia**, **gemmae cups** on the thallus produce **gemmae**, which spread the plant by **vegetative reproduction**."
+          ],
+          "keyPoints": [
+            "Monoecious = both sex organs on one plant.",
+            "Moss: capsule with columella; spore → protonema.",
+            "Marchantia: gemmae cups, vegetative reproduction."
+          ],
+          "example": {
+            "problem": "A Marchantia thallus is cut and bits are placed on damp soil, and a little cup-like structure on the thallus holds tiny green discs. Name the cup and its contents and the kind of reproduction.",
+            "steps": [
+              "The cup is a gemmae cup.",
+              "The discs are gemmae.",
+              "Gemmae grow into new plants without sex cells: vegetative reproduction."
+            ],
+            "answer": "Gemmae cup; gemmae; vegetative reproduction"
+          },
+          "exercises": [
+            {
+              "prompt": "A thread-like protonema grows from a ________.",
+              "options": [
+                "fern prothallus",
+                "moss spore",
+                "seed",
+                "gemma"
+              ],
+              "correctIndex": 1,
+              "explanation": "Moss spore."
+            },
+            {
+              "prompt": "Gemmae cups are found on ________.",
+              "options": [
+                "a moss capsule",
+                "Marchantia thallus",
+                "Equisetum",
+                "a fern rhizome"
+              ],
+              "correctIndex": 1,
+              "explanation": "Marchantia."
+            },
+            {
+              "prompt": "A monoecious moss has ________.",
+              "options": [
+                "antheridia and archegonia on one plant",
+                "two separate sexes",
+                "no gametophyte",
+                "only antheridia"
+              ],
+              "correctIndex": 0,
+              "explanation": "Both on the same individual."
+            }
+          ]
+        },
+        {
+          "id": "pteridophytes",
+          "title": "Pteridophytes: the first vascular plants",
+          "body": [
+            "**Pteridophytes** (ferns and their allies) are the **first vascular plants**. The **diploid sporophyte is dominant**, with **xylem and phloem** and lignified walls. Phloem has **sieve cells but no companion cells**. They reproduce by **spores** and make **no seeds**.",
+            "The gametophyte is a small, free-living **prothallus**, so **both generations are independent**. This differs from bryophytes, where the sporophyte depends on the gametophyte. The **fern rhizome is a stem**. A leaf that bears sporangia is a **sporophyll**.",
+            "**Features of the pteridophyte sporophyte.** The primary cell wall is mainly **cellulose**, and the **secondary walls contain lignin**, which makes the xylem strong. **Stomata** are present on the leaves and they work well to control water loss. The sporophyte is **green and photosynthetic**, so it feeds itself (it is not non-photosynthetic)."
+          ],
+          "keyPoints": [
+            "Sporophyte dominant (2n), vascular, spores, no seeds.",
+            "Prothallus free-living: both generations independent.",
+            "Phloem: sieve cells, no companion cells.",
+            "Pteridophytes: cellulose primary walls, lignified secondary walls, working stomata, photosynthetic sporophyte."
+          ],
+          "example": {
+            "problem": "A fern sporophyte has 48 chromosomes in its cells. How many are in a spore and in the prothallus it grows into? What about the zygote?",
+            "steps": [
+              "Spores form by meiosis, which halves 48 to 24.",
+              "The prothallus grows from a spore by mitosis, so it also has 24.",
+              "Fertilization joins two gametes of 24, giving 48 in the zygote."
+            ],
+            "answer": "Spore 24, prothallus 24, zygote 48"
+          },
+          "exercises": [
+            {
+              "prompt": "Which group has spores, no seeds and vascular tissue?",
+              "options": [
+                "Bryophyta",
+                "Pteridophyta",
+                "Algae",
+                "Gymnospermae"
+              ],
+              "correctIndex": 1,
+              "explanation": "Pteridophytes."
+            },
+            {
+              "prompt": "The sporophyte and gametophyte are independent in ________.",
+              "options": [
+                "hornworts",
+                "mosses",
+                "pteridophytes",
+                "liverworts"
+              ],
+              "correctIndex": 2,
+              "explanation": "Free-living prothallus."
+            },
+            {
+              "prompt": "Phloem in pteridophytes lacks ________.",
+              "options": [
+                "sieve cells",
+                "lignin",
+                "parenchyma",
+                "companion cells"
+              ],
+              "correctIndex": 3,
+              "explanation": "No companion cells."
+            },
+            {
+              "prompt": "The rhizome of a fern is a ________.",
+              "options": [
+                "stem",
+                "leaf",
+                "rhizoid",
+                "root"
+              ],
+              "correctIndex": 0,
+              "explanation": "It is a stem."
+            }
+          ]
+        },
+        {
+          "id": "pteridophyte-divisions",
+          "title": "Divisions, steles and heterospory",
+          "body": [
+            "Four divisions: **Psilotophyta** (whisk ferns), **Lycopodiophyta** (club mosses), **Equisetophyta** (horsetails or scouring rushes, Equisetum) and **Filicophyta** (ferns). **Coniferophyta** is a gymnosperm division, not a pteridophyte one.",
+            "The **protostele** is the **most primitive stele**. **Heterospory** is the production of **large megaspores and small microspores**. Some extinct **seed ferns** bore seeds."
+          ],
+          "keyPoints": [
+            "Psilotophyta, Lycopodiophyta, Equisetophyta, Filicophyta.",
+            "Protostele is most primitive.",
+            "Heterospory: megaspores and microspores."
+          ],
+          "example": {
+            "problem": "A plant is called a 'club moss'. Is it a bryophyte? Which division?",
+            "steps": [
+              "Despite the name it is not a moss.",
+              "Club mosses are vascular plants that make spores, so they are pteridophytes.",
+              "The division is Lycopodiophyta."
+            ],
+            "answer": "Not a bryophyte; Lycopodiophyta (pteridophyte)"
+          },
+          "exercises": [
+            {
+              "prompt": "Which is NOT a pteridophyte division?",
+              "options": [
+                "Lycopodiophyta",
+                "Coniferophyta",
+                "Psilotophyta",
+                "Filicophyta"
+              ],
+              "correctIndex": 1,
+              "explanation": "Coniferophyta are gymnosperms."
+            },
+            {
+              "prompt": "Equisetum is also called ________.",
+              "options": [
+                "scouring rush",
+                "whisk fern",
+                "club moss",
+                "maidenhair"
+              ],
+              "correctIndex": 0,
+              "explanation": "Horsetails or scouring rushes."
+            },
+            {
+              "prompt": "The most primitive stele is the ________.",
+              "options": [
+                "protostele",
+                "siphonostele",
+                "eustele",
+                "dictyostele"
+              ],
+              "correctIndex": 0,
+              "explanation": "Protostele."
+            },
+            {
+              "prompt": "Heterospory means producing ________.",
+              "options": [
+                "spores and gametes",
+                "one kind of spore",
+                "only seeds",
+                "megaspores and microspores"
+              ],
+              "correctIndex": 3,
+              "explanation": "Large and small spores."
+            }
+          ]
+        }
+      ],
+      "keyFormula": "Bryophytes: gametophyte dominant, no vascular tissue;  pteridophytes: sporophyte dominant, vascular, spores"
     },
     {
-     "id": "prokaryote-eukaryote",
-     "title": "Prokaryotes and eukaryotes",
-     "body": [
-      "Cells fall into two big groups. **Prokaryotes** (bacteria and archaea) have **no nucleus**. Their DNA lies loose in a region called the **nucleoid**, and they have no membrane-bound organelles. **Eukaryotes** (animals, plants, fungi and protists) have a true nucleus and membrane-bound organelles.",
-      "Some things are shared by every cell, prokaryote or eukaryote: a **plasma (cell) membrane**, **cytoplasm** and **ribosomes**. Because animals, plants and fungi are all eukaryotes, they all have a defined nucleus."
-     ],
-     "keyPoints": [
-      "Prokaryote: no nucleus, DNA in the nucleoid, no membrane-bound organelles.",
-      "Every cell has a plasma membrane, cytoplasm and ribosomes."
-     ],
-     "exercises": [
-      {
-       "prompt": "Where is the DNA found in a bacterial cell?",
-       "options": [
-        "In the nucleus",
-        "In the nucleoid",
-        "In the mitochondrion",
-        "In the Golgi body"
-       ],
-       "correctIndex": 1,
-       "explanation": "Bacteria have no nucleus. Their DNA sits in the nucleoid region."
-      },
-      {
-       "prompt": "Which structure is found in EVERY type of cell?",
-       "options": [
-        "Nucleus",
-        "Mitochondrion",
-        "Cell wall",
-        "Ribosome"
-       ],
-       "correctIndex": 3,
-       "explanation": "All cells have a plasma membrane, cytoplasm and ribosomes. Not all have a nucleus, mitochondria or a cell wall."
-      }
-     ]
+      "id": "seed-plants",
+      "intro": "This lesson separates gymnosperms from angiosperms and explains double fertilization.",
+      "sections": [
+        {
+          "id": "gymnosperms",
+          "title": "Gymnosperms: naked seeds",
+          "body": [
+            "**Gymnosperms** have **'naked' seeds** (not enclosed in a fruit) and are **all woody**; their wood is **softwood**. There are **four divisions**: **Cycadophyta, Ginkgophyta, Coniferophyta and Gnetophyta**.",
+            "**Conifers** (pines and junipers) are the **largest and most economically important** group and are found mainly in **temperate and cold regions**, not in the tropics. The **female cone (megastrobilus)** has a central axis with **ovuliferous scales** that carry the ovules. **Palm-like leaves** belong to the **cycads**."
+          ],
+          "keyPoints": [
+            "Gymnosperms: naked seeds, all woody, softwood.",
+            "Four divisions: Cycadophyta, Ginkgophyta, Coniferophyta, Gnetophyta.",
+            "Conifers: largest group, temperate and cold regions; female cone has ovuliferous scales."
+          ],
+          "example": {
+            "problem": "A tree grows in a cold region, has woody cones with scales carrying ovules and bears seeds that are not enclosed in a fruit. Classify it.",
+            "steps": [
+              "Seeds not enclosed in a fruit = naked seeds = gymnosperm.",
+              "Cones with ovuliferous scales in a cold region point to a conifer.",
+              "The division is Coniferophyta."
+            ],
+            "answer": "A gymnosperm in the division Coniferophyta"
+          },
+          "exercises": [
+            {
+              "prompt": "The largest group of gymnosperms is the ________.",
+              "options": [
+                "Gnetophyta",
+                "Coniferophyta",
+                "Ginkgophyta",
+                "Cycadophyta"
+              ],
+              "correctIndex": 1,
+              "explanation": "Conifers."
+            },
+            {
+              "prompt": "The ovule-bearing parts of a female conifer cone are the ________.",
+              "options": [
+                "stamens",
+                "ovuliferous scales",
+                "anthers",
+                "carpels"
+              ],
+              "correctIndex": 1,
+              "explanation": "Ovuliferous scales."
+            },
+            {
+              "prompt": "Gymnosperms are composed of ________ plants only.",
+              "options": [
+                "herbaceous",
+                "woody",
+                "aquatic",
+                "non-vascular"
+              ],
+              "correctIndex": 1,
+              "explanation": "All are woody."
+            },
+            {
+              "prompt": "Conifers are found mainly in ________.",
+              "options": [
+                "the sea",
+                "temperate and cold regions",
+                "deserts only",
+                "the tropics"
+              ],
+              "correctIndex": 1,
+              "explanation": "Temperate and cold regions."
+            }
+          ]
+        },
+        {
+          "id": "gnetophytes",
+          "title": "Gnetophyta: closest to angiosperms",
+          "body": [
+            "**Gnetophyta** contain three very different genera: **Gnetum, Ephedra and Welwitschia**. They have **vessel elements**, **ovules with two integuments** and a kind of **double fertilization**, so they are thought **closest to the angiosperms**.",
+            "**Welwitschia** keeps its **two original leaves** for its whole life. Graceful palm-like leaves are a feature of cycads, not Gnetophyta."
+          ],
+          "keyPoints": [
+            "Gnetum, Ephedra, Welwitschia.",
+            "Vessel elements, two integuments, double fertilization: closest to angiosperms.",
+            "Palm-like leaves = cycads."
+          ],
+          "example": {
+            "problem": "A gymnosperm has xylem vessels, ovules with two integuments and double fertilization. Which division fits, and which feature was NOT in this list?",
+            "steps": [
+              "These features belong to Gnetophyta.",
+              "Palm-like leaves belong to cycads, so that is not a Gnetophyta feature."
+            ],
+            "answer": "Gnetophyta; palm-like leaves"
+          },
+          "exercises": [
+            {
+              "prompt": "Which gymnosperm division is closest to the angiosperms?",
+              "options": [
+                "Gnetophyta",
+                "Coniferophyta",
+                "Ginkgophyta",
+                "Cycadophyta"
+              ],
+              "correctIndex": 0,
+              "explanation": "Gnetophyta."
+            },
+            {
+              "prompt": "The plant whose original leaves last its whole life is ________.",
+              "options": [
+                "Ephedra",
+                "Welwitschia",
+                "Pinus",
+                "Cycas"
+              ],
+              "correctIndex": 1,
+              "explanation": "Welwitschia."
+            },
+            {
+              "prompt": "The three genera of Gnetophyta are ________.",
+              "options": [
+                "Gnetum, Ephedra, Welwitschia",
+                "Pinus, Cycas, Gnetum",
+                "Ginkgo, Cycas, Pinus",
+                "Gnetum, Ephedra, Ginkgo"
+              ],
+              "correctIndex": 0,
+              "explanation": "The three genera."
+            }
+          ]
+        },
+        {
+          "id": "angiosperms",
+          "title": "Angiosperms: flowers and double fertilization",
+          "body": [
+            "In angiosperms the **stamen is the microsporophyll** and the **carpel is the megasporophyll**. **Ovules develop inside the carpel**, so seeds are enclosed.",
+            "**Double fertilization** is the **hallmark** of angiosperms: one sperm joins the egg to make the **diploid zygote (2n)**, and the other sperm joins the **two polar nuclei** to make the **triploid endosperm (3n)**. **Hardwood** comes from angiosperm trees."
+          ],
+          "keyPoints": [
+            "Stamen = microsporophyll; carpel = megasporophyll; ovules in the carpel.",
+            "Double fertilization: egg + sperm = 2n zygote; polar nuclei + sperm = 3n endosperm.",
+            "Hardwood from angiosperms."
+          ],
+          "example": {
+            "problem": "In a flower a pollen tube delivers two sperm nuclei. One (n) joins the egg (n); the other (n) joins two polar nuclei (n each). Give the ploidy of each product.",
+            "steps": [
+              "Egg + sperm: n + n = 2n, the zygote.",
+              "Polar nuclei + sperm: n + n + n = 3n, the endosperm."
+            ],
+            "answer": "Zygote 2n; endosperm 3n"
+          },
+          "exercises": [
+            {
+              "prompt": "The stamen is the ________.",
+              "options": [
+                "ovule",
+                "seed",
+                "megasporophyll",
+                "microsporophyll"
+              ],
+              "correctIndex": 3,
+              "explanation": "Stamen = microsporophyll."
+            },
+            {
+              "prompt": "Ovules develop inside the ________.",
+              "options": [
+                "cone scale",
+                "stamen",
+                "anther",
+                "carpel"
+              ],
+              "correctIndex": 3,
+              "explanation": "Carpels are megasporophylls."
+            },
+            {
+              "prompt": "Which plants are characterized by double fertilization?",
+              "options": [
+                "Pteridophytes",
+                "Angiosperms",
+                "Bryophytes",
+                "Gymnosperms"
+              ],
+              "correctIndex": 1,
+              "explanation": "Angiosperms."
+            },
+            {
+              "prompt": "Hardwood comes from ________.",
+              "options": [
+                "mosses",
+                "ferns",
+                "angiosperms",
+                "conifers"
+              ],
+              "correctIndex": 2,
+              "explanation": "Angiosperm trees."
+            }
+          ]
+        },
+        {
+          "id": "seed-growth",
+          "title": "Stems, growth and propagation",
+          "body": [
+            "**Monocot stems** have **scattered vascular bundles** and **no cambium**, so they show **no secondary growth**. The woody part of a tree stem is **xylem**.",
+            "A **maize seedling grown in the dark** turns **yellow (etiolated)** because it cannot photosynthesize, and it dies once its food reserve runs out. **Bryophyllum** can be **propagated from its leaves**."
+          ],
+          "keyPoints": [
+            "Monocot stem: scattered bundles, no cambium, no secondary growth.",
+            "Wood is xylem.",
+            "Dark-grown seedlings turn yellow and die."
+          ],
+          "example": {
+            "problem": "Why does a maize stem not become thick and woody by secondary growth like a dicot tree stem?",
+            "steps": [
+              "Thickening needs cambium for secondary growth.",
+              "Monocot stems have no cambium and scattered bundles.",
+              "So there is no secondary growth."
+            ],
+            "answer": "It has no cambium, so no secondary growth"
+          },
+          "exercises": [
+            {
+              "prompt": "Cambium is usually absent in ________.",
+              "options": [
+                "monocots",
+                "gymnosperms",
+                "dicots",
+                "conifers"
+              ],
+              "correctIndex": 0,
+              "explanation": "Monocots."
+            },
+            {
+              "prompt": "A maize seedling grown in the dark turns yellow and dies because ________.",
+              "options": [
+                "too much air",
+                "no light for making food",
+                "no soil",
+                "too much water"
+              ],
+              "correctIndex": 1,
+              "explanation": "No photosynthesis; the food reserve runs out."
+            },
+            {
+              "prompt": "Which plant can be propagated from its leaves?",
+              "options": [
+                "Bryophyllum pinnatum",
+                "Welwitschia",
+                "Pinus",
+                "Zea mays"
+              ],
+              "correctIndex": 0,
+              "explanation": "Bryophyllum."
+            }
+          ]
+        }
+      ],
+      "keyFormula": "Gymnosperms: naked seeds, softwood;  angiosperms: flowers, double fertilization, hardwood"
+    },
+    {
+      "id": "plant-life-cycles",
+      "intro": "This lesson shows how to tell the three life cycles apart by where meiosis happens, and to trace chromosome numbers through each.",
+      "sections": [
+        {
+          "id": "haplontic",
+          "title": "Haplontic cycle: zygotic meiosis",
+          "body": [
+            "Life cycles differ in **where meiosis happens**. In a **haplontic** cycle meiosis occurs in the **zygote** (**zygotic meiosis**). The **body is haploid** (n), and the **zygote is the only diploid cell**. Only the haploid body is conspicuous.",
+            "This is the **most primitive** cycle. It is found in **Volvox, Spirogyra, Ulothrix and Chlamydomonas**."
+          ],
+          "keyPoints": [
+            "Haplontic = zygotic meiosis.",
+            "Haploid body; zygote only diploid cell.",
+            "Volvox, Spirogyra, Ulothrix, Chlamydomonas."
+          ],
+          "example": {
+            "problem": "A haplontic alga has n = 6. Two gametes fuse; give the zygote's number and what happens when it divides by meiosis.",
+            "steps": [
+              "Gametes are haploid: 6 + 6 = 12 in the zygote.",
+              "Meiosis halves 12 to 6, so the new cells are haploid and grow into haploid bodies."
+            ],
+            "answer": "Zygote 12; meiosis gives cells of 6"
+          },
+          "exercises": [
+            {
+              "prompt": "Which cycle shows zygotic meiosis?",
+              "options": [
+                "Diplontic",
+                "Haplontic",
+                "None",
+                "Haplodiplontic"
+              ],
+              "correctIndex": 1,
+              "explanation": "Meiosis in the zygote."
+            },
+            {
+              "prompt": "Which cycle is the most primitive?",
+              "options": [
+                "Haplontic",
+                "Haplodiplontic",
+                "Diplontic",
+                "Alternation of generations"
+              ],
+              "correctIndex": 0,
+              "explanation": "Haplontic."
+            },
+            {
+              "prompt": "Which alga has a haplontic cycle?",
+              "options": [
+                "Fern",
+                "Pinus",
+                "Fucus",
+                "Chlamydomonas"
+              ],
+              "correctIndex": 3,
+              "explanation": "Chlamydomonas, Volvox, Spirogyra, Ulothrix."
+            },
+            {
+              "prompt": "In a haplontic cycle the only diploid cell is the ________.",
+              "options": [
+                "spore",
+                "zygote",
+                "gamete",
+                "body"
+              ],
+              "correctIndex": 1,
+              "explanation": "The zygote."
+            }
+          ]
+        },
+        {
+          "id": "diplontic",
+          "title": "Diplontic cycle: gametic meiosis",
+          "body": [
+            "In a **diplontic** cycle meiosis produces the **gametes** (**gametic meiosis**) and the **body is diploid**. Only the gametes are haploid. It is seen in some algae such as **Fucus**, and in this course in **seed plants**, where the gametophytes are tiny and the sporophyte is the only conspicuous body."
+          ],
+          "keyPoints": [
+            "Diplontic = gametic meiosis; body diploid; gametes the only haploid cells."
+          ],
+          "example": {
+            "problem": "A diplontic organism has 2n = 20. Give the number of chromosomes in its body cells, gametes and zygote.",
+            "steps": [
+              "Body cells are diploid: 20.",
+              "Meiosis makes gametes with half: 10.",
+              "Fertilization restores 10 + 10 = 20 in the zygote."
+            ],
+            "answer": "Body 20; gametes 10; zygote 20"
+          },
+          "exercises": [
+            {
+              "prompt": "Gametic meiosis is typical of the ________ cycle.",
+              "options": [
+                "none",
+                "haplontic",
+                "haplodiplontic",
+                "diplontic"
+              ],
+              "correctIndex": 3,
+              "explanation": "Diplontic."
+            },
+            {
+              "prompt": "In a diplontic life cycle, the body is ________.",
+              "options": [
+                "both",
+                "a gametophyte",
+                "diploid",
+                "haploid"
+              ],
+              "correctIndex": 2,
+              "explanation": "The body is 2n."
+            },
+            {
+              "prompt": "Which shows a diplontic cycle?",
+              "options": [
+                "Fern",
+                "Moss",
+                "Spirogyra",
+                "Fucus"
+              ],
+              "correctIndex": 3,
+              "explanation": "Fucus (and, in this course, seed plants)"
+            }
+          ]
+        },
+        {
+          "id": "haplodiplontic",
+          "title": "Haplodiplontic cycle: alternation of generations",
+          "body": [
+            "In a **haplodiplontic** cycle meiosis produces **spores** (**sporic meiosis**) and there are **two different bodies**: a haploid **gametophyte** and a diploid **sporophyte**. This is called **alternation of generations**. It is found in **bryophytes and pteridophytes**.",
+            "The **sporophyte (2n)** makes **spores by meiosis**. The **gametophyte (n)** makes **eggs and sperm by mitosis**. The zygote grows into the sporophyte."
+          ],
+          "keyPoints": [
+            "Haplodiplontic = sporic meiosis = alternation of generations.",
+            "Sporophyte 2n: spores by meiosis. Gametophyte n: gametes by mitosis."
+          ],
+          "example": {
+            "problem": "A fern sporophyte has 2n = 20. Trace the chromosome number from sporophyte to the next sporophyte.",
+            "steps": [
+              "Sporophyte cells: 20.",
+              "Meiosis in sporangia gives spores with 10.",
+              "The spore grows into a gametophyte with 10, and it makes gametes with 10 by mitosis.",
+              "Egg + sperm: 10 + 10 = 20, the zygote and new sporophyte."
+            ],
+            "answer": "20 → spores 10 → gametophyte 10 → gametes 10 → zygote 20"
+          },
+          "exercises": [
+            {
+              "prompt": "Sporic meiosis belongs to the ________ cycle.",
+              "options": [
+                "haplodiplontic",
+                "none",
+                "haplontic",
+                "diplontic"
+              ],
+              "correctIndex": 0,
+              "explanation": "Haplodiplontic."
+            },
+            {
+              "prompt": "The gametophyte makes gametes by ________.",
+              "options": [
+                "fertilization",
+                "mitosis",
+                "meiosis",
+                "binary fission"
+              ],
+              "correctIndex": 1,
+              "explanation": "Gametes form by mitosis."
+            },
+            {
+              "prompt": "The sporophyte makes spores by ________.",
+              "options": [
+                "budding",
+                "meiosis",
+                "fertilization",
+                "mitosis"
+              ],
+              "correctIndex": 1,
+              "explanation": "Meiosis."
+            },
+            {
+              "prompt": "Alternation of generations occurs in ________.",
+              "options": [
+                "Volvox",
+                "Chlamydomonas",
+                "bryophytes and pteridophytes",
+                "bacteria"
+              ],
+              "correctIndex": 2,
+              "explanation": "These plants."
+            }
+          ]
+        },
+        {
+          "id": "cycle-terms",
+          "title": "Key terms: gametes, haploid and diploid",
+          "body": [
+            "**Gametes** (egg and sperm) are **haploid** (n). The normal chromosome number of a body (somatic) cell is **diploid** (2n). The haploid number is half that. The **zygote** is diploid and grows into the **sporophyte** in plants with alternation of generations.",
+            "Remember: **meiosis halves** the number; **fertilization doubles** it."
+          ],
+          "keyPoints": [
+            "Gametes n; somatic 2n; zygote 2n.",
+            "Meiosis halves; fertilization doubles."
+          ],
+          "example": {
+            "problem": "A species has gametes with 14 chromosomes. How many chromosomes are in a root cell and in a zygote?",
+            "steps": [
+              "Gametes are n = 14.",
+              "A body cell and a zygote are diploid: 2n = 28."
+            ],
+            "answer": "28 in both"
+          },
+          "exercises": [
+            {
+              "prompt": "Egg and sperm are ________.",
+              "options": [
+                "triploid",
+                "spores",
+                "diploid",
+                "haploid"
+              ],
+              "correctIndex": 3,
+              "explanation": "Gametes are n."
+            },
+            {
+              "prompt": "The normal chromosome number of a somatic cell is called ________.",
+              "options": [
+                "spore",
+                "haploid",
+                "gamete",
+                "diploid"
+              ],
+              "correctIndex": 3,
+              "explanation": "Diploid (2n)."
+            },
+            {
+              "prompt": "Which pair is correct?",
+              "options": [
+                "Gametophyte: diploid",
+                "Gametophyte: haploid",
+                "Sporophyte: haploid",
+                "Zygote: haploid"
+              ],
+              "correctIndex": 1,
+              "explanation": "The gametophyte is n."
+            }
+          ]
+        }
+      ],
+      "keyFormula": "Zygotic meiosis = haplontic;  gametic meiosis = diplontic;  sporic meiosis = haplodiplontic"
+    },
+    {
+      "id": "nutrition-and-symbiosis",
+      "intro": "This lesson sorts how organisms feed and how species interact: mutualism, commensalism, parasitism, predation and competition.",
+      "sections": [
+        {
+          "id": "modes-of-nutrition",
+          "title": "Autotrophs and heterotrophs",
+          "body": [
+            "**Autotrophs** make their own food. **Photoautotrophs** use light energy; **chemoautotrophs** use energy from chemical reactions. Organisms get energy in two forms: **light or chemical energy**.",
+            "**Heterotrophs** feed on organic matter made by others: **holozoic** (ingest and digest food internally, as animals do), **saprophytic** (dead and decaying matter) and **parasitic** (living hosts). **Saprophytes** digest food **outside** the body (extracellular digestion) and absorb it. **Mutualism is not a mode of nutrition.**"
+          ],
+          "keyPoints": [
+            "Autotroph: photo (light) or chemo (chemical).",
+            "Heterotroph: holozoic, saprophytic, parasitic.",
+            "Mutualism is not a mode of nutrition."
+          ],
+          "example": {
+            "problem": "Classify the nutrition of a mushroom on rotting wood, a lion and a maize plant.",
+            "steps": [
+              "The mushroom feeds on dead matter: saprophytic.",
+              "The lion ingests and digests prey: holozoic.",
+              "Maize makes food using light: photoautotroph."
+            ],
+            "answer": "Saprophytic; holozoic; photoautotrophic"
+          },
+          "exercises": [
+            {
+              "prompt": "Organisms that use sunlight to make carbohydrates are ________.",
+              "options": [
+                "saprophytes",
+                "photoautotrophs",
+                "parasites",
+                "chemoautotrophs"
+              ],
+              "correctIndex": 1,
+              "explanation": "Photoautotrophs."
+            },
+            {
+              "prompt": "Which is NOT a type of heterotrophic nutrition?",
+              "options": [
+                "Mutualistic",
+                "Holozoic",
+                "Saprophytic",
+                "Parasitic"
+              ],
+              "correctIndex": 0,
+              "explanation": "Mutualism is a relationship."
+            },
+            {
+              "prompt": "Digestion outside the body is typical of ________.",
+              "options": [
+                "saprophytes",
+                "animals",
+                "viruses",
+                "green plants"
+              ],
+              "correctIndex": 0,
+              "explanation": "Saprophytes."
+            },
+            {
+              "prompt": "Animals feed ________.",
+              "options": [
+                "photosynthetically",
+                "chemosynthetically",
+                "saprophytically",
+                "holozoically"
+              ],
+              "correctIndex": 3,
+              "explanation": "They ingest and digest food."
+            }
+          ]
+        },
+        {
+          "id": "interactions",
+          "title": "Mutualism, commensalism, parasitism and predation",
+          "body": [
+            "**Mutualism** (+/+): both benefit, for example **clownfish and sea anemone**, or **coral and zooxanthellae**. **Commensalism** (+/0): one benefits and the other is unaffected. **Parasitism** (+/−): one benefits and the other is harmed. **Predation**: the predator **kills and eats** its prey.",
+            "A parasite usually lives on its host without quickly killing it, while a predator kills."
+          ],
+          "keyPoints": [
+            "Mutualism +/+; commensalism +/0; parasitism +/−; predation kills and eats."
+          ],
+          "example": {
+            "problem": "Classify: (a) coral and zooxanthellae, (b) a tapeworm in a human gut, (c) a lion and a zebra.",
+            "steps": [
+              "(a) Both benefit: mutualism.",
+              "(b) The tapeworm benefits and the host is harmed: parasitism.",
+              "(c) The lion kills and eats the zebra: predation."
+            ],
+            "answer": "(a) Mutualism, (b) parasitism, (c) predation"
+          },
+          "exercises": [
+            {
+              "prompt": "Both partners benefit in ________.",
+              "options": [
+                "mutualism",
+                "commensalism",
+                "predation",
+                "parasitism"
+              ],
+              "correctIndex": 0,
+              "explanation": "+/+."
+            },
+            {
+              "prompt": "One benefits and the other is unaffected in ________.",
+              "options": [
+                "commensalism",
+                "mutualism",
+                "parasitism",
+                "predation"
+              ],
+              "correctIndex": 0,
+              "explanation": "+/0."
+            },
+            {
+              "prompt": "Clownfish and sea anemone is an example of ________.",
+              "options": [
+                "competition",
+                "predation",
+                "parasitism",
+                "mutualism"
+              ],
+              "correctIndex": 3,
+              "explanation": "Mutualism."
+            },
+            {
+              "prompt": "The predator ________ its prey.",
+              "options": [
+                "lives in",
+                "shares food with",
+                "ignores",
+                "kills and eats"
+              ],
+              "correctIndex": 3,
+              "explanation": "Predation."
+            }
+          ]
+        },
+        {
+          "id": "commensalism-parasites",
+          "title": "Kinds of commensalism and of parasites",
+          "body": [
+            "Types of commensalism: **phoresy** (hitching a ride), **metabiosis** (using the remains of another organism, such as a **hermit crab in an empty shell**) and **inquilinism** (living in another's shelter).",
+            "Parasites living **inside** the host are **endoparasites** (tapeworms, and Plasmodium inside cells); those **on the outside** are **ectoparasites**. **Cuscuta** is a parasitic plant. Parasites cause an **immune response** in the host."
+          ],
+          "keyPoints": [
+            "Commensalism: phoresy, metabiosis, inquilinism.",
+            "Endoparasite inside; ectoparasite outside.",
+            "Cuscuta is a parasitic plant."
+          ],
+          "example": {
+            "problem": "A small animal sits on a bigger one to be carried to new places, without harming it. Which interaction and type?",
+            "steps": [
+              "One benefits and the other is unaffected: commensalism.",
+              "Hitching a ride is phoresy."
+            ],
+            "answer": "Commensalism (phoresy)"
+          },
+          "exercises": [
+            {
+              "prompt": "A hermit crab living in an empty shell shows ________.",
+              "options": [
+                "predation",
+                "metabiosis",
+                "phoresy",
+                "parasitism"
+              ],
+              "correctIndex": 1,
+              "explanation": "It uses remains of another organism."
+            },
+            {
+              "prompt": "A tapeworm is an ________.",
+              "options": [
+                "predator",
+                "ectoparasite",
+                "endoparasite",
+                "saprophyte"
+              ],
+              "correctIndex": 2,
+              "explanation": "It lives inside the host."
+            },
+            {
+              "prompt": "Hitching a ride on another organism is called ________.",
+              "options": [
+                "inquilinism",
+                "metabiosis",
+                "mutualism",
+                "phoresy"
+              ],
+              "correctIndex": 3,
+              "explanation": "Phoresy."
+            },
+            {
+              "prompt": "Cuscuta is a ________.",
+              "options": [
+                "mutualist",
+                "saprophyte",
+                "parasitic plant",
+                "moss"
+              ],
+              "correctIndex": 2,
+              "explanation": "Parasitic plant."
+            }
+          ]
+        },
+        {
+          "id": "competition",
+          "title": "Competition and co-evolution",
+          "body": [
+            "**Competition** can be **intraspecific** (same species) or **interspecific** (different species). It can be **exploitative** (using up a shared resource) or **interference** (directly blocking a rival). Closely linked partners adapt to each other through **co-evolution**."
+          ],
+          "keyPoints": [
+            "Intra- vs interspecific; exploitative vs interference.",
+            "Co-evolution: partners adapt to each other."
+          ],
+          "example": {
+            "problem": "Two maize plants in one field compete for water, using it up. Classify the competition in two ways.",
+            "steps": [
+              "Same species: intraspecific.",
+              "Using up a shared resource: exploitative."
+            ],
+            "answer": "Intraspecific and exploitative"
+          },
+          "exercises": [
+            {
+              "prompt": "Competition between two species is ________.",
+              "options": [
+                "interspecific",
+                "commensalism",
+                "intraspecific",
+                "predation"
+              ],
+              "correctIndex": 0,
+              "explanation": "Interspecific."
+            },
+            {
+              "prompt": "Directly blocking a rival is ________ competition.",
+              "options": [
+                "exploitative",
+                "interference",
+                "intraspecific",
+                "mutual"
+              ],
+              "correctIndex": 1,
+              "explanation": "Interference."
+            },
+            {
+              "prompt": "Close partners adapting to each other is ________.",
+              "options": [
+                "photosynthesis",
+                "co-evolution",
+                "competition",
+                "phoresy"
+              ],
+              "correctIndex": 1,
+              "explanation": "Co-evolution."
+            }
+          ]
+        }
+      ],
+      "keyFormula": "Mutualism +/+;  commensalism +/0;  parasitism +/−;  predation kills and eats"
+    },
+    {
+      "id": "classification-and-naming",
+      "intro": "This lesson shows how organisms are named and ranked.",
+      "sections": [
+        {
+          "id": "binomial",
+          "title": "Binomial nomenclature",
+          "body": [
+            "**Linnaeus** introduced **binomial nomenclature**: a name has two parts, the **genus** name followed by the **species epithet**, such as Aspergillus niger. Linnaeus is also credited with making the first widely accepted system and with using the binomial system consistently. The scientific name is written in italics, with the genus capitalised.",
+            "Examples: Zea mays (maize, a plant), Saccharomyces cerevisiae (a fungus), Triticum aestivum (bread wheat). Plasmodium and Amoeba are protists."
+          ],
+          "keyPoints": [
+            "Binomial = genus + species epithet.",
+            "Linnaeus: binomial system, first widely accepted plant classification."
+          ],
+          "example": {
+            "problem": "In Aspergillus niger, which word is the genus and which is the species epithet?",
+            "steps": [
+              "The first word is the genus.",
+              "The second word is the species epithet."
+            ],
+            "answer": "Genus Aspergillus; epithet niger"
+          },
+          "exercises": [
+            {
+              "prompt": "A binomial name consists of ________.",
+              "options": [
+                "kingdom and domain",
+                "family and order",
+                "genus and species epithet",
+                "class and phylum"
+              ],
+              "correctIndex": 2,
+              "explanation": "Genus then species epithet."
+            },
+            {
+              "prompt": "Who introduced binomial nomenclature?",
+              "options": [
+                "Linnaeus",
+                "Leeuwenhoek",
+                "Mendel",
+                "Koch"
+              ],
+              "correctIndex": 0,
+              "explanation": "Linnaeus."
+            },
+            {
+              "prompt": "Bread wheat is ________.",
+              "options": [
+                "Ipomoea batatas",
+                "Triticum aestivum",
+                "Zea mays",
+                "Musa paradisiaca"
+              ],
+              "correctIndex": 1,
+              "explanation": "Triticum aestivum."
+            },
+            {
+              "prompt": "Saccharomyces is a ________.",
+              "options": [
+                "fungus",
+                "protist",
+                "bacterium",
+                "plant"
+              ],
+              "correctIndex": 0,
+              "explanation": "Fungus."
+            }
+          ]
+        },
+        {
+          "id": "ranks",
+          "title": "The taxonomic ranks",
+          "body": [
+            "The ranks run: **Domain, Kingdom, Phylum (Division in plants), Class, Order, Family, Genus, Species**. **Species is the lowest major rank.** Plant **family names end in -aceae**, for example **Convolvulaceae** (sweet potato, Ipomoea batatas) and **Musaceae** (plantain, Musa paradisiaca)."
+          ],
+          "keyPoints": [
+            "Domain → Kingdom → Phylum → Class → Order → Family → Genus → Species.",
+            "Plant family: -aceae."
+          ],
+          "example": {
+            "problem": "Put in order from highest to lowest: Genus, Family, Order, Species, Class.",
+            "steps": [
+              "Highest to lowest: Class, Order, Family, Genus, Species."
+            ],
+            "answer": "Class, Order, Family, Genus, Species"
+          },
+          "exercises": [
+            {
+              "prompt": "The lowest major rank is the ________.",
+              "options": [
+                "class",
+                "species",
+                "family",
+                "genus"
+              ],
+              "correctIndex": 1,
+              "explanation": "Species."
+            },
+            {
+              "prompt": "Plant family names end in ________.",
+              "options": [
+                "-aceae",
+                "-ia",
+                "-idae",
+                "-ales"
+              ],
+              "correctIndex": 0,
+              "explanation": "-aceae."
+            },
+            {
+              "prompt": "Sweet potato belongs to the family ________.",
+              "options": [
+                "Solanaceae",
+                "Convolvulaceae",
+                "Poaceae",
+                "Musaceae"
+              ],
+              "correctIndex": 1,
+              "explanation": "Convolvulaceae."
+            },
+            {
+              "prompt": "The rank in plants equivalent to Phylum is the ________.",
+              "options": [
+                "Division",
+                "Family",
+                "Class",
+                "Order"
+              ],
+              "correctIndex": 0,
+              "explanation": "Division."
+            }
+          ]
+        },
+        {
+          "id": "systems",
+          "title": "Systems of classification",
+          "body": [
+            "**Artificial system (Linnaeus):** a few convenient characters. **Natural system:** groups plants by **overall similarity** in form and reproductive characters. **Phylogenetic system:** reflects **evolutionary relationships**. Modern classification uses morphology, genetics and phylogenetics, not the old doctrine of signatures.",
+            "Classification gives each organism a unique name, aids memory and shows relationships."
+          ],
+          "keyPoints": [
+            "Artificial, natural and phylogenetic systems.",
+            "Classification: unique name, aids memory, shows relationships."
+          ],
+          "example": {
+            "problem": "A system groups plants by overall similarity of form and reproductive characters. Which is it?",
+            "steps": [
+              "Overall similarity points to the natural system."
+            ],
+            "answer": "Natural system"
+          },
+          "exercises": [
+            {
+              "prompt": "Which system reflects evolutionary relationships?",
+              "options": [
+                "Natural",
+                "Artificial",
+                "Phylogenetic",
+                "Doctrine of signatures"
+              ],
+              "correctIndex": 2,
+              "explanation": "Phylogenetic."
+            },
+            {
+              "prompt": "Which system uses a few convenient characters?",
+              "options": [
+                "Natural",
+                "Phylogenetic",
+                "Artificial",
+                "Modern"
+              ],
+              "correctIndex": 2,
+              "explanation": "Artificial."
+            },
+            {
+              "prompt": "Why is classification useful?",
+              "options": [
+                "It is unnecessary",
+                "It replaces genetics",
+                "It changes living things",
+                "Unique names and shows relationships"
+              ],
+              "correctIndex": 3,
+              "explanation": "Names, memory, relationships."
+            }
+          ]
+        },
+        {
+          "id": "kingdoms",
+          "title": "Kingdoms, domains and plant types",
+          "body": [
+            "Five kingdoms: **Monera, Protista, Fungi, Plantae, Animalia**. Bacteria and cyanobacteria are in Monera, and algae are placed in Protista in this course. **Protista** is a mixed (polyphyletic) group, and not all protists are algae. Life is also divided into **three domains**: Archaea, Bacteria and Eukarya.",
+            "**Cryptogams** are non-flowering plants; **phanerogams** are seed plants. Growth habits include herb, shrub, tree and climber. **Herbaceous biennials** are soft-stemmed plants taking two growing seasons."
+          ],
+          "keyPoints": [
+            "Five kingdoms; bacteria and cyanobacteria in Monera; algae in Protista.",
+            "Cryptogams non-flowering; phanerogams seed-bearing."
+          ],
+          "example": {
+            "problem": "Place these in kingdoms: Anabaena, Ulothrix, Mucor, Zea mays.",
+            "steps": [
+              "Anabaena is a cyanobacterium: Monera.",
+              "Ulothrix is an alga: Protista in this course.",
+              "Mucor is a fungus: Fungi.",
+              "Zea mays is a plant: Plantae."
+            ],
+            "answer": "Monera, Protista, Fungi, Plantae"
+          },
+          "exercises": [
+            {
+              "prompt": "Cyanobacteria belong to the kingdom ________.",
+              "options": [
+                "Monera",
+                "Plantae",
+                "Protista",
+                "Fungi"
+              ],
+              "correctIndex": 0,
+              "explanation": "Monera."
+            },
+            {
+              "prompt": "Cryptogams are ________.",
+              "options": [
+                "non-flowering plants",
+                "algae only",
+                "seed plants",
+                "fungi"
+              ],
+              "correctIndex": 0,
+              "explanation": "Non-flowering plants."
+            },
+            {
+              "prompt": "All protists are algae.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "correctIndex": 1,
+              "explanation": "Plasmodium and Amoeba are protists but not algae."
+            },
+            {
+              "prompt": "Phanerogams are ________.",
+              "options": [
+                "seed plants",
+                "viruses",
+                "bacteria",
+                "spore plants"
+              ],
+              "correctIndex": 0,
+              "explanation": "Seed plants."
+            }
+          ]
+        },
+        {
+          "id": "growth-habit-examples",
+          "title": "Growth habits with examples",
+          "body": [
+            "A plant's **growth habit** is its general form. A **herb** is soft and green with little or no wood. A **shrub** is woody with several stems from near the ground. A **tree** has one main woody trunk. A **climber** has a weak stem and climbs on other plants or supports.",
+            "**Shrubs:** **Hibiscus rosa-sinensis** (hibiscus), **Vernonia amygdalina** (bitter leaf) and **Tecoma stans** (yellow bells). **Herbs:** **Aframomum melegueta** (alligator pepper), **Brassica oleracea** (cabbage, an erect herb), **Zea mays** (maize) and **Talinum triangulare** (waterleaf).",
+            "**Climbers:** **Aristolochia gigas**, **Ipomoea involucrata** and **Passiflora edulis** (passion fruit). **Tree:** **Terminalia catappa** (tropical almond). So cabbage is a herb, not a climber, and alligator pepper is a herb, not a shrub."
+          ],
+          "keyPoints": [
+            "Shrubs: Hibiscus rosa-sinensis, Vernonia amygdalina, Tecoma stans.",
+            "Herbs: Aframomum melegueta, Brassica oleracea, Zea mays.",
+            "Climbers: Aristolochia gigas, Ipomoea involucrata, Passiflora edulis."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which of these is a shrub?",
+              "options": [
+                "Aframomum melegueta",
+                "Brassica oleracea",
+                "Tecoma stans",
+                "Passiflora edulis"
+              ],
+              "correctIndex": 2,
+              "explanation": "Tecoma stans (yellow bells) is a shrub."
+            },
+            {
+              "prompt": "Which of these is NOT a climber?",
+              "options": [
+                "Brassica oleracea",
+                "Aristolochia gigas",
+                "Ipomoea involucrata",
+                "Passiflora edulis"
+              ],
+              "correctIndex": 0,
+              "explanation": "Cabbage (Brassica oleracea) is an erect herb."
+            },
+            {
+              "prompt": "Aframomum melegueta (alligator pepper) is a ________.",
+              "options": [
+                "shrub",
+                "climber",
+                "tree",
+                "herb"
+              ],
+              "correctIndex": 3,
+              "explanation": "Alligator pepper is a herb."
+            }
+          ]
+        }
+      ],
+      "keyFormula": "Domain → Kingdom → Phylum → Class → Order → Family → Genus → Species"
     }
-   ]
-  },
-  {
-   "id": "bacteria-and-viruses",
-   "intro": "This lesson covers how bacteria are built and grouped, what makes cyanobacteria special, and why viruses are not cells.",
-   "sections": [
-    {
-     "id": "bacteria-wall",
-     "title": "Bacteria: the wall, plasmids and the Gram stain",
-     "body": [
-      "**Bacteria** are prokaryotes: single cells with no membrane-bound nucleus. They were first seen by **Antonie van Leeuwenhoek** with his simple microscopes. Most true bacteria (eubacteria) have a cell wall made of **peptidoglycan** (also called **murein**), a macromolecule found in the walls of bacteria and nowhere else.",
-      "The **Gram stain** sorts bacteria by the make-up of their **cell wall**. **Gram-positive** cells have a **thick** peptidoglycan wall and **stay purple** (they hold the crystal violet dye). **Gram-negative** cells have a **thin** wall plus an outer membrane, lose the purple dye and take up the **pink** counterstain.",
-      "Many bacteria also carry **plasmids**: small, circular DNA molecules separate from the main chromosome. **Penicillin** kills **growing** bacteria by blocking the building of the peptidoglycan wall."
-     ],
-     "keyPoints": [
-      "Eubacterial wall = peptidoglycan (murein).",
-      "Gram+ = thick wall = purple; Gram− = thin wall + outer membrane = pink.",
-      "Plasmids = small circular extra DNA.",
-      "Penicillin blocks wall building."
-     ],
-     "example": {
-      "problem": "A smear stays purple after the Gram stain. What does this tell you about the cell wall, and why can penicillin harm it?",
-      "steps": [
-       "Cells that keep the purple dye are Gram-positive.",
-       "So the wall is thick, with plenty of peptidoglycan.",
-       "Penicillin blocks the making of peptidoglycan, so a growing cell cannot build its wall properly."
-      ],
-      "answer": "Gram-positive with a thick peptidoglycan wall; penicillin blocks wall building"
-     },
-     "exercises": [
-      {
-       "prompt": "The difference between Gram-positive and Gram-negative bacteria lies in their ________.",
-       "options": [
-        "cell wall",
-        "plasmids",
-        "cytoplasm",
-        "ribosomes"
-       ],
-       "correctIndex": 0,
-       "explanation": "The wall structure decides whether the purple dye is held or lost."
-      },
-      {
-       "prompt": "Which unique macromolecule is found in the cell walls of most bacteria?",
-       "options": [
-        "Chitin",
-        "Peptidoglycan",
-        "Cellulose",
-        "Starch"
-       ],
-       "correctIndex": 1,
-       "explanation": "Peptidoglycan (murein) is a bacterial wall molecule."
-      },
-      {
-       "prompt": "Small circular DNA molecules in bacteria, separate from the main chromosome, are called ________.",
-       "options": [
-        "akinetes",
-        "capsids",
-        "pellicles",
-        "plasmids"
-       ],
-       "correctIndex": 3,
-       "explanation": "Plasmids are extra circular DNA."
-      },
-      {
-       "prompt": "Penicillin kills growing bacteria by ________.",
-       "options": [
-        "blocking wall (peptidoglycan) synthesis",
-        "copying their DNA",
-        "feeding them",
-        "dissolving the ribosomes"
-       ],
-       "correctIndex": 0,
-       "explanation": "It stops the wall being built, so the growing cell is damaged."
-      }
-     ]
-    },
-    {
-     "id": "bacteria-groups",
-     "title": "Domains and groups of prokaryotes",
-     "body": [
-      "Life is placed in **three domains**: **Archaea, Bacteria and Eukarya**. The **archaebacteria** (Archaea) include the **halophiles** (salt-lovers), the **methanogens** (make methane) and the **thermoacidophiles** such as **Sulfolobus** (hot, acid places). **Cyanobacteria are not archaebacteria**: they are true bacteria (eubacteria). So are the chloroxybacteria.",
-      "**Actinomycetes** are filamentous bacteria. Their branching **mycelium** made people think they were fungi, but they are **prokaryotes**. **Rickettsias** and **chlamydias** are tiny prokaryotes placed in **Kingdom Monera**, the kingdom of bacteria and cyanobacteria."
-     ],
-     "keyPoints": [
-      "Domains: Archaea, Bacteria, Eukarya.",
-      "Archaebacteria: halophiles, methanogens, thermoacidophiles (Sulfolobus).",
-      "Cyanobacteria and chloroxybacteria are eubacteria.",
-      "Actinomycetes are bacteria, not fungi."
-     ],
-     "example": {
-      "problem": "Sort Sulfolobus, Nostoc and Methanobacterium (a methane producer) into Archaea or Bacteria.",
-      "steps": [
-       "Sulfolobus is a thermoacidophile, so it is an archaebacterium.",
-       "Nostoc is a cyanobacterium, and cyanobacteria are eubacteria.",
-       "A methane producer is a methanogen, so it is an archaebacterium."
-      ],
-      "answer": "Archaea: Sulfolobus and the methanogen. Bacteria: Nostoc"
-     },
-     "exercises": [
-      {
-       "prompt": "Which of these is NOT an archaebacterium?",
-       "options": [
-        "Cyanobacterium",
-        "Sulfolobus",
-        "Halophile",
-        "Methanogen"
-       ],
-       "correctIndex": 0,
-       "explanation": "Cyanobacteria are eubacteria."
-      },
-      {
-       "prompt": "Rickettsias and chlamydias belong to the kingdom ________.",
-       "options": [
-        "Plantae",
-        "Animalia",
-        "Monera",
-        "Fungi"
-       ],
-       "correctIndex": 2,
-       "explanation": "They are tiny prokaryotes in Monera."
-      },
-      {
-       "prompt": "Actinomycetes were once mistaken for fungi because they ________.",
-       "options": [
-        "have chitin walls",
-        "form a branching mycelium",
-        "make chlorophyll",
-        "have a nucleus"
-       ],
-       "correctIndex": 1,
-       "explanation": "The branching mycelium looked fungal, but the cells are prokaryotic."
-      },
-      {
-       "prompt": "The three domains of life are ________.",
-       "options": [
-        "Bacteria, Viruses and Eukarya",
-        "Monera, Protista and Fungi",
-        "Plantae, Animalia and Fungi",
-        "Archaea, Bacteria and Eukarya"
-       ],
-       "correctIndex": 3,
-       "explanation": "These are the three domains."
-      }
-     ]
-    },
-    {
-     "id": "cyanobacteria",
-     "title": "Cyanobacteria",
-     "body": [
-      "**Cyanobacteria** are **photosynthetic eubacteria**. They were the **first organisms to carry out oxygenic photosynthesis**, releasing oxygen into the air.",
-      "Body forms differ. **Gloeocapsa** is **unicellular or colonial**. **Anabaena, Nostoc and Oscillatoria** are **filamentous**.",
-      "Two special structures: **heterocysts** are special cells that contain the enzyme **nitrogenase** and **fix nitrogen**; **akinetes** are **thick-walled resting cells** that store food and survive harsh conditions."
-     ],
-     "keyPoints": [
-      "Cyanobacteria: photosynthetic eubacteria; first oxygenic photosynthesis.",
-      "Gloeocapsa = unicellular/colonial; Anabaena, Nostoc, Oscillatoria = filamentous.",
-      "Heterocyst = nitrogenase, fixes N; akinete = thick-walled resting cell."
-     ],
-     "example": {
-      "problem": "A filamentous cyanobacterium in a poor soil has occasional special cells with nitrogenase and some thick-walled cells full of food. Name both and say what each does.",
-      "steps": [
-       "The cells with nitrogenase are heterocysts: they fix nitrogen, which is why the organism survives in soil poor in nitrogen.",
-       "The thick-walled cells full of food are akinetes: resting cells that survive harsh conditions."
-      ],
-      "answer": "Heterocysts fix nitrogen; akinetes store food and rest"
-     },
-     "exercises": [
-      {
-       "prompt": "Which cyanobacterium is unicellular or colonial?",
-       "options": [
-        "Anabaena",
-        "Nostoc",
-        "Gloeocapsa",
-        "Oscillatoria"
-       ],
-       "correctIndex": 2,
-       "explanation": "The other three are filamentous."
-      },
-      {
-       "prompt": "Which cells of Nostoc contain nitrogenase?",
-       "options": [
-        "Akinetes",
-        "Gametes",
-        "Heterocysts",
-        "Spores"
-       ],
-       "correctIndex": 2,
-       "explanation": "Heterocysts fix nitrogen."
-      },
-      {
-       "prompt": "Thick-walled cells that store food and survive harsh conditions are ________.",
-       "options": [
-        "akinetes",
-        "virions",
-        "heterocysts",
-        "plasmids"
-       ],
-       "correctIndex": 0,
-       "explanation": "Akinetes are resting cells."
-      },
-      {
-       "prompt": "Cyanobacteria were the first organisms to ________.",
-       "options": [
-        "live on land",
-        "form lichens",
-        "carry out oxygenic photosynthesis",
-        "make seeds"
-       ],
-       "correctIndex": 2,
-       "explanation": "They began oxygenic photosynthesis."
-      }
-     ]
-    },
-    {
-     "id": "viruses",
-     "title": "Viruses",
-     "body": [
-      "**Viruses are not cells.** Each particle has a **protein coat (capsid)** around a core of **either DNA or RNA, never both**. Some viruses also have an **envelope, spikes or tail fibres**, but the **capsid and the nucleic acid** are the parts found in all of them. Outside a host, the whole particle is called a **virion**.",
-      "Viruses have **no ribosomes** and cannot make their own proteins, so they can **replicate only inside living host cells**. They **cannot divide** (no binary fission). **Retroviruses** carry RNA and use **reverse transcriptase** to make DNA from it."
-     ],
-     "keyPoints": [
-      "Virus = capsid (protein) + DNA or RNA, never both.",
-      "No ribosomes; replicate only in living host cells.",
-      "Reverse transcriptase: RNA to DNA (retroviruses)."
-     ],
-     "example": {
-      "problem": "A particle has a protein coat, RNA, and the enzyme reverse transcriptase. It cannot grow in nutrient broth. Interpret these facts.",
-      "steps": [
-       "The coat plus one kind of nucleic acid fits a virus.",
-       "Reverse transcriptase makes DNA from RNA, so it is a retrovirus.",
-       "It cannot grow in broth because it needs living host cells."
-      ],
-      "answer": "A retrovirus, which needs a living host"
-     },
-     "exercises": [
-      {
-       "prompt": "Which parts are found in every virus?",
-       "options": [
-        "Ribosomes and DNA",
-        "Capsid and nucleic acid",
-        "Spikes and cell wall",
-        "Envelope and tail"
-       ],
-       "correctIndex": 1,
-       "explanation": "Envelope, spikes and tails are optional."
-      },
-      {
-       "prompt": "A virus needs ________ to replicate.",
-       "options": [
-        "dead cells",
-        "living host cells",
-        "sunlight",
-        "soil"
-       ],
-       "correctIndex": 1,
-       "explanation": "It cannot reproduce outside a host."
-      },
-      {
-       "prompt": "Reverse transcriptase is useful to a virus that ________.",
-       "options": [
-        "converts its RNA to DNA",
-        "makes spikes",
-        "has no host",
-        "has DNA only"
-       ],
-       "correctIndex": 0,
-       "explanation": "It copies RNA into DNA."
-      },
-      {
-       "prompt": "A virus particle outside the host cell is called a ________.",
-       "options": [
-        "hypha",
-        "thallus",
-        "plasmid",
-        "virion"
-       ],
-       "correctIndex": 3,
-       "explanation": "Virion is the free particle."
-      }
-     ]
-    },
-    {
-     "id": "binary-fission",
-     "title": "How bacteria multiply",
-     "body": [
-      "Bacteria multiply by **binary fission**: one cell divides into two, then those two into four, and so on. After **n** divisions one cell gives **2ⁿ** cells.",
-      "Number of divisions = total time ÷ doubling time (the time for one division). Bacteria have **no alternation of generations**, and viruses, unlike bacteria, **do not divide**."
-     ],
-     "keyPoints": [
-      "Binary fission: 1 → 2 → 4 → 8.",
-      "Cells after n divisions = 2ⁿ.",
-      "Divisions = total time ÷ doubling time."
-     ],
-     "example": {
-      "problem": "One bacterium divides every 30 minutes. How many cells after 4 hours?",
-      "steps": [
-       "4 hours = 240 minutes.",
-       "Divisions = 240 ÷ 30 = 8.",
-       "Cells = 2⁸ = 256."
-      ],
-      "answer": "256 cells"
-     },
-     "exercises": [
-      {
-       "prompt": "After 3 divisions, one bacterium gives how many cells?",
-       "options": [
-        "6",
-        "8",
-        "16",
-        "9"
-       ],
-       "correctIndex": 1,
-       "explanation": "2³ = 8.",
-       "hint": "Doubling each time, not adding."
-      },
-      {
-       "prompt": "Which statement is correct?",
-       "options": [
-        "Bacteria divide by binary fission",
-        "Bacteria divide by meiosis",
-        "Bacteria show alternation of generations",
-        "Viruses divide by binary fission"
-       ],
-       "correctIndex": 0,
-       "explanation": "Bacteria divide by binary fission; viruses cannot divide."
-      },
-      {
-       "prompt": "A bacterium divides every 20 minutes. How many divisions occur in 1 hour?",
-       "options": [
-        "4",
-        "6",
-        "3",
-        "2"
-       ],
-       "correctIndex": 2,
-       "explanation": "60 ÷ 20 = 3."
-      }
-     ]
-    }
-   ],
-   "keyFormula": "Virus = capsid (protein) + DNA or RNA;  Gram+ = thick peptidoglycan = purple"
-  },
-  {
-   "id": "fungi-and-lichens",
-   "intro": "This lesson shows how fungi feed and grow, names their main divisions and fruiting bodies, and follows their sexual cycle.",
-   "sections": [
-    {
-     "id": "fungal-body",
-     "title": "The fungal body and how fungi feed",
-     "body": [
-      "**Fungi** are **eukaryotic heterotrophs**: they cannot make their own food, and they have **no chlorophyll** and **no true roots, stems or leaves**. They feed by **absorption**: they release enzymes onto the food (**extracellular digestion**) and then absorb the digested products. This is why fungi are the main **decomposers** on land, recycling nutrients.",
-      "The **cell wall is made of chitin** and the **food reserve is glycogen** (not cellulose and starch as in plants).",
-      "The body is made of thread-like **hyphae**, which together form a **mycelium**. Hyphae with cross-walls are **septate**; hyphae without them are **coenocytic**. **Parasitic fungi** absorb food from their host through **haustoria**. **Yeasts** are **unicellular**."
-     ],
-     "keyPoints": [
-      "Fungi: eukaryotic heterotrophs, absorption, extracellular digestion.",
-      "Wall = chitin; reserve = glycogen.",
-      "Hyphae form a mycelium; septate vs coenocytic; haustoria in parasites.",
-      "Yeast is unicellular."
-     ],
-     "example": {
-      "problem": "A fungus grows on a dead log. Explain how it feeds and why this makes it useful in nature.",
-      "steps": [
-       "It has no chlorophyll, so it is a heterotroph.",
-       "It releases enzymes onto the log (extracellular digestion).",
-       "It absorbs the digested products.",
-       "Breaking down dead matter returns nutrients to the soil: it is a decomposer."
-      ],
-      "answer": "By absorption after extracellular digestion; it is a decomposer"
-     },
-     "exercises": [
-      {
-       "prompt": "Fungi are best described as ________.",
-       "options": [
-        "heterotrophs",
-        "chemoautotrophs",
-        "autotrophs",
-        "photosynthetic"
-       ],
-       "correctIndex": 0,
-       "explanation": "They cannot make their own food."
-      },
-      {
-       "prompt": "Fungal cell walls are made of ________ and the food is stored as ________.",
-       "options": [
-        "cellulose, starch",
-        "chitin, glycogen",
-        "chitin, starch",
-        "peptidoglycan, glycogen"
-       ],
-       "correctIndex": 1,
-       "explanation": "Chitin and glycogen."
-      },
-      {
-       "prompt": "Hyphae without cross-walls are ________.",
-       "options": [
-        "unicellular",
-        "coenocytic",
-        "septate",
-        "haustoria"
-       ],
-       "correctIndex": 1,
-       "explanation": "No septa means coenocytic."
-      },
-      {
-       "prompt": "Parasitic fungi absorb nutrients from the host through ________.",
-       "options": [
-        "haustoria",
-        "plasmids",
-        "rhizoids",
-        "stomata"
-       ],
-       "correctIndex": 0,
-       "explanation": "Haustoria penetrate the host."
-      }
-     ]
-    },
-    {
-     "id": "fungal-divisions",
-     "title": "The main divisions of fungi",
-     "body": [
-      "**Zygomycota:** includes **Mucor** and **Rhizopus** (the black bread mould). **Ascomycota:** the **sac fungi**, including the yeast **Saccharomyces cerevisiae**. **Basidiomycota:** the **club fungi**: mushrooms and puffballs. **Deuteromycota:** the **imperfect fungi**, called this because **no sexual stage is known**.",
-      "**Pyrophilous fungi** grow on burnt ground and burnt grasses.",
-      "Ascomycota make their spore sacs (asci) inside a fruiting body called an **ascocarp**. The three types are: **apothecium** (open and **cup-shaped**), **perithecium** (**flask-shaped**, with an opening called the **ostiole**) and **cleistothecium** (**completely closed and spherical**)."
-     ],
-     "keyPoints": [
-      "Zygomycota: Mucor, Rhizopus. Ascomycota: sac fungi, yeast. Basidiomycota: club fungi, mushrooms, puffballs. Deuteromycota: imperfect fungi.",
-      "Ascocarps: apothecium (cup), perithecium (flask, ostiole), cleistothecium (closed sphere).",
-      "Pyrophilous fungi grow on burnt ground."
-     ],
-     "example": {
-      "problem": "A fungus has a flask-shaped fruiting body with a small opening at the top. Name the fruiting body and the division.",
-      "steps": [
-       "A flask shape with an opening (ostiole) is a perithecium.",
-       "Perithecia are ascocarps.",
-       "Ascocarps belong to the Ascomycota."
-      ],
-      "answer": "Perithecium, in the Ascomycota"
-     },
-     "exercises": [
-      {
-       "prompt": "Which division is called the club fungi?",
-       "options": [
-        "Basidiomycota",
-        "Ascomycota",
-        "Deuteromycota",
-        "Zygomycota"
-       ],
-       "correctIndex": 0,
-       "explanation": "Mushrooms and puffballs are club fungi."
-      },
-      {
-       "prompt": "Saccharomyces cerevisiae belongs to ________.",
-       "options": [
-        "Ascomycota",
-        "Basidiomycota",
-        "Deuteromycota",
-        "Zygomycota"
-       ],
-       "correctIndex": 0,
-       "explanation": "Yeast is a sac fungus."
-      },
-      {
-       "prompt": "Which ascocarp is cup-shaped with exposed asci?",
-       "options": [
-        "Ostiole",
-        "Cleistothecium",
-        "Apothecium",
-        "Perithecium"
-       ],
-       "correctIndex": 2,
-       "explanation": "Apothecium is open and cup-shaped."
-      },
-      {
-       "prompt": "Why are Deuteromycota called imperfect fungi?",
-       "options": [
-        "They have no hyphae",
-        "They are poisonous",
-        "They are unhealthy",
-        "No sexual stage is known"
-       ],
-       "correctIndex": 3,
-       "explanation": "Only asexual reproduction is known."
-      }
-     ]
-    },
-    {
-     "id": "fungal-cycle",
-     "title": "The sexual cycle of fungi",
-     "body": [
-      "Sexual reproduction in fungi has three steps in a fixed order: **plasmogamy** (the **cytoplasm** of two cells fuses), **karyogamy** (the **nuclei** fuse) and **meiosis**.",
-      "After plasmogamy the cell holds two separate nuclei: this is the **heterokaryotic** phase. Karyogamy makes a **diploid zygote**. The zygote undergoes **meiosis** to give **haploid spores**."
-     ],
-     "keyPoints": [
-      "Plasmogamy → heterokaryotic phase → karyogamy → diploid zygote → meiosis → haploid spores."
-     ],
-     "example": {
-      "problem": "Haploid hyphae of a fungus have n = 8. Give the chromosome number at each stage.",
-      "steps": [
-       "After plasmogamy there are two haploid nuclei, each with 8 chromosomes (heterokaryotic).",
-       "Karyogamy fuses them: 8 + 8 = 16, a diploid zygote.",
-       "Meiosis halves 16 back to 8 in each spore."
-      ],
-      "answer": "Heterokaryon: two nuclei of 8; zygote 16; spores 8"
-     },
-     "exercises": [
-      {
-       "prompt": "Which is the correct order?",
-       "options": [
-        "Meiosis, karyogamy, plasmogamy",
-        "Plasmogamy, meiosis, karyogamy",
-        "Karyogamy, plasmogamy, meiosis",
-        "Plasmogamy, karyogamy, meiosis"
-       ],
-       "correctIndex": 3,
-       "explanation": "Cytoplasm fuses, then nuclei, then meiosis."
-      },
-      {
-       "prompt": "Karyogamy results in a ________ cell.",
-       "options": [
-        "hypha",
-        "spore",
-        "haploid",
-        "diploid"
-       ],
-       "correctIndex": 3,
-       "explanation": "Two haploid nuclei fuse to give 2n."
-      },
-      {
-       "prompt": "Plasmogamy is the fusion of ________.",
-       "options": [
-        "nuclei",
-        "spores",
-        "cytoplasm",
-        "chromosomes"
-       ],
-       "correctIndex": 2,
-       "explanation": "Plasma means cytoplasm."
-      },
-      {
-       "prompt": "Meiosis in the fungal cycle produces ________.",
-       "options": [
-        "a heterokaryon",
-        "haploid spores",
-        "gametes of 2n",
-        "diploid zygotes"
-       ],
-       "correctIndex": 1,
-       "explanation": "Meiosis halves the chromosome number."
-      }
-     ]
-    },
-    {
-     "id": "lichens",
-     "title": "Lichens and mycorrhizae",
-     "body": [
-      "A **lichen** is a partnership (symbiosis) between a **fungus** and a **green alga or a cyanobacterium**. Lichens are very **sensitive to SO₂**, so they disappear in polluted air and are used as **indicators of air pollution**.",
-      "A **mycorrhiza** is a symbiosis between a **fungus and the roots of a higher plant** (for example pine)."
-     ],
-     "keyPoints": [
-      "Lichen = fungus + alga/cyanobacterium; SO₂ indicator.",
-      "Mycorrhiza = fungus + roots of a higher plant."
-     ],
-     "example": {
-      "problem": "Lichens are plentiful on trees in a village but absent near a factory in town. What do you conclude?",
-      "steps": [
-       "Lichens are sensitive to SO₂.",
-       "Their absence near the factory suggests higher SO₂ in the air there.",
-       "Their presence in the village suggests cleaner air."
-      ],
-      "answer": "The factory area has more SO₂ pollution"
-     },
-     "exercises": [
-      {
-       "prompt": "A lichen is an association between a fungus and ________.",
-       "options": [
-        "an alga or cyanobacterium",
-        "a root",
-        "a moss",
-        "a virus"
-       ],
-       "correctIndex": 0,
-       "explanation": "The partner makes food by photosynthesis."
-      },
-      {
-       "prompt": "Which organisms indicate SO₂ air pollution?",
-       "options": [
-        "Lichens",
-        "Mushrooms",
-        "Yeasts",
-        "Puffballs"
-       ],
-       "correctIndex": 0,
-       "explanation": "Lichens are SO₂-sensitive."
-      },
-      {
-       "prompt": "A mycorrhiza is a symbiosis between fungi and ________.",
-       "options": [
-        "algae",
-        "bacteria",
-        "roots of higher plants",
-        "bats"
-       ],
-       "correctIndex": 2,
-       "explanation": "The fungus grows with the roots."
-      }
-     ]
-    }
-   ],
-   "keyFormula": "Fungi: chitin wall, glycogen store;  plasmogamy → karyogamy → meiosis"
-  },
-  {
-   "id": "algae",
-   "intro": "This lesson teaches how to tell the algal divisions apart by pigment and storage product, and why green algae are linked to land plants.",
-   "sections": [
-    {
-     "id": "algae-criteria",
-     "title": "How algae are divided",
-     "body": [
-      "Algae are placed in divisions mainly by their **pigments**, their **storage product**, their **flagella** (number and position) and their **cell wall**. **The way an alga reproduces is not one of these criteria**, and colour alone is not the only criterion.",
-      "In this course algae are placed in Kingdom **Protista**."
-     ],
-     "keyPoints": [
-      "Criteria: pigments, storage product, flagella, cell wall.",
-      "Not reproduction, and not colour only."
-     ],
-     "example": {
-      "problem": "Two algae both look green, but one stores starch and the other stores paramylon. Can colour alone separate their divisions?",
-      "steps": [
-       "Colour alone is not the only criterion.",
-       "Storage product is another: starch points to Chlorophyta, paramylon to Euglenophyta.",
-       "So the storage product gives the answer."
-      ],
-      "answer": "No; storage product separates them"
-     },
-     "exercises": [
-      {
-       "prompt": "Which is NOT used to place algae in divisions?",
-       "options": [
-        "Mode of reproduction",
-        "Pigments",
-        "Storage product",
-        "Flagella number and position"
-       ],
-       "correctIndex": 0,
-       "explanation": "Reproduction is not one of the criteria."
-      },
-      {
-       "prompt": "Algae are classified on colour (pigmentation) only.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "correctIndex": 1,
-       "explanation": "Pigments, storage, flagella and wall are also used."
-      },
-      {
-       "prompt": "In this course, algae are placed in Kingdom ________.",
-       "options": [
-        "Fungi",
-        "Protista",
-        "Monera",
-        "Plantae"
-       ],
-       "correctIndex": 1,
-       "explanation": "Algae are Protista here."
-      }
-     ]
-    },
-    {
-     "id": "algae-divisions",
-     "title": "Pigments and storage products",
-     "body": [
-      "**Chlorophyta (green algae):** chlorophylls **a and b**, store **starch**. **Phaeophyta (brown algae):** store **laminarin**. **Rhodophyta (red algae):** store **floridean starch**. **Euglenophyta (Euglena):** chlorophylls **a and b**, store **paramylon**, and have a flexible **pellicle** instead of a cell wall.",
-      "Remember the storage list: green = starch, brown = laminarin, red = floridean starch, Euglena = paramylon."
-     ],
-     "keyPoints": [
-      "Green: a, b, starch. Brown: laminarin. Red: floridean starch. Euglena: a, b, paramylon, pellicle."
-     ],
-     "example": {
-      "problem": "An alga lacks a cell wall, has a flexible pellicle, chlorophylls a and b, and stores paramylon. Which division?",
-      "steps": [
-       "Pellicle instead of a wall points to Euglenophyta.",
-       "Paramylon storage confirms it.",
-       "Chlorophylls a and b alone would also fit green algae, so the paramylon and pellicle decide."
-      ],
-      "answer": "Euglenophyta"
-     },
-     "exercises": [
-      {
-       "prompt": "Floridean starch is stored in ________.",
-       "options": [
-        "Phaeophyta",
-        "Euglenophyta",
-        "Rhodophyta",
-        "Chlorophyta"
-       ],
-       "correctIndex": 2,
-       "explanation": "Red algae."
-      },
-      {
-       "prompt": "Laminarin is characteristic of ________.",
-       "options": [
-        "Euglenophyta",
-        "Rhodophyta",
-        "Chlorophyta",
-        "Phaeophyta"
-       ],
-       "correctIndex": 3,
-       "explanation": "Brown algae."
-      },
-      {
-       "prompt": "Which division has a pellicle, chlorophylls a and b and paramylon?",
-       "options": [
-        "Chlorophyta",
-        "Phaeophyta",
-        "Euglenophyta",
-        "Rhodophyta"
-       ],
-       "correctIndex": 2,
-       "explanation": "Euglena."
-      },
-      {
-       "prompt": "Green algae store food as ________.",
-       "options": [
-        "paramylon",
-        "glycogen",
-        "laminarin",
-        "starch"
-       ],
-       "correctIndex": 3,
-       "explanation": "Starch, as land plants do."
-      }
-     ]
-    },
-    {
-     "id": "algae-examples",
-     "title": "Examples and uses of algae",
-     "body": [
-      "**Chlamydomonas** and **Volvox** are both **motile green algae** (Chlorophyta). Each cell of **Oedogonium** has **one net-like chloroplast with several pyrenoids**.",
-      "Some algal cell-wall products are useful. **Alginates** come from the walls of **brown algae**. **Carrageenan** and **agar** come from **red algae**, and are used in food and culture media. Carrageenan does **not** come from green algae."
-     ],
-     "keyPoints": [
-      "Chlamydomonas, Volvox: motile Chlorophyta.",
-      "Oedogonium: one chloroplast, several pyrenoids.",
-      "Alginates: brown algae. Carrageenan and agar: red algae."
-     ],
-     "example": {
-      "problem": "A food company wants a thickener from seaweed for jelly and a culture medium for a lab. Which algal group supplies both carrageenan and agar?",
-      "steps": [
-       "Carrageenan and agar are products of red algae.",
-       "Red algae are the division Rhodophyta."
-      ],
-      "answer": "Rhodophyta (red algae)"
-     },
-     "exercises": [
-      {
-       "prompt": "Alginates come from the cell walls of ________.",
-       "options": [
-        "Euglena",
-        "red algae",
-        "brown algae",
-        "green algae"
-       ],
-       "correctIndex": 2,
-       "explanation": "Phaeophyta."
-      },
-      {
-       "prompt": "Carrageenan comes from ________.",
-       "options": [
-        "Euglenophyta",
-        "Rhodophyta",
-        "Chlorophyta",
-        "Phaeophyta"
-       ],
-       "correctIndex": 1,
-       "explanation": "Red algae."
-      },
-      {
-       "prompt": "Chlamydomonas and Volvox are alike because both ________.",
-       "options": [
-        "are motile and belong to Chlorophyta",
-        "store laminarin",
-        "have a pellicle",
-        "are brown algae"
-       ],
-       "correctIndex": 0,
-       "explanation": "Motile green algae."
-      }
-     ]
-    },
-    {
-     "id": "algae-plants",
-     "title": "Algae and the origin of land plants",
-     "body": [
-      "**Green algae and land plants** share chlorophylls **a and b**, **carotenoids** and **starch** storage. These shared features are the evidence that **land plants arose from green algae**.",
-      "Bryophytes and green algae also have the same photosynthetic pigments."
-     ],
-     "keyPoints": [
-      "Shared: chlorophylls a and b, carotenoids, starch → land plants arose from green algae."
-     ],
-     "example": {
-      "problem": "Which alga is the best candidate ancestor of land plants: a red alga storing floridean starch, a brown alga storing laminarin, or a green alga storing starch with chlorophylls a and b?",
-      "steps": [
-       "Land plants have chlorophylls a and b and store starch.",
-       "Only the green alga matches both."
-      ],
-      "answer": "The green alga"
-     },
-     "exercises": [
-      {
-       "prompt": "Which feature do green algae and land plants share?",
-       "options": [
-        "Chlorophylls a and b",
-        "Floridean starch",
-        "Laminarin",
-        "Paramylon"
-       ],
-       "correctIndex": 0,
-       "explanation": "Chlorophylls a and b, carotenoids and starch."
-      },
-      {
-       "prompt": "Shared pigments and starch suggest that land plants arose from ________.",
-       "options": [
-        "red algae",
-        "fungi",
-        "green algae",
-        "brown algae"
-       ],
-       "correctIndex": 2,
-       "explanation": "Green algae."
-      }
-     ]
-    }
-   ],
-   "keyFormula": "Storage: green = starch, brown = laminarin, red = floridean starch, Euglena = paramylon"
-  },
-  {
-   "id": "bryophytes-and-pteridophytes",
-   "intro": "This lesson contrasts bryophytes and pteridophytes: which phase dominates, who has vascular tissue, and the key structures and divisions.",
-   "sections": [
-    {
-     "id": "bryophytes",
-     "title": "Bryophytes: simple land plants",
-     "body": [
-      "**Bryophytes** are liverworts, hornworts and mosses. They are **simple terrestrial plants** with **no xylem or phloem**, so they have no true vascular (conducting) system and no stele. Only some mosses have simple conducting cells, **leptoids and hydroids**. Bryophytes and green algae have the **same photosynthetic pigments**.",
-      "The **gametophyte is the dominant**, leafy or thalloid phase. The **sporophyte grows on the gametophyte** and depends on it for food. The sperm **swim in a film of water** to reach the egg, so bryophytes need **dew or rain** to reproduce."
-     ],
-     "keyPoints": [
-      "Bryophytes: liverworts, hornworts, mosses; no xylem or phloem, no stele.",
-      "Gametophyte dominant; sporophyte depends on it.",
-      "Sperm need a film of water."
-     ],
-     "example": {
-      "problem": "A flat green plant on a damp wall has spore capsules attached to its body and no vascular tissue. Which phase is the flat body, and why does it need damp conditions?",
-      "steps": [
-       "No vascular tissue and capsules growing on the body point to a bryophyte.",
-       "The flat, dominant body is the gametophyte; the capsules are the sporophyte.",
-       "Sperm swim in water to the egg, so a damp place is needed."
-      ],
-      "answer": "The gametophyte; sperm need water"
-     },
-     "exercises": [
-      {
-       "prompt": "Which statement about bryophytes is true?",
-       "options": [
-        "They need external water for sperm to swim",
-        "The sporophyte is dominant",
-        "They produce seeds",
-        "They have xylem and phloem"
-       ],
-       "correctIndex": 0,
-       "explanation": "Sperm swim in a film of water."
-      },
-      {
-       "prompt": "In bryophytes the sporophyte ________.",
-       "options": [
-        "is the dominant phase",
-        "depends on the gametophyte for food",
-        "has a stele",
-        "feeds itself completely"
-       ],
-       "correctIndex": 1,
-       "explanation": "It grows on the gametophyte."
-      },
-      {
-       "prompt": "The dominant phase of a bryophyte is the ________.",
-       "options": [
-        "zygote",
-        "seed",
-        "gametophyte",
-        "sporophyte"
-       ],
-       "correctIndex": 2,
-       "explanation": "Leafy or thalloid gametophyte."
-      }
-     ]
-    },
-    {
-     "id": "bryophyte-structures",
-     "title": "Mosses and liverworts: key structures",
-     "body": [
-      "A **monoecious** moss bears **antheridia and archegonia on the same plant**. The moss **capsule** has a central **columella**. A moss **spore** grows into a thread-like **protonema**.",
-      "In the liverwort **Marchantia**, **gemmae cups** on the thallus produce **gemmae**, which spread the plant by **vegetative reproduction**."
-     ],
-     "keyPoints": [
-      "Monoecious = both sex organs on one plant.",
-      "Moss: capsule with columella; spore → protonema.",
-      "Marchantia: gemmae cups, vegetative reproduction."
-     ],
-     "example": {
-      "problem": "A Marchantia thallus is cut and bits are placed on damp soil, and a little cup-like structure on the thallus holds tiny green discs. Name the cup and its contents and the kind of reproduction.",
-      "steps": [
-       "The cup is a gemmae cup.",
-       "The discs are gemmae.",
-       "Gemmae grow into new plants without sex cells: vegetative reproduction."
-      ],
-      "answer": "Gemmae cup; gemmae; vegetative reproduction"
-     },
-     "exercises": [
-      {
-       "prompt": "A thread-like protonema grows from a ________.",
-       "options": [
-        "fern prothallus",
-        "moss spore",
-        "seed",
-        "gemma"
-       ],
-       "correctIndex": 1,
-       "explanation": "Moss spore."
-      },
-      {
-       "prompt": "Gemmae cups are found on ________.",
-       "options": [
-        "a moss capsule",
-        "Marchantia thallus",
-        "Equisetum",
-        "a fern rhizome"
-       ],
-       "correctIndex": 1,
-       "explanation": "Marchantia."
-      },
-      {
-       "prompt": "A monoecious moss has ________.",
-       "options": [
-        "antheridia and archegonia on one plant",
-        "two separate sexes",
-        "no gametophyte",
-        "only antheridia"
-       ],
-       "correctIndex": 0,
-       "explanation": "Both on the same individual."
-      }
-     ]
-    },
-    {
-     "id": "pteridophytes",
-     "title": "Pteridophytes: the first vascular plants",
-     "body": [
-      "**Pteridophytes** (ferns and their allies) are the **first vascular plants**. The **diploid sporophyte is dominant**, with **xylem and phloem** and lignified walls. Phloem has **sieve cells but no companion cells**. They reproduce by **spores** and make **no seeds**.",
-      "The gametophyte is a small, free-living **prothallus**, so **both generations are independent**. This differs from bryophytes, where the sporophyte depends on the gametophyte. The **fern rhizome is a stem**. A leaf that bears sporangia is a **sporophyll**."
-     ],
-     "keyPoints": [
-      "Sporophyte dominant (2n), vascular, spores, no seeds.",
-      "Prothallus free-living: both generations independent.",
-      "Phloem: sieve cells, no companion cells."
-     ],
-     "example": {
-      "problem": "A fern sporophyte has 48 chromosomes in its cells. How many are in a spore and in the prothallus it grows into? What about the zygote?",
-      "steps": [
-       "Spores form by meiosis, which halves 48 to 24.",
-       "The prothallus grows from a spore by mitosis, so it also has 24.",
-       "Fertilization joins two gametes of 24, giving 48 in the zygote."
-      ],
-      "answer": "Spore 24, prothallus 24, zygote 48"
-     },
-     "exercises": [
-      {
-       "prompt": "Which group has spores, no seeds and vascular tissue?",
-       "options": [
-        "Bryophyta",
-        "Pteridophyta",
-        "Algae",
-        "Gymnospermae"
-       ],
-       "correctIndex": 1,
-       "explanation": "Pteridophytes."
-      },
-      {
-       "prompt": "The sporophyte and gametophyte are independent in ________.",
-       "options": [
-        "hornworts",
-        "mosses",
-        "pteridophytes",
-        "liverworts"
-       ],
-       "correctIndex": 2,
-       "explanation": "Free-living prothallus."
-      },
-      {
-       "prompt": "Phloem in pteridophytes lacks ________.",
-       "options": [
-        "sieve cells",
-        "lignin",
-        "parenchyma",
-        "companion cells"
-       ],
-       "correctIndex": 3,
-       "explanation": "No companion cells."
-      },
-      {
-       "prompt": "The rhizome of a fern is a ________.",
-       "options": [
-        "stem",
-        "leaf",
-        "rhizoid",
-        "root"
-       ],
-       "correctIndex": 0,
-       "explanation": "It is a stem."
-      }
-     ]
-    },
-    {
-     "id": "pteridophyte-divisions",
-     "title": "Divisions, steles and heterospory",
-     "body": [
-      "Four divisions: **Psilotophyta** (whisk ferns), **Lycopodiophyta** (club mosses), **Equisetophyta** (horsetails or scouring rushes, Equisetum) and **Filicophyta** (ferns). **Coniferophyta** is a gymnosperm division, not a pteridophyte one.",
-      "The **protostele** is the **most primitive stele**. **Heterospory** is the production of **large megaspores and small microspores**. Some extinct **seed ferns** bore seeds."
-     ],
-     "keyPoints": [
-      "Psilotophyta, Lycopodiophyta, Equisetophyta, Filicophyta.",
-      "Protostele is most primitive.",
-      "Heterospory: megaspores and microspores."
-     ],
-     "example": {
-      "problem": "A plant is called a 'club moss'. Is it a bryophyte? Which division?",
-      "steps": [
-       "Despite the name it is not a moss.",
-       "Club mosses are vascular plants that make spores, so they are pteridophytes.",
-       "The division is Lycopodiophyta."
-      ],
-      "answer": "Not a bryophyte; Lycopodiophyta (pteridophyte)"
-     },
-     "exercises": [
-      {
-       "prompt": "Which is NOT a pteridophyte division?",
-       "options": [
-        "Lycopodiophyta",
-        "Coniferophyta",
-        "Psilotophyta",
-        "Filicophyta"
-       ],
-       "correctIndex": 1,
-       "explanation": "Coniferophyta are gymnosperms."
-      },
-      {
-       "prompt": "Equisetum is also called ________.",
-       "options": [
-        "scouring rush",
-        "whisk fern",
-        "club moss",
-        "maidenhair"
-       ],
-       "correctIndex": 0,
-       "explanation": "Horsetails or scouring rushes."
-      },
-      {
-       "prompt": "The most primitive stele is the ________.",
-       "options": [
-        "protostele",
-        "siphonostele",
-        "eustele",
-        "dictyostele"
-       ],
-       "correctIndex": 0,
-       "explanation": "Protostele."
-      },
-      {
-       "prompt": "Heterospory means producing ________.",
-       "options": [
-        "spores and gametes",
-        "one kind of spore",
-        "only seeds",
-        "megaspores and microspores"
-       ],
-       "correctIndex": 3,
-       "explanation": "Large and small spores."
-      }
-     ]
-    }
-   ],
-   "keyFormula": "Bryophytes: gametophyte dominant, no vascular tissue;  pteridophytes: sporophyte dominant, vascular, spores"
-  },
-  {
-   "id": "seed-plants",
-   "intro": "This lesson separates gymnosperms from angiosperms and explains double fertilization.",
-   "sections": [
-    {
-     "id": "gymnosperms",
-     "title": "Gymnosperms: naked seeds",
-     "body": [
-      "**Gymnosperms** have **'naked' seeds** (not enclosed in a fruit) and are **all woody**; their wood is **softwood**. There are **four divisions**: **Cycadophyta, Ginkgophyta, Coniferophyta and Gnetophyta**.",
-      "**Conifers** (pines and junipers) are the **largest and most economically important** group and are found mainly in **temperate and cold regions**, not in the tropics. The **female cone (megastrobilus)** has a central axis with **ovuliferous scales** that carry the ovules. **Palm-like leaves** belong to the **cycads**."
-     ],
-     "keyPoints": [
-      "Gymnosperms: naked seeds, all woody, softwood.",
-      "Four divisions: Cycadophyta, Ginkgophyta, Coniferophyta, Gnetophyta.",
-      "Conifers: largest group, temperate and cold regions; female cone has ovuliferous scales."
-     ],
-     "example": {
-      "problem": "A tree grows in a cold region, has woody cones with scales carrying ovules and bears seeds that are not enclosed in a fruit. Classify it.",
-      "steps": [
-       "Seeds not enclosed in a fruit = naked seeds = gymnosperm.",
-       "Cones with ovuliferous scales in a cold region point to a conifer.",
-       "The division is Coniferophyta."
-      ],
-      "answer": "A gymnosperm in the division Coniferophyta"
-     },
-     "exercises": [
-      {
-       "prompt": "The largest group of gymnosperms is the ________.",
-       "options": [
-        "Gnetophyta",
-        "Coniferophyta",
-        "Ginkgophyta",
-        "Cycadophyta"
-       ],
-       "correctIndex": 1,
-       "explanation": "Conifers."
-      },
-      {
-       "prompt": "The ovule-bearing parts of a female conifer cone are the ________.",
-       "options": [
-        "stamens",
-        "ovuliferous scales",
-        "anthers",
-        "carpels"
-       ],
-       "correctIndex": 1,
-       "explanation": "Ovuliferous scales."
-      },
-      {
-       "prompt": "Gymnosperms are composed of ________ plants only.",
-       "options": [
-        "herbaceous",
-        "woody",
-        "aquatic",
-        "non-vascular"
-       ],
-       "correctIndex": 1,
-       "explanation": "All are woody."
-      },
-      {
-       "prompt": "Conifers are found mainly in ________.",
-       "options": [
-        "the sea",
-        "temperate and cold regions",
-        "deserts only",
-        "the tropics"
-       ],
-       "correctIndex": 1,
-       "explanation": "Temperate and cold regions."
-      }
-     ]
-    },
-    {
-     "id": "gnetophytes",
-     "title": "Gnetophyta: closest to angiosperms",
-     "body": [
-      "**Gnetophyta** contain three very different genera: **Gnetum, Ephedra and Welwitschia**. They have **vessel elements**, **ovules with two integuments** and a kind of **double fertilization**, so they are thought **closest to the angiosperms**.",
-      "**Welwitschia** keeps its **two original leaves** for its whole life. Graceful palm-like leaves are a feature of cycads, not Gnetophyta."
-     ],
-     "keyPoints": [
-      "Gnetum, Ephedra, Welwitschia.",
-      "Vessel elements, two integuments, double fertilization: closest to angiosperms.",
-      "Palm-like leaves = cycads."
-     ],
-     "example": {
-      "problem": "A gymnosperm has xylem vessels, ovules with two integuments and double fertilization. Which division fits, and which feature was NOT in this list?",
-      "steps": [
-       "These features belong to Gnetophyta.",
-       "Palm-like leaves belong to cycads, so that is not a Gnetophyta feature."
-      ],
-      "answer": "Gnetophyta; palm-like leaves"
-     },
-     "exercises": [
-      {
-       "prompt": "Which gymnosperm division is closest to the angiosperms?",
-       "options": [
-        "Gnetophyta",
-        "Coniferophyta",
-        "Ginkgophyta",
-        "Cycadophyta"
-       ],
-       "correctIndex": 0,
-       "explanation": "Gnetophyta."
-      },
-      {
-       "prompt": "The plant whose original leaves last its whole life is ________.",
-       "options": [
-        "Ephedra",
-        "Welwitschia",
-        "Pinus",
-        "Cycas"
-       ],
-       "correctIndex": 1,
-       "explanation": "Welwitschia."
-      },
-      {
-       "prompt": "The three genera of Gnetophyta are ________.",
-       "options": [
-        "Gnetum, Ephedra, Welwitschia",
-        "Pinus, Cycas, Gnetum",
-        "Ginkgo, Cycas, Pinus",
-        "Gnetum, Ephedra, Ginkgo"
-       ],
-       "correctIndex": 0,
-       "explanation": "The three genera."
-      }
-     ]
-    },
-    {
-     "id": "angiosperms",
-     "title": "Angiosperms: flowers and double fertilization",
-     "body": [
-      "In angiosperms the **stamen is the microsporophyll** and the **carpel is the megasporophyll**. **Ovules develop inside the carpel**, so seeds are enclosed.",
-      "**Double fertilization** is the **hallmark** of angiosperms: one sperm joins the egg to make the **diploid zygote (2n)**, and the other sperm joins the **two polar nuclei** to make the **triploid endosperm (3n)**. **Hardwood** comes from angiosperm trees."
-     ],
-     "keyPoints": [
-      "Stamen = microsporophyll; carpel = megasporophyll; ovules in the carpel.",
-      "Double fertilization: egg + sperm = 2n zygote; polar nuclei + sperm = 3n endosperm.",
-      "Hardwood from angiosperms."
-     ],
-     "example": {
-      "problem": "In a flower a pollen tube delivers two sperm nuclei. One (n) joins the egg (n); the other (n) joins two polar nuclei (n each). Give the ploidy of each product.",
-      "steps": [
-       "Egg + sperm: n + n = 2n, the zygote.",
-       "Polar nuclei + sperm: n + n + n = 3n, the endosperm."
-      ],
-      "answer": "Zygote 2n; endosperm 3n"
-     },
-     "exercises": [
-      {
-       "prompt": "The stamen is the ________.",
-       "options": [
-        "ovule",
-        "seed",
-        "megasporophyll",
-        "microsporophyll"
-       ],
-       "correctIndex": 3,
-       "explanation": "Stamen = microsporophyll."
-      },
-      {
-       "prompt": "Ovules develop inside the ________.",
-       "options": [
-        "cone scale",
-        "stamen",
-        "anther",
-        "carpel"
-       ],
-       "correctIndex": 3,
-       "explanation": "Carpels are megasporophylls."
-      },
-      {
-       "prompt": "Which plants are characterized by double fertilization?",
-       "options": [
-        "Pteridophytes",
-        "Angiosperms",
-        "Bryophytes",
-        "Gymnosperms"
-       ],
-       "correctIndex": 1,
-       "explanation": "Angiosperms."
-      },
-      {
-       "prompt": "Hardwood comes from ________.",
-       "options": [
-        "mosses",
-        "ferns",
-        "angiosperms",
-        "conifers"
-       ],
-       "correctIndex": 2,
-       "explanation": "Angiosperm trees."
-      }
-     ]
-    },
-    {
-     "id": "seed-growth",
-     "title": "Stems, growth and propagation",
-     "body": [
-      "**Monocot stems** have **scattered vascular bundles** and **no cambium**, so they show **no secondary growth**. The woody part of a tree stem is **xylem**.",
-      "A **maize seedling grown in the dark** turns **yellow (etiolated)** because it cannot photosynthesize, and it dies once its food reserve runs out. **Bryophyllum** can be **propagated from its leaves**."
-     ],
-     "keyPoints": [
-      "Monocot stem: scattered bundles, no cambium, no secondary growth.",
-      "Wood is xylem.",
-      "Dark-grown seedlings turn yellow and die."
-     ],
-     "example": {
-      "problem": "Why does a maize stem not become thick and woody by secondary growth like a dicot tree stem?",
-      "steps": [
-       "Thickening needs cambium for secondary growth.",
-       "Monocot stems have no cambium and scattered bundles.",
-       "So there is no secondary growth."
-      ],
-      "answer": "It has no cambium, so no secondary growth"
-     },
-     "exercises": [
-      {
-       "prompt": "Cambium is usually absent in ________.",
-       "options": [
-        "monocots",
-        "gymnosperms",
-        "dicots",
-        "conifers"
-       ],
-       "correctIndex": 0,
-       "explanation": "Monocots."
-      },
-      {
-       "prompt": "A maize seedling grown in the dark turns yellow and dies because ________.",
-       "options": [
-        "too much air",
-        "no light for making food",
-        "no soil",
-        "too much water"
-       ],
-       "correctIndex": 1,
-       "explanation": "No photosynthesis; the food reserve runs out."
-      },
-      {
-       "prompt": "Which plant can be propagated from its leaves?",
-       "options": [
-        "Bryophyllum pinnatum",
-        "Welwitschia",
-        "Pinus",
-        "Zea mays"
-       ],
-       "correctIndex": 0,
-       "explanation": "Bryophyllum."
-      }
-     ]
-    }
-   ],
-   "keyFormula": "Gymnosperms: naked seeds, softwood;  angiosperms: flowers, double fertilization, hardwood"
-  },
-  {
-   "id": "plant-life-cycles",
-   "intro": "This lesson shows how to tell the three life cycles apart by where meiosis happens, and to trace chromosome numbers through each.",
-   "sections": [
-    {
-     "id": "haplontic",
-     "title": "Haplontic cycle: zygotic meiosis",
-     "body": [
-      "Life cycles differ in **where meiosis happens**. In a **haplontic** cycle meiosis occurs in the **zygote** (**zygotic meiosis**). The **body is haploid** (n), and the **zygote is the only diploid cell**. Only the haploid body is conspicuous.",
-      "This is the **most primitive** cycle. It is found in **Volvox, Spirogyra, Ulothrix and Chlamydomonas**."
-     ],
-     "keyPoints": [
-      "Haplontic = zygotic meiosis.",
-      "Haploid body; zygote only diploid cell.",
-      "Volvox, Spirogyra, Ulothrix, Chlamydomonas."
-     ],
-     "example": {
-      "problem": "A haplontic alga has n = 6. Two gametes fuse; give the zygote's number and what happens when it divides by meiosis.",
-      "steps": [
-       "Gametes are haploid: 6 + 6 = 12 in the zygote.",
-       "Meiosis halves 12 to 6, so the new cells are haploid and grow into haploid bodies."
-      ],
-      "answer": "Zygote 12; meiosis gives cells of 6"
-     },
-     "exercises": [
-      {
-       "prompt": "Which cycle shows zygotic meiosis?",
-       "options": [
-        "Diplontic",
-        "Haplontic",
-        "None",
-        "Haplodiplontic"
-       ],
-       "correctIndex": 1,
-       "explanation": "Meiosis in the zygote."
-      },
-      {
-       "prompt": "Which cycle is the most primitive?",
-       "options": [
-        "Haplontic",
-        "Haplodiplontic",
-        "Diplontic",
-        "Alternation of generations"
-       ],
-       "correctIndex": 0,
-       "explanation": "Haplontic."
-      },
-      {
-       "prompt": "Which alga has a haplontic cycle?",
-       "options": [
-        "Fern",
-        "Pinus",
-        "Fucus",
-        "Chlamydomonas"
-       ],
-       "correctIndex": 3,
-       "explanation": "Chlamydomonas, Volvox, Spirogyra, Ulothrix."
-      },
-      {
-       "prompt": "In a haplontic cycle the only diploid cell is the ________.",
-       "options": [
-        "spore",
-        "zygote",
-        "gamete",
-        "body"
-       ],
-       "correctIndex": 1,
-       "explanation": "The zygote."
-      }
-     ]
-    },
-    {
-     "id": "diplontic",
-     "title": "Diplontic cycle: gametic meiosis",
-     "body": [
-      "In a **diplontic** cycle meiosis produces the **gametes** (**gametic meiosis**) and the **body is diploid**. Only the gametes are haploid. It is seen in some algae such as **Fucus**, and in this course in **seed plants**, where the gametophytes are tiny and the sporophyte is the only conspicuous body."
-     ],
-     "keyPoints": [
-      "Diplontic = gametic meiosis; body diploid; gametes the only haploid cells."
-     ],
-     "example": {
-      "problem": "A diplontic organism has 2n = 20. Give the number of chromosomes in its body cells, gametes and zygote.",
-      "steps": [
-       "Body cells are diploid: 20.",
-       "Meiosis makes gametes with half: 10.",
-       "Fertilization restores 10 + 10 = 20 in the zygote."
-      ],
-      "answer": "Body 20; gametes 10; zygote 20"
-     },
-     "exercises": [
-      {
-       "prompt": "Gametic meiosis is typical of the ________ cycle.",
-       "options": [
-        "none",
-        "haplontic",
-        "haplodiplontic",
-        "diplontic"
-       ],
-       "correctIndex": 3,
-       "explanation": "Diplontic."
-      },
-      {
-       "prompt": "In a diplontic life cycle, the body is ________.",
-       "options": [
-        "both",
-        "a gametophyte",
-        "diploid",
-        "haploid"
-       ],
-       "correctIndex": 2,
-       "explanation": "The body is 2n."
-      },
-      {
-       "prompt": "Which shows a diplontic cycle?",
-       "options": [
-        "Fern",
-        "Moss",
-        "Spirogyra",
-        "Fucus"
-       ],
-       "correctIndex": 3,
-       "explanation": "Fucus (and, in this course, seed plants)"
-      }
-     ]
-    },
-    {
-     "id": "haplodiplontic",
-     "title": "Haplodiplontic cycle: alternation of generations",
-     "body": [
-      "In a **haplodiplontic** cycle meiosis produces **spores** (**sporic meiosis**) and there are **two different bodies**: a haploid **gametophyte** and a diploid **sporophyte**. This is called **alternation of generations**. It is found in **bryophytes and pteridophytes**.",
-      "The **sporophyte (2n)** makes **spores by meiosis**. The **gametophyte (n)** makes **eggs and sperm by mitosis**. The zygote grows into the sporophyte."
-     ],
-     "keyPoints": [
-      "Haplodiplontic = sporic meiosis = alternation of generations.",
-      "Sporophyte 2n: spores by meiosis. Gametophyte n: gametes by mitosis."
-     ],
-     "example": {
-      "problem": "A fern sporophyte has 2n = 20. Trace the chromosome number from sporophyte to the next sporophyte.",
-      "steps": [
-       "Sporophyte cells: 20.",
-       "Meiosis in sporangia gives spores with 10.",
-       "The spore grows into a gametophyte with 10, and it makes gametes with 10 by mitosis.",
-       "Egg + sperm: 10 + 10 = 20, the zygote and new sporophyte."
-      ],
-      "answer": "20 → spores 10 → gametophyte 10 → gametes 10 → zygote 20"
-     },
-     "exercises": [
-      {
-       "prompt": "Sporic meiosis belongs to the ________ cycle.",
-       "options": [
-        "haplodiplontic",
-        "none",
-        "haplontic",
-        "diplontic"
-       ],
-       "correctIndex": 0,
-       "explanation": "Haplodiplontic."
-      },
-      {
-       "prompt": "The gametophyte makes gametes by ________.",
-       "options": [
-        "fertilization",
-        "mitosis",
-        "meiosis",
-        "binary fission"
-       ],
-       "correctIndex": 1,
-       "explanation": "Gametes form by mitosis."
-      },
-      {
-       "prompt": "The sporophyte makes spores by ________.",
-       "options": [
-        "budding",
-        "meiosis",
-        "fertilization",
-        "mitosis"
-       ],
-       "correctIndex": 1,
-       "explanation": "Meiosis."
-      },
-      {
-       "prompt": "Alternation of generations occurs in ________.",
-       "options": [
-        "Volvox",
-        "Chlamydomonas",
-        "bryophytes and pteridophytes",
-        "bacteria"
-       ],
-       "correctIndex": 2,
-       "explanation": "These plants."
-      }
-     ]
-    },
-    {
-     "id": "cycle-terms",
-     "title": "Key terms: gametes, haploid and diploid",
-     "body": [
-      "**Gametes** (egg and sperm) are **haploid** (n). The normal chromosome number of a body (somatic) cell is **diploid** (2n). The haploid number is half that. The **zygote** is diploid and grows into the **sporophyte** in plants with alternation of generations.",
-      "Remember: **meiosis halves** the number; **fertilization doubles** it."
-     ],
-     "keyPoints": [
-      "Gametes n; somatic 2n; zygote 2n.",
-      "Meiosis halves; fertilization doubles."
-     ],
-     "example": {
-      "problem": "A species has gametes with 14 chromosomes. How many chromosomes are in a root cell and in a zygote?",
-      "steps": [
-       "Gametes are n = 14.",
-       "A body cell and a zygote are diploid: 2n = 28."
-      ],
-      "answer": "28 in both"
-     },
-     "exercises": [
-      {
-       "prompt": "Egg and sperm are ________.",
-       "options": [
-        "triploid",
-        "spores",
-        "diploid",
-        "haploid"
-       ],
-       "correctIndex": 3,
-       "explanation": "Gametes are n."
-      },
-      {
-       "prompt": "The normal chromosome number of a somatic cell is called ________.",
-       "options": [
-        "spore",
-        "haploid",
-        "gamete",
-        "diploid"
-       ],
-       "correctIndex": 3,
-       "explanation": "Diploid (2n)."
-      },
-      {
-       "prompt": "Which pair is correct?",
-       "options": [
-        "Gametophyte: diploid",
-        "Gametophyte: haploid",
-        "Sporophyte: haploid",
-        "Zygote: haploid"
-       ],
-       "correctIndex": 1,
-       "explanation": "The gametophyte is n."
-      }
-     ]
-    }
-   ],
-   "keyFormula": "Zygotic meiosis = haplontic;  gametic meiosis = diplontic;  sporic meiosis = haplodiplontic"
-  },
-  {
-   "id": "nutrition-and-symbiosis",
-   "intro": "This lesson sorts how organisms feed and how species interact: mutualism, commensalism, parasitism, predation and competition.",
-   "sections": [
-    {
-     "id": "modes-of-nutrition",
-     "title": "Autotrophs and heterotrophs",
-     "body": [
-      "**Autotrophs** make their own food. **Photoautotrophs** use light energy; **chemoautotrophs** use energy from chemical reactions. Organisms get energy in two forms: **light or chemical energy**.",
-      "**Heterotrophs** feed on organic matter made by others: **holozoic** (ingest and digest food internally, as animals do), **saprophytic** (dead and decaying matter) and **parasitic** (living hosts). **Saprophytes** digest food **outside** the body (extracellular digestion) and absorb it. **Mutualism is not a mode of nutrition.**"
-     ],
-     "keyPoints": [
-      "Autotroph: photo (light) or chemo (chemical).",
-      "Heterotroph: holozoic, saprophytic, parasitic.",
-      "Mutualism is not a mode of nutrition."
-     ],
-     "example": {
-      "problem": "Classify the nutrition of a mushroom on rotting wood, a lion and a maize plant.",
-      "steps": [
-       "The mushroom feeds on dead matter: saprophytic.",
-       "The lion ingests and digests prey: holozoic.",
-       "Maize makes food using light: photoautotroph."
-      ],
-      "answer": "Saprophytic; holozoic; photoautotrophic"
-     },
-     "exercises": [
-      {
-       "prompt": "Organisms that use sunlight to make carbohydrates are ________.",
-       "options": [
-        "saprophytes",
-        "photoautotrophs",
-        "parasites",
-        "chemoautotrophs"
-       ],
-       "correctIndex": 1,
-       "explanation": "Photoautotrophs."
-      },
-      {
-       "prompt": "Which is NOT a type of heterotrophic nutrition?",
-       "options": [
-        "Mutualistic",
-        "Holozoic",
-        "Saprophytic",
-        "Parasitic"
-       ],
-       "correctIndex": 0,
-       "explanation": "Mutualism is a relationship."
-      },
-      {
-       "prompt": "Digestion outside the body is typical of ________.",
-       "options": [
-        "saprophytes",
-        "animals",
-        "viruses",
-        "green plants"
-       ],
-       "correctIndex": 0,
-       "explanation": "Saprophytes."
-      },
-      {
-       "prompt": "Animals feed ________.",
-       "options": [
-        "photosynthetically",
-        "chemosynthetically",
-        "saprophytically",
-        "holozoically"
-       ],
-       "correctIndex": 3,
-       "explanation": "They ingest and digest food."
-      }
-     ]
-    },
-    {
-     "id": "interactions",
-     "title": "Mutualism, commensalism, parasitism and predation",
-     "body": [
-      "**Mutualism** (+/+): both benefit, for example **clownfish and sea anemone**, or **coral and zooxanthellae**. **Commensalism** (+/0): one benefits and the other is unaffected. **Parasitism** (+/−): one benefits and the other is harmed. **Predation**: the predator **kills and eats** its prey.",
-      "A parasite usually lives on its host without quickly killing it, while a predator kills."
-     ],
-     "keyPoints": [
-      "Mutualism +/+; commensalism +/0; parasitism +/−; predation kills and eats."
-     ],
-     "example": {
-      "problem": "Classify: (a) coral and zooxanthellae, (b) a tapeworm in a human gut, (c) a lion and a zebra.",
-      "steps": [
-       "(a) Both benefit: mutualism.",
-       "(b) The tapeworm benefits and the host is harmed: parasitism.",
-       "(c) The lion kills and eats the zebra: predation."
-      ],
-      "answer": "(a) Mutualism, (b) parasitism, (c) predation"
-     },
-     "exercises": [
-      {
-       "prompt": "Both partners benefit in ________.",
-       "options": [
-        "mutualism",
-        "commensalism",
-        "predation",
-        "parasitism"
-       ],
-       "correctIndex": 0,
-       "explanation": "+/+."
-      },
-      {
-       "prompt": "One benefits and the other is unaffected in ________.",
-       "options": [
-        "commensalism",
-        "mutualism",
-        "parasitism",
-        "predation"
-       ],
-       "correctIndex": 0,
-       "explanation": "+/0."
-      },
-      {
-       "prompt": "Clownfish and sea anemone is an example of ________.",
-       "options": [
-        "competition",
-        "predation",
-        "parasitism",
-        "mutualism"
-       ],
-       "correctIndex": 3,
-       "explanation": "Mutualism."
-      },
-      {
-       "prompt": "The predator ________ its prey.",
-       "options": [
-        "lives in",
-        "shares food with",
-        "ignores",
-        "kills and eats"
-       ],
-       "correctIndex": 3,
-       "explanation": "Predation."
-      }
-     ]
-    },
-    {
-     "id": "commensalism-parasites",
-     "title": "Kinds of commensalism and of parasites",
-     "body": [
-      "Types of commensalism: **phoresy** (hitching a ride), **metabiosis** (using the remains of another organism, such as a **hermit crab in an empty shell**) and **inquilinism** (living in another's shelter).",
-      "Parasites living **inside** the host are **endoparasites** (tapeworms, and Plasmodium inside cells); those **on the outside** are **ectoparasites**. **Cuscuta** is a parasitic plant. Parasites cause an **immune response** in the host."
-     ],
-     "keyPoints": [
-      "Commensalism: phoresy, metabiosis, inquilinism.",
-      "Endoparasite inside; ectoparasite outside.",
-      "Cuscuta is a parasitic plant."
-     ],
-     "example": {
-      "problem": "A small animal sits on a bigger one to be carried to new places, without harming it. Which interaction and type?",
-      "steps": [
-       "One benefits and the other is unaffected: commensalism.",
-       "Hitching a ride is phoresy."
-      ],
-      "answer": "Commensalism (phoresy)"
-     },
-     "exercises": [
-      {
-       "prompt": "A hermit crab living in an empty shell shows ________.",
-       "options": [
-        "predation",
-        "metabiosis",
-        "phoresy",
-        "parasitism"
-       ],
-       "correctIndex": 1,
-       "explanation": "It uses remains of another organism."
-      },
-      {
-       "prompt": "A tapeworm is an ________.",
-       "options": [
-        "predator",
-        "ectoparasite",
-        "endoparasite",
-        "saprophyte"
-       ],
-       "correctIndex": 2,
-       "explanation": "It lives inside the host."
-      },
-      {
-       "prompt": "Hitching a ride on another organism is called ________.",
-       "options": [
-        "inquilinism",
-        "metabiosis",
-        "mutualism",
-        "phoresy"
-       ],
-       "correctIndex": 3,
-       "explanation": "Phoresy."
-      },
-      {
-       "prompt": "Cuscuta is a ________.",
-       "options": [
-        "mutualist",
-        "saprophyte",
-        "parasitic plant",
-        "moss"
-       ],
-       "correctIndex": 2,
-       "explanation": "Parasitic plant."
-      }
-     ]
-    },
-    {
-     "id": "competition",
-     "title": "Competition and co-evolution",
-     "body": [
-      "**Competition** can be **intraspecific** (same species) or **interspecific** (different species). It can be **exploitative** (using up a shared resource) or **interference** (directly blocking a rival). Closely linked partners adapt to each other through **co-evolution**."
-     ],
-     "keyPoints": [
-      "Intra- vs interspecific; exploitative vs interference.",
-      "Co-evolution: partners adapt to each other."
-     ],
-     "example": {
-      "problem": "Two maize plants in one field compete for water, using it up. Classify the competition in two ways.",
-      "steps": [
-       "Same species: intraspecific.",
-       "Using up a shared resource: exploitative."
-      ],
-      "answer": "Intraspecific and exploitative"
-     },
-     "exercises": [
-      {
-       "prompt": "Competition between two species is ________.",
-       "options": [
-        "interspecific",
-        "commensalism",
-        "intraspecific",
-        "predation"
-       ],
-       "correctIndex": 0,
-       "explanation": "Interspecific."
-      },
-      {
-       "prompt": "Directly blocking a rival is ________ competition.",
-       "options": [
-        "exploitative",
-        "interference",
-        "intraspecific",
-        "mutual"
-       ],
-       "correctIndex": 1,
-       "explanation": "Interference."
-      },
-      {
-       "prompt": "Close partners adapting to each other is ________.",
-       "options": [
-        "photosynthesis",
-        "co-evolution",
-        "competition",
-        "phoresy"
-       ],
-       "correctIndex": 1,
-       "explanation": "Co-evolution."
-      }
-     ]
-    }
-   ],
-   "keyFormula": "Mutualism +/+;  commensalism +/0;  parasitism +/−;  predation kills and eats"
-  },
-  {
-   "id": "classification-and-naming",
-   "intro": "This lesson shows how organisms are named and ranked.",
-   "sections": [
-    {
-     "id": "binomial",
-     "title": "Binomial nomenclature",
-     "body": [
-      "**Linnaeus** introduced **binomial nomenclature**: a name has two parts, the **genus** name followed by the **species epithet**, such as Aspergillus niger. Linnaeus is also credited with making the first widely accepted system and with using the binomial system consistently. The scientific name is written in italics, with the genus capitalised.",
-      "Examples: Zea mays (maize, a plant), Saccharomyces cerevisiae (a fungus), Triticum aestivum (bread wheat). Plasmodium and Amoeba are protists."
-     ],
-     "keyPoints": [
-      "Binomial = genus + species epithet.",
-      "Linnaeus: binomial system, first widely accepted plant classification."
-     ],
-     "example": {
-      "problem": "In Aspergillus niger, which word is the genus and which is the species epithet?",
-      "steps": [
-       "The first word is the genus.",
-       "The second word is the species epithet."
-      ],
-      "answer": "Genus Aspergillus; epithet niger"
-     },
-     "exercises": [
-      {
-       "prompt": "A binomial name consists of ________.",
-       "options": [
-        "kingdom and domain",
-        "family and order",
-        "genus and species epithet",
-        "class and phylum"
-       ],
-       "correctIndex": 2,
-       "explanation": "Genus then species epithet."
-      },
-      {
-       "prompt": "Who introduced binomial nomenclature?",
-       "options": [
-        "Linnaeus",
-        "Leeuwenhoek",
-        "Mendel",
-        "Koch"
-       ],
-       "correctIndex": 0,
-       "explanation": "Linnaeus."
-      },
-      {
-       "prompt": "Bread wheat is ________.",
-       "options": [
-        "Ipomoea batatas",
-        "Triticum aestivum",
-        "Zea mays",
-        "Musa paradisiaca"
-       ],
-       "correctIndex": 1,
-       "explanation": "Triticum aestivum."
-      },
-      {
-       "prompt": "Saccharomyces is a ________.",
-       "options": [
-        "fungus",
-        "protist",
-        "bacterium",
-        "plant"
-       ],
-       "correctIndex": 0,
-       "explanation": "Fungus."
-      }
-     ]
-    },
-    {
-     "id": "ranks",
-     "title": "The taxonomic ranks",
-     "body": [
-      "The ranks run: **Domain, Kingdom, Phylum (Division in plants), Class, Order, Family, Genus, Species**. **Species is the lowest major rank.** Plant **family names end in -aceae**, for example **Convolvulaceae** (sweet potato, Ipomoea batatas) and **Musaceae** (plantain, Musa paradisiaca)."
-     ],
-     "keyPoints": [
-      "Domain → Kingdom → Phylum → Class → Order → Family → Genus → Species.",
-      "Plant family: -aceae."
-     ],
-     "example": {
-      "problem": "Put in order from highest to lowest: Genus, Family, Order, Species, Class.",
-      "steps": [
-       "Highest to lowest: Class, Order, Family, Genus, Species."
-      ],
-      "answer": "Class, Order, Family, Genus, Species"
-     },
-     "exercises": [
-      {
-       "prompt": "The lowest major rank is the ________.",
-       "options": [
-        "class",
-        "species",
-        "family",
-        "genus"
-       ],
-       "correctIndex": 1,
-       "explanation": "Species."
-      },
-      {
-       "prompt": "Plant family names end in ________.",
-       "options": [
-        "-aceae",
-        "-ia",
-        "-idae",
-        "-ales"
-       ],
-       "correctIndex": 0,
-       "explanation": "-aceae."
-      },
-      {
-       "prompt": "Sweet potato belongs to the family ________.",
-       "options": [
-        "Solanaceae",
-        "Convolvulaceae",
-        "Poaceae",
-        "Musaceae"
-       ],
-       "correctIndex": 1,
-       "explanation": "Convolvulaceae."
-      },
-      {
-       "prompt": "The rank in plants equivalent to Phylum is the ________.",
-       "options": [
-        "Division",
-        "Family",
-        "Class",
-        "Order"
-       ],
-       "correctIndex": 0,
-       "explanation": "Division."
-      }
-     ]
-    },
-    {
-     "id": "systems",
-     "title": "Systems of classification",
-     "body": [
-      "**Artificial system (Linnaeus):** a few convenient characters. **Natural system:** groups plants by **overall similarity** in form and reproductive characters. **Phylogenetic system:** reflects **evolutionary relationships**. Modern classification uses morphology, genetics and phylogenetics, not the old doctrine of signatures.",
-      "Classification gives each organism a unique name, aids memory and shows relationships."
-     ],
-     "keyPoints": [
-      "Artificial, natural and phylogenetic systems.",
-      "Classification: unique name, aids memory, shows relationships."
-     ],
-     "example": {
-      "problem": "A system groups plants by overall similarity of form and reproductive characters. Which is it?",
-      "steps": [
-       "Overall similarity points to the natural system."
-      ],
-      "answer": "Natural system"
-     },
-     "exercises": [
-      {
-       "prompt": "Which system reflects evolutionary relationships?",
-       "options": [
-        "Natural",
-        "Artificial",
-        "Phylogenetic",
-        "Doctrine of signatures"
-       ],
-       "correctIndex": 2,
-       "explanation": "Phylogenetic."
-      },
-      {
-       "prompt": "Which system uses a few convenient characters?",
-       "options": [
-        "Natural",
-        "Phylogenetic",
-        "Artificial",
-        "Modern"
-       ],
-       "correctIndex": 2,
-       "explanation": "Artificial."
-      },
-      {
-       "prompt": "Why is classification useful?",
-       "options": [
-        "It is unnecessary",
-        "It replaces genetics",
-        "It changes living things",
-        "Unique names and shows relationships"
-       ],
-       "correctIndex": 3,
-       "explanation": "Names, memory, relationships."
-      }
-     ]
-    },
-    {
-     "id": "kingdoms",
-     "title": "Kingdoms, domains and plant types",
-     "body": [
-      "Five kingdoms: **Monera, Protista, Fungi, Plantae, Animalia**. Bacteria and cyanobacteria are in Monera, and algae are placed in Protista in this course. **Protista** is a mixed (polyphyletic) group, and not all protists are algae. Life is also divided into **three domains**: Archaea, Bacteria and Eukarya.",
-      "**Cryptogams** are non-flowering plants; **phanerogams** are seed plants. Growth habits include herb, shrub, tree and climber. **Herbaceous biennials** are soft-stemmed plants taking two growing seasons."
-     ],
-     "keyPoints": [
-      "Five kingdoms; bacteria and cyanobacteria in Monera; algae in Protista.",
-      "Cryptogams non-flowering; phanerogams seed-bearing."
-     ],
-     "example": {
-      "problem": "Place these in kingdoms: Anabaena, Ulothrix, Mucor, Zea mays.",
-      "steps": [
-       "Anabaena is a cyanobacterium: Monera.",
-       "Ulothrix is an alga: Protista in this course.",
-       "Mucor is a fungus: Fungi.",
-       "Zea mays is a plant: Plantae."
-      ],
-      "answer": "Monera, Protista, Fungi, Plantae"
-     },
-     "exercises": [
-      {
-       "prompt": "Cyanobacteria belong to the kingdom ________.",
-       "options": [
-        "Monera",
-        "Plantae",
-        "Protista",
-        "Fungi"
-       ],
-       "correctIndex": 0,
-       "explanation": "Monera."
-      },
-      {
-       "prompt": "Cryptogams are ________.",
-       "options": [
-        "non-flowering plants",
-        "algae only",
-        "seed plants",
-        "fungi"
-       ],
-       "correctIndex": 0,
-       "explanation": "Non-flowering plants."
-      },
-      {
-       "prompt": "All protists are algae.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "correctIndex": 1,
-       "explanation": "Plasmodium and Amoeba are protists but not algae."
-      },
-      {
-       "prompt": "Phanerogams are ________.",
-       "options": [
-        "seed plants",
-        "viruses",
-        "bacteria",
-        "spore plants"
-       ],
-       "correctIndex": 0,
-       "explanation": "Seed plants."
-      }
-     ]
-    }
-   ],
-   "keyFormula": "Domain → Kingdom → Phylum → Class → Order → Family → Genus → Species"
-  }
- ]
+  ]
 }

@@ -633,6 +633,7 @@
           "title": "Forced vibrations and resonance",
           "body": [
             "A **free vibration** happens when a system is displaced and released, and then oscillates without a continuing driving force. A **forced vibration** happens when an external periodic force keeps supplying energy. The **driven oscillator** obeys **mẍ + bẋ + kx = F₀ cos(ωt).**",
+            "**Reading the equation mẍ + bẋ + kx = F₀ cos(ωt) term by term.** **mẍ** is the **inertial term** (mass × acceleration). **bẋ** is the **damping term** (the damping force, proportional to velocity). **kx** is the **spring (restoring) term**. **F₀ cos(ωt)** on the right is the **external driving force**. With the right side set to zero the equation describes free damped motion. The phase difference between the driving force and the displacement is not fixed: it **depends on the driving frequency** and on the damping, as the lag formula below shows.",
             "The motion has two parts. The **transient response** is the temporary part that gradually dies away. The **steady-state response** is what remains, and its frequency **equals the driving frequency.** Read the driving angular frequency as the number multiplying t in the driving term. For 3ẍ + 6ẋ + 14x = 120 cos(20t + φ), it is **20 rad/s**, not the natural frequency.",
             "**Resonance** occurs when the driving frequency is close to a natural frequency of the system. The steady-state amplitude becomes large, because the energy transfer to the system is particularly effective. The amplitude is **A(ω) = (F₀/m) / √[(ω₀² − ω²)² + (bω/m)²].** Damping controls the height and sharpness of the peak: a lightly damped system has a **tall, narrow peak**, and heavier damping gives a lower, wider one. Examples are a pushed swing, a bridge shaking under marching feet and a radio tuned to a station.",
             "**Bandwidth** Δω = ω₂ − ω₁ is the difference between the two half-power angular frequencies. For light damping **Q ≈ ω₀/Δω**, so a high Q means a narrow bandwidth. **Phase lag.** The displacement does not reach its maximum at the same moment as the driving force. The lag δ follows **tan δ = (bω/m)/(ω₀² − ω²).** At ω = ω₀ the bottom line is zero, so the lag is 90°. It is small well below resonance and approaches 180° well above it.",
@@ -641,7 +642,8 @@
           "keyPoints": [
             "Steady-state frequency = driving frequency (the number multiplying t).",
             "Resonance: driving frequency close to the natural frequency gives a large amplitude.",
-            "Light damping: tall, narrow peak, Q ≈ ω₀/Δω large."
+            "Light damping: tall, narrow peak, Q ≈ ω₀/Δω large.",
+            "In mẍ + bẋ + kx = F₀cos ωt: mẍ is inertial, bẋ is damping, kx is the spring term, F₀cos ωt is the driving force."
           ],
           "example": {
             "problem": "A driven oscillator has m = 0.50 kg, k = 200 N/m, b = 1.0 kg/s and F₀ = 2.0 N. Find ω₀, the amplitude at resonance and Q.",
@@ -960,7 +962,7 @@
             "The speed of a transverse wave on a stretched string is **v = √(T/μ)**, where T is the **tension** (in newtons) and **μ = m/L** is the **linear mass density** (mass per unit length, in kg/m). A tighter string gives a faster wave, and a heavier string gives a slower one. (Here T means tension, not period.)",
             "Always convert to kg and m first. A string 34.5 cm long with mass 6.9 g has μ = 0.0069/0.345 = 0.020 kg/m, so at 10 N, **v = √(10/0.020) = 22.4 m/s.** A 2 m string of mass 0.04 kg has μ = 0.02 kg/m.",
             "**A long wire.** A wire 550 m long with a mass of 1 kg is under a tension of 45 N. μ = 1/550 kg/m, so v = √(45 × 550) = 157.3 m/s. A pulse going to the far end and back travels 1100 m, so the time is 1100/157.3 = **6.99 s.**",
-            "**A hanging rope.** A 2.00 kg rope hangs down an 80.0 m shaft with a 20 kg box at the bottom. Near the bottom the tension is about the box's weight, 20 × 9.8 = 196 N, and μ = 2.00/80.0 = 0.025 kg/m, so v = √(196/0.025) = **88.5 m/s.** (The rope's own weight adds a little tension higher up, so the speed there is a little larger.)"
+            "**A hanging rope.** A 2.00 kg rope hangs down an 80.0 m shaft with a 20 kg box at the bottom. Near the bottom the tension is about the box's weight, 20 × 9.8 = 196 N, and μ = 2.00/80.0 = 0.025 kg/m, so v = √(196/0.025) = **88.5 m/s.** (The rope's own weight adds a little tension higher up, so the speed there is a little larger.) Many past papers take g = 10 m/s². Then T = 20 × 10 = 200 N and v = √(200/0.025) = **89.4 m/s**, so pick the option nearest to your answer."
           ],
           "keyPoints": [
             "v = √(T/μ) with μ = m/L in kg/m.",
@@ -1018,12 +1020,14 @@
             "**Superposition principle:** when waves overlap, the resultant displacement at a point is the sum of the individual displacements there: **y = y₁ + y₂.**",
             "**Constructive interference** is when the waves reinforce each other. For two coherent waves, this happens when the path difference is a whole number of wavelengths: **ΔL = nλ**, with n = 0, 1, 2, … **Destructive interference** is when they cancel. This happens when the path difference is an odd number of half-wavelengths: **ΔL = (n + ½)λ.** The phase difference caused by a path difference is **Δφ = 2πΔL/λ.**",
             "**Coherent sources** keep a constant phase difference. They are needed for a steady interference pattern. A path difference of zero gives constructive interference, and a path difference of λ/2 gives destructive interference.",
-            "**Worked example.** Two identical speakers, driven in phase, emit 1550 Hz with the speed of sound 320 m/s. Then λ = 320/1550 = 0.2065 m, and the first silence is at ΔL = λ/2 = **0.1032 m.** A listener stands 12 m from one speaker on a line at right angles to the line joining the speakers. If the second speaker is a distance d to the side, ΔL = √(12² + d²) − 12 = 0.1032, so √(144 + d²) = 12.1032, d² = 2.488 and **d = 1.58 m.**"
+            "**Worked example.** Two identical speakers, driven in phase, emit 1550 Hz with the speed of sound 320 m/s. Then λ = 320/1550 = 0.2065 m, and the first silence is at ΔL = λ/2 = **0.1032 m.** A listener stands 12 m from one speaker on a line at right angles to the line joining the speakers. If the second speaker is a distance d to the side, ΔL = √(12² + d²) − 12 = 0.1032, so √(144 + d²) = 12.1032, d² = 2.488 and **d = 1.58 m.**",
+            "**In terms of phase.** Since Δφ = 2πΔL/λ, the two rules can be written for the phase difference. **Constructive interference** needs a phase difference of 0, 2π, 4π, …, that is, **an integer multiple of 2π** (path difference nλ). **Destructive interference** (complete cancellation) needs a phase difference of π, 3π, 5π, …, that is, **an odd multiple of π** (path difference (n + ½)λ). A phase difference such as π/4 or π/2 gives something in between."
           ],
           "keyPoints": [
             "y = y₁ + y₂ (superposition).",
             "Constructive: ΔL = nλ. Destructive: ΔL = (n + ½)λ.",
-            "Δφ = 2πΔL/λ; sources must be coherent."
+            "Δφ = 2πΔL/λ; sources must be coherent.",
+            "Phase difference: constructive = integer multiple of 2π; destructive = odd multiple of π."
           ],
           "example": {
             "problem": "For 1550 Hz sound with v = 320 m/s from two in-phase speakers, find the smallest path difference that gives destructive interference.",

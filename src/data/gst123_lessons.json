@@ -73,12 +73,14 @@
           "body": [
             "The **cell** is the basic unit of life. All living things are made of cells. Some, such as bacteria and amoeba, are **unicellular** (one cell). Others, such as humans, mango trees and goats, are **multicellular** (made of millions of cells).",
             "**Cell theory** has two main statements. First, all organisms are made of one or more cells. Second, new cells come from pre-existing cells. Many books also add that the cell is the basic unit of structure and function in living things.",
-            "The theory was built by several scientists. **Robert Hooke** looked at thin slices of cork through a simple microscope in 1665 and named the small box-like spaces \"cells\". **Matthias Schleiden** showed that plant tissues are made of cells (1838). **Theodor Schwann** showed the same for animal tissues (1839). **Rudolf Virchow** stated that cells come from pre-existing cells (1855). A simple memory aid is: Hooke named, Schleiden plants, Schwann animals, Virchow new cells from old."
+            "The theory was built by several scientists. **Robert Hooke** looked at thin slices of cork through a microscope in 1665 and named the small box-like spaces \"cells\". **Matthias Schleiden** showed that plant tissues are made of cells (1838). **Theodor Schwann** showed the same for animal tissues (1839). **Rudolf Virchow** stated that cells come from pre-existing cells (1855). A simple memory aid is: Hooke named, Schleiden plants, Schwann animals, Virchow new cells from old.",
+            "Cells are very small, so we need a microscope to see most of them. For example, a human **red blood cell** is about **7 micrometres** across, which is about **0.007 mm** (a few thousandths of a millimetre). A micrometre (µm) is one thousandth of a millimetre."
           ],
           "keyPoints": [
             "Cell = basic unit of life.",
             "Cell theory: (1) all organisms are made of one or more cells; (2) new cells come from pre-existing cells.",
-            "Hooke named cells; Schleiden = plants; Schwann = animals; Virchow = cells come from cells."
+            "Hooke named cells; Schleiden = plants; Schwann = animals; Virchow = cells come from cells.",
+            "A human red blood cell is about 7 µm (about 0.007 mm, a few thousandths of a millimetre) across."
           ],
           "exercises": [
             {
@@ -187,12 +189,14 @@
           "body": [
             "**Viruses** are not made of cells. A virus is only a tiny piece of genetic material wrapped in a protein coat. Because it cannot grow, feed or reproduce on its own, a virus is **not regarded as truly living**.",
             "A virus shows the features of life **only inside a host cell**. Inside the host it uses the cell's machinery to make copies of itself. Outside a host it is inactive. This is why viruses do not belong to the five kingdoms.",
-            "Viruses are far smaller than bacteria, so they can be seen only with an **electron microscope**. A light microscope is not strong enough. Viruses cause diseases such as rabies, polio, HIV/AIDS and measles. Antibiotics do not work on viruses."
+            "Viruses are far smaller than bacteria, so they can be seen only with an **electron microscope**. A light microscope is not strong enough. Viruses cause diseases such as rabies, polio, HIV/AIDS and measles. Antibiotics do not work on viruses.",
+            "Because a virus can multiply only inside a living host cell, it is called an **obligate parasite**. \"Obligate\" means \"has no choice\": the virus must have a host. This is different from a facultative parasite, which can live on its own or as a parasite."
           ],
           "keyPoints": [
             "Viruses are not truly living; they show life features only inside a host.",
             "They need an electron microscope to be seen.",
-            "Examples of viral diseases: rabies, polio, HIV."
+            "Examples of viral diseases: rabies, polio, HIV.",
+            "Viruses are obligate parasites: they can multiply only inside a living host cell."
           ],
           "exercises": [
             {
@@ -348,7 +352,12 @@
               "correctIndex": 3,
               "explanation": "Theories rest on strong evidence, but new evidence can refine them."
             }
-          ]
+          ],
+          "figure": {
+            "file": "gst123-scientific-method-flow.png",
+            "alt": "Flow chart: observe and describe, hypothesis, predict, test; the test result either supports the hypothesis, which may grow into a theory or law, or contradicts it, so it is changed or rejected.",
+            "caption": "The four steps of the scientific method and what happens to the hypothesis"
+          }
         },
         {
           "id": "errors-and-limits",
@@ -407,6 +416,60 @@
               ],
               "correctIndex": 1,
               "explanation": "A hypothesis is only an idea until it has been tested."
+            }
+          ]
+        },
+        {
+          "id": "cell-parts-and-processes",
+          "title": "What the parts of a cell do, and key cell processes",
+          "body": [
+            "The **nucleus** contains the cell's **DNA**, which carries the instructions for running the cell. The **cell membrane** surrounds every cell. It separates (delimits) the cell from its surroundings and **controls what enters and leaves**. The **ribosomes** are the sites of **protein synthesis** (where proteins are made). Every living cell, even a simple bacterium, has a **cell membrane and ribosomes**. Structures such as the nucleus, mitochondria and chloroplasts are missing in some cells.",
+            "**Enzymes** are proteins that speed up chemical reactions. All organisms need enzymes for their **metabolic reactions** (the chemical reactions of life). **ATP** is the energy carrier of the cell. Anything that stops the cell from making ATP will lead to **cell death**, because the cell cannot do any work without it.",
+            "**Photosynthesis** is the process by which green plants change light energy into chemical energy: **carbon dioxide + water → glucose + oxygen** (in the presence of light and chlorophyll). The reverse idea is **aerobic respiration**, which releases energy (ATP) by breaking down **glucose in the presence of oxygen**, giving carbon dioxide and water.",
+            "**Osmosis** is the movement of **water** molecules through a semi-permeable membrane from a region of higher water potential (more water) to a region of lower water potential (less water). Only water moves in osmosis, not the dissolved solute.",
+            "There are two types of nuclear division. **Mitosis** makes two daughter cells that are genetically identical to the parent cell, for **growth and repair of tissue**. **Meiosis** **halves the chromosome number** and is used to make the gametes (sex cells). A human **red blood cell** lives for about **120 days** before it is broken down in the spleen and liver."
+          ],
+          "keyPoints": [
+            "Nucleus = holds DNA. Membrane = delimits the cell and controls entry and exit. Ribosomes = protein synthesis.",
+            "All living cells have a cell membrane and ribosomes.",
+            "Enzymes are needed for metabolic reactions; no ATP means cell death.",
+            "Photosynthesis: CO₂ + water → glucose + oxygen. Aerobic respiration uses glucose + oxygen.",
+            "Osmosis = movement of water across a semi-permeable membrane, from high to low water potential.",
+            "Mitosis = identical cells for growth and repair; meiosis = halves chromosome number to make gametes. Red blood cell lives about 120 days."
+          ],
+          "exercises": [
+            {
+              "prompt": "Proteins are made mainly on the:",
+              "options": [
+                "Lysosomes",
+                "Ribosomes",
+                "Peroxisomes",
+                "Chloroplasts"
+              ],
+              "correctIndex": 1,
+              "explanation": "Ribosomes are the sites of protein synthesis in all cells."
+            },
+            {
+              "prompt": "Which process halves the chromosome number to form gametes?",
+              "options": [
+                "Mitosis",
+                "Osmosis",
+                "Meiosis",
+                "Respiration"
+              ],
+              "correctIndex": 2,
+              "explanation": "Meiosis halves the chromosome number; mitosis keeps it the same."
+            },
+            {
+              "prompt": "Osmosis is the movement of ______ across a semi-permeable membrane.",
+              "options": [
+                "Water",
+                "Solute",
+                "Protein",
+                "Fat"
+              ],
+              "correctIndex": 0,
+              "explanation": "In osmosis only water moves, from higher to lower water potential."
             }
           ]
         }
@@ -702,7 +765,12 @@
               "correctIndex": 1,
               "explanation": "An ecosystem contains communities, and a community contains populations."
             }
-          ]
+          ],
+          "figure": {
+            "file": "gst123-levels-of-organisation.png",
+            "alt": "Nine stacked boxes from biosphere at the top to cell at the bottom, each with a short meaning.",
+            "caption": "Levels of organisation from the biosphere down to the cell"
+          }
         },
         {
           "id": "five-kingdoms-monera-protista",
@@ -710,13 +778,17 @@
           "body": [
             "Biologists group living things into **kingdoms** by cell type, body plan and way of feeding. The course uses five kingdoms: **Monera, Protista, Fungi, Plantae and Animalia**. Two feeding terms are needed. An **autotroph** makes its own food, usually by photosynthesis. A **heterotroph** depends on other living or dead things for food.",
             "**Monera** are **prokaryotes**. They include the eubacteria (true bacteria), the **cyanobacteria** and the **archaebacteria**. The cyanobacteria are bacteria that carry out photosynthesis. The archaebacteria often live in extreme habitats such as hot springs and very salty water.",
-            "**Protista** is the first of the eukaryotic kingdoms. It includes **algae**, **protozoa** and euglenoids. Most are unicellular. Their feeding varies: algae make their own food, while protozoa such as amoeba take in food. Modern classification often places living things in three larger groups called domains (Bacteria, Archaea and Eukarya), but the five-kingdom system is still used in this course."
+            "**Protista** is the first of the eukaryotic kingdoms. It includes **algae**, **protozoa** and euglenoids. Most are unicellular. Their feeding varies: algae make their own food, while protozoa such as amoeba take in food. Modern classification often places living things in three larger groups called domains (Bacteria, Archaea and Eukarya), but the five-kingdom system is still used in this course.",
+            "Cyanobacteria have an older name, **blue-green algae**, because they photosynthesise and often form a blue-green scum on ponds. They are bacteria (prokaryotes), not true algae.",
+            "**Slime moulds** are also placed among the protists. Botanists call them **myxomycetes**, while zoologists call them **Mycetozoa**. They creep over rotting wood and leaves, feeding on bacteria and decaying matter."
           ],
           "keyPoints": [
             "Five kingdoms: Monera, Protista, Fungi, Plantae, Animalia.",
             "Monera = prokaryotes: bacteria, cyanobacteria, archaebacteria.",
             "Protista = first eukaryotic kingdom: algae, protozoa, euglenoids.",
-            "Archaebacteria live in extreme habitats such as hot springs."
+            "Archaebacteria live in extreme habitats such as hot springs.",
+            "Cyanobacteria = blue-green algae (really bacteria).",
+            "Slime moulds = myxomycetes (botanists) = Mycetozoa (zoologists)."
           ],
           "exercises": [
             {
@@ -813,6 +885,58 @@
               "correctIndex": 0,
               "explanation": "They cannot make their own food, so they eat other organisms.",
               "hint": "They feed on others."
+            }
+          ]
+        },
+        {
+          "id": "classification-and-ecology-facts",
+          "title": "More facts on kingdoms, cell walls and ecology",
+          "body": [
+            "The kingdom **Monera** (bacteria) is the simplest and **most primitive** kingdom, because its members are prokaryotes. Traditionally living things were put into two groups, plants and animals. Later scientists added a third group, **Protista**, for single-celled eukaryotes such as amoeba. In the three-domain system, the domain **Eukarya** holds the four eukaryotic kingdoms: **Protista, Fungi, Plantae and Animalia**. Monera belongs to the prokaryotic domains (Bacteria and Archaea). Viruses are not cells at all.",
+            "**Cell walls** are found in bacteria (prokaryotes), fungi and plants. They are made of different materials: plant walls are made of **cellulose**, fungal walls are made of **chitin**. So cells with a nucleus and a cellulose wall must come from kingdom **Plantae**. Algae and fungi are both eukaryotes, so both have a cell wall, a cell membrane and a nucleus.",
+            "**Fungi** have no chlorophyll, so they cannot photosynthesise. They are heterotrophs that **digest food outside the body**: they release enzymes onto dead matter and then **absorb** the small digested molecules. **Cyanobacteria** were the first organisms to release oxygen by photosynthesis, billions of years before land plants, and so gave the Earth its oxygen-containing atmosphere.",
+            "A **species** is a group of similar individuals that can mate and produce **fertile offspring**. All the populations living together in one place form a **community**. A community plus its non-living surroundings is an **ecosystem**. In a food chain, green plants and other photosynthetic organisms are the **producers** (autotrophs). The **ultimate source of energy** for nearly all ecosystems is **sunlight**."
+          ],
+          "keyPoints": [
+            "Monera = most primitive kingdom. Protista = the third group added to plants and animals. Eukarya = Protista, Fungi, Plantae, Animalia.",
+            "Cell walls occur in bacteria, fungi and plants (cellulose in plants, chitin in fungi).",
+            "Fungi lack chlorophyll and digest food externally, then absorb it.",
+            "Cyanobacteria first put oxygen into the atmosphere.",
+            "Species = interbreeding, fertile offspring. Community = all living things in a place. Producers = photosynthesisers. Sunlight = ultimate energy source."
+          ],
+          "exercises": [
+            {
+              "prompt": "Cells with a nucleus and a cellulose cell wall belong to kingdom:",
+              "options": [
+                "Monera",
+                "Protista",
+                "Fungi",
+                "Plantae"
+              ],
+              "correctIndex": 3,
+              "explanation": "Cellulose cell walls are typical of plants; fungal walls are made of chitin."
+            },
+            {
+              "prompt": "Which organisms first gave the Earth an oxygen-containing atmosphere?",
+              "options": [
+                "Cyanobacteria",
+                "Land plants",
+                "Fungi",
+                "Protozoa"
+              ],
+              "correctIndex": 0,
+              "explanation": "Cyanobacteria began oxygen-producing photosynthesis long before land plants."
+            },
+            {
+              "prompt": "All the living species in one place together form a:",
+              "options": [
+                "Species",
+                "Population",
+                "Community",
+                "Producer"
+              ],
+              "correctIndex": 2,
+              "explanation": "A community is all the populations living and interacting in one area; add the non-living part and it is an ecosystem."
             }
           ]
         }
@@ -1145,7 +1269,12 @@
               "correctIndex": 0,
               "explanation": "Crossing with tt shows which alleles the unknown parent carries."
             }
-          ]
+          ],
+          "figure": {
+            "file": "gst123-punnett-square.png",
+            "alt": "Two by two Punnett square for Tt crossed with Tt giving TT, Tt, Tt and tt, with three tall and one dwarf.",
+            "caption": "Punnett square for Tt × Tt"
+          }
         },
         {
           "id": "beyond-simple-dominance",
@@ -1262,6 +1391,106 @@
               "correctIndex": 2,
               "explanation": "In birds the male is ZZ and the female is ZW.",
               "hint": "Mammals use XX-XY."
+            }
+          ]
+        },
+        {
+          "id": "chromosomes-genome-reproduction",
+          "title": "Autosomes, the genome and ways of reproducing",
+          "body": [
+            "A human body cell has **46 chromosomes**, which make **23 pairs**. The first **22 pairs** are called **autosomes**. They carry genes for body features and are the same in males and females. The **23rd pair** is the **sex chromosomes**: **XX** in a female and **XY** in a male.",
+            "The **genome** is the complete set of DNA of an organism, that is, the whole sequence of its DNA bases. The **human genome** is the full set of DNA in a human being. It holds the instructions for much of our inborn abilities and also our tendency to some illnesses and behaviours. **Genetics** is the study of genes and heredity.",
+            "There are two main ways of reproducing. In **asexual reproduction** there is **only one parent**. No gametes fuse, so the offspring carry the genetic information of that single parent and are almost identical to it. Binary fission in bacteria is an example. In **sexual reproduction** two parents give gametes that fuse, so the offspring get a mixture of genes and show **variation**."
+          ],
+          "keyPoints": [
+            "Human chromosomes: 22 pairs of autosomes plus 1 pair of sex chromosomes (XX female, XY male).",
+            "Genome = the complete set of DNA of an organism; the human genome is the human set.",
+            "Asexual reproduction: one parent, no fusion of gametes. Sexual: two parents, gametes fuse, variation."
+          ],
+          "exercises": [
+            {
+              "prompt": "How many pairs of autosomes does a normal human have?",
+              "options": [
+                "20",
+                "21",
+                "22",
+                "23"
+              ],
+              "correctIndex": 2,
+              "explanation": "A human has 23 pairs of chromosomes. One pair is the sex chromosomes, so 22 pairs are autosomes."
+            },
+            {
+              "prompt": "Offspring that get their genes from only one parent come from:",
+              "options": [
+                "Sexual reproduction",
+                "Fertilisation of gametes",
+                "Cross-pollination",
+                "Asexual reproduction"
+              ],
+              "correctIndex": 3,
+              "explanation": "With one parent and no fusion of gametes, the reproduction is asexual."
+            },
+            {
+              "prompt": "The complete set of DNA of an organism is its:",
+              "options": [
+                "Genome",
+                "Gene pool only",
+                "Phenotype",
+                "Chromatid"
+              ],
+              "correctIndex": 0,
+              "explanation": "The genome is the whole DNA sequence of an organism. The human genome is the human set."
+            }
+          ]
+        },
+        {
+          "id": "dihybrid-crosses-and-more",
+          "title": "Dihybrid crosses, Mendel's seven traits and sex chromosomes",
+          "body": [
+            "Mendel studied **seven traits** of the garden pea, such as seed shape, seed colour, pod shape, pod colour, flower colour, flower position and plant height. A **dihybrid cross** follows **two traits at the same time**, for example seed shape (round or wrinkled) and seed colour (yellow or green). Mendel's **law of independent assortment** says that the alleles of different genes are sorted into gametes independently of each other.",
+            "When two heterozygous plants (both with two pairs of heterozygous alleles) are crossed, the F2 offspring show the phenotype ratio **9 : 3 : 3 : 1**. That means 9 show both dominant traits, 3 show the first dominant and the second recessive, 3 show the first recessive and the second dominant, and 1 shows both recessive traits. Do not confuse this with the monohybrid ratio of 3 : 1.",
+            "The features of every organism come from **genes and the environment together**. For example, a child may inherit genes for tallness, but poor feeding can still stop the child growing tall.",
+            "In humans every egg carries one **X** chromosome, and every sperm carries either **X or Y**. So a gamete carries only **one sex chromosome**. A male with an extra Y chromosome (**XYY**) is usually **taller than average**. The sex systems you must know are XX-XY (humans and mammals), XX-XO (some insects) and ZZ-ZW (birds and snakes); a system such as YY-YO does not exist."
+          ],
+          "keyPoints": [
+            "Dihybrid cross = two traits; F2 phenotype ratio 9 : 3 : 3 : 1 (independent assortment).",
+            "Mendel studied seven traits of the garden pea.",
+            "Features come from genes and the environment.",
+            "A human gamete carries one sex chromosome (X or Y). XYY males are usually tall."
+          ],
+          "exercises": [
+            {
+              "prompt": "The F2 phenotype ratio of a dihybrid cross with independent assortment is:",
+              "options": [
+                "3 : 1",
+                "1 : 2 : 1",
+                "9 : 1 : 1 : 3",
+                "9 : 3 : 3 : 1"
+              ],
+              "correctIndex": 3,
+              "explanation": "A dihybrid cross gives 9 : 3 : 3 : 1."
+            },
+            {
+              "prompt": "How many traits of the pea plant did Mendel study?",
+              "options": [
+                "Three",
+                "Seven",
+                "Five",
+                "Nine"
+              ],
+              "correctIndex": 1,
+              "explanation": "Mendel followed seven pea traits."
+            },
+            {
+              "prompt": "A male with an extra Y chromosome (XYY) is usually:",
+              "options": [
+                "Taller than average",
+                "Shorter than average",
+                "Unable to grow",
+                "Female in appearance"
+              ],
+              "correctIndex": 0,
+              "explanation": "XYY males are often tall."
             }
           ]
         }
@@ -1433,6 +1662,54 @@
           ]
         },
         {
+          "id": "salmonella-and-vaccines",
+          "title": "Salmonella and vaccines",
+          "body": [
+            "**Salmonella** is a genus of bacteria that causes **typhoid fever** and many cases of **food poisoning**. It spreads through contaminated food and water, for example undercooked eggs and meat or food handled with dirty hands. Other bacteria named in food poisoning are Staphylococcus aureus and some strains of E. coli, but Salmonella is the one the course links with typhoid fever.",
+            "Some diseases can be prevented by a **vaccine**. A vaccine contains a weakened or killed microbe, or a part of it. When it is given, the body **stimulates its immune system** to recognise that microbe and make defences against it. If the real microbe enters later, the body can fight it quickly. So a vaccine trains the immune system **before** an infection happens.",
+            "Vaccines are used against polio, measles, tuberculosis, yellow fever and many other diseases. They protect the person and, when many people are vaccinated, they also reduce the spread in the community."
+          ],
+          "keyPoints": [
+            "Salmonella causes typhoid fever and food poisoning.",
+            "A vaccine stimulates the immune system to recognise and defend against a specific pathogen before real infection."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which bacterium causes typhoid fever and food poisoning?",
+              "options": [
+                "Salmonella",
+                "Bacillus anthracis",
+                "Plasmodium",
+                "Rhizobium"
+              ],
+              "correctIndex": 0,
+              "explanation": "Salmonella causes typhoid fever and many food poisoning cases."
+            },
+            {
+              "prompt": "A vaccine works mainly by:",
+              "options": [
+                "Killing all bacteria in the body",
+                "Stimulating the immune system to recognise a specific pathogen",
+                "Replacing red blood cells",
+                "Curing a disease that is already advanced"
+              ],
+              "correctIndex": 1,
+              "explanation": "A vaccine trains the immune system beforehand so that it can defend quickly."
+            },
+            {
+              "prompt": "Which disease is often prevented by vaccination?",
+              "options": [
+                "Sunburn",
+                "Hunger",
+                "Polio",
+                "Dehydration"
+              ],
+              "correctIndex": 2,
+              "explanation": "Polio is prevented by vaccination. The other options are not infections."
+            }
+          ]
+        },
+        {
           "id": "antibiotics-and-pasteurization",
           "title": "Antibiotics and pasteurization",
           "body": [
@@ -1590,6 +1867,56 @@
               "explanation": "The microbes break down the oil pollutants."
             }
           ]
+        },
+        {
+          "id": "microbe-features-and-health-extras",
+          "title": "Features of microbes and what has reduced bacterial disease",
+          "body": [
+            "**Viruses** are called **subcellular** because they are smaller than a cell and have no cell structure. **Bacteria** are the **smallest cellular microorganisms**: they are the smallest living cells. **Protozoa** are single-celled, animal-like organisms with a nucleus, but they have **no cell wall**.",
+            "Microorganisms include bacteria, **actinomycetes** (thread-like bacteria), **cyanobacteria**, protozoa, algae, yeasts and moulds. **Mushrooms** are large fungi that can be seen with the naked eye, so they are **not** microorganisms. One thing common to microorganisms is that **differentiation** (division of labour among specialised cells and tissues) has not reached the extent found in higher organisms.",
+            "Three things have greatly reduced bacterial disease: **improved sanitation** (clean water and safe waste disposal), **antibiotics** and **health education**. Vaccines also help."
+          ],
+          "keyPoints": [
+            "Viruses are subcellular; bacteria are the smallest cellular microorganisms; protozoa have no cell wall.",
+            "Mushrooms are not microorganisms; actinomycetes and cyanobacteria are.",
+            "Microbes show little differentiation.",
+            "Sanitation, antibiotics and education have reduced bacterial disease."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which of these is usually called subcellular?",
+              "options": [
+                "Bacteria",
+                "Protozoa",
+                "Viruses",
+                "Yeasts"
+              ],
+              "correctIndex": 2,
+              "explanation": "Viruses have no cell structure."
+            },
+            {
+              "prompt": "Which of these is NOT a microorganism?",
+              "options": [
+                "Mushroom",
+                "Yeast",
+                "Cyanobacterium",
+                "Actinomycete"
+              ],
+              "correctIndex": 0,
+              "explanation": "Mushrooms are large fungi seen with the naked eye."
+            },
+            {
+              "prompt": "Protozoa have no:",
+              "options": [
+                "Nucleus",
+                "Cell wall",
+                "Cell membrane",
+                "Cytoplasm"
+              ],
+              "correctIndex": 1,
+              "explanation": "Protozoa have no cell wall."
+            }
+          ]
         }
       ]
     },
@@ -1604,13 +1931,15 @@
           "body": [
             "**Matter** is anything that has **mass** and occupies **space**. All the things around you, such as water, air, stone and your body, are matter. Matter exists in three common states: **solid**, **liquid** and **gas**. A solid has a fixed shape and volume. A liquid has a fixed volume but takes the shape of its container. A gas fills its container.",
             "Matter changes state when heat is added or removed. **Melting** is solid to liquid. **Freezing** is liquid to solid. **Evaporation** (vaporisation) is liquid to gas. **Condensation** is gas to liquid. **Sublimation** is solid to gas directly, without passing through the liquid state. Camphor and dry ice (solid carbon dioxide) sublime.",
-            "A change of state is a **physical change**, because no new substance is formed. Ice, water and steam are all the same substance, H₂O."
+            "A change of state is a **physical change**, because no new substance is formed. Ice, water and steam are all the same substance, H₂O.",
+            "The three states of matter we meet every day on Earth are **solid, liquid and gas**. A fourth state, **plasma**, exists in lightning and in stars. A **tachyon** is only a hypothetical (imagined) particle in physics. It is a particle, not a state of matter."
           ],
           "keyPoints": [
             "Matter = anything with mass that occupies space.",
             "States: solid, liquid, gas.",
             "Melting, freezing, evaporation, condensation, sublimation.",
-            "Sublimation = solid straight to gas."
+            "Sublimation = solid straight to gas.",
+            "Common states: solid, liquid, gas (plasma is a fourth state). A tachyon is a hypothetical particle, not a state of matter."
           ],
           "exercises": [
             {
@@ -1856,6 +2185,102 @@
               ],
               "correctIndex": 1,
               "explanation": "Water is always H₂O: a fixed ratio of 2 hydrogen to 1 oxygen."
+            }
+          ]
+        },
+        {
+          "id": "more-separation-methods",
+          "title": "Separating funnel, centrifuge and other separations",
+          "body": [
+            "Choose the separation method by the kind of mixture. Two **liquids that do not mix** (immiscible), such as oil and water, form two layers. They are separated with a **separating funnel**: the heavier liquid (water) is run off through the tap at the bottom, and the lighter oil is left.",
+            "A **centrifuge** spins a mixture very fast. The heavier particles are thrown to the bottom, so this method separates **blood cells from plasma**. It is also used for cream from milk. **Crystallisation** gets a dissolved solid back from its solution as crystals. **Sublimation** separates a solid that turns directly to gas (such as iodine or ammonium chloride) from one that does not.",
+            "Filtration, evaporation to dryness and fractional crystallisation do not separate oil from water or blood cells from plasma, so always match the method to the type of mixture."
+          ],
+          "keyPoints": [
+            "Oil and water: separating funnel.",
+            "Blood cells from plasma: centrifugation (spinning).",
+            "Crystallisation gives crystals from a solution; sublimation separates a solid that sublimes."
+          ],
+          "exercises": [
+            {
+              "prompt": "Oil and water can be separated easily by:",
+              "options": [
+                "Evaporation to dryness",
+                "Sublimation",
+                "Fractional crystallisation",
+                "A separating funnel"
+              ],
+              "correctIndex": 3,
+              "explanation": "They form two layers, and the heavier water is run off from the funnel."
+            },
+            {
+              "prompt": "Blood cells are separated from plasma by:",
+              "options": [
+                "Centrifugation",
+                "Filtration through paper",
+                "Distillation",
+                "Chromatography"
+              ],
+              "correctIndex": 0,
+              "explanation": "Spinning in a centrifuge pushes the heavier cells to the bottom."
+            },
+            {
+              "prompt": "Which of these separates a solid that turns straight to gas, such as iodine?",
+              "options": [
+                "Filtration",
+                "Sublimation",
+                "Separating funnel",
+                "Using a magnet"
+              ],
+              "correctIndex": 1,
+              "explanation": "Sublimation removes the solid that goes directly to vapour."
+            }
+          ]
+        },
+        {
+          "id": "ph-scale",
+          "title": "The pH scale",
+          "body": [
+            "The **pH scale** shows how acidic or basic a solution is. It usually runs from **0 to 14**. A solution with pH **below 7** is **acidic**, pH **above 7** is **basic (alkaline)**, and pH **exactly 7** is **neutral**.",
+            "Pure water at 25 °C is neutral, so its pH is **7**. Lemon juice and vinegar are acidic (low pH). Soap solution and baking soda solution are basic (pH above 7). Strong acids have a pH close to 0 and strong bases close to 14."
+          ],
+          "keyPoints": [
+            "pH below 7 = acid; 7 = neutral; above 7 = base.",
+            "Pure water at 25 °C has pH 7."
+          ],
+          "exercises": [
+            {
+              "prompt": "What is the pH of a neutral solution at 25 °C?",
+              "options": [
+                "0",
+                "5",
+                "14",
+                "7"
+              ],
+              "correctIndex": 3,
+              "explanation": "Neutral means pH 7, like pure water."
+            },
+            {
+              "prompt": "A solution of pH 3 is:",
+              "options": [
+                "Neutral",
+                "Acidic",
+                "Basic",
+                "Pure water"
+              ],
+              "correctIndex": 1,
+              "explanation": "pH below 7 means acidic."
+            },
+            {
+              "prompt": "Which pH is the most basic?",
+              "options": [
+                "2",
+                "7",
+                "13",
+                "5"
+              ],
+              "correctIndex": 2,
+              "explanation": "The bigger the pH above 7, the more basic the solution."
             }
           ]
         },
@@ -2130,6 +2555,57 @@
               "explanation": "Gamma rays from cobalt-60 destroy cancer cells."
             }
           ]
+        },
+        {
+          "id": "chemistry-branches-symbols-and-catalysts",
+          "title": "Branches of chemistry, symbols, catalysts and types of radiation",
+          "body": [
+            "Chemistry is divided into three classical branches: **inorganic chemistry** (elements and compounds other than most carbon compounds), **organic chemistry** (carbon compounds) and **physical chemistry** (the theory and mathematics of chemistry: energy changes, reaction rates and the conditions under which reactions happen). Biochemistry and analytical chemistry are other branches. Chemistry is a broad field that reaches from the molecules inside our cells to ecosystems and climate change.",
+            "Every element has a chemical **symbol**: oxygen O, hydrogen H, carbon C, nitrogen N, sodium Na, potassium K, calcium Ca, iron Fe, gold **Au**, copper **Cu**, silver **Ag**, lead Pb, mercury Hg. Some come from Latin names (aurum, cuprum, argentum). Iron, copper, gold and silver are **metals**. Sulphur and chlorine are non-metals, and neon is a noble gas.",
+            "When elements react, their atoms join through **chemical bonds**. A **catalyst** is a substance that **speeds up a reaction** and is not used up: it is recovered unchanged at the end.",
+            "**Alpha rays, beta rays and gamma rays** are types of nuclear radiation, and **X-rays** are electromagnetic radiation. An **electric current** is a flow of charge, not a type of radiation. An atom is made of protons, neutrons and electrons. Of the particles, the **alpha particle** (a helium nucleus, 2 protons + 2 neutrons, mass number 4) has the greatest mass, about four times that of a proton."
+          ],
+          "keyPoints": [
+            "Branches of chemistry: inorganic, organic, physical (theory, energy, rates and conditions of reactions).",
+            "Symbols: O oxygen, Au gold, Cu copper, Ag silver, Fe iron. Iron is a metal.",
+            "A catalyst speeds up a reaction and is not used up. Chemical bonds join atoms.",
+            "Radiation: alpha, beta, gamma, X-rays. Electric current is not radiation. The alpha particle is the heaviest of the common particles."
+          ],
+          "exercises": [
+            {
+              "prompt": "The symbol for gold is:",
+              "options": [
+                "Go",
+                "Au",
+                "Ag",
+                "Gd"
+              ],
+              "correctIndex": 1,
+              "explanation": "Au comes from the Latin aurum."
+            },
+            {
+              "prompt": "A substance that speeds up a reaction but is not used up is a:",
+              "options": [
+                "Catalyst",
+                "Reactant",
+                "Solvent",
+                "Precipitate"
+              ],
+              "correctIndex": 0,
+              "explanation": "A catalyst is recovered unchanged at the end."
+            },
+            {
+              "prompt": "Which of these is NOT a type of radiation?",
+              "options": [
+                "Alpha rays",
+                "Beta rays",
+                "X-rays",
+                "Electric current"
+              ],
+              "correctIndex": 3,
+              "explanation": "Electric current is a flow of charge."
+            }
+          ]
         }
       ]
     },
@@ -2143,12 +2619,15 @@
           "title": "The environment and pollution",
           "body": [
             "The **environment** is everything around living things. It has four parts: the **atmosphere** (air), the **hydrosphere** (water), the **lithosphere** (soil and rock) and the **biosphere** (living things).",
-            "**Pollution** is the addition of harmful substances or energy to the environment. A substance that causes pollution is a **pollutant**. Pollution has natural and human sources. **Natural sources** include volcanic eruptions (which release SO₂ and ash) and forest fires (which release CO, particles, nitrogen oxides and SO₂). **Human sources** include vehicle exhaust (nitrogen oxides, CO, hydrocarbons and lead), industry, sewage, pesticides, and the burning of fossil fuels. In Nigeria, gas flaring and oil spills in the Niger Delta and the fumes of generators are common examples."
+            "**Pollution** is the addition of harmful substances or energy to the environment. A substance that causes pollution is a **pollutant**. Pollution has natural and human sources. **Natural sources** include volcanic eruptions (which release SO₂ and ash) and forest fires (which release CO, particles, nitrogen oxides and SO₂). **Human sources** include vehicle exhaust (nitrogen oxides, CO, hydrocarbons and lead), industry, sewage, pesticides, and the burning of fossil fuels. In Nigeria, gas flaring and oil spills in the Niger Delta and the fumes of generators are common examples.",
+            "The whole living and non-living surroundings together are sometimes called the **ecosphere**. Its physical divisions are the **atmosphere, lithosphere and hydrosphere** (and the biosphere holds the living things). Pollution that comes from human activity, such as exhaust fumes and sewage, is called **anthropogenic** pollution. Pollution from volcanoes and forest fires is natural, but vehicle exhaust is anthropogenic."
           ],
           "keyPoints": [
             "Environment = atmosphere, hydrosphere, lithosphere, biosphere.",
             "Pollution = addition of harmful substances or energy to the environment.",
-            "Natural sources: volcanoes, forest fires. Human sources: vehicles, industry, sewage, pesticides, fossil fuels."
+            "Natural sources: volcanoes, forest fires. Human sources: vehicles, industry, sewage, pesticides, fossil fuels.",
+            "Anthropogenic = caused by human activity (vehicle exhaust, industry, sewage).",
+            "Ecosphere divisions: atmosphere (air), lithosphere (land), hydrosphere (water)."
           ],
           "exercises": [
             {
@@ -2453,13 +2932,17 @@
           "body": [
             "**Organic chemistry** is the study of **carbon compounds**. Carbon forms a very large number of compounds because its atoms can join to one another in **chains and rings**, and can make **single, double or triple bonds**. Carbon also bonds with hydrogen, oxygen, nitrogen and other elements.",
             "A **hydrocarbon** is a compound that contains **only carbon and hydrogen**. Hydrocarbons are either **aliphatic** (open chains, or rings that are not aromatic) or **aromatic** (containing a **benzene-type ring**). Hydrocarbons are found in crude oil and natural gas, and they are the main fuels.",
-            "The hydrocarbons are grouped into families called homologous series. In each family the members have similar chemical properties and the same general formula, and the series is named by the type of bond."
+            "The hydrocarbons are grouped into families called homologous series. In each family the members have similar chemical properties and the same general formula, and the series is named by the type of bond.",
+            "Carbon atoms can join to each other to form long chains and rings. This special ability is called **catenation**, and it explains why there are millions of carbon compounds.",
+            "Examples of **aromatic hydrocarbons** are **benzene**, **toluene** and **naphthalene** (the chemical in mothballs). Each contains a benzene-type ring. Methane, kerosene and petrol are not aromatic compounds."
           ],
           "keyPoints": [
             "Organic chemistry = study of carbon compounds.",
             "Carbon makes chains, rings and single, double and triple bonds.",
             "Hydrocarbon = carbon and hydrogen only.",
-            "Aliphatic = open chains or non-aromatic rings; aromatic = benzene-type rings."
+            "Aliphatic = open chains or non-aromatic rings; aromatic = benzene-type rings.",
+            "Catenation = ability of carbon atoms to join in long chains.",
+            "Aromatic hydrocarbons: benzene, toluene, naphthalene."
           ],
           "exercises": [
             {
@@ -2772,12 +3255,17 @@
           "body": [
             "**Amino acids** are the **building blocks of proteins**. About 20 amino acids are common in living things. The **essential** amino acids cannot be made by the body and must be **obtained from food**. Good sources are meat, fish, eggs, beans and milk.",
             "**Carbohydrates** are the main source of **energy**. **Monosaccharides** (single sugars) include glucose. **Disaccharides** (double sugars) include **sucrose**. **Polysaccharides** (many sugar units) include **starch** (energy store in yam, rice and cassava) and **cellulose** (in plant cell walls).",
-            "**Alkaloids** are **nitrogen-containing** compounds, mostly from **plants**. Many are poisonous or are used in medicine, for example quinine (malaria), morphine (pain), caffeine and nicotine."
+            "**Alkaloids** are **nitrogen-containing** compounds, mostly from **plants**. Many are poisonous or are used in medicine, for example quinine (malaria), morphine (pain), caffeine and nicotine.",
+            "**Urea** is an organic compound made in the liver when proteins are broken down. It leaves the body in **urine**. Urine is made mainly of **water, urea and mineral salts**.",
+            "**Carbohydrates** contain only the elements **carbon, hydrogen and oxygen**. **Alkaloids** such as quinine and caffeine have a **bitter taste**.",
+            "**Soap** is a sodium salt of a fatty acid, so it contains **sodium, carbon, hydrogen and oxygen** (Na, C, H, O)."
           ],
           "keyPoints": [
             "Amino acids build proteins; essential ones come from food.",
             "Carbohydrates: energy source; glucose (mono), sucrose (di), starch and cellulose (poly).",
-            "Alkaloids: nitrogen-containing, mostly plant-derived, poisonous or medicinal."
+            "Alkaloids: nitrogen-containing, mostly plant-derived, poisonous or medicinal.",
+            "Urine = mainly water, urea and mineral salts.",
+            "Carbohydrates = C, H, O. Alkaloids taste bitter. Soap contains Na, C, H, O."
           ],
           "exercises": [
             {
@@ -2976,7 +3464,12 @@
               "correctIndex": 3,
               "explanation": "James Chadwick found the neutron in 1932."
             }
-          ]
+          ],
+          "figure": {
+            "file": "gst123-physics-timeline.png",
+            "alt": "Timeline from Thales about 600 BC through Aristotle, Ptolemy, Copernicus 1543, Newton 1687, Faraday 1831, X-rays and radioactivity 1895-96, Einstein 1905-15 to Chadwick 1932.",
+            "caption": "A timeline of the history of physics"
+          }
         },
         {
           "id": "idealised-models-and-operational-definitions",
@@ -3089,11 +3582,13 @@
           "title": "Derived units",
           "body": [
             "**Derived units** are made from the base units. **Speed** is in metres per second (m/s). **Acceleration** is in m/s². **Force** is in the **newton (N)**, where 1 N = 1 kg·m/s². **Energy and work** are in the **joule (J)**, where 1 J = 1 N·m. **Power** is in the **watt (W)**, where 1 W = 1 J/s. **Density** is in kg/m³.",
-            "Using these units correctly helps to check your working. If the units on both sides of an equation do not match, the equation is wrong. Always include the unit in your answer."
+            "Using these units correctly helps to check your working. If the units on both sides of an equation do not match, the equation is wrong. Always include the unit in your answer.",
+            "Some electrical units are derived too. **Potential difference (voltage)** is in the **volt (V)**. **Electrical resistance** is in the **ohm (Ω)**, from the relation **V = IR**, where I is the current in amperes. So 1 Ω = 1 V/A."
           ],
           "keyPoints": [
             "Speed m/s; acceleration m/s²; force N = kg·m/s².",
-            "Energy and work J = N·m; power W = J/s; density kg/m³."
+            "Energy and work J = N·m; power W = J/s; density kg/m³.",
+            "Resistance: ohm (Ω); V = IR; 1 Ω = 1 V/A."
           ],
           "example": {
             "problem": "(a) A force gives a 5 kg trolley an acceleration of 2 m/s². Find the force. (b) A force of 10 N pushes a box through 3 m. Find the work done. (c) That work takes 5 s. Find the power. (d) Find the density of 2000 kg of sand that fills 4 m³.",
@@ -3492,6 +3987,59 @@
               "explanation": "F = k q₁q₂/R² is the force between charges."
             }
           ]
+        },
+        {
+          "id": "unit-vectors-force-and-work",
+          "title": "Unit vectors, motion, force and work",
+          "body": [
+            "**Motion** is the state of continuously changing position. A **unit vector** is a vector of **magnitude one** that only shows direction. The three unit vectors of the Cartesian (x, y, z) system are at right angles to each other. A unit vector is not the same as a **resultant**, which is the single vector that has the same effect as two or more vectors put together.",
+            "A **force** is what changes the state of rest or of uniform motion of a body. By Newton's second law, **force = the time rate of change of momentum**: F = Δp ÷ t = m(v − u) ÷ t. This reduces to F = ma when the mass is constant.",
+            "**Work** is done when a force makes a body move in the direction of the force: **work = force × distance moved**. Work is measured in joules, the same unit as energy, and whenever work is done, **energy is used up** (transferred or changed into another form). The **area under a graph of force against distance is the work done**. (The area under a velocity-time graph is the displacement, and the area under a force-time graph is the impulse.)",
+            "Distance travelled = speed × time. A car at 30 m/s for 30 s travels 30 × 30 = 900 m. Speed depends on the observer's frame of reference: a boy sitting still inside a car moving at 50 km/h is also moving at 50 km/h relative to a man at the roadside, because he moves with the car. The masses do not matter.",
+            "**Base** (fundamental) quantities are length, mass, time, electric current, temperature, amount of substance and luminous intensity. **Derived** quantities are built from them: area (length × length), density, pressure, power and force are derived. Electric current is a base quantity."
+          ],
+          "keyPoints": [
+            "Unit vector: magnitude 1, shows direction only. Resultant = single vector with the same effect as several.",
+            "Force changes motion; force = rate of change of momentum.",
+            "Work = force × distance; area under a force-distance graph = work; work uses up energy.",
+            "Distance = speed × time. The roadside observer sees the boy at the car's speed.",
+            "Base quantities include length, mass, time and current. Area, density, pressure and power are derived."
+          ],
+          "exercises": [
+            {
+              "prompt": "A vector of magnitude one that shows direction only is a:",
+              "options": [
+                "Resultant vector",
+                "Position vector",
+                "Unit vector",
+                "Null vector"
+              ],
+              "correctIndex": 2,
+              "explanation": "This is the definition of a unit vector."
+            },
+            {
+              "prompt": "The area under a graph of force against distance represents:",
+              "options": [
+                "Work (energy)",
+                "Impulse",
+                "Momentum",
+                "Inertia"
+              ],
+              "correctIndex": 0,
+              "explanation": "Work = force × distance."
+            },
+            {
+              "prompt": "Which of these is a derived quantity?",
+              "options": [
+                "Length",
+                "Time",
+                "Current",
+                "Area"
+              ],
+              "correctIndex": 3,
+              "explanation": "Area = length × length; the others are base quantities."
+            }
+          ]
         }
       ]
     },
@@ -3612,6 +4160,102 @@
               ],
               "correctIndex": 1,
               "explanation": "TC = (5/9)(68 − 32) = 20°C."
+            }
+          ]
+        },
+        {
+          "id": "faulty-thermometer-scale",
+          "title": "A thermometer that reads wrongly",
+          "body": [
+            "A thermometer can read wrongly in two ways. A **zero error** shifts every reading by the same amount. A **scale error** makes every reading too high or too low by the same **fraction**, so the error grows with the temperature.",
+            "If a thermometer with no zero error reads 102.5 °C at the true boiling point of 100 °C, its readings are **102.5/100 = 1.025 times** the true values. So the **reading = true value × 1.025**. To find what it reads at another true temperature, multiply that temperature by 1.025."
+          ],
+          "keyPoints": [
+            "Zero error: constant shift. Scale error: reading = true value × a fixed factor.",
+            "Factor = reading at fixed point ÷ true value."
+          ],
+          "exercises": [
+            {
+              "prompt": "A thermometer with no zero error reads 102.5 °C at 100 °C. What does it read at 55 °C?",
+              "options": [
+                "54.6 °C",
+                "55.0 °C",
+                "56.4 °C",
+                "56.0 °C"
+              ],
+              "correctIndex": 2,
+              "explanation": "Reading = 55 × 102.5/100 = 56.375, about 56.4 °C.",
+              "hint": "Find the factor 102.5 ÷ 100 first."
+            },
+            {
+              "prompt": "A thermometer reads 101 °C at the true 100 °C and has no zero error. At a true 50 °C it reads:",
+              "options": [
+                "50.5 °C",
+                "51 °C",
+                "49.5 °C",
+                "50 °C"
+              ],
+              "correctIndex": 0,
+              "explanation": "Factor 1.01, so 50 × 1.01 = 50.5 °C."
+            },
+            {
+              "prompt": "A zero error is an error that:",
+              "options": [
+                "Grows with temperature",
+                "Is the same for every reading",
+                "Occurs only at 0 °C",
+                "Cannot happen in a liquid thermometer"
+              ],
+              "correctIndex": 1,
+              "explanation": "A zero error moves every reading by the same amount."
+            }
+          ]
+        },
+        {
+          "id": "heat-transfer",
+          "title": "How heat travels",
+          "body": [
+            "Heat moves from a hotter place to a cooler place in three ways. **Conduction** is the passing of heat through a solid from particle to particle, as when a metal spoon gets hot in a pot of soup. **Convection** is heat transfer by the **bulk movement of a fluid** (a liquid or a gas). The warm fluid becomes less dense and rises, and cooler, denser fluid sinks to take its place. This is how a room is warmed by a heater and how land and sea breezes form.",
+            "**Radiation** is heat transfer by electromagnetic waves, so it needs **no medium**. It is how the heat of the Sun crosses empty space to the Earth. Conduction and convection both need matter."
+          ],
+          "keyPoints": [
+            "Conduction: through solids, particle to particle.",
+            "Convection: bulk movement of fluids because of temperature and density differences.",
+            "Radiation: by waves; needs no medium."
+          ],
+          "exercises": [
+            {
+              "prompt": "Heat transfer by the bulk movement of a fluid is called:",
+              "options": [
+                "Conduction",
+                "Radiation",
+                "Sublimation",
+                "Convection"
+              ],
+              "correctIndex": 3,
+              "explanation": "Hot fluid rises and cool fluid sinks. This is convection."
+            },
+            {
+              "prompt": "How does heat reach the Earth from the Sun?",
+              "options": [
+                "By radiation",
+                "By conduction",
+                "By convection",
+                "By evaporation"
+              ],
+              "correctIndex": 0,
+              "explanation": "Space is empty, so only radiation can carry the heat."
+            },
+            {
+              "prompt": "Which way of heat transfer happens in a solid metal rod?",
+              "options": [
+                "Convection",
+                "Radiation only",
+                "Conduction",
+                "Condensation"
+              ],
+              "correctIndex": 2,
+              "explanation": "In a solid, heat passes from particle to particle by conduction."
             }
           ]
         },
@@ -3788,12 +4432,14 @@
           "title": "Light and its behaviour",
           "body": [
             "**Light** is a form of **electromagnetic radiation**. It travels as a wave and needs no medium, so it can cross empty space. In a vacuum it travels at about **3 × 10⁸ m/s**. Light is only the small visible part of the electromagnetic spectrum.",
-            "Light behaves in several ways. It **travels in straight lines**, which is why we get shadows. **Reflection** is the bouncing of light off a surface (the angle of incidence equals the angle of reflection). **Refraction** is the bending of light when it passes from one medium to another, such as from air into water. **Diffraction** is the spreading of light around the edges of an obstacle or through a narrow gap. **Dispersion** is the splitting of white light into its colours, as when a prism or raindrops make a rainbow."
+            "Light behaves in several ways. It **travels in straight lines**, which is why we get shadows. **Reflection** is the bouncing of light off a surface (the angle of incidence equals the angle of reflection). **Refraction** is the bending of light when it passes from one medium to another, such as from air into water. **Diffraction** is the spreading of light around the edges of an obstacle or through a narrow gap. **Dispersion** is the splitting of white light into its colours, as when a prism or raindrops make a rainbow.",
+            "The path along which light travels is called a **ray**. A ray is drawn as a straight line with an arrow. A group of rays together is called a **beam**."
           ],
           "keyPoints": [
             "Light is electromagnetic radiation, speed about 3 × 10⁸ m/s in a vacuum.",
             "Reflection = bouncing; refraction = bending at a boundary.",
-            "Diffraction = spreading; dispersion = splitting into colours."
+            "Diffraction = spreading; dispersion = splitting into colours.",
+            "Ray = the path taken by light; a group of rays is a beam."
           ],
           "exercises": [
             {
@@ -3893,12 +4539,14 @@
           "title": "Conductors, insulators and semiconductors",
           "body": [
             "**Conductors** allow electric current to pass easily because they have many free electrons. Metals such as copper and aluminium are good conductors, which is why wires are made of them. **Insulators** block current. Rubber, plastic, glass and dry wood are insulators, so wires are covered with plastic.",
-            "**Semiconductors**, such as silicon and germanium, conduct **better than insulators but worse than conductors**. Their conductivity can be changed by adding tiny amounts of other elements. This process is called **doping**. Doped semiconductors are used to make **diodes and transistors**, the building blocks of every phone, radio and computer."
+            "**Semiconductors**, such as silicon and germanium, conduct **better than insulators but worse than conductors**. Their conductivity can be changed by adding tiny amounts of other elements. This process is called **doping**. Doped semiconductors are used to make **diodes and transistors**, the building blocks of every phone, radio and computer.",
+            "**Silver** is actually the **best electrical conductor** of all the metals. It is not used for ordinary wires because it is **too expensive**. Copper (cheaper) and aluminium (cheap and light) are used for cables instead."
           ],
           "keyPoints": [
             "Conductors allow current; insulators block it.",
             "Semiconductors lie between them in conductivity.",
-            "Doping semiconductors makes transistors."
+            "Doping semiconductors makes transistors.",
+            "Silver is the best conductor but too expensive for cables; copper and aluminium are used."
           ],
           "exercises": [
             {
@@ -4031,6 +4679,55 @@
               ],
               "correctIndex": 2,
               "explanation": "Genetic effects damage reproductive cells. Somatic effects affect the person exposed."
+            }
+          ]
+        },
+        {
+          "id": "conductors-energy-and-heat-extras",
+          "title": "Conductors, scalar energy and ways heat travels",
+          "body": [
+            "**Energy** is a **scalar** quantity (it has size but no direction) and its unit is the **joule**. It has many forms: mechanical (kinetic and potential), heat, light, sound, chemical, electrical and nuclear. A **wave** is not a form of energy; it is a way in which energy travels. Mechanical energy is made of **kinetic energy** and **potential energy**.",
+            "**Heat** is thermal energy transferred by the collisions of atoms and molecules, that is, the energy of random motion passed from one system to another by contact. Heat always flows from the **hotter** body to the **colder** body, never the other way on its own. The three modes of heat transfer are **conduction, convection and radiation**. At standard atmospheric pressure (1 atm) pure water boils at **100°C** (212°F).",
+            "In a metal, electric current is the movement of **free electrons**. **Metals** such as gold and silver conduct electricity well, and so does the salty human body. **Wet cloth** conducts because the moisture carries dissolved ions, whereas dry cloth, **plastic, PVC and rubber** are insulators. Electrical engineering is the study of how the movement of electrons (electric current) is generated, controlled and used."
+          ],
+          "keyPoints": [
+            "Energy: scalar, unit joule. A wave is not a form of energy.",
+            "Heat is energy transferred by collisions, from hot to cold. Modes: conduction, convection, radiation. Water boils at 100°C at 1 atm.",
+            "Current in a metal = free electrons. Gold, silver, the human body and wet cloth conduct; plastic, PVC, rubber and dry cloth insulate."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which of these would NOT conduct electricity?",
+              "options": [
+                "Gold",
+                "Plastic",
+                "Silver",
+                "The human body"
+              ],
+              "correctIndex": 1,
+              "explanation": "Plastic is an insulator."
+            },
+            {
+              "prompt": "Heat flows from:",
+              "options": [
+                "A hotter body to a colder body",
+                "A colder body to a hotter body",
+                "Low pressure to high pressure",
+                "A solid to a gas only"
+              ],
+              "correctIndex": 0,
+              "explanation": "Heat flows down the temperature difference."
+            },
+            {
+              "prompt": "Which particle carries current in a metal?",
+              "options": [
+                "Proton",
+                "Neutron",
+                "Electron",
+                "Atom"
+              ],
+              "correctIndex": 2,
+              "explanation": "Free electrons move in a metal conductor."
             }
           ]
         }
@@ -4251,12 +4948,14 @@
           "body": [
             "**Pressure** is the force acting on each unit area: **P = F ÷ A**. Its unit is the **pascal (Pa)**, where 1 Pa = 1 N/m². The same force gives a bigger pressure on a smaller area. A sharp knife cuts well because its edge has a very small area.",
             "**Pascal's principle** says that **pressure applied to an enclosed fluid is transmitted equally in all directions** through the fluid. This is used in **hydraulic jacks and brakes**. A small force on a small piston creates a pressure that pushes a large piston with a large force: **F₁ ÷ A₁ = F₂ ÷ A₂**.",
-            "In a hydraulic machine a small force can lift a heavy load, but the small piston must move a long distance to make the large piston move a short distance. Energy is still conserved."
+            "In a hydraulic machine a small force can lift a heavy load, but the small piston must move a long distance to make the large piston move a short distance. Energy is still conserved.",
+            "**Atmospheric (air) pressure** is measured with a **barometer**. At sea level it is about **101 kPa** (about 760 mm of mercury). A **hygrometer** measures humidity, not pressure, and a thermometer measures temperature."
           ],
           "keyPoints": [
             "Pressure P = F ÷ A, unit pascal (N/m²).",
             "Pascal's principle: pressure in an enclosed fluid is transmitted equally.",
-            "Hydraulic machines: F₁/A₁ = F₂/A₂."
+            "Hydraulic machines: F₁/A₁ = F₂/A₂.",
+            "Barometer = measures atmospheric pressure (about 101 kPa at sea level)."
           ],
           "example": {
             "problem": "In a hydraulic jack the small piston has area 0.01 m² and the large piston has area 0.5 m². A force of 200 N is applied to the small piston. Find the force on the large piston.",
@@ -4349,6 +5048,53 @@
               ],
               "correctIndex": 1,
               "explanation": "This is half of the 24 h 50 min Moon day."
+            }
+          ]
+        },
+        {
+          "id": "sun-size",
+          "title": "How big is the Sun?",
+          "body": [
+            "The **Sun** is a star. Its diameter is about **1.4 × 10⁶ km** (about 1.4 million kilometres), roughly **109 times** the diameter of the Earth, which is about 1.3 × 10⁴ km. The Earth is about 1.5 × 10⁸ km from the Sun.",
+            "The Sun is so large that more than a million Earths could fit inside it. Its gravity holds all the planets in orbit, and its light and heat support life on Earth."
+          ],
+          "keyPoints": [
+            "Diameter of the Sun is about 1.4 × 10⁶ km.",
+            "Earth-Sun distance is about 1.5 × 10⁸ km."
+          ],
+          "exercises": [
+            {
+              "prompt": "The diameter of the Sun is about:",
+              "options": [
+                "1.4 × 10⁴ km",
+                "1.4 × 10⁸ km",
+                "1.4 × 10⁶ km",
+                "1.4 × 10⁵ km"
+              ],
+              "correctIndex": 2,
+              "explanation": "It is about 1.4 million km, or 1.4 × 10⁶ km."
+            },
+            {
+              "prompt": "Roughly how many times is the Sun wider than the Earth?",
+              "options": [
+                "About 10",
+                "About 109",
+                "About 5",
+                "About 1,000,000"
+              ],
+              "correctIndex": 1,
+              "explanation": "1.4 × 10⁶ km ÷ 1.3 × 10⁴ km is about 109."
+            },
+            {
+              "prompt": "The Earth is about how far from the Sun?",
+              "options": [
+                "1.5 × 10⁸ km",
+                "1.5 × 10⁴ km",
+                "1.5 × 10⁶ km",
+                "1.5 × 10² km"
+              ],
+              "correctIndex": 0,
+              "explanation": "About 150 million km, that is 1.5 × 10⁸ km."
             }
           ]
         }
@@ -4459,6 +5205,105 @@
           ]
         },
         {
+          "id": "surveying-types-photogrammetry",
+          "title": "Types of survey and photogrammetry",
+          "body": [
+            "**Surveying** measures land to make maps and plans. There are several types. A **geodetic survey** covers large areas and allows for the curve of the Earth. A **cadastral survey** defines and records the **boundaries** of properties, legislative areas and even countries. An **engineering survey** is done for a project, to set out roads, bridges and buildings on the ground.",
+            "**Photogrammetry** is making maps and measurements from photographs. In **aerial photogrammetry** the photographs are taken from the **air**, from an aircraft. In **terrestrial photogrammetry** they are taken from the **ground**. So the major difference is the **position of the camera**. Overlapping aerial photographs are studied with **stereoscopic instruments**, which give a 3D view of the land."
+          ],
+          "keyPoints": [
+            "Cadastral survey: boundaries of properties, areas and countries.",
+            "Geodetic survey: large areas allowing for the Earth's curve.",
+            "Aerial vs terrestrial photogrammetry: position of the camera. Stereoscopic instruments give a 3D view."
+          ],
+          "exercises": [
+            {
+              "prompt": "A survey that records the boundaries of properties is a:",
+              "options": [
+                "Geodetic survey",
+                "Cadastral survey",
+                "Engineering survey",
+                "Aerial survey only"
+              ],
+              "correctIndex": 1,
+              "explanation": "Cadastral surveys record land boundaries."
+            },
+            {
+              "prompt": "Aerial and terrestrial photogrammetry differ mainly in:",
+              "options": [
+                "The type of photograph paper",
+                "The position of the camera",
+                "The age of the observer",
+                "The colour of the map"
+              ],
+              "correctIndex": 1,
+              "explanation": "Aerial pictures are taken from the air and terrestrial ones from the ground."
+            },
+            {
+              "prompt": "Overlapping aerial photographs are interpreted with:",
+              "options": [
+                "A barometer",
+                "A thermometer",
+                "A stereoscopic instrument",
+                "A voltmeter"
+              ],
+              "correctIndex": 2,
+              "explanation": "Stereoscopic viewing gives a 3D picture."
+            }
+          ]
+        },
+        {
+          "id": "project-parties-structures",
+          "title": "Who does what in a project, and what a structure must do",
+          "body": [
+            "**Civil engineering** covers many works: buildings, roads, bridges, dams, **canals**, water supply and sewage. It does **not** cover transformers (electrical engineering), cars (mechanical engineering), **optometry** (the care of the eyes) or **archaeology** (the study of ancient remains).",
+            "Three parties work on a project. The **client** (the owner) **pays for the project**, that is, finances it. The **consultant** designs it and supervises the work. The **contractor** builds it.",
+            "Every civil structure must do three things: **resist the loads** on it, keep **deformation within limits**, and be **safe**. The main parts of a bridge are the **slab (deck), beams and foundation**. A curtain is not a part of a bridge.",
+            "In a building, the **service rooms** support the main living spaces. The **kitchen** is the standard example, together with the toilet and store. Living rooms, bedrooms and dining rooms are the living spaces."
+          ],
+          "keyPoints": [
+            "Civil works include buildings, roads, bridges, dams and canals.",
+            "Client finances; consultant designs; contractor builds.",
+            "A structure must resist loads, limit deformation and be safe.",
+            "Bridge parts: slab, beams, foundation. Service room example: kitchen."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which party finances a project?",
+              "options": [
+                "Contractor",
+                "Consultant",
+                "Surveyor",
+                "Client"
+              ],
+              "correctIndex": 3,
+              "explanation": "The client pays for the project."
+            },
+            {
+              "prompt": "Which of these is a civil engineering work?",
+              "options": [
+                "A canal",
+                "A transformer",
+                "A car engine",
+                "An eye test"
+              ],
+              "correctIndex": 0,
+              "explanation": "Canals are civil works."
+            },
+            {
+              "prompt": "Which is a service room in a house?",
+              "options": [
+                "Bedroom",
+                "Kitchen",
+                "Living room",
+                "Dining room"
+              ],
+              "correctIndex": 1,
+              "explanation": "A kitchen supports the living areas and is a service room."
+            }
+          ]
+        },
+        {
           "id": "road-construction",
           "title": "How a road is built: the four layers",
           "body": [
@@ -4517,7 +5362,7 @@
           "title": "Water treatment",
           "body": [
             "Water from rivers and lakes may contain mud, germs and chemicals. **Water treatment** makes it safe to drink. It is part of water resources engineering.",
-            "The main steps, in the order used at most treatment plants, are: **aeration** (mixing with air; used when needed to remove gases and iron), **coagulation** (adding a chemical such as alum so tiny particles clump together), **flocculation** (gentle stirring so the clumps grow into flocs), **sedimentation** (the heavy flocs settle at the bottom of a tank), **filtration** (the water passes through sand and gravel) and **chlorination** (chlorine is added to **kill germs**).",
+            "The main steps, in the order used at most treatment plants, are: **aeration** (mixing with air; used when needed to remove gases and iron), **coagulation** (adding a chemical such as alum so tiny particles clump together), **flocculation** (gentle stirring so the clumps grow into flocs), **sedimentation** (the heavy flocs settle at the bottom of a tank), **filtration** (the water passes through sand and gravel) and **chlorination** (chlorine is added to **kill germs**). The course lists the steps as sedimentation, coagulation, flocculation, filtration and chlorination; that list is not the working order. In a real plant the particles are first clumped (coagulation and flocculation) and then settle (sedimentation).",
             "Some plants also remove hardness or extra iron. After treatment, the water is stored in tanks and delivered by pipes. Boiling or adding chlorine tablets at home does the same job for small amounts of water."
           ],
           "keyPoints": [
@@ -4559,7 +5404,12 @@
               "correctIndex": 1,
               "explanation": "Coagulation makes small particles join into larger ones that can settle."
             }
-          ]
+          ],
+          "figure": {
+            "file": "gst123-water-treatment-steps.png",
+            "alt": "Six boxes in a row: aeration, coagulation, flocculation, sedimentation, filtration and chlorination.",
+            "caption": "The steps of water treatment"
+          }
         },
         {
           "id": "concrete-and-steel",
@@ -4615,12 +5465,14 @@
           "title": "Timber and polymers",
           "body": [
             "**Timber** (wood) is used for roofs, doors, furniture and formwork. Fresh timber contains a lot of water. If it dries unevenly it **warps and cracks**, and if it stays too wet it **rots**. So timber is **seasoned**, which means dried to a moisture content of about **18%** before use. Seasoning can be natural (air drying in stacks) or by **kiln** (drying in a heated chamber).",
-            "**Polymers** (plastics) are made of very long molecules. There are two main kinds. **Thermoplastics** soften every time they are heated and harden when cooled, so they can be **melted and reshaped again and again**. Examples are polythene and PVC. **Thermosets** **set permanently** when heated the first time and cannot be softened again. Examples are bakelite and epoxy resin."
+            "**Polymers** (plastics) are made of very long molecules. There are two main kinds. **Thermoplastics** soften every time they are heated and harden when cooled, so they can be **melted and reshaped again and again**. Examples are polythene and PVC. **Thermosets** **set permanently** when heated the first time and cannot be softened again. Examples are bakelite and epoxy resin.",
+            "**Timber preservation** means treating timber so that it lasts longer. It is done by soaking or painting the wood with chemicals (preservatives) such as creosote to protect it against **rot, termites and other insects**."
           ],
           "keyPoints": [
             "Timber is seasoned to about 18% moisture to prevent warping and rot.",
             "Seasoning: natural or kiln.",
-            "Thermoplastics soften repeatedly; thermosets set permanently."
+            "Thermoplastics soften repeatedly; thermosets set permanently.",
+            "Timber preservation = treating timber to lengthen its life against rot and insects."
           ],
           "exercises": [
             {
@@ -4826,6 +5678,155 @@
               "explanation": "The foundation passes the loads to the ground."
             }
           ]
+        },
+        {
+          "id": "land-surveying-branches-and-history",
+          "title": "Branches of land surveying and the oldest engineering field",
+          "body": [
+            "**Civil engineering** is the **oldest field of engineering**. People built shelters, roads, canals and dams long before machines, electric power or chemical plants existed. The branches that design and build buildings, roads and bridges are **structural engineering** (which designs the frame that carries the loads) and **geotechnical engineering** (which deals with the soil and the foundations).",
+            "**Land surveying** has several branches. **Geodetic surveying** covers large areas and allows for the curve of the Earth. **Cadastral surveying** marks and records land and property boundaries. **Topographic surveying** measures the shape of the land (hills, valleys, rivers, roads and buildings) so that a map can be drawn. **Engineering surveying** sets out roads, bridges and buildings on the ground. **Hydrographic surveying** measures water bodies such as rivers, lakes and the sea. **Plane surveying** is done over small areas, so the curve of the Earth is ignored. So geodetic, topographic and cadastral are all branches of land surveying.",
+            "Common surveying tools are the measuring tape or chain, the **level** (for heights), the **theodolite** and **total station** (for angles and distances) and **GPS** receivers."
+          ],
+          "keyPoints": [
+            "Civil engineering is the oldest engineering field. Structural engineering designs the frame; geotechnical deals with soil and foundations.",
+            "Land survey branches: geodetic (large areas), cadastral (boundaries), topographic (land shape), engineering (setting out), hydrographic (water), plane (small areas).",
+            "Tools: tape, level, theodolite, total station, GPS."
+          ],
+          "exercises": [
+            {
+              "prompt": "The first (oldest) field of engineering known to man is:",
+              "options": [
+                "Electrical engineering",
+                "Civil engineering",
+                "Chemical engineering",
+                "Mechanical engineering"
+              ],
+              "correctIndex": 1,
+              "explanation": "Civil engineering (shelters, roads, canals, dams) is the oldest."
+            },
+            {
+              "prompt": "Which survey marks and records property boundaries?",
+              "options": [
+                "Hydrographic survey",
+                "Geodetic survey",
+                "Cadastral survey",
+                "Plane survey"
+              ],
+              "correctIndex": 2,
+              "explanation": "Cadastral surveys deal with boundaries."
+            },
+            {
+              "prompt": "Which survey measures the shape of the land (hills, valleys, rivers) to make a map?",
+              "options": [
+                "Topographic survey",
+                "Cadastral survey",
+                "Hydrographic survey",
+                "Plane survey"
+              ],
+              "correctIndex": 0,
+              "explanation": "Topographic surveys record the relief and features."
+            }
+          ]
+        },
+        {
+          "id": "design-team-and-design-criteria",
+          "title": "The design team and the criteria of good design",
+          "body": [
+            "On a building project the **design team** is made up of the **architect** (layout and appearance), the **civil and structural engineer** (the structure, soils and drainage), the **mechanical engineer** and **electrical engineer** (services such as air conditioning, lifts, power and lighting) and the **quantity surveyor** (measures quantities and estimates cost). A **marine engineer** is not normally part of a building design team.",
+            "**Safety** is the **cardinal (most important) criterion** of structural design: a structure must not endanger life. Other criteria are **serviceability** (it must work well in daily use, without too much deflection or cracking), **economy** (reasonable cost) and **aesthetics** (good appearance). The bottom line of the whole concept of design is to **avoid failure**.",
+            "If the main column of a commercial building crushes under its service loads, the structure has failed the **safety** criterion, because collapse endangers people. For stability a structure must **resist the loads** on it."
+          ],
+          "keyPoints": [
+            "Design team: architect, civil/structural engineer, mechanical and electrical engineers, quantity surveyor. Not a marine engineer.",
+            "Safety is the cardinal design criterion; others are serviceability, economy and aesthetics.",
+            "Design aims to avoid failure; for stability a structure must resist loads. A crushed column fails the safety criterion."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which of these is NOT normally part of a building design team?",
+              "options": [
+                "Architect",
+                "Quantity surveyor",
+                "Mechanical engineer",
+                "Marine engineer"
+              ],
+              "correctIndex": 3,
+              "explanation": "A marine engineer works on ships and offshore structures."
+            },
+            {
+              "prompt": "The cardinal criterion of structural design is:",
+              "options": [
+                "Safety",
+                "Aesthetics",
+                "Economy",
+                "Colour"
+              ],
+              "correctIndex": 0,
+              "explanation": "A structure must first be safe."
+            },
+            {
+              "prompt": "The bottom line of design is to avoid:",
+              "options": [
+                "Cost",
+                "Failure",
+                "Movement of people",
+                "Maintenance"
+              ],
+              "correctIndex": 1,
+              "explanation": "A good design prevents failure."
+            }
+          ]
+        },
+        {
+          "id": "structural-elements-materials-and-hydraulic-works",
+          "title": "Structural elements, structural materials and hydraulic structures",
+          "body": [
+            "A **structural element** is a part of a structure designed and placed to **resist the load stresses** on the structure. The main ones are **beams, columns, slabs, walls, foundations and roofs**. A window (or a door, or a curtain) is not a structural element, because it does not carry the load. **Deformation** is the change in the original size and shape of a structure when load or moment is applied, or when the temperature changes.",
+            "Structural engineering materials include **concrete, steel, timber, masonry (blocks and bricks) and polymers**. Trees are not engineering materials until they are processed into timber. **Concrete** is a **man-made composite** (cement, sand, and gravel together), while timber is a natural material. The strength of a **beam** depends largely on the **shape** of its cross-section (rectangle, T, I or box).",
+            "**Hydraulic structures** hold, carry or control water. Examples are **dams**, weirs, canals, spillways and culverts. A beam, a column and a slab are not hydraulic structures. A structural engineer studies the **theory of structures, the strength of materials and the design of structures**. Subjects such as organic chemistry or electromagnetic fields are not part of structural engineering.",
+            "Civil engineering is mainly concerned with infrastructure such as roads, bridges, dams, water supply, drainage and buildings. A bridge usually has a deck slab and beams supported on **piers and abutments**, which stand on the foundation."
+          ],
+          "keyPoints": [
+            "Structural elements: beams, columns, slabs, walls, foundations, roofs (not windows).",
+            "Deformation = change in size or shape under load, moment or temperature.",
+            "Structural materials: concrete, steel, timber, masonry, polymers. Concrete is a man-made composite. Beam strength depends on the shape of its cross-section.",
+            "Hydraulic structures: dam, weir, canal, spillway. Structural engineers study theory of structures, strength of materials and design."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which of these is NOT a structural element?",
+              "options": [
+                "Beam",
+                "Slab",
+                "Window",
+                "Roof"
+              ],
+              "correctIndex": 2,
+              "explanation": "A window does not carry load."
+            },
+            {
+              "prompt": "An example of a hydraulic structure is a:",
+              "options": [
+                "Dam",
+                "Beam",
+                "Column",
+                "Slab"
+              ],
+              "correctIndex": 0,
+              "explanation": "A dam holds and controls water."
+            },
+            {
+              "prompt": "A change in the size or shape of a structure caused by load is called:",
+              "options": [
+                "Disaster",
+                "Foundation",
+                "Reaction",
+                "Deformation"
+              ],
+              "correctIndex": 3,
+              "explanation": "Deformation is change of shape or size under load."
+            }
+          ]
         }
       ]
     },
@@ -4840,12 +5841,14 @@
           "body": [
             "**Faraday's law of electromagnetic induction** says that when there is **relative motion between a conductor and a magnetic field (magnetic flux)**, an **electromotive force (EMF)**, that is a voltage, is induced in the conductor. Moving a magnet in and out of a coil makes a current flow in the coil.",
             "A **generator** uses this law. A turbine turns a coil in a magnetic field and **mechanical energy is converted to electrical energy**. A **motor** works in the opposite way. Electric current in a magnetic field makes a force, so **electrical energy is converted to mechanical energy** and the shaft turns.",
-            "Fans, pumps, lifts and washing machines all use electric motors. Power stations use generators driven by water turbines, steam turbines or gas turbines."
+            "Fans, pumps, lifts and washing machines all use electric motors. Power stations use generators driven by water turbines, steam turbines or gas turbines.",
+            "In a power station the **turbine** is a rotating wheel coupled to the shaft of the **alternator** (the AC generator). When the turbine turns, the alternator's rotor turns inside its stator and the electricity is produced."
           ],
           "keyPoints": [
             "Faraday's law: relative motion between conductor and magnetic flux induces an EMF.",
             "Generator: mechanical to electrical energy.",
-            "Motor: electrical to mechanical energy."
+            "Motor: electrical to mechanical energy.",
+            "Turbine is coupled to the shaft of the alternator, which produces the electricity."
           ],
           "exercises": [
             {
@@ -4938,12 +5941,14 @@
           "body": [
             "A **transformer** changes the **voltage of an alternating current** using two coils (the **primary** and the **secondary**) wound on an iron core. A changing current in the primary produces a changing magnetic flux in the core, and this induces a voltage in the secondary. It works only with AC.",
             "The voltages are in the same ratio as the numbers of turns: **Ns ÷ Np = Vs ÷ Vp**. If the secondary has **more turns** than the primary, the voltage goes up and it is a **step-up transformer**. If the secondary has **fewer turns**, the voltage goes down and it is a **step-down transformer**.",
-            "Power stations use step-up transformers so that electricity can travel long distances at high voltage with little loss. Step-down transformers near homes bring the voltage down to a safe 230 V."
+            "Power stations use step-up transformers so that electricity can travel long distances at high voltage with little loss. Step-down transformers near homes bring the voltage down to a safe 230 V.",
+            "The turns ratio also works the other way round: **Np ÷ Ns = Vp ÷ Vs**. Worked example: a transformer has 300 secondary turns, with 400 V on the primary and 200 V on the secondary. Then Np = 300 × 400 ÷ 200 = **600 turns**. A radio set runs on a low voltage, so the transformer in a radio is a **step-down transformer**. If the primary is 240 V and the secondary is 415 V, the secondary voltage is higher, so it is a **step-up transformer**."
           ],
           "keyPoints": [
             "Ns/Np = Vs/Vp.",
             "More secondary turns: step-up. Fewer: step-down.",
-            "Transformers work with AC only."
+            "Transformers work with AC only.",
+            "Np ÷ Ns = Vp ÷ Vs. Radio transformer = step-down. Secondary voltage higher than primary = step-up."
           ],
           "example": {
             "problem": "A transformer has 100 turns on the primary and 200 turns on the secondary. The primary voltage is 120 V. Find the secondary voltage and say what type it is.",
@@ -4987,6 +5992,54 @@
               ],
               "correctIndex": 0,
               "explanation": "Vs = 24 × (500 ÷ 50) = 240 V."
+            }
+          ]
+        },
+        {
+          "id": "supply-systems",
+          "title": "Single-phase and three-phase supply",
+          "body": [
+            "Electricity is distributed in different ways. A **single-phase, two-wire** system has one live wire and one neutral wire. It is used in homes. A **three-phase** system has three live wires and is used for factories and large motors.",
+            "A three-phase supply can be connected in two ways. In a **star connection** there is a common neutral point, so supply is taken on **four wires** (three phases and a neutral). This is the **three-phase, four-wire** system. In a **delta connection** the windings form a closed triangle with **no neutral point**, so the supply is **three-phase, three-wire**."
+          ],
+          "keyPoints": [
+            "Home supply: single-phase, two-wire.",
+            "Star connection: three-phase, four-wire (has a neutral).",
+            "Delta connection: three-phase, three-wire (no neutral)."
+          ],
+          "exercises": [
+            {
+              "prompt": "A delta connection on the secondary side of a transformer gives:",
+              "options": [
+                "Single-phase, two-wire",
+                "Three-phase, four-wire",
+                "A DC supply",
+                "Three-phase, three-wire"
+              ],
+              "correctIndex": 3,
+              "explanation": "Delta has no neutral, so three phases on three wires."
+            },
+            {
+              "prompt": "A star connection with a neutral gives:",
+              "options": [
+                "Three-phase, four-wire",
+                "Single-phase, two-wire",
+                "Three-phase, three-wire",
+                "No supply"
+              ],
+              "correctIndex": 0,
+              "explanation": "The common point is the neutral, which adds a fourth wire."
+            },
+            {
+              "prompt": "Which supply is normally used in ordinary homes?",
+              "options": [
+                "Three-phase, three-wire only",
+                "Three-phase, four-wire only",
+                "Single-phase, two-wire",
+                "Delta, four-wire"
+              ],
+              "correctIndex": 2,
+              "explanation": "Homes use single-phase, two-wire."
             }
           ]
         },
@@ -5207,11 +6260,13 @@
           "title": "Computer networks, analog and digital signals",
           "body": [
             "A **network** links computers so that they can share files, printers and the Internet. A **LAN (local area network)** covers a small area such as a room, an office or a building. A **MAN (metropolitan area network)** covers a **city**. A **WAN (wide area network)** covers a large area such as a country or the world. **The Internet is the largest WAN.**",
-            "**Analog signals** are **continuous** and change smoothly, like the sound wave from a voice or the needle of an old clock. **Digital signals** are **discrete**: they take only certain separate values, usually 0 and 1. Digital signals are easier to store, copy and send without errors, which is why modern phones, TV and computers are digital."
+            "**Analog signals** are **continuous** and change smoothly, like the sound wave from a voice or the needle of an old clock. **Digital signals** are **discrete**: they take only certain separate values, usually 0 and 1. Digital signals are easier to store, copy and send without errors, which is why modern phones, TV and computers are digital.",
+            "A **computer network** is a collection of **computers and peripheral devices** (such as printers) joined together to share data and resources."
           ],
           "keyPoints": [
             "LAN = small area; MAN = city; WAN = wide area; the Internet is the largest WAN.",
-            "Analog = continuous; digital = discrete."
+            "Analog = continuous; digital = discrete.",
+            "Network = computers and peripheral devices linked together."
           ],
           "exercises": [
             {
@@ -5250,17 +6305,68 @@
           ]
         },
         {
+          "id": "human-error-and-internet-services",
+          "title": "Why we use computers, and what the Internet offers",
+          "body": [
+            "People who do long and complex calculations by hand make mistakes. These **human errors** come from **carelessness, fatigue (tiredness) and distraction**. A computer does not get tired, so it is faster and more accurate. Technological advancement is not a cause of human error; it is part of the cure.",
+            "The **Internet** gives many services. These include **e-mail** (sending messages), **teleconferencing** (meeting by video or audio from different places), **file transfer** (sending or downloading files), and the **World Wide Web** (web pages and search)."
+          ],
+          "keyPoints": [
+            "Human errors: carelessness, fatigue, distraction.",
+            "Internet services: e-mail, teleconferencing, file transfer, the web."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which is NOT a cause of human error in calculations?",
+              "options": [
+                "Fatigue",
+                "Carelessness",
+                "Distraction",
+                "Technological advancement"
+              ],
+              "correctIndex": 3,
+              "explanation": "Technology reduces human errors rather than causing them."
+            },
+            {
+              "prompt": "Teleconferencing on the Internet means:",
+              "options": [
+                "Printing a letter",
+                "Meeting by video or audio from different places",
+                "Storing files on a disk",
+                "Repairing a computer"
+              ],
+              "correctIndex": 1,
+              "explanation": "It lets people in different places hold a meeting."
+            },
+            {
+              "prompt": "Sending a file from one computer to another over the Internet is:",
+              "options": [
+                "Teleconferencing",
+                "E-mail only",
+                "File transfer",
+                "Programming"
+              ],
+              "correctIndex": 2,
+              "explanation": "This service is called file transfer."
+            }
+          ]
+        },
+        {
           "id": "history-of-computers",
           "title": "Early computers and the five generations",
           "body": [
             "Early pioneers of computing include **Blaise Pascal** (a mechanical adding machine, 1640s), **Gottfried Leibniz** (a calculator that could also multiply, 1670s) and **Charles Babbage** (the **Difference Engine** and the **Analytical Engine**, in the 1800s). The Analytical Engine had ideas found in modern computers, so Babbage is often called the father of the computer.",
             "**ENIAC** (completed in the mid-1940s) and **UNIVAC** (early 1950s) were early **electronic** computers. They were as big as a room.",
-            "Computers are grouped in **generations**. The **first** used **vacuum tubes**. The **second** used **transistors**. The **third** used **integrated circuits**. The **fourth** used **microprocessors** (a whole CPU on a chip), which made personal computers possible. The **fifth** generation is about **artificial intelligence** and parallel processing. Exact dates differ between books, so learn the order and the technology."
+            "Computers are grouped in **generations**. The **first** used **vacuum tubes**. The **second** used **transistors**. The **third** used **integrated circuits**. The **fourth** used **microprocessors** (a whole CPU on a chip), which made personal computers possible. The **fifth** generation is about **artificial intelligence** and parallel processing. Exact dates differ between books, so learn the order and the technology.",
+            "The **Pascal machine** (1642) could only **add and subtract**. Leibniz's machine could also multiply and divide. Babbage's **Difference Engine** was meant to evaluate **polynomials by the method of finite differences**. The **Zuse Z3** (1941), built in Germany by Konrad Zuse, was a programmable computer able to carry out **general-purpose computation**.",
+            "Babbage's **Analytical Engine** was designed to be programmable with punched cards, so it was a **general-purpose** computing machine. An **output unit** shows results to the user (printer, monitor), while the keyboard, mouse and joystick are input devices."
           ],
           "keyPoints": [
             "Pioneers: Pascal, Leibniz, Babbage.",
             "Early electronic computers: ENIAC and UNIVAC.",
-            "Generations: vacuum tubes, transistors, integrated circuits, microprocessors, artificial intelligence."
+            "Generations: vacuum tubes, transistors, integrated circuits, microprocessors, artificial intelligence.",
+            "Pascal (1642): addition and subtraction. Difference Engine: polynomials by finite differences. Zuse Z3 (1941): general-purpose programmable computer.",
+            "Analytical Engine = general-purpose computation. Printer = output; keyboard, mouse, joystick = input."
           ],
           "figure": {
             "file": "gst123-computer-generations.png",
@@ -5511,7 +6617,12 @@
               "correctIndex": 3,
               "explanation": "Exhaust removes the burnt gases."
             }
-          ]
+          ],
+          "figure": {
+            "file": "gst123-four-stroke-cycle.png",
+            "alt": "Four boxes in a row: intake, compression, power and exhaust, with what the piston does in each.",
+            "caption": "The four strokes of an internal combustion engine"
+          }
         },
         {
           "id": "refrigeration-cycle",
@@ -5779,11 +6890,14 @@
           "body": [
             "**Industrial engineering** is about making a system work better. It tries to **optimise the use of people, materials, equipment and money** so that a product is made faster, cheaper and with good quality.",
             "Its main tools are **operations research** (using mathematics to decide the best plan), **quality control** (checking that products meet standards) and **ergonomics** (designing jobs and tools so they suit the human body, which reduces tiredness and injury).",
-            "Industrial engineering is used not only in factories but also in hospitals, banks, airlines and offices."
+            "Industrial engineering is used not only in factories but also in hospitals, banks, airlines and offices.",
+            "**Reliability** is the **probability that a device will perform its required function under stated conditions for a stated period of time**. **Queuing theory** deals with the problems of **congested systems (waiting lines)**, such as customers at a bank or vehicles at a toll gate. Other operations research tools are linear programming and dynamic programming."
           ],
           "keyPoints": [
             "Industrial engineering optimises people, materials, equipment and money.",
-            "Tools: operations research, quality control, ergonomics."
+            "Tools: operations research, quality control, ergonomics.",
+            "Reliability = probability a device performs its function under stated conditions over a time period.",
+            "Queuing theory = study of waiting lines."
           ],
           "exercises": [
             {
@@ -5827,12 +6941,16 @@
           "body": [
             "**Chemical engineering** is the application of **science, mathematics and economics** to industrial processes that turn **raw materials into valuable products**, safely and economically. Fuels, plastics, medicines, fertilizers, soap, cement and drinking water are all products of such processes.",
             "The term **chemical engineer** is credited to **George E. Davis** of England in the 1880s. The first degree course in the subject in the United States, **Course X**, began at the **Massachusetts Institute of Technology (MIT)** in **1888**. Chemical engineering is usually named as the **fourth major engineering discipline**, after civil, mechanical and electrical engineering.",
-            "Chemical engineers differ from chemists. A chemist studies reactions in a laboratory, often a few grams at a time. A chemical engineer designs and runs plants that make tonnes of product every day."
+            "Chemical engineers differ from chemists. A chemist studies reactions in a laboratory, often a few grams at a time. A chemical engineer designs and runs plants that make tonnes of product every day.",
+            "The **industrial revolution** (from about the 1760s) brought machines and factories. One of the first industries to boom was the **textile industry**, because mechanised spinning and weaving made cloth in large quantities. Textile making needed chemicals such as soda, bleach and dyes, which helped the chemical industry to grow.",
+            "George E. Davis was an **alkali inspector** in England in the 1880s and is called a founder of chemical engineering. Within chemical engineering, the **process design engineer** designs the plant, the equipment and the process to meet a company's production needs. **Corrosion control** gives materials of construction the maximum lifespan. **Waste management and pollution control** make sure processes have minimal effect on the environment. **Unit operations** are the series of basic steps (such as distillation and filtration) used to reach the overall objective of a process. Liquefied **oxygen** is used in steel-making, welding and in hospitals for patients, but **nitrogen** (not oxygen) is used to help recover petroleum."
           ],
           "keyPoints": [
             "Chemical engineering applies science, mathematics and economics to industrial processes.",
             "George Davis (1880s); MIT Course X (1888).",
-            "Fourth major discipline after civil, mechanical and electrical."
+            "Fourth major discipline after civil, mechanical and electrical.",
+            "Textile industry was among the first to boom after the industrial revolution.",
+            "Davis was an alkali inspector (1880s). Process design engineer designs the plant. Corrosion control protects materials. Oxygen: steel, welding, patients; nitrogen helps recover oil."
           ],
           "exercises": [
             {
@@ -5876,12 +6994,16 @@
           "body": [
             "In **1915 Arthur D. Little** pointed out that every chemical process is built from a small number of basic steps called **unit operations**. Examples are **fluid flow, heat exchange, distillation, filtration, drying, crystallization, absorption, extraction, evaporation, grinding and reaction**. Once you understand each unit operation, you can combine them to design any plant.",
             "The American Institute of Chemical Engineers (AIChE) published a list of the ten greatest achievements of chemical engineering. As given in the course, the list includes: the atom, plastics, the human reactor, wonder drugs, synthetic fibres, liquefied air, the environment, food (fertilizers), petrochemicals and synthetic rubber.",
-            "Notice how many of these affect daily life: medicines, clothes made from synthetic fibre, plastic containers, fertilizers for farms and fuels from petroleum."
+            "Notice how many of these affect daily life: medicines, clothes made from synthetic fibre, plastic containers, fertilizers for farms and fuels from petroleum.",
+            "**Humidification** is the transfer of water into moist air, which adds water vapour to the air. The reverse is **dehumidification**. Biotechnology is a whole field, not a unit operation.",
+            "Liquefied **air** is separated into **nitrogen and oxygen**. Liquid **nitrogen** is used to freeze foods, to make semiconductors and to help recover petroleum. **Oxygen** (not nitrogen) is used for smelting copper and making steel."
           ],
           "keyPoints": [
             "Unit operations introduced by A. D. Little in 1915.",
             "Examples: distillation, filtration, drying, evaporation, crystallization.",
-            "AIChE list includes plastics, wonder drugs, synthetic fibres, petrochemicals, synthetic rubber."
+            "AIChE list includes plastics, wonder drugs, synthetic fibres, petrochemicals, synthetic rubber.",
+            "Humidification = transfer of water to moist air.",
+            "Liquid nitrogen: freezing foods, semiconductors, petroleum recovery. Oxygen is used in smelting copper."
           ],
           "exercises": [
             {
@@ -5918,6 +7040,70 @@
               "explanation": "Fractional distillation separates liquids by boiling point."
             }
           ]
+        },
+        {
+          "id": "machine-classes-layouts-metals-and-cooling",
+          "title": "Classes of machines, layouts, ores and air conditioning",
+          "body": [
+            "**Mechanical engineering** is the study concerned with the design, manufacture, operation, maintenance, repair and development of **machines**. **Applied mechanics** is divided into **solid mechanics and fluid mechanics** (fluids include both liquids and gases). **Thermal power** engineering is the study of obtaining mechanical power from a source of heat (steam and gas engines and turbines). **Metallurgy** deals with the production of metals and alloys, their adaptation to use and their performance in service.",
+            "**Simple machines** are the lever, wheel and axle, pulley, inclined plane, wedge and screw. A **fan** is not a simple machine (it is a fluid machine), and a **vehicle engine** is a **complex machine** because it has many moving parts working together. **Power-generating machines** (prime movers and generators) include internal combustion engines, turbines and generators. A **refrigerator** is not one of them, because it uses power to move heat. A **pump** adds energy to a fluid. A **thermostat**, such as the one in an electric iron, is a **control device** that holds the temperature steady automatically.",
+            "A **product (line) layout** arranges the machines in the order of the operations and suits **mass production**. A **functional (process) layout** groups machines of the same type, and a **group (cellular) layout** groups machines needed for a family of parts. **Batch production** can use either a **group or a functional layout**. The production methods are job (unit), batch and mass production. The six basic manufacturing processes are casting, metal forming, machining, joining, surface finishing and property-changing, so none of them is wrongly listed when asked which is NOT a basic process.",
+            "**Ferrous** metals contain iron: **alloy steel**, cast iron and pig iron are ferrous. **Non-ferrous** metals include copper, aluminium, zinc, lead, tungsten and molybdenum. **Steel** is essentially an alloy of **iron and carbon**. Common iron ores are magnetite (Fe₃O₄), with about **72% iron** (the richest), then haematite (about 70%), limonite and siderite.",
+            "**Air conditioning** controls the temperature, humidity, cleanliness and movement of the air. It does not use combustion. Removing heat from the air is **cooling**. A good **refrigerant** should be chemically stable (inert), non-flammable, non-corrosive and **non-toxic**, because a leak must not harm people."
+          ],
+          "keyPoints": [
+            "Mechanical engineering = design, making, operation and repair of machines. Applied mechanics = solid and fluid mechanics. Thermal power = mechanical power from heat. Metallurgy = metals and alloys.",
+            "Fan is not a simple machine; vehicle engine is a complex machine; refrigerator does not generate power; thermostat is a control device.",
+            "Product layout = mass production; batch production uses a group or functional layout.",
+            "Alloy steel is ferrous; non-ferrous: copper, aluminium, zinc, lead, tungsten, molybdenum. Steel = iron + carbon. Magnetite is about 72% iron.",
+            "Air conditioning controls temperature, humidity, cleanliness; no combustion. Refrigerants must be non-toxic."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which of these is NOT a simple machine?",
+              "options": [
+                "Fan",
+                "Wedge",
+                "Pulley",
+                "Screw"
+              ],
+              "correctIndex": 0,
+              "explanation": "The simple machines are the lever, wheel and axle, pulley, inclined plane, wedge and screw."
+            },
+            {
+              "prompt": "A product layout is suitable for:",
+              "options": [
+                "Job shop production",
+                "One-off production",
+                "Mass production",
+                "Repair work"
+              ],
+              "correctIndex": 2,
+              "explanation": "Machines in the order of operations suit large quantities of one item."
+            },
+            {
+              "prompt": "Magnetite contains about:",
+              "options": [
+                "30% iron",
+                "72% iron",
+                "50% iron",
+                "90% iron"
+              ],
+              "correctIndex": 1,
+              "explanation": "Magnetite (Fe₃O₄) is about 72% iron."
+            },
+            {
+              "prompt": "Which of these is NOT a property of a good refrigerant?",
+              "options": [
+                "Being non-flammable",
+                "Being non-corrosive",
+                "Being chemically stable",
+                "Being toxic"
+              ],
+              "correctIndex": 3,
+              "explanation": "A refrigerant must be non-toxic."
+            }
+          ]
         }
       ]
     },
@@ -5932,12 +7118,14 @@
           "body": [
             "An **energy resource** is a source from which useful energy can be obtained. **Renewable** resources are replaced quickly by nature, so they will not run out: **solar, geothermal, tidal, ocean thermal (OTEC), hydro, wave, wind and biomass**.",
             "**Non-renewable** resources are **finite**. They took millions of years to form and are used up much faster than they are made: **petroleum (crude oil), natural gas, coal, peat and the nuclear fuels** such as uranium. Wood is renewable only if trees are replanted as fast as they are cut. The course counts it as non-renewable when it is over-used.",
-            "Burning fossil fuels (coal, oil, gas) releases carbon dioxide and adds to global warming, so many countries are increasing their use of renewable sources."
+            "Burning fossil fuels (coal, oil, gas) releases carbon dioxide and adds to global warming, so many countries are increasing their use of renewable sources.",
+            "The non-renewable resources come from these processes: **fossilisation of plant and animal life** (coal, oil and gas), whose energy was first captured by **photosynthesis**, and the **formation of the Earth itself** (uranium and other nuclear fuels). Osmosis plays no part in forming fuels. Renewable resources **replenish** (replace) themselves naturally on a human timescale."
           ],
           "keyPoints": [
             "Renewable: solar, geothermal, tidal, OTEC, hydro, wave, wind, biomass.",
             "Non-renewable: petroleum, natural gas, coal, peat, nuclear fuels.",
-            "Wood is renewable only when replanted."
+            "Wood is renewable only when replanted.",
+            "Fossil fuels came from fossilised plants and animals (energy from photosynthesis); uranium formed with the Earth."
           ],
           "exercises": [
             {
@@ -6184,12 +7372,15 @@
           "body": [
             "**Petroleum** is a natural mixture of **hydrocarbons** (compounds of hydrogen and carbon). It occurs in three phases: **gas (natural gas)**, **liquid (crude oil)** and **solid (bitumen)**.",
             "The accepted explanation of its origin is the **biogenic theory**. Millions of years ago, huge numbers of tiny **marine organisms** died and were buried in layers of mud and sand on the sea floor. As more layers piled on top, **heat and pressure** slowly changed the remains into oil and gas.",
-            "Oil and gas are lighter than water, so they **migrate upwards** through porous rock until they are stopped by a layer of non-porous **cap rock**. The oil collects in **reservoir rock**, which is **porous** (it has spaces to hold fluids) and **permeable** (the fluids can flow through). Petroleum technology has three sub-units: **reservoir engineering, drilling engineering and production engineering**."
+            "Oil and gas are lighter than water, so they **migrate upwards** through porous rock until they are stopped by a layer of non-porous **cap rock**. The oil collects in **reservoir rock**, which is **porous** (it has spaces to hold fluids) and **permeable** (the fluids can flow through). Petroleum technology has three sub-units: **reservoir engineering, drilling engineering and production engineering**.",
+            "Crude oil also contains **non-hydrocarbon compounds** with sulphur, nitrogen and oxygen. One example is **methyl mercaptan (CH₃SH)**, a sulphur compound with a foul smell. In Nigeria, petroleum was first found in **commercial quantity** at **Oloibiri** (now in Bayelsa State) in **1956**."
           ],
           "keyPoints": [
             "Petroleum = hydrocarbons in three phases: gas, liquid (crude oil), solid (bitumen).",
             "Biogenic theory: buried marine organisms under heat and pressure.",
-            "Oil is trapped under cap rock in porous, permeable reservoir rock."
+            "Oil is trapped under cap rock in porous, permeable reservoir rock.",
+            "CH₃SH = methyl mercaptan (sulphur compound).",
+            "Oil first found in commercial quantity in Nigeria at Oloibiri, 1956."
           ],
           "exercises": [
             {
@@ -6224,6 +7415,55 @@
               ],
               "correctIndex": 3,
               "explanation": "Hydrocarbons contain only hydrogen and carbon."
+            }
+          ]
+        },
+        {
+          "id": "rocks-and-reservoir-properties",
+          "title": "Rocks, porosity and permeability",
+          "body": [
+            "There are three kinds of rock. **Igneous rock** forms when **magma or lava cools and solidifies** (granite, basalt). **Sedimentary rock** forms when sediments such as sand, mud and shells are laid down and pressed into rock (sandstone, limestone, shale). **Metamorphic rock** is rock changed by heat and pressure (marble, slate).",
+            "Petroleum reservoirs are mostly **sedimentary rocks**, such as sandstone and limestone, because they have pore spaces that can hold oil and gas. Igneous rocks are generally too dense to hold fluids.",
+            "**Porosity** is the fraction of the rock that is empty space (void space). It defines the **storage capacity**, that is, the ability of the rock to store petroleum. **Permeability** is the ability of fluid to flow through the connected pores. It measures **transmissibility**. A good reservoir needs both. A rock with high porosity but no connected pores cannot let the oil flow."
+          ],
+          "keyPoints": [
+            "Igneous = cooled magma or lava. Sedimentary = laid-down sediments. Metamorphic = changed by heat and pressure.",
+            "Reservoir rocks are sedimentary.",
+            "Porosity = storage capacity (void space). Permeability = how easily fluid flows through connected pores."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which rock forms from cooling magma or lava?",
+              "options": [
+                "Sedimentary rock",
+                "Metamorphic rock",
+                "Igneous rock",
+                "Limestone"
+              ],
+              "correctIndex": 2,
+              "explanation": "Igneous rocks are formed from cooled molten rock."
+            },
+            {
+              "prompt": "Which property of rock defines its storage capacity for oil?",
+              "options": [
+                "Porosity",
+                "Permeability",
+                "Hardness",
+                "Seal"
+              ],
+              "correctIndex": 0,
+              "explanation": "Porosity measures the void space where oil is stored."
+            },
+            {
+              "prompt": "Permeability measures:",
+              "options": [
+                "The colour of rock",
+                "How much oil is stored",
+                "The age of the rock",
+                "How easily fluid flows through the connected pores"
+              ],
+              "correctIndex": 3,
+              "explanation": "Permeability is transmissibility of fluid."
             }
           ]
         },
@@ -6287,12 +7527,15 @@
           "body": [
             "Wells are drilled by **rotary drilling**. A drill bit at the end of a rotating pipe cuts into the rock, and **drilling mud** is pumped down to cool the bit and carry the rock cuttings up to the surface. As the hole gets deeper, steel pipe called **casing** is lowered in and fixed with **cement** to protect the hole.",
             "To produce the oil, a **tubing string** is run inside the casing, with **packers** that seal the gap between tubing and casing. At the surface the well is capped with the **wellhead (Christmas tree)**, a set of valves that controls the flow.",
-            "Oil often flows by its own pressure at first. Later, **artificial lift** (pumps) is used. **Advanced methods** include **directional and horizontal drilling** (the hole is steered sideways to reach more oil from one site) and **hydraulic fracturing** (liquid is pumped at high pressure to crack the rock and release oil or gas)."
+            "Oil often flows by its own pressure at first. Later, **artificial lift** (pumps) is used. **Advanced methods** include **directional and horizontal drilling** (the hole is steered sideways to reach more oil from one site) and **hydraulic fracturing** (liquid is pumped at high pressure to crack the rock and release oil or gas).",
+            "The ring-shaped space between the **casing and the wall of the hole** is called the **annulus**, and it is filled with cement. A **kick** is the unplanned (involuntary) **inflow of formation fluid into the well** during drilling. If a kick is not controlled it can grow into a **blowout**, which is an uncontrolled flow of fluid from the well."
           ],
           "keyPoints": [
             "Rotary drilling with mud; casing and cement protect the hole.",
             "Tubing with packers and the wellhead (Christmas tree) control production.",
-            "Advanced: directional and horizontal drilling, hydraulic fracturing, artificial lift."
+            "Advanced: directional and horizontal drilling, hydraulic fracturing, artificial lift.",
+            "Annulus = space between casing and hole wall.",
+            "Kick = involuntary inflow of fluid into the well; uncontrolled it becomes a blowout."
           ],
           "exercises": [
             {
@@ -6336,12 +7579,14 @@
           "body": [
             "Crude oil is a mixture, and it is not used directly. It is sent to a **refinery** where it is separated by **fractional distillation**. The oil is heated and fed into a tall column that is hotter at the bottom and cooler at the top. Each part of the mixture, called a **fraction**, condenses at a different height according to its **boiling point**.",
             "**Small molecules** with low boiling points rise to the top. **Large molecules** with high boiling points stay near the bottom. From the top to the bottom the fractions are: **gas** (heating fuel and LPG), **petroleum ether** (laboratory solvent), **petrol** (motor fuel), **kerosene** (lighting and jet fuel), **gas oil** (diesel and heating), **lubricating oil**, **Vaseline** (pharmaceuticals), **paraffin wax** (candles) and **bitumen** (roads and roofing).",
-            "The carbon numbers in the picture are approximate, because the ranges of the fractions overlap."
+            "The carbon numbers in the picture are approximate, because the ranges of the fractions overlap.",
+            "Crude oil is moved over long distances by **oil pipelines and tankers** (ships). Refined fuels such as petrol and diesel are also moved in bulk by pipeline and tanker, and then by tank trucks to filling stations."
           ],
           "keyPoints": [
             "Fractional distillation separates crude oil by boiling point.",
             "Small molecules rise to the top; large ones sink.",
-            "Fractions: gas, petrol, kerosene, gas oil, lubricating oil, wax, bitumen."
+            "Fractions: gas, petrol, kerosene, gas oil, lubricating oil, wax, bitumen.",
+            "Oil and fuels are moved in bulk by pipelines and tankers."
           ],
           "figure": {
             "file": "gst123-crude-oil-fractions.png",
@@ -6633,6 +7878,212 @@
               "explanation": "Photo means light."
             }
           ]
+        },
+        {
+          "id": "waste-awareness-and-strategies",
+          "title": "Waste management strategies and the harm of poor disposal",
+          "body": [
+            "**Indiscriminate disposal** (dumping waste anywhere) causes **environmental degradation and pollution** of air, water and soil. Untreated industrial effluents, raw sewage and non-biodegradable plastics harm **ecosystems, water quality and public health**.",
+            "Good strategies include **public awareness** (education) of the health and environmental problems caused by bad disposal, **community waste collection programmes**, and **higher levels of recycling and waste reduction**. Waste minimisation is encouraged mainly through education and awareness. All of these are true strategies."
+          ],
+          "keyPoints": [
+            "Indiscriminate disposal causes environmental degradation and pollution.",
+            "Strategies: awareness and education, community collection, recycling and reduction."
+          ],
+          "exercises": [
+            {
+              "prompt": "Waste minimisation is encouraged through education and:",
+              "options": [
+                "Awareness",
+                "Burning",
+                "Dumping",
+                "Flaring"
+              ],
+              "correctIndex": 0,
+              "explanation": "Public awareness is the main tool."
+            },
+            {
+              "prompt": "Indiscriminate disposal of waste causes:",
+              "options": [
+                "Environmental improvement",
+                "Environmental degradation and pollution",
+                "More fish in rivers",
+                "Less disease"
+              ],
+              "correctIndex": 1,
+              "explanation": "Dumping anywhere pollutes and damages the environment."
+            },
+            {
+              "prompt": "Which of these is a good waste management strategy?",
+              "options": [
+                "Dumping in drains",
+                "Open burning",
+                "Community waste collection programmes",
+                "Mixing hazardous waste with food"
+              ],
+              "correctIndex": 2,
+              "explanation": "Collection programmes keep waste under control."
+            }
+          ]
+        },
+        {
+          "id": "energy-source-facts-extra",
+          "title": "Which sources supply the world, and where solar and tidal energy come from",
+          "body": [
+            "Today most of the world's energy comes from **fossil fuels** (coal, oil and natural gas). **Biogas** is not a fossil fuel, because it is made from recently dead plant and animal waste, not from ancient fossils.",
+            "**Solar energy** is the greatest of the renewable resources. Wind, waves, biomass, hydro and ocean thermal energy all come from the Sun, so they belong to the 'family of solar energy'. **Tidal energy** does not: it comes from the **gravitational pull of the Moon and Sun**. **Wind forces** blowing across the sea make the waves used in **wave energy** (for example the waves at Bar Beach, Lagos). A **turbine** converts the energy of moving tidal water into electricity through a generator.",
+            "The Earth intercepts about **1.558 × 10¹⁸ kWh** of solar energy in a year. As a check: the solar constant is 1.395 kW/m², the Earth's disc has an area of about 1.28 × 10¹⁴ m², and a year has about 8,760 hours, so 1.395 × 1.28 × 10¹⁴ × 8,760 ≈ 1.56 × 10¹⁸ kWh. This energy is **not uniform** over the Earth's surface: the equator receives more than the poles, and day and night change it. The sunlight that reaches the oceans is stored as **thermal energy** (heat).",
+            "**Hydropower** (falling water) and **thermal power** (burning fuel to make steam) are both ways of generating electricity, and both are used in Nigeria."
+          ],
+          "keyPoints": [
+            "Fossil fuels supply most world energy; biogas is not a fossil fuel.",
+            "Solar is the greatest renewable resource. Tidal energy is not part of the solar family (Moon and Sun gravity). Wind makes waves.",
+            "Earth intercepts about 1.558 × 10¹⁸ kWh per year; reception is not uniform; the oceans store it as thermal energy.",
+            "Hydropower and thermal power both generate electricity."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which of these is NOT a fossil fuel?",
+              "options": [
+                "Coal",
+                "Biogas",
+                "Natural gas",
+                "Petroleum"
+              ],
+              "correctIndex": 1,
+              "explanation": "Biogas is made from recently dead organic waste."
+            },
+            {
+              "prompt": "Which renewable resource does not come from the Sun?",
+              "options": [
+                "Tidal energy",
+                "Wave energy",
+                "Wind energy",
+                "Ocean thermal energy"
+              ],
+              "correctIndex": 0,
+              "explanation": "Tides come from the gravity of the Moon and Sun."
+            },
+            {
+              "prompt": "Solar radiation reaching the oceans is stored mainly as:",
+              "options": [
+                "Chemical energy",
+                "Electrical energy",
+                "Thermal energy",
+                "Sound energy"
+              ],
+              "correctIndex": 2,
+              "explanation": "Ocean water absorbs sunlight as heat."
+            }
+          ]
+        },
+        {
+          "id": "petroleum-terms-and-products-extra",
+          "title": "Petroleum theories, rocks, gas types, drilling terms and products",
+          "body": [
+            "There are **two theories** of the origin of petroleum: the **biogenic (organic) theory**, which says it formed from buried plants and animals, and the **abiogenic (inorganic) theory**, which says it formed from non-living chemical processes deep in the Earth. The biogenic theory is the accepted one. Oil and gas form in the **source rock** and then **migrate** to the **reservoir rock**, a porous and permeable rock where a seal (cap rock) traps them. A **reservoir** holds oil and gas in its pore spaces. Only **drilling** can confirm that petroleum is present, because seismic surveys only suggest a trap.",
+            "**Natural gas** may be **associated gas** (found together with crude oil) or **non-associated gas** (found in a reservoir without oil). **Petroleum engineering** covers reservoir evaluation, drilling, production (extracting the oil and gas) and processing and transport. A rotary drilling rig drills the well; **casing** is steel pipe cemented in the hole to stabilise it and **drilling mud** carries the cuttings to the surface. **ROP** means **rate of penetration**, the speed at which the bit drills. **BS&W** means **basic sediment and water**, the solids and water that are removed from crude oil before it is sold.",
+            "Refined products have short names: **PMS** (premium motor spirit, petrol), **DPK** (dual-purpose kerosene) and **AGO** (**automotive gas oil**, diesel). Others are LPG (liquefied petroleum gas) and ATK (aviation turbine kerosene). **Bitumen** is the thick residue used for **roofing and road surfacing**. Oil and gas are also raw materials for **petrochemicals**, which are used to make plastics and many medicines."
+          ],
+          "keyPoints": [
+            "Two theories of petroleum origin: biogenic (organic) and abiogenic (inorganic). Oil forms in source rock and migrates to reservoir rock; only drilling confirms petroleum.",
+            "Natural gas: associated and non-associated. Drilling terms: casing, mud, ROP = rate of penetration. BS&W = basic sediment and water.",
+            "Products: PMS = petrol, DPK = kerosene, AGO = automotive gas oil (diesel). Bitumen = roofing and roads. Petrochemicals make plastics and medicines."
+          ],
+          "exercises": [
+            {
+              "prompt": "How many theories explain the origin of petroleum?",
+              "options": [
+                "One",
+                "Three",
+                "Five",
+                "Two"
+              ],
+              "correctIndex": 3,
+              "explanation": "The biogenic (organic) and the abiogenic (inorganic) theories."
+            },
+            {
+              "prompt": "AGO stands for:",
+              "options": [
+                "Automotive Gas Oil",
+                "Automatic Gasoline Oil",
+                "Automobile Gas Output",
+                "Aviation Gas Oil"
+              ],
+              "correctIndex": 0,
+              "explanation": "AGO is diesel."
+            },
+            {
+              "prompt": "ROP in drilling means:",
+              "options": [
+                "Rate of production",
+                "Rate of penetration",
+                "Rig operating power",
+                "Reservoir output pressure"
+              ],
+              "correctIndex": 1,
+              "explanation": "ROP is how fast the bit drills."
+            },
+            {
+              "prompt": "Associated gas is natural gas that is found:",
+              "options": [
+                "In a gas-only reservoir",
+                "In coal mines",
+                "Together with crude oil",
+                "In the atmosphere"
+              ],
+              "correctIndex": 2,
+              "explanation": "Non-associated gas is found without oil."
+            }
+          ]
+        },
+        {
+          "id": "waste-basics-extra",
+          "title": "What waste is, its physical states and why we recycle",
+          "body": [
+            "**Waste** is material that has lost its value to its owner, so wastes are **value-defective materials** (although others may find them useful after recycling). By physical state, waste is **solid, liquid or gaseous**. Vegetable waste, for example, is a kind of solid waste, not a separate state. Waste from **hospitals and nuclear power plants** is **hazardous waste**, because it can injure people or damage the environment.",
+            "**Recycling and reusing** materials conserve natural resources and reduce pollution, because less new material is mined and less waste is dumped. Examples of good waste management are **sorting waste for recycling and composting organic matter**. Dumping hazardous chemicals in open streams or burning plastics in yards is harmful. **Photodegradation** is the breakdown of waste by sunlight."
+          ],
+          "keyPoints": [
+            "Waste = value-defective material. Physical states: solid, liquid, gaseous.",
+            "Hospital and nuclear wastes are hazardous.",
+            "Recycling and reuse conserve resources and reduce pollution; sort waste and compost organic matter."
+          ],
+          "exercises": [
+            {
+              "prompt": "Wastes are best described as:",
+              "options": [
+                "Valuable materials",
+                "Viable materials",
+                "Permanent materials",
+                "Value-defective materials"
+              ],
+              "correctIndex": 3,
+              "explanation": "Waste has lost its value to its owner."
+            },
+            {
+              "prompt": "Which is NOT a class of waste by physical state?",
+              "options": [
+                "Vegetable",
+                "Solid",
+                "Liquid",
+                "Gaseous"
+              ],
+              "correctIndex": 0,
+              "explanation": "Vegetable waste is a type of solid waste."
+            },
+            {
+              "prompt": "Recycling and reuse mainly help to:",
+              "options": [
+                "Increase landfill waste",
+                "Conserve resources and reduce pollution",
+                "Increase emissions",
+                "Use up resources faster"
+              ],
+              "correctIndex": 1,
+              "explanation": "Less new material is mined and less is dumped."
+            }
+          ]
         }
       ]
     },
@@ -6647,13 +8098,15 @@
           "body": [
             "**Science** is the systematic study of the natural world. A scientist observes, asks questions, tests ideas and organises what is found into knowledge that others can check. Science gives **testable explanations and predictions** about the universe. Beliefs that cannot be tested by observation, or that are only handed down as stories (such as **folklore** or superstition), are not science.",
             "The **natural sciences** are the sciences of nature. The three main ones are **physics**, **chemistry** and **biology**. **Physics** studies matter, energy, motion, forces and the basic laws of nature. **Chemistry** studies the composition, structure, properties and changes of matter. **Biology** studies living things and how they interact with each other and with their environment. Other natural sciences include **astronomy** (stars and planets), **geology** (the Earth and its rocks), **meteorology** (weather) and **ecology** (living things and their surroundings).",
-            "Each big science has branches. **Physics** includes **mechanics** (motion and force), **optics** (light), **acoustics** (sound), heat and electricity. **Genetics** is not a branch of physics. It belongs to **biology**. **Botany** is the study of plants, **zoology** is the study of animals, **microbiology** is the study of microbes, **palaeontology** is the study of fossils, **histology** is the study of tissues, **metallurgy** is the study of metals and **cartography** is map making."
+            "Each big science has branches. **Physics** includes **mechanics** (motion and force), **optics** (light), **acoustics** (sound), heat and electricity. **Genetics** is not a branch of physics. It belongs to **biology**. **Botany** is the study of plants, **zoology** is the study of animals, **microbiology** is the study of microbes, **palaeontology** is the study of fossils, **histology** is the study of tissues, **metallurgy** is the study of metals and **cartography** is map making.",
+            "Scientific knowledge is **empirical** (based on observation and experiment), **testable**, and **open to revision** when new evidence appears. This is why it is not dogmatic or unchangeable. A hypothesis that survives repeated testing may be regarded as a **theory or a law of nature**."
           ],
           "keyPoints": [
             "Science = systematic study of nature using observation, experiment and reasoning.",
             "Main natural sciences: physics, chemistry, biology.",
             "Physics branches: mechanics, optics, acoustics, heat, electricity. Genetics belongs to biology.",
-            "Folklore and superstition are not science because they cannot be tested."
+            "Folklore and superstition are not science because they cannot be tested.",
+            "Scientific knowledge is empirical, testable and open to revision."
           ],
           "exercises": [
             {
@@ -6698,13 +8151,15 @@
             "Scientists follow a method. In short, the four main steps are: **observe and describe** a phenomenon, form a **hypothesis** (a testable explanation), **predict** what should happen if the hypothesis is right, and **test** the prediction with controlled, repeatable **experiments**. In practice you also ask a clear question at the start, then analyse the data and draw a conclusion at the end.",
             "A good hypothesis must be **testable** (an experiment or observation can check it) and **falsifiable** (it is possible to show that it is wrong). If the results contradict the hypothesis, it is changed or rejected. If it keeps passing tests it may grow into a **theory** or **law**.",
             "A **scientific theory** is a well-tested explanation of some part of nature, built from facts, laws and tested hypotheses. A **scientific law** is a short statement of a regular pattern in nature, often written as a formula, such as **F = ma**. A law tells **what** happens and a theory tries to explain **why**. A **model** is a simplified picture of something complex, such as a diagram of the atom.",
-            "Theories are never \"proven for ever\". They are refined when better evidence arrives. For example, the early picture of planets moving in circles was refined to elliptical orbits."
+            "Theories are never \"proven for ever\". They are refined when better evidence arrives. For example, the early picture of planets moving in circles was refined to elliptical orbits.",
+            "To find a true regularity in nature, scientists must **examine** the data very carefully and keep a degree of **skepticism**. Skepticism means not accepting a claim without evidence. It prevents **premature generalisation**, which is drawing a general rule from too few cases."
           ],
           "keyPoints": [
             "Steps: observe and describe, hypothesis, predict, test.",
             "A valid hypothesis is testable and falsifiable.",
             "A law says what happens; a theory explains why.",
-            "Theories can be refined when new evidence appears."
+            "Theories can be refined when new evidence appears.",
+            "Careful examination of data and skepticism prevent premature generalisation."
           ],
           "example": {
             "problem": "A student notices that bean plants beside a window grow taller than those in a dark corner. Put this into the steps of the scientific method.",
@@ -6868,13 +8323,15 @@
             "People have used practical science for thousands of years. Organised records of measuring land, tracking the stars, building and counting come from early civilizations such as **Egypt and Mesopotamia**. The ancient Greeks then tried to explain nature by **reason** instead of by myths about gods.",
             "**Thales of Miletus** is regarded as the **first natural philosopher**. He is traditionally credited with predicting the **solar eclipse of 585 BC**. A **natural philosopher** was a person who studied nature by thought and observation before the word \"scientist\" existed.",
             "**Aristotle** (384-322 BC) wrote on physics, biology, astronomy and logic. His ideas guided European thinking for many centuries, although some of them were wrong. For example, he taught that heavier objects fall faster than lighter ones, which Galileo's measurements later disproved.",
-            "The Greeks liked to start from ideas that seemed **self-evident** and use **deduction**, which is reasoning from general statements to particular cases. Later scientists moved towards **induction**, which means building general conclusions from many careful observations and experiments. Islamic scholars later preserved and developed Greek science and added advances in mathematics (such as algebra) and medicine."
+            "The Greeks liked to start from ideas that seemed **self-evident** and use **deduction**, which is reasoning from general statements to particular cases. Later scientists moved towards **induction**, which means building general conclusions from many careful observations and experiments. Islamic scholars later preserved and developed Greek science and added advances in mathematics (such as algebra) and medicine.",
+            "**Aristotle** is often called the supreme natural philosopher of ancient Greece, because he studied nature widely (physics, biology and astronomy) and shaped natural philosophy for almost two thousand years, although some of his claims (such as heavier objects falling faster) were wrong."
           ],
           "keyPoints": [
             "Early civilizations: Egypt and Mesopotamia.",
             "Thales: first natural philosopher, credited with predicting the eclipse of 585 BC.",
             "Aristotle: great Greek philosopher; wrongly said heavier objects fall faster.",
-            "Deduction: general to particular. Induction: observation to general."
+            "Deduction: general to particular. Induction: observation to general.",
+            "Aristotle = the supreme natural philosopher of ancient Greece."
           ],
           "exercises": [
             {
@@ -7057,6 +8514,370 @@
               ],
               "correctIndex": 0,
               "explanation": "Maxwell's equations describe electromagnetic waves."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam-revision-sheet",
+      "intro": "This is your last-minute sheet: the scientists and dates, lists, definitions, formulas and numbers most often tested in GST123, gathered from all 16 topics. Cover the answers and test yourself.",
+      "keyFormula": "Hooke 1665; Darwin 1859; X-rays 1895; neutron 1932; F = ma; P = VI; η = MA/VR; TF = (9/5)TC + 32; solar constant 1.395 kW/m²",
+      "sections": [
+        {
+          "id": "biology-people-dates",
+          "title": "Biology: people and dates",
+          "body": [
+            "**Cells.** **Robert Hooke** named cells in 1665 (cork under a microscope). **Schleiden** (1838) showed plants are made of cells, **Schwann** (1839) showed the same for animals, and **Virchow** (1855) stated that cells come from pre-existing cells. **Carolus Linnaeus** introduced **binomial nomenclature** (genus + species).",
+            "**Origin of life.** **Redi** (1668, meat and maggots) and **Pasteur** (about 1860, boiled broth in swan-neck flasks) disproved spontaneous generation and supported **biogenesis** (life from life). **Oparin and Haldane** proposed **biochemical evolution**. **Stanley Miller** (1953) made amino acids with electric sparks in a model of the early Earth.",
+            "**Evolution and genetics.** **Lamarck** (1809): inheritance of acquired characteristics, rejected. **Lyell**: uniformitarianism. **Darwin** sailed on HMS Beagle (1831-1836) and published **On the Origin of Species** in 1859. **Wallace** reached the same idea independently (joint presentation 1858). **Mendel**, the father of genetics, published his pea results in 1866 and was rediscovered in 1900.",
+            "**Microbiology.** **Pasteur** linked microbes to disease (germ theory) and gave his name to **pasteurization**. **Koch** proved the germ theory with **anthrax (1876)** and **tuberculosis (1882)**. **Fleming** saw Penicillium mould kill bacteria in **1929**."
+          ],
+          "keyPoints": [
+            "Hooke 1665; Schleiden 1838; Schwann 1839; Virchow 1855.",
+            "Redi 1668; Pasteur about 1860; Miller 1953.",
+            "Lamarck 1809; Darwin 1859; Mendel 1866 and 1900.",
+            "Koch: anthrax 1876, TB 1882; Fleming 1929."
+          ],
+          "exercises": [
+            {
+              "prompt": "Who stated that all cells come from pre-existing cells?",
+              "options": [
+                "Hooke",
+                "Schleiden",
+                "Schwann",
+                "Virchow"
+              ],
+              "correctIndex": 3,
+              "explanation": "Virchow (1855). Hooke named cells; Schleiden and Schwann studied plant and animal cells."
+            },
+            {
+              "prompt": "Stanley Miller's experiment with electric sparks, which produced amino acids, was done in:",
+              "options": [
+                "1668",
+                "1859",
+                "1953",
+                "1929"
+              ],
+              "correctIndex": 2,
+              "explanation": "Miller did it in 1953. 1668 is Redi, 1859 is Darwin and 1929 is Fleming."
+            },
+            {
+              "prompt": "Who published the idea of inheritance of acquired characteristics in 1809?",
+              "options": [
+                "Lamarck",
+                "Lyell",
+                "Mendel",
+                "Koch"
+              ],
+              "correctIndex": 0,
+              "explanation": "Lamarck proposed it with the giraffe's neck example. It is rejected today."
+            }
+          ]
+        },
+        {
+          "id": "biology-lists-numbers",
+          "title": "Biology: lists and numbers to memorise",
+          "body": [
+            "**Scientific method (4 steps):** observe and describe, hypothesis, predict, test. **Random error** changes readings unpredictably; **systematic error** pushes them one way (bad calibration).",
+            "**Five kingdoms:** Monera (prokaryotes: bacteria, cyanobacteria, archaebacteria), Protista (algae, protozoa, euglenoids), Fungi (heterotroph decomposers), Plantae (autotrophs) and Animalia (consumers). Only Monera is prokaryotic. **Darwin's five theories:** perpetual change, common descent, multiplication of species, gradualism, natural selection. **Natural selection = 5 observations + 3 inferences** (struggle for existence; differential survival and reproduction; accumulation of favourable traits).",
+            "**Koch's 4 postulates:** present in every case; isolate in pure culture; pure culture causes the disease in a healthy host; re-isolate the same microbe. **Levels of organisation:** biosphere, ecosystem, community, population, species, organism, organ system, organ/tissue, cell.",
+            "**Genetics:** Tt × Tt gives phenotype **3 : 1** and genotype **1 TT : 2 Tt : 1 tt**. Test cross with tt: all dominant means TT; about 1 : 1 means Tt. Incomplete dominance: pink snapdragon; codominance: blood group AB. Sex systems: XX-XY (mammals), XX-XO (some insects), ZZ-ZW (birds, snakes). **Down** = extra chromosome 21; **Klinefelter** = XXY; **Turner** = XO. The cause is **nondisjunction**."
+          ],
+          "keyPoints": [
+            "4 steps of the method; 5 kingdoms; 5 Darwin theories.",
+            "Natural selection: 5 observations, 3 inferences.",
+            "Koch: 4 postulates.",
+            "Tt × Tt: 3 : 1 and 1 : 2 : 1; test cross 1 : 1 means Tt."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which kingdom is the only prokaryotic one?",
+              "options": [
+                "Protista",
+                "Monera",
+                "Fungi",
+                "Plantae"
+              ],
+              "correctIndex": 1,
+              "explanation": "Monera (bacteria and their relatives) has no membrane-bound nucleus."
+            },
+            {
+              "prompt": "A test cross gives about half dominant and half recessive offspring. The unknown parent is:",
+              "options": [
+                "TT",
+                "tt",
+                "Tt",
+                "Impossible to say"
+              ],
+              "correctIndex": 2,
+              "explanation": "A 1 : 1 result means the unknown individual is heterozygous, Tt."
+            },
+            {
+              "prompt": "Which is NOT one of Darwin's five theories?",
+              "options": [
+                "Common descent",
+                "Gradualism",
+                "Natural selection",
+                "Inheritance of acquired characteristics"
+              ],
+              "correctIndex": 3,
+              "explanation": "Acquired characteristics is Lamarck's idea, not Darwin's."
+            }
+          ]
+        },
+        {
+          "id": "chemistry-environment-sheet",
+          "title": "Chemistry, radioactivity, pollution and organic compounds",
+          "body": [
+            "**Atom:** proton (nucleus, +1, mass 1), neutron (nucleus, 0, mass 1), electron (outside the nucleus, -1, mass about 1/1836). **Atomic number** = protons; **mass number** = protons + neutrons; **isotopes** have the same protons but different neutrons (C-12, C-13, C-14). About 118 elements are known today. **Ionic bond** = electrons transferred; **covalent bond** = electrons shared. **Exothermic**: ΔH negative (heat released); **endothermic**: ΔH positive (heat absorbed).",
+            "**Radioactivity:** discovered by Becquerel (1896). **Alpha** = helium nuclei, stopped by paper; **beta** = fast electrons, stopped by metal; **gamma** = high-energy electromagnetic waves, need thick lead. **Carbon-14 half-life is about 5,730 years.** **Fission** splits heavy nuclei (U-235); **fusion** joins light nuclei.",
+            "**Pollutants:** CO binds haemoglobin; NO₂ and SO₂ give acid rain; lead and mercury damage kidneys and the nervous system; excess fertiliser causes eutrophication; CO₂ causes the greenhouse effect. In Nigeria the standards body is **FMENV**. **Industry:** sulphuric acid; soda ash Na₂CO₃; baking soda NaHCO₃; rubber is vulcanised with **sulphur**; margarine by **hydrogenation**; soap by **saponification**; leather by **tanning**.",
+            "**Organic:** alkanes CₙH₂ₙ₊₂ (saturated; propane + butane = LPG); alkenes CₙH₂ₙ (C=C); alkynes (C≡C, ethyne for welding). First ten alkanes: methane, ethane, propane, butane, pentane, hexane, heptane, octane, nonane, decane. **Formalin** = 40% methanal; **vinegar** = dilute ethanoic acid; esters give fruit smells. Saponification gives **soap + glycerol**."
+          ],
+          "keyPoints": [
+            "Proton +1, neutron 0, electron -1; atomic number = protons.",
+            "Alpha (paper), beta (metal), gamma (thick lead); C-14 about 5,730 years.",
+            "CO, SO₂/NO₂, lead and mercury, fertiliser, CO₂: know each effect.",
+            "Alkane names 1 to 10; saponification gives soap + glycerol."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which radiation is stopped by a sheet of paper?",
+              "options": [
+                "Gamma",
+                "Beta",
+                "Alpha",
+                "X-ray"
+              ],
+              "correctIndex": 2,
+              "explanation": "Alpha particles (helium nuclei) have low penetration."
+            },
+            {
+              "prompt": "Excess fertiliser washed into a lake causes:",
+              "options": [
+                "Acid rain",
+                "Eutrophication",
+                "Greenhouse effect",
+                "Ozone loss"
+              ],
+              "correctIndex": 1,
+              "explanation": "Extra nutrients make algae grow wildly and use up the oxygen: eutrophication."
+            },
+            {
+              "prompt": "The half-life of carbon-14, as used in dating, is about:",
+              "options": [
+                "57 years",
+                "573 years",
+                "5,730 years",
+                "57,300 years"
+              ],
+              "correctIndex": 2,
+              "explanation": "About 5,730 years."
+            }
+          ]
+        },
+        {
+          "id": "physics-people-units",
+          "title": "Physics: people, dates and SI units",
+          "body": [
+            "**Greeks:** **Thales** (about 600 BC, nature is orderly); **Democritus** (atoms); **Aristotle** (384-322 BC; wrongly said heavier objects fall faster); **Ptolemy** (about 150 AD, Earth-centred model). Islamic scholars (about 8th to 13th centuries) preserved and advanced science, algebra and medicine.",
+            "**Scientific Revolution:** **Copernicus** (1543, Sun-centred); **Kepler** (three laws, elliptical orbits); **Galileo** (falling bodies, telescope); **Newton** (gravitation and laws of motion, 1687). **19th century:** **Ørsted** (1820), **Faraday** (induction, 1831), **Maxwell** (light is an electromagnetic wave); **Mendeleev** (periodic table, 1869).",
+            "**Modern physics:** **X-rays 1895** (Röntgen); **radioactivity 1896** (Becquerel); Marie Curie (polonium and radium); **Einstein** (relativity, 1905 and 1915); **Bohr** (atom, 1913); **Heisenberg** (uncertainty, 1927); **Chadwick** (neutron, **1932**).",
+            "**SI base units:** length metre (m), mass kilogram (kg), time second (s), temperature kelvin (K), amount of substance mole (mol), electric current ampere (A), luminous intensity candela (cd). The coulomb is derived (A·s). **Derived:** N = kg·m/s²; J = N·m; W = J/s; density kg/m³; Ω = V/A."
+          ],
+          "keyPoints": [
+            "Copernicus 1543; Newton 1687; Faraday 1831.",
+            "X-rays 1895; radioactivity 1896; neutron 1932.",
+            "Seven SI base units: m, kg, s, K, mol, A, cd.",
+            "Aristotle was wrong on falling bodies; Ptolemy was Earth-centred."
+          ],
+          "exercises": [
+            {
+              "prompt": "The neutron was discovered by Chadwick in:",
+              "options": [
+                "1895",
+                "1896",
+                "1913",
+                "1932"
+              ],
+              "correctIndex": 3,
+              "explanation": "Chadwick, 1932. 1895 is X-rays and 1896 is radioactivity."
+            },
+            {
+              "prompt": "Which of these is NOT an SI base unit?",
+              "options": [
+                "Kilogram",
+                "Candela",
+                "Coulomb",
+                "Mole"
+              ],
+              "correctIndex": 2,
+              "explanation": "The coulomb is derived: 1 C = 1 A·s. The ampere is the base unit."
+            },
+            {
+              "prompt": "The Sun-centred model was published in 1543 by:",
+              "options": [
+                "Ptolemy",
+                "Copernicus",
+                "Kepler",
+                "Galileo"
+              ],
+              "correctIndex": 1,
+              "explanation": "Nicolaus Copernicus. Ptolemy's model was Earth-centred."
+            }
+          ]
+        },
+        {
+          "id": "formulas-sheet",
+          "title": "Physics and engineering formulas and numbers",
+          "body": [
+            "**Mechanics:** speed = distance ÷ time; acceleration = Δv ÷ t; **F = ma**; **W = mg** (g ≈ 9.8 m/s²); **p = mv**; gravitation **F = G m₁m₂/R²** (G ≈ 6.67 × 10⁻¹¹); Coulomb **F = k q₁q₂/R²** (k ≈ 9 × 10⁹). Both are inverse-square laws. Newton's laws: inertia; F = ma; action and reaction.",
+            "**Heat:** **TF = (9/5)TC + 32**; **TC = (5/9)(TF − 32)**; ΔL = αL₀ΔT; ΔV = γV₀ΔT; **Q = mLf** (melting) and **Q = mLv** (boiling), with no temperature change during a change of state. Water is densest at about **4°C**.",
+            "**Pressure and electricity:** **P = F/A**; Pascal: F₁/A₁ = F₂/A₂; **P = VI**; **E = Pt**; **V = IR**; transformer **Ns/Np = Vs/Vp** (more secondary turns = step-up). A lead-acid cell gives about 2.2 V, so six in series give about 12 V. About **50 mA** can burn muscle and about **100 mA** across the chest can cause fatal fibrillation.",
+            "**Machines:** **MA = load ÷ effort**; **VR = effort distance ÷ load distance**; **η = MA ÷ VR** (× 100%). **Refrigeration cycle:** compressor, condenser, expansion valve, evaporator. **Four-stroke:** intake, compression, power, exhaust. Tides repeat about every **12 h 25 min**."
+          ],
+          "keyPoints": [
+            "F = ma; W = mg; P = F/A; P = VI; E = Pt.",
+            "TF = (9/5)TC + 32; Q = mL; ΔL = αL₀ΔT.",
+            "η = MA/VR; MA = load/effort; VR = effort distance/load distance.",
+            "Ns/Np = Vs/Vp; 50 mA burns, 100 mA fibrillation."
+          ],
+          "exercises": [
+            {
+              "prompt": "Convert 100°C to °F using TF = (9/5)TC + 32:",
+              "options": [
+                "180°F",
+                "212°F",
+                "132°F",
+                "373°F"
+              ],
+              "correctIndex": 1,
+              "explanation": "(9/5) × 100 + 32 = 180 + 32 = 212°F."
+            },
+            {
+              "prompt": "A machine has MA = 4 and VR = 5. Its efficiency is:",
+              "options": [
+                "125%",
+                "20%",
+                "80%",
+                "9%"
+              ],
+              "correctIndex": 2,
+              "explanation": "η = MA ÷ VR = 4 ÷ 5 = 0.8 = 80%."
+            },
+            {
+              "prompt": "A 60 W bulb runs for 5 hours. The energy used (E = Pt) is:",
+              "options": [
+                "300 Wh",
+                "12 Wh",
+                "65 Wh",
+                "3000 Wh"
+              ],
+              "correctIndex": 0,
+              "explanation": "60 × 5 = 300 Wh = 0.3 kWh."
+            }
+          ]
+        },
+        {
+          "id": "engineering-sheet",
+          "title": "Engineering: lists and Nigerian facts",
+          "body": [
+            "**Bodies:** the **NSE** was founded in **1958**; **COREN** in **1970** (Decree 55). **COREN cadres:** engineer (degree + experience), technologist (WASC + about 5 years polytechnic), technician (WASC + about 3 years), artisan (primary six + about 3 years trade). Heritage: Nok, Igbo-Ukwu, Ife and Benin bronzes.",
+            "**Civil engineering (7 branches):** surveying and photogrammetry; construction management; soils and geotechnical; structures; highway and transportation; water resources; environmental health. **Road layers:** surface, base, sub-base, sub-grade. **Water treatment:** aeration (if needed), coagulation, flocculation, sedimentation, filtration, chlorination. **Foundations:** strip, pad, pile, raft, box. Concrete is strong in compression and weak in tension, so **steel rebar** takes the tension. Timber is seasoned to about **18%** moisture. Dead load is permanent; live load varies.",
+            "**Electrical and computer:** generator = mechanical to electrical; motor = electrical to mechanical. Hydro stations: **Kainji, Jebba, Shiroro**; thermal: **Egbin, Afam, Sapele**. **ROM** is non-volatile; **RAM** is volatile. **LAN, MAN, WAN.** **Pascal** (1642), **Leibniz** and **Babbage** were pioneers; **ENIAC** and **UNIVAC** were early electronic computers. **Five generations:** vacuum tubes, transistors, integrated circuits, microprocessors, artificial intelligence.",
+            "**Production and chemical:** blast furnace gives **pig iron** with **slag**; steel plants **Ajaokuta** and **Aladja**; refining by open-hearth, Bessemer, L-D and direct reduction. **Six manufacturing processes:** casting, metal forming, machining, joining, surface finishing, property changing. Plant layouts: fixed-position, functional, product, group. **Chemical engineering:** **George Davis** (about 1880s), **MIT Course X (1888)**, **A. D. Little's unit operations (1915)**; the fourth major discipline after civil, mechanical and electrical."
+          ],
+          "keyPoints": [
+            "NSE 1958; COREN 1970 (Decree 55).",
+            "7 civil branches; 4 road layers; 5 foundation types.",
+            "Kainji, Jebba, Shiroro (hydro); Egbin, Afam, Sapele (thermal).",
+            "Davis 1880s; MIT Course X 1888; Little 1915."
+          ],
+          "exercises": [
+            {
+              "prompt": "COREN was founded in:",
+              "options": [
+                "1958",
+                "1970",
+                "1960",
+                "1888"
+              ],
+              "correctIndex": 1,
+              "explanation": "COREN, 1970 (Decree 55). The NSE was founded in 1958."
+            },
+            {
+              "prompt": "Which Nigerian power station is a hydroelectric station?",
+              "options": [
+                "Egbin",
+                "Afam",
+                "Sapele",
+                "Kainji"
+              ],
+              "correctIndex": 3,
+              "explanation": "Kainji, Jebba and Shiroro are hydro; Egbin, Afam and Sapele are thermal."
+            },
+            {
+              "prompt": "The four layers of a road, from the top, are:",
+              "options": [
+                "Surface, base, sub-base, sub-grade",
+                "Base, surface, sub-grade, sub-base",
+                "Sub-grade, sub-base, base, surface",
+                "Surface, sub-grade, base, sub-base"
+              ],
+              "correctIndex": 0,
+              "explanation": "Surface, base, sub-base, sub-grade. The sub-grade is the natural soil."
+            }
+          ]
+        },
+        {
+          "id": "energy-petroleum-waste-sheet",
+          "title": "Energy, petroleum and waste: lists and numbers",
+          "body": [
+            "**Renewable:** solar, geothermal, tidal, OTEC, hydro, wave, wind, biomass. **Non-renewable:** petroleum, natural gas, coal, peat, nuclear fuels (and wood if over-used). **Solar constant = 1.395 kW/m²** (course value; modern measurements give about 1.36). **Coal ranks:** peat, lignite, sub-bituminous, bituminous, anthracite. OTEC uses the temperature gap between warm surface water and cold deep water.",
+            "**Petroleum:** hydrocarbons in three phases: gas (natural gas), liquid (crude oil), solid (bitumen). Biogenic origin; oil is trapped under **cap rock** in porous **reservoir rock**. A **wildcat** is an exploratory well and a **dry hole** has no oil. Methods: directional and horizontal drilling, hydraulic fracturing, artificial lift. **LNG** at **Bonny**. Oil was first found in commercial quantity at **Oloibiri in 1956**. **Crude fractions, top to bottom:** gas, petroleum ether, petrol, kerosene, gas oil, lubricating oil, Vaseline, paraffin wax, bitumen.",
+            "**Waste:** by source (domestic, commercial, industrial, construction and demolition); by state (solid, liquid, gaseous); biodegradable or not; hazardous or not. **Hazardous waste** shows **ignitability, corrosivity, reactivity or toxicity**. **Treatment:** physical, chemical, thermal (incineration cuts volume by up to about 90%) and biological (aerobic needs oxygen; anaerobic gives CO₂ and methane).",
+            "**Recycling terms:** **direct** (glass to glass), **indirect** (processed first, such as old newspapers), **reclamation** (a different product, bottles to tiles), **reuse** (tyre retreading). **Pyrolysis** = heating without oxygen. **Biostimulation** boosts native microbes; **bioaugmentation** adds cultured microbes; **photodegradation** is breakdown by sunlight. A **sanitary landfill** has liners, soil cover and leachate control. Success needs government, industry, academia and the public."
+          ],
+          "keyPoints": [
+            "Solar constant 1.395 kW/m²; tides about every 12 h 25 min.",
+            "Coal: peat, lignite, sub-bituminous, bituminous, anthracite.",
+            "Hazardous: ignitability, corrosivity, reactivity, toxicity.",
+            "Direct, indirect, reclamation and reuse are four different terms."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which coal rank has the most carbon and is the hardest?",
+              "options": [
+                "Peat",
+                "Lignite",
+                "Bituminous",
+                "Anthracite"
+              ],
+              "correctIndex": 3,
+              "explanation": "Anthracite is the highest rank. The order is peat, lignite, sub-bituminous, bituminous, anthracite."
+            },
+            {
+              "prompt": "Turning waste bottles into floor tiles is called:",
+              "options": [
+                "Direct recycling",
+                "Reuse",
+                "Reclamation",
+                "Pyrolysis"
+              ],
+              "correctIndex": 2,
+              "explanation": "Reclamation makes a different product. Direct recycling gives back the same product."
+            },
+            {
+              "prompt": "Which is NOT a characteristic of hazardous waste in the course?",
+              "options": [
+                "Ignitability",
+                "Corrosivity",
+                "Biodegradability",
+                "Toxicity"
+              ],
+              "correctIndex": 2,
+              "explanation": "The four are ignitability, corrosivity, reactivity and toxicity."
             }
           ]
         }

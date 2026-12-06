@@ -411,6 +411,66 @@
               "explanation": "Class + room."
             }
           ]
+        },
+        {
+          "id": "words-from-practice-questions",
+          "title": "More words, proverbs and opposites to know",
+          "body": [
+            "**Adjectives of quality:** **formidable** = impressive, inspiring respect through size or power; **scintillating** = sparkling, brilliant and fascinating; **exquisite** = extremely beautiful or fine, superb; **diligent** = careful and hardworking; **shimmer** = to shine with a soft, trembling light; **inkling** = a slight hint or idea.",
+            "**Everyday nouns and verbs:** a **concourse** is the large open hall of a station or airport; **waterlogged** means soaked or saturated with water; a **delay** is time lost, so we say \"a delay of 15 minutes\"; **synergy** is the extra result gained when people or units work together; **recur** means to happen again, and mistakes \"recur\" by themselves (no object); to **learn** can also mean to find out or **discover**; a **march past** is a parade in which people march in front of a reviewing officer; a **walking corpse** is a very weak or ill person (a corps is an army unit and a coup is a sudden seizure of power).",
+            "**Opposites:** **curt** (short and rather rude) is the opposite of **polite**; to **unpick** a seam is to undo the stitches, so the opposite is to **sew up**; to **pacify** is to calm someone down, so it is the opposite of to offend or anger; **unquenchable** means that cannot be satisfied, so a **reduced** thirst is its opposite; **camaraderie** is friendly fellowship, so its nearest opposite is **forlornness** (loneliness), while companionship and comity are synonyms.",
+            "**Proverb:** \"Experience is the mother of **wisdom**\": we become wise by living through things."
+          ],
+          "keyPoints": [
+            "formidable = impressive; scintillating = sparkling; exquisite = superb; diligent = hardworking.",
+            "concourse = station hall; waterlogged = soaked; synergy = gain from working together.",
+            "unpick vs sew up; pacify vs offend; camaraderie vs forlornness.",
+            "Experience is the mother of wisdom; a march past is a parade.",
+            "curt = short and rude; opposite is polite."
+          ],
+          "example": {
+            "problem": "Choose the opposite of \"unpicked\" in: The dressmaker unpicked the seam.",
+            "steps": [
+              "Unpick means to undo stitches.",
+              "The opposite is to put the stitches back."
+            ],
+            "answer": "sewed up"
+          },
+          "exercises": [
+            {
+              "prompt": "A concourse is",
+              "options": [
+                "a small shop",
+                "the large open hall of a station or airport",
+                "a type of train",
+                "a ticket"
+              ],
+              "correctIndex": 1,
+              "explanation": "A concourse is the large open hall of a station or airport."
+            },
+            {
+              "prompt": "The nearest opposite of camaraderie is",
+              "options": [
+                "companionship",
+                "comity",
+                "forlornness",
+                "fellowship"
+              ],
+              "correctIndex": 2,
+              "explanation": "Camaraderie is friendly fellowship; forlornness (loneliness) is the nearest opposite."
+            },
+            {
+              "prompt": "Experience is the mother of ________.",
+              "options": [
+                "patience",
+                "virtue",
+                "teachers",
+                "wisdom"
+              ],
+              "correctIndex": 3,
+              "explanation": "The proverb says experience is the mother of wisdom."
+            }
+          ]
         }
       ],
       "keyFormula": "Match meaning from the context of the sentence"
@@ -1027,6 +1087,65 @@
               "explanation": "Singular possession: boy's."
             }
           ]
+        },
+        {
+          "id": "more-grammar-and-word-choice",
+          "title": "First conditional, passive voice and more word choice",
+          "body": [
+            "**First conditional:** if + present simple, will + verb, for a real possibility: \"If you **invite** him, he **will** come.\" Do not put -s or past forms in the if-part when the subject is \"you\": not \"invites\" or \"invited\".",
+            "**Passive voice:** the subject receives the action and the verb is a form of **be + past participle**: \"The assignment **was submitted** yesterday.\" In the active voice the subject does the action: \"The principal addressed the assembly.\" To say a woman gave birth, the formal phrase is \"she **was delivered of** a baby\".",
+            "**Joining and verbs:** **though, although** and **much as** show contrast: \"**Though** she didn't trust him, she married him.\" **Voice** is a verb meaning to express, so say \"I must **voice** my opinion\" (not \"voice out\"). **Cling** is irregular: cling, **clung**, clung (\"The smell still clung to her clothes\"). A plural subject such as \"the twins\" takes a plural verb, and the past tense of the sentence must be kept: \"The twins **demonstrated** great love.\"",
+            "**Word choice:** **humanitarian** (adjective) describes services that help people in need; humanity is the noun for mankind. **Equality** means being equal, so a land decree that lets big owners keep their estates does not aim at equality. To **trudge** is to **walk wearily**. An **invention** is something newly made (the locomotive engine), while a discovery is finding what already existed."
+          ],
+          "keyPoints": [
+            "If + present, will + verb.",
+            "Passive = be + past participle; was delivered of a baby.",
+            "though/much as = contrast; voice (not voice out); cling, clung, clung.",
+            "humanitarian services; trudge = walk wearily; invention = newly made."
+          ],
+          "example": {
+            "problem": "Complete: \"If you ______ him, he'll come.\"",
+            "steps": [
+              "This is a real possibility, so use the first conditional.",
+              "If + present simple: invite."
+            ],
+            "answer": "invite"
+          },
+          "exercises": [
+            {
+              "prompt": "Which sentence is in the passive voice?",
+              "options": [
+                "The assignment was submitted yesterday.",
+                "The students wrote the examination.",
+                "She sings melodiously.",
+                "The principal addressed the assembly."
+              ],
+              "correctIndex": 0,
+              "explanation": "The subject receives the action, with was submitted."
+            },
+            {
+              "prompt": "The past participle of cling is",
+              "options": [
+                "clinged",
+                "clung",
+                "clunged",
+                "cling"
+              ],
+              "correctIndex": 1,
+              "explanation": "Cling, clung, clung."
+            },
+            {
+              "prompt": "Humanitarian services are services that",
+              "options": [
+                "make money",
+                "help people in need",
+                "teach grammar",
+                "build roads only"
+              ],
+              "correctIndex": 1,
+              "explanation": "Humanitarian means helping people in need."
+            }
+          ]
         }
       ],
       "keyFormula": "Past perfect = earlier past;  3rd conditional: had + pp -> would have + pp"
@@ -1403,7 +1522,12 @@
               "correctIndex": 3,
               "explanation": "The NUC gave the recognition in 1971."
             }
-          ]
+          ],
+          "figure": {
+            "file": "gst101-uniben-timeline.png",
+            "alt": "Timeline of UNIBEN from May 1970 to April 1972",
+            "caption": "How the Mariere College site became the Institute of Technology, a full university and then the University of Benin."
+          }
         },
         {
           "id": "library-system-floors",
@@ -1467,7 +1591,12 @@
               "correctIndex": 0,
               "explanation": "The OPAC is on NewGenLib."
             }
-          ]
+          ],
+          "figure": {
+            "file": "gst101-john-harris-floors.png",
+            "alt": "The three floors of John Harris Library with what is on each",
+            "caption": "Basement, ground floor and first floor of John Harris Library."
+          }
         },
         {
           "id": "opening-hours",
@@ -1752,7 +1881,12 @@
               "correctIndex": 3,
               "explanation": "Acquisition avoids duplication."
             }
-          ]
+          ],
+          "figure": {
+            "file": "gst101-library-divisions.png",
+            "alt": "Organisation chart of an academic library with six divisions and their units",
+            "caption": "The University Librarian reports to the Vice-Chancellor and heads six divisions."
+          }
         },
         {
           "id": "types-of-library",
@@ -2406,7 +2540,8 @@
           "title": "Famous national libraries",
           "body": [
             "The **Bibliotheque Nationale** in Paris is the oldest national library in the world, founded in **1795**. The **British Library** in London was formerly part of the British Museum. The **Library of Congress** in Washington, D.C. was built to serve Congress and is now the national library of the United States. It **started the LC classification scheme**.",
-            "The **Lenin State Library** in Moscow is the one on which the **National Library of Nigeria was modelled in 1964**. Its functions took shape in 1970."
+            "The **Lenin State Library** in Moscow is the one on which the **National Library of Nigeria was modelled in 1964**. Its functions took shape in 1970.",
+            "A cautious note. According to the course, the Bibliotheque Nationale is the oldest national library and dates from 1795. Other sources trace the French royal library back to the 14th century and say that 1795 is when it received the name Bibliotheque nationale. The Lenin State Library has been called the Russian State Library since 1992. For the exam, give the course answer: Paris, 1795, and the Lenin State Library as the model for Nigeria's National Library."
           ],
           "keyPoints": [
             "Bibliotheque Nationale, Paris: oldest, 1795.",
@@ -2508,7 +2643,12 @@
               "correctIndex": 2,
               "explanation": "European monarchs granted the Royal Privilege."
             }
-          ]
+          ],
+          "figure": {
+            "file": "gst101-legal-deposit-timeline.png",
+            "alt": "Timeline of the 1950, 1964 and 1970 legal deposit laws in Nigeria",
+            "caption": "What each Nigerian law required, and the 1964 Act with no legal deposit."
+          }
         },
         {
           "id": "deposit-rules",
@@ -2564,7 +2704,8 @@
           "body": [
             "**Copyright** is an intellectual property right. It protects the labour, skill and judgment behind an original work, such as a literary work, music, painting, photograph or TV programme. It gives the creator **economic rights**: copying, adaptation, issuing copies, performance and broadcasting. Copyright law dates to the **Statute of Anne (1709)**. Madu (2004) says writing would not flourish unless government paid authors, or sold few copies at high prices, or gave **property rights**, which is the route used today.",
             "An author's work is **intangible property** born of mental effort. Harming the work harms the creator's human and economic rights.",
-            "**Plagiarism** | copying another person's work and publishing it as your own. **Piracy** | \"copyright theft\" or pen robbery (Ojiji, 1991), which gives quick returns with little or no investment. Piracy grows because authors are eager to be published, marketing and royalty accounting are poor, some printers and booksellers are unscrupulous, and there is heavy photocopying."
+            "**Plagiarism** | copying another person's work and publishing it as your own. **Piracy** | \"copyright theft\" or pen robbery (Ojiji, 1991), which gives quick returns with little or no investment. Piracy grows because authors are eager to be published, marketing and royalty accounting are poor, some printers and booksellers are unscrupulous, and there is heavy photocopying.",
+            "Note on the date. The course gives the **Statute of Anne** as 1709. Many books give 1710, because the law was passed in 1709 and took effect on 10 April 1710. Use 1709 for the course and know that both dates are in use."
           ],
           "keyPoints": [
             "Copyright protects original works and gives economic rights.",
@@ -3041,7 +3182,12 @@
               "correctIndex": 0,
               "explanation": "Traditional libraries are mainly print and manual."
             }
-          ]
+          ],
+          "figure": {
+            "file": "gst101-library-models.png",
+            "alt": "Six library models arranged as steps from traditional to virtual",
+            "caption": "From traditional print libraries to the virtual library, the shift is from ownership to access."
+          }
         }
       ],
       "keyFormula": "Hybrid = print + electronic; automated = still print-centred; shift = ownership to access; e-resources matter for NUC accreditation"
@@ -3217,13 +3363,16 @@
             "AI search goes **beyond keyword matching**. It understands context, meaning and user intent. The tools in your guide are ChatPDF, ChatUnibenLib, ChatGPT, Gemini and Jenni.",
             "**ChatPDF** answers questions on a PDF you upload, using NLP. It summarises, cites pages, explains and formats references. Its free plan allows two files and twenty questions a day. **ChatUnibenLib** was built at John Harris Library. It has the ChatPDF features plus a chatbot assistant for UNIBEN databases, with **no subscription limits**, and it answers general questions too.",
             "**ChatGPT** is OpenAI's large language model (Generative Pre-trained Transformer). It helps with ideas, outlines, explanations, referencing help, proofreading and feedback. **Gemini** is an AI text tool for queries, literature reviews, citations, data analysis and writing. **Jenni** is an AI research tool for literature reviews, citations, writing and proposals.",
-            "To use ChatPDF, go to chatpdf.com and upload your file with \"drop PDF here\", \"Browse my computer\" or \"From URL\". Then pick the suggested prompts. Beginners use suggested prompts, keyword extraction, overviews, page-referenced answers, Explain, Summarize and Rewrite. Intermediate users do advanced search, citation analysis, annotation, translation and text comparison. Advanced users do sentiment analysis, entity recognition, topic modelling, machine learning integration and custom settings."
+            "To use ChatPDF, go to chatpdf.com and upload your file with \"drop PDF here\", \"Browse my computer\" or \"From URL\". Then pick the suggested prompts. Beginners use suggested prompts, keyword extraction, overviews, page-referenced answers, Explain, Summarize and Rewrite. Intermediate users do advanced search, citation analysis, annotation, translation and text comparison. Advanced users do sentiment analysis, entity recognition, topic modelling, machine learning integration and custom settings.",
+            "**Topic modelling** is an NLP technique that finds the main themes (topics) in a body of text. According to the course, the chapter on leveraging AI for scholarly research was written by **Akporobaro Abel Ogueri and Edirin Sylvester Otegbale**."
           ],
           "keyPoints": [
             "ChatPDF free plan: two files, twenty questions a day.",
             "ChatUnibenLib: built at John Harris Library, no subscription limits.",
             "ChatGPT = Generative Pre-trained Transformer (OpenAI).",
-            "Jenni and Gemini help with literature reviews and writing."
+            "Jenni and Gemini help with literature reviews and writing.",
+            "Topic modelling = NLP technique for finding themes in text.",
+            "AI for scholarly research chapter: Ogueri and Otegbale."
           ],
           "exercises": [
             {
@@ -3664,12 +3813,15 @@
           "body": [
             "Scholarly databases give you **peer review, authority, focused results, manageable hit counts and advanced limits** (date, language, format and peer-reviewed). UNIBEN's paid subscriptions include **AGORA, EBSCOhost, HINARI, JSTOR, OARE, Wiley Online Library, Taylor and Francis, ScienceDirect and Scopus**. They are managed through the MTN Foundation Library and **jhl.uniben.edu**.",
             "There are three types of access. **Closed access** needs a username and password, which you request from the Systems Unit, the Digital Library or the Reference Desk. **Open access** needs no username or password. **IP access** works only on the UNIBEN network, because it is tied to its IP address.",
-            "Exam trap: IP access works only on campus."
+            "Exam trap: IP access works only on campus.",
+            "**AGORA** gives access to **agricultural literature** (journals and books in food, agriculture and related fields). According to the course, the chapter on scholarly databases and search strategies was written by **Ofili D.N.** of John Harris Library."
           ],
           "keyPoints": [
             "Scholarly databases: peer review, authority, focused results.",
             "Closed access = login. Open access = no login. IP access = campus network only.",
-            "Closed access passwords come from Systems Unit, Digital Library or Reference Desk."
+            "Closed access passwords come from Systems Unit, Digital Library or Reference Desk.",
+            "AGORA = agricultural literature database.",
+            "Scholarly databases chapter: Ofili D.N., John Harris Library."
           ],
           "exercises": [
             {
@@ -3776,7 +3928,12 @@
               "correctIndex": 1,
               "explanation": "Named after the 19th-century mathematician George Boole."
             }
-          ]
+          ],
+          "figure": {
+            "file": "gst101-boolean-venn.png",
+            "alt": "Three Venn diagrams showing AND, OR and NOT",
+            "caption": "AND keeps only the overlap, OR keeps everything, NOT removes the second term."
+          }
         },
         {
           "id": "search-tools",
@@ -4753,12 +4910,14 @@
           "body": [
             "An essay has **three parts**: the **introduction**, the **body** and the **conclusion**. The introduction gives background, introduces the topic and states the **thesis statement**, the central point of the whole essay. Each **body paragraph** develops one point. The **conclusion** sums up the main points, restates the thesis in fresh words and leaves a final thought. It must not bring in a brand-new argument.",
             "Kinds of essay: a **narrative** essay tells a story; a **descriptive** essay paints a picture; an **expository** essay **explains or defines** a topic; an **argumentative** essay takes a clear stand on a debatable issue and supports it with reasons and evidence.",
-            "An **outline** is a plan made before you write. It helps you organise ideas in logical order, saves time and keeps you on the topic. It does not make an essay long for its own sake."
+            "An **outline** is a plan made before you write. It helps you organise ideas in logical order, saves time and keeps you on the topic. It does not make an essay long for its own sake.",
+            "In formal academic writing, **avoid slang, unverified assertions and careless grammar**. Use a clear thesis statement, accurate citations and logical paragraphing."
           ],
           "keyPoints": [
             "Three parts: introduction, body, conclusion.",
             "Thesis statement goes in the introduction.",
-            "Expository = explains; argumentative = takes a stand."
+            "Expository = explains; argumentative = takes a stand.",
+            "Formal writing: no slang, no unverified claims, no careless grammar."
           ],
           "example": {
             "problem": "Where does the thesis statement belong?",
@@ -5117,6 +5276,370 @@
         }
       ],
       "keyFormula": "Sentence = subject + predicate; patterns from S V O C A"
+    },
+    {
+      "id": "exam-revision-sheet",
+      "intro": "This is your last-minute sheet for GST101: the library dates, numbers, definitions and lists most often tested, then the key English rules. Cover the answers and test yourself.",
+      "keyFormula": "23 Nov 1970; students 4, staff 10; 1970 Decree: 3 copies; AND narrows, OR widens",
+      "sections": [
+        {
+          "id": "uniben-sheet",
+          "title": "UNIBEN and the library: dates, sizes and rules",
+          "body": [
+            "**Dates:** May-Nov 1970 about 80 contractors convert the Mariere College site. **23 Nov 1970** Institute of Technology opens with **108 students**, library set up the same day. **1 Jul 1971** NUC recognises it as a full university. **Apr 1972** name University of Benin announced in the budget speech.",
+            "**Sizes:** over **211,000 volumes**, 344 journal back-files, 172 current journals. John Harris Library: over **700 seats**, about **60 carrels**, **500KVA** generator, OPAC on **NewGenLib**. New Library Extension: about **3,000 seats**, **MTN Foundation e-library** (over 300 computers). **Twelve** faculty libraries and the **Ekehuan** campus library. A university library takes up to **10%** of recurrent allocation. The card catalogue uses **3 x 5 inch** cards.",
+            "**Loans:** student **4 books for 2 weeks** (renewable 14 days); staff **10 books for 2 weeks**. **Fines:** overdue **N100 a day** for 30 days, then **N200 a week**; recalled book **N300 a day** after day 3; reference or textbook kept past 24 hours **N200**; short loan **N200**; lost book = replacement cost plus **50%**; damaged book = repair cost. Lost ID card: **sworn affidavit and Police extract**. Leaving readers collect a **Clearance Certificate**.",
+            "**Hours in session:** Mon-Fri 8 am-7 pm, Sat 8 am-3:30 pm, Sun 12 noon-6 pm. **Vacation:** Mon-Fri 8 am-3:30 pm. Faculty libraries 8 am-6 pm. MTN e-library 8 am-4 pm. **Floors:** basement (bindery, reprography, audio-visual, archives), ground (circulation, reference, Iwemi Center), first (open access, special collections, textbooks)."
+          ],
+          "keyPoints": [
+            "23 Nov 1970, 108 students; 1 Jul 1971 NUC; Apr 1972 new name.",
+            "Over 211,000 volumes; 700 seats; 3,000 seats in the Extension.",
+            "Students 4 books, staff 10, both for 2 weeks.",
+            "Overdue N100 a day; recall N300 a day; lost book cost + 50%."
+          ],
+          "exercises": [
+            {
+              "prompt": "How many books may a student borrow for two weeks?",
+              "options": [
+                "4",
+                "10",
+                "2",
+                "6"
+              ],
+              "correctIndex": 0,
+              "explanation": "Students borrow 4 books; staff borrow 10."
+            },
+            {
+              "prompt": "A lost library book is charged at replacement cost plus ________.",
+              "options": [
+                "10%",
+                "50%",
+                "100%",
+                "25%"
+              ],
+              "correctIndex": 1,
+              "explanation": "The administrative charge is 50%."
+            },
+            {
+              "prompt": "The Institute of Technology opened on 23 November 1970 with how many students?",
+              "options": [
+                "108",
+                "80",
+                "211",
+                "300"
+              ],
+              "correctIndex": 0,
+              "explanation": "It opened with 108 students."
+            }
+          ]
+        },
+        {
+          "id": "divisions-sheet",
+          "title": "Divisions, library types and staff",
+          "body": [
+            "**Six divisions:** Administration (the University Librarian reports to the **Vice-Chancellor**), **Technical Services**, **Readers' Services**, **ICT**, **Research and Bibliographic Services** and **Media Resources**.",
+            "**Technical Services** is the **engine room**: acquisition, cataloguing and classification, serials and bindery. **Readers' Services** is the **image maker**: circulation, reference, reserved book, special collection and archives, textbook collection. **Four core functions:** acquisition, organisation, storage and preservation, retrieval and dissemination.",
+            "**Six types of library:** school, public, private, academic, national, special. The **national library** is the apex library and the **legal deposit** centre. A library comes from Latin **liber**, a book.",
+            "**Staff tiers:** **librarian** (first degree in LIS or HND, eligible for the **LRCN**), **para-professional** (diploma), **assistants and clerical staff** (school certificate). The **reference librarian** guides users but does not do their research. **Reference books** are consulted for a fact and are used in the library only."
+          ],
+          "keyPoints": [
+            "Six divisions: Administration, Technical Services, Readers' Services, ICT, Research and Bibliographic, Media Resources.",
+            "Technical Services = engine room; Readers' Services = image maker.",
+            "Six types: school, public, private, academic, national, special.",
+            "Librarian (LRCN), para-professional (diploma), assistant (school certificate)."
+          ],
+          "exercises": [
+            {
+              "prompt": "The 'engine room' of the library is ________.",
+              "options": [
+                "Technical Services",
+                "Readers' Services",
+                "Media Resources",
+                "Administration"
+              ],
+              "correctIndex": 0,
+              "explanation": "Technical Services works behind the scenes."
+            },
+            {
+              "prompt": "The University Librarian reports to the ________.",
+              "options": [
+                "Vice-Chancellor",
+                "Registrar",
+                "Dean of Students",
+                "LRCN"
+              ],
+              "correctIndex": 0,
+              "explanation": "The UL reports to the Vice-Chancellor."
+            },
+            {
+              "prompt": "Which one is the legal deposit centre?",
+              "options": [
+                "National library",
+                "Academic library",
+                "Public library",
+                "Special library"
+              ],
+              "correctIndex": 0,
+              "explanation": "Only the national library receives legal deposit copies."
+            }
+          ]
+        },
+        {
+          "id": "reference-deposit-sheet",
+          "title": "Reference materials, finding books and legal deposit",
+          "body": [
+            "**Reference types:** **handbook** (compact facts), **manual** (step-by-step instructions), **treatise** (comprehensive study), **monograph** (short treatise on **one** subject), **directory** (names and addresses), **abstract** (summary), **index** (alphabetical list with locations), **bibliography** (list of works), **gazette** (official government document). **Index Medicus** began in **1879**; the Psychological Index in **1894**.",
+            "**Finding a book:** author by **surname**, title (ignore **A, An, The**), series, subject (approved Library of Congress headings), call number or class mark (LC, DDC or UDC). A catalogued book may be missing because of **collection failure** (mis-shelved, on loan) or **user failure** (wrong search).",
+            "**Legal deposit:** **1950** Publications Ordinance (3 copies to the Chief Secretary, 2 to University College Ibadan). **1964** National Library Act (**no legal deposit**). **1970** Decree No. 29: **3 copies within 1 month**, 2 kept and 1 to **Ibadan**. The deposit builds the **NBN** (National Bibliography of Nigeria). Bibliotheque Nationale 1795; Library of Congress began the LC scheme; Nigeria's National Library modelled on the Lenin State Library (1964).",
+            "**Copyright** protects original work (Statute of Anne, 1709 in the course). **Plagiarism** = passing off another's work as your own. **Piracy** = unauthorised copying for profit. Causes of piracy: book scarcity, easy reproduction, low penalties, weak enforcement. **ISBN and ISSN** should come only after proof of deposit."
+          ],
+          "keyPoints": [
+            "Monograph = short treatise on one subject; manual = how to do it; gazette = official document.",
+            "Author by surname; ignore A, An, The in titles.",
+            "1970 Decree: 3 copies, 1 month, 2 kept, 1 to Ibadan; 1964 Act had no deposit.",
+            "Plagiarism = passing off; piracy = copying for profit."
+          ],
+          "exercises": [
+            {
+              "prompt": "A short treatise on a single subject is a ________.",
+              "options": [
+                "manual",
+                "gazette",
+                "monograph",
+                "directory"
+              ],
+              "correctIndex": 2,
+              "explanation": "A monograph is short and covers one subject."
+            },
+            {
+              "prompt": "Which law had NO legal deposit provision?",
+              "options": [
+                "1950 Ordinance",
+                "1964 National Library Act",
+                "1970 Decree No. 29",
+                "1951 Order"
+              ],
+              "correctIndex": 1,
+              "explanation": "The 1964 Act covered Lagos only and had no deposit rule."
+            },
+            {
+              "prompt": "Under the 1970 Decree, how many copies must a publisher deposit within one month?",
+              "options": [
+                "2",
+                "5",
+                "1",
+                "3"
+              ],
+              "correctIndex": 3,
+              "explanation": "Three copies: two kept, one to Ibadan."
+            }
+          ]
+        },
+        {
+          "id": "digital-ai-sheet",
+          "title": "Library models, digital libraries and AI",
+          "body": [
+            "**Six models:** **traditional** (print), **automated** (computerised but still centred on physical items), **hybrid** (print **plus** electronic), **electronic**, **digital** (interlinked servers, not one building) and **virtual** (the **library without walls**). The 21st-century shift is from **ownership to access**. E-resources matter for **NUC accreditation**. Solar power is a recommended answer to erratic electricity.",
+            "**Digital library disadvantages:** obsolescence, copyright and licensing, digital divide, compatibility, skills shortage, viruses, health strain, preference for print. **AI** lets machines plan, learn and reason. **Automation** handles routine tasks; AI will **not replace librarians**.",
+            "**AI fields:** **NLP** (language), **expert systems** (**knowledge base plus inference engine**), pattern recognition and robotics, **OCR** (optical character recognition). **Robots:** BookBot, **RFID** shelf-reading robots, British Library cranes (over **60 million** items), BeamPro telepresence at the de Young Museum.",
+            "**AI tools:** **ChatPDF**, **ChatUnibenLib** (built at John Harris Library, no subscription limits), **ChatGPT**, **Gemini**, **Jenni**. **Eight ethical guidelines:** transparency, accuracy, avoiding plagiarism, responsible use, data privacy, critical thinking, ethical decision-making, continuous learning."
+          ],
+          "keyPoints": [
+            "Hybrid = print + electronic; virtual = library without walls.",
+            "Shift from ownership to access.",
+            "Expert system = knowledge base + inference engine.",
+            "Tools: ChatPDF, ChatUnibenLib, ChatGPT, Gemini, Jenni."
+          ],
+          "exercises": [
+            {
+              "prompt": "A library that combines print and electronic materials is ________.",
+              "options": [
+                "automated",
+                "hybrid",
+                "virtual",
+                "traditional"
+              ],
+              "correctIndex": 1,
+              "explanation": "Hybrid means print plus electronic."
+            },
+            {
+              "prompt": "An expert system works with a knowledge base and an ________.",
+              "options": [
+                "inference engine",
+                "OCR scanner",
+                "RFID tag",
+                "index"
+              ],
+              "correctIndex": 0,
+              "explanation": "Knowledge base plus inference engine."
+            },
+            {
+              "prompt": "Which AI tool was built at John Harris Library?",
+              "options": [
+                "ChatPDF",
+                "Gemini",
+                "ChatUnibenLib",
+                "Jenni"
+              ],
+              "correctIndex": 2,
+              "explanation": "ChatUnibenLib has no subscription limits."
+            }
+          ]
+        },
+        {
+          "id": "search-cite-sheet",
+          "title": "Databases, search symbols and citation",
+          "body": [
+            "**Local databases** at **ir.uniben.edu**: the **Institutional Repository** (theses, articles) and the **OPAC** (books, journals). **Paid databases:** AGORA, EBSCOhost, HINARI, JSTOR, OARE, Wiley Online Library, Taylor and Francis, ScienceDirect, Scopus. **Access types:** **closed** (login), **open** (no login), **IP** (campus network only). An online subscription buys **access, not ownership**. **Emerald** (1996, UK) is an e-journal portal.",
+            "**Search:** **AND** narrows (limiter), **OR** widens (expander), **NOT** excludes; named after **George Boole**. ? wildcard (one character), * truncation (word endings), **\" \"** phrase, **N** within n words **any order**, **W** within w words **exact order**. A wildcard or truncation sign is never the **first** character.",
+            "**Citation styles:** **MLA** (Modern Language Association; author and page, **no year**), **Harvard and APA** (author and year), **Chicago** (footnotes or endnotes), **ACS** (physical sciences), **AMA** (medicine). A **reference list** holds only works **cited**; a **bibliography** holds **everything consulted**. For **more than three authors** use the first author plus **et al.** **n.p.** = no place, **n.d.** = no date. **Ibid.** = same source as before.",
+            "**Plagiarism:** document **four things**: direct quotations, paraphrases, summaries and factual information (except common knowledge). Use **[sic]** after an error in a quotation. **Turnitin** is the software UNIBEN adopted. **Punctuation:** comma for lists, colon to introduce a list, semicolon between independent clauses, hyphen for compound words."
+          ],
+          "keyPoints": [
+            "AND narrows, OR widens, NOT excludes.",
+            "N = any order; W = exact order.",
+            "MLA has no year; Harvard and APA have author and year.",
+            "Reference list = cited only; bibliography = all consulted."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which Boolean operator widens a search?",
+              "options": [
+                "AND",
+                "NOT",
+                "OR",
+                "W"
+              ],
+              "correctIndex": 2,
+              "explanation": "OR is an expander."
+            },
+            {
+              "prompt": "A bibliography lists ________.",
+              "options": [
+                "everything consulted, cited or not",
+                "only the works cited in the text",
+                "only books",
+                "only journal articles"
+              ],
+              "correctIndex": 0,
+              "explanation": "A reference list holds only what you cited."
+            },
+            {
+              "prompt": "Which proximity operator keeps words in exact order?",
+              "options": [
+                "N",
+                "W",
+                "OR",
+                "NOT"
+              ],
+              "correctIndex": 1,
+              "explanation": "W keeps order; N ignores order."
+            }
+          ]
+        },
+        {
+          "id": "english-sheet",
+          "title": "Key English rules: grammar and vocabulary",
+          "body": [
+            "**Tenses:** past perfect = **had + past participle** for the earlier of two past events. **Third conditional:** if + **had + past participle**, **would have + past participle** (If he had known, he would have come). **First conditional:** if + present, **will** + verb. **Passive:** **be + past participle**. **Reported speech:** the tense steps back (will to would), here to there, now to then.",
+            "**Agreement:** **each, every, one of, neither** take a **singular** verb; **a number of** takes a plural verb; **as well as** and **along with** do not change the verb; **news, mathematics, measles** are singular; **furniture, luggage, equipment, advice** have no plural. **Neither...nor**: the verb agrees with the **nearer** subject. **Tag questions:** a positive statement takes a **negative tag**, and the reverse.",
+            "**Punctuation:** capital letters for names, days, months and holy books; **boy's** = one boy, **boys'** = more than one; a colon introduces a list after a complete clause. **Spelling pairs:** **effect** (noun) and **affect** (verb); **moral** and **morale**. Plurals: **criteria, phenomena, theses, analyses**.",
+            "**Vocabulary from the course:** bespoke = custom-made; cache = hidden store; mar = spoil; deference = respectful submission; concur = agree; innocuous = harmless; erudite = scholarly; affable = friendly; diabolical is the opposite of saintly; jazz up = make exciting; par for the course = typical; brush up on = improve; take after = resemble."
+          ],
+          "keyPoints": [
+            "Past perfect: had + past participle. Third conditional: if had pp, would have pp.",
+            "Each, every, one of, neither: singular verb.",
+            "Positive statement, negative tag.",
+            "effect = noun, affect = verb."
+          ],
+          "exercises": [
+            {
+              "prompt": "If she ________ the answer, she would have told us.",
+              "options": [
+                "knew",
+                "had known",
+                "has known",
+                "would know"
+              ],
+              "correctIndex": 1,
+              "explanation": "Third conditional: if + had + past participle."
+            },
+            {
+              "prompt": "Each of the students ________ a copy.",
+              "options": [
+                "have",
+                "are having",
+                "were",
+                "has"
+              ],
+              "correctIndex": 3,
+              "explanation": "Each takes a singular verb."
+            },
+            {
+              "prompt": "'Bespoke' means ________.",
+              "options": [
+                "broken",
+                "borrowed",
+                "custom-made",
+                "ancient"
+              ],
+              "correctIndex": 2,
+              "explanation": "Bespoke means made to order."
+            }
+          ]
+        },
+        {
+          "id": "english-skills-sheet",
+          "title": "Key English rules: sounds, reading, writing and sentences",
+          "body": [
+            "**Sounds:** English has **26 letters** but about **44 sounds**. Sounds go **between slashes**, such as /p/. **Vowels:** air flows freely. **Consonants:** air is blocked or narrowed. A **diphthong** glides from one vowel to another (**/ɔɪ/** in boy). The **schwa /ə/** is the neutral vowel. **/θ/** is in think. Stress in **communication** falls on **-ca-**.",
+            "**Reading:** **scanning** = finding one fact; **skimming** = getting the gist; **study reading** = slow and careful, best for exams. **SQ3R:** Survey, Question, Read, Recite, Review. **Listening:** concentrate on main ideas, take structured notes, avoid distractions; **jumping to conclusions** is a bad habit.",
+            "**Writing:** a **paragraph** develops **one idea** in a **topic sentence**; **unity** and **coherence**. An **essay** has **introduction (thesis statement), body, conclusion**. Kinds: narrative, descriptive, expository, argumentative. A **report** is formal and objective; a **routine report** comes at regular intervals. A **summary** keeps the main points in your own words.",
+            "**Sentences:** **S V O C A** (subject, verb, object, complement, adverbial). Patterns: SV, SVC, SVO, SVOO, SVOC, SVA. **Open classes:** noun, verb, adjective, adverb. **Closed classes:** pronoun, preposition, conjunction, article, auxiliary. **Simple** = one clause; **compound** = clauses joined by a coordinating conjunction; **complex** = a subordinate clause attached. A **finite verb** has tense; a phrase has none."
+          ],
+          "keyPoints": [
+            "26 letters, about 44 sounds; slashes show sounds.",
+            "Scanning = one fact; skimming = gist; study reading = exams.",
+            "Essay = introduction, body, conclusion; paragraph = one idea.",
+            "S V O C A; open classes noun, verb, adjective, adverb."
+          ],
+          "exercises": [
+            {
+              "prompt": "Reading quickly to find one particular fact is called ________.",
+              "options": [
+                "skimming",
+                "scanning",
+                "study reading",
+                "re-reading"
+              ],
+              "correctIndex": 1,
+              "explanation": "Scanning looks for a single fact."
+            },
+            {
+              "prompt": "The sound /ɔɪ/ in 'boy' is a ________.",
+              "options": [
+                "diphthong",
+                "schwa",
+                "plosive",
+                "consonant cluster"
+              ],
+              "correctIndex": 0,
+              "explanation": "A diphthong glides from one vowel to another."
+            },
+            {
+              "prompt": "'Ada is beautiful' follows the pattern ________.",
+              "options": [
+                "SVO",
+                "SVOO",
+                "SVA",
+                "SVC"
+              ],
+              "correctIndex": 3,
+              "explanation": "Is is an intensive verb followed by a complement."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

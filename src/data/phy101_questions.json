@@ -197,7 +197,9 @@
           ],
           "correctIndex": 0,
           "explanation": "v = √(2gh) = √(2×9.8×50) ≈ 31.30 m/s, matching 31.31 m/s.",
-          "source": "PHY101 Sept 2024, Q27 (hand-typed retype)"
+          "source": "PHY101 Sept 2024, Q27 (hand-typed retype)",
+          "needsReview": true,
+          "reviewNote": "sqrt(2 x 9.8 x 50) = 31.305 which rounds to 31.30 (option D), but the key is A (31.31). Two options are within rounding. Held for review."
         },
         {
           "id": "phy101-kin-16",
@@ -815,7 +817,9 @@
           ],
           "correctIndex": 3,
           "explanation": "Using momentum conservation and the restitution equation together: total momentum = 3(4)+2(5)=22 kg·m/s. Solving the two simultaneous equations for the post-collision velocities and computing ½m₁v₁'²+½m₂v₂'² gives ≈48.7J.",
-          "source": "PHY101&103 Oct 2023 (compendium, verified answer key)"
+          "source": "PHY101&103 Oct 2023 (compendium, verified answer key)",
+          "needsReview": true,
+          "reviewNote": "The 3 kg sphere at 4 m/s is behind the 2 kg sphere at 5 m/s, so they never collide (approach speed is negative). The key 48.7 J comes from applying the formulas mechanically. Held for review; probably the speeds were meant the other way round."
         }
       ]
     },

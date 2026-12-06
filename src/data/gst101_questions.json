@@ -6858,7 +6858,7 @@
       "questions": [
         {
           "id": "gst101-lib-211",
-          "prompt": "The oldest national library in the world is the",
+          "prompt": "According to the course, the oldest national library in the world is the",
           "options": [
             "Bibliotheque Nationale, Paris",
             "Lenin State Library",
@@ -7274,7 +7274,7 @@
         },
         {
           "id": "gst101-lib-243",
-          "prompt": "The first English copyright statute was the Statute of",
+          "prompt": "According to the course, the first English copyright statute was the Statute of",
           "options": [
             "Victoria, 1950",
             "Elizabeth, 1891",
@@ -11829,6 +11829,192 @@
           "correctIndex": 3,
           "explanation": "Closed classes have a small fixed membership and mark grammar rather than content.",
           "source": "transcribed set, origin uncertain (GST 111, PDF pp 308-315)"
+        }
+      ]
+    },
+    {
+      "id": "exam-revision-sheet",
+      "title": "Exam Revision Sheet",
+      "questions": [
+        {
+          "id": "gst101-rev-01",
+          "prompt": "The Institute of Technology, which became UNIBEN, opened on",
+          "options": [
+            "1 July 1971",
+            "27 April 1950",
+            "23 November 1970",
+            "23 November 1964"
+          ],
+          "correctIndex": 2,
+          "explanation": "The Institute opened on 23 November 1970 with 108 students.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "revision sheet"
+        },
+        {
+          "id": "gst101-rev-02",
+          "prompt": "A recalled book attracts a fine of ________ a day after the third day from the recall notice.",
+          "options": [
+            "N300",
+            "N100",
+            "N200",
+            "N500"
+          ],
+          "correctIndex": 0,
+          "explanation": "Recalled books cost N300 a day; overdue books cost N100 a day.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "revision sheet"
+        },
+        {
+          "id": "gst101-rev-03",
+          "prompt": "The Technical Services division is also called the library's",
+          "options": [
+            "image maker",
+            "engine room",
+            "front desk",
+            "archive"
+          ],
+          "correctIndex": 1,
+          "explanation": "Technical Services works behind the scenes. Readers' Services is the image maker.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "revision sheet"
+        },
+        {
+          "id": "gst101-rev-04",
+          "prompt": "Under the 1970 National Library Decree No. 29, a publisher delivers how many copies, and within what time?",
+          "options": [
+            "2 copies within 1 month",
+            "3 copies within 6 months",
+            "3 copies within 1 month",
+            "5 copies within 1 month"
+          ],
+          "correctIndex": 2,
+          "explanation": "Three copies within 1 month: two are kept and one goes to Ibadan.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "revision sheet"
+        },
+        {
+          "id": "gst101-rev-05",
+          "prompt": "A short treatise on a single subject is a",
+          "options": [
+            "manual",
+            "gazette",
+            "handbook",
+            "monograph"
+          ],
+          "correctIndex": 3,
+          "explanation": "A monograph is short and deals with one subject.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "revision sheet"
+        },
+        {
+          "id": "gst101-rev-06",
+          "prompt": "A library that combines electronic and printed materials is called",
+          "options": [
+            "hybrid",
+            "virtual",
+            "automated",
+            "traditional"
+          ],
+          "correctIndex": 0,
+          "explanation": "Hybrid means print plus electronic.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "revision sheet"
+        },
+        {
+          "id": "gst101-rev-07",
+          "prompt": "An expert system is built from a knowledge base and an",
+          "options": [
+            "OCR scanner",
+            "inference engine",
+            "index card",
+            "RFID tag"
+          ],
+          "correctIndex": 1,
+          "explanation": "Knowledge base plus inference engine.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "revision sheet"
+        },
+        {
+          "id": "gst101-rev-08",
+          "prompt": "Which Boolean operator narrows a search?",
+          "options": [
+            "AND",
+            "OR",
+            "NOT",
+            "W"
+          ],
+          "correctIndex": 0,
+          "explanation": "AND is a limiter; OR is an expander.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "revision sheet"
+        },
+        {
+          "id": "gst101-rev-09",
+          "prompt": "For more than three authors, a reference entry gives the first author plus",
+          "options": [
+            "et al.",
+            "ibid.",
+            "n.d.",
+            "[sic]"
+          ],
+          "correctIndex": 0,
+          "explanation": "Et al. means 'and others'.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "revision sheet"
+        },
+        {
+          "id": "gst101-rev-10",
+          "prompt": "A bibliography differs from a reference list because it contains",
+          "options": [
+            "everything consulted, whether cited or not",
+            "only the works cited",
+            "only books",
+            "only websites"
+          ],
+          "correctIndex": 0,
+          "explanation": "A reference list holds only cited works.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "revision sheet"
+        },
+        {
+          "id": "gst101-rev-11",
+          "prompt": "In 'If he had known, he would have come', the structure is the",
+          "options": [
+            "first conditional",
+            "second conditional",
+            "past perfect passive",
+            "third conditional"
+          ],
+          "correctIndex": 3,
+          "explanation": "If + had + past participle, would have + past participle.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "revision sheet"
+        },
+        {
+          "id": "gst101-rev-12",
+          "prompt": "Reading quickly to find one particular fact is",
+          "options": [
+            "skimming",
+            "scanning",
+            "study reading",
+            "SQ3R"
+          ],
+          "correctIndex": 1,
+          "explanation": "Scanning finds a fact; skimming gets the gist.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "revision sheet"
         }
       ]
     }

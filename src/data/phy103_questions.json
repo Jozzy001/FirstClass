@@ -17,7 +17,7 @@
             "−12.6°C and −8.9°C"
           ],
           "correctIndex": 0,
-          "explanation": "K = °C + 273.15. Freezing: −259.4+273.15 ≈ 13.75K ≈ 13.6K. Boiling: −252.9+273.15 ≈ 20.25K ≈ 20.1K.",
+          "explanation": "Using K = °C + 273 (the value this question uses): freezing −259.4 + 273 = 13.6 K, boiling −252.9 + 273 = 20.1 K. (With 273.15 the answers would be 13.75 K and 20.25 K.)",
           "source": "PHY103 June 2025, Q5"
         },
         {
@@ -2716,7 +2716,9 @@
           ],
           "correctIndex": 1,
           "explanation": "Mercury's key thermometric properties are being easily visible (I), expanding uniformly over a wide range (II), and not wetting/sticking to the glass (III) — its thermal conductivity (IV) isn't actually why it's chosen, since the thermometer works via volume expansion, not heat conduction speed.",
-          "source": "PHY103 June 2025, Q28"
+          "source": "PHY103 June 2025, Q28",
+          "needsReview": true,
+          "reviewNote": "Key is I, II and III, but mercury is also usually listed as a good conductor of heat (IV) in textbooks, so the key is doubtful and no option lists all four. Held for review. Also this question belongs in temperature-thermometry."
         },
         {
           "id": "phy103-qa-361",

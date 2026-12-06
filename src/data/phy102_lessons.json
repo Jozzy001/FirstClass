@@ -13,12 +13,14 @@
             "**Electric charge** is a basic property of matter, measured in **coulombs (C)**. There are two kinds, positive and negative. **Like charges repel** and **unlike charges attract**. **Electrostatics** is the study of charges at rest and the forces between them.",
             "**The atom.** In Rutherford's picture an atom has a tiny, dense, positive **nucleus** (protons and neutrons) with electrons moving around it. A neutral atom has equal numbers of protons and electrons, and that number is the **atomic number Z**. Protons and neutrons are about 1800 times heavier than an electron, so over 99.9% of the mass of an atom is in the nucleus.",
             "**Ions.** The nucleus stays in the centre, but outer electrons can be removed or added. An atom that **loses** electrons becomes a **positive ion**. An atom that **gains** electrons becomes a **negative ion**. In everyday charging only electrons move; the protons stay in the nucleus.",
-            "**Conductors, insulators and semiconductors.** In a **conductor** (metals, the human body) charge moves freely. In an **insulator** (rubber, wood, plastic) it cannot. A **semiconductor** lies in between."
+            "**Conductors, insulators and semiconductors.** In a **conductor** (metals, the human body) charge moves freely. In an **insulator** (rubber, wood, plastic) it cannot. A **semiconductor** lies in between.",
+            "**Charge of an ion.** The charge of an ion is the number of electrons lost or gained times e = 1.602 × 10⁻¹⁹ C. An atom that loses two electrons has two more protons than electrons, so it is a +2e ion: charge = 2 × 1.602 × 10⁻¹⁹ = **+3.204 × 10⁻¹⁹ C.** A body that **gains** electrons becomes **negatively** charged, because electrons carry negative charge."
           ],
           "keyPoints": [
             "Like charges repel; unlike charges attract.",
             "Atomic number Z = number of protons = number of electrons in a neutral atom.",
-            "Losing electrons gives a positive ion; gaining electrons gives a negative ion."
+            "Losing electrons gives a positive ion; gaining electrons gives a negative ion.",
+            "A charge of n electrons lost = +ne; n electrons gained = −ne (e = 1.602 × 10⁻¹⁹ C)."
           ],
           "exercises": [
             {
@@ -361,6 +363,68 @@
             "alt": "Two positively charged balls hang on threads from one point. Each ball has arrows for weight mg downward, tension T along the thread, and a horizontal repulsive force F outward. The threads make 15 degrees with the vertical.",
             "caption": "The three forces on each hanging ball"
           }
+        },
+        {
+          "id": "measurement-basics",
+          "title": "Units, graphs and accuracy in calculations",
+          "body": [
+            "**Use consistent SI units.** Before you put numbers into a formula, change every quantity to SI units (metres, kilograms, seconds, coulombs). For example 1 μC = 10⁻⁶ C and 1 cm = 10⁻² m. Consistent units prevent conversion mistakes, and they make sure the answer comes out in the correct unit (newtons, joules, volts and so on).",
+            "**Gradient of a straight-line graph.** The gradient (slope) is the **change in the vertical quantity divided by the change in the horizontal quantity.** What it means depends on the axes. On a graph of distance against time the gradient is speed. On a graph of V against I it is the resistance.",
+            "**Accuracy and precision.** **Accuracy** is how close a measurement is to the **true value.** **Precision** is how **consistent** (repeatable) the measurements are with each other. Readings can be precise but not accurate, for example when a meter has a zero error.",
+            "**Significant figures.** We quote an answer to the same number of significant figures as the least precise data. This shows the precision of the measurement and avoids claiming more certainty than the data allow. Writing 0.600 N says you trust three figures. It does not make the answer exactly correct."
+          ],
+          "keyPoints": [
+            "Convert all quantities to SI units before substituting.",
+            "Gradient = change in vertical quantity ÷ change in horizontal quantity.",
+            "Accuracy = closeness to the true value. Precision = repeatability of readings.",
+            "Significant figures show the precision of the data and avoid false certainty."
+          ],
+          "exercises": [
+            {
+              "prompt": "Accuracy is best described as:",
+              "options": [
+                "How repeatable the readings are",
+                "How close a reading is to the true value",
+                "How many digits the display shows",
+                "How fast the reading is taken"
+              ],
+              "correctIndex": 1,
+              "explanation": "Accuracy means closeness to the true value. Repeatability is precision."
+            },
+            {
+              "prompt": "Why do we convert all quantities to SI units before using a formula?",
+              "options": [
+                "It makes every answer a whole number",
+                "Formulas only work for kilograms",
+                "It avoids conversion errors and gives the answer in the correct unit",
+                "It removes the need to check the answer"
+              ],
+              "correctIndex": 2,
+              "explanation": "Consistent units prevent mistakes and make the final unit correct."
+            },
+            {
+              "prompt": "The gradient of a straight-line graph is:",
+              "options": [
+                "The area under the line",
+                "The value of the vertical quantity at the origin",
+                "The change in the vertical quantity divided by the change in the horizontal quantity",
+                "The largest value on the horizontal axis"
+              ],
+              "correctIndex": 2,
+              "explanation": "Gradient = rise ÷ run, and its meaning depends on what the axes show."
+            },
+            {
+              "prompt": "Why do we quote answers to a sensible number of significant figures?",
+              "options": [
+                "To make the answer exactly correct",
+                "To show a precision that matches the data and avoid false certainty",
+                "To decide the unit",
+                "To show how many steps were used"
+              ],
+              "correctIndex": 1,
+              "explanation": "The number of figures should match the precision of the measured data."
+            }
+          ]
         }
       ]
     },
@@ -376,12 +440,14 @@
             "A source charge Q creates an **electric field** in the space around it. Another charge placed in that field feels a force from the field. A charge does not exert a force on itself.",
             "**Definition.** The electric field strength is the force per unit positive test charge: **E = F/q₀**, measured in **N/C** (the same as V/m). The test charge is imagined so small that it does not disturb the source.",
             "**Point charge.** At a distance r from a point charge Q: **E = kQ/r² = Q/(4πε₀r²)**. The field points **away** from a positive charge and **towards** a negative charge. Since E ∝ 1/r², doubling the distance makes E four times smaller.",
-            "**Field lines** show the direction of the field. They start on positive charges and end on negative charges, and the closer together they are, the stronger the field. The force on a charge q in a field E is **F = qE**."
+            "**Field lines** show the direction of the field. They start on positive charges and end on negative charges, and the closer together they are, the stronger the field. The force on a charge q in a field E is **F = qE**.",
+            "**How E depends on the source.** Since E = kQ/r², the field is **directly proportional to the source charge Q.** If Q is tripled at the same distance, E triples. If r is tripled, E becomes nine times smaller."
           ],
           "keyPoints": [
             "E = F/q₀ (N/C) and E = kQ/r².",
             "Field points away from +, towards −.",
-            "Force on a charge in a field: F = qE."
+            "Force on a charge in a field: F = qE.",
+            "E ∝ Q (triple the charge, triple the field) and E ∝ 1/r²."
           ],
           "example": {
             "problem": "(a) What are the magnitude and direction of the electric field 2 cm from a fixed point charge of 3.0 × 10⁻¹⁰ C? (b) How far from the charge does the field drop to 20% of this value?",
@@ -1058,12 +1124,14 @@
             "**Electric potential** is the potential energy per unit positive charge: **V = U/q₀**, in **volts (V = J/C)**. For a point charge: **V = kQ/r**. Keep the **sign of Q**: positive charges give positive potential and negative charges give negative potential.",
             "Potential is a **scalar**, so there are no directions or angles. To find the potential at a point due to several charges, simply **add the individual potentials with their signs**: V = kQ₁/r₁ + kQ₂/r₂ + …",
             "**Dipole example (q₁ = +12 μC, q₂ = −12 μC, 10 cm apart).** Between the charges, 6 cm from q₁ and 4 cm from q₂: V = 9 × 10⁹ × 12 × 10⁻⁶ × (1/0.06 − 1/0.04) = −9 × 10⁵ V. At 4 cm to the left of q₁ (14 cm from q₂): V = 9 × 10⁹ × 12 × 10⁻⁶ × (1/0.04 − 1/0.14) = 1.93 × 10⁶ V. At a point 13 cm from both, the two terms cancel and V = 0.",
-            "Note that V = 0 does not mean E = 0. At the midpoint of a dipole the potential is zero but the field is not."
+            "Note that V = 0 does not mean E = 0. At the midpoint of a dipole the potential is zero but the field is not.",
+            "**Potential energy of a charge.** Charge times potential gives energy: **U = qV.** Coulombs × volts = joules, because 1 V = 1 J/C. A 5 μC charge at 200 V has U = (5 × 10⁻⁶)(200) = 1.0 × 10⁻³ J, and the answer is in **joules (J).**"
           ],
           "keyPoints": [
             "V = kQ/r (scalar, with sign).",
             "Add potentials algebraically; no angles.",
-            "V = 0 does not imply E = 0."
+            "V = 0 does not imply E = 0.",
+            "U = qV in joules (1 C × 1 V = 1 J)."
           ],
           "example": {
             "problem": "What is the electric potential at the centre of a square of side 1 m with corner charges 1.0 nC, −2.0 nC, 3.0 nC and −4.0 nC?",
@@ -1663,12 +1731,14 @@
             "A **dielectric** is an insulator placed between the plates of a capacitor. It keeps the plates close without touching, raises the voltage the capacitor can take before sparking (its **breakdown voltage**), and **multiplies the capacitance**.",
             "The factor is the **dielectric constant** κ, also called the relative permittivity ε_r = ε/ε₀. So **C = κC₀ = κε₀A/d = εA/d**.",
             "**Polarisation.** The charges in the dielectric shift slightly. An **induced charge** appears on its faces, with the opposite sign to the nearby plate charge. This cancels part of the plate charge, so the net surface charge is σ − σᵢ and the field falls from E₀ = σ/ε₀ to **E = E₀/κ = σ/(κε₀)**.",
-            "The induced charge density is **σᵢ = σ(1 − 1/κ)**. If the charge on the plates is fixed, the voltage also drops: V = V₀/κ."
+            "The induced charge density is **σᵢ = σ(1 − 1/κ)**. If the charge on the plates is fixed, the voltage also drops: V = V₀/κ.",
+            "**κ has no unit.** The dielectric constant κ = ε/ε₀ is a ratio of two permittivities, so it is a plain number (dimensionless). The permittivities ε and ε₀ themselves are measured in F/m."
           ],
           "keyPoints": [
             "C = κC₀ and κ = ε/ε₀.",
             "E = E₀/κ and σᵢ = σ(1 − 1/κ).",
-            "With fixed charge, V = V₀/κ."
+            "With fixed charge, V = V₀/κ.",
+            "κ = ε/ε₀ is dimensionless."
           ],
           "example": {
             "problem": "Two parallel plates of area 1.00 m² carry charges ±30 μC. A dielectric of permittivity ε = 1.5 × 10⁻¹¹ C²/(N·m²) fills the gap. Find (a) the electric field in the dielectric and (b) the induced charge per unit area.",
@@ -1843,12 +1913,14 @@
           "body": [
             "When a charged capacitor discharges through a resistor R, the voltage (and the charge) fall exponentially: **V = V₀e^(−t/RC)**. The **time constant** is **τ = RC**. After one time constant the voltage is down to e⁻¹ = 37% of V₀.",
             "To find the time, take logs: **t = RC ln(V₀/V)**. To find R from measurements: R = t/(C ln(V₀/V)).",
-            "**Voltmeter application.** A real voltmeter has a very large but finite resistance. A capacitor connected across it slowly leaks its charge through the voltmeter, so the voltage falls with time constant RC. Timing the fall gives R."
+            "**Voltmeter application.** A real voltmeter has a very large but finite resistance. A capacitor connected across it slowly leaks its charge through the voltmeter, so the voltage falls with time constant RC. Timing the fall gives R.",
+            "**Fractions left after whole time constants.** V = V₀e^(−t/RC), so after 1 time constant V = e⁻¹V₀ = **36.8%** (0.368); after 2 time constants V = e⁻²V₀ = **13.5%** (0.135); after 3, e⁻³ = **5.0%**. **Finding τ:** τ = RC, so for R = 2 kΩ and C = 5 μF, τ = 2000 × 5 × 10⁻⁶ = **0.010 s.** Change kΩ and μF to Ω and F first."
           ],
           "keyPoints": [
             "V = V₀e^(−t/RC); time constant τ = RC.",
             "t = RC ln(V₀/V).",
-            "After one time constant V = 0.37V₀."
+            "After one time constant V = 0.37V₀.",
+            "After 1τ: 36.8% left. After 2τ: 13.5% left. After 3τ: about 5%."
           ],
           "example": {
             "problem": "A voltmeter of high internal resistance is connected across a 15 μF capacitor charged to 430 V. After 8 s, with the source removed, the reading is 400 V. Find the internal resistance of the voltmeter.",
@@ -2094,12 +2166,14 @@
             "**Ohm's law:** at constant temperature the current through many conductors (called ohmic materials) is proportional to the voltage across them. **V = IR**, so **R = V/I**. The unit of resistance is the **ohm (Ω)**. Diodes and transistors do not follow a straight-line I-V law, so they are non-ohmic.",
             "The resistance of a wire depends on its shape and material: **R = ρL/A**. Here L is the length, A is the cross-sectional area and ρ is the **resistivity** of the material, in Ω·m. A longer wire has more resistance. A thicker wire has less.",
             "**Conductance** is the opposite of resistance: **G = 1/R**, measured in siemens (S). **Conductivity** is **σ = 1/ρ**, in S/m, and G = σA/L.",
-            "Watch the area. For a round wire, A = πd²/4 or πr². Doubling the diameter makes the area four times bigger, so the resistance falls to a quarter."
+            "Watch the area. For a round wire, A = πd²/4 or πr². Doubling the diameter makes the area four times bigger, so the resistance falls to a quarter.",
+            "**Scaling with R = ρL/A.** R is directly proportional to the length and inversely proportional to the area. If the cross-sectional area **doubles** (same length and material), the resistance is **halved.** If the length doubles, R doubles. Example: L = 2 m, A = 1 × 10⁻⁶ m², ρ = 1.7 × 10⁻⁸ Ω·m gives R = (1.7 × 10⁻⁸ × 2)/(1 × 10⁻⁶) = **0.034 Ω.**"
           ],
           "keyPoints": [
             "V = IR;  R = ρL/A;  G = 1/R;  σ = 1/ρ.",
             "Resistance rises with length and falls with area.",
-            "For a round wire A = πd²/4."
+            "For a round wire A = πd²/4.",
+            "Double the area: R halves. Double the length: R doubles."
           ],
           "example": {
             "problem": "Find the resistance of a copper wire 10 cm long and 0.15 × 10⁻² cm in diameter. The resistivity is 2.0 × 10⁻⁶ Ω·cm.",
@@ -2212,12 +2286,14 @@
             "A cell or battery has an **electromotive force (EMF), E**. This is the voltage it gives when no current is drawn. Real cells also have **internal resistance r**, so some energy is lost inside the cell.",
             "When a current I flows through an outside resistor R, the **terminal voltage** is **V = E − Ir**, and this is also **V = IR**. The current is **I = E/(R + r)**. The terminal voltage is always less than E when current flows.",
             "**Cells in series** (helping each other): E_eq = E₁ + E₂ + ..., r_eq = r₁ + r₂ + .... If one cell is turned round, its E is subtracted. **Identical cells in parallel** keep the same EMF, but the internal resistances combine in parallel, so r_eq = r/n for n cells.",
-            "Think of r as a small resistor hidden inside the battery, in series with the outside circuit."
+            "Think of r as a small resistor hidden inside the battery, in series with the outside circuit.",
+            "**What EMF means.** EMF is the **energy supplied per unit charge by the source** (joules per coulomb). The terminal voltage is the potential difference across the cell's terminals. It is smaller than the EMF when current flows, because some voltage is lost across the internal resistance (V = E − Ir)."
           ],
           "keyPoints": [
             "V = E − Ir = IR;  I = E/(R + r).",
             "Series cells: add E and r.",
-            "Identical cells in parallel: same E, smaller r (r/n)."
+            "Identical cells in parallel: same E, smaller r (r/n).",
+            "EMF = energy supplied per unit charge; terminal voltage drops under load."
           ],
           "example": {
             "problem": "A source of EMF 12 V and internal resistance 2 Ω is connected to an outside resistor of 4 Ω through an ideal ammeter. A voltmeter is placed across the cell terminals. What do the two meters read?",
@@ -2335,12 +2411,14 @@
             "Moving charge Q = It through a potential difference V does work **W = QV = VIt**. Using V = IR this is also **W = I²Rt = V²t/R**.",
             "**Power** is work per second: **P = VI = I²R = V²/R**, measured in watts (W). Choose the form that uses the two quantities you know.",
             "Electricity bills use the **kilowatt-hour**. 1 kWh = 1000 W × 3600 s = **3.6 × 10⁶ J**.",
-            "Because P = V²/R, if you double the voltage across a fixed resistor, the current doubles and the power becomes four times larger."
+            "Because P = V²/R, if you double the voltage across a fixed resistor, the current doubles and the power becomes four times larger.",
+            "**Energy used.** Energy = power × time: **E = Pt.** With P in watts and t in seconds, E is in **joules (J).** A 500 W heater that runs for 180 s uses 500 × 180 = 90 000 J. The kilowatt-hour is a common unit of energy, but the SI unit is the joule."
           ],
           "keyPoints": [
             "P = VI = I²R = V²/R.",
             "W = Pt; 1 kWh = 3.6 × 10⁶ J.",
-            "Doubling V on a fixed R gives four times the power."
+            "Doubling V on a fixed R gives four times the power.",
+            "E = Pt in joules (W × s = J)."
           ],
           "example": {
             "problem": "An electric heater works on 50 V and has a nichrome element of resistance 8 Ω. Find (a) the current and (b) the power rating.",
@@ -3496,12 +3574,14 @@
             "In an AC circuit the voltage and current vary with time like a sine wave: **v = V₀ sin(ωt)** and **i = I₀ sin(ωt)**. Here V₀ and I₀ are the **peak (maximum)** values, and **ω = 2πf = 2π/T** is the angular frequency. Nigerian mains is 50 Hz.",
             "Because the average of a sine wave over a cycle is zero, we use the **root-mean-square (rms)** value, which is the DC value that would give the same heating: **V_rms = V₀/√2 ≈ 0.707 V₀** and **I_rms = I₀/√2**.",
             "An AC voltmeter or ammeter reads the **rms** value. So a 120 V outlet really swings up to 120 × √2 = 170 V.",
-            "When an equation like v = 12 sin(500t) is given, read it as V₀ = 12 V and ω = 500 rad/s."
+            "When an equation like v = 12 sin(500t) is given, read it as V₀ = 12 V and ω = 500 rad/s.",
+            "**Period and angular frequency.** The period is **T = 1/f.** For Nigerian mains, f = 50 Hz gives T = 1/50 = **0.020 s.** The angular frequency is ω = 2πf = 2π × 50 = 100π ≈ **314 rad/s.** And a peak current of 10 A has I_rms = 10/√2 ≈ **7.07 A.**"
           ],
           "keyPoints": [
             "v = V₀ sin ωt;  ω = 2πf.",
             "V_rms = V₀/√2;  I_rms = I₀/√2.",
-            "Meters read rms values."
+            "Meters read rms values.",
+            "T = 1/f (50 Hz gives 0.020 s); ω = 2πf (50 Hz gives 314 rad/s)."
           ],
           "example": {
             "problem": "An AC voltmeter reads 120 V at a socket. What is the maximum potential difference at the outlet?",
@@ -4101,12 +4181,14 @@
             "When an electron falls from a higher level n_i to a lower level n_f, the atom gives out one photon. The photon energy is the difference of the two levels: **ΔE = E_i − E_f = 13.6(1/n_f² − 1/n_i²) eV**.",
             "The wavelength comes from the **Rydberg formula**: **1/λ = R(1/n_f² − 1/n_i²)**, with **R = 1.097 × 10⁷ m⁻¹**.",
             "Lines fall into **series**, named by the level they end on. **Lyman series:** n_f = 1, ultraviolet. **Balmer series:** n_f = 2, with n_i = 3, 4, 5 ..., which gives visible light. The **longest wavelength** in a series comes from the **smallest energy jump**, which is from the level next to n_f.",
-            "To raise an electron, the atom must absorb a photon of exactly the energy difference. For example, from n = 1 to n = 4 needs 13.6(1 − 1/16) = 12.75 eV."
+            "To raise an electron, the atom must absorb a photon of exactly the energy difference. For example, from n = 1 to n = 4 needs 13.6(1 − 1/16) = 12.75 eV.",
+            "**Why atoms give line spectra.** The energy levels of an atom are fixed, so only certain energy differences between allowed states are possible. Each jump gives out (or takes in) a photon of one exact energy, hf = ΔE. So an atom emits or absorbs only **particular frequencies**, which show up as sharp lines, not a continuous band of colours."
           ],
           "keyPoints": [
             "ΔE = 13.6(1/n_f² − 1/n_i²) eV;  1/λ = R(1/n_f² − 1/n_i²).",
             "Lyman: n_f = 1 (UV). Balmer: n_f = 2 (visible).",
-            "Longest wavelength = smallest jump in the series."
+            "Longest wavelength = smallest jump in the series.",
+            "Line spectrum: only certain energy differences are possible, so only certain photon frequencies appear."
           ],
           "example": {
             "problem": "The electron of a hydrogen atom drops from the fourth excited state to the first excited state. Find the energy and wavelength of the photon emitted.",
@@ -4705,12 +4787,14 @@
             "Some nuclei are unstable and decay by themselves, giving out **alpha (α, ⁴₂He)**, **beta-minus (β⁻, an electron)**, **beta-plus (β⁺, a positron)** or **gamma (γ)** rays. Decay is random for a single nucleus, but a large sample follows an exact pattern.",
             "The **half-life T½** is the time for half of the radioactive nuclei in a sample to decay. After n half-lives, **N = N₀(1/2)ⁿ**, where **n = t/T½**. In exponential form **N = N₀e^(−λt)**, with decay constant λ, and **T½ = ln2/λ = 0.693/λ**. The **mean life** is τ = 1/λ = T½/0.693.",
             "After 1 half-life, 1/2 remain. After 2, 1/4. After 3, 1/8. After 4, 1/16. After 5, 1/32.",
-            "The same fractions apply to the **activity** of the sample, since activity is proportional to the number of nuclei left."
+            "The same fractions apply to the **activity** of the sample, since activity is proportional to the number of nuclei left.",
+            "**Radioactivity** is the **spontaneous disintegration of unstable atomic nuclei, with emission of radiation.** It is different from fission, which is the splitting of a nucleus after it captures a neutron. **Irradiation and contamination** are not the same: **irradiation** is exposure to radiation, while **contamination** is the presence of radioactive material on or inside an object. An object that is only irradiated does not itself carry radioactive material, but a contaminated one does."
           ],
           "keyPoints": [
             "N = N₀(1/2)ⁿ, n = t/T½.",
             "T½ = 0.693/λ;  mean life τ = 1/λ.",
-            "Fractions left: 1/2, 1/4, 1/8, 1/16, 1/32 ..."
+            "Fractions left: 1/2, 1/4, 1/8, 1/16, 1/32 ...",
+            "Radioactivity = spontaneous disintegration of unstable nuclei. Irradiation = exposure; contamination = radioactive material present."
           ],
           "example": {
             "problem": "The activity of a radioactive sample drops to 1/16 of its initial value in 1 hour 20 minutes. What is its half-life?",

@@ -725,10 +725,12 @@
           "body": [
             "A function is continuous at x = c if you can draw it through c without lifting your pen. Three-step checklist: (1) f(c) is defined. (2) The limit as x → c exists (left = right). (3) The limit equals f(c).",
             "If any step fails, the function is discontinuous at c. A hole fails step 1 or 3, a jump fails step 2, and a vertical asymptote fails step 1.",
-            "Polynomials are continuous everywhere. Rational functions are continuous everywhere except where the denominator is 0."
+            "Polynomials are continuous everywhere. Rational functions are continuous everywhere except where the denominator is 0.",
+            "**Building continuous functions.** If f and g are continuous at c, then so are f + g, f − g, a constant multiple af and the product fg. The **quotient f/g is continuous wherever g(c) ≠ 0.** A composite function made of continuous functions is also continuous. This is why every polynomial is continuous everywhere, and why a rational function p(x)/q(x) is continuous wherever q(x) ≠ 0 (and has a break only where q(x) = 0)."
           ],
           "keyPoints": [
-            "Continuous: f(c) defined, limit exists, limit = f(c)."
+            "Continuous: f(c) defined, limit exists, limit = f(c).",
+            "Sum, difference, product of continuous functions are continuous; f/g is continuous wherever g ≠ 0."
           ],
           "example": {
             "problem": "g(x) = (x² − 9)/(x − 3) for x ≠ 3 and g(3) = 6. Is g continuous at x = 3?",
@@ -904,11 +906,13 @@
           "title": "Power rule, constant multiple and sum",
           "body": [
             "**Constant:** d/dx (c) = 0. **Power rule:** d/dx (xⁿ) = n xⁿ⁻¹ (bring down the power, reduce it by 1). **Constant multiple:** d/dx (a xⁿ) = a n xⁿ⁻¹. **Sum:** differentiate term by term.",
-            "Examples: y = −2x³ gives −6x². y = 3x^(1/2) gives (3/2)x^(−1/2) = 3/(2√x). y = 2x² + 4x gives 4x + 4."
+            "Examples: y = −2x³ gives −6x². y = 3x^(1/2) gives (3/2)x^(−1/2) = 3/(2√x). y = 2x² + 4x gives 4x + 4.",
+            "**Second derivative.** Differentiate the derivative once more to get the second derivative: **d²y/dx² = d/dx(dy/dx)**, also written f″(x). For y = x⁴: dy/dx = 4x³ and d²y/dx² = **12x².** For y = 3x⁵ + 4x⁴ − x²: dy/dx = 15x⁴ + 16x³ − 2x and d²y/dx² = 60x³ + 48x² − 2."
           ],
           "keyPoints": [
             "d(xⁿ) = n xⁿ⁻¹",
-            "The derivative of a constant is 0."
+            "The derivative of a constant is 0.",
+            "Second derivative: differentiate twice; x⁴ gives 4x³ then 12x²."
           ],
           "example": {
             "problem": "Differentiate y = 5x³ − 3x² + 7x − 2.",
@@ -960,7 +964,8 @@
           "title": "The chain rule",
           "body": [
             "The chain rule is for a function inside a function. Work from outside in: **dy/dx = (dy/du) × (du/dx)**. Differentiate the outside, then multiply by the derivative of the inside.",
-            "Example: y = 1/√(1 + x²) = (1 + x²)^(−1/2). Then dy/dx = −½(1 + x²)^(−3/2) · 2x = −x/(1 + x²)^(3/2)."
+            "Example: y = 1/√(1 + x²) = (1 + x²)^(−1/2). Then dy/dx = −½(1 + x²)^(−3/2) · 2x = −x/(1 + x²)^(3/2).",
+            "**Rewriting the answer in terms of y.** Some questions ask for a relation between dy/dx and y. For y = 5/(1 − x²)³ = 5(1 − x²)⁻³: dy/dx = 5(−3)(1 − x²)⁻⁴(−2x) = 30x/(1 − x²)⁴. Multiply by (1 − x²): (1 − x²) dy/dx = 30x/(1 − x²)³ = 6x × [5/(1 − x²)³] = **6xy.** Always look for the original y hiding inside your answer."
           ],
           "keyPoints": [
             "dy/dx = (dy/du) × (du/dx)"
@@ -1436,10 +1441,12 @@
           "title": "Optimisation (word problems)",
           "body": [
             "Steps: (1) Write the **constraint** (fixed perimeter, area, etc.) and solve for one variable. (2) Substitute into the quantity to maximise or minimise so that it depends on ONE variable. (3) Differentiate, set equal to 0 and solve. (4) Check with the second derivative.",
-            "Example (cylinder): total surface area 900 cm². Then 2πr² + 2πrh = 900, so h = 450/(πr) − r. The volume V = πr²h = 450r − πr³. dV/dr = 450 − 3πr² = 0 gives r² = 150/π, so r ≈ 6.91 cm. d²V/dr² = −6πr < 0, so it is a maximum. Vmax = 300r ≈ 2073 cm³."
+            "Example (cylinder): total surface area 900 cm². Then 2πr² + 2πrh = 900, so h = 450/(πr) − r. The volume V = πr²h = 450r − πr³. dV/dr = 450 − 3πr² = 0 gives r² = 150/π, so r ≈ 6.91 cm. d²V/dr² = −6πr < 0, so it is a maximum. Vmax = 300r ≈ 2073 cm³.",
+            "**Results worth remembering.** (1) Two numbers with a fixed sum S: the product x(S − x) is greatest when both numbers are S/2. For S = 20 the largest product is 10 × 10 = **100.** (2) A rectangle with fixed perimeter P: the sides add up to P/2, so the area x(P/2 − x) is greatest for a **square** of side P/4. For P = 40 the largest area is 10 × 10 = **100**, and for 100 m of fencing around all four sides the best rectangle is a 25 m square with area **625 m².** (3) A rectangle with fixed area has its **least perimeter when it is a square.** For example, with area 100 the perimeter 2(x + 100/x) is smallest at x = 10, giving 40."
           ],
           "keyPoints": [
-            "Constraint first, then one variable, then differentiate."
+            "Constraint first, then one variable, then differentiate.",
+            "Fixed perimeter: largest area is a square. Fixed area: smallest perimeter is a square. Fixed sum: largest product when the numbers are equal."
           ],
           "example": {
             "problem": "80 m of fencing is used for three sides of a rectangle against a wall. Find the largest area.",
@@ -1619,11 +1626,13 @@
           "body": [
             "Integration is **reverse differentiation**. If differentiating F(x) gives f(x), then ∫f(x) dx = F(x) + C.",
             "**+C** (the constant of integration) is needed for every indefinite integral. The derivative of any constant is 0, so we cannot know which constant was there.",
-            "An **indefinite** integral has no limits and its answer has + C. A **definite** integral has limits a and b and needs no + C."
+            "An **indefinite** integral has no limits and its answer has + C. A **definite** integral has limits a and b and needs no + C.",
+            "**Evaluating a definite integral.** Find the antiderivative F(x) (no +C needed), then compute **∫ₐᵇ f(x) dx = F(b) − F(a).** Example: ∫₀² (x² + 1) dx = [x³/3 + x] from 0 to 2 = (8/3 + 2) − 0 = **14/3.** Write roots as powers first: ∫₁⁴ √x dx = ∫₁⁴ x^(1/2) dx = [⅔x^(3/2)] from 1 to 4 = ⅔(8 − 1) = **14/3.** If the integrand is a constant, ∫6 dx = 6x + C, and a given value of I fixes C."
           ],
           "keyPoints": [
             "∫f(x) dx = F(x) + C",
-            "Indefinite: + C. Definite: limits, no + C."
+            "Indefinite: + C. Definite: limits, no + C.",
+            "Definite integral = F(b) − F(a); write √x as x^(1/2) before integrating."
           ],
           "example": {
             "problem": "I = ∫(15x² − 3x + 8) dx and I = 30 when x = 3. Find C.",
@@ -2084,6 +2093,65 @@
               ],
               "correctIndex": 0,
               "explanation": "Positive and negative parts would otherwise cancel."
+            }
+          ]
+        },
+        {
+          "id": "area-enclosed",
+          "title": "Area enclosed by a curve and the x-axis, or between two curves",
+          "body": [
+            "**Curve and the x-axis.** When a question says the area is **enclosed by a curve and the x-axis**, there are no limits given. Find them yourself: put y = 0 and solve for x. These x-intercepts are your limits a and b. Then integrate between them. Example: y = 4 − x² meets the axis where x = ±2, so A = ∫ from −2 to 2 of (4 − x²) dx = [4x − x³/3] = 16/3 + 16/3 = **32/3.**",
+            "Another case: y = 6x − x² = x(6 − x) meets the axis at x = 0 and x = 6. A = [3x² − x³/3] from 0 to 6 = 108 − 72 = **36.** If the curve lies below the axis, such as y = x² − 4x between x = 0 and 4, the integral is negative (−32/3), so the area is the positive value **32/3.**",
+            "**Between two curves.** Find where they meet by setting the two y-values equal. Then **A = ∫ₐᵇ [f(x) − g(x)] dx**, where f is the upper curve and g is the lower curve. Example: y = x² and y = 4 meet where x² = 4, so x = ±2. The line is above the curve, so A = ∫ from −2 to 2 of (4 − x²) dx = **32/3.**",
+            "Always sketch quickly to see which curve is on top. Integrating (upper − lower) gives the area between the two curves."
+          ],
+          "keyPoints": [
+            "Area enclosed by a curve and the x-axis: find the limits from y = 0.",
+            "Area between two curves: A = ∫ [upper − lower] dx, with limits where the curves meet.",
+            "Below-axis parts give negative integrals: take the positive value."
+          ],
+          "example": {
+            "problem": "Find the area enclosed by y = x² and y = 2x.",
+            "steps": [
+              "Meeting points: x² = 2x, so x(x − 2) = 0 and x = 0 or x = 2.",
+              "Between 0 and 2 the line y = 2x is above the curve y = x².",
+              "A = ∫₀² (2x − x²) dx = [x² − x³/3] from 0 to 2 = 4 − 8/3."
+            ],
+            "answer": "4/3 square units"
+          },
+          "exercises": [
+            {
+              "prompt": "How do you find the limits for the area enclosed by y = 4 − x² and the x-axis?",
+              "options": [
+                "Put x = 0",
+                "Put y = 0 and solve for x",
+                "Use x = 1 and x = 2",
+                "Differentiate the curve"
+              ],
+              "correctIndex": 1,
+              "explanation": "The curve meets the x-axis where y = 0. Those x-values (−2 and 2) are the limits."
+            },
+            {
+              "prompt": "The area enclosed by y = 6x − x² and the x-axis is:",
+              "options": [
+                "18",
+                "72",
+                "54",
+                "36"
+              ],
+              "correctIndex": 3,
+              "explanation": "The limits are 0 and 6. A = [3x² − x³/3] from 0 to 6 = 108 − 72 = 36."
+            },
+            {
+              "prompt": "The area between the curves y = x² and y = 4 is found from:",
+              "options": [
+                "∫ from 0 to 4 of (4 − x²) dx",
+                "∫ x² dx from 0 to 4",
+                "∫ from −2 to 2 of (4 − x²) dx",
+                "∫ from −4 to 4 of (4 − x²) dx"
+              ],
+              "correctIndex": 2,
+              "explanation": "The curves meet at x = ±2 and the line y = 4 is above the parabola, so integrate (upper − lower) = 4 − x² from −2 to 2, giving 32/3."
             }
           ]
         },
