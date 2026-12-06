@@ -1,0 +1,41 @@
+{
+  "courseCode": "MTH102",
+  "topics": [
+    {
+      "id": "functions",
+      "title": "Functions",
+      "notes": "A function gives every input exactly one output. The domain is the set of inputs, the co-domain is the set of allowed outputs and the range is the set of outputs actually produced. Two inputs may share an output, but one input can never give two outputs.\n\nLargest domain: assume all real numbers, then remove anything that breaks maths: division by zero (denominator ≠ 0) and even roots of negatives (inside ≥ 0). For the range, write y = f(x), make x the subject, then apply the domain rules to the y-expression. Example: f(x) = x² + 3 gives range y ≥ 3.\n\nEven functions satisfy f(−x) = f(x) (x², cos x); odd functions satisfy f(−x) = −f(x) (x³, sin x). A function is one-to-one if f(a) = f(b) forces a = b, onto if its range equals its co-domain, and bijective if it is both. The inverse f⁻¹ exists only for one-to-one functions: write y = f(x), swap x and y, solve for y. Know the exponential, logarithm, trig and hyperbolic identities, for example sin 2x = 2 sin x cos x.",
+      "keyFormula": "Range: y = f(x), make x the subject, apply domain rules to y"
+    },
+    {
+      "id": "limits-continuity",
+      "title": "Limits and Continuity",
+      "notes": "A limit asks what height the graph is heading towards as x approaches c; it ignores what happens exactly at c. The limit exists only when the left-hand and right-hand limits are equal, so a jump means no limit.\n\nChoose the method by the situation. If plugging in gives a number, you are done. If it gives 0/0, factor and cancel, or multiply by the conjugate when a square root is present. For x → ∞, divide top and bottom by the highest power of x, because terms like 1/x go to 0. For trig, use lim sin(kx)/(kx) = 1 as x → 0, so lim sin 3x / x = 3.\n\nA function is continuous at c if f(c) is defined, the limit exists and the limit equals f(c). Polynomials are continuous everywhere; rational functions are continuous except where the denominator is 0. To find unknown constants in a piecewise function, set the left and right values equal at each join. Example: 3x + 7 for x ≤ 4 and kx − 1 for x > 4 gives 4k − 1 = 19, so k = 5.",
+      "keyFormula": "lim x→0 sin x / x = 1"
+    },
+    {
+      "id": "derivatives",
+      "title": "Derivatives",
+      "notes": "The derivative is the slope of the tangent, or the instantaneous rate of change. From first principles, f′(x) = lim Δx→0 [f(x + Δx) − f(x)]/Δx; for f(x) = x² this gives 2x.\n\nRules: the derivative of a constant is 0; d/dx (xⁿ) = n xⁿ⁻¹; sums are differentiated term by term. Chain rule: dy/dx = (dy/du)(du/dx), working from outside in. Product rule: u v′ + v u′. Quotient rule: (v u′ − u v′)/v², keeping the order bottom × top′ − top × bottom′.\n\nFor implicit differentiation, differentiate every term and multiply each y-term by dy/dx, then collect and factor. Standard results: sin x → cos x, cos x → −sin x, tan x → sec²x, ln f → f′/f, e^f → f′ e^f, aˣ → aˣ ln a. Every trig function starting with c has a minus sign.",
+      "keyFormula": "dy/dx = (dy/du) × (du/dx)"
+    },
+    {
+      "id": "applications-of-derivatives",
+      "title": "Applications of Derivatives",
+      "notes": "For parametric equations use dy/dx = (dy/dt) ÷ (dx/dt) without eliminating t. The tangent at (x₁, y₁) is y − y₁ = m(x − x₁) with m = dy/dx, and the normal has gradient −1/m. Parallel lines have equal gradients, so to find where a tangent is parallel to a line, solve dy/dx = the line's gradient.\n\nStationary points occur where dy/dx = 0. Use d²y/dx²: negative means a local maximum, positive means a local minimum, and zero is inconclusive (check the sign of dy/dx either side). For optimisation, write the constraint, reduce the quantity to one variable, differentiate, set to 0 and confirm with the second derivative. Example: 80 m of fence on three sides gives a maximum area of 800 m² at x = 20 m.\n\nA function is increasing where dy/dx > 0 and decreasing where dy/dx < 0. To sketch a curve, find the intercepts, stationary points and their types, and the end behaviour, then draw a smooth curve.",
+      "keyFormula": "d²y/dx² < 0 maximum, > 0 minimum"
+    },
+    {
+      "id": "integration",
+      "title": "Integration",
+      "notes": "Integration is reverse differentiation: ∫f(x) dx = F(x) + C. The constant C is needed for every indefinite integral because the derivative of a constant is 0. Definite integrals have limits and need no C.\n\nStandard integrals: ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C (n ≠ −1), ∫sin x dx = −cos x + C, ∫cos x dx = sin x + C, ∫sec²x dx = tan x + C, ∫eˣ dx = eˣ + C, ∫1/x dx = ln|x| + C. For f(ax + b), integrate as normal and divide by a.\n\nFor a fraction with a factorisable denominator, use partial fractions (divide first if the top degree is not smaller). For a product of different types of function use integration by parts, ∫u dv = uv − ∫v du, choosing u as the part that simplifies when differentiated. For xⁿ times something, apply the method n times; for example ∫x² eˣ dx = eˣ(x² − 2x + 2) + C.",
+      "keyFormula": "∫u dv = uv − ∫v du"
+    },
+    {
+      "id": "areas-volumes",
+      "title": "Areas and Volumes",
+      "notes": "The area under a curve above the x-axis between x = a and x = b is A = ∫ₐᵇ y dx = F(b) − F(a). Example: under y = 2x² + 6x + 5 from 1 to 4 the area is 102 square units. Area below the x-axis comes out negative, so split the integral at the x-intercepts and take the positive value of each part.\n\nWhen a region is spun 360° about the x-axis, each slice is a disc of volume π y² dx, so V = π∫ₐᵇ y² dx. About the y-axis, V = π∫ x² dy with y-limits. Example: y = x from 0 to 3 about the x-axis gives V = π∫₀³ x² dx = 9π, which matches the cone formula (1/3)πr²h.",
+      "keyFormula": "A = ∫ₐᵇ y dx;  V = π∫ₐᵇ y² dx"
+    }
+  ]
+}

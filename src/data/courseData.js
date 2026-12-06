@@ -1,4 +1,4 @@
-import { ENS211 } from './ens211_meta.js'
+import { GET101 } from './get101_meta.js'
 import catalog from './generated/catalog.json'
 
 // Course content is split in two so the first page load stays light:
@@ -11,8 +11,22 @@ import catalog from './generated/catalog.json'
 //
 // To add a course: put <code>_notes.json and <code>_questions.json (and optionally
 // <code>_lessons.json) in this folder, then add one entry to META below.
+//
+// A course can share another course's content with `contentFrom: '<CODE>'` (for example GST112 is the
+// Actuarial Science code for GST102's syllabus). It then uses that course's topics, notes, lessons and
+// questions (so edits to the source course flow through, nothing is duplicated), while progress, results,
+// drafts and CGPA stay under its own course code, because every screen keys them by course.code.
+//
+// An alias can also take only part of the source course: `topics: ['id', ...]` keeps just those topic
+// ids (in the order listed). CHM111 and CHM122 are the first-semester and second-semester halves of the
+// CHM101 content this way. Practice, tests, lesson progress and weak topics all work from the course's
+// own topic list, so a subset course never shows or tests the other half. Every id listed must exist
+// in the source course (checked by scripts/check-aliases.mjs and by the e2e course tests).
 function buildCourseTopics(code) {
-  return (catalog[code]?.topics || []).map((t, index) => ({
+  const only = META[code]?.topics
+  const all = catalog[contentCodeOf(code)]?.topics || []
+  const chosen = only ? only.map((id) => all.find((t) => t.id === id)).filter(Boolean) : all
+  return chosen.map((t, index) => ({
     id: t.id,
     title: t.title,
     isFree: index === 0, // first topic free, matches the freemium model
@@ -20,11 +34,23 @@ function buildCourseTopics(code) {
   }))
 }
 
+/** The course whose content files this course uses (itself unless META says contentFrom). */
+export function contentCodeOf(code) {
+  return META[code]?.contentFrom || code
+}
+
 const META = {
   PHY101: {
     code: 'PHY101',
     title: 'Elementary/General Physics I',
     faculty: 'Sciences',
+    creditUnits: 2
+  },
+  PHY102: {
+    code: 'PHY102',
+    title: 'General Physics II — Electricity, Magnetism & Modern Physics',
+    faculty: 'Sciences',
+    // creditUnits is a placeholder: confirm against the department handbook before CGPA is relied on
     creditUnits: 2
   },
   PHY103: {
@@ -44,6 +70,26 @@ const META = {
     title: 'General Chemistry I',
     faculty: 'Sciences',
     creditUnits: 2
+  },
+  // UNIBEN General Chemistry I and II share the CHM101 content (Jozzy's General Chemistry Study Guide and
+  // the CHM101 past-question bank), split by semester following the guide's chapter tags.
+  CHM111: {
+    code: 'CHM111',
+    title: 'General Chemistry I',
+    faculty: 'Sciences',
+    creditUnits: 3,
+    contentFrom: 'CHM101',
+    topics: ['mole-stoichiometry', 'atomic-structure', 'chemical-bonding', 'gas-laws', 'periodic-trends', 'group-chemistry']
+  },
+  CHM122: {
+    code: 'CHM122',
+    title: 'General Chemistry II',
+    faculty: 'Sciences',
+    // UNIBEN lists CHM 122 as 3 units for B.Sc. Chemistry but 2 units for Industrial Chemistry. 3 is used
+    // here; confirm against the student's department handbook before CGPA is relied on.
+    creditUnits: 3,
+    contentFrom: 'CHM101',
+    topics: ['redox-electrochemistry', 'acids-bases', 'colligative-properties', 'chemical-equilibrium', 'nuclear-chemistry']
   },
   CHM107: {
     code: 'CHM107',
@@ -111,11 +157,59 @@ const META = {
     faculty: 'General Studies',
     // title is from the exam paper heading; creditUnits intentionally not set yet
   },
-  [ENS211.code]: {
-    code: ENS211.code,
-    title: ENS211.title,
-    faculty: ENS211.faculty,
-    creditUnits: ENS211.creditUnits,
+  GST111: {
+    code: 'GST111',
+    title: 'Communication in English',
+    faculty: 'General Studies',
+    contentFrom: 'GST101' // UNIBEN's older papers call this course GST 111 "Use of English and Library"; same syllabus as GST101; creditUnits intentionally not set yet
+  },
+  GST122: {
+    code: 'GST122',
+    title: 'Nigerian Peoples and Culture',
+    faculty: 'General Studies',
+    contentFrom: 'GST102' // UNIBEN's past papers (2013-2019) call this course GST 122; same syllabus as GST102; creditUnits intentionally not set yet
+  },
+  GST123: {
+    code: 'GST123',
+    title: 'History and Philosophy of Science and Technology',
+    faculty: 'General Studies',
+    // title and code are from the UNIBEN past papers and the UNIBEN course list; creditUnits intentionally not set yet
+  },
+  GST112: {
+    code: 'GST112',
+    title: 'Nigerian Peoples and Culture',
+    faculty: 'General Studies',
+    contentFrom: 'GST102' // same syllabus as GST102 (Actuarial Science code); creditUnits intentionally not set yet
+  },
+  GST121: {
+    code: 'GST121',
+    title: 'Peace and Conflict Resolution',
+    faculty: 'General Studies',
+    // UNIBEN code (waeup.uniben.edu: GST121 Peace Studies and Conflicts Resolution); credit units not set yet
+  },
+  EDF101: {
+    code: 'EDF101',
+    title: 'History of Education',
+    faculty: 'Education',
+    // built from the student's easy summary note; course code and credit units are placeholders still to be confirmed
+  },
+  GST124: {
+    code: 'GST124',
+    title: 'Philosophy and Logic',
+    faculty: 'General Studies',
+    // PLACEHOLDER code GST124 (UNIBEN's real code for this course is not confirmed); credit units not set
+  },
+  MTH102: {
+    code: 'MTH102',
+    title: 'Calculus',
+    faculty: 'Sciences',
+    // built from the student's easy summary note ("100 Level Calculus"); course code and credit units are placeholders still to be confirmed
+  },
+  [GET101.code]: {
+    code: GET101.code,
+    title: GET101.title,
+    faculty: GET101.faculty,
+    creditUnits: GET101.creditUnits,
     // built from the lecture text; the question bank is generated from it (not past questions)
   }
 }
@@ -138,7 +232,7 @@ export function getAllCourses() {
 // ---- lazy content ---------------------------------------------------------------------------
 const notesFiles = import.meta.glob('./*_notes.json')
 const questionFiles = import.meta.glob('./*_questions.json')
-const pick = (files, code, kind) => files[`./${code.toLowerCase()}_${kind}.json`]
+const pick = (files, code, kind) => files[`./${contentCodeOf(code).toLowerCase()}_${kind}.json`]
 
 const cache = { notes: new Map(), questions: new Map() }
 

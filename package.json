@@ -7,7 +7,7 @@
     "build-indexes": "node scripts/build-indexes.mjs",
     "predev": "node scripts/build-indexes.mjs",
     "dev": "vite",
-    "prebuild": "node scripts/build-indexes.mjs",
+    "prebuild": "node scripts/build-indexes.mjs && node scripts/check-aliases.mjs",
     "build": "vite build",
     "preview": "vite preview"
   },

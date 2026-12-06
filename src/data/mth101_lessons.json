@@ -354,7 +354,12 @@
        "correctIndex": 0,
        "explanation": "a ∗ e = e ∗ a = a for every a, with one fixed e."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig7.png",
+      "alt": "Table of a ∗ b = a + b − 2 on S = {2, 3, 5, 7}; nine results (shown in red) are not in S, so S is not closed.",
+      "caption": "Closure table (Example 4.9)"
+     }
     },
     {
      "id": "closure",
@@ -840,7 +845,12 @@
        "correctIndex": 0,
        "explanation": "Their intersection is empty."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig8.png",
+      "alt": "Two-circle Venn diagram of A = {a, b, c, d, e} and B = {b, c, f, g}: a, d, e only in A, b and c in both, f and g only in B.",
+      "caption": "A ∩ B and A ∪ B (Example 3.11)"
+     }
     },
     {
      "id": "count2",
@@ -908,7 +918,12 @@
        "correctIndex": 1,
        "explanation": "42 = 26 + 28 − n(both)."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig9.png",
+      "alt": "Venn diagram with Chemistry only 10, both 15, Physics only 11, and 4 outside both circles, total 40.",
+      "caption": "Venn diagram for two sets (Example 3.13)"
+     }
     },
     {
      "id": "count3",
@@ -1694,7 +1709,12 @@
        "correctIndex": 1,
        "explanation": "(3/5 − 8/5) ÷ (9/4) = (−1) × 4/9."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig10.png",
+      "alt": "Right triangles with sides 1, 1, √2 (angles 45°, 45°) and 1, √3, 2 (angles 30°, 60°), with the sine, cosine and tangent values.",
+      "caption": "The two special triangles"
+     }
     },
     {
      "id": "pyth",
@@ -1750,7 +1770,12 @@
        "correctIndex": 0,
        "explanation": "Rearrange sin²θ + cos²θ = 1."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig11.png",
+      "alt": "Right triangle with hypotenuse 1, opposite side sin θ and adjacent side cos θ, so sin²θ + cos²θ = 1.",
+      "caption": "Pythagoras gives sin²θ + cos²θ = 1"
+     }
     },
     {
      "id": "prove",
@@ -2224,7 +2249,12 @@
        "correctIndex": 1,
        "explanation": "tan of the sum = (1/2 + 1/3)/(1 − 1/6) = 1."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig12.png",
+      "alt": "Graphs of sin⁻¹x (range −π/2 to π/2), cos⁻¹x (range 0 to π) and tan⁻¹x (between −π/2 and π/2), with the points (√3/2, π/3) and (−1/2, 2π/3) marked.",
+      "caption": "Principal values of the inverse functions"
+     }
     },
     {
      "id": "trig-prac",
@@ -2283,7 +2313,12 @@
        "correctIndex": 0,
        "explanation": "sin(45° + 30°) = (√2/2)(√3/2) + (√2/2)(1/2)."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig30.png",
+      "alt": "Graph of sin x for 0° to 360° with the line y = −1/2; sin x = 1 at 90° and sin x = −1/2 at 210° and 330°.",
+      "caption": "Solving 2sin²x − sin x − 1 = 0 (question 5)"
+     }
     }
    ]
   },
@@ -2357,7 +2392,12 @@
        "correctIndex": 3,
        "explanation": "(2 − 4) + (−3 − 6)i."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig13.png",
+      "alt": "Argand diagram showing z = −1 + i and its conjugate −1 − i as mirror images in the real axis.",
+      "caption": "Roots of x² + 2x + 2 = 0 (Example 1)"
+     }
     },
     {
      "id": "division",
@@ -2539,7 +2579,12 @@
        "correctIndex": 0,
        "explanation": "Moduli multiply; arguments add."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig14.png",
+      "alt": "Argand diagram with z₁ (r = 2, θ = π/3), z₂ (r = √2, θ = π/4) and their product (r = 2√2, θ = 7π/12).",
+      "caption": "Multiplying in polar form"
+     }
     },
     {
      "id": "demoivre",
@@ -2596,7 +2641,12 @@
        "correctIndex": 1,
        "explanation": "De Moivre's theorem."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig15.png",
+      "alt": "Argand diagram of the powers of 1 + i for n = 0 to 8, each turning 45° and growing by √2, ending at 16 on the real axis.",
+      "caption": "Powers of 1 + i and (1 + i)⁸ = 16"
+     }
     },
     {
      "id": "powers",
@@ -2725,7 +2775,12 @@
        "correctIndex": 2,
        "explanation": "Add 2πk first, then divide by n."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig16.png",
+      "alt": "Two circles: the four roots of z⁴ = −1 at π/4, 3π/4, 5π/4, 7π/4 on the unit circle, and the three cube roots of 8 at 0, 2π/3, 4π/3 on a circle of radius 2.",
+      "caption": "Roots are equally spaced on a circle"
+     }
     },
     {
      "id": "rooteq",
@@ -2780,7 +2835,12 @@
        "correctIndex": 2,
        "explanation": "z = (w − 1)/(w + 1) with w = cis(2πk/5)."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig17.png",
+      "alt": "The five roots of w⁵ = 1 equally spaced on the unit circle, 72° apart, starting at w₀ = 1.",
+      "caption": "Fifth roots of unity (Example 13)"
+     }
     },
     {
      "id": "euler",
@@ -2852,7 +2912,12 @@
        "correctIndex": 2,
        "explanation": "Multiply the top and bottom by 1 − i√3: (2 + 2i√3)/4."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig18.png",
+      "alt": "Unit circle showing e^(iθ) = cos θ + i sin θ with its cosine and sine projections, and the points 1, i and e^(iπ) = −1.",
+      "caption": "Euler's formula on the unit circle"
+     }
     }
    ]
   },
@@ -2950,7 +3015,12 @@
        "correctIndex": 1,
        "explanation": "It matches n!/(n − r)! with n = 20 and r = 14."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig19.png",
+      "alt": "Tree diagram of the 6 arrangements of A, B and C: 3 choices, then 2, then 1, giving 3 × 2 × 1 = 6.",
+      "caption": "Counting arrangements with a tree"
+     }
     },
     {
      "id": "repeat",
@@ -3158,7 +3228,12 @@
        "correctIndex": 3,
        "explanation": "Each power of −b alternates sign."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig20.png",
+      "alt": "Pascal's triangle for n = 0 to 6, with 10 and 10 in row 5 highlighted above 20 in row 6.",
+      "caption": "Pascal's triangle"
+     }
     },
     {
      "id": "binom-ex",
@@ -3476,7 +3551,12 @@
        "correctIndex": 2,
        "explanation": "x² − 5x + 6 = (x − 2)(x − 3), and a U-shape is negative between its roots."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig21.png",
+      "alt": "Graph of y = 2x² − 5x − 7 with roots −1 and 7/2 and minimum (5/4, −81/8); the graph is above the axis for x ≤ −1 and x ≥ 7/2.",
+      "caption": "Graph for Example 1.4"
+     }
     },
     {
      "id": "complete",
@@ -3534,7 +3614,12 @@
        "correctIndex": 1,
        "explanation": "y = (x − 2)² − 1."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig22.png",
+      "alt": "Graph of y = 3x² − 4x − 4 with roots −2/3 and 2 and turning point (2/3, −16/3); the graph is below the axis between the roots.",
+      "caption": "Graph for Example 1.3"
+     }
     },
     {
      "id": "onegraph",
@@ -3712,7 +3797,12 @@
        "correctIndex": 0,
        "explanation": "An absolute value cannot be negative."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig23.png",
+      "alt": "Graph of y = |4x + 7| with the line y = 12; the graph lies below the line for −19/4 < x < 5/4.",
+      "caption": "Graph for Example 1.6(b)"
+     }
     },
     {
      "id": "modfrac",
@@ -3887,7 +3977,12 @@
        "correctIndex": 3,
        "explanation": "D = k² − 36 = 0, so k = 6 or −6."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig24.png",
+      "alt": "Three upward parabolas: D > 0 cuts the x-axis twice, D = 0 touches it once, D < 0 stays above it.",
+      "caption": "The three cases of the discriminant"
+     }
     },
     {
      "id": "roots",
@@ -4474,7 +4569,12 @@
        "correctIndex": 3,
        "explanation": "There are 8 terms, so 7d = 21 and d = 3."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig25.png",
+      "alt": "Points of an AP with terms −3, 0, 3, 6, 9, 12, 15, 18 lying on a straight line, each step adding 3.",
+      "caption": "Six arithmetic means between −3 and 18"
+     }
     },
     {
      "id": "ap-ex",
@@ -4811,7 +4911,12 @@
        "correctIndex": 3,
        "explanation": "rⁿ → 0 only when |r| < 1."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig26.png",
+      "alt": "Left: bar chart of the GP 3, 6, 12, ..., 384 with r = 2 growing. Right: partial sums of 1 + 1/2 + 1/4 + ... settling at S∞ = 2.",
+      "caption": "Diverging and converging GPs"
+     }
     },
     {
      "id": "gp-ex",
@@ -4910,7 +5015,12 @@
        "correctIndex": 0,
        "explanation": "100 × 0.97¹² = 69.38."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig27.png",
+      "alt": "Curve of value 50,000 × 0.8ⁿ falling year by year, with the point n = 6 years, N13,107.20 marked.",
+      "caption": "Depreciation at 20% a year (Example 2.23)"
+     }
     },
     {
      "id": "gp-prac",
@@ -5105,7 +5215,12 @@
        "correctIndex": 0,
        "explanation": "If the series converged, Uₙ would tend to 0."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig28.png",
+      "alt": "Partial sums 1/2, 2/3, 3/4, 4/5, ... of Σ 1/[r(r + 1)] rising towards the limit 1.",
+      "caption": "Partial sums Sₙ = n/(n + 1) (Example 2.3.1)"
+     }
     },
     {
      "id": "thms",
@@ -5403,7 +5518,12 @@
        "correctIndex": 2,
        "explanation": "Find f(0), f′(0), f″(0), ... then use the formula."
       }
-     ]
+     ],
+     "figure": {
+      "file": "mth101-fig29.png",
+      "alt": "Graph of sin x with the Maclaurin polynomials x, x − x³/3! and x − x³/3! + x⁵/5!, which hug sin x for longer as terms are added.",
+      "caption": "Maclaurin polynomials for sin x"
+     }
     },
     {
      "id": "maclaurin2",

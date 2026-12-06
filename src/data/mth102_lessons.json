@@ -1,0 +1,2208 @@
+{
+  "courseCode": "MTH102",
+  "topics": [
+    {
+      "id": "functions",
+      "intro": "This topic explains what a function is and how to find its domain, range, type and inverse. It also gives the formulas from algebra and trigonometry that you must know for the rest of calculus.",
+      "keyFormula": "Range: y = f(x), make x the subject, apply domain rules to y",
+      "sections": [
+        {
+          "id": "function-idea",
+          "title": "What is a function?",
+          "body": [
+            "Think of a function as a vending machine. You put in an input (x) and it gives exactly one output (y).",
+            "**Domain** is all the allowed inputs (x-values). **Co-domain** is all the outputs the machine is allowed to give. **Range** is the outputs you actually get, which is a part of the co-domain.",
+            "**Two golden rules.** (1) Every input must have an output. (2) Every input has only ONE output. Two different inputs may share the same output, but one input can never give two outputs.",
+            "Example: a→1, b→2, c→4, d→4 is a function (c and d sharing 4 is fine). If w→1, z→10 and y has no arrow, it is not a function because y has no image. If x₁ points to both y₀ and y₂, it is not a function because one input gives two outputs."
+          ],
+          "keyPoints": [
+            "Domain = inputs, range = outputs actually produced, co-domain = outputs allowed.",
+            "Every input has exactly one output; different inputs may share an output."
+          ],
+          "example": {
+            "problem": "f(x) = 3x − 4 has domain {−2, −1, 0, 1, 2}. Find the range.",
+            "steps": [
+              "f(−2) = 3(−2) − 4 = −10.",
+              "f(−1) = −7, f(0) = −4, f(1) = −1.",
+              "f(2) = 3(2) − 4 = 2."
+            ],
+            "answer": "Range = {−10, −7, −4, −1, 2}"
+          },
+          "exercises": [
+            {
+              "prompt": "Which of these is NOT a function?",
+              "options": [
+                "x₁ points to both y₀ and y₂",
+                "a→1, b→2, c→4, d→4",
+                "p→5, q→6, r→5",
+                "m→a, n→b, o→c"
+              ],
+              "correctIndex": 0,
+              "explanation": "One input (x₁) gives two outputs, which breaks golden rule 2. Sharing an output (as in the other options) is allowed.",
+              "hint": "Count the arrows leaving each input."
+            },
+            {
+              "prompt": "If f(x) = 3x − 4 and f(x) = 5, what is x?",
+              "options": [
+                "1",
+                "3",
+                "9",
+                "5/3"
+              ],
+              "correctIndex": 1,
+              "explanation": "3x − 4 = 5, so 3x = 9 and x = 3.",
+              "hint": "Add 4 to both sides first."
+            },
+            {
+              "prompt": "For f(x) = 3x − 4, what is f(−2)?",
+              "options": [
+                "−2",
+                "2",
+                "−10",
+                "−8"
+              ],
+              "correctIndex": 2,
+              "explanation": "f(−2) = 3(−2) − 4 = −6 − 4 = −10."
+            }
+          ],
+          "figure": {
+            "file": "mth102-mapping.png",
+            "alt": "Mapping diagram: inputs a, b, c, d on the left and outputs 1, 2, 4 on the right; 3 is unused.",
+            "caption": "A function gives every input exactly one output"
+          }
+        },
+        {
+          "id": "domain",
+          "title": "Largest possible domain",
+          "body": [
+            "Start by assuming all real numbers work, then remove anything that breaks maths. Only two things break.",
+            "Division by zero | the denominator must not be 0 | 2/(x − 4) needs x ≠ 4",
+            "Even root of a negative number | the inside of the root must be ≥ 0 | √(x − 3) needs x ≥ 3",
+            "Also 1/x needs x ≠ 0, and √(1 − x²) needs 1 − x² ≥ 0, so −1 ≤ x ≤ 1. Polynomials like 2x are defined for all real x."
+          ],
+          "keyPoints": [
+            "Never divide by zero.",
+            "Never take an even root of a negative number."
+          ],
+          "example": {
+            "problem": "Find the largest domain of f(x) = √(1 − x²).",
+            "steps": [
+              "The inside of the root must be at least 0: 1 − x² ≥ 0.",
+              "So x² ≤ 1.",
+              "This means −1 ≤ x ≤ 1."
+            ],
+            "answer": "−1 ≤ x ≤ 1"
+          },
+          "exercises": [
+            {
+              "prompt": "What is the largest domain of f(x) = 2/(x − 4)?",
+              "options": [
+                "x ≥ 4",
+                "x > 4",
+                "All real x except x = 0",
+                "All real x except x = 4"
+              ],
+              "correctIndex": 3,
+              "explanation": "Only x = 4 makes the denominator zero."
+            },
+            {
+              "prompt": "What is the largest domain of f(x) = √(x − 3)?",
+              "options": [
+                "x ≥ 3",
+                "x > 3",
+                "x ≤ 3",
+                "x ≠ 3"
+              ],
+              "correctIndex": 0,
+              "explanation": "We need x − 3 ≥ 0, so x ≥ 3. Note that √0 = 0 is fine."
+            },
+            {
+              "prompt": "What is the largest domain of f(x) = 1/√(x − 2)?",
+              "options": [
+                "x ≥ 2",
+                "x > 2",
+                "x ≠ 2",
+                "x ≤ 2"
+              ],
+              "correctIndex": 1,
+              "explanation": "The root needs x − 2 ≥ 0 and it is also in the denominator, so it cannot be 0. Hence x − 2 > 0.",
+              "hint": "Two rules apply at once here."
+            }
+          ]
+        },
+        {
+          "id": "range",
+          "title": "Range of a function",
+          "body": [
+            "To find the range, use three steps. (1) Write y = f(x). (2) Make x the subject of the equation. (3) Apply the domain rules to the y-expression you get.",
+            "Example: f(x) = x² + 3. Then x² = y − 3, so x = ±√(y − 3). We need y − 3 ≥ 0, so the range is y ≥ 3.",
+            "Example: f(x) = 3x² − 2x + 1. Write 3x² − 2x + (1 − y) = 0 and use the quadratic formula: x = (2 ± √(12y − 8))/6. We need 12y − 8 ≥ 0, so the range is y ≥ 2/3."
+          ],
+          "keyPoints": [
+            "Range steps: y = f(x), make x the subject, apply domain rules to y."
+          ],
+          "example": {
+            "problem": "Find the range of f(x) = (1 + x)/(1 − x).",
+            "steps": [
+              "y(1 − x) = 1 + x, so y − yx = 1 + x.",
+              "yx + x = y − 1, so x(y + 1) = y − 1.",
+              "x = (y − 1)/(y + 1). The denominator must not be 0."
+            ],
+            "answer": "Range: y ≠ −1"
+          },
+          "exercises": [
+            {
+              "prompt": "What is the range of f(x) = x² + 3?",
+              "options": [
+                "y ≥ 0",
+                "y ≤ 3",
+                "y ≥ 3",
+                "All real numbers"
+              ],
+              "correctIndex": 2,
+              "explanation": "x² ≥ 0, so x² + 3 ≥ 3."
+            },
+            {
+              "prompt": "What is the range of f(x) = 5 − x²?",
+              "options": [
+                "y ≥ 5",
+                "y ≥ 0",
+                "y ≠ 5",
+                "y ≤ 5"
+              ],
+              "correctIndex": 3,
+              "explanation": "Since x² ≥ 0, the output 5 − x² is at most 5."
+            },
+            {
+              "prompt": "What is the range of f(x) = 1/(x − 1)?",
+              "options": [
+                "y ≠ 0",
+                "y ≠ 1",
+                "All real numbers",
+                "y > 0"
+              ],
+              "correctIndex": 0,
+              "explanation": "y = 1/(x − 1) gives x = 1 + 1/y, which needs y ≠ 0."
+            }
+          ]
+        },
+        {
+          "id": "even-odd",
+          "title": "Even, odd, increasing and decreasing functions",
+          "body": [
+            "Replace x by −x and simplify. If f(−x) = f(x) the function is **even** and its graph is a mirror image about the y-axis (examples: x², cos x, x sin x). If f(−x) = −f(x) the function is **odd** and its graph turns onto itself after a half-turn about the origin (examples: x³, sin x, tan x). Most functions are neither.",
+            "Read a graph from left to right. **Increasing**: y goes up as x goes up. **Decreasing**: y goes down. \"Strictly\" means it never stays flat.",
+            "Proof for f(x) = x² on (0, ∞): take a < b. Then f(b) − f(a) = b² − a² = (b − a)(b + a). Both factors are positive, so f(b) > f(a): strictly increasing. On (−∞, 0) the factor (b + a) is negative, so the product is negative: strictly decreasing."
+          ],
+          "keyPoints": [
+            "Even: f(−x) = f(x). Odd: f(−x) = −f(x).",
+            "Strictly increasing: a < b gives f(a) < f(b)."
+          ],
+          "example": {
+            "problem": "Show that f(x) = x sin x is even.",
+            "steps": [
+              "f(−x) = (−x) sin(−x).",
+              "But sin(−x) = −sin x, so f(−x) = (−x)(−sin x).",
+              "This equals x sin x = f(x)."
+            ],
+            "answer": "f(−x) = f(x), so f is even"
+          },
+          "exercises": [
+            {
+              "prompt": "Which of these is an odd function?",
+              "options": [
+                "f(x) = x²",
+                "f(x) = x³",
+                "f(x) = cos x",
+                "f(x) = x sin x"
+              ],
+              "correctIndex": 1,
+              "explanation": "(−x)³ = −x³, so f(−x) = −f(x). The others are even."
+            },
+            {
+              "prompt": "Is f(x) = x² + x even, odd, or neither?",
+              "options": [
+                "Even",
+                "Odd",
+                "Neither",
+                "Both"
+              ],
+              "correctIndex": 2,
+              "explanation": "f(−x) = x² − x, which is neither x² + x nor −(x² + x)."
+            },
+            {
+              "prompt": "On which interval is f(x) = x² strictly decreasing?",
+              "options": [
+                "(0, ∞)",
+                "(−∞, ∞)",
+                "[0, ∞)",
+                "(−∞, 0)"
+              ],
+              "correctIndex": 3,
+              "explanation": "On (−∞, 0) larger x means a smaller value of x², for example f(−3) = 9 > f(−1) = 1."
+            }
+          ],
+          "figure": {
+            "file": "mth102-evenodd.png",
+            "alt": "Left: parabola symmetric about the y-axis (even). Right: cubic curve that maps onto itself after a half-turn about the origin (odd).",
+            "caption": "Even functions mirror about the y-axis; odd functions rotate about the origin"
+          }
+        },
+        {
+          "id": "one-to-one-onto",
+          "title": "One-to-one, onto and bijective functions",
+          "body": [
+            "**One-to-one (injective):** no two inputs share an output. Algebraic test: assume f(a) = f(b). If you can only conclude a = b, the function is one-to-one. Graph test (horizontal line test): any horizontal line hits the curve at most once.",
+            "Example: f(x) = 2x + 8. Assume 2a + 8 = 2b + 8, then a = b, so it is one-to-one. But f(x) = x² on [−3, 3] is not one-to-one because f(3) = 9 and f(−3) = 9 although 3 ≠ −3.",
+            "**Onto (surjective):** the range equals the co-domain, so every element of the co-domain gets hit. Example: g: [0, 2] → ℝ, g(x) = 2x is not onto because the outputs only cover [0, 4], so −1 is never reached.",
+            "**Bijective** means one-to-one AND onto: a perfect pairing with no leftovers on either side."
+          ],
+          "keyPoints": [
+            "Injective: f(a) = f(b) forces a = b.",
+            "Surjective: range = co-domain.",
+            "Bijective = both."
+          ],
+          "example": {
+            "problem": "Show that f(x) = 2x + 8 is one-to-one.",
+            "steps": [
+              "Assume f(a) = f(b).",
+              "Then 2a + 8 = 2b + 8.",
+              "Subtract 8 and divide by 2: a = b."
+            ],
+            "answer": "The only way to get equal outputs is equal inputs, so f is one-to-one"
+          },
+          "exercises": [
+            {
+              "prompt": "Why is f(x) = x² on [−3, 3] not one-to-one?",
+              "options": [
+                "f(3) = f(−3) = 9 but 3 ≠ −3",
+                "f(x) is not defined at 0",
+                "It has no range",
+                "It is a decreasing function"
+              ],
+              "correctIndex": 0,
+              "explanation": "Two different inputs give the same output, so it fails the test."
+            },
+            {
+              "prompt": "g: [0, 2] → ℝ, g(x) = 2x. Is g onto?",
+              "options": [
+                "Yes, because g is one-to-one",
+                "No, the outputs only cover [0, 4]",
+                "Yes, every real number is reached",
+                "No, because g(0) = 0"
+              ],
+              "correctIndex": 1,
+              "explanation": "Onto needs the range to equal the co-domain ℝ. Here the range is only [0, 4]."
+            },
+            {
+              "prompt": "What does bijective mean?",
+              "options": [
+                "One-to-one only",
+                "Onto only",
+                "One-to-one and onto",
+                "Even and odd"
+              ],
+              "correctIndex": 2,
+              "explanation": "A bijection is both injective and surjective."
+            }
+          ]
+        },
+        {
+          "id": "inverse",
+          "title": "Inverse functions",
+          "body": [
+            "The inverse f⁻¹ reverses the machine. It exists only if f is one-to-one. Domain and range swap: Domain(f⁻¹) = Range(f).",
+            "**How to find f⁻¹:** (1) write y = f(x); (2) swap x and y; (3) solve for the new y.",
+            "Example: f(x) = 1/(x + 5). Swap: x = 1/(y + 5). Then x(y + 5) = 1, so xy = 1 − 5x and f⁻¹(x) = (1 − 5x)/x, with x ≠ 0."
+          ],
+          "keyPoints": [
+            "Inverse: write y = f(x), swap x and y, solve for y."
+          ],
+          "example": {
+            "problem": "Find the inverse of f(x) = (2x − 3)/(5x + 1).",
+            "steps": [
+              "Swap: x = (2y − 3)/(5y + 1).",
+              "5xy + x = 2y − 3, so 5xy − 2y = −x − 3.",
+              "y(5x − 2) = −(x + 3), so y = (x + 3)/(2 − 5x)."
+            ],
+            "answer": "f⁻¹(x) = (x + 3)/(2 − 5x), x ≠ 2/5"
+          },
+          "exercises": [
+            {
+              "prompt": "What is the inverse of f(x) = 2x + 8?",
+              "options": [
+                "f⁻¹(x) = 2x − 8",
+                "f⁻¹(x) = (x + 8)/2",
+                "f⁻¹(x) = 1/(2x + 8)",
+                "f⁻¹(x) = (x − 8)/2"
+              ],
+              "correctIndex": 3,
+              "explanation": "Swap: x = 2y + 8, so y = (x − 8)/2."
+            },
+            {
+              "prompt": "What is the inverse of f(x) = 3x − 4?",
+              "options": [
+                "f⁻¹(x) = (x + 4)/3",
+                "f⁻¹(x) = (x − 4)/3",
+                "f⁻¹(x) = 3x + 4",
+                "f⁻¹(x) = 1/(3x − 4)"
+              ],
+              "correctIndex": 0,
+              "explanation": "Swap: x = 3y − 4, so y = (x + 4)/3."
+            },
+            {
+              "prompt": "The domain of f⁻¹ is equal to which set?",
+              "options": [
+                "The domain of f",
+                "The range of f",
+                "The co-domain of f⁻¹",
+                "Always all real numbers"
+              ],
+              "correctIndex": 1,
+              "explanation": "The inverse reverses the machine, so its inputs are the outputs of f."
+            }
+          ]
+        },
+        {
+          "id": "formulas",
+          "title": "Special functions and formulas to memorise",
+          "body": [
+            "**Polynomial:** a₀ + a₁x + ... + aₙxⁿ (defined for all x). **Rational function:** polynomial ÷ polynomial (undefined where the denominator is 0).",
+            "**Exponential:** f(x) = aˣ (a > 0, a ≠ 1). Laws: aᵐ · aⁿ = aᵐ⁺ⁿ, aᵐ/aⁿ = aᵐ⁻ⁿ, (aᵐ)ⁿ = aᵐⁿ. **Logarithm** (x > 0): log(xy) = log x + log y; log(x/y) = log x − log y; log(xᵖ) = p log x.",
+            "**Trig identities:** sin²x + cos²x = 1; 1 + tan²x = sec²x; 1 + cot²x = csc²x; sin(x ± y) = sin x cos y ± cos x sin y; cos(x ± y) = cos x cos y ∓ sin x sin y; sin 2x = 2 sin x cos x; cos 2x = cos²x − sin²x = 1 − 2sin²x = 2cos²x − 1; sin 3x = 3 sin x − 4 sin³x; cos 3x = 4 cos³x − 3 cos x.",
+            "**Hyperbolic:** cosh x = (eˣ + e⁻ˣ)/2, sinh x = (eˣ − e⁻ˣ)/2, tanh x = sinh x / cosh x. As logs: sinh⁻¹x = ln(x + √(x² + 1)); cosh⁻¹x = ln(x + √(x² − 1)); tanh⁻¹x = ½ ln((1 + x)/(1 − x))."
+          ],
+          "keyPoints": [
+            "sin²x + cos²x = 1",
+            "sin 2x = 2 sin x cos x",
+            "log(xᵖ) = p log x"
+          ],
+          "example": {
+            "problem": "If sin x = 3/5 and cos x = 4/5, find sin 2x.",
+            "steps": [
+              "sin 2x = 2 sin x cos x.",
+              "= 2 × (3/5) × (4/5).",
+              "= 24/25."
+            ],
+            "answer": "sin 2x = 24/25"
+          },
+          "exercises": [
+            {
+              "prompt": "Which is a correct form of cos 2x?",
+              "options": [
+                "2sin²x − 1",
+                "cos²x + sin²x",
+                "2cos²x − 1",
+                "2 cos x sin x"
+              ],
+              "correctIndex": 2,
+              "explanation": "cos 2x = cos²x − sin²x = 1 − 2sin²x = 2cos²x − 1."
+            },
+            {
+              "prompt": "What is log(x⁵)?",
+              "options": [
+                "(log x)⁵",
+                "log x + 5",
+                "x log 5",
+                "5 log x"
+              ],
+              "correctIndex": 3,
+              "explanation": "log(xᵖ) = p log x."
+            },
+            {
+              "prompt": "What is cosh 0?",
+              "options": [
+                "1",
+                "0",
+                "2",
+                "1/2"
+              ],
+              "correctIndex": 0,
+              "explanation": "cosh 0 = (e⁰ + e⁰)/2 = (1 + 1)/2 = 1."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits-continuity",
+      "intro": "This topic shows what a limit means and gives you a method for every type of limit. It ends with continuity and how to find unknown constants that make a function continuous.",
+      "keyFormula": "lim x→0 sin x / x = 1",
+      "sections": [
+        {
+          "id": "limit-idea",
+          "title": "What is a limit?",
+          "body": [
+            "A limit asks: what height is the graph heading towards as x gets very close to c? It does not care what happens exactly at x = c.",
+            "The **left-hand limit** is x → c⁻ (approach from the left). The **right-hand limit** is x → c⁺ (approach from the right). **The limit exists only if left = right.** If they differ (a jump), the limit does not exist."
+          ],
+          "keyPoints": [
+            "The limit exists only if left = right."
+          ],
+          "example": {
+            "problem": "f(x) = x for x < 4 and f(x) = x + 4 for x ≥ 4. Find lim x→4 f(x).",
+            "steps": [
+              "Left limit: as x → 4⁻, f(x) = x → 4.",
+              "Right limit: as x → 4⁺, f(x) = x + 4 → 8.",
+              "4 ≠ 8."
+            ],
+            "answer": "The limit does not exist"
+          },
+          "exercises": [
+            {
+              "prompt": "When does lim x→c f(x) exist?",
+              "options": [
+                "When f(c) is defined",
+                "When the left-hand and right-hand limits are equal",
+                "When f is increasing",
+                "When the graph has a hole at c"
+              ],
+              "correctIndex": 1,
+              "explanation": "The limit only depends on the heights the graph approaches from both sides. A hole at c does not matter."
+            },
+            {
+              "prompt": "f(x) = x for x < 1 and f(x) = 2x for x ≥ 1. What is lim x→1 f(x)?",
+              "options": [
+                "1",
+                "2",
+                "It does not exist",
+                "3"
+              ],
+              "correctIndex": 2,
+              "explanation": "Left limit = 1 and right limit = 2. They differ, so the limit does not exist."
+            },
+            {
+              "prompt": "Does the value f(c) affect lim x→c f(x)?",
+              "options": [
+                "Yes, always",
+                "Only for polynomials",
+                "Only when the limit is 0",
+                "No"
+              ],
+              "correctIndex": 3,
+              "explanation": "A limit describes what happens near c, not at c."
+            }
+          ],
+          "figure": {
+            "file": "mth102-limit-jump.png",
+            "alt": "Two graphs: on the left a line with a hole at c where both sides reach L; on the right a jump from 4 to 8 at c.",
+            "caption": "A limit exists only when the left and right sides reach the same height"
+          }
+        },
+        {
+          "id": "limit-laws",
+          "title": "Limit laws and how to attack any limit",
+          "body": [
+            "If lim f = L and lim g = K, then limits pass through +, −, × and ÷ (with K ≠ 0): lim(f ± g) = L ± K; lim(fg) = LK; lim(λf) = λL; lim(f/g) = L/K.",
+            "**Decision guide.**",
+            "Plug in x = c gives a number | Done. That is the limit",
+            "Gives 0/0 (polynomials) | Factor and cancel, then plug in",
+            "Gives 0/0 with a square root | Multiply by the conjugate: (a − b)(a + b) = a² − b²",
+            "x → ∞ (fraction) | Divide top and bottom by the highest power of x; terms like 1/x → 0",
+            "Trig with sin | Use lim sin(kx)/(kx) = 1: match the bottom to the inside of the sin"
+          ],
+          "keyPoints": [
+            "0/0: factor or use the conjugate.",
+            "x → ∞: divide by the highest power.",
+            "sin kx / kx → 1."
+          ],
+          "example": {
+            "problem": "Find lim x→3 (2x² − x)/(x + 1).",
+            "steps": [
+              "Plug in x = 3: the top is 2(9) − 3 = 15.",
+              "The bottom is 3 + 1 = 4, which is not 0.",
+              "So the limit is 15/4."
+            ],
+            "answer": "15/4"
+          },
+          "exercises": [
+            {
+              "prompt": "What is lim x→2 (3x² − 5)?",
+              "options": [
+                "7",
+                "12",
+                "1",
+                "0"
+              ],
+              "correctIndex": 0,
+              "explanation": "Plugging in gives 3(4) − 5 = 7, which is a number, so we are done."
+            },
+            {
+              "prompt": "What should you try first when plugging in gives 0/0 for a polynomial fraction?",
+              "options": [
+                "Divide by the highest power of x",
+                "Factor and cancel",
+                "Say the limit does not exist",
+                "Use the sin x / x rule"
+              ],
+              "correctIndex": 1,
+              "explanation": "0/0 means a common factor (x − c) is hiding. Cancel it, then plug in."
+            },
+            {
+              "prompt": "For a fraction as x → ∞, what do you do?",
+              "options": [
+                "Plug in x = 0",
+                "Multiply by the conjugate",
+                "Divide top and bottom by the highest power of x",
+                "Factor the numerator only"
+              ],
+              "correctIndex": 2,
+              "explanation": "Then terms like 1/x and 1/x² go to 0."
+            }
+          ]
+        },
+        {
+          "id": "factor-conjugate",
+          "title": "Factor and conjugate methods",
+          "body": [
+            "Example (factor): lim x→2 (x² − 4)/(x − 2) is 0/0. Factor: (x − 2)(x + 2)/(x − 2) = x + 2, which tends to 4.",
+            "If a square root is involved, multiply top and bottom by the **conjugate**. The product (a − b)(a + b) = a² − b² removes the root.",
+            "Remember: we may cancel (x − c) because x → c but x ≠ c."
+          ],
+          "keyPoints": [
+            "Factor and cancel, or multiply by the conjugate."
+          ],
+          "example": {
+            "problem": "Find lim x→16 (16 − x)/(4 − √x).",
+            "steps": [
+              "Plugging in gives 0/0. Multiply top and bottom by (4 + √x).",
+              "The bottom becomes 16 − x, which cancels with the top.",
+              "Left with 4 + √x, which tends to 4 + 4."
+            ],
+            "answer": "8"
+          },
+          "exercises": [
+            {
+              "prompt": "What is lim x→3 (x² − 9)/(x − 3)?",
+              "options": [
+                "0",
+                "3",
+                "Does not exist",
+                "6"
+              ],
+              "correctIndex": 3,
+              "explanation": "(x − 3)(x + 3)/(x − 3) = x + 3 → 6."
+            },
+            {
+              "prompt": "What is lim x→0 (√(x + 4) − 2)/x?",
+              "options": [
+                "1/4",
+                "0",
+                "4",
+                "1/2"
+              ],
+              "correctIndex": 0,
+              "explanation": "Multiply by (√(x + 4) + 2): the top becomes x, which cancels. Left with 1/(√(x + 4) + 2) → 1/4.",
+              "hint": "Multiply top and bottom by √(x + 4) + 2."
+            },
+            {
+              "prompt": "What is lim x→1 (x² − 1)/(x² − 3x + 2)?",
+              "options": [
+                "2",
+                "−2",
+                "0",
+                "−1"
+              ],
+              "correctIndex": 1,
+              "explanation": "(x − 1)(x + 1)/((x − 1)(x − 2)) = (x + 1)/(x − 2) → 2/(−1) = −2."
+            }
+          ]
+        },
+        {
+          "id": "limits-infinity",
+          "title": "Limits at infinity",
+          "body": [
+            "For a fraction as x → ∞, divide top and bottom by the highest power of x. Then every term like 1/x or 1/x² goes to 0.",
+            "If the top has the same highest power as the bottom, the limit is the ratio of the leading coefficients. If the bottom has a higher power, the limit is 0."
+          ],
+          "keyPoints": [
+            "Divide by the highest power of x."
+          ],
+          "example": {
+            "problem": "Find lim x→∞ (4x³ − 5x²)/(2x³ + x).",
+            "steps": [
+              "Divide top and bottom by x³.",
+              "(4 − 5/x)/(2 + 1/x²).",
+              "As x → ∞, 5/x → 0 and 1/x² → 0."
+            ],
+            "answer": "4/2 = 2"
+          },
+          "exercises": [
+            {
+              "prompt": "What is lim x→∞ (3x² + 1)/(x² − 5)?",
+              "options": [
+                "0",
+                "1/5",
+                "3",
+                "∞"
+              ],
+              "correctIndex": 2,
+              "explanation": "Divide by x²: (3 + 1/x²)/(1 − 5/x²) → 3."
+            },
+            {
+              "prompt": "What is lim x→∞ (5x + 2)/(x² + 1)?",
+              "options": [
+                "5",
+                "2",
+                "∞",
+                "0"
+              ],
+              "correctIndex": 3,
+              "explanation": "The bottom has a higher power, so the fraction shrinks to 0."
+            },
+            {
+              "prompt": "What is lim x→∞ (2x³ − x)/(4x³ + 7)?",
+              "options": [
+                "1/2",
+                "2",
+                "4",
+                "0"
+              ],
+              "correctIndex": 0,
+              "explanation": "Divide by x³: (2 − 1/x²)/(4 + 7/x³) → 2/4 = 1/2."
+            }
+          ]
+        },
+        {
+          "id": "trig-limits",
+          "title": "Trigonometric limits",
+          "body": [
+            "Key limits (x in radians): lim x→0 sin x / x = 1; lim x→0 tan x / x = 1; lim x→0 cos x = 1.",
+            "For sin kx, match the bottom to the inside of the sin: sin(kx)/x = k · sin(kx)/(kx), and sin(kx)/(kx) → 1.",
+            "Sometimes you can take a common factor out first. Example: lim x→0 (8x + 9x²)/(x(x² − 9)). Take x out of the top: x(8 + 9x)/(x(x² − 9)) = (8 + 9x)/(x² − 9), which tends to 8/(−9) = −8/9."
+          ],
+          "keyPoints": [
+            "sin x / x → 1 as x → 0 (radians)."
+          ],
+          "example": {
+            "problem": "Find lim x→0 sin 3x / x.",
+            "steps": [
+              "Write sin 3x / x = 3 · (sin 3x)/(3x).",
+              "As x → 0, (sin 3x)/(3x) → 1.",
+              "So the limit is 3 × 1."
+            ],
+            "answer": "3"
+          },
+          "exercises": [
+            {
+              "prompt": "What is lim x→0 sin 5x / x?",
+              "options": [
+                "1",
+                "5",
+                "0",
+                "1/5"
+              ],
+              "correctIndex": 1,
+              "explanation": "sin 5x / x = 5 · sin 5x/(5x) → 5 × 1 = 5."
+            },
+            {
+              "prompt": "What is lim x→0 sin 4x / (2x)?",
+              "options": [
+                "4",
+                "1/2",
+                "2",
+                "1"
+              ],
+              "correctIndex": 2,
+              "explanation": "sin 4x/(2x) = 2 · sin 4x/(4x) → 2."
+            },
+            {
+              "prompt": "What is lim x→0 tan x / x?",
+              "options": [
+                "0",
+                "∞",
+                "−1",
+                "1"
+              ],
+              "correctIndex": 3,
+              "explanation": "This is one of the standard limits."
+            }
+          ]
+        },
+        {
+          "id": "continuity",
+          "title": "Continuity",
+          "body": [
+            "A function is continuous at x = c if you can draw it through c without lifting your pen. Three-step checklist: (1) f(c) is defined. (2) The limit as x → c exists (left = right). (3) The limit equals f(c).",
+            "If any step fails, the function is discontinuous at c. A hole fails step 1 or 3, a jump fails step 2, and a vertical asymptote fails step 1.",
+            "Polynomials are continuous everywhere. Rational functions are continuous everywhere except where the denominator is 0."
+          ],
+          "keyPoints": [
+            "Continuous: f(c) defined, limit exists, limit = f(c)."
+          ],
+          "example": {
+            "problem": "g(x) = (x² − 9)/(x − 3) for x ≠ 3 and g(3) = 6. Is g continuous at x = 3?",
+            "steps": [
+              "g(3) = 6 is defined.",
+              "For x ≠ 3, g(x) = x + 3, so the limit as x → 3 is 6.",
+              "The limit (6) equals g(3) (6)."
+            ],
+            "answer": "Yes, g is continuous at x = 3"
+          },
+          "exercises": [
+            {
+              "prompt": "Where is f(x) = (x + 1)/(x² − 4) discontinuous?",
+              "options": [
+                "x = 2 and x = −2",
+                "x = 4 only",
+                "x = −1",
+                "Nowhere"
+              ],
+              "correctIndex": 0,
+              "explanation": "The denominator x² − 4 = 0 at x = ±2."
+            },
+            {
+              "prompt": "Which step of the checklist fails for a jump discontinuity?",
+              "options": [
+                "f(c) is not defined",
+                "The limit does not exist",
+                "The limit equals f(c)",
+                "None of them"
+              ],
+              "correctIndex": 1,
+              "explanation": "At a jump the left and right limits differ."
+            },
+            {
+              "prompt": "Are polynomials continuous?",
+              "options": [
+                "Only on x > 0",
+                "No, never",
+                "Yes, everywhere",
+                "Only if the degree is 1"
+              ],
+              "correctIndex": 2,
+              "explanation": "A polynomial has no division and no roots, so there are no breaks."
+            }
+          ]
+        },
+        {
+          "id": "find-constants",
+          "title": "Finding unknown constants for continuity",
+          "body": [
+            "To make a piecewise function continuous, make the left and right limits equal to each other and to the value at the join.",
+            "Example: f(x) = 3x + 7 for x ≤ 4 and kx − 1 for x > 4. Here f(4) = 19 and the left limit is 19. The right limit is 4k − 1. Set 4k − 1 = 19, so k = 5.",
+            "When there are two unknowns you get two joins and two equations. Solve them together."
+          ],
+          "keyPoints": [
+            "Make the left and right values equal at every join."
+          ],
+          "example": {
+            "problem": "f(x) = x for x ≤ 1; cx + k for 1 < x < 4; −2x for x ≥ 4. Find c and k so that f is continuous.",
+            "steps": [
+              "At x = 1: c + k = 1 ... (i)",
+              "At x = 4: 4c + k = −8 ... (ii)",
+              "(ii) − (i): 3c = −9, so c = −3. Then k = 1 − c = 4."
+            ],
+            "answer": "c = −3, k = 4"
+          },
+          "exercises": [
+            {
+              "prompt": "f(x) = 2x + 1 for x ≤ 3 and kx − 2 for x > 3 is continuous. Find k.",
+              "options": [
+                "1",
+                "5",
+                "7/3",
+                "3"
+              ],
+              "correctIndex": 3,
+              "explanation": "At x = 3 the left value is 7. So 3k − 2 = 7, giving k = 3."
+            },
+            {
+              "prompt": "For continuity at a join of two pieces, what must be true?",
+              "options": [
+                "Left limit = right limit = value at the join",
+                "The two pieces have the same formula",
+                "The pieces have the same slope",
+                "The left piece is zero"
+              ],
+              "correctIndex": 0,
+              "explanation": "This is the three-step checklist applied to the join."
+            },
+            {
+              "prompt": "f(x) = x for x ≤ 1 and cx + k for x > 1 joins continuously at x = 1. Which equation holds?",
+              "options": [
+                "c + k = 0",
+                "c + k = 1",
+                "c = 1",
+                "k = 1"
+              ],
+              "correctIndex": 1,
+              "explanation": "At x = 1 the left value is 1 and the right piece gives c(1) + k, so c + k = 1."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derivatives",
+      "intro": "This topic builds the derivative from first principles and then gives you every rule: power, chain, product, quotient, implicit, and the derivatives of trig, log and exponential functions.",
+      "keyFormula": "dy/dx = (dy/du) × (du/dx)",
+      "sections": [
+        {
+          "id": "first-principles",
+          "title": "The derivative and first principles",
+          "body": [
+            "A derivative is the **slope of the tangent** to a curve at a point, or the instantaneous rate of change. Take two nearby points P and Q on the curve, find the slope of the chord PQ, then slide Q towards P.",
+            "**First principles:** f′(x) = lim Δx→0 [f(x + Δx) − f(x)] / Δx.",
+            "Example: f(x) = x². Then f(x + Δx) − f(x) = 2xΔx + (Δx)². Divide by Δx to get 2x + Δx. Let Δx → 0 and f′(x) = 2x."
+          ],
+          "keyPoints": [
+            "f′(x) = lim Δx→0 [f(x + Δx) − f(x)] / Δx"
+          ],
+          "example": {
+            "problem": "Use first principles to differentiate y = 1/x.",
+            "steps": [
+              "Δy = 1/(x + Δx) − 1/x = −Δx / [x(x + Δx)].",
+              "Divide by Δx: Δy/Δx = −1/[x(x + Δx)].",
+              "Let Δx → 0: the limit is −1/x²."
+            ],
+            "answer": "dy/dx = −1/x²"
+          },
+          "exercises": [
+            {
+              "prompt": "What is the slope of the chord PQ in the diagram?",
+              "options": [
+                "Δx / Δy",
+                "Δy × Δx",
+                "Δy / Δx",
+                "dy/dx exactly"
+              ],
+              "correctIndex": 2,
+              "explanation": "Slope is rise over run: Δy divided by Δx."
+            },
+            {
+              "prompt": "For f(x) = x², what is f(x + Δx) − f(x)?",
+              "options": [
+                "2x",
+                "x + Δx",
+                "2Δx",
+                "2xΔx + (Δx)²"
+              ],
+              "correctIndex": 3,
+              "explanation": "(x + Δx)² − x² = 2xΔx + (Δx)²."
+            },
+            {
+              "prompt": "What happens to the chord PQ as Δx → 0?",
+              "options": [
+                "It becomes the tangent at P",
+                "It becomes horizontal",
+                "It becomes vertical",
+                "It disappears"
+              ],
+              "correctIndex": 0,
+              "explanation": "The slope of the chord approaches the slope of the tangent, which is dy/dx."
+            }
+          ],
+          "figure": {
+            "file": "mth102-tangent.png",
+            "alt": "Curve with points P and Q, the chord PQ in grey and the tangent at P as a blue dashed line.",
+            "caption": "As the step shrinks, the chord PQ becomes the tangent at P"
+          }
+        },
+        {
+          "id": "basic-rules",
+          "title": "Power rule, constant multiple and sum",
+          "body": [
+            "**Constant:** d/dx (c) = 0. **Power rule:** d/dx (xⁿ) = n xⁿ⁻¹ (bring down the power, reduce it by 1). **Constant multiple:** d/dx (a xⁿ) = a n xⁿ⁻¹. **Sum:** differentiate term by term.",
+            "Examples: y = −2x³ gives −6x². y = 3x^(1/2) gives (3/2)x^(−1/2) = 3/(2√x). y = 2x² + 4x gives 4x + 4."
+          ],
+          "keyPoints": [
+            "d(xⁿ) = n xⁿ⁻¹",
+            "The derivative of a constant is 0."
+          ],
+          "example": {
+            "problem": "Differentiate y = 5x³ − 3x² + 7x − 2.",
+            "steps": [
+              "5x³ gives 15x².",
+              "−3x² gives −6x.",
+              "7x gives 7, and −2 gives 0."
+            ],
+            "answer": "dy/dx = 15x² − 6x + 7"
+          },
+          "exercises": [
+            {
+              "prompt": "What is d/dx (x⁵)?",
+              "options": [
+                "x⁴",
+                "5x⁴",
+                "5x⁵",
+                "4x⁵"
+              ],
+              "correctIndex": 1,
+              "explanation": "Bring down the power 5 and reduce it by 1."
+            },
+            {
+              "prompt": "Differentiate y = 4√x.",
+              "options": [
+                "4/√x",
+                "2√x",
+                "2/√x",
+                "1/(2√x)"
+              ],
+              "correctIndex": 2,
+              "explanation": "4x^(1/2) gives 4 · (1/2)x^(−1/2) = 2x^(−1/2) = 2/√x."
+            },
+            {
+              "prompt": "What is d/dx (7)?",
+              "options": [
+                "7",
+                "1",
+                "7x",
+                "0"
+              ],
+              "correctIndex": 3,
+              "explanation": "The derivative of any constant is 0."
+            }
+          ]
+        },
+        {
+          "id": "chain-rule",
+          "title": "The chain rule",
+          "body": [
+            "The chain rule is for a function inside a function. Work from outside in: **dy/dx = (dy/du) × (du/dx)**. Differentiate the outside, then multiply by the derivative of the inside.",
+            "Example: y = 1/√(1 + x²) = (1 + x²)^(−1/2). Then dy/dx = −½(1 + x²)^(−3/2) · 2x = −x/(1 + x²)^(3/2)."
+          ],
+          "keyPoints": [
+            "dy/dx = (dy/du) × (du/dx)"
+          ],
+          "example": {
+            "problem": "Differentiate y = (4x − 5)².",
+            "steps": [
+              "Let u = 4x − 5. Then y = u².",
+              "dy/du = 2u and du/dx = 4.",
+              "dy/dx = 2u × 4 = 8(4x − 5)."
+            ],
+            "answer": "dy/dx = 32x − 40"
+          },
+          "exercises": [
+            {
+              "prompt": "Differentiate y = (3x + 1)⁴.",
+              "options": [
+                "12(3x + 1)³",
+                "4(3x + 1)³",
+                "3(3x + 1)³",
+                "12(3x + 1)⁴"
+              ],
+              "correctIndex": 0,
+              "explanation": "Outside: 4(3x + 1)³. Inside: 3. Product: 12(3x + 1)³."
+            },
+            {
+              "prompt": "Differentiate y = √(2x + 5).",
+              "options": [
+                "1/(2√(2x + 5))",
+                "1/√(2x + 5)",
+                "2/√(2x + 5)",
+                "√(2x + 5)"
+              ],
+              "correctIndex": 1,
+              "explanation": "Outside: ½(2x + 5)^(−1/2). Inside: 2. Product: (2x + 5)^(−1/2)."
+            },
+            {
+              "prompt": "Differentiate y = 1/(x² + 1).",
+              "options": [
+                "−1/(x² + 1)²",
+                "2x/(x² + 1)²",
+                "−2x/(x² + 1)²",
+                "−2x/(x² + 1)"
+              ],
+              "correctIndex": 2,
+              "explanation": "y = (x² + 1)⁻¹, so dy/dx = −(x² + 1)⁻² · 2x."
+            }
+          ],
+          "figure": {
+            "file": "mth102-chain.png",
+            "alt": "Flow diagram: x goes into the inner function u = g(x), then u goes into the outer function y = f(u).",
+            "caption": "Chain rule: differentiate the outside, then multiply by the inside"
+          }
+        },
+        {
+          "id": "product-quotient",
+          "title": "Product and quotient rules",
+          "body": [
+            "**Product** (y = uv): dy/dx = u(dv/dx) + v(du/dx). Memory aid: first × derivative of second, plus second × derivative of first.",
+            "**Quotient** (y = u/v): dy/dx = [v(du/dx) − u(dv/dx)] / v². Memory aid: bottom × derivative of top, minus top × derivative of bottom, all over bottom squared. The order matters because of the minus.",
+            "Example (quotient): y = (1 + x²)/(1 − x²). The top of the derivative is (1 − x²)(2x) − (1 + x²)(−2x) = 4x, so dy/dx = 4x/(1 − x²)².",
+            "Example: y = x/(1 + x)². dy/dx = [(1 + x)² − x · 2(1 + x)]/(1 + x)⁴ = (1 + x)(1 − x)/(1 + x)⁴ = (1 − x)/(1 + x)³."
+          ],
+          "keyPoints": [
+            "Product: u v′ + v u′",
+            "Quotient: (v u′ − u v′)/v²"
+          ],
+          "example": {
+            "problem": "Differentiate y = (3 + 2x)(1 − x²).",
+            "steps": [
+              "u = 3 + 2x, v = 1 − x².",
+              "dy/dx = (3 + 2x)(−2x) + (1 − x²)(2).",
+              "= −6x − 4x² + 2 − 2x²."
+            ],
+            "answer": "dy/dx = −6x² − 6x + 2"
+          },
+          "exercises": [
+            {
+              "prompt": "Differentiate y = x²(3x − 1).",
+              "options": [
+                "6x²",
+                "3x² − 2x",
+                "9x²",
+                "9x² − 2x"
+              ],
+              "correctIndex": 3,
+              "explanation": "u = x², v = 3x − 1: x²(3) + (3x − 1)(2x) = 3x² + 6x² − 2x = 9x² − 2x."
+            },
+            {
+              "prompt": "Differentiate y = x/(x + 1).",
+              "options": [
+                "1/(x + 1)²",
+                "1/(x + 1)",
+                "−1/(x + 1)²",
+                "x/(x + 1)²"
+              ],
+              "correctIndex": 0,
+              "explanation": "[(x + 1)(1) − x(1)]/(x + 1)² = 1/(x + 1)²."
+            },
+            {
+              "prompt": "In the quotient rule, which order is correct?",
+              "options": [
+                "top × bottom′ − bottom × top′",
+                "bottom × top′ − top × bottom′",
+                "bottom × top′ + top × bottom′",
+                "top′ × bottom′"
+              ],
+              "correctIndex": 1,
+              "explanation": "Reversing the order flips the sign of the answer."
+            }
+          ]
+        },
+        {
+          "id": "implicit",
+          "title": "Implicit differentiation",
+          "body": [
+            "When x and y are mixed (like x² + y² = 3x), differentiate every term with respect to x. **Every time you differentiate a y-term, multiply by dy/dx.** Then collect the dy/dx terms on one side and factor.",
+            "Example: x²y + y² + 4x = 1. Use the product rule on x²y: 2xy + x²(dy/dx) + 2y(dy/dx) + 4 = 0. So (x² + 2y)(dy/dx) = −(2xy + 4), giving dy/dx = −(2xy + 4)/(x² + 2y)."
+          ],
+          "keyPoints": [
+            "Every y-term gets × dy/dx."
+          ],
+          "example": {
+            "problem": "Find dy/dx if x² + y² = 3x.",
+            "steps": [
+              "Differentiate every term: 2x + 2y(dy/dx) = 3.",
+              "Collect: 2y(dy/dx) = 3 − 2x.",
+              "Divide by 2y."
+            ],
+            "answer": "dy/dx = (3 − 2x)/(2y)"
+          },
+          "exercises": [
+            {
+              "prompt": "Find dy/dx for x² + y² = 25.",
+              "options": [
+                "x/y",
+                "−y/x",
+                "−x/y",
+                "2x + 2y"
+              ],
+              "correctIndex": 2,
+              "explanation": "2x + 2y(dy/dx) = 0, so dy/dx = −x/y."
+            },
+            {
+              "prompt": "Find dy/dx for xy = 1.",
+              "options": [
+                "y/x",
+                "−x/y",
+                "−1/x²",
+                "−y/x"
+              ],
+              "correctIndex": 3,
+              "explanation": "Product rule: y + x(dy/dx) = 0, so dy/dx = −y/x."
+            },
+            {
+              "prompt": "For x² + y² = 3x, find dy/dx at the point (1, √2).",
+              "options": [
+                "√2/4",
+                "1/2",
+                "√2/2",
+                "2√2"
+              ],
+              "correctIndex": 0,
+              "explanation": "dy/dx = (3 − 2x)/(2y) = (3 − 2)/(2√2) = 1/(2√2) = √2/4."
+            }
+          ]
+        },
+        {
+          "id": "trig-log-exp",
+          "title": "Derivatives of trig, log and exponential functions",
+          "body": [
+            "sin x | cos x | with the chain rule: cos u · u′",
+            "cos x | −sin x | −sin u · u′",
+            "tan x | sec²x | sec²u · u′",
+            "sec x | sec x tan x | sec u tan u · u′",
+            "cosec x | −cosec x cot x | −cosec u cot u · u′",
+            "cot x | −cosec²x | −cosec²u · u′",
+            "ln f(x) | f′(x)/f(x) | the derivative of the inside over the inside",
+            "e^f(x) | f′(x) e^f(x)",
+            "aˣ | aˣ ln a",
+            "**Sign tip:** every trig function starting with \"c\" (cos, cot, cosec) has a negative derivative.",
+            "More examples: y = tan 5x gives 5 sec²5x. y = e^(3x) gives 3e^(3x). y = e^(tan x) gives sec²x · e^(tan x). y = ln √(1 + x) gives 1/(2(1 + x))."
+          ],
+          "keyPoints": [
+            "ln f gives f′/f",
+            "e^f gives f′ e^f",
+            "Trig functions starting with c have a minus sign."
+          ],
+          "example": {
+            "problem": "Differentiate y = ln(sin x).",
+            "steps": [
+              "The derivative of ln f is f′/f.",
+              "Here f = sin x and f′ = cos x.",
+              "cos x / sin x = cot x."
+            ],
+            "answer": "dy/dx = cot x"
+          },
+          "exercises": [
+            {
+              "prompt": "Differentiate y = cos 2x.",
+              "options": [
+                "2 sin 2x",
+                "−2 sin 2x",
+                "−sin 2x",
+                "2 cos 2x"
+              ],
+              "correctIndex": 1,
+              "explanation": "The derivative of cos u is −sin u · u′ and u′ = 2."
+            },
+            {
+              "prompt": "Differentiate y = e^(3x).",
+              "options": [
+                "e^(3x)",
+                "3x e^(3x)",
+                "3e^(3x)",
+                "e^(3x)/3"
+              ],
+              "correctIndex": 2,
+              "explanation": "The derivative of e^f is f′ e^f, and f′ = 3."
+            },
+            {
+              "prompt": "Differentiate y = ln √(1 + x).",
+              "options": [
+                "1/(1 + x)",
+                "1/(2√(1 + x))",
+                "2/(1 + x)",
+                "1/(2(1 + x))"
+              ],
+              "correctIndex": 3,
+              "explanation": "ln √(1 + x) = ½ ln(1 + x), so the derivative is ½ · 1/(1 + x)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "applications-of-derivatives",
+      "intro": "This topic uses derivatives to solve problems: parametric equations, tangents and normals, maxima and minima, word problems, increasing and decreasing intervals, and curve sketching.",
+      "keyFormula": "dy/dx = 0 at a stationary point; d²y/dx² < 0 maximum, > 0 minimum",
+      "sections": [
+        {
+          "id": "parametric",
+          "title": "Parametric differentiation",
+          "body": [
+            "Sometimes x and y are both given in terms of a third letter t (the parameter). Do not eliminate t. Use **dy/dx = (dy/dt) ÷ (dx/dt)**.",
+            "Example: x = 2t/(1 − 2t), y = (t − 4)/(t − 2). The quotient rule gives dx/dt = 2/(1 − 2t)² and dy/dt = 2/(t − 2)². So dy/dx = ((1 − 2t)/(t − 2))²."
+          ],
+          "keyPoints": [
+            "dy/dx = (dy/dt) ÷ (dx/dt)"
+          ],
+          "example": {
+            "problem": "Find dy/dx if x = 3t² + 1 and y = t³ + 6t + 2.",
+            "steps": [
+              "dx/dt = 6t.",
+              "dy/dt = 3t² + 6.",
+              "dy/dx = (3t² + 6)/(6t)."
+            ],
+            "answer": "dy/dx = (t² + 2)/(2t)"
+          },
+          "exercises": [
+            {
+              "prompt": "If x = t² and y = t³, find dy/dx.",
+              "options": [
+                "3t/2",
+                "3/2",
+                "2/(3t)",
+                "t"
+              ],
+              "correctIndex": 0,
+              "explanation": "dy/dt = 3t², dx/dt = 2t. So dy/dx = 3t²/(2t) = 3t/2."
+            },
+            {
+              "prompt": "If x = 2t and y = t² − 1, find dy/dx.",
+              "options": [
+                "2t",
+                "t",
+                "t/2",
+                "1/t"
+              ],
+              "correctIndex": 1,
+              "explanation": "dy/dt = 2t and dx/dt = 2, so dy/dx = t."
+            },
+            {
+              "prompt": "If x = 3t² + 1 and y = t³ + 6t + 2, find dy/dx when t = 2.",
+              "options": [
+                "18",
+                "12",
+                "3/2",
+                "3"
+              ],
+              "correctIndex": 2,
+              "explanation": "dy/dx = (t² + 2)/(2t) = 6/4 = 3/2."
+            }
+          ]
+        },
+        {
+          "id": "tangent-normal",
+          "title": "Tangent and normal to a curve",
+          "body": [
+            "At a point (x₁, y₁) on the curve, the gradient is m = dy/dx evaluated at x₁.",
+            "**Tangent** (touches the curve): y − y₁ = m(x − x₁). **Normal** (perpendicular to the tangent): its gradient is −1/m, so m(y − y₁) = −(x − x₁). Parallel lines have equal gradients."
+          ],
+          "keyPoints": [
+            "Tangent: y − y₁ = m(x − x₁)",
+            "Normal gradient = −1/m"
+          ],
+          "example": {
+            "problem": "Find the tangent and normal to y = 2x³ − x² + 3x + 1 at x = 2.",
+            "steps": [
+              "dy/dx = 6x² − 2x + 3. At x = 2: m = 24 − 4 + 3 = 23.",
+              "y = 16 − 4 + 6 + 1 = 19, so the point is (2, 19).",
+              "Tangent: y − 19 = 23(x − 2). Normal: 23(y − 19) = −(x − 2)."
+            ],
+            "answer": "Tangent: y = 23x − 27. Normal: x + 23y − 439 = 0"
+          },
+          "exercises": [
+            {
+              "prompt": "The tangent to a curve has gradient 4. What is the gradient of the normal?",
+              "options": [
+                "4",
+                "−4",
+                "1/4",
+                "−1/4"
+              ],
+              "correctIndex": 3,
+              "explanation": "The normal gradient is −1/m = −1/4."
+            },
+            {
+              "prompt": "What is the equation of the tangent to y = x² at (1, 1)?",
+              "options": [
+                "y = 2x − 1",
+                "y = x",
+                "y = 2x + 1",
+                "y = x²"
+              ],
+              "correctIndex": 0,
+              "explanation": "m = 2x = 2. y − 1 = 2(x − 1), so y = 2x − 1."
+            },
+            {
+              "prompt": "What is the equation of the normal to y = x² at (1, 1)?",
+              "options": [
+                "x − 2y + 1 = 0",
+                "x + 2y − 3 = 0",
+                "2x + y − 3 = 0",
+                "x + 2y + 3 = 0"
+              ],
+              "correctIndex": 1,
+              "explanation": "The normal gradient is −1/2: y − 1 = −½(x − 1), so 2y − 2 = −x + 1, giving x + 2y − 3 = 0."
+            }
+          ],
+          "figure": {
+            "file": "mth102-normal.png",
+            "alt": "A parabola with the tangent in blue and the normal in grey meeting at right angles at point P.",
+            "caption": "At P, the normal meets the tangent at a right angle"
+          }
+        },
+        {
+          "id": "special-tangents",
+          "title": "Tangents parallel to a line, and tangent conditions",
+          "body": [
+            "To find where the tangent is parallel to a given line, write the line as y = mx + c to read off m. Then solve dy/dx = m.",
+            "Example: for y = 3x + a to be tangent to y = x² − 2x − 3, the slope 2x − 2 must equal 3, so x = 5/2. Then y = 25/4 − 5 − 3 = −7/4. Put this point in the line: −7/4 = 15/2 + a, so a = −37/4."
+          ],
+          "keyPoints": [
+            "Parallel lines have equal gradients."
+          ],
+          "example": {
+            "problem": "Find the points on y = x³ − 2x² − 2x − 3 where the tangent is parallel to y − 2x + 1 = 0.",
+            "steps": [
+              "The line is y = 2x − 1, so m = 2.",
+              "Set 3x² − 4x − 2 = 2: 3x² − 4x − 4 = 0, so (3x + 2)(x − 2) = 0.",
+              "x = 2 gives y = −7. x = −2/3 gives y = −77/27."
+            ],
+            "answer": "(2, −7) and (−2/3, −77/27)"
+          },
+          "exercises": [
+            {
+              "prompt": "At which point is the tangent to y = x² parallel to y = 6x + 1?",
+              "options": [
+                "(6, 36)",
+                "(3, 6)",
+                "(3, 9)",
+                "(1, 1)"
+              ],
+              "correctIndex": 2,
+              "explanation": "2x = 6 gives x = 3 and y = 9."
+            },
+            {
+              "prompt": "For what value of a is y = 2x + a tangent to y = x²?",
+              "options": [
+                "1",
+                "2",
+                "0",
+                "−1"
+              ],
+              "correctIndex": 3,
+              "explanation": "2x = 2 gives x = 1 and y = 1. Then 1 = 2 + a, so a = −1."
+            },
+            {
+              "prompt": "Where is the tangent to y = x² − 4x horizontal?",
+              "options": [
+                "x = 2",
+                "x = 4",
+                "x = 0",
+                "x = −2"
+              ],
+              "correctIndex": 0,
+              "explanation": "Horizontal means gradient 0: 2x − 4 = 0, so x = 2."
+            }
+          ]
+        },
+        {
+          "id": "stationary-points",
+          "title": "Stationary points: maxima and minima",
+          "body": [
+            "A stationary point is where the curve flattens, that is **dy/dx = 0**. Then use the **second derivative test**.",
+            "d²y/dx² < 0 | local maximum | a frown (concave down)",
+            "d²y/dx² > 0 | local minimum | a smile (concave up)",
+            "d²y/dx² = 0 | inconclusive; check the sign of dy/dx either side (it may be a point of inflection)",
+            "Example of a tangent to the x-axis: f(x) = 4x² + kx + 9. We need f(x) = 0 and f′(x) = 0 together. f′ = 8x + k = 0 gives x = −k/8. Substituting into f = 0: k²/16 − k²/8 + 9 = 0, so k² = 144 and k = ±12."
+          ],
+          "keyPoints": [
+            "dy/dx = 0 at a stationary point.",
+            "d²y/dx² < 0: maximum. d²y/dx² > 0: minimum."
+          ],
+          "example": {
+            "problem": "Find the maximum and minimum of y = x³ − 2x² + x − 7.",
+            "steps": [
+              "dy/dx = 3x² − 4x + 1 = (x − 1)(3x − 1) = 0, so x = 1 or x = 1/3. d²y/dx² = 6x − 4.",
+              "x = 1: 6 − 4 = 2 > 0, a minimum, y = 1 − 2 + 1 − 7 = −7.",
+              "x = 1/3: 2 − 4 = −2 < 0, a maximum, y = −185/27."
+            ],
+            "answer": "Minimum at (1, −7); maximum at (1/3, −185/27)"
+          },
+          "exercises": [
+            {
+              "prompt": "What is the minimum point of y = x² − 6x + 5?",
+              "options": [
+                "(3, 4)",
+                "(3, −4)",
+                "(−3, −4)",
+                "(6, 5)"
+              ],
+              "correctIndex": 1,
+              "explanation": "dy/dx = 2x − 6 = 0 gives x = 3. y = 9 − 18 + 5 = −4. d²y/dx² = 2 > 0 so it is a minimum."
+            },
+            {
+              "prompt": "For y = 12x − x³, what happens at x = 2?",
+              "options": [
+                "Local minimum",
+                "Point of inflection",
+                "Local maximum",
+                "Not stationary"
+              ],
+              "correctIndex": 2,
+              "explanation": "dy/dx = 12 − 3x² = 0 at x = 2. d²y/dx² = −6x = −12 < 0, so it is a maximum (y = 16)."
+            },
+            {
+              "prompt": "What should you do if d²y/dx² = 0 at a stationary point?",
+              "options": [
+                "Say it is a maximum",
+                "Say it is a minimum",
+                "Ignore it",
+                "Check the sign of dy/dx either side"
+              ],
+              "correctIndex": 3,
+              "explanation": "The test is inconclusive, so look at the gradient on both sides."
+            }
+          ]
+        },
+        {
+          "id": "optimisation",
+          "title": "Optimisation (word problems)",
+          "body": [
+            "Steps: (1) Write the **constraint** (fixed perimeter, area, etc.) and solve for one variable. (2) Substitute into the quantity to maximise or minimise so that it depends on ONE variable. (3) Differentiate, set equal to 0 and solve. (4) Check with the second derivative.",
+            "Example (cylinder): total surface area 900 cm². Then 2πr² + 2πrh = 900, so h = 450/(πr) − r. The volume V = πr²h = 450r − πr³. dV/dr = 450 − 3πr² = 0 gives r² = 150/π, so r ≈ 6.91 cm. d²V/dr² = −6πr < 0, so it is a maximum. Vmax = 300r ≈ 2073 cm³."
+          ],
+          "keyPoints": [
+            "Constraint first, then one variable, then differentiate."
+          ],
+          "example": {
+            "problem": "80 m of fencing is used for three sides of a rectangle against a wall. Find the largest area.",
+            "steps": [
+              "Let the two short sides be x and the long side y. Then 2x + y = 80, so y = 80 − 2x.",
+              "A = x(80 − 2x) = 80x − 2x². dA/dx = 80 − 4x = 0, so x = 20 m.",
+              "d²A/dx² = −4 < 0 (maximum). y = 40 m, so A = 20 × 40."
+            ],
+            "answer": "x = 20 m, y = 40 m, maximum area = 800 m²"
+          },
+          "exercises": [
+            {
+              "prompt": "Two numbers add up to 20. What is the largest possible product?",
+              "options": [
+                "100",
+                "99",
+                "200",
+                "64"
+              ],
+              "correctIndex": 0,
+              "explanation": "P = x(20 − x). dP/dx = 20 − 2x = 0 gives x = 10, so P = 10 × 10 = 100."
+            },
+            {
+              "prompt": "A farmer has 100 m of fence for three sides of a rectangle against a wall. What is the largest area?",
+              "options": [
+                "2500 m²",
+                "1250 m²",
+                "1000 m²",
+                "625 m²"
+              ],
+              "correctIndex": 1,
+              "explanation": "2x + y = 100, so A = x(100 − 2x). dA/dx = 100 − 4x = 0 gives x = 25, y = 50, A = 1250 m²."
+            },
+            {
+              "prompt": "A rectangle has a perimeter of 40 m. Its largest area is",
+              "options": [
+                "400 m²",
+                "200 m²",
+                "100 m²",
+                "80 m²"
+              ],
+              "correctIndex": 2,
+              "explanation": "A = x(20 − x), which is largest at x = 10, a square of side 10 m. A = 100 m²."
+            }
+          ],
+          "figure": {
+            "file": "mth102-fence.png",
+            "alt": "A rectangle of 20 m by 40 m against a wall with fencing on three sides.",
+            "caption": "Sides of 20 m and 40 m enclose the most area: 800 m²"
+          }
+        },
+        {
+          "id": "increasing-decreasing",
+          "title": "Increasing and decreasing intervals",
+          "body": [
+            "If dy/dx > 0 the function is **increasing**. If dy/dx < 0 the function is **decreasing**. Find where dy/dx = 0, then test the intervals either side.",
+            "Example: y = 5 + 5x − x² − x³. dy/dx = (1 − x)(5 + 3x), with zeros at x = −5/3 and x = 1. Testing the intervals: increasing for −5/3 < x < 1; decreasing for x < −5/3 or x > 1."
+          ],
+          "keyPoints": [
+            "dy/dx > 0: increasing. dy/dx < 0: decreasing."
+          ],
+          "example": {
+            "problem": "Find where y = 1 + 2x − x² is increasing and decreasing.",
+            "steps": [
+              "dy/dx = 2 − 2x.",
+              "Increasing when 2 − 2x > 0, that is x < 1.",
+              "Decreasing when 2 − 2x < 0, that is x > 1."
+            ],
+            "answer": "Increasing for x < 1; decreasing for x > 1"
+          },
+          "exercises": [
+            {
+              "prompt": "Where is y = x² − 4x decreasing?",
+              "options": [
+                "x > 2",
+                "x < 4",
+                "x > 4",
+                "x < 2"
+              ],
+              "correctIndex": 3,
+              "explanation": "dy/dx = 2x − 4 < 0 when x < 2."
+            },
+            {
+              "prompt": "Where is y = x³ − 3x increasing?",
+              "options": [
+                "x < −1 or x > 1",
+                "−1 < x < 1",
+                "x > 0",
+                "Everywhere"
+              ],
+              "correctIndex": 0,
+              "explanation": "dy/dx = 3x² − 3 = 3(x − 1)(x + 1) > 0 when x < −1 or x > 1."
+            },
+            {
+              "prompt": "If dy/dx < 0 on an interval, then y is",
+              "options": [
+                "increasing there",
+                "decreasing there",
+                "at a maximum",
+                "constant"
+              ],
+              "correctIndex": 1,
+              "explanation": "A negative gradient means y falls as x rises."
+            }
+          ]
+        },
+        {
+          "id": "sketching",
+          "title": "Curve sketching",
+          "body": [
+            "Checklist: (1) **Intercepts:** x = 0 gives the y-intercept; y = 0 gives the x-intercepts (if b² − 4ac < 0 there are none). (2) **Stationary points:** solve dy/dx = 0 and find the y-values. (3) **Classify** with d²y/dx². (4) **End behaviour:** what happens as x → ±∞. (5) Plot the key points and draw a smooth curve.",
+            "Example: y = 2x² − 4x + 5. The discriminant is 16 − 40 < 0, so it never touches the x-axis. The y-intercept is (0, 5). dy/dx = 4x − 4 = 0 gives x = 1 and d²y/dx² = 4 > 0, so there is a minimum at (1, 3). Extra points: (−1, 11) and (2, 5)."
+          ],
+          "keyPoints": [
+            "Intercepts, stationary points, classify, end behaviour."
+          ],
+          "example": {
+            "problem": "Sketch y = 3 + 2x − x²: find its key points.",
+            "steps": [
+              "Roots: x² − 2x − 3 = (x − 3)(x + 1) = 0, so (−1, 0) and (3, 0). The y-intercept is (0, 3).",
+              "dy/dx = 2 − 2x = 0 gives x = 1. d²y/dx² = −2 < 0, so it is a maximum.",
+              "y(1) = 3 + 2 − 1 = 4."
+            ],
+            "answer": "Roots (−1, 0) and (3, 0); y-intercept (0, 3); maximum (1, 4)"
+          },
+          "exercises": [
+            {
+              "prompt": "How many x-intercepts does y = x² − 2x + 3 have?",
+              "options": [
+                "One",
+                "Two",
+                "None",
+                "Three"
+              ],
+              "correctIndex": 2,
+              "explanation": "The discriminant is 4 − 12 = −8 < 0, so there are no real roots."
+            },
+            {
+              "prompt": "Where are the x-intercepts of y = x² − 4x + 3?",
+              "options": [
+                "x = −1 and x = −3",
+                "x = 0 and x = 3",
+                "x = 4 only",
+                "x = 1 and x = 3"
+              ],
+              "correctIndex": 3,
+              "explanation": "x² − 4x + 3 = (x − 1)(x − 3)."
+            },
+            {
+              "prompt": "What is the shape and turning point of y = 4 − x²?",
+              "options": [
+                "A frown with maximum (0, 4)",
+                "A smile with minimum (0, 4)",
+                "A frown with maximum (4, 0)",
+                "A smile with minimum (0, −4)"
+              ],
+              "correctIndex": 0,
+              "explanation": "dy/dx = −2x = 0 at x = 0, y = 4, and d²y/dx² = −2 < 0."
+            }
+          ],
+          "figure": {
+            "file": "mth102-sketch.png",
+            "alt": "A downward parabola crossing the x-axis at −1 and 3, with maximum at (1, 4) and y-intercept (0, 3).",
+            "caption": "y = 3 + 2x − x² crosses the x-axis at −1 and 3 and peaks at (1, 4)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "integration",
+      "intro": "This topic treats integration as the reverse of differentiation. You will learn the standard integrals, how to integrate f(ax + b), partial fractions and integration by parts.",
+      "keyFormula": "∫u dv = uv − ∫v du",
+      "sections": [
+        {
+          "id": "integration-idea",
+          "title": "Integration as reverse differentiation",
+          "body": [
+            "Integration is **reverse differentiation**. If differentiating F(x) gives f(x), then ∫f(x) dx = F(x) + C.",
+            "**+C** (the constant of integration) is needed for every indefinite integral. The derivative of any constant is 0, so we cannot know which constant was there.",
+            "An **indefinite** integral has no limits and its answer has + C. A **definite** integral has limits a and b and needs no + C."
+          ],
+          "keyPoints": [
+            "∫f(x) dx = F(x) + C",
+            "Indefinite: + C. Definite: limits, no + C."
+          ],
+          "example": {
+            "problem": "I = ∫(15x² − 3x + 8) dx and I = 30 when x = 3. Find C.",
+            "steps": [
+              "I = 5x³ − (3/2)x² + 8x + C.",
+              "At x = 3: 135 − 13.5 + 24 + C = 145.5 + C.",
+              "30 = 145.5 + C."
+            ],
+            "answer": "C = −115.5"
+          },
+          "exercises": [
+            {
+              "prompt": "What is ∫3x² dx?",
+              "options": [
+                "6x + C",
+                "x³ + C",
+                "x³",
+                "3x³ + C"
+              ],
+              "correctIndex": 1,
+              "explanation": "The derivative of x³ is 3x², so the integral is x³ + C."
+            },
+            {
+              "prompt": "Why do we add + C to an indefinite integral?",
+              "options": [
+                "Because the answer is always positive",
+                "Because x has a power",
+                "Because the derivative of a constant is 0",
+                "To make it a definite integral"
+              ],
+              "correctIndex": 2,
+              "explanation": "Many functions F + C have the same derivative f, so the constant is unknown."
+            },
+            {
+              "prompt": "What is ∫5 dx?",
+              "options": [
+                "5 + C",
+                "x + C",
+                "5x²/2 + C",
+                "5x + C"
+              ],
+              "correctIndex": 3,
+              "explanation": "The derivative of 5x is 5."
+            }
+          ],
+          "figure": {
+            "file": "mth102-integration.png",
+            "alt": "Diagram: F(x) + C goes to f(x) by differentiating, and back by integrating.",
+            "caption": "Integration undoes differentiation"
+          }
+        },
+        {
+          "id": "standard-integrals",
+          "title": "Standard integrals",
+          "body": [
+            "xⁿ (n ≠ −1) | xⁿ⁺¹/(n + 1) + C: raise the power by 1, divide by the new power",
+            "constant a | ax + C",
+            "sin x | −cos x + C",
+            "cos x | sin x + C",
+            "sec²x | tan x + C",
+            "eˣ | eˣ + C",
+            "aˣ | aˣ / ln a + C",
+            "1/x | ln|x| + C",
+            "Integrate term by term. Example: ∫(4x³ − 3x² − 8x + 1) dx = x⁴ − x³ − 4x² + x + C."
+          ],
+          "keyPoints": [
+            "xⁿ → xⁿ⁺¹/(n + 1) + C",
+            "1/x → ln|x| + C"
+          ],
+          "example": {
+            "problem": "Find ∫(2x³ + 2x² − 3x + 4) dx.",
+            "steps": [
+              "2x³ gives 2x⁴/4 = ½x⁴.",
+              "2x² gives (2/3)x³ and −3x gives −(3/2)x².",
+              "4 gives 4x."
+            ],
+            "answer": "½x⁴ + (2/3)x³ − (3/2)x² + 4x + C"
+          },
+          "exercises": [
+            {
+              "prompt": "What is ∫(6x² − 4x + 1) dx?",
+              "options": [
+                "2x³ − 2x² + x + C",
+                "12x − 4 + C",
+                "2x³ − 4x² + x + C",
+                "6x³ − 4x² + x + C"
+              ],
+              "correctIndex": 0,
+              "explanation": "Raise each power by 1 and divide: 6x³/3 = 2x³, 4x²/2 = 2x², and ∫1 dx = x."
+            },
+            {
+              "prompt": "What is ∫cos x dx?",
+              "options": [
+                "−sin x + C",
+                "sin x + C",
+                "cos x + C",
+                "−cos x + C"
+              ],
+              "correctIndex": 1,
+              "explanation": "The derivative of sin x is cos x."
+            },
+            {
+              "prompt": "What is ∫(1/x) dx?",
+              "options": [
+                "x⁰/0 + C",
+                "−1/x² + C",
+                "ln|x| + C",
+                "1/x² + C"
+              ],
+              "correctIndex": 2,
+              "explanation": "The power rule fails for n = −1; this one is a standard result."
+            }
+          ]
+        },
+        {
+          "id": "linear-inside",
+          "title": "Integrating f(ax + b)",
+          "body": [
+            "Integrate as normal, replace x by (ax + b), then **divide by a**. (This is the substitution u = ax + b, dx = du/a.)",
+            "∫(4x + 1)² dx = (4x + 1)³/12 + C",
+            "∫cos 2x dx = ½ sin 2x + C",
+            "∫sin 4x dx = −¼ cos 4x + C",
+            "∫e^(3x+1) dx = ⅓ e^(3x+1) + C"
+          ],
+          "keyPoints": [
+            "Divide by the coefficient of x."
+          ],
+          "example": {
+            "problem": "Find ∫(3x − 2)³ dx.",
+            "steps": [
+              "Treat (3x − 2) like x: the integral of u³ is u⁴/4.",
+              "So we get (3x − 2)⁴/4.",
+              "Divide by the coefficient 3."
+            ],
+            "answer": "(3x − 2)⁴/12 + C"
+          },
+          "exercises": [
+            {
+              "prompt": "What is ∫cos 2x dx?",
+              "options": [
+                "2 sin 2x + C",
+                "−½ sin 2x + C",
+                "sin 2x + C",
+                "½ sin 2x + C"
+              ],
+              "correctIndex": 3,
+              "explanation": "Integrate cos to get sin, then divide by 2."
+            },
+            {
+              "prompt": "What is ∫e^(3x+1) dx?",
+              "options": [
+                "⅓ e^(3x+1) + C",
+                "3e^(3x+1) + C",
+                "e^(3x+1) + C",
+                "⅓ e^(3x) + C"
+              ],
+              "correctIndex": 0,
+              "explanation": "The integral of e^u is e^u, then divide by the coefficient 3."
+            },
+            {
+              "prompt": "What is ∫(4x + 1)² dx?",
+              "options": [
+                "(4x + 1)³/3 + C",
+                "(4x + 1)³/12 + C",
+                "(4x + 1)³/4 + C",
+                "2(4x + 1) + C"
+              ],
+              "correctIndex": 1,
+              "explanation": "Raise the power: (4x + 1)³/3, then divide by 4 to get /12."
+            }
+          ]
+        },
+        {
+          "id": "partial-fractions",
+          "title": "Partial fractions",
+          "body": [
+            "Use partial fractions when integrating a fraction whose denominator factorises. Steps: (1) If the top degree ≥ the bottom degree, divide first (or rewrite the numerator) to leave a proper fraction. (2) Factor the denominator. (3) Split into A/(x − p) + B/(x − q). Find A and B by clearing denominators and substituting convenient x-values. (4) Integrate each term (each gives a ln).",
+            "Example: ∫(2x² + 8x + 5)/(2x² + 3x + 1) dx. The degrees are the same, so split off 1: the fraction is 1 + (5x + 4)/((2x + 1)(x + 1)). Solving gives A = 3 and B = 1. The result is x + (3/2) ln|2x + 1| + ln|x + 1| + C."
+          ],
+          "keyPoints": [
+            "Split into A/(x − p) + B/(x − q); each term integrates to a ln."
+          ],
+          "example": {
+            "problem": "Find ∫(3x + 4)/(x² − 3x + 2) dx.",
+            "steps": [
+              "The denominator is (x − 1)(x − 2). So A(x − 2) + B(x − 1) = 3x + 4 (A goes with x − 1, B with x − 2).",
+              "Put x = 2: B = 10. Put x = 1: −A = 7, so A = −7.",
+              "Integrate each term."
+            ],
+            "answer": "−7 ln|x − 1| + 10 ln|x − 2| + C"
+          },
+          "exercises": [
+            {
+              "prompt": "What do you do first if the top degree is at least the bottom degree?",
+              "options": [
+                "Differentiate",
+                "Use integration by parts",
+                "Divide first",
+                "Put x = 0"
+              ],
+              "correctIndex": 2,
+              "explanation": "You need a proper fraction before splitting into partial fractions."
+            },
+            {
+              "prompt": "What is ∫1/((x − 1)(x + 1)) dx?",
+              "options": [
+                "ln|x − 1| + ln|x + 1| + C",
+                "½ ln|x² − 1| + C",
+                "−1/(x² − 1)² + C",
+                "½ ln|x − 1| − ½ ln|x + 1| + C"
+              ],
+              "correctIndex": 3,
+              "explanation": "1/((x − 1)(x + 1)) = ½/(x − 1) − ½/(x + 1)."
+            },
+            {
+              "prompt": "What is ∫(x + 5)/((x + 1)(x − 1)) dx?",
+              "options": [
+                "−2 ln|x + 1| + 3 ln|x − 1| + C",
+                "3 ln|x + 1| − 2 ln|x − 1| + C",
+                "2 ln|x + 1| + 3 ln|x − 1| + C",
+                "−2 ln|x + 1| − 3 ln|x − 1| + C"
+              ],
+              "correctIndex": 0,
+              "explanation": "A(x − 1) + B(x + 1) = x + 5. Put x = 1: 2B = 6, B = 3. Put x = −1: −2A = 4, A = −2."
+            }
+          ]
+        },
+        {
+          "id": "by-parts",
+          "title": "Integration by parts",
+          "body": [
+            "Use this for a **product** of two different types of function (like x eˣ or x² sin x). It is the product rule in reverse: **∫u dv = uv − ∫v du**.",
+            "Choose **u** = the part that gets simpler when differentiated (x, x²). Choose **dv** = the part you can integrate easily (eˣ dx, sin x dx, cos x dx).",
+            "Example: ∫x sin x dx. Take u = x and dv = sin x dx, so du = dx and v = −cos x. Then ∫x sin x dx = −x cos x + ∫cos x dx = −x cos x + sin x + C."
+          ],
+          "keyPoints": [
+            "∫u dv = uv − ∫v du",
+            "u = the part that gets simpler; dv = the part you can integrate."
+          ],
+          "example": {
+            "problem": "Find ∫x eˣ dx.",
+            "steps": [
+              "u = x, dv = eˣ dx, so du = dx and v = eˣ.",
+              "∫x eˣ dx = x eˣ − ∫eˣ dx.",
+              "= x eˣ − eˣ."
+            ],
+            "answer": "x eˣ − eˣ + C"
+          },
+          "exercises": [
+            {
+              "prompt": "What is ∫x cos x dx?",
+              "options": [
+                "x sin x − cos x + C",
+                "x sin x + cos x + C",
+                "−x sin x + cos x + C",
+                "x cos x + sin x + C"
+              ],
+              "correctIndex": 1,
+              "explanation": "u = x, v = sin x: x sin x − ∫sin x dx = x sin x + cos x + C."
+            },
+            {
+              "prompt": "For ∫x eˣ dx, which choice is best?",
+              "options": [
+                "u = eˣ, dv = x dx",
+                "u = x eˣ, dv = dx",
+                "u = x, dv = eˣ dx",
+                "u = 1, dv = x eˣ dx"
+              ],
+              "correctIndex": 2,
+              "explanation": "x becomes simpler when differentiated, and eˣ is easy to integrate."
+            },
+            {
+              "prompt": "What is ∫x e^(2x) dx?",
+              "options": [
+                "x e^(2x) − e^(2x) + C",
+                "½x e^(2x) + ¼e^(2x) + C",
+                "2x e^(2x) − 4e^(2x) + C",
+                "½x e^(2x) − ¼e^(2x) + C"
+              ],
+              "correctIndex": 3,
+              "explanation": "u = x, v = ½e^(2x): ½x e^(2x) − ∫½e^(2x) dx = ½x e^(2x) − ¼e^(2x)."
+            }
+          ]
+        },
+        {
+          "id": "parts-twice",
+          "title": "Using integration by parts more than once",
+          "body": [
+            "For xⁿ times something, apply the method n times. Keep brackets around the second result so that the signs distribute correctly.",
+            "Example: ∫x² sin x dx = −x² cos x + 2∫x cos x dx = −x² cos x + 2(x sin x + cos x) + C = −x² cos x + 2x sin x + 2 cos x + C.",
+            "Example: ∫x² e^(2x) dx = ½x²e^(2x) − ½x e^(2x) + ¼e^(2x) + C."
+          ],
+          "keyPoints": [
+            "For xⁿ, apply parts n times."
+          ],
+          "example": {
+            "problem": "Find ∫x² eˣ dx.",
+            "steps": [
+              "u = x², dv = eˣ dx: x²eˣ − 2∫x eˣ dx.",
+              "We know ∫x eˣ dx = x eˣ − eˣ.",
+              "x²eˣ − 2(x eˣ − eˣ) = x²eˣ − 2x eˣ + 2eˣ."
+            ],
+            "answer": "eˣ(x² − 2x + 2) + C"
+          },
+          "exercises": [
+            {
+              "prompt": "How many times must you apply parts to ∫x³ eˣ dx?",
+              "options": [
+                "3 times",
+                "1 time",
+                "2 times",
+                "4 times"
+              ],
+              "correctIndex": 0,
+              "explanation": "Each time the power of x drops by 1: x³, x², x, constant."
+            },
+            {
+              "prompt": "In ∫x² eˣ dx, after the first step you get x²eˣ − 2∫x eˣ dx. What is the final answer?",
+              "options": [
+                "eˣ(x² + 2x + 2) + C",
+                "eˣ(x² − 2x + 2) + C",
+                "eˣ(x² − 2x) + C",
+                "x²eˣ + C"
+              ],
+              "correctIndex": 1,
+              "explanation": "∫x eˣ dx = x eˣ − eˣ, so x²eˣ − 2(x eˣ − eˣ) = eˣ(x² − 2x + 2)."
+            },
+            {
+              "prompt": "Why do we keep brackets around the second result?",
+              "options": [
+                "To make the answer shorter",
+                "Because C is inside",
+                "So the minus sign multiplies every term",
+                "Brackets are never needed"
+              ],
+              "correctIndex": 2,
+              "explanation": "For example −2(x eˣ − eˣ) = −2x eˣ + 2eˣ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "areas-volumes",
+      "intro": "This topic uses definite integrals to find the area under a curve and the volume of a solid formed by spinning a region about an axis.",
+      "keyFormula": "A = ∫ₐᵇ y dx; V = π∫ₐᵇ y² dx",
+      "sections": [
+        {
+          "id": "area-under-curve",
+          "title": "Area under a curve",
+          "body": [
+            "For a curve above the x-axis between x = a and x = b: **A = ∫ₐᵇ y dx = F(b) − F(a)**.",
+            "Find the antiderivative F, substitute the upper limit, then subtract the value at the lower limit.",
+            "Example: the area under y = 2x² + 10x + 16 from x = −1 to x = 2. A = [(2/3)x³ + 5x² + 16x] from −1 to 2 = 57⅓ − (−11⅔) = 69 square units."
+          ],
+          "keyPoints": [
+            "A = ∫ₐᵇ y dx = F(b) − F(a)"
+          ],
+          "example": {
+            "problem": "Find the area under y = 2x² + 6x + 5 from x = 1 to x = 4.",
+            "steps": [
+              "A = [(2/3)x³ + 3x² + 5x] from 1 to 4.",
+              "At x = 4: 128/3 + 48 + 20 = 110⅔. At x = 1: 2/3 + 3 + 5 = 8⅔.",
+              "A = 110⅔ − 8⅔."
+            ],
+            "answer": "102 square units"
+          },
+          "exercises": [
+            {
+              "prompt": "What is the area under y = x² from x = 0 to x = 3?",
+              "options": [
+                "27 square units",
+                "3 square units",
+                "18 square units",
+                "9 square units"
+              ],
+              "correctIndex": 3,
+              "explanation": "∫₀³ x² dx = [x³/3] = 27/3 = 9."
+            },
+            {
+              "prompt": "What is the area under y = 2x + 1 from x = 0 to x = 2?",
+              "options": [
+                "6 square units",
+                "5 square units",
+                "4 square units",
+                "8 square units"
+              ],
+              "correctIndex": 0,
+              "explanation": "∫₀² (2x + 1) dx = [x² + x] = 4 + 2 = 6."
+            },
+            {
+              "prompt": "What is the area under y = 3x² + 2 from x = 1 to x = 2?",
+              "options": [
+                "14 square units",
+                "9 square units",
+                "7 square units",
+                "12 square units"
+              ],
+              "correctIndex": 1,
+              "explanation": "[x³ + 2x] from 1 to 2 = (8 + 4) − (1 + 2) = 9."
+            }
+          ],
+          "figure": {
+            "file": "mth102-area.png",
+            "alt": "A curve y = f(x) with the region between x = a and x = b shaded and one thin strip of width dx.",
+            "caption": "Area under a curve = the sum of thin strips y dx from a to b"
+          }
+        },
+        {
+          "id": "area-below-axis",
+          "title": "Area below the x-axis",
+          "body": [
+            "**Warning:** area below the x-axis comes out negative when you integrate. Split the integral at the x-intercepts and take the positive value of each part.",
+            "Area is never negative. So the total area is the sum of the positive sizes of each part."
+          ],
+          "keyPoints": [
+            "Area is never negative: split at the x-intercepts."
+          ],
+          "example": {
+            "problem": "Find the area between y = x² − 4 and the x-axis from x = 0 to x = 2.",
+            "steps": [
+              "Integrate: ∫₀² (x² − 4) dx = [x³/3 − 4x] = 8/3 − 8 = −16/3.",
+              "The result is negative because the curve is below the x-axis.",
+              "Take the positive value."
+            ],
+            "answer": "16/3 square units"
+          },
+          "exercises": [
+            {
+              "prompt": "∫₀² (x² − 4) dx = −16/3. What is the area between the curve and the x-axis?",
+              "options": [
+                "−16/3",
+                "8/3",
+                "16/3",
+                "0"
+              ],
+              "correctIndex": 2,
+              "explanation": "The curve is below the x-axis, so the integral is negative. The area is its positive value."
+            },
+            {
+              "prompt": "What is the total area between y = sin x and the x-axis from 0 to 2π?",
+              "options": [
+                "0",
+                "2",
+                "8",
+                "4"
+              ],
+              "correctIndex": 3,
+              "explanation": "∫₀^π sin x dx = 2 and ∫_π^2π sin x dx = −2. The areas are 2 + 2 = 4, while the plain integral gives 0."
+            },
+            {
+              "prompt": "How should you find the area for a curve that crosses the x-axis?",
+              "options": [
+                "Split at the x-intercepts and add the positive parts",
+                "Integrate once over the whole interval",
+                "Subtract the two parts",
+                "Differentiate first"
+              ],
+              "correctIndex": 0,
+              "explanation": "Positive and negative parts would otherwise cancel."
+            }
+          ]
+        },
+        {
+          "id": "volume-x-axis",
+          "title": "Volume of a solid of revolution about the x-axis",
+          "body": [
+            "Spin a flat region 360° about an axis. Each thin slice is a disc of volume π × radius² × thickness. About the **x-axis** (x from a to b): **V = π∫ₐᵇ y² dx**.",
+            "Quick check for the example below: spinning y = x from x = 0 to 3 gives a cone with r = 3 and h = 3, and (1/3)πr²h = (1/3)π(9)(3) = 9π."
+          ],
+          "keyPoints": [
+            "About the x-axis: V = π∫ₐᵇ y² dx"
+          ],
+          "example": {
+            "problem": "Rotate the area under y = x from x = 0 to x = 3 about the x-axis. Find the volume.",
+            "steps": [
+              "V = π∫₀³ y² dx = π∫₀³ x² dx.",
+              "= π[x³/3] from 0 to 3.",
+              "= π(27/3 − 0)."
+            ],
+            "answer": "V = 9π cubic units"
+          },
+          "exercises": [
+            {
+              "prompt": "What is the volume when y = x² (x from 0 to 2) is rotated about the x-axis?",
+              "options": [
+                "8π/3 cubic units",
+                "32π/5 cubic units",
+                "16π cubic units",
+                "4π cubic units"
+              ],
+              "correctIndex": 1,
+              "explanation": "V = π∫₀² x⁴ dx = π[x⁵/5] = 32π/5."
+            },
+            {
+              "prompt": "What is the volume when y = √x (x from 0 to 4) is rotated about the x-axis?",
+              "options": [
+                "16π cubic units",
+                "4π cubic units",
+                "8π cubic units",
+                "2π cubic units"
+              ],
+              "correctIndex": 2,
+              "explanation": "y² = x, so V = π∫₀⁴ x dx = π[x²/2] = 8π."
+            },
+            {
+              "prompt": "The line y = 2 for x from 0 to 3 is rotated about the x-axis. What shape is formed and what is its volume?",
+              "options": [
+                "A cone of volume 12π",
+                "A cylinder of volume 6π",
+                "A cone of volume 4π",
+                "A cylinder of volume 12π"
+              ],
+              "correctIndex": 3,
+              "explanation": "V = π∫₀³ 4 dx = 12π, which matches π r² h = π(4)(3)."
+            }
+          ],
+          "figure": {
+            "file": "mth102-cone.png",
+            "alt": "The region under y = x from 0 to 3 spun about the x-axis forms a cone, with a thin disc of radius y marked.",
+            "caption": "Spinning y = x about the x-axis makes a cone of volume 9π"
+          }
+        },
+        {
+          "id": "volume-y-axis",
+          "title": "Volume about the y-axis",
+          "body": [
+            "About the **y-axis** (y from c to d): **V = π∫_c^d x² dy**. Now the discs have radius x and thickness dy, so you must write x² in terms of y and integrate with respect to y between y-limits.",
+            "Example: the curve y = x² (x ≥ 0) from y = 0 to y = 4 is spun about the y-axis. Here x² = y, so V = π∫₀⁴ y dy = π[y²/2] = 8π."
+          ],
+          "keyPoints": [
+            "About the y-axis: V = π∫ x² dy, with y-limits."
+          ],
+          "example": {
+            "problem": "y = x² (x ≥ 0) from y = 0 to y = 4 is spun about the y-axis. Find the volume.",
+            "steps": [
+              "V = π∫₀⁴ x² dy and x² = y.",
+              "= π∫₀⁴ y dy = π[y²/2]₀⁴.",
+              "= π(16/2)."
+            ],
+            "answer": "V = 8π cubic units"
+          },
+          "exercises": [
+            {
+              "prompt": "Which formula gives the volume about the y-axis?",
+              "options": [
+                "V = π∫ x² dy",
+                "V = π∫ y² dx",
+                "V = ∫ x dy",
+                "V = π∫ y dx"
+              ],
+              "correctIndex": 0,
+              "explanation": "The radius of each disc is x and the thickness is dy."
+            },
+            {
+              "prompt": "y = x² (x ≥ 0) is spun about the y-axis from y = 0 to y = 4. What is the volume?",
+              "options": [
+                "16π cubic units",
+                "8π cubic units",
+                "4π cubic units",
+                "32π/5 cubic units"
+              ],
+              "correctIndex": 1,
+              "explanation": "x² = y, so V = π∫₀⁴ y dy = 8π."
+            },
+            {
+              "prompt": "What limits do you use when integrating with respect to y?",
+              "options": [
+                "x-values",
+                "Always 0 to 1",
+                "y-values (from c to d)",
+                "The x-intercepts"
+              ],
+              "correctIndex": 2,
+              "explanation": "The integral is in dy, so the limits must be y-values."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

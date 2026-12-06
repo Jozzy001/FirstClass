@@ -4,7 +4,7 @@ import { doc, setDoc } from 'firebase/firestore'
 import { db } from '../lib/firebase.js'
 import { useAuth } from '../context/AuthContext.jsx'
 import { getCourse } from '../data/courseData.js'
-import { ENS211 } from '../data/ens211_meta.js'
+import { GET101 } from '../data/get101_meta.js'
 
 // Placeholder catalog — swap for a Firestore `courses` query, filtered
 // by the student's faculty (with an option to add courses outside it,
@@ -20,11 +20,20 @@ const COURSE_CATALOG = [
   { code: 'STA112', title: 'Probability I', faculty: 'Sciences' },
   { code: 'GST101', title: 'Use of English and Library', faculty: 'General Studies' },
   { code: 'GST102', title: 'Nigerian Peoples and Culture', faculty: 'General Studies' },
+  { code: 'GST122', title: 'Nigerian Peoples and Culture', faculty: 'General Studies' },
+  { code: 'GST123', title: 'History and Philosophy of Science and Technology', faculty: 'General Studies' },
   { code: 'PHY101', title: 'General Physics I', faculty: 'Sciences' },
+  { code: 'PHY102', title: 'General Physics II — Electricity, Magnetism & Modern Physics', faculty: 'Sciences' },
   { code: 'CHM101', title: 'General Chemistry I', faculty: 'Sciences' },
+  { code: 'CHM111', title: 'General Chemistry I', faculty: 'Sciences', dept: 'Chemistry · 1st semester' },
+  { code: 'CHM122', title: 'General Chemistry II', faculty: 'Sciences', dept: 'Chemistry · 2nd semester' },
   { code: 'ENG102', title: 'Engineering Drawing', faculty: 'Engineering' },
-  { code: ENS211.code, title: ENS211.title, faculty: ENS211.faculty, dept: ENS211.dept },
-  // Actuarial Science, 100 level (content to be added)
+  { code: 'GST121', title: 'Peace and Conflict Resolution', faculty: 'General Studies' },
+  { code: 'EDF101', title: 'History of Education', faculty: 'Education' },
+  { code: 'GST124', title: 'Philosophy and Logic', faculty: 'General Studies' },
+  { code: 'MTH102', title: 'Calculus', faculty: 'Sciences' },
+  { code: GET101.code, title: GET101.title, faculty: GET101.faculty, dept: GET101.dept },
+  // Actuarial Science, 100 level (GST112 shares GST102's content; the others are to be added)
   { code: 'GST111', title: 'Communication in English', faculty: 'General Studies', dept: 'Actuarial Science · 1st semester' },
   { code: 'GST112', title: 'Nigerian Peoples and Culture', faculty: 'General Studies', dept: 'Actuarial Science · 1st semester' },
   { code: 'AMS101', title: 'Principles of Management', faculty: 'Management Sciences', dept: 'Actuarial Science · 1st semester' },

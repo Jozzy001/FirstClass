@@ -85,6 +85,321 @@
           "needsReview": true,
           "reviewNote": "This one needs the derivation of the Rankine-Kelvin relationship (°R = 1.8K) worked through carefully with the specific option format given — didn't resolve confidently without more context on what the fractional answers represent.",
           "source": "PHY103 June 2025, Q38"
+        },
+        {
+          "id": "phy103-qa-261",
+          "prompt": "What is temperature?",
+          "options": [
+            "The total heat energy stored in a body",
+            "A physical quantity that indicates the thermal state of a body and determines the direction of net heat flow between bodies in contact",
+            "The amount of heat transferred per second",
+            "The average speed of the body as a whole"
+          ],
+          "correctIndex": 1,
+          "explanation": "A physical quantity that indicates thermal state and determines the direction of net heat transfer between bodies in thermal contact.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-262",
+          "prompt": "What is the SI unit of thermodynamic temperature?",
+          "options": [
+            "The kelvin (K)",
+            "The degree Celsius (°C)",
+            "The degree Fahrenheit (°F)",
+            "The joule (J)"
+          ],
+          "correctIndex": 0,
+          "explanation": "The kelvin (K).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-263",
+          "prompt": "What is the conversion from Celsius to kelvin?",
+          "options": [
+            "T(K) = θ(°C) − 273.15",
+            "T(K) = θ(°C) + 273.15",
+            "T(K) = θ(°C) × 273.15",
+            "T(K) = 273.15/θ(°C)"
+          ],
+          "correctIndex": 1,
+          "explanation": "T(K) = θ(°C) + 273.15.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-264",
+          "prompt": "What is the lower fixed point of the Celsius scale at standard atmospheric pressure?",
+          "options": [
+            "The ice point, 0 °C",
+            "The steam point, 100 °C",
+            "Absolute zero, −273.15 °C",
+            "The triple point of water, 273.16 °C"
+          ],
+          "correctIndex": 0,
+          "explanation": "The ice point, 0 °C.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-265",
+          "prompt": "What is the upper fixed point of the Celsius scale at standard atmospheric pressure?",
+          "options": [
+            "The steam point, 100 °C",
+            "The ice point, 0 °C",
+            "The boiling point of mercury, 357 °C",
+            "The triple point of water, 0.01 °C"
+          ],
+          "correctIndex": 0,
+          "explanation": "The steam point, 100 °C.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-266",
+          "prompt": "What is a thermometric property?",
+          "options": [
+            "A property that stays constant when temperature changes",
+            "The mass of the thermometer",
+            "The colour of the thermometer liquid only",
+            "A measurable physical property that changes predictably with temperature"
+          ],
+          "correctIndex": 3,
+          "explanation": "A measurable physical property that changes predictably with temperature.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-267",
+          "prompt": "Which pair is an example of thermometric properties?",
+          "options": [
+            "Mass and density of a rod at fixed length",
+            "Liquid volume and gas pressure at fixed volume",
+            "Colour and sound of a body",
+            "Weight and shape of a body"
+          ],
+          "correctIndex": 1,
+          "explanation": "Examples of thermometric properties include liquid volume, gas pressure at fixed volume, electrical resistance, and thermoelectric emf.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-268",
+          "prompt": "What is thermal equilibrium?",
+          "options": [
+            "The state in which bodies in thermal contact have no net heat flow between them",
+            "The state in which two bodies have the same mass",
+            "The state in which heat flows in only one direction",
+            "The state in which a body has zero heat energy"
+          ],
+          "correctIndex": 0,
+          "explanation": "The state in which bodies in thermal contact have no net heat flow between them.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-269",
+          "prompt": "What does the zeroth law of thermodynamics state?",
+          "options": [
+            "Energy cannot be created or destroyed",
+            "If two systems are each in thermal equilibrium with a third system, they are in thermal equilibrium with each other",
+            "Heat flows spontaneously from hot to cold bodies, never the reverse",
+            "The entropy of an isolated system never decreases"
+          ],
+          "correctIndex": 1,
+          "explanation": "If two systems are each in thermal equilibrium with a third system, they are in thermal equilibrium with each other.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-270",
+          "prompt": "Why must a thermometer be allowed to reach thermal equilibrium with the object being measured?",
+          "options": [
+            "So the thermometer becomes hotter than the object",
+            "So the thermometer stores the heat of the object",
+            "So its thermometric property settles to a value that corresponds to the temperature of the object",
+            "So the thermometer weighs the same as the object"
+          ],
+          "correctIndex": 2,
+          "explanation": "So its thermometric property settles to a value corresponding to the object's temperature.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-271",
+          "prompt": "Convert 27 °C to kelvin.",
+          "options": [
+            "−246.15 K",
+            "246.15 K",
+            "27 K",
+            "300.15 K"
+          ],
+          "correctIndex": 3,
+          "explanation": "T = 27 + 273.15 = 300.15 K.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-272",
+          "prompt": "Convert 310 K to degrees Celsius.",
+          "options": [
+            "583.15 °C",
+            "−36.85 °C",
+            "310 °C",
+            "36.85 °C"
+          ],
+          "correctIndex": 3,
+          "explanation": "θ = 310 − 273.15 = 36.85 °C.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-273",
+          "prompt": "Why is the kelvin called an absolute temperature scale?",
+          "options": [
+            "It uses the freezing point of water as zero",
+            "Its zero is absolute zero, the lower limit of thermodynamic temperature",
+            "It has no negative or positive values",
+            "It only measures temperatures above 273 K"
+          ],
+          "correctIndex": 1,
+          "explanation": "Its zero corresponds to absolute zero, the lower limit of thermodynamic temperature.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-274",
+          "prompt": "What is absolute zero in degrees Celsius?",
+          "options": [
+            "0 °C",
+            "−273.15 °C",
+            "−100 °C",
+            "+273.15 °C"
+          ],
+          "correctIndex": 1,
+          "explanation": "−273.15 °C.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-275",
+          "prompt": "Why should a thermometer have a small heat capacity?",
+          "options": [
+            "It then reads the temperature faster by absorbing more heat",
+            "It then stores more heat from the object",
+            "It then exchanges less heat with the object and disturbs the object's temperature less",
+            "It then has a larger thermal expansion"
+          ],
+          "correctIndex": 2,
+          "explanation": "It then exchanges less heat with the object and disturbs its temperature less.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-276",
+          "prompt": "What is the purpose of calibration points on a thermometer?",
+          "options": [
+            "They provide known reference temperatures for assigning values on a thermometer scale",
+            "They set the maximum temperature the thermometer can read",
+            "They give the heat capacity of the thermometer",
+            "They show the thermal conductivity of the liquid"
+          ],
+          "correctIndex": 0,
+          "explanation": "They provide known reference temperatures for assigning values on a thermometer scale.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-277",
+          "prompt": "If the liquid column of a liquid-in-glass thermometer rises, what does this usually indicate?",
+          "options": [
+            "The liquid has contracted because the temperature has fallen",
+            "The liquid has evaporated",
+            "The thermometer glass has shrunk",
+            "The liquid has expanded because the temperature has increased"
+          ],
+          "correctIndex": 3,
+          "explanation": "The liquid has expanded due to an increase in temperature.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-278",
+          "prompt": "What is the thermometric property in a resistance thermometer?",
+          "options": [
+            "The electrical resistance of its sensing element",
+            "The volume of a liquid",
+            "The emf between two dissimilar metals",
+            "The pressure of a gas at fixed volume"
+          ],
+          "correctIndex": 0,
+          "explanation": "The electrical resistance of its sensing element.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-279",
+          "prompt": "What is the thermometric property in a thermocouple thermometer?",
+          "options": [
+            "The electrical resistance of a wire",
+            "The length of a mercury column",
+            "The pressure of a gas at fixed volume",
+            "The thermoelectric emf produced between dissimilar conductors"
+          ],
+          "correctIndex": 3,
+          "explanation": "The thermoelectric emf produced between dissimilar conductors.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-439",
+          "prompt": "What is the difference between heat and temperature?",
+          "options": [
+            "Heat describes the thermal state of a system; temperature is energy in transfer",
+            "Heat and temperature are the same quantity with different units",
+            "Heat is energy transferred because of a temperature difference; temperature describes the thermal state of a system",
+            "Heat is measured in kelvin; temperature is measured in joules"
+          ],
+          "correctIndex": 2,
+          "explanation": "Heat is energy transferred because of a temperature difference; temperature describes the thermal state of a system.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-481",
+          "prompt": "Why is thermal equilibrium required in temperature measurement?",
+          "options": [
+            "It makes the thermometer hotter than the object",
+            "It makes the object lose all of its heat",
+            "It ensures the thermometer and the object share a common temperature, giving a reliable reading",
+            "It makes the thermometer expand faster"
+          ],
+          "correctIndex": 2,
+          "explanation": "It ensures the thermometer and object share a common temperature, allowing a reliable reading.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
         }
       ]
     },
@@ -197,6 +512,366 @@
           "needsReview": true,
           "reviewNote": "Using ΔT = 0.6×gh/c = 0.6×9.8×1000/4200 ≈ 1.4°C — close to but not exactly matching option A (1.19°C). Worth a careful re-derivation.",
           "source": "PHY101&103 Oct 2023 (compendium, verified answer key)"
+        },
+        {
+          "id": "phy103-qa-281",
+          "prompt": "What is the work done by a gas at constant pressure?",
+          "options": [
+            "W = PΔV",
+            "W = P/ΔV",
+            "W = VΔP",
+            "W = PΔV²"
+          ],
+          "correctIndex": 0,
+          "explanation": "W = PΔV, for a quasi-static process with constant pressure.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-282",
+          "prompt": "What does the area under a pressure–volume graph represent?",
+          "options": [
+            "The heat absorbed by the gas",
+            "The work done by the gas during the process",
+            "The change in temperature of the gas",
+            "The change in the number of moles of gas"
+          ],
+          "correctIndex": 1,
+          "explanation": "The work done by the gas during the process.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-283",
+          "prompt": "What is calorimetry?",
+          "options": [
+            "The measurement of temperature only",
+            "The measurement of heat transferred during physical or chemical processes",
+            "The measurement of pressure in a gas",
+            "The measurement of electric current"
+          ],
+          "correctIndex": 1,
+          "explanation": "The measurement of heat transferred during physical or chemical processes.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-284",
+          "prompt": "What is the heat equation for a temperature change without a phase change?",
+          "options": [
+            "Q = mL",
+            "Q = mcΔT",
+            "Q = mc/ΔT",
+            "Q = cΔT/m"
+          ],
+          "correctIndex": 1,
+          "explanation": "Q = mcΔT.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-285",
+          "prompt": "What is specific heat capacity?",
+          "options": [
+            "The heat required to raise the temperature of the whole body by one kelvin",
+            "The heat required to change the state of unit mass without a temperature change",
+            "The heat required to raise the temperature of unit mass of a substance by one kelvin",
+            "The heat lost per unit area per second"
+          ],
+          "correctIndex": 2,
+          "explanation": "The heat required to raise the temperature of unit mass of a substance by one kelvin.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-286",
+          "prompt": "What is the SI unit of specific heat capacity?",
+          "options": [
+            "J·K⁻¹",
+            "J·kg⁻¹·K⁻¹",
+            "J·kg⁻¹",
+            "W·m⁻¹·K⁻¹"
+          ],
+          "correctIndex": 1,
+          "explanation": "J·kg⁻¹·K⁻¹.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-287",
+          "prompt": "What is latent heat?",
+          "options": [
+            "The energy needed to raise a body's temperature by one kelvin",
+            "The energy lost by a body to its surroundings",
+            "The energy absorbed or released during a change of state without a temperature change",
+            "The energy stored in an expanding gas"
+          ],
+          "correctIndex": 2,
+          "explanation": "Energy absorbed or released during a change of state without a temperature change.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-288",
+          "prompt": "What is the equation for heat during a phase change?",
+          "options": [
+            "Q = mcΔT",
+            "Q = m/L",
+            "Q = L/m",
+            "Q = mL"
+          ],
+          "correctIndex": 3,
+          "explanation": "Q = mL.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-289",
+          "prompt": "What is the principle of calorimetry for an isolated system?",
+          "options": [
+            "Heat lost by the hotter parts is always greater than heat gained by the colder parts",
+            "Temperature lost equals temperature gained",
+            "Heat lost by the hotter parts equals heat gained by the colder parts, assuming no loss to the surroundings",
+            "The final temperature equals the average of the initial temperatures in every case"
+          ],
+          "correctIndex": 2,
+          "explanation": "Heat lost by the hotter parts equals heat gained by the colder parts, assuming no heat loss to surroundings.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-290",
+          "prompt": "What is the SI unit of heat energy?",
+          "options": [
+            "The watt (W)",
+            "The kelvin (K)",
+            "The newton (N)",
+            "The joule (J)"
+          ],
+          "correctIndex": 3,
+          "explanation": "The joule (J).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-291",
+          "prompt": "A gas expands by 0.02 m³ against a constant pressure of 1.5 × 10⁵ Pa. What work does the gas do?",
+          "options": [
+            "3.0 × 10³ J",
+            "7.5 × 10⁶ J",
+            "3.0 × 10⁶ J",
+            "1.33 × 10⁻⁷ J"
+          ],
+          "correctIndex": 0,
+          "explanation": "W = PΔV = 1.5 × 10⁵ × 0.02 = 3.0 × 10³ J.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-292",
+          "prompt": "How much heat is needed to raise the temperature of 2 kg of water by 5 K? (c = 4200 J kg⁻¹ K⁻¹)",
+          "options": [
+            "8,400 J",
+            "4,200 J",
+            "42,000 J",
+            "2,100 J"
+          ],
+          "correctIndex": 2,
+          "explanation": "Q = mcΔT = 2 × 4200 × 5 = 42,000 J.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-293",
+          "prompt": "How much heat is needed to melt 0.5 kg of a substance with latent heat 200,000 J/kg?",
+          "options": [
+            "400,000 J",
+            "1,000,000 J",
+            "10,000 J",
+            "100,000 J"
+          ],
+          "correctIndex": 3,
+          "explanation": "Q = mL = 0.5 × 200,000 = 100,000 J.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-294",
+          "prompt": "What happens to the temperature of a pure substance during melting at constant pressure?",
+          "options": [
+            "It rises steadily",
+            "It falls slowly",
+            "It stays constant while latent heat is absorbed",
+            "It rises and then falls"
+          ],
+          "correctIndex": 2,
+          "explanation": "It remains constant while latent heat is absorbed.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-295",
+          "prompt": "Why is heat lost equal to heat gained in ideal calorimetry?",
+          "options": [
+            "Heat is always created in the colder body",
+            "Temperature is a conserved quantity",
+            "The calorimeter absorbs all the heat",
+            "Energy is conserved in the isolated system"
+          ],
+          "correctIndex": 3,
+          "explanation": "Energy is conserved in the isolated system.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-296",
+          "prompt": "What is the sign of the work done by a gas during expansion, under the usual convention?",
+          "options": [
+            "Negative, because the gas loses energy",
+            "Zero, because the pressure stays constant",
+            "Positive, because the gas does work on its surroundings",
+            "Positive only if the temperature rises"
+          ],
+          "correctIndex": 2,
+          "explanation": "Positive, because the gas does work on its surroundings.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-297",
+          "prompt": "What is the work done by a gas in a constant-volume process?",
+          "options": [
+            "PV",
+            "Equal to the heat added",
+            "Zero, because ΔV = 0",
+            "Infinite"
+          ],
+          "correctIndex": 2,
+          "explanation": "Zero, because ΔV = 0.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-298",
+          "prompt": "How much heat is needed to raise the temperature of 0.2 kg of a material (c = 500 J kg⁻¹ K⁻¹) by 10 K?",
+          "options": [
+            "100 J",
+            "10,000 J",
+            "50 J",
+            "1000 J"
+          ],
+          "correctIndex": 3,
+          "explanation": "Q = mcΔT = 0.2 × 500 × 10 = 1000 J.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-299",
+          "prompt": "What is the difference between specific latent heat of fusion and of vaporization?",
+          "options": [
+            "Fusion is for liquid-to-gas change; vaporization is for solid-to-liquid change",
+            "Fusion is the energy per unit mass for solid-to-liquid change; vaporization is for liquid-to-gas change",
+            "Both are energies for solid-to-gas change",
+            "Fusion refers to temperature change; vaporization refers to pressure change"
+          ],
+          "correctIndex": 1,
+          "explanation": "Fusion is the energy per unit mass for solid-to-liquid change; vaporization is for liquid-to-gas change.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-300",
+          "prompt": "Why is a calorimeter often insulated?",
+          "options": [
+            "To increase the rate of heat loss",
+            "To speed up the temperature change",
+            "To make the liquid boil",
+            "To minimize heat exchange with the surroundings"
+          ],
+          "correctIndex": 3,
+          "explanation": "To minimize heat exchange with the surroundings.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-399",
+          "prompt": "A 0.25 kg object is heated by 20 K. Its specific heat capacity is 400 J kg⁻¹ K⁻¹. How much heat does it absorb?",
+          "options": [
+            "100 J",
+            "8,000 J",
+            "32,000 J",
+            "2000 J"
+          ],
+          "correctIndex": 3,
+          "explanation": "Q = mcΔT = 0.25 × 400 × 20 = 2000 J.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-400",
+          "prompt": "Which assumption is made when Q = mcΔT is used for a 0.25 kg object heated by 20 K?",
+          "options": [
+            "The object melts during heating",
+            "The specific heat capacity falls to zero as it warms",
+            "No phase change occurs and the specific heat capacity stays constant over the 20 K rise",
+            "No heat enters the object"
+          ],
+          "correctIndex": 2,
+          "explanation": "Q = mcΔT holds only if c is constant and there is no change of state. Latent heat would have to be added if the object melted or boiled.",
+          "needsReview": false,
+          "reviewNote": "Source item was generic filler; rewritten as a specific question about the preceding problem.",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-435",
+          "prompt": "What does the area under a graph represent?",
+          "options": [
+            "The ratio of the vertical to the horizontal variable",
+            "The integral of the vertical variable with respect to the horizontal variable; for a P–V graph it is the work done",
+            "The value of the vertical variable at the origin",
+            "The largest value of the horizontal variable"
+          ],
+          "correctIndex": 1,
+          "explanation": "It represents the integral of the vertical variable with respect to the horizontal variable; for example, area under a P--V graph is work.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-482",
+          "prompt": "Why is there no temperature rise while latent heat is absorbed during a phase change at constant pressure?",
+          "options": [
+            "The energy increases the average kinetic energy of the molecules",
+            "The energy changes the intermolecular arrangement rather than increasing the average kinetic energy",
+            "The energy is lost to the surroundings",
+            "The substance stops absorbing heat"
+          ],
+          "correctIndex": 1,
+          "explanation": "The energy changes intermolecular arrangement rather than increasing average kinetic energy.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
         }
       ]
     },
@@ -269,6 +944,351 @@
           "correctIndex": 0,
           "explanation": "Density decreases as volume expands: ρ_new ≈ ρ_0/(1+3αΔT) = 18.2/(1+3×1.9×10⁻⁵×70) ≈ 18.13 g/cm³, closest to 18.1.",
           "source": "PHY101&103 Oct 2023 (compendium, verified answer key)"
+        },
+        {
+          "id": "phy103-qa-301",
+          "prompt": "What is thermal expansion?",
+          "options": [
+            "The decrease in the dimensions of a material when it is heated",
+            "The increase in the mass of a material when it is heated",
+            "The increase in the density of a material when it is heated",
+            "The increase in the dimensions of a material when its temperature rises"
+          ],
+          "correctIndex": 3,
+          "explanation": "The increase in dimensions of a material when its temperature rises.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-302",
+          "prompt": "How is the coefficient of linear expansion defined?",
+          "options": [
+            "α = ΔL/(L₀ΔT), the fractional change in length per kelvin",
+            "α = L₀ΔT/ΔL",
+            "α = ΔL·ΔT/L₀",
+            "α = ΔL/ΔT, the change in length per kelvin"
+          ],
+          "correctIndex": 0,
+          "explanation": "α = ΔL/(L₀ΔT), the fractional change in length per kelvin.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-303",
+          "prompt": "What is the linear expansion equation?",
+          "options": [
+            "ΔL = αΔT/L₀",
+            "ΔL = L₀ΔT/α",
+            "ΔL = αL₀ΔT",
+            "ΔL = α(L₀ΔT)²"
+          ],
+          "correctIndex": 2,
+          "explanation": "ΔL = αL₀ΔT.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-304",
+          "prompt": "What is area expansion?",
+          "options": [
+            "The increase in volume only",
+            "The increase in length only",
+            "The increase in density",
+            "The increase in surface area of a material when its temperature rises"
+          ],
+          "correctIndex": 3,
+          "explanation": "The increase in surface area due to a temperature rise.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-305",
+          "prompt": "For an isotropic solid, how is the area expansion coefficient β approximately related to α?",
+          "options": [
+            "β ≈ α",
+            "β ≈ 3α",
+            "β ≈ 2α",
+            "β ≈ α/2"
+          ],
+          "correctIndex": 2,
+          "explanation": "β ≈ 2α.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-306",
+          "prompt": "What is volume expansion?",
+          "options": [
+            "The increase in the pressure of a material when heated",
+            "The increase in the volume of a material when its temperature rises",
+            "The increase in the density of a material when heated",
+            "The increase in length along one axis only"
+          ],
+          "correctIndex": 1,
+          "explanation": "The increase in volume of a material when its temperature rises.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-307",
+          "prompt": "For an isotropic solid, how is the volume expansion coefficient γ approximately related to α?",
+          "options": [
+            "γ ≈ α",
+            "γ ≈ 2α",
+            "γ ≈ 3α",
+            "γ ≈ α³"
+          ],
+          "correctIndex": 2,
+          "explanation": "γ ≈ 3α.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-308",
+          "prompt": "Why are expansion joints used in bridges and railway tracks?",
+          "options": [
+            "They make the structure heavier and more stable",
+            "They allow thermal expansion and contraction and reduce damaging thermal stress",
+            "They reduce the cost of building",
+            "They stop the metal from conducting heat"
+          ],
+          "correctIndex": 1,
+          "explanation": "They allow thermal expansion and contraction and reduce damaging thermal stress.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-309",
+          "prompt": "What is the anomalous expansion of water?",
+          "options": [
+            "Water expands uniformly from 0 °C to 100 °C",
+            "Between 0 °C and 4 °C water contracts when heated, with maximum density at about 4 °C",
+            "Water has its maximum density at 0 °C",
+            "Water contracts when heated above 4 °C"
+          ],
+          "correctIndex": 1,
+          "explanation": "Between 0 °C and 4 °C, water contracts when heated and has maximum density at about 4 °C.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-310",
+          "prompt": "What happens to the density of a substance when its volume expands while its mass stays constant?",
+          "options": [
+            "Its density increases",
+            "Its density stays the same",
+            "Its mass decreases",
+            "Its density decreases, because ρ = m/V"
+          ],
+          "correctIndex": 3,
+          "explanation": "Its density decreases because ρ = m/V.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-311",
+          "prompt": "A 2 m rod has α = 1.2 × 10⁻⁵ K⁻¹ and is heated by 50 K. By how much does it expand?",
+          "options": [
+            "1.2 × 10⁻³ m",
+            "1.2 × 10⁻⁵ m",
+            "1.2 × 10⁻¹ m",
+            "6.0 × 10⁻⁴ m"
+          ],
+          "correctIndex": 0,
+          "explanation": "ΔL = αL₀ΔT = 1.2 × 10⁻⁵ × 2 × 50 = 1.2 × 10⁻³ m.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-312",
+          "prompt": "If α = 1.0 × 10⁻⁵ K⁻¹, what is the approximate volume expansion coefficient for an isotropic solid?",
+          "options": [
+            "1.0 × 10⁻⁵ K⁻¹",
+            "3.3 × 10⁻⁶ K⁻¹",
+            "3.0 × 10⁻⁵ K⁻¹",
+            "2.0 × 10⁻⁵ K⁻¹"
+          ],
+          "correctIndex": 2,
+          "explanation": "γ ≈ 3α = 3.0 × 10⁻⁵ K⁻¹.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-313",
+          "prompt": "Why does a liquid thermometer use a narrow capillary?",
+          "options": [
+            "A narrow tube makes the liquid expand more",
+            "A small volume expansion produces a noticeable rise in column length, which improves sensitivity",
+            "A narrow tube reduces the heat capacity of the liquid to zero",
+            "A narrow tube prevents the liquid from evaporating"
+          ],
+          "correctIndex": 1,
+          "explanation": "A small volume expansion produces a noticeable rise in column length, improving sensitivity.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-314",
+          "prompt": "How does the density of water behave between 0 °C and 4 °C?",
+          "options": [
+            "Its density decreases as it warms from 0 °C to 4 °C",
+            "Its density is constant between 0 °C and 4 °C",
+            "Its density is lowest at 4 °C",
+            "Its density increases as it warms from 0 °C to 4 °C, reaching a maximum near 4 °C"
+          ],
+          "correctIndex": 3,
+          "explanation": "Its density increases as it warms from 0 °C to 4 °C, reaching a maximum near 4 °C.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-315",
+          "prompt": "What happens to the hole of a metal ring when the ring is heated uniformly?",
+          "options": [
+            "The hole shrinks as the ring expands",
+            "The hole stays the same size",
+            "The hole expands only if the ring is thin",
+            "The hole expands as though it were made of the same material"
+          ],
+          "correctIndex": 3,
+          "explanation": "The hole expands as though it were made of the same material.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-316",
+          "prompt": "Why are overhead wires installed with some slack?",
+          "options": [
+            "Slack makes them conduct better",
+            "Slack keeps them from touching the ground",
+            "They contract in cold weather and expand in hot weather, and slack prevents excessive tension",
+            "Slack lowers their resistance"
+          ],
+          "correctIndex": 2,
+          "explanation": "They contract in cold weather and expand in hot weather; slack helps prevent excessive tension.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-317",
+          "prompt": "A 1 m wire expands by 0.5 mm when heated through 100 K. What is α?",
+          "options": [
+            "5.0 × 10⁻⁶ K⁻¹",
+            "5.0 × 10⁻³ K⁻¹",
+            "5.0 × 10⁻⁴ K⁻¹",
+            "2.0 × 10⁵ K⁻¹"
+          ],
+          "correctIndex": 0,
+          "explanation": "α = ΔL/(L₀ΔT) = 0.0005/(1 × 100) = 5.0 × 10⁻⁶ K⁻¹. (The extension must be converted from mm to m.)",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-318",
+          "prompt": "What is the relationship between volume and density at constant mass?",
+          "options": [
+            "Density is directly proportional to volume",
+            "Density is inversely proportional to volume",
+            "Density is proportional to the square of the volume",
+            "Density does not depend on volume"
+          ],
+          "correctIndex": 1,
+          "explanation": "Density is inversely proportional to volume.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-319",
+          "prompt": "What is thermal stress?",
+          "options": [
+            "The strain caused by heat",
+            "Stress that develops when thermal expansion or contraction is prevented",
+            "The heat flowing through a rod",
+            "The pressure inside a hot gas"
+          ],
+          "correctIndex": 1,
+          "explanation": "Stress that develops when thermal expansion or contraction is restrained.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-320",
+          "prompt": "Why do bimetallic strips bend when heated?",
+          "options": [
+            "The two metals have the same coefficient but different masses",
+            "The strip loses mass when heated",
+            "The two bonded metals have different coefficients of thermal expansion",
+            "The heat melts one of the metals"
+          ],
+          "correctIndex": 2,
+          "explanation": "The two bonded metals have different coefficients of thermal expansion.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-403",
+          "prompt": "A 3 m wire has α = 2 × 10⁻⁵ K⁻¹ and its temperature rises by 40 K. What is the increase in its length?",
+          "options": [
+            "2.4 × 10⁻⁵ m",
+            "2.4 × 10⁻² m",
+            "2.4 × 10⁻³ m (2.4 mm)",
+            "1.2 × 10⁻³ m"
+          ],
+          "correctIndex": 2,
+          "explanation": "ΔL = αLΔT = 2 × 10⁻⁵ × 3 × 40 = 0.0024 m = 2.4 mm.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-404",
+          "prompt": "A 3 m wire (α = 2 × 10⁻⁵ K⁻¹) expands by 2.4 mm when heated by 40 K. What happens to the expansion if the temperature rise doubles to 80 K?",
+          "options": [
+            "It halves to 1.2 mm",
+            "It doubles to 4.8 mm, because ΔL is directly proportional to ΔT",
+            "It stays at 2.4 mm",
+            "It becomes four times as large, 9.6 mm"
+          ],
+          "correctIndex": 1,
+          "explanation": "ΔL = αLΔT is linear in ΔT, so doubling the temperature rise doubles the expansion: 2 × 10⁻⁵ × 3 × 80 = 4.8 mm.",
+          "needsReview": false,
+          "reviewNote": "Source item was generic filler; rewritten as a specific question about the preceding problem.",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-500",
+          "prompt": "What is the SI unit of the thermal expansion coefficient?",
+          "options": [
+            "K",
+            "m·K",
+            "J·K⁻¹",
+            "K⁻¹"
+          ],
+          "correctIndex": 3,
+          "explanation": "K⁻¹.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
         }
       ]
     },
@@ -367,6 +1387,306 @@
           "correctIndex": 2,
           "explanation": "P = eσAT⁴ → A = P/(eσT⁴) = 100/(0.5×5.67×10⁻⁸×3540⁴) ≈ 2.25×10⁻⁵ m².",
           "source": "PHY101&103 Oct 2023 (compendium, verified answer key)"
+        },
+        {
+          "id": "phy103-qa-341",
+          "prompt": "What are the three main modes of heat transfer?",
+          "options": [
+            "Conduction, evaporation and radiation",
+            "Conduction, convection and radiation",
+            "Convection, compression and radiation",
+            "Conduction, convection and refraction"
+          ],
+          "correctIndex": 1,
+          "explanation": "Conduction, convection, and radiation.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-342",
+          "prompt": "What is conduction?",
+          "options": [
+            "Heat transfer through a material by microscopic interactions, without bulk movement of the material",
+            "Heat transfer by the bulk movement of a fluid",
+            "Heat transfer by electromagnetic waves",
+            "Heat transfer by the expansion of a material"
+          ],
+          "correctIndex": 0,
+          "explanation": "Heat transfer through a material by microscopic interactions without bulk movement of the material.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-343",
+          "prompt": "What is convection?",
+          "options": [
+            "Heat transfer through a solid by particle collisions",
+            "Heat transfer by electromagnetic waves",
+            "Heat transfer by the bulk movement of a fluid",
+            "Heat transfer by contact of two solids"
+          ],
+          "correctIndex": 2,
+          "explanation": "Heat transfer by the bulk movement of a fluid.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-344",
+          "prompt": "What is thermal radiation?",
+          "options": [
+            "Heat transfer by bulk movement of a fluid",
+            "Heat transfer through a solid by collisions",
+            "Heat transfer by a flowing current of charge",
+            "Heat transfer by electromagnetic waves, which needs no material medium"
+          ],
+          "correctIndex": 3,
+          "explanation": "Heat transfer by electromagnetic waves; it does not require a material medium.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-345",
+          "prompt": "What is the rate equation for steady one-dimensional conduction through a slab (k = thermal conductivity, area A, thickness L)?",
+          "options": [
+            "P = kLΔT/A",
+            "P = kAΔT/L",
+            "P = kAL/ΔT",
+            "P = kΔT/(AL)"
+          ],
+          "correctIndex": 1,
+          "explanation": "P = kAΔT/L, where k is thermal conductivity.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-346",
+          "prompt": "What is thermal conductivity?",
+          "options": [
+            "The amount of heat a material can store per kelvin",
+            "A material property that measures its ability to conduct heat",
+            "The rate at which a material radiates heat",
+            "The temperature at which a material melts"
+          ],
+          "correctIndex": 1,
+          "explanation": "A material property measuring its ability to conduct heat.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-347",
+          "prompt": "What is the SI unit of thermal conductivity?",
+          "options": [
+            "W·m⁻²",
+            "J·kg⁻¹·K⁻¹",
+            "W·m⁻¹·K⁻¹",
+            "W·K"
+          ],
+          "correctIndex": 2,
+          "explanation": "W·m⁻¹·K⁻¹.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-348",
+          "prompt": "What is the Stefan–Boltzmann law for an ideal blackbody?",
+          "options": [
+            "P = σAT²",
+            "P = σAT",
+            "P = σAT⁴",
+            "P = σA/T⁴"
+          ],
+          "correctIndex": 2,
+          "explanation": "P = σAT⁴.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-349",
+          "prompt": "What is the net radiative power lost by a surface at temperature Tₛ and emissivity ε to surroundings at T₀?",
+          "options": [
+            "P = εσA(Tₛ − T₀)⁴",
+            "P = εσA(Tₛ² − T₀²)",
+            "P = εσA(Tₛ⁴ − T₀⁴)",
+            "P = σA(Tₛ⁴ + T₀⁴)"
+          ],
+          "correctIndex": 2,
+          "explanation": "P = εσA(Tₛ⁴ − T₀⁴), for a surface of emissivity ε in surroundings at T₀.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-350",
+          "prompt": "Why do dark, matte surfaces usually radiate heat more effectively than shiny surfaces?",
+          "options": [
+            "They have lower emissivity and absorptivity",
+            "They have a lower temperature",
+            "They usually have higher emissivity and absorptivity",
+            "They have zero conductivity"
+          ],
+          "correctIndex": 2,
+          "explanation": "They usually have higher emissivity and absorptivity.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-351",
+          "prompt": "A slab has k = 0.8 W m⁻¹ K⁻¹, area 2 m², thickness 0.1 m and temperature difference 10 K. What is the conduction rate?",
+          "options": [
+            "16 W",
+            "1.6 W",
+            "0.8 W",
+            "160 W"
+          ],
+          "correctIndex": 3,
+          "explanation": "P = kAΔT/L = 0.8 × 2 × 10/0.1 = 160 W. (Forgetting to divide by L = 0.1 m gives 16 W.)",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-353",
+          "prompt": "Why does warm air rise in a room?",
+          "options": [
+            "Warm air is heavier than cold air",
+            "Warm air is pushed up by radiation from the walls",
+            "Warm air has a lower temperature than cold air",
+            "Heating makes the air less dense, so buoyancy drives a convection current"
+          ],
+          "correctIndex": 3,
+          "explanation": "Heating makes air less dense, so buoyancy drives convection currents.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-354",
+          "prompt": "What happens to the conduction rate if the slab thickness doubles and everything else stays fixed?",
+          "options": [
+            "It doubles",
+            "It becomes one-quarter",
+            "It is halved",
+            "It is unchanged"
+          ],
+          "correctIndex": 2,
+          "explanation": "P = kAΔT/L, so P is inversely proportional to L.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-355",
+          "prompt": "What happens to the conduction rate if the slab area doubles and everything else stays fixed?",
+          "options": [
+            "It doubles",
+            "It is halved",
+            "It becomes four times as large",
+            "It is unchanged"
+          ],
+          "correctIndex": 0,
+          "explanation": "P = kAΔT/L, so P is directly proportional to A.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-356",
+          "prompt": "What is a good thermal insulator?",
+          "options": [
+            "A material with high thermal conductivity, such as copper",
+            "A material with high emissivity, such as soot",
+            "A material with low thermal conductivity, such as trapped air, foam or fibreglass",
+            "A material with a high melting point, such as steel"
+          ],
+          "correctIndex": 2,
+          "explanation": "A material with low thermal conductivity, such as trapped air, foam or fibreglass.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-357",
+          "prompt": "Why are shiny surfaces used in some thermal flasks?",
+          "options": [
+            "Their high emissivity reduces conduction",
+            "They increase convection inside the flask",
+            "They conduct heat out quickly",
+            "Their low emissivity reduces radiative heat transfer"
+          ],
+          "correctIndex": 3,
+          "explanation": "Their low emissivity reduces radiative heat transfer.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-358",
+          "prompt": "If the absolute temperature of a blackbody doubles, by what factor does its emitted power change?",
+          "options": [
+            "It increases by a factor of 16, since P is proportional to T⁴",
+            "It doubles",
+            "It increases by a factor of 4",
+            "It increases by a factor of 8"
+          ],
+          "correctIndex": 0,
+          "explanation": "P = σAT⁴, so doubling T gives 2⁴ = 16 times the power.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-359",
+          "prompt": "What is the role of insulation in buildings?",
+          "options": [
+            "It reduces unwanted heat transfer and helps maintain the indoor temperature",
+            "It generates heat inside the building",
+            "It increases the conduction of heat through walls",
+            "It stops heat from being a form of energy"
+          ],
+          "correctIndex": 0,
+          "explanation": "It reduces unwanted heat transfer and helps maintain indoor temperature.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-360",
+          "prompt": "What is the difference between conduction and convection?",
+          "options": [
+            "Conduction needs a fluid in motion; convection takes place in solids",
+            "Conduction uses electromagnetic waves; convection uses a solid",
+            "They are the same process in different materials",
+            "Conduction transfers energy through microscopic interactions; convection involves bulk fluid motion"
+          ],
+          "correctIndex": 3,
+          "explanation": "Conduction transfers energy through microscopic interactions; convection involves bulk fluid motion.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-480",
+          "prompt": "What is the difference between a blackbody and a real surface?",
+          "options": [
+            "A blackbody is an ideal absorber and emitter; a real surface has an emissivity less than or equal to one",
+            "A blackbody reflects all radiation; a real surface absorbs all radiation",
+            "A blackbody has an emissivity of zero; a real surface has an emissivity of one",
+            "A blackbody is always coloured black in visible light only"
+          ],
+          "correctIndex": 0,
+          "explanation": "A blackbody is an ideal absorber and emitter; a real surface has emissivity less than or equal to one.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
         }
       ]
     },
@@ -517,6 +1837,141 @@
           "correctIndex": 1,
           "explanation": "n = PV/(RT) = (1×10⁵×1×10⁻³)/(8.314×293.15) ≈ 0.0411 mol = 4.11×10⁻² mol.",
           "source": "PHY101&103 Oct 2023 (compendium, verified answer key)"
+        },
+        {
+          "id": "phy103-qa-321",
+          "prompt": "What does kinetic theory relate to macroscopic gas properties?",
+          "options": [
+            "It explains gas properties by the chemical colour of the gas",
+            "It explains gas pressure by the weight of the gas alone",
+            "It explains pressure and temperature in terms of the motion and collisions of microscopic particles",
+            "It applies only to liquids and solids"
+          ],
+          "correctIndex": 2,
+          "explanation": "It explains pressure and temperature in terms of the motion and collisions of microscopic particles.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-322",
+          "prompt": "What is the ideal gas equation?",
+          "options": [
+            "PV = RT/n",
+            "PV = nRT",
+            "P/V = nRT",
+            "PV = nR/T"
+          ],
+          "correctIndex": 1,
+          "explanation": "PV = nRT.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-323",
+          "prompt": "What is an ideal gas?",
+          "options": [
+            "A gas whose molecules attract each other strongly",
+            "A gas that can be liquefied at any temperature",
+            "A gas whose molecules stick together on collision",
+            "A model gas whose molecules have negligible volume and no intermolecular forces except during elastic collisions"
+          ],
+          "correctIndex": 3,
+          "explanation": "A model gas whose molecules have negligible volume and no intermolecular forces except during elastic collisions.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-324",
+          "prompt": "What is the average translational kinetic energy of an ideal gas molecule?",
+          "options": [
+            "(1/2)k_BT",
+            "(3/2)RT per molecule",
+            "(3/2)k_BT",
+            "3k_BT²"
+          ],
+          "correctIndex": 2,
+          "explanation": "(3/2)kBT.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-331",
+          "prompt": "A gas has P = 1.0 × 10⁵ Pa, V = 0.02 m³ and T = 300 K. Find the number of moles n using R = 8.31 J mol⁻¹ K⁻¹.",
+          "options": [
+            "0.802 mol",
+            "1.25 mol",
+            "4.01 mol",
+            "0.0802 mol"
+          ],
+          "correctIndex": 0,
+          "explanation": "n = PV/RT = (1.0 × 10⁵ × 0.02)/(8.31 × 300) = 2000/2493 ≈ 0.802 mol.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-332",
+          "prompt": "What happens to the average translational kinetic energy of an ideal gas if its absolute temperature doubles?",
+          "options": [
+            "It doubles, because the average kinetic energy is proportional to T",
+            "It becomes half as large",
+            "It becomes four times as large",
+            "It stays the same"
+          ],
+          "correctIndex": 0,
+          "explanation": "It doubles because average kinetic energy is proportional to T.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-337",
+          "prompt": "What is the rms speed of gas molecules proportional to?",
+          "options": [
+            "T/M",
+            "√(M/T)",
+            "√(T/M)",
+            "T²/M"
+          ],
+          "correctIndex": 2,
+          "explanation": "It is proportional to √(T/M), for a given gas model.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-338",
+          "prompt": "Why does gas pressure arise in kinetic theory?",
+          "options": [
+            "Molecules attract the walls electrostatically",
+            "Molecules lose mass when they hit the walls",
+            "Molecules collide with the container walls and transfer momentum to them",
+            "Molecules stay at rest against the walls"
+          ],
+          "correctIndex": 2,
+          "explanation": "Molecules collide with container walls and transfer momentum.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-340",
+          "prompt": "What is an equation of state?",
+          "options": [
+            "A relation connecting force, mass and acceleration",
+            "A relation connecting energy and heat only",
+            "A relation connecting state variables such as pressure, volume, temperature and amount of substance",
+            "A relation giving the speed of light"
+          ],
+          "correctIndex": 2,
+          "explanation": "A relation connecting state variables such as pressure, volume, temperature and amount of substance.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
         }
       ]
     },
@@ -708,6 +2163,261 @@
           "correctIndex": 3,
           "explanation": "Carnot efficiency = 1 − (400/500) = 0.2. Work = efficiency × Q_h = 0.2×6×10⁵ = 1.2×10⁵ J.",
           "source": "PHY101&103 Oct 2023 (compendium, verified answer key)"
+        },
+        {
+          "id": "phy103-qa-325",
+          "prompt": "What does the first law of thermodynamics state, in the form ΔU = Q − W?",
+          "options": [
+            "The change in internal energy equals the heat added to the system minus the work done by the system",
+            "The change in internal energy equals the heat added plus the work done by the system",
+            "Heat can flow from cold to hot without any work",
+            "Entropy of an isolated system never decreases"
+          ],
+          "correctIndex": 0,
+          "explanation": "The change in internal energy equals heat added to the system minus work done by the system.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-326",
+          "prompt": "What is an isothermal process?",
+          "options": [
+            "A process at constant pressure",
+            "A process at constant volume",
+            "A process at constant temperature",
+            "A process with no heat transfer"
+          ],
+          "correctIndex": 2,
+          "explanation": "A thermodynamic process at constant temperature.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-327",
+          "prompt": "What is an isobaric process?",
+          "options": [
+            "A process at constant pressure",
+            "A process at constant temperature",
+            "A process at constant volume",
+            "A process with no heat transfer"
+          ],
+          "correctIndex": 0,
+          "explanation": "A process at constant pressure.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-328",
+          "prompt": "What is an isochoric process?",
+          "options": [
+            "A process at constant pressure",
+            "A process at constant volume, in which the boundary work is zero",
+            "A process at constant temperature",
+            "A process with no heat transfer"
+          ],
+          "correctIndex": 1,
+          "explanation": "A process at constant volume; boundary work is zero.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-329",
+          "prompt": "What is an adiabatic process?",
+          "options": [
+            "A process in which no heat is transferred to or from the system",
+            "A process at constant temperature",
+            "A process at constant pressure",
+            "A process in which no work is done"
+          ],
+          "correctIndex": 0,
+          "explanation": "A process in which no heat is transferred to or from the system.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-330",
+          "prompt": "In broad terms, what is entropy?",
+          "options": [
+            "The total heat stored in a body",
+            "The rate of heat flow through a body",
+            "The pressure of a gas at constant volume",
+            "A thermodynamic state function associated with energy dispersal and the number of microscopic arrangements available to a system"
+          ],
+          "correctIndex": 3,
+          "explanation": "A thermodynamic state function associated with energy dispersal and the number of microscopic arrangements available to a system.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-333",
+          "prompt": "What is the work done in an isochoric process?",
+          "options": [
+            "PV",
+            "Zero, because the volume is constant",
+            "nRT",
+            "Equal to the heat added"
+          ],
+          "correctIndex": 1,
+          "explanation": "Zero, because volume is constant.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-335",
+          "prompt": "What is the change in internal energy ΔU of an ideal gas in an isothermal process?",
+          "options": [
+            "Equal to the heat added, since no work is done",
+            "Equal to the work done on the gas",
+            "Zero, because the internal energy depends only on temperature and the temperature is constant",
+            "Infinite, since the gas expands"
+          ],
+          "correctIndex": 2,
+          "explanation": "Zero, because internal energy depends only on temperature and temperature is constant.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-336",
+          "prompt": "A system receives 500 J of heat and does 200 J of work. What is ΔU, using ΔU = Q − W?",
+          "options": [
+            "700 J",
+            "300 J",
+            "−300 J",
+            "200 J"
+          ],
+          "correctIndex": 1,
+          "explanation": "ΔU = Q − W = 500 − 200 = 300 J. (Adding gives 700 J, which uses the wrong sign for work done by the system.)",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-339",
+          "prompt": "What does the second law imply for the entropy of an isolated system?",
+          "options": [
+            "Its entropy does not decrease; it increases for irreversible processes and stays constant for ideal reversible ones",
+            "Its entropy always decreases",
+            "Its entropy is always zero",
+            "Its entropy increases only in reversible processes"
+          ],
+          "correctIndex": 0,
+          "explanation": "Its entropy does not decrease; it increases for spontaneous irreversible processes and remains constant for ideal reversible processes.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-411",
+          "prompt": "A gas expands at a constant pressure of 2 × 10⁵ Pa from 0.01 m³ to 0.03 m³. How much work does the gas do?",
+          "options": [
+            "6,000 J",
+            "2,000 J",
+            "4000 J",
+            "1.0 × 10⁷ J"
+          ],
+          "correctIndex": 2,
+          "explanation": "W = PΔV = 2 × 10⁵ × (0.03 − 0.01) = 2 × 10⁵ × 0.02 = 4000 J.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-412",
+          "prompt": "A gas expands at 2 × 10⁵ Pa from 0.01 m³ to 0.03 m³, doing 4000 J of work. If the pressure doubles while the volumes stay the same, what happens to the work?",
+          "options": [
+            "It halves to 2000 J",
+            "It stays at 4000 J",
+            "It doubles to 8000 J, because W = PΔV is directly proportional to P",
+            "It becomes four times as large, 16,000 J"
+          ],
+          "correctIndex": 2,
+          "explanation": "W = PΔV is linear in P, so doubling P doubles W: 4 × 10⁵ × 0.02 = 8000 J.",
+          "needsReview": false,
+          "reviewNote": "Source item was generic filler; rewritten as a specific question about the preceding problem.",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-483",
+          "prompt": "What is the coefficient of performance of a refrigerator?",
+          "options": [
+            "The work input divided by the heat removed from the cold reservoir",
+            "The heat rejected to the hot reservoir divided by the heat removed",
+            "The work output divided by the heat absorbed",
+            "The heat removed from the cold reservoir divided by the work input, COP = Qc/W"
+          ],
+          "correctIndex": 3,
+          "explanation": "The heat removed from the cold reservoir divided by the work input: COP = Qc/W.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-484",
+          "prompt": "What is the efficiency of a heat engine?",
+          "options": [
+            "η = W/Qh, the work output divided by the heat absorbed from the hot reservoir",
+            "η = Qh/W, the heat absorbed divided by the work output",
+            "η = Qc/W, the heat rejected divided by the work output",
+            "η = W/Qc, the work output divided by the heat rejected"
+          ],
+          "correctIndex": 0,
+          "explanation": "η = W/Qh, the work output divided by heat absorbed from the hot reservoir.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-485",
+          "prompt": "Can a heat engine convert all absorbed heat into work in a cyclic process?",
+          "options": [
+            "No. The second law requires some heat to be rejected to a colder reservoir",
+            "Yes, if the engine is perfectly insulated",
+            "Yes, if it operates between very hot and very cold reservoirs",
+            "Yes, if it is reversible"
+          ],
+          "correctIndex": 0,
+          "explanation": "No. The second law requires some heat rejection to a colder reservoir.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-486",
+          "prompt": "What is the difference between an open and a closed system in thermodynamics?",
+          "options": [
+            "An open system exchanges matter and energy with its surroundings; a closed system exchanges energy but not matter",
+            "An open system exchanges neither; a closed system exchanges both",
+            "An open system exchanges matter only; a closed system exchanges energy only",
+            "An open system exchanges energy but not matter; a closed system exchanges matter but not energy"
+          ],
+          "correctIndex": 0,
+          "explanation": "An open system exchanges matter and energy with its surroundings; a closed system exchanges energy but not matter.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-487",
+          "prompt": "What is an isolated system?",
+          "options": [
+            "A system that exchanges energy but not matter",
+            "A system that exchanges matter but not energy",
+            "A system that exchanges neither matter nor energy with its surroundings",
+            "A system at absolute zero"
+          ],
+          "correctIndex": 2,
+          "explanation": "A system that exchanges neither matter nor energy with its surroundings.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
         }
       ]
     },
@@ -753,6 +2463,201 @@
           "correctIndex": 0,
           "explanation": "Wave speed in a stressed wire: v = √(stress/density) = √(2.70×10⁹/7.86×10³) ≈ 586 m/s.",
           "source": "PHY103 Sept 2024, Q6"
+        },
+        {
+          "id": "phy103-qa-370",
+          "prompt": "What is Young's modulus?",
+          "options": [
+            "The ratio of strain to stress, Y = strain/stress",
+            "The ratio of shear stress to shear strain",
+            "The ratio of tensile stress to tensile strain within the elastic limit, Y = stress/strain",
+            "The ratio of pressure change to volume strain"
+          ],
+          "correctIndex": 2,
+          "explanation": "The ratio of tensile stress to tensile strain within the elastic limit: Y = stress/strain.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-379",
+          "prompt": "What does a large Young's modulus indicate?",
+          "options": [
+            "The material is stiff; a larger stress is needed to produce a given elastic strain",
+            "The material stretches easily under a small stress",
+            "The material is very dense",
+            "The material has a low melting point"
+          ],
+          "correctIndex": 0,
+          "explanation": "The material is stiff; a larger stress is required to produce a given elastic strain.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-380",
+          "prompt": "A material has a tensile stress of 2 × 10⁷ Pa and a strain of 1 × 10⁻³. What is its Young's modulus?",
+          "options": [
+            "2 × 10⁴ Pa",
+            "2 × 10⁻⁴ Pa",
+            "2 × 10¹⁰ Pa",
+            "5 × 10⁻¹¹ Pa"
+          ],
+          "correctIndex": 2,
+          "explanation": "Y = stress/strain = 2 × 10⁷/(1 × 10⁻³) = 2 × 10¹⁰ Pa.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-450",
+          "prompt": "What is the difference between elastic and plastic deformation?",
+          "options": [
+            "Elastic deformation is reversible when the load is removed; plastic deformation leaves a permanent change",
+            "Elastic deformation is permanent; plastic deformation is reversible",
+            "Both are reversible, but at different temperatures",
+            "Elastic deformation happens only in liquids"
+          ],
+          "correctIndex": 0,
+          "explanation": "Elastic deformation is reversible when the load is removed; plastic deformation leaves a permanent change.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-451",
+          "prompt": "What is Hooke's law?",
+          "options": [
+            "Extension is inversely proportional to the force: F = k/x",
+            "Extension is proportional to the square of the force: F = kx²",
+            "Within the limit of proportionality, extension is proportional to the applied force: F = kx",
+            "Force is independent of extension at all loads"
+          ],
+          "correctIndex": 2,
+          "explanation": "Within the limit of proportionality, extension is proportional to applied force: F = kx.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-452",
+          "prompt": "What is the spring constant and what is its SI unit?",
+          "options": [
+            "k measures stiffness in F = kx, and its SI unit is N/m",
+            "k measures mass in F = kx, and its SI unit is kg",
+            "k measures stiffness in F = kx, and its SI unit is N·m",
+            "k measures stiffness in F = kx, and its SI unit is N/m²"
+          ],
+          "correctIndex": 0,
+          "explanation": "k measures stiffness in F = kx; its SI unit is N/m.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-461",
+          "prompt": "What is the bulk modulus?",
+          "options": [
+            "A measure of resistance to uniform compression, K = −ΔP/(ΔV/V)",
+            "A measure of resistance to a stretching force, K = stress/strain along a wire",
+            "A measure of resistance to shearing, K = shear stress/shear strain",
+            "A measure of resistance to flow"
+          ],
+          "correctIndex": 0,
+          "explanation": "A measure of resistance to uniform compression: K = −ΔP/(ΔV/V).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-462",
+          "prompt": "What does the negative sign in the bulk-modulus formula indicate?",
+          "options": [
+            "Volume decreases when pressure increases, so ΔV is negative for a positive ΔP",
+            "The pressure always decreases when the volume increases",
+            "K is always a negative quantity",
+            "The material loses mass under pressure"
+          ],
+          "correctIndex": 0,
+          "explanation": "Volume decreases when pressure increases, so ΔV is negative for positive ΔP.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-463",
+          "prompt": "What is shear stress?",
+          "options": [
+            "The normal force per unit area",
+            "The change in length divided by the original length",
+            "The tangential force per unit area acting parallel to a surface",
+            "The force per unit length of a liquid surface"
+          ],
+          "correctIndex": 2,
+          "explanation": "Tangential force per unit area acting parallel to a surface.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-464",
+          "prompt": "What is strain?",
+          "options": [
+            "The force per unit area on a material",
+            "A dimensionless measure of deformation, such as change in length divided by original length",
+            "The energy stored per unit volume in a material",
+            "A measure of the stiffness of a material, in pascals"
+          ],
+          "correctIndex": 1,
+          "explanation": "A dimensionless measure of deformation, such as change in length divided by original length.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-488",
+          "prompt": "Why is the slope of a stress–strain graph important?",
+          "options": [
+            "Its slope gives the breaking stress",
+            "Its slope gives the density of the material",
+            "In the linear elastic region, its slope gives Young's modulus for a tensile test",
+            "Its slope gives the maximum strain"
+          ],
+          "correctIndex": 2,
+          "explanation": "In the linear elastic region, its slope gives Young's modulus for a tensile test.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-497",
+          "prompt": "What is the SI unit of the bulk modulus?",
+          "options": [
+            "The newton (N)",
+            "The newton per metre (N/m)",
+            "The joule (J)",
+            "The pascal (Pa)"
+          ],
+          "correctIndex": 3,
+          "explanation": "Pascal (Pa).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-498",
+          "prompt": "What is the SI unit of Young's modulus?",
+          "options": [
+            "The pascal (Pa)",
+            "The newton (N)",
+            "The newton per metre (N/m)",
+            "The pascal metre (Pa·m)"
+          ],
+          "correctIndex": 0,
+          "explanation": "Pascal (Pa).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
         }
       ]
     },
@@ -812,6 +2717,666 @@
           "correctIndex": 1,
           "explanation": "Mercury's key thermometric properties are being easily visible (I), expanding uniformly over a wide range (II), and not wetting/sticking to the glass (III) — its thermal conductivity (IV) isn't actually why it's chosen, since the thermometer works via volume expansion, not heat conduction speed.",
           "source": "PHY103 June 2025, Q28"
+        },
+        {
+          "id": "phy103-qa-361",
+          "prompt": "How is density defined?",
+          "options": [
+            "Volume per unit mass, ρ = V/m",
+            "Force per unit area, ρ = F/A",
+            "Mass multiplied by volume, ρ = mV",
+            "Mass per unit volume, ρ = m/V"
+          ],
+          "correctIndex": 3,
+          "explanation": "Mass per unit volume: ρ = m/V.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-362",
+          "prompt": "What is pressure?",
+          "options": [
+            "Force multiplied by area, P = FA",
+            "Force per unit volume, P = F/V",
+            "Mass per unit area, P = m/A",
+            "Normal force per unit area, P = F/A"
+          ],
+          "correctIndex": 3,
+          "explanation": "Normal force per unit area: P = F/A.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-363",
+          "prompt": "What is the SI unit of pressure?",
+          "options": [
+            "The newton (N), equal to kg·m/s²",
+            "The joule (J), equal to N·m",
+            "The watt (W), equal to J/s",
+            "The pascal (Pa), equal to N/m²"
+          ],
+          "correctIndex": 3,
+          "explanation": "The pascal (Pa), equal to N/m².",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-364",
+          "prompt": "What is the pressure increase with depth h in a stationary liquid of density ρ?",
+          "options": [
+            "ΔP = ρgh",
+            "ΔP = ρg/h",
+            "ΔP = ρh/g",
+            "ΔP = ρgh²"
+          ],
+          "correctIndex": 0,
+          "explanation": "ΔP = ρgh.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-365",
+          "prompt": "What is Archimedes' principle?",
+          "options": [
+            "A body wholly or partly immersed in a fluid experiences an upward buoyant force equal to the weight of the fluid it displaces",
+            "A body in a fluid experiences an upward force equal to its own weight",
+            "A pressure applied to an enclosed fluid is transmitted undiminished everywhere",
+            "A body in a fluid experiences a downward force equal to the weight of the fluid displaced"
+          ],
+          "correctIndex": 0,
+          "explanation": "A body wholly or partly immersed in a fluid experiences an upward buoyant force equal to the weight of fluid displaced.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-366",
+          "prompt": "What is upthrust (buoyant force)?",
+          "options": [
+            "The upward force exerted by a fluid on an immersed body",
+            "The downward weight of the body",
+            "The viscous drag on a moving body",
+            "The pressure at the bottom of the fluid"
+          ],
+          "correctIndex": 0,
+          "explanation": "The upward force exerted by a fluid on an immersed body.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-367",
+          "prompt": "What is specific gravity?",
+          "options": [
+            "The ratio of a substance's density to the density of a reference substance (water for liquids and solids)",
+            "The ratio of its mass to its weight",
+            "The ratio of its volume to its mass",
+            "The difference between its density and that of water"
+          ],
+          "correctIndex": 0,
+          "explanation": "The ratio of a substance's density to the density of a reference substance, commonly water for liquids and solids.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-368",
+          "prompt": "What is Pascal's principle?",
+          "options": [
+            "A body in a fluid feels an upthrust equal to the weight of displaced fluid",
+            "Pressure in a fluid decreases with depth",
+            "Fluid speed is greatest where the pipe is widest",
+            "A pressure change applied to an enclosed fluid is transmitted undiminished throughout the fluid and to the container walls"
+          ],
+          "correctIndex": 3,
+          "explanation": "A pressure change applied to an enclosed fluid is transmitted undiminished throughout the fluid and to the container walls.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-369",
+          "prompt": "What is viscosity?",
+          "options": [
+            "A measure of a fluid's density",
+            "A measure of a fluid's resistance to flow or internal shear",
+            "A measure of a fluid's surface energy",
+            "A measure of a fluid's compressibility"
+          ],
+          "correctIndex": 1,
+          "explanation": "A measure of a fluid's resistance to flow or internal shear.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-371",
+          "prompt": "A 0.02 m² surface experiences a normal force of 100 N. What is the pressure?",
+          "options": [
+            "5000 Pa",
+            "2 Pa",
+            "0.0002 Pa",
+            "50 Pa"
+          ],
+          "correctIndex": 0,
+          "explanation": "P = F/A = 100/0.02 = 5000 Pa.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-372",
+          "prompt": "What is the gauge pressure 5 m below the surface of water (ρ = 1000 kg/m³, g = 9.8 m/s²)?",
+          "options": [
+            "4,900 Pa",
+            "49,000 Pa",
+            "5,000 Pa",
+            "490,000 Pa"
+          ],
+          "correctIndex": 1,
+          "explanation": "ΔP = ρgh = 1000 × 9.8 × 5 = 49,000 Pa.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-373",
+          "prompt": "A body displaces 0.003 m³ of water. What is the buoyant force (ρ = 1000 kg/m³, g = 9.8 m/s²)?",
+          "options": [
+            "3.0 N",
+            "29.4 N",
+            "294 N",
+            "2.94 N"
+          ],
+          "correctIndex": 1,
+          "explanation": "FB = ρgV = 1000 × 9.8 × 0.003 = 29.4 N.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-374",
+          "prompt": "What is the pressure at the same depth in a stationary liquid at two different horizontal positions?",
+          "options": [
+            "It is larger where the container is wider",
+            "It is the same, provided the liquid is at rest and the points are at the same elevation",
+            "It is larger nearer the walls",
+            "It is smaller where the container is narrower"
+          ],
+          "correctIndex": 1,
+          "explanation": "It is the same, assuming the liquid is at rest and the points are at the same elevation.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-375",
+          "prompt": "A material has mass 4 kg and volume 0.002 m³. What is its density?",
+          "options": [
+            "0.0005 kg/m³",
+            "8 kg/m³",
+            "2000 kg/m³",
+            "4000 kg/m³"
+          ],
+          "correctIndex": 2,
+          "explanation": "ρ = m/V = 4/0.002 = 2000 kg/m³.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-376",
+          "prompt": "What is the specific gravity of a liquid of density 800 kg/m³, relative to water at 1000 kg/m³?",
+          "options": [
+            "1.25",
+            "0.80",
+            "800",
+            "0.20"
+          ],
+          "correctIndex": 1,
+          "explanation": "SG = 800/1000 = 0.80 (it has no unit).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-377",
+          "prompt": "What happens to the upthrust if the displaced fluid volume doubles in the same fluid?",
+          "options": [
+            "It halves",
+            "It becomes four times as large",
+            "It stays the same",
+            "It doubles, because FB = ρgV(displaced)"
+          ],
+          "correctIndex": 3,
+          "explanation": "It doubles, because FB = ρgVdisplaced.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-378",
+          "prompt": "What is the SI unit of dynamic viscosity?",
+          "options": [
+            "N/m²",
+            "N·m",
+            "Pa·s, equivalent to N·s/m²",
+            "Pa/s"
+          ],
+          "correctIndex": 2,
+          "explanation": "Pa·s, equivalent to N·s/m².",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-401",
+          "prompt": "2 kg of gas occupies 0.5 m³. What is its density?",
+          "options": [
+            "4 kg/m³",
+            "0.25 kg/m³",
+            "1 kg/m³",
+            "2.5 kg/m³"
+          ],
+          "correctIndex": 0,
+          "explanation": "ρ = m/V = 2/0.5 = 4 kg/m³. (0.25 is the inverted ratio V/m.)",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-402",
+          "prompt": "The density of a gas is found from ρ = m/V with m in kilograms and V in cubic metres. What SI unit does the answer carry?",
+          "options": [
+            "kg·m³",
+            "kg/m³",
+            "m³/kg",
+            "N/m³"
+          ],
+          "correctIndex": 1,
+          "explanation": "Density is mass divided by volume, so its unit is kg/m³.",
+          "needsReview": false,
+          "reviewNote": "Source item was generic filler; rewritten as a specific question about the preceding problem.",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-413",
+          "prompt": "What is the pressure increase 12 m below the surface of water? (ρ = 1000 kg/m³, g = 9.8 m/s²)",
+          "options": [
+            "1.2 × 10⁴ Pa",
+            "1.176 × 10⁶ Pa",
+            "1.176 × 10⁵ Pa",
+            "2.19 × 10⁵ Pa"
+          ],
+          "correctIndex": 2,
+          "explanation": "ΔP = ρgh = 1000 × 9.8 × 12 = 1.176 × 10⁵ Pa. (2.19 × 10⁵ Pa would be the absolute pressure after adding atmospheric pressure.)",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-414",
+          "prompt": "Which relation gives the pressure increase 12 m below the surface of water?",
+          "options": [
+            "ΔP = ρh/g",
+            "ΔP = ρg/h",
+            "ΔP = ρgh²",
+            "ΔP = ρgh"
+          ],
+          "correctIndex": 3,
+          "explanation": "The extra pressure at depth h comes from the weight of the column of liquid above: ΔP = ρgh.",
+          "needsReview": false,
+          "reviewNote": "Source item was generic filler; rewritten as a specific question about the preceding problem.",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-423",
+          "prompt": "A body of volume 0.005 m³ is fully immersed in a liquid of density 900 kg/m³. What is the upthrust? (g = 9.8 m/s²)",
+          "options": [
+            "4.5 N",
+            "49 N",
+            "44.1 N",
+            "441 N"
+          ],
+          "correctIndex": 2,
+          "explanation": "FB = ρgV = 900 × 9.8 × 0.005 = 44.1 N. (49 N would come from wrongly using the density of water.)",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-424",
+          "prompt": "Which assumption is made when the upthrust on a body of volume 0.005 m³ in a liquid is found from FB = ρgV?",
+          "options": [
+            "The body is fully immersed, so the displaced volume equals the body's volume, and the liquid has a uniform density",
+            "Only half of the body's volume displaces liquid",
+            "The upthrust depends on the density of the body, not of the liquid",
+            "The liquid density changes strongly with depth"
+          ],
+          "correctIndex": 0,
+          "explanation": "FB = ρgV uses the volume of fluid displaced. For a fully immersed body this equals its own volume, and ρ is the density of the liquid.",
+          "needsReview": false,
+          "reviewNote": "Source item was generic filler; rewritten as a specific question about the preceding problem.",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-453",
+          "prompt": "What is surface tension?",
+          "options": [
+            "The force per unit area on the liquid by the container",
+            "The force per unit length (or energy per unit area) associated with a liquid surface",
+            "The resistance of a liquid to flow",
+            "The weight of a liquid per unit volume"
+          ],
+          "correctIndex": 1,
+          "explanation": "The force per unit length or equivalent energy per unit area associated with a liquid surface.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-454",
+          "prompt": "Why do small liquid droplets tend to be spherical?",
+          "options": [
+            "Gravity pulls the liquid into a ball",
+            "Surface tension tends to minimize the surface area for a given volume",
+            "The air pressure is greater at the top of the drop",
+            "The liquid is compressed by its own weight"
+          ],
+          "correctIndex": 1,
+          "explanation": "Surface tension tends to minimize the surface area for a given volume.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-455",
+          "prompt": "What is capillary action?",
+          "options": [
+            "The rise or fall of a liquid in a narrow tube due to surface tension and adhesive/cohesive forces",
+            "The flow of liquid through a pipe under gravity",
+            "The expansion of a liquid when heated",
+            "The compression of a liquid by a piston"
+          ],
+          "correctIndex": 0,
+          "explanation": "The rise or fall of a liquid in a narrow tube due to surface tension and adhesive/cohesive effects.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-456",
+          "prompt": "What is the continuity equation for steady incompressible flow?",
+          "options": [
+            "A₁/v₁ = A₂/v₂; the mass is conserved",
+            "P₁A₁ = P₂A₂; the pressure is conserved",
+            "A₁v₁ = A₂v₂; the volume flow rate is conserved",
+            "A₁v₁² = A₂v₂²; the energy is conserved"
+          ],
+          "correctIndex": 2,
+          "explanation": "A₁v₁ = A₂v₂; volume flow rate is conserved.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-457",
+          "prompt": "What does Bernoulli's principle state?",
+          "options": [
+            "The pressure in a fluid is the same in every direction at a point",
+            "For steady ideal flow along a streamline, pressure plus kinetic energy per unit volume plus potential energy per unit volume is constant",
+            "An immersed body feels an upthrust equal to the weight of fluid displaced",
+            "Pressure applied to an enclosed fluid is transmitted undiminished"
+          ],
+          "correctIndex": 1,
+          "explanation": "For steady ideal flow along a streamline, pressure, kinetic energy per unit volume and gravitational potential energy per unit volume sum to a constant.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-458",
+          "prompt": "What is the Reynolds number used for?",
+          "options": [
+            "It gives the density of the fluid",
+            "It gives the surface tension of the fluid",
+            "It helps characterize flow regimes, especially whether the flow is laminar or turbulent",
+            "It gives the temperature of the fluid"
+          ],
+          "correctIndex": 2,
+          "explanation": "It helps characterize fluid-flow regimes, especially whether flow is laminar or turbulent.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-459",
+          "prompt": "What is laminar flow?",
+          "options": [
+            "Irregular flow with eddies and mixing",
+            "Flow that stops after a short time",
+            "Smooth, orderly flow in layers with little mixing between adjacent layers",
+            "Flow in which the speed is the same in every layer"
+          ],
+          "correctIndex": 2,
+          "explanation": "Smooth, orderly fluid flow in layers with little mixing between adjacent layers.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-460",
+          "prompt": "What is turbulent flow?",
+          "options": [
+            "Smooth flow in parallel layers",
+            "Flow at constant speed through a narrow tube",
+            "Irregular fluid motion with fluctuations, eddies and mixing",
+            "Flow of a fluid with zero viscosity"
+          ],
+          "correctIndex": 2,
+          "explanation": "Irregular fluid motion with fluctuations, eddies and mixing.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-465",
+          "prompt": "What is the difference between mass and weight?",
+          "options": [
+            "Mass is the gravitational force in newtons; weight is inertia in kilograms",
+            "Mass and weight are the same quantity",
+            "Mass measures inertia and is in kilograms; weight is the gravitational force W = mg and is in newtons",
+            "Mass changes with location; weight does not"
+          ],
+          "correctIndex": 2,
+          "explanation": "Mass measures inertia and is measured in kilograms; weight is gravitational force W = mg and is measured in newtons.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-466",
+          "prompt": "Why does an object appear lighter when it is submerged in a fluid?",
+          "options": [
+            "The fluid reduces the mass of the object",
+            "The fluid exerts an upward buoyant force that reduces the apparent weight",
+            "The fluid increases the gravitational field on the object",
+            "The object loses density in the fluid"
+          ],
+          "correctIndex": 1,
+          "explanation": "The fluid exerts an upward buoyant force that reduces the apparent weight.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-467",
+          "prompt": "What is the absolute pressure at depth h in a liquid open to the atmosphere?",
+          "options": [
+            "Pabs = Patm + ρgh",
+            "Pabs = Patm − ρgh",
+            "Pabs = ρgh only",
+            "Pabs = Patm × ρgh"
+          ],
+          "correctIndex": 0,
+          "explanation": "Pabs = Patm + ρgh.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-468",
+          "prompt": "What is gauge pressure?",
+          "options": [
+            "Pressure measured relative to a perfect vacuum",
+            "The pressure at the surface of a liquid only",
+            "Pressure measured relative to atmospheric pressure",
+            "The pressure inside a closed gas cylinder only"
+          ],
+          "correctIndex": 2,
+          "explanation": "Pressure measured relative to atmospheric pressure.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-489",
+          "prompt": "What is the difference between pressure and force?",
+          "options": [
+            "Force is the normal force per unit area; pressure is an interaction measured in newtons",
+            "Force and pressure are the same quantity",
+            "Force is an interaction measured in newtons; pressure is the normal force per unit area, measured in pascals",
+            "Pressure is measured in newtons; force is measured in pascals"
+          ],
+          "correctIndex": 2,
+          "explanation": "Force is an interaction measured in newtons; pressure is normal force per unit area measured in pascals.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-490",
+          "prompt": "Why does liquid pressure increase with depth?",
+          "options": [
+            "The deeper liquid is hotter",
+            "The deeper point supports the weight of a taller column of liquid above it",
+            "The deeper liquid is moving faster",
+            "The container walls push inward harder at greater depth only"
+          ],
+          "correctIndex": 1,
+          "explanation": "The deeper point supports the weight of a taller column of liquid above it.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-491",
+          "prompt": "Why does a hydraulic lift multiply force?",
+          "options": [
+            "The fluid creates extra energy in the large piston",
+            "The pressure is larger in the larger piston",
+            "Pascal's principle transmits the pressure, and a larger output piston area gives a larger force: F₂/F₁ = A₂/A₁",
+            "The force is the same in both pistons, and the output distance is smaller"
+          ],
+          "correctIndex": 2,
+          "explanation": "Pascal's principle transmits pressure, and the larger output piston area produces a larger force: F₂/F₁ = A₂/A₁.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-492",
+          "prompt": "What is the relationship between buoyant force and the weight of the displaced fluid?",
+          "options": [
+            "The buoyant force is twice the weight of the fluid displaced",
+            "They are equal in magnitude, according to Archimedes' principle",
+            "The buoyant force equals the weight of the body",
+            "The buoyant force equals the weight of the fluid in the container"
+          ],
+          "correctIndex": 1,
+          "explanation": "They are equal in magnitude according to Archimedes' principle.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-493",
+          "prompt": "What is terminal velocity?",
+          "options": [
+            "The constant speed reached when drag and other forces balance, so the net force is zero",
+            "The speed at which the object first starts to fall",
+            "The speed at which the drag force is zero",
+            "The maximum possible speed of light in the fluid"
+          ],
+          "correctIndex": 0,
+          "explanation": "The constant speed reached when drag and other forces balance so the net force is zero.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-494",
+          "prompt": "What is Stokes' law for the viscous drag on a small sphere of radius r moving at speed v in a fluid of viscosity η, in laminar flow?",
+          "options": [
+            "F = 6πηr²v",
+            "F = 6πηrv",
+            "F = 6πηv/r",
+            "F = 6πr/ηv"
+          ],
+          "correctIndex": 1,
+          "explanation": "F = 6πηrv, for a sphere of radius r moving at speed v in a fluid of viscosity η.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-495",
+          "prompt": "Why does viscosity generally decrease with temperature for many liquids?",
+          "options": [
+            "Higher temperature makes the molecules stick together more strongly",
+            "Higher thermal agitation makes it easier for the liquid layers to move past one another (the trend depends on the fluid)",
+            "Higher temperature increases the density of all liquids",
+            "Higher temperature reduces the volume of the liquid"
+          ],
+          "correctIndex": 1,
+          "explanation": "Higher thermal agitation makes it easier for liquid layers to move past one another; the trend depends on the fluid.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-496",
+          "prompt": "What is the SI unit of dynamic viscosity?",
+          "options": [
+            "Pa/s",
+            "N·s",
+            "kg/m³",
+            "Pa·s"
+          ],
+          "correctIndex": 3,
+          "explanation": "Pa·s.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-qa-499",
+          "prompt": "What is the SI unit of surface tension?",
+          "options": [
+            "N/m²",
+            "N·m",
+            "kg/m³",
+            "N/m"
+          ],
+          "correctIndex": 3,
+          "explanation": "N/m.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
         }
       ]
     }

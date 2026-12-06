@@ -7,6 +7,7 @@
 //          (section ids and exercise counts), which is all that progress bars and the dashboard need.
 //  - ASYNC loadLesson downloads the full lesson text, one file per course, only when a lesson is opened.
 import catalog from '../data/generated/catalog.json'
+import { contentCodeOf } from '../data/courseData.js' // courses that share another course's content (GST112 -> GST102)
 
 const lessonFiles = import.meta.glob('../data/*_lessons.json') // lazy: one chunk per course
 const loaders = {}
@@ -19,7 +20,7 @@ const cache = new Map() // courseCode -> Promise<{ [topicId]: lesson }>
 
 /** [{ id, exerciseCount }] for a topic's lesson, or null when the topic has no lesson. */
 export function getLessonSections(courseCode, topicId) {
-  return catalog[courseCode]?.lessons?.[topicId] || null
+  return catalog[contentCodeOf(courseCode)]?.lessons?.[topicId] || null
 }
 
 export function topicHasLesson(courseCode, topicId) {
@@ -27,11 +28,12 @@ export function topicHasLesson(courseCode, topicId) {
 }
 
 export function courseHasLessons(courseCode) {
-  const l = catalog[courseCode]?.lessons
+  const l = catalog[contentCodeOf(courseCode)]?.lessons
   return !!l && Object.keys(l).length > 0
 }
 
-function loadCourseLessons(courseCode) {
+function loadCourseLessons(code) {
+  const courseCode = contentCodeOf(code) // one download and one cache entry per set of lessons
   if (!cache.has(courseCode)) {
     const load = loaders[courseCode]
     if (!load) return Promise.resolve({})

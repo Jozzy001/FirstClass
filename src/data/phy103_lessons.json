@@ -3,423 +3,694 @@
  "topics": [
   {
    "id": "temperature-thermometry",
-   "intro": "Temperature tells us how hot something is. You will learn the Celsius, Fahrenheit, Kelvin and Rankine scales, how to convert between them, and how thermometers are defined.",
+   "intro": "Temperature tells us how hot or cold something is. In this topic you will learn what a thermometer measures, how the Celsius, Fahrenheit, Kelvin and Rankine scales are built and converted, and how any measurable property can be turned into a temperature scale.",
+   "keyFormula": "K = °C + 273.15; °F = (9/5)°C + 32; T = 273.16 × X/X_tp",
    "sections": [
     {
-     "id": "scales",
-     "title": "Temperature scales and absolute zero",
+     "id": "thermo",
+     "title": "Temperature and thermometers",
      "body": [
-      "**Temperature** tells how hot or cold something is. It is measured in degrees on several scales. **Celsius (°C):** water freezes at 0° and boils at 100°. **Fahrenheit (°F):** water freezes at 32° and boils at 212°. **Kelvin (K):** the SI scale. It starts at **absolute zero**, where molecules have the least possible energy.",
-      "**Conversions.** **K = °C + 273.15** (many questions use 273). **T_F = 1.8 T_C + 32**, which is the same as T_F = (9/5)T_C + 32. And **T_C = (T_F − 32)/1.8**, which is about 0.556(T_F − 32) = 0.556 T_F − 17.78. Body temperature 37 °C is 1.8 × 37 + 32 = 98.6 °F and 310.15 K.",
-      "**Hydrogen example.** It freezes at −259.4 °C and boils at −252.9 °C. In kelvin (using 273): −259.4 + 273 = **13.6 K** and −252.9 + 273 = **20.1 K.** (Kelvin has no negative values and never uses the degree sign.)",
-      "**The Rankine scale** uses the Fahrenheit size of degree but starts at absolute zero: **°R = °F + 459.67**, and **R = 1.8 K.** So a Rankine reading is 1.8 times the Kelvin reading. The two readings can only be numerically equal at **0**, which is absolute zero. Absolute zero is −273.15 °C, which is −459.67 °F, and 0 K and 0 °R.",
-      "**Which temperature is the highest?** Convert everything to one scale. 100 K = −173 °C. 200 °R = 111.1 K = −162 °C. −13 °F = (−13 − 32)/1.8 = −25 °C. −32 °C stays as it is. The highest of these is −25 °C, which is **−13 °F.** (A common mistake is to compare the numbers directly.)",
-      "**A formula that is NOT correct** is one that mixes units. 'T_F = −460 °C' is nonsense because it labels a Fahrenheit value with °C. A correct statement is that absolute zero is −460 °F (about −459.67 °F)."
+      "**Temperature** is a number that tells how hot or cold a body is. Unlike touch, which is only approximate, a thermometer gives a measured value. A hotter body has the higher temperature, and heat flows from it to a colder body in contact with it.",
+      "A **thermometer** uses a **thermometric property**, a physical property that changes steadily with temperature. Examples are the volume of a liquid, the length of a metal strip, the pressure of a gas at constant volume, the electrical resistance of a wire, and the emf of a thermocouple.",
+      "**Types of thermometer.** (1) **Liquid-in-glass:** mercury expands in a narrow tube (about −39 °C to 357 °C), and alcohol or pentane is used for lower temperatures. (2) **Gas thermometer** (constant volume or constant pressure): very sensitive and reproducible, used to standardise others. (3) **Resistance thermometer** (platinum): resistance changes with temperature, usually measured with a Wheatstone bridge, range about −200 °C to 1200 °C. (4) **Thermocouple:** two different metals joined, with emf E = A + BT + CT². (5) **Radiation pyrometer:** measures furnace temperatures from a distance, using the radiation the hot body gives out.",
+      "**Why mercury is a good thermometer liquid.** It is easy to see (shiny), it expands almost uniformly over a wide range, and it does not wet glass, so the thread does not stick. A good thermometer should also have a **small heat capacity**, so that it takes little heat from the object and does not disturb its temperature. A narrow capillary tube makes a small expansion show up as a long, easy-to-read rise in the liquid column."
      ],
      "keyPoints": [
-      "K = °C + 273.15; T_F = 1.8 T_C + 32; °R = °F + 459.67.",
-      "Convert all values to one scale before comparing.",
-      "Rankine = 1.8 × Kelvin, so they agree only at absolute zero."
+      "Thermometers use a property that changes steadily with temperature.",
+      "Mercury: visible, expands uniformly, does not wet glass.",
+      "A thermometer should have a small heat capacity."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which of these is NOT a thermometric property?",
+       "options": [
+        "The resistance of a platinum wire",
+        "The pressure of a gas at constant volume",
+        "The mass of the object",
+        "The length of a liquid column"
+       ],
+       "correctIndex": 2,
+       "explanation": "Mass does not change steadily with temperature, so it cannot be used to measure it."
+      },
+      {
+       "prompt": "Why is a narrow capillary tube used in a liquid-in-glass thermometer?",
+       "options": [
+        "A small expansion gives a long, easy-to-read rise of the column",
+        "It makes the liquid colder",
+        "It lets the liquid wet the glass",
+        "It reduces the mercury needed to zero"
+       ],
+       "correctIndex": 0,
+       "explanation": "A narrow tube spreads the small volume change along a long length, which improves sensitivity."
+      },
+      {
+       "prompt": "Mercury is chosen as a thermometer liquid because it is easily visible, expands uniformly and:",
+       "options": [
+        "wets glass",
+        "freezes at 0 °C",
+        "is a poor conductor of heat",
+        "does not wet glass"
+       ],
+       "correctIndex": 3,
+       "explanation": "A liquid that does not wet glass leaves no film behind, so the thread reads cleanly."
+      }
+     ],
+     "figure": {
+      "file": "phy103-gas-thermometer.png",
+      "alt": "A straight line of gas pressure against Celsius temperature through 190 mmHg at 0 °C and 280 mmHg at 100 °C, with 204 mmHg marked at 15.6 °C.",
+      "caption": "A thermometric property (here gas pressure) changes in a straight line with temperature"
+     }
+    },
+    {
+     "id": "scales",
+     "title": "Temperature scales and conversions",
+     "body": [
+      "A scale needs fixed points. The **ice point** is the temperature at which pure water freezes at 1 atmosphere, and the **steam point** is where it boils at 1 atmosphere. **Celsius:** 0° and 100° (100 divisions). **Fahrenheit:** 32° and 212° (180 divisions). **Kelvin:** the SI scale, starting at **absolute zero** (0 K), with the same size of degree as Celsius. **Rankine:** the Fahrenheit size of degree, starting at absolute zero.",
+      "**Conversions.** Because every scale is a straight line between the two fixed points, C/100 = (F − 32)/180. This gives **C = (5/9)(F − 32)** and **F = (9/5)C + 32.** Also **K = °C + 273.15** (many exam questions use 273), and **°R = °F + 459.67** (often written +460). So absolute zero is −273.15 °C = −459.67 °F.",
+      "**Same reading on two scales.** Kelvin and Celsius never give the same reading, since K = C + 273 has no solution with K = C. Celsius and Fahrenheit agree at one point only: put F = C = t in C = (5/9)(F − 32), and you get **t = −40.** So −40 °C is the same as −40 °F.",
+      "**Comparing temperatures.** Always change everything to one scale before you compare. For example 100 K = −173 °C, 200 °R = −162 °C, −13 °F = −25 °C. The highest of these and −32 °C is −25 °C, which is −13 °F."
+     ],
+     "keyPoints": [
+      "C = (5/9)(F − 32); K = °C + 273.15; °R = °F + 459.67.",
+      "Celsius and Fahrenheit meet at −40; Celsius and Kelvin never meet.",
+      "Convert to one scale before comparing."
      ],
      "example": {
-      "problem": "Convert 68 °F to °C and to K.",
+      "problem": "Derive the Celsius to Kelvin and the Fahrenheit to Rankine conversions, then convert 68 °F to °C and K.",
       "steps": [
-       "T_C = (68 − 32)/1.8 = 20 °C.",
+       "Celsius and Kelvin both have 100 divisions between the fixed points, so C/100 = (K − 273)/100, giving K = C + 273.",
+       "Fahrenheit and Rankine both have 180 divisions, so (F − 32)/180 = (R − 492)/180, giving R = F + 460.",
+       "For 68 °F: C = (5/9)(68 − 32) = (5/9)(36) = 20 °C.",
        "K = 20 + 273 = 293 K."
       ],
       "answer": "20 °C and 293 K"
      },
      "exercises": [
       {
-       "prompt": "Hydrogen freezes at −259.4 °C and boils at −252.9 °C. What are these in kelvin (use K = °C + 273)?",
+       "prompt": "Convert 39.4 °C (a fever) to the Fahrenheit scale.",
        "options": [
-        "13.6 K and 20.1 K",
-        "20.1 K and 13.6 K",
-        "14.6 K and 19.1 K",
-        "−12.6 K and −8.9 K"
+        "70.9 °F",
+        "102.9 °F",
+        "86.7 °F",
+        "103.9 °F"
        ],
-       "correctIndex": 0,
-       "explanation": "−259.4 + 273 = 13.6 and −252.9 + 273 = 20.1."
+       "correctIndex": 1,
+       "explanation": "F = (9/5)(39.4) + 32 = 70.92 + 32 = 102.9 °F, about 103 °F."
       },
       {
-       "prompt": "Which equation correctly relates Celsius and Fahrenheit?",
+       "prompt": "At what temperature do the Celsius and Fahrenheit scales give the same reading?",
        "options": [
-        "T_F = (5/9)T_C + 32",
-        "T_C = (9/5)(T_F − 32)",
-        "T_F = 0.556(T_C + 32)",
-        "T_F = 1.80 T_C + 32"
+        "0",
+        "−40",
+        "−32",
+        "−273"
        ],
-       "correctIndex": 3,
-       "explanation": "Multiply by 9/5 = 1.8, then add 32."
+       "correctIndex": 1,
+       "explanation": "Set C = F = t in F = 1.8C + 32: t = 1.8t + 32, so −0.8t = 32 and t = −40."
       },
       {
        "prompt": "Which of these is NOT correct?",
        "options": [
-        "T_C = 0.56 T_F − 17.78",
-        "T_C = 0.56(T_F − 32)",
+        "K = °C + 273.15",
         "T_F = 1.8 T_C + 32",
+        "°R = °F + 460 (approximately)",
         "T_F = −460 °C"
        ],
        "correctIndex": 3,
-       "explanation": "A Fahrenheit value cannot be written in °C."
-      },
-      {
-       "prompt": "Which of the temperatures is the highest?",
-       "options": [
-        "100 K",
-        "−13 °F",
-        "200 °R",
-        "−32 °C"
-       ],
-       "correctIndex": 1,
-       "explanation": "In °C: −173, −25, −162 and −32."
-      },
-      {
-       "prompt": "Convert 37 °C to kelvin.",
-       "options": [
-        "236 K",
-        "310 K",
-        "98.6 K",
-        "37 K"
-       ],
-       "correctIndex": 1,
-       "explanation": "37 + 273 = 310 K (310.15 K more exactly)."
+       "explanation": "A Fahrenheit value cannot be labelled °C. Absolute zero is about −460 °F."
       }
-     ]
+     ],
+     "figure": {
+      "file": "phy103-temp-scales.png",
+      "alt": "Four vertical bars for the Celsius, Kelvin, Fahrenheit and Rankine scales with absolute zero, ice point and steam point marked at equal heights.",
+      "caption": "Absolute zero, the ice point and the steam point on the four scales"
+     }
     },
     {
      "id": "zeroth",
-     "title": "The zeroth law and measuring temperature",
+     "title": "The zeroth law and the Kelvin scale",
      "body": [
-      "**The zeroth law of thermodynamics:** if A is in thermal equilibrium with C, and B is in thermal equilibrium with C, then A and B are in thermal equilibrium with each other. This is the basis of the **concept of temperature.** It is why a thermometer (C) can tell you whether two bodies have the same temperature.",
-      "**Thermometers** use a property that changes steadily with temperature: the length of a liquid column, the resistance of a wire, the pressure of a gas, and so on.",
-      "**The triple point of water** is fixed at **273.16 K** by definition. A **resistance thermometer** reads T = 273.16 × (R/R_tp), if its resistance rises in proportion to T. With R_tp = 90.95 Ω, a reading of R = 96.28 Ω gives T = 273.16 × 96.28/90.95 = **289.17 K.**",
-      "**Why mercury is used in thermometers.** It is easily visible (shiny), it expands almost **uniformly** over a wide range, and it does **not wet** glass, so the thread does not stick. Being a good conductor of heat is useful too (quick response), but the usual three listed properties are: visible, uniform expansion, not wetting glass."
+      "**Thermal equilibrium** means that two bodies in contact have no net heat flow between them. The **zeroth law of thermodynamics** says: if A is in thermal equilibrium with C, and B is in thermal equilibrium with C, then A and B are in thermal equilibrium with each other. This is why a thermometer works. The thermometer is the third body C. It must be given time to reach equilibrium with the object so that its thermometric property settles at the object's temperature.",
+      "**The thermodynamic (Kelvin) scale** uses a single fixed point, the **triple point of water**, where ice, water and water vapour coexist in equilibrium. It is defined as **273.16 K** (the ice point is 273.15 K). If X is the thermometric property, then **T = 273.16 × X/X_tp** where X_tp is its value at the triple point.",
+      "**Empirical scales with two fixed points.** If X₀ is the reading at the ice point and X₁₀₀ at the steam point, then **t = (X − X₀)/(X₁₀₀ − X₀) × 100.** Different thermometers can disagree between the fixed points, because no two properties change in exactly the same way."
      ],
      "keyPoints": [
       "Zeroth law: equilibrium with a third body means equal temperature.",
-      "Triple point of water = 273.16 K.",
-      "Resistance thermometer: T = 273.16 R/R_tp."
+      "Triple point of water = 273.16 K; T = 273.16 X/X_tp.",
+      "Two-point scale: t = 100(X − X₀)/(X₁₀₀ − X₀)."
      ],
      "example": {
-      "problem": "A resistance thermometer reads 100 Ω at 273.16 K. What is T when R = 120 Ω?",
+      "problem": "The resistance of a thermometer is 80.35 Ω at the triple point of water and 86.28 Ω at a certain temperature. Find the temperature.",
       "steps": [
-       "T = 273.16 × 120/100.",
-       "= 327.8 K."
+       "T = 273.16 × R/R_tp.",
+       "T = 273.16 × 86.28/80.35.",
+       "T = 273.16 × 1.0738 = 293.3 K."
       ],
-      "answer": "327.8 K"
+      "answer": "293.3 K, about 20.2 °C"
      },
      "exercises": [
       {
        "prompt": "Which law forms the basis of the concept of temperature?",
        "options": [
-        "First law",
-        "Second law",
-        "Third law",
-        "Zeroth law"
+        "The zeroth law of thermodynamics",
+        "The first law of thermodynamics",
+        "The second law of thermodynamics",
+        "Boyle's law"
        ],
-       "correctIndex": 3,
-       "explanation": "The zeroth law defines thermal equilibrium."
+       "correctIndex": 0,
+       "explanation": "The zeroth law lets a third body (the thermometer) compare the temperatures of two other bodies."
       },
       {
-       "prompt": "A resistance thermometer reads 90.95 Ω at the triple point (273.16 K). What temperature corresponds to 96.28 Ω?",
+       "prompt": "A resistance thermometer has R = 80.35 Ω at the triple point. At what temperature is R = 86.28 Ω?",
        "options": [
-        "238.17 K",
-        "249.17 K",
-        "289.17 K",
-        "257.17 K"
+        "273.2 K",
+        "253.2 K",
+        "293.3 K",
+        "312.1 K"
        ],
        "correctIndex": 2,
-       "explanation": "T = 273.16 × 96.28/90.95 = 289.17 K."
+       "explanation": "T = 273.16 × 86.28/80.35 = 293.3 K (using 273 instead of 273.16 gives 293.1 K)."
       },
       {
-       "prompt": "What is the temperature of the triple point of water?",
+       "prompt": "The triple point of water is defined as:",
        "options": [
+        "273.15 K",
+        "373.15 K",
         "273.16 K",
-        "273.16 °C",
-        "0 K",
-        "100 K"
+        "0 K"
        ],
-       "correctIndex": 0,
-       "explanation": "It is fixed at 273.16 K."
-      },
-      {
-       "prompt": "Mercury is chosen as a thermometric liquid because it (I) is easily visible, (II) expands uniformly, (III) does not wet glass, (IV) is a good conductor. Which combination is usually given?",
-       "options": [
-        "II, III and IV",
-        "I, II and III",
-        "III and IV",
-        "I, II and IV"
-       ],
-       "correctIndex": 1,
-       "explanation": "The three standard reasons are I, II and III."
-      },
-      {
-       "prompt": "If A and C are in equilibrium and B and C are in equilibrium, then A and B:",
-       "options": [
-        "Are in equilibrium",
-        "Have different temperatures",
-        "Cannot be compared",
-        "Are both at 0 K"
-       ],
-       "correctIndex": 0,
-       "explanation": "That is the zeroth law."
+       "correctIndex": 2,
+       "explanation": "273.16 K is the defined value. The ice point is 273.15 K."
       }
      ]
-    }
-   ],
-   "keyFormula": "K = °C + 273.15; T_F = 1.8 T_C + 32"
-  },
-  {
-   "id": "specific-heat-calorimetry",
-   "intro": "Heat is energy flowing because of a temperature difference. You will use Q = mcΔT, solve mixing problems, find specific heat capacity from an electric heater, and work with latent heat and ice.",
-   "sections": [
+    },
     {
-     "id": "mix",
-     "title": "Heat, specific heat capacity and mixing",
+     "id": "calib",
+     "title": "Making a scale from a thermometric property",
      "body": [
-      "**Heat** is energy moving because of a temperature difference. The heat needed to change the temperature of a mass m is **Q = mcΔT**, where c is the **specific heat capacity** (the heat to warm 1 kg by 1 K). Water has c = 4200 J/kg·K. 1 kilocalorie = 4186 J.",
-      "**Same heat, equal masses.** Equal masses of copper and aluminium get the same heat Q. Their specific heats differ, so their temperature rises ΔT = Q/(mc) differ. Only Q is the same.",
-      "**Mixing (the heat lost by the hot water equals the heat gained by the cold).** Mixing masses of the same liquid, the final temperature is the **mass-weighted average:** T_f = (m₁T₁ + m₂T₂)/(m₁ + m₂). A bath has 70 kg at 26 °C and 10 kg at 90 °C is poured in: T_f = (70 × 26 + 10 × 90)/80 = 2720/80 = **34 °C.**",
-      "**Another.** 100 kg at 30 °C plus 20 kg at 80 °C: T_f = (3000 + 1600)/120 = **38.33 °C.** Give the exact value, since 38.33 is not 38.7.",
-      "**Power and energy.** Power is energy per second, so Q = Pt. A machine wasting 250 W for 5 s wastes 1250 J, which is 1250/4186 = **0.299 kcal.**",
-      "**Measuring c with a heater.** A 60 W heater warms an 80 g block for 5 min (300 s) and the temperature rises by 20 °C. Q = 60 × 300 = 18,000 J. c = Q/(mΔT) = 18,000/(0.08 × 20) = **11,250 J/kg·K** (11.25 kJ/kg·K)."
+      "Any property X that changes in a straight line with temperature gives a scale by interpolation: **t = 100 (X − X₀)/(X₁₀₀ − X₀).** Fixed points give X₀ and X₁₀₀, and you then read the temperature from any other X.",
+      "**Constant-volume gas thermometer (pressure).** A gas has pressure 190 mmHg at 0 °C and 280 mmHg at 100 °C. At 204 mmHg, t = (204 − 190)/(280 − 190) × 100 = 14/90 × 100 = **15.6 °C** (a room temperature). Another gas thermometer reads 180 mmHg at 0 °C and 290 mmHg at 100 °C, so at 215 mmHg t = 35/110 × 100 = **31.8 °C.**",
+      "**Thermocouple.** Suppose E = 0.500 t − 0.001 t² mV, and we define θ = aE + b with θ = 0 at the ice point and 100 at the steam point. At t = 0, E = 0 so **b = 0.** At t = 100, E = 50 − 10 = 40 mV, so 100 = 40a and **a = 2.5 °/mV.**",
+      "**Platinum resistance against the gas scale.** If R = R₀(1 + αt + βt²) with α = 3.8 × 10⁻³ per °C and β = −5.6 × 10⁻⁷ per °C², the platinum scale is t_Pt = 100(R − R₀)/(R₁₀₀ − R₀) = 100(αt + βt²)/(100α + 10⁴β). At a gas temperature of 200 °C: t_Pt = 200(3.688 × 10⁻³)/(3.744 × 10⁻³) = **197.0 °C.** The two scales agree at 0 and 100 only.",
+      "**Resistance of a copper wire.** If R = R₀[1 + α(T − T₀)] and the resistance rises by 10%, then 0.10 = (3.8 × 10⁻³)ΔT, so **ΔT = 26.3 K.**"
      ],
      "keyPoints": [
-      "Q = mcΔT; Q = Pt; 1 kcal = 4186 J.",
-      "Mixing the same liquid: mass-weighted average temperature.",
-      "Heat lost = heat gained."
+      "Interpolation: t = 100(X − X₀)/(X₁₀₀ − X₀).",
+      "Two different thermometers agree only at the fixed points.",
+      "For a resistance change: ΔR/R₀ = αΔT."
      ],
      "example": {
-      "problem": "2 kg of water at 80 °C is mixed with 3 kg at 20 °C. Find the final temperature.",
+      "problem": "A constant-volume gas thermometer reads 190 mmHg at 0 °C and 280 mmHg at 100 °C. Find the temperature when the pressure is 204 mmHg.",
       "steps": [
-       "T = (2 × 80 + 3 × 20)/5 = 220/5.",
-       "= 44 °C."
+       "t = (P − P₀)/(P₁₀₀ − P₀) × 100.",
+       "t = (204 − 190)/(280 − 190) × 100.",
+       "t = 14/90 × 100 = 15.6 °C."
       ],
-      "answer": "44 °C"
+      "answer": "15.6 °C"
      },
      "exercises": [
       {
-       "prompt": "70 kg of water at 26 °C is mixed with 10 kg of water at 90 °C. What is the final temperature?",
+       "prompt": "A constant-volume gas thermometer reads 180 mmHg at 0 °C and 490 mmHg at 100 °C. What is the temperature when it reads 315 mmHg?",
        "options": [
-        "34 °C",
-        "54 °C",
-        "73 °C",
-        "43 °C"
+        "43.5 °C",
+        "35.0 °C",
+        "56.5 °C",
+        "64.3 °C"
        ],
        "correctIndex": 0,
-       "explanation": "(70 × 26 + 10 × 90)/80 = 34."
+       "explanation": "t = (315 − 180)/(490 − 180) × 100 = 135/310 × 100 = 43.5 °C."
       },
       {
-       "prompt": "100 kg of water at 30 °C is mixed with 20 kg at 80 °C. What is the final temperature?",
+       "prompt": "The resistance of a platinum thermometer is 65.5 Ω at 0 °C and 98 Ω at 100 °C. In hot water it reads 86.8 Ω. The temperature is:",
        "options": [
-        "33.80 °C",
-        "30.80 °C",
-        "38.70 °C",
-        "None of the above"
+        "66.1 °C",
+        "88.6 °C",
+        "56.6 °C",
+        "65.5 °C"
        ],
        "correctIndex": 3,
-       "explanation": "(100 × 30 + 20 × 80)/120 = 38.33 °C, which is not listed."
+       "explanation": "t = (86.8 − 65.5)/(98 − 65.5) × 100 = 21.3/32.5 × 100 = 65.5 °C."
+      },
+      {
+       "prompt": "The resistance of a copper wire rises by 10% (α = 3.8 × 10⁻³ per K). The temperature change is:",
+       "options": [
+        "2.6 K",
+        "26.3 K",
+        "38 K",
+        "0.38 K"
+       ],
+       "correctIndex": 1,
+       "explanation": "0.10 = 3.8 × 10⁻³ ΔT gives ΔT = 26.3 K."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "specific-heat-calorimetry",
+   "intro": "Heat is energy that flows because of a temperature difference. In this topic you will find the work done by an expanding gas, use Q = mcΔT, solve mixing and calorimeter problems, and handle latent heat when a substance melts or boils.",
+   "keyFormula": "Q = mcΔT; Q = mL; W = PΔV",
+   "sections": [
+    {
+     "id": "work",
+     "title": "Work done by an expanding gas",
+     "body": [
+      "When a gas in a cylinder expands by a small distance dx against a piston of area A, the force is F = PA and the work done by the gas is dW = F dx = PA dx = **P dV**, since the volume change is dV = A dx. Adding up the small pieces, **W = ∫P dV** from V₁ to V₂.",
+      "If the **pressure is constant**, this becomes **W = P(V₂ − V₁) = PΔV.** On a graph of P against V, the work done by the gas is the **area under the curve**. It is positive when the gas expands (the gas does work on the surroundings), negative when it is compressed, and **zero when the volume is constant** (ΔV = 0).",
+      "**Units.** P in pascals (N/m²) and V in m³ give W in joules. For a quick conversion, 1 litre·atm = 101.33 J. A gas that expands by 0.02 m³ against a constant 1.5 × 10⁵ Pa does W = 1.5 × 10⁵ × 0.02 = 3.0 × 10³ J."
+     ],
+     "keyPoints": [
+      "W = ∫P dV; at constant pressure W = PΔV.",
+      "Work done by the gas = area under the P–V graph.",
+      "Constant volume means zero work."
+     ],
+     "example": {
+      "problem": "A gas expands by 0.02 m³ against a constant pressure of 1.5 × 10⁵ Pa. Find the work done by the gas.",
+      "steps": [
+       "W = PΔV.",
+       "W = 1.5 × 10⁵ × 0.02.",
+       "W = 3.0 × 10³ J."
+      ],
+      "answer": "3.0 × 10³ J"
+     },
+     "exercises": [
+      {
+       "prompt": "A gas expands from 10 litres to 16 litres against a constant pressure of 1 atm. What work does it do? (1 litre·atm = 101.33 J)",
+       "options": [
+        "101.33 J",
+        "607.98 J",
+        "1013.3 J",
+        "60.8 J"
+       ],
+       "correctIndex": 1,
+       "explanation": "ΔV = 6 litres, so W = 1 × 6 × 101.33 = 607.98 J."
+      },
+      {
+       "prompt": "What does the area under a pressure–volume graph represent?",
+       "options": [
+        "The heat capacity",
+        "The temperature change",
+        "The internal energy",
+        "The work done by the gas"
+       ],
+       "correctIndex": 3,
+       "explanation": "Since W = ∫P dV, the area under the P–V curve is the work."
+      },
+      {
+       "prompt": "What is the work done by a gas in a constant-volume process?",
+       "options": [
+        "Zero",
+        "PV",
+        "Equal to the heat supplied",
+        "Negative"
+       ],
+       "correctIndex": 0,
+       "explanation": "W = PΔV and ΔV = 0."
+      }
+     ],
+     "figure": {
+      "file": "phy103-pv-work.png",
+      "alt": "Two pressure against volume graphs, one with a flat line and a shaded rectangle, one with a curve and shaded area, both showing work as the area under the graph.",
+      "caption": "Work done by an expanding gas is the area under the P–V graph"
+     }
+    },
+    {
+     "id": "heat",
+     "title": "Heat, specific heat capacity and energy units",
+     "body": [
+      "**Heat** is energy transferred because of a temperature difference, from the hotter to the colder body. It is measured in joules (J), calories (cal), kilocalories (kcal) or British thermal units (Btu). The **mechanical equivalent of heat:** **1 cal = 4.186 J** (often 4.2 J), 1 kcal = 4186 J, and 1 Btu = 1055 J (about 252 cal).",
+      "The heat needed to change the temperature of a mass m by ΔT is **Q = mcΔT**, where **c** is the **specific heat capacity** (heat per kilogram per kelvin, unit J kg⁻¹ K⁻¹). Water has c = 4200 J/kg·K. A change of 1 °C equals a change of 1 K. If you write Q = CΔT, then **C = mc** is the **heat capacity** of the whole body (J/K).",
+      "**Electrical or mechanical energy as heat.** If a machine or heater has power P for a time t, the heat is **Q = Pt.** A machine using 25.7 W for 5.00 s gives 128.5 J, which is 128.5/4186 = **0.0307 kcal.** A heater of 60 W on for 5 minutes (300 s) gives 18,000 J. With a block of 20 kg that rises by 20 °C, c = 18,000/(20 × 20) = **45 J/kg·K.**",
+      "**A waterfall.** If all the potential energy mgh of falling water becomes heat in the water, then mgh = mcΔT and the mass cancels: ΔT = gh/c. For Kanya falls (h = 51.0 m), ΔT = 9.81 × 51.0/4186 = **0.120 °C.** If the water keeps only 65% of the energy and the fall is 500 m, ΔT = 0.65 × 9.8 × 500/4200 = **0.76 °C.**",
+      "**Finding c with a heater.** 1 kg of water is warmed from 25 °C to 40 °C in 20 minutes: Q = 1 × 4200 × 15 = 63,000 J in 1200 s, so the heater power is **52.5 W.** The same mass of glycerin takes only 12 minutes for the same rise: Pt = mcΔT gives c = 52.5 × 720/(1 × 15) = **2520 J/kg·K.**"
+     ],
+     "keyPoints": [
+      "Q = mcΔT; C = mc; Q = Pt.",
+      "1 cal = 4.186 J; 1 kcal = 4186 J; 1 Btu = 1055 J.",
+      "For falling water, ΔT = gh/c (mass cancels)."
+     ],
+     "example": {
+      "problem": "How much energy in joules is 240 Btu? And find the temperature rise of 1.00 kg of water falling 51.0 m, if all the energy becomes heat.",
+      "steps": [
+       "240 Btu = 240 × 1055 J = 253,200 J.",
+       "Energy lost by the falling water = mgh = 1.00 × 9.81 × 51.0 = 500.3 J.",
+       "ΔT = 500.3/(1.00 × 4186) = 0.120 °C."
+      ],
+      "answer": "253,200 J; 0.120 °C"
+     },
+     "exercises": [
+      {
+       "prompt": "How much heat is needed to warm 200 g of water from 15 °C to 100 °C? (c = 4.2 J g⁻¹ K⁻¹)",
+       "options": [
+        "84,000 J",
+        "17,850 J",
+        "71,400 J",
+        "3570 J"
+       ],
+       "correctIndex": 2,
+       "explanation": "Q = mcΔT = 200 × 4.2 × 85 = 71,400 J."
+      },
+      {
+       "prompt": "A 2 kg steel block at 10 °C receives 140 kJ of heat. What is its final temperature? (c = 460 J/kg·K)",
+       "options": [
+        "152 °C",
+        "76 °C",
+        "162 °C",
+        "300 °C"
+       ],
+       "correctIndex": 2,
+       "explanation": "ΔT = 140,000/(2 × 460) = 152.2 °C, so the final temperature is 162.2 °C."
+      },
+      {
+       "prompt": "A 60 W heater warms a 20 kg metal block for 5 minutes and the temperature rises by 20 °C. The specific heat capacity of the metal is:",
+       "options": [
+        "45 J/kg·K",
+        "450 J/kg·K",
+        "4.5 J/kg·K",
+        "900 J/kg·K"
+       ],
+       "correctIndex": 0,
+       "explanation": "Q = 60 × 300 = 18,000 J and c = 18,000/(20 × 20) = 45 J/kg·K."
+      }
+     ]
+    },
+    {
+     "id": "mix",
+     "title": "Calorimetry and mixing",
+     "body": [
+      "**Calorimetry** is the measurement of heat exchange. In an insulated container (a **calorimeter**) no heat escapes, so **heat lost by the hot parts = heat gained by the cold parts.** The calorimeter is insulated to keep heat from leaking in or out.",
+      "**Mixing the same liquid.** Since c cancels, the final temperature is the mass-weighted average, **T = (m₁T₁ + m₂T₂)/(m₁ + m₂).** A bath holds 70 kg of water at 26 °C and 10 kg at 90 °C is poured in: 70(T − 26) = 10(90 − T), so 80T = 2720 and **T = 34 °C.** Another example: 60 g of water at 90 °C is poured into 20 g of water at 30 °C, so T = (60 × 90 + 20 × 30)/80 = **75 °C.**",
+      "**Calorimeter heat capacity.** The calorimeter itself warms up too, absorbing C × ΔT. A calorimeter of heat capacity 60 J/°C holds 0.15 kg of water at 20 °C. A hot oil of mass 0.20 kg at 90 °C is added and the mixture settles at 45 °C. Heat gained = (0.15 × 4200 + 60) × 25 = 17,250 J. Heat lost = 0.20 × c × 45. So **c = 17,250/9 = 1917 J/kg·°C**, about 1.9 × 10³.",
+      "**Ice in a calorimeter.** A 205 g copper calorimeter (c = 448) holds 407 g of water at 25 °C. Add 52 g of ice at 0 °C (L_f = 3.34 × 10⁵ J/kg, c_w = 4187). Heat gained by the ice = 0.052 × 3.34 × 10⁵ + 0.052 × 4187 × T = 17,368 + 217.7T. Heat lost = (0.407 × 4187 + 0.205 × 448)(25 − T) = 1795.95(25 − T). Setting them equal gives 2013.7T = 27,530.8, so **T = 13.7 °C.**",
+      "**Same heat, different metals.** Equal masses of copper and aluminium given the same heat Q have different temperature rises, since ΔT = Q/(mc) and c is different. Only Q is the same."
+     ],
+     "keyPoints": [
+      "Heat lost by hot parts = heat gained by cold parts.",
+      "Same liquid: T = (m₁T₁ + m₂T₂)/(m₁ + m₂).",
+      "Include the calorimeter's own heat capacity."
+     ],
+     "example": {
+      "problem": "A bathtub has 70 kg of water at 26 °C. 10 kg of water at 90 °C is poured in. Find the final temperature, neglecting heat losses.",
+      "steps": [
+       "Heat gained by cold water = heat lost by hot water.",
+       "70(T − 26) = 10(90 − T).",
+       "70T − 1820 = 900 − 10T.",
+       "80T = 2720, so T = 34 °C."
+      ],
+      "answer": "34 °C"
+     },
+     "exercises": [
+      {
+       "prompt": "A calorimeter contains 0.5 kg of water at 20 °C. 0.5 kg of water at 80 °C is added. Ignoring the calorimeter, the final temperature is:",
+       "options": [
+        "100 °C",
+        "40 °C",
+        "60 °C",
+        "50 °C"
+       ],
+       "correctIndex": 3,
+       "explanation": "For equal masses of the same liquid the final temperature is the average, (20 + 80)/2 = 50 °C."
       },
       {
        "prompt": "Equal masses of copper and aluminium receive the same heat. Which quantity is the same for both?",
        "options": [
-        "Q",
-        "c",
-        "ΔT",
-        "All of these"
+        "The temperature rise",
+        "The heat Q",
+        "The final temperature",
+        "The specific heat"
        ],
-       "correctIndex": 0,
-       "explanation": "c is different for each metal, so ΔT is different too."
+       "correctIndex": 1,
+       "explanation": "Q is given as equal. Because c differs, ΔT differs."
       },
       {
-       "prompt": "A machine wastes energy at 250 W. How many kilocalories are wasted in 5 s?",
+       "prompt": "Why is a calorimeter insulated?",
        "options": [
-        "0.299 kcal",
-        "3.4 kcal",
-        "28.5 kcal",
-        "4,196 kcal"
+        "To make the liquid boil faster",
+        "To reduce heat exchange with the surroundings",
+        "To increase the heat capacity",
+        "To make the water colder"
        ],
-       "correctIndex": 0,
-       "explanation": "1250 J ÷ 4186 = 0.299 kcal."
-      },
-      {
-       "prompt": "A 60 W heater warms an 80 g metal block for 5 minutes and its temperature rises 20 °C. What is its specific heat capacity?",
-       "options": [
-        "451 kJ/kg·K",
-        "251 kJ/kg·K",
-        "155 kJ/kg·K",
-        "None of the above"
-       ],
-       "correctIndex": 3,
-       "explanation": "c = 18,000/(0.08 × 20) = 11,250 J/kg·K = 11.25 kJ/kg·K."
+       "correctIndex": 1,
+       "explanation": "Insulation lets us say heat lost equals heat gained."
       }
      ]
     },
     {
      "id": "latent",
-     "title": "Latent heat and energy conversions",
+     "title": "Latent heat and change of state",
      "body": [
-      "**Latent heat** is the heat needed to change the **state** (solid, liquid, gas) without changing the temperature. **Q = mL.** For ice melting, L_f = 334,000 J/kg. For water boiling, L_v = 2,265,000 J/kg (about 2.26 MJ/kg).",
-      "**Ice melted by hot water.** 80 g of water at 30 °C is poured on a large block of ice at 0 °C. The water cools to 0 °C and gives out Q = mcΔT = 0.08 × 4200 × 30 = 10,080 J. This melts a mass m = Q/L = 10,080/334,000 = 0.0302 kg = **30.2 g** of ice. (The ice stays at 0 °C, so all of the heat goes to melting.)",
-      "**Mechanical energy turning into heat.** If a falling mass gives all its potential energy mgh as heat, then mgh = mcΔT, so ΔT = gh/c. The mass cancels. A waterfall of height 840 m where the water keeps 50% of the energy: ΔT = 0.5 × 9.8 × 840/4200 = **0.98 °C.**",
-      "**A stopping object.** A 2 kg block moving at 10 m/s stops completely and all its kinetic energy becomes heat: ½mv² = 100 J. If this heats 1 kg of water, ΔT = 100/4200 = 0.024 °C. Very small, because the specific heat of water is large."
+      "During melting or boiling the temperature stays **constant**, while the heat supplied changes the arrangement of the molecules instead of their speed. This heat is **latent heat**: **Q = mL.** L_f is the specific latent heat of **fusion** (solid to liquid) and L_v the specific latent heat of **vaporization** (liquid to gas). For water L_f ≈ 3.34 × 10⁵ J/kg and L_v ≈ 2.26 × 10⁶ J/kg.",
+      "**Evaporation** happens at any temperature, from the surface, and depends on area, temperature, air speed and humidity. **Boiling** takes place throughout the liquid when its vapour pressure equals the external pressure.",
+      "**Heating ice to steam** has five stages: (1) ice warms (mc_iceΔT); (2) ice melts at 0 °C (mL_f); (3) water warms (mc_wΔT); (4) water boils at 100 °C (mL_v); (5) steam warms (mc_steamΔT). The graph is flat during stages 2 and 4. For 10 kg of ice at −20 °C turned into steam at 120 °C (c_ice = 2100, c_w = 4186, c_s = 2010, L_f = 3.33 × 10⁵, L_v = 22.26 × 10⁵): the five heats are 0.42, 3.33, 4.186, 22.26 and 0.402 (all × 10⁶ J), a total of **3.06 × 10⁷ J**, about 3.1 × 10⁷ J.",
+      "**Two quick calculations.** (a) 10 g of ice at 0 °C becomes water at 10 °C: Q = 0.01 × 336,000 + 0.01 × 4200 × 10 = 3360 + 420 = **3780 J.** (b) 10 g of steam at 100 °C condenses and cools to 45 °C: Q = 0.01 × 2,260,000 + 0.01 × 4200 × 55 = 22,600 + 2310 = **24,910 J.**",
+      "**Ice melted by hot water.** 80 g of water at 30 °C poured on a large block of ice at 0 °C cools to 0 °C and releases 0.08 × 4200 × 30 = 10,080 J. This melts m = 10,080/334,000 = 0.0302 kg = **30.2 g** of ice."
      ],
      "keyPoints": [
-      "Q = mL for a change of state.",
-      "Falling energy to heat: ΔT = gh/c.",
-      "The ice stays at 0 °C while melting."
+      "Q = mL; temperature is constant during a change of state.",
+      "Five stages from ice to steam; two are flat.",
+      "Fusion is solid to liquid; vaporization is liquid to gas."
      ],
      "example": {
-      "problem": "How much heat boils 0.2 kg of water at 100 °C into steam? (L_v = 2,265,000 J/kg)",
+      "problem": "A copper calorimeter of mass 0.06 kg contains 0.1 kg of water at 25 °C. Molten naphthalene (melting point 79.9 °C) at 80 °C is poured in. The water reaches 30 °C and the total mass is now 0.1800 kg. Find the latent heat of fusion of naphthalene (c_Cu = 400, c_w = 4200, c_naph = 1300 J/kg·°C).",
       "steps": [
-       "Q = mL_v = 0.2 × 2,265,000.",
-       "= 453,000 J."
+       "Mass of naphthalene = 0.1800 − (0.1 + 0.06) = 0.02 kg.",
+       "Heat gained by water and copper = (0.1 × 4200 + 0.06 × 400) × 5 = 2220 J.",
+       "Heat lost by naphthalene = 0.02L + 0.02 × 1300 × (79.9 − 30) = 0.02L + 1297.4.",
+       "0.02L = 2220 − 1297.4 = 922.6, so L = 46,130 J/kg."
       ],
-      "answer": "453,000 J"
+      "answer": "L_f = 4.61 × 10⁴ J/kg"
      },
      "exercises": [
       {
-       "prompt": "80 g of water at 30 °C is poured on a large block of ice at 0 °C. What mass of ice melts? (c = 4200 J/kg·K, L_f = 334,000 J/kg)",
+       "prompt": "How much heat melts 0.5 kg of a substance with latent heat 200,000 J/kg?",
        "options": [
-        "30.2 g",
-        "0.3 g",
-        "0.15 g",
-        "0.03 g"
+        "400,000 J",
+        "10,000 J",
+        "200,000 J",
+        "100,000 J"
+       ],
+       "correctIndex": 3,
+       "explanation": "Q = mL = 0.5 × 200,000 = 100,000 J."
+      },
+      {
+       "prompt": "What happens to the temperature of a pure substance while it melts at constant pressure?",
+       "options": [
+        "It stays constant",
+        "It rises steadily",
+        "It falls",
+        "It doubles"
        ],
        "correctIndex": 0,
-       "explanation": "Q = 0.08 × 4200 × 30 = 10,080 J, and 10,080/334,000 = 0.0302 kg."
+       "explanation": "The heat supplied goes into changing the state (latent heat)."
       },
       {
-       "prompt": "Latent heat is the heat needed to:",
+       "prompt": "How much more heat does 1 kg of ice at 0 °C need to become steam at 100 °C than 1 kg of water needs to rise from 0 °C to 100 °C? (L_f = 340,000, c_w = 4200, L_v = 2,260,000 J/kg)",
        "options": [
-        "Raise the temperature",
-        "Change the state without changing the temperature",
-        "Cool a gas",
-        "Increase pressure"
+        "3.02 × 10⁶ J",
+        "0.42 × 10⁶ J",
+        "2.60 × 10⁶ J",
+        "2.26 × 10⁶ J"
        ],
-       "correctIndex": 1,
-       "explanation": "During a change of state, the temperature stays fixed."
-      },
-      {
-       "prompt": "A waterfall is 840 m high and the water keeps 50% of the energy as heat. What is the rise in temperature? (c = 4200 J/kg·K, g = 9.8)",
-       "options": [
-        "0.49 °C",
-        "0.98 °C",
-        "1.96 °C",
-        "9.8 °C"
-       ],
-       "correctIndex": 1,
-       "explanation": "ΔT = 0.5 × 9.8 × 840/4200 = 0.98 °C."
-      },
-      {
-       "prompt": "How much heat is needed to melt 0.5 kg of ice at 0 °C? (L_f = 334,000 J/kg)",
-       "options": [
-        "167,000 J",
-        "334,000 J",
-        "668,000 J",
-        "83,500 J"
-       ],
-       "correctIndex": 0,
-       "explanation": "Q = mL = 0.5 × 334,000 = 167,000 J."
-      },
-      {
-       "prompt": "During boiling at constant pressure, the temperature of the liquid:",
-       "options": [
-        "Rises steadily",
-        "Stays constant",
-        "Falls",
-        "Doubles"
-       ],
-       "correctIndex": 1,
-       "explanation": "All the heat goes into the latent heat of vaporisation."
+       "correctIndex": 2,
+       "explanation": "Ice to steam: 340,000 + 420,000 + 2,260,000 = 3.02 × 10⁶ J. Water 0 to 100 °C: 0.42 × 10⁶ J. The difference is 2.60 × 10⁶ J."
       }
-     ]
+     ],
+     "figure": {
+      "file": "phy103-heating-curve.png",
+      "alt": "Graph of temperature against heat added for 1 kg of ice at minus 20 degrees to steam at 120 degrees, with five labelled stages and flat parts at 0 and 100 degrees.",
+      "caption": "Temperature stays flat while the ice melts and while the water boils"
+     }
     }
-   ],
-   "keyFormula": "Q = mcΔT; Q = mL; Q = Pt"
+   ]
   },
   {
    "id": "thermal-expansion",
-   "intro": "Things get bigger when heated. You will calculate how much a rod, a beam or a slab grows, how area, volume and density change, and how pressure compresses a liquid.",
+   "intro": "Solids and liquids expand when they are heated. In this topic you will calculate how much a rod, plate or liquid expands, how density changes, how large the force is when expansion is blocked, and why water behaves strangely between 0 °C and 4 °C.",
+   "keyFormula": "ΔL = αL₀Δθ; ΔA = 2αA₀Δθ; ΔV = γV₀Δθ (γ = 3α); F = EAαΔθ",
    "sections": [
     {
      "id": "linear",
      "title": "Linear, area and volume expansion",
      "body": [
-      "Most solids get bigger when heated. A rod of length L that is heated by ΔT expands by **ΔL = αLΔT**, where **α** is the **coefficient of linear expansion** (per °C). A 10 m concrete slab heated from −10 °C to 35 °C (ΔT = 45 °C), with α = 1 × 10⁻⁵ per °C, grows by 10 × 10⁻⁵ × 45 = **0.0045 m** (4.5 mm). Notice that ΔT is the **change** in temperature.",
-      "A beam 15.0 m long heated through 40 °C with α = 12 × 10⁻⁶ per °C: ΔL = 15 × 12 × 10⁻⁶ × 40 = 7.2 × 10⁻³ m = **7.2 mm.**",
-      "**Area and volume.** For a thin sheet, the area increases by about **2α** per degree, and for a solid the volume increases by about **3α.** If a rod's cross-section has initial area A₀, the final area is **A = A₀(1 + 2αθ)**, so the ratio of final to initial area is **1 + 2αθ.**",
-      "**Density falls when heated.** The mass stays the same while the volume rises, so **ρ = ρ₀/(1 + 3αΔT).** Brass has density 18.2 g/cm³ at 0 °C and α = 1.9 × 10⁻⁵ per °C. At 70 °C, 3αΔT = 3 × 1.9 × 10⁻⁵ × 70 = 0.00399, so ρ = 18.2/1.00399 = **18.13 g/cm³,** which is about 18.1 g/cm³."
+      "Heating makes molecules vibrate more and move slightly further apart, so the body gets bigger. For a rod of original length x₀, **Δx = αx₀Δθ**, where **α** is the **coefficient of linear expansion** (unit per °C or per K) and Δθ is the **change** in temperature. Then x₂ = x₁[1 + α(θ₂ − θ₁)].",
+      "**Area:** ΔA = 2αA₀Δθ, so the coefficient of area expansion is β ≈ **2α.** A hole in a metal plate expands exactly as if it were made of the same metal. **Volume:** ΔV = γV₀Δθ, with **γ ≈ 3α.** For a solid of linear expansivity α, the ratio of new to old volume after a rise θ is 1 + 3αθ. For a rod 40 °C hotter, that is 1 + 120α.",
+      "**Equal expansion.** A lead rod is 100 cm long (α = 27 × 10⁻⁶ per °C). How long must an iron rod be (α = 12 × 10⁻⁶) to expand the same amount for every temperature change? Equal Δx means 12 × 10⁻⁶ x₀ = 27 × 10⁻⁶ × 100, so **x₀ = 225 cm.**",
+      "**A hole in an aluminium plate.** A hole of diameter 2.54 cm at 0 °C is heated to 100 °C (α = 22.9 × 10⁻⁶ per °C). Since the area grows as 1 + 2αΔθ, the diameter grows as √(1 + 2αΔθ) = √1.00458, so D = 2.54 × 1.00229 = **2.546 cm.**",
+      "**An iron tyre.** A wheel has outside diameter 1.000 m. An iron tyre has inside diameter 0.992 m at 20 °C (α = 1.2 × 10⁻⁵ per °C). The tyre must grow to fit: using areas, Δθ = (R₁² − R²)/(2αR²) = (0.5² − 0.496²)/(2 × 1.2 × 10⁻⁵ × 0.496²) = 675 °C, so it must be heated to about **695 °C.** (A quick check with diameters, Δd/d = αΔθ, gives 672 °C, so about 692 °C. Both are close to 690 °C.)"
      ],
      "keyPoints": [
-      "ΔL = αLΔT; area expands 2α; volume 3α.",
-      "Density: ρ = ρ₀/(1 + 3αΔT).",
-      "ΔT is the change in temperature."
+      "Δx = αx₀Δθ; β ≈ 2α; γ ≈ 3α.",
+      "Δθ is the change in temperature.",
+      "A hole expands like the metal around it."
      ],
      "example": {
-      "problem": "A steel rail 30 m long (α = 12 × 10⁻⁶ per °C) is heated by 20 °C. How much longer is it?",
+      "problem": "A steel girder is 1500 cm long at 5.0 °C. By how much does it lengthen when it reaches 25.0 °C? (α = 1.2 × 10⁻⁵ per °C)",
       "steps": [
-       "ΔL = 30 × 12 × 10⁻⁶ × 20.",
-       "= 0.0072 m = 7.2 mm."
+       "Δx = αx₀Δθ.",
+       "Δθ = 25.0 − 5.0 = 20 °C.",
+       "Δx = 1.2 × 10⁻⁵ × 1500 × 20 = 0.36 cm."
       ],
-      "answer": "7.2 mm"
+      "answer": "0.36 cm"
      },
      "exercises": [
       {
-       "prompt": "A concrete slab 10 m long at −10 °C is heated to 35 °C. By how much does it lengthen? (α = 1 × 10⁻⁵ per °C)",
+       "prompt": "A brass rod is 15 m long at 10 °C (α = 1.9 × 10⁻⁵ per °C). To what temperature must it be heated to expand by 9 mm?",
        "options": [
-        "0.00045 m",
-        "0.045 m",
-        "0.0045 m",
-        "0.45 m"
+        "31.6 °C",
+        "42.6 °C",
+        "41.6 °C",
+        "9.0 °C"
        ],
        "correctIndex": 2,
-       "explanation": "ΔL = 10 × 10⁻⁵ × 45 = 0.0045 m."
+       "explanation": "Δθ = 9 × 10⁻³/(15 × 1.9 × 10⁻⁵) = 31.6 °C, so the final temperature is 10 + 31.6 = 41.6 °C."
       },
       {
-       "prompt": "A rod has linear expansivity α. After a rise of θ in temperature, the ratio of its final cross-sectional area to the initial area is:",
+       "prompt": "The ratio of area expansion to linear expansion coefficients, β/α, is approximately:",
        "options": [
-        "1 + 2αθ",
-        "1 + 120α",
-        "1 + 80α",
-        "None of the above"
+        "2",
+        "1",
+        "3",
+        "1/2"
        ],
        "correctIndex": 0,
-       "explanation": "Area grows about twice as fast as length: 1 + 2αθ."
+       "explanation": "Area is length squared, so β ≈ 2α (and γ ≈ 3α for volume)."
       },
       {
-       "prompt": "The density of brass at 0 °C is 18.2 g/cm³ and α = 1.9 × 10⁻⁵ per °C. What is its density at 70 °C?",
+       "prompt": "A 1 m wire expands by 0.5 mm when heated by 100 K. Its coefficient of linear expansion is:",
        "options": [
-        "18.1 g/cm³",
-        "18.0 g/cm³",
-        "18.3 g/cm³",
-        "17.9 g/cm³"
+        "5.0 × 10⁻⁴ per K",
+        "5.0 × 10⁻³ per K",
+        "5.0 × 10⁻⁸ per K",
+        "5.0 × 10⁻⁶ per K"
        ],
-       "correctIndex": 0,
-       "explanation": "ρ = 18.2/(1 + 3 × 1.9 × 10⁻⁵ × 70) = 18.13."
-      },
+       "correctIndex": 3,
+       "explanation": "α = Δx/(x₀Δθ) = 0.0005/(1 × 100) = 5.0 × 10⁻⁶ per K."
+      }
+     ]
+    },
+    {
+     "id": "liquids",
+     "title": "Liquids, density and anomalous expansion of water",
+     "body": [
+      "A liquid expands more than its container. When a vessel full of liquid is heated, some liquid overflows. The overflow shows the **apparent expansion.** The **real expansion** of the liquid is the apparent expansion plus the expansion of the vessel: **γ_real = γ_apparent + γ_vessel**, with γ_vessel = 3α of the glass.",
+      "**Overflow.** A Pyrex beaker holds 250 cm³ of water at 20 °C and is heated to 60 °C. Beaker (γ = 0.09 × 10⁻⁴): ΔV = 0.09 × 10⁻⁴ × 250 × 40 = 0.09 cm³. Water (γ = 2.1 × 10⁻⁴): ΔV = 2.1 cm³. The overflow is 2.1 − 0.09 = **2.01 cm³.**",
+      "**Petrol delivery.** 10 m³ of petrol at 0 °C is delivered at 30 °C instead (γ = 9.6 × 10⁻⁴ per K). ΔV = 9.6 × 10⁻⁴ × 10 × 30 = **0.29 m³** (0.288 m³) more.",
+      "**Density falls on heating.** The mass is fixed while the volume rises, so **ρ = ρ₀/(1 + γΔθ).** Brass has ρ = 15.2 g/cm³ at 0 °C and γ = 3 × 1.9 × 10⁻⁵ = 5.7 × 10⁻⁵ per K. At 60 °C, ρ = 15.2/(1 + 5.7 × 10⁻⁵ × 60) = 15.2/1.00342 = **15.15 g/cm³**, about 15.1 g/cm³. Iron of density 4.8 g/cm³ at 30 °C (α = 1.2 × 10⁻⁵) has density 4.8/(1 + 3.6 × 10⁻⁵ × 50) = **4.79 g/cm³** at 80 °C.",
+      "**Anomalous expansion of water.** Most liquids expand when heated, but water **contracts** as it warms from 0 °C to 4 °C. It has its smallest volume and **maximum density at 4 °C**, then expands normally above 4 °C. In a freezing lake, the densest 4 °C water sinks to the bottom, ice (less dense) floats on top and insulates the water, so fish and other water life survive in cold weather."
+     ],
+     "keyPoints": [
+      "γ_real = γ_apparent + γ_vessel.",
+      "ρ = ρ₀/(1 + γΔθ).",
+      "Water has maximum density at about 4 °C."
+     ],
+     "example": {
+      "problem": "A density bottle weighs 16.5 g empty and 45.2 g full of paraffin at 25 °C. After it has been heated to 80 °C and cooled, it weighs 43.5 g. Find the coefficients of apparent and real expansion. (α of glass = 9 × 10⁻⁶ per K)",
+      "steps": [
+       "Paraffin expelled = 45.2 − 43.5 = 1.7 g. Paraffin left = 43.5 − 16.5 = 27.0 g. Rise = 55 °C.",
+       "γ_apparent = 1.7/(27 × 55) = 1.14 × 10⁻³ per K.",
+       "γ_glass = 3 × 9 × 10⁻⁶ = 2.7 × 10⁻⁵ per K.",
+       "γ_real = 1.14 × 10⁻³ + 2.7 × 10⁻⁵ = 1.17 × 10⁻³ per K."
+      ],
+      "answer": "γ_apparent = 1.14 × 10⁻³ per K; γ_real = 1.17 × 10⁻³ per K"
+     },
+     "exercises": [
       {
-       "prompt": "A beam 15.0 m long is heated through 40 °C (α = 12 × 10⁻⁶ per °C). Its length increases by:",
+       "prompt": "A Pyrex beaker holds 250 cm³ of water at 20 °C and is heated to 60 °C. The beaker expands by 0.09 cm³ and the water by 2.10 cm³. How much water overflows?",
        "options": [
-        "7.2 mm",
-        "0.72 mm",
-        "72 mm",
-        "1.2 mm"
-       ],
-       "correctIndex": 0,
-       "explanation": "15 × 12 × 10⁻⁶ × 40 = 0.0072 m."
-      },
-      {
-       "prompt": "When a solid is heated, its density:",
-       "options": [
-        "Rises",
-        "Falls",
-        "Stays the same",
-        "Becomes zero"
+        "2.19 cm³",
+        "2.01 cm³",
+        "2.10 cm³",
+        "0.09 cm³"
        ],
        "correctIndex": 1,
-       "explanation": "The volume grows while the mass stays the same."
+       "explanation": "Overflow = water expansion − container expansion = 2.10 − 0.09 = 2.01 cm³."
+      },
+      {
+       "prompt": "At what temperature does water have its maximum density?",
+       "options": [
+        "0 °C",
+        "About 4 °C",
+        "100 °C",
+        "−4 °C"
+       ],
+       "correctIndex": 1,
+       "explanation": "Water contracts from 0 °C to 4 °C, so its density is greatest near 4 °C."
+      },
+      {
+       "prompt": "A solid is heated. Its density:",
+       "options": [
+        "Increases",
+        "Stays exactly the same",
+        "Becomes zero",
+        "Decreases, because the volume rises while the mass stays the same"
+       ],
+       "correctIndex": 3,
+       "explanation": "ρ = m/V, and V increases while m is constant."
+      }
+     ],
+     "figure": {
+      "file": "phy103-water-density.png",
+      "alt": "Graph of the density of water between 0 and 10 degrees Celsius, rising to a maximum at 4 degrees and then falling.",
+      "caption": "Water is densest at about 4 °C"
+     }
+    },
+    {
+     "id": "stress",
+     "title": "Thermal stress, bimetallic strips and uses",
+     "body": [
+      "If a heated rod is stopped from expanding, it pushes hard on its supports. The strain that is prevented is Δx/x₀ = αΔθ. Since Young's modulus is E = stress/strain, the **thermal stress** is EαΔθ and the force is **F = EAαΔθ**, where A is the cross-sectional area.",
+      "**Girder example.** The steel girder (A = 3000 cm², E = 2.0 × 10⁷ N/cm², α = 1.2 × 10⁻⁵, Δθ = 20 °C): F = 2.0 × 10⁷ × 3000 × 1.2 × 10⁻⁵ × 20 = **1.44 × 10⁷ N.** That is why bridges and railway tracks have **expansion joints**, and why overhead wires are hung with some slack.",
+      "A **bimetallic strip** is two metals bonded together. When heated, the metal with the larger α expands more, so the strip bends. This is used in a **thermostat** (for example in a gas cooker or a flat iron) to **regulate the temperature** by switching the heat on and off.",
+      "**Steel rod check.** A steel rod 2000 cm long, with area 3 × 10³ cm², is heated from 28 °C to 45 °C (E = 2.0 × 10⁷ N/cm², α = 1.2 × 10⁻⁵). The expansion is 1.2 × 10⁻⁵ × 2000 × 17 = **0.41 cm**, and if blocked the force is F = 2.0 × 10⁷ × 3000 × 1.2 × 10⁻⁵ × 17 = **1.22 × 10⁷ N.**"
+     ],
+     "keyPoints": [
+      "F = EAαΔθ when expansion is prevented.",
+      "Expansion joints and slack wires allow for expansion.",
+      "A bimetallic strip is used in a thermostat."
+     ],
+     "example": {
+      "problem": "A steel rod is 2000 cm long and 3 × 10³ cm² in cross-section at 28 °C. It is heated to 45 °C. Find the change in length and the force if expansion is stopped. (α = 1.2 × 10⁻⁵ per K, E = 2.0 × 10⁷ N/cm²)",
+      "steps": [
+       "Δθ = 45 − 28 = 17 °C.",
+       "Δx = αx₀Δθ = 1.2 × 10⁻⁵ × 2000 × 17 = 0.41 cm.",
+       "F = EAαΔθ = 2.0 × 10⁷ × 3000 × 1.2 × 10⁻⁵ × 17.",
+       "F = 1.22 × 10⁷ N."
+      ],
+      "answer": "Δx = 0.41 cm; F = 1.22 × 10⁷ N"
+     },
+     "exercises": [
+      {
+       "prompt": "A steel bar 1000 cm long is heated from 10 °C to 60 °C (α = 1.2 × 10⁻⁵ per °C). Its increase in length is:",
+       "options": [
+        "0.6 cm",
+        "6 cm",
+        "0.06 cm",
+        "1.2 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "Δx = 1.2 × 10⁻⁵ × 1000 × 50 = 0.6 cm."
+      },
+      {
+       "prompt": "The same bar has area 100 cm² and E = 2.0 × 10⁷ N/cm². If it cannot expand, the force is:",
+       "options": [
+        "1.2 × 10⁴ N",
+        "2.4 × 10⁸ N",
+        "1.2 × 10⁶ N",
+        "6.0 × 10⁵ N"
+       ],
+       "correctIndex": 2,
+       "explanation": "F = EAαΔθ = 2.0 × 10⁷ × 100 × 1.2 × 10⁻⁵ × 50 = 1.2 × 10⁶ N."
+      },
+      {
+       "prompt": "A bimetallic strip bends when heated because:",
+       "options": [
+        "The metals melt",
+        "The strip gets heavier",
+        "The two metals expand by different amounts",
+        "Both metals contract"
+       ],
+       "correctIndex": 2,
+       "explanation": "Different values of α make one side longer than the other."
       }
      ]
     },
@@ -428,9 +699,8 @@
      "title": "Squeezing liquids: the bulk modulus",
      "body": [
       "A liquid or a solid also changes volume when the pressure changes. The **bulk modulus K** measures how hard it is to compress something: **K = −ΔP/(ΔV/V)**, or in size only **ΔP = K × (ΔV/V).** The unit is N/m² (pascal).",
-      "**Example.** By how much must the pressure on a litre of water be raised to reduce its volume by 50%? With K = 2.25 × 10⁹ N/m², ΔV/V = 0.5 and ΔP = 2.25 × 10⁹ × 0.5 = **1.125 × 10⁹ N/m²,** about 1.1 × 10⁹ N/m².",
-      "The large number shows how **incompressible** water is. Its volume falls by only 0.05% when the pressure increases by 10⁶ Pa (about 10 atmospheres), since ΔV/V = ΔP/K = 10⁶/2.25 × 10⁹ = 4.4 × 10⁻⁴.",
-      "A compressed liquid has more internal energy but the change in volume is tiny. This is why liquids are used in hydraulic machines to transmit force."
+      "**Example.** By how much must the pressure on a litre of water be raised to reduce its volume by 50%? With K = 2.25 × 10⁹ N/m², ΔV/V = 0.5, so ΔP = 2.25 × 10⁹ × 0.5 = **1.1 × 10⁹ N/m².** The large number shows how **incompressible** water is. For the more realistic compression of 0.10%, ΔP = 2.25 × 10⁹ × 0.001 = 2.25 × 10⁶ N/m².",
+      "A large K means hard to compress. This is why liquids are used in hydraulic machines to transmit force. The elasticity lesson shows how K is measured."
      ],
      "keyPoints": [
       "ΔP = K(ΔV/V).",
@@ -440,8 +710,8 @@
      "example": {
       "problem": "What pressure rise reduces the volume of oil by 1%? (K = 1.5 × 10⁹ Pa)",
       "steps": [
-       "ΔP = K × 0.01 = 1.5 × 10⁹ × 0.01.",
-       "= 1.5 × 10⁷ Pa."
+       "ΔP = K × ΔV/V = 1.5 × 10⁹ × 0.01.",
+       "ΔP = 1.5 × 10⁷ Pa."
       ],
       "answer": "1.5 × 10⁷ Pa"
      },
@@ -449,135 +719,167 @@
       {
        "prompt": "By how much should the pressure on a litre of water increase to reduce its volume by 50%? (K = 2.25 × 10⁹ N/m²)",
        "options": [
-        "1.2 × 10⁹ N/m²",
-        "1.2 × 10¹⁰ N/m²",
         "1.1 × 10⁹ N/m²",
-        "1.0 × 10⁹ N/m²"
+        "2.2 × 10⁹ N/m²",
+        "1.1 × 10⁶ N/m²",
+        "1.1 × 10¹² N/m²"
        ],
-       "correctIndex": 2,
-       "explanation": "ΔP = K × ΔV/V = 2.25 × 10⁹ × 0.5 = 1.125 × 10⁹."
-      },
-      {
-       "prompt": "Bulk modulus has the SI unit of:",
-       "options": [
-        "Newton",
-        "Joule",
-        "Pascal",
-        "Watt"
-       ],
-       "correctIndex": 2,
-       "explanation": "It is a pressure, so N/m² = Pa."
+       "correctIndex": 0,
+       "explanation": "ΔP = K(ΔV/V) = 2.25 × 10⁹ × 0.5 = 1.125 × 10⁹ N/m²."
       },
       {
        "prompt": "A material with a large bulk modulus is:",
        "options": [
         "Easy to compress",
-        "Hard to compress",
         "Always a gas",
-        "Always light"
+        "Always light",
+        "Hard to compress"
        ],
-       "correctIndex": 1,
-       "explanation": "Large K means a large pressure for a small change in volume."
+       "correctIndex": 3,
+       "explanation": "A large K means a large pressure is needed for a small fractional volume change."
       },
       {
-       "prompt": "Water has K = 2.25 × 10⁹ Pa. Its fractional volume change when the pressure rises by 4.5 × 10⁶ Pa is:",
+       "prompt": "Bulk modulus has the SI unit of:",
        "options": [
-        "2 × 10⁻³",
-        "2 × 10⁻⁶",
-        "0.2",
-        "2"
+        "Newton",
+        "Pascal",
+        "Joule",
+        "Watt"
        ],
-       "correctIndex": 0,
-       "explanation": "ΔV/V = ΔP/K = 4.5 × 10⁶/2.25 × 10⁹ = 2 × 10⁻³."
+       "correctIndex": 1,
+       "explanation": "K is a pressure divided by a pure number, so the unit is N/m² = Pa."
       }
      ]
     }
-   ],
-   "keyFormula": "ΔL = αLΔT; ρ = ρ₀/(1 + 3αΔT); ΔP = K ΔV/V"
+   ]
   },
   {
    "id": "heat-transfer",
-   "intro": "Heat travels by conduction, convection and radiation. You will learn the formula for each, solve window and radiator problems, and see why the temperature must be in kelvin for radiation.",
+   "intro": "Heat travels by conduction, convection and radiation. In this topic you will learn the rate equation for each, solve problems on rods, windows, filaments and the Earth, and use Newton's law of cooling.",
+   "keyFormula": "H = kA(T_H − T_C)/L; H = hAΔT; H = eσAT⁴",
    "sections": [
     {
      "id": "cond",
-     "title": "Conduction and convection",
+     "title": "Conduction",
      "body": [
-      "Heat moves in three ways: **conduction, convection and radiation.** Only **radiation does not need a material medium**, because it travels as electromagnetic waves and can cross a vacuum (that is how the Sun's heat reaches us).",
-      "**Conduction** is the passing of heat through a solid by neighbouring particles, with no bulk movement. The rate of heat flow through a slab is **H = kA(ΔT)/L**, where k is the thermal conductivity (W/m·K), A is the area, L is the thickness and ΔT is the temperature difference across it.",
-      "**Window example.** A room at 25 °C, outside at 0 °C, glass of area 2 m², thickness 2 mm = 0.002 m, k = 1 W/m·°C. H = (1 × 2 × 25)/0.002 = **25,000 W = 2.5 × 10⁴ W.** Always change millimetres into metres first.",
-      "**Convection** is heat carried by the **movement of a fluid** (liquid or gas). It happens because heating makes a fluid expand, so it becomes **less dense and rises**, while cooler, denser fluid sinks. The result is a circulating current. Hot air rising above a heater is an example.",
-      "**Newton's law of cooling:** the rate of heat loss by convection is **H = hAΔT.** The convection coefficient **h** depends on the fluid's **velocity**, the **nature of the fluid** (its properties) and the **nature of the surface.** It does not depend on any 'fluid acceleration'.",
-      "**Heat from an electric current** passing through a resistance (Joule heating) is an **irreversible** process. It always increases the entropy of the universe and cannot run in reverse by itself."
+      "Heat moves in three ways: **conduction, convection and radiation.** **Conduction** passes heat through a material by direct interaction of neighbouring particles, with **no bulk movement** of the material. Metals are good conductors. A good **insulator** has low thermal conductivity (trapped air, foam, fibreglass).",
+      "For steady flow along a lagged rod or through a slab, **H = kA(T_H − T_C)/L**, where k is the **thermal conductivity** (unit **W m⁻¹ K⁻¹**), A is the area, L the length and T_H − T_C the temperature difference. In calculus form, H = −kA dT/dL (Fourier's law). Doubling A doubles H, and doubling L halves it. Insulating layers are rated by the **U-value** U = k/L, or the **thermal resistance** R = L/k.",
+      "**Finding k.** One end of a 30 cm aluminium rod is at 500 °C and the other at 20 °C. The rod has diameter 2.5 cm and conducts 142 kcal/hr. H = 142,000 × 4.18/3600 = 164.9 W. A = π(0.0125)² = 4.91 × 10⁻⁴ m². So k = HL/(AΔT) = (164.9 × 0.30)/(4.91 × 10⁻⁴ × 480) = **210 W/m·K.**",
+      "**Heat flow from the Earth.** The temperature gradient under the sea floor is 0.07 °C/m and k = 0.84 W/m·K. The heat flow per square metre is 0.84 × 0.07 = **0.0588 W/m²** (5.88 × 10⁻² J/m²s). The Earth's surface is A = 4π(6.4 × 10⁶)² = 5.15 × 10¹⁴ m², so the heat conducted out each second is about **3.0 × 10¹³ J**, and in a day (86,400 s) about **2.6 × 10¹⁸ J.**",
+      "**A lagged rod.** If the ends of a 60 cm rod are held at 120 °C and 0 °C, the temperature falls by 2 °C per cm along the rod. At a point 20 cm from the hot end, T = 120 − 40 = **80 °C.**"
      ],
      "keyPoints": [
-      "H = kAΔT/L (conduction); H = hAΔT (convection).",
-      "Only radiation needs no medium.",
-      "Convection: warm fluid rises because it is less dense."
+      "H = kA(T_H − T_C)/L; k in W m⁻¹ K⁻¹.",
+      "H doubles if A doubles; halves if L doubles.",
+      "Insulators have low k."
      ],
      "example": {
-      "problem": "A wall of area 10 m² and thickness 0.2 m (k = 0.8 W/m·K) has 20 K between its faces. Find the heat flow.",
+      "problem": "One end of a 30 cm aluminium rod (diameter 2.5 cm) is at 500 °C and the other end at 20 °C. Heat flows at 164.9 W. Find the thermal conductivity of aluminium.",
       "steps": [
-       "H = kAΔT/L = 0.8 × 10 × 20/0.2.",
-       "= 800 W."
+       "A = π(d/2)² = π(0.0125)² = 4.91 × 10⁻⁴ m². L = 0.30 m, ΔT = 480 K.",
+       "k = HL/(AΔT) = (164.9 × 0.30)/(4.91 × 10⁻⁴ × 480).",
+       "k = 49.47/0.2356 = 210 W/m·K."
       ],
-      "answer": "800 W"
+      "answer": "k ≈ 210 W/m·K"
      },
      "exercises": [
       {
-       "prompt": "The air in a room is at 25 °C and outside is 0 °C. A window has area 2 m², thickness 2 mm and k = 1 W/m·°C. What is the rate of heat loss?",
+       "prompt": "A slab has k = 0.8 W/m·K, area 2 m², thickness 0.1 m and a temperature difference of 10 K. The rate of conduction is:",
        "options": [
-        "2.5 × 10⁻² W",
-        "250 W",
-        "2.5 × 10³ W",
-        "2.5 × 10⁴ W"
+        "16 W",
+        "160 W",
+        "1.6 W",
+        "80 W"
        ],
-       "correctIndex": 3,
-       "explanation": "H = kAΔT/L = (1 × 2 × 25)/0.002 = 25,000 W."
+       "correctIndex": 1,
+       "explanation": "H = kAΔT/L = 0.8 × 2 × 10/0.1 = 160 W."
       },
       {
-       "prompt": "Which mode of heat transfer does NOT need a material medium?",
+       "prompt": "If the thickness of a slab is doubled and everything else is kept the same, the conduction rate:",
        "options": [
-        "Conduction",
-        "Convection",
-        "Conduction and radiation",
-        "Radiation"
+        "Doubles",
+        "Stays the same",
+        "Quadruples",
+        "Halves"
        ],
        "correctIndex": 3,
-       "explanation": "Radiation can cross a vacuum."
+       "explanation": "H ∝ 1/L."
       },
       {
-       "prompt": "The mode of heat transfer caused by density differences from thermal expansion is:",
+       "prompt": "What is the SI unit of thermal conductivity?",
+       "options": [
+        "W m⁻¹ K⁻¹",
+        "W m K",
+        "J K⁻¹",
+        "W m⁻² K⁻⁴"
+       ],
+       "correctIndex": 0,
+       "explanation": "From H = kAΔT/L, k = HL/(AΔT), which is W·m/(m²·K) = W m⁻¹ K⁻¹."
+      }
+     ],
+     "figure": {
+      "file": "phy103-conduction-rod.png",
+      "alt": "A lagged rod with a red hot end on the left and blue cold end on the right, an arrow showing heat flow and the formula for conduction.",
+      "caption": "Steady conduction along a lagged rod"
+     }
+    },
+    {
+     "id": "conv",
+     "title": "Convection and Newton's law of cooling",
+     "body": [
+      "**Convection** carries heat by the **bulk movement of a fluid** (liquid or gas). When a fluid is heated it expands, becomes **less dense and rises**, while cooler, denser fluid sinks. This gives a circulating current. Warm air rising above a heater is **natural convection** (caused by density differences). Pumped or blown fluid is **forced convection.**",
+      "The rate of heat transfer by convection is **H = hA(T_s − T_f)**, where **h** is the convection coefficient, A the surface area, T_s the surface temperature and T_f the fluid temperature. The coefficient h depends on the fluid's **velocity**, the **nature of the fluid** and the **nature of the surface.**",
+      "**Newton's law of cooling:** the rate of heat loss from a body is proportional to its excess temperature over the surroundings. **A lamp hood.** A 25 W lamp keeps its hood at 50 °C in a darkroom at 20 °C (excess 30 °C). With a 50 W lamp the excess doubles to 60 °C, so the hood reaches **80 °C.**",
+      "**A cooling turkey.** A turkey cools from 70 °C to 60 °C in 5 minutes in a room at 30 °C. How long does it take to cool from 38 °C to 32 °C? The mean excess temperatures are 65 − 30 = 35 °C and 35 − 30 = 5 °C. The heat lost is the same for each step, so 5 × 35 = t × 5 and **t = 35 min.**",
+      "**A window.** Glass of area 2 m² and thickness 2 mm with k = 1 W/m·K, between a room at 25 °C and outside at 0 °C, conducts H = 1 × 2 × 25/0.002 = **2.5 × 10⁴ W.** Always change mm to m first."
+     ],
+     "keyPoints": [
+      "Convection = bulk motion of a fluid; H = hA(T_s − T_f).",
+      "Newton's law of cooling: rate of heat loss ∝ excess temperature.",
+      "Always convert mm to m."
+     ],
+     "example": {
+      "problem": "A 25 W lamp heats its hood to 50 °C in a room at 20 °C. If the lamp is changed to 50 W, what is the new hood temperature?",
+      "steps": [
+       "Heat loss per second ∝ excess temperature, so P ∝ (T − 20).",
+       "25/50 = 30/(T − 20).",
+       "T − 20 = 60, so T = 80 °C."
+      ],
+      "answer": "80 °C"
+     },
+     "exercises": [
+      {
+       "prompt": "Which mode of heat transfer needs a moving fluid?",
        "options": [
         "Conduction",
         "Radiation",
-        "Evaporation",
-        "Convection"
+        "Convection",
+        "None of them"
        ],
-       "correctIndex": 3,
-       "explanation": "Warmer, lighter fluid rises and cooler, denser fluid sinks."
+       "correctIndex": 2,
+       "explanation": "Convection is heat carried by the bulk motion of a fluid."
       },
       {
-       "prompt": "The convection coefficient h depends on all of these EXCEPT:",
+       "prompt": "Why does warm air rise in a room?",
        "options": [
-        "Fluid acceleration",
-        "Fluid velocity",
-        "Nature of the surface",
-        "Nature of the fluid"
+        "Warm air is heavier",
+        "Air is attracted to the ceiling",
+        "Heating makes the air less dense, so buoyancy drives it upward",
+        "Radiation pushes it up"
        ],
-       "correctIndex": 0,
-       "explanation": "Velocity, fluid properties and the surface matter. Acceleration does not."
+       "correctIndex": 2,
+       "explanation": "Less dense warm air floats up through the denser cool air."
       },
       {
-       "prompt": "Heat produced by an electric current passing through a resistance is an example of a:",
+       "prompt": "The convection coefficient h depends on all of the following EXCEPT:",
        "options": [
-        "Irreversible process",
-        "Reversible process",
-        "Adiabatic process",
-        "Isothermal process"
+        "The acceleration of the fluid",
+        "The velocity of the fluid",
+        "The nature of the surface",
+        "The properties of the fluid"
        ],
        "correctIndex": 0,
-       "explanation": "Joule heating cannot run backwards by itself."
+       "explanation": "h depends on fluid speed, fluid properties and the surface, not on any fluid acceleration."
       }
      ]
     },
@@ -585,250 +887,187 @@
      "id": "rad",
      "title": "Thermal radiation",
      "body": [
-      "Every body gives out electromagnetic radiation. The power radiated by a surface is given by the **Stefan–Boltzmann law:** **P = eσAT⁴**, where **T is in kelvin**, A is the area, **σ = 5.67 × 10⁻⁸ W/m²K⁴** and **e** is the emissivity (1 for a perfect 'black body', less than 1 for others).",
-      "The fourth power matters a lot: doubling the kelvin temperature raises the power by 2⁴ = **16 times.**",
-      "**Net radiation.** A body at temperature T in surroundings at T₀ both radiates and absorbs. The **net** power lost is **P_net = eσA(T⁴ − T₀⁴).** For a radiator with e = 0.7, A = 1.5 m², at 100 °C (373.15 K) in a room at 20 °C (293.15 K): P = 0.7 × 5.67 × 10⁻⁸ × 1.5 × (293.15⁴ − 373.15⁴). Taking the difference in the order 'surroundings minus radiator' gives a negative number, **−7.1 × 10² W** (about −714 W): the radiator **loses** heat, and the minus sign shows the direction.",
-      "**Finding an area.** A 100 W lamp has a tungsten filament at 3540 K with e = 0.50. A = P/(eσT⁴) = 100/(0.5 × 5.67 × 10⁻⁸ × 3540⁴) = **2.25 × 10⁻⁵ m².** The very small area is why the filament is a thin coil.",
-      "**Always convert °C to kelvin** before using T⁴. Using Celsius values gives wrong answers."
+      "**Radiation** is heat carried by electromagnetic waves. It **needs no material medium** and works through a vacuum (the Sun's heat reaches us this way). Dark, matte surfaces radiate and absorb well (high emissivity). Shiny surfaces have low emissivity, so a **thermal flask** is silvered to reduce radiation.",
+      "**Stefan–Boltzmann law:** the power radiated is **H = eσAT⁴**, with T in **kelvin**, e the emissivity (1 for a perfect black body) and **σ = 5.67 × 10⁻⁸ W/m²K⁴.** Doubling the kelvin temperature raises the power by 2⁴ = **16 times.**",
+      "**Net radiation** to surroundings at T_s: **H_net = eσA(T⁴ − T_s⁴).** A radiator with e = 0.70 and A = 1.5 m² at 100 °C (373.15 K) in a room at 20 °C (293.15 K) loses 0.70 × 5.67 × 10⁻⁸ × 1.5 × (373.15⁴ − 293.15⁴) = **7.1 × 10² W.** A person with skin area 0.27 m², e = 0.70 and skin at 37 °C in air at 20 °C loses **20 W.** A human body (A = 1.2 m², 30 °C, e ≈ 1) radiates 575 W in total, and loses a net **72 W** to surroundings at 20 °C.",
+      "**Finding an area.** A 100 W lamp has a tungsten filament at 2460 K with e = 0.35. A = P/(eσT⁴) = 100/(0.35 × 5.67 × 10⁻⁸ × 2460⁴) = **1.4 × 10⁻⁴ m².** A very thin filament of length 0.2 m and diameter 0.01 mm at 2500 K radiating at 30% of a black body (A = 2πrl = 6.28 × 10⁻⁶ m²) gives 0.3σAT⁴ = **4.17 W.**",
+      "**The Sun.** If the Sun's surface radiates 6.3 × 10³ W per cm² = 6.3 × 10⁷ W/m², then σT⁴ = 6.3 × 10⁷, so T = (6.3 × 10⁷/5.67 × 10⁻⁸)^(1/4) = **5770 K.** And a black sphere of radius 2.00 cm at 190 K in black walls at 300 K gains net power 1.848 W, so σ = 1.848/(5.03 × 10⁻³ × (300⁴ − 190⁴)) = **5.4 × 10⁻⁸ W/m²K⁴** (close to the accepted value)."
      ],
      "keyPoints": [
-      "P = eσAT⁴, T in kelvin.",
-      "Net: eσA(T⁴ − T₀⁴).",
-      "Doubling T gives 16 times the power."
+      "H = eσAT⁴ and H_net = eσA(T⁴ − T_s⁴).",
+      "σ = 5.67 × 10⁻⁸ W/m²K⁴; T in kelvin.",
+      "Radiation needs no medium."
      ],
      "example": {
-      "problem": "A black body (e = 1) of area 0.5 m² is at 500 K. Find the power radiated. (σ = 5.67 × 10⁻⁸)",
+      "problem": "A 100 W lamp has a tungsten filament at 2460 K with emissivity 0.35. Find the surface area of the filament.",
       "steps": [
-       "500⁴ = 6.25 × 10¹⁰.",
-       "P = 5.67 × 10⁻⁸ × 0.5 × 6.25 × 10¹⁰ = 1772 W."
+       "P = eσAT⁴, so A = P/(eσT⁴).",
+       "T⁴ = 2460⁴ = 3.66 × 10¹³.",
+       "A = 100/(0.35 × 5.67 × 10⁻⁸ × 3.66 × 10¹³) = 100/7.27 × 10⁵.",
+       "A = 1.4 × 10⁻⁴ m²."
       ],
-      "answer": "About 1.77 × 10³ W"
+      "answer": "A ≈ 1.4 × 10⁻⁴ m² (1.4 cm²)"
      },
      "exercises": [
       {
-       "prompt": "A radiator has e = 0.7 and exposed area 1.5 m². It is at 100 °C in surroundings at 20 °C. What is the net heat flow (surroundings minus radiator convention)?",
+       "prompt": "If the absolute temperature of a black body doubles, its emitted power per unit area changes by a factor of:",
        "options": [
-        "−7.14 × 10² W",
-        "−8.4 × 10² W",
-        "−9.5 × 10² W",
-        "−9.0 × 10² W"
-       ],
-       "correctIndex": 0,
-       "explanation": "P = eσA(T₀⁴ − T⁴) = −714 W."
-      },
-      {
-       "prompt": "A tungsten filament at 3540 K has e = 0.50. What area is needed for a 100 W lamp? (σ = 5.67 × 10⁻⁸)",
-       "options": [
-        "2.03 × 10⁻⁵ m²",
-        "1.07 × 10⁻⁵ m²",
-        "2.25 × 10⁻⁵ m²",
-        "1.37 × 10⁻⁴ m²"
-       ],
-       "correctIndex": 2,
-       "explanation": "A = 100/(0.5 × 5.67 × 10⁻⁸ × 3540⁴) = 2.25 × 10⁻⁵ m²."
-      },
-      {
-       "prompt": "If the kelvin temperature of a hot body doubles, the radiated power:",
-       "options": [
-        "Doubles",
-        "Quadruples",
-        "Rises 8 times",
-        "Rises 16 times"
+        "2",
+        "4",
+        "8",
+        "16"
        ],
        "correctIndex": 3,
        "explanation": "P ∝ T⁴, and 2⁴ = 16."
       },
       {
-       "prompt": "In the Stefan–Boltzmann law, the temperature must be in:",
+       "prompt": "Which mode of heat transfer can occur through a vacuum?",
        "options": [
-        "Celsius",
-        "Fahrenheit",
-        "Kelvin",
-        "Any unit"
+        "Conduction",
+        "Radiation",
+        "Convection",
+        "All three"
        ],
-       "correctIndex": 2,
-       "explanation": "Absolute temperature is needed because of the T⁴ dependence."
+       "correctIndex": 1,
+       "explanation": "Radiation travels as electromagnetic waves and needs no medium."
       },
       {
-       "prompt": "A perfect black body has an emissivity of:",
+       "prompt": "A radiator has e = 0.70, area 1.5 m² and temperature 100 °C, in surroundings at 20 °C. The net heat flow from it is about:",
        "options": [
-        "0",
-        "0.5",
-        "1",
-        "100"
+        "7.1 × 10⁴ W",
+        "7.1 × 10² W",
+        "71 W",
+        "7.1 × 10⁻² W"
        ],
-       "correctIndex": 2,
-       "explanation": "A black body is a perfect emitter, e = 1."
+       "correctIndex": 1,
+       "explanation": "H = 0.70 × 5.67 × 10⁻⁸ × 1.5 × (373.15⁴ − 293.15⁴) = 714 W."
       }
      ]
     }
-   ],
-   "keyFormula": "H = kAΔT/L; P = eσAT⁴"
+   ]
   },
   {
    "id": "kinetic-theory-gas-laws",
-   "intro": "This topic explains gases through the motion of their molecules. You will use the ideal gas law, find molecular energies and degrees of freedom, and compare molecular speeds as the temperature changes.",
+   "intro": "This topic explains gases through the motion of their molecules. You will use the gas laws and the ideal gas equation, find molecular energies and degrees of freedom, and compare molecular speeds as the temperature changes.",
+   "keyFormula": "PV = nRT; K.E. = (3/2)kT; v_rms = √(3kT/m)",
    "sections": [
     {
      "id": "gaslaw",
-     "title": "The ideal gas law and the gas constant",
+     "title": "The gas laws and the ideal gas equation",
      "body": [
-      "The **ideal gas law:** **PV = nRT**, where P is the pressure (Pa), V the volume (m³), n the number of moles, T the temperature in **kelvin**, and **R = 8.314 J/mol·K.** Always change litres or cm³ to m³ first (1 L = 10⁻³ m³ and 1000 cm³ = 10⁻³ m³).",
-      "**Number of moles.** An ideal gas in a 1000 cm³ container at 20 °C has pressure 1.00 × 10⁵ N/m². n = PV/(RT) = (10⁵ × 10⁻³)/(8.314 × 293.15) = 100/2437.3 = **0.0410 mol** (4.11 × 10⁻² mol).",
-      "**The gas constant per unit mass** (the specific gas constant) is **R_specific = R/M**, where M is the molar mass in **kg/mol.** For hydrogen, M = 2.016 g/mol = 0.002016 kg/mol, so R_specific = 8.314/0.002016 = **4.12 × 10³ J/kg·K** (the closest option is 4.13 × 10³).",
-      "**The molar heat capacities** of an ideal gas: C_p − C_v = R, and per kilogram, c_p − c_v = R/M. So the specific heat at constant volume is c_v = c_p − R/M.",
-      "**Viscosity** is a fluid's resistance to flow. From η = F L/(A v), its dimensions are (MLT⁻²)(L)/((L²)(LT⁻¹)) = **ML⁻¹T⁻¹.**"
+      "Three simple laws describe a fixed mass of gas. **Boyle's law:** at constant temperature, **PV = constant**, so P₁V₁ = P₂V₂. **Charles's law:** at constant pressure, **V ∝ T** (T in kelvin). **Pressure law:** at constant volume, **P ∝ T.** Always use **absolute temperature** in kelvin.",
+      "Together they give the **ideal gas equation: PV = nRT**, with n the number of moles and **R = 8.314 J/(mol·K)**. Written with the number of molecules N, it is **PV = NkT**, where **k = 1.38 × 10⁻²³ J/K** is the **Boltzmann constant.** Change litres and cm³ into m³ first (1 litre = 10⁻³ m³). An equation that links P, V, T and amount of gas is called an **equation of state.**",
+      "**Boyle example.** 6 × 10⁻³ m³ of gas at 27 °C is compressed at constant temperature until the pressure is doubled. P₁V₁ = P₂V₂ gives V₂ = V₁/2 = **3 × 10⁻³ m³.**",
+      "**Moles in a tank.** A tank of volume 0.5 m³ holds oxygen at 1.5 × 10⁶ N/m² and 20 °C (293 K). n = PV/RT = (1.5 × 10⁶ × 0.5)/(8.31 × 293) = **308 mol.** (Mass = 308 × 32 g ≈ 9.9 kg.) **Number of molecules.** A container of 1000 cm³ (10⁻³ m³) holds an ideal gas at 20.0 °C and 1.00 × 10⁵ N/m². n = (10⁵ × 10⁻³)/(8.314 × 293.15) = **0.0410 mol**, and N = n × 6.02 × 10²³ = **2.47 × 10²² molecules.**",
+      "**Gas constant per kilogram.** The specific gas constant is **R_specific = R/M**, with M the molar mass in **kg/mol.** For hydrogen (M = 0.002016 kg/mol), R_specific = 8.314/0.002016 = **4.12 × 10³ J/kg·K.** For air at s.t.p. (density 1.293 kg/m³ at 1.013 × 10⁵ Pa and 273 K), R = P/(ρT) = 287 J/kg·K."
      ],
      "keyPoints": [
-      "PV = nRT with T in kelvin and V in m³.",
-      "Specific gas constant = R/M (M in kg/mol).",
-      "Viscosity: ML⁻¹T⁻¹."
+      "Boyle: PV = const; Charles: V ∝ T; pressure law: P ∝ T (kelvin).",
+      "PV = nRT = NkT; R = 8.314 J/mol·K; k = 1.38 × 10⁻²³ J/K.",
+      "R_specific = R/M with M in kg/mol."
      ],
      "example": {
-      "problem": "How many moles of gas are in 2 L at 3 × 10⁵ Pa and 300 K?",
+      "problem": "A tank of 0.5 m³ holds oxygen at 1.5 × 10⁶ N/m² and 20 °C. How many moles of oxygen are there? (R = 8.31 J/mol·K)",
       "steps": [
-       "V = 2 × 10⁻³ m³.",
-       "n = PV/RT = (3 × 10⁵ × 2 × 10⁻³)/(8.314 × 300) = 600/2494.2.",
-       "= 0.241 mol."
+       "T = 20 + 273 = 293 K.",
+       "n = PV/RT = (1.5 × 10⁶ × 0.5)/(8.31 × 293).",
+       "n = 750,000/2434.8 = 308 mol."
       ],
-      "answer": "0.241 mol"
+      "answer": "About 308 mol"
      },
      "exercises": [
       {
-       "prompt": "An ideal gas in 1000 cm³ at 20 °C has a pressure of 1.00 × 10⁵ N/m². How many moles are there? (R = 8.314)",
+       "prompt": "How many moles of ideal gas are in 1000 cm³ at 20.0 °C and 1.00 × 10⁵ N/m²?",
        "options": [
-        "4.11 × 10¹ mol",
-        "4.11 × 10⁻² mol",
-        "6.11 × 10⁻² mol",
-        "4.10 × 10⁻¹ mol"
+        "0.410 mol",
+        "0.0410 mol",
+        "4.10 mol",
+        "0.00410 mol"
        ],
        "correctIndex": 1,
-       "explanation": "n = PV/RT = 100/(8.314 × 293.15) = 0.0411."
+       "explanation": "n = PV/RT = (10⁵ × 10⁻³)/(8.314 × 293.15) = 0.0410 mol. Note the volume must be in m³."
       },
       {
-       "prompt": "What is the gas constant per unit mass of hydrogen? (M = 2.016 g/mol)",
+       "prompt": "A fixed mass of gas at constant temperature is compressed until its pressure doubles. Its volume becomes:",
        "options": [
-        "4.13 × 10³ J/kg·K",
-        "3.40 × 10³ J/kg·K",
-        "3.50 × 10³ J/kg·K",
-        "8.31 J/kg·K"
+        "Double",
+        "The same",
+        "A quarter",
+        "Half"
+       ],
+       "correctIndex": 3,
+       "explanation": "Boyle's law: PV is constant, so doubling P halves V."
+      },
+      {
+       "prompt": "The ideal gas equation written with the number of molecules N is:",
+       "options": [
+        "PV = NkT",
+        "PV = Nk/T",
+        "P = NkTV",
+        "PV = nk"
        ],
        "correctIndex": 0,
-       "explanation": "R/M = 8.314/0.002016 = 4124."
-      },
-      {
-       "prompt": "Which gives the dimension of the coefficient of viscosity?",
-       "options": [
-        "ML⁻¹T⁻¹",
-        "ML⁻¹T⁻²",
-        "ML²T",
-        "ML²T⁻²"
-       ],
-       "correctIndex": 0,
-       "explanation": "η = FL/(Av) has dimensions ML⁻¹T⁻¹."
-      },
-      {
-       "prompt": "In PV = nRT, the temperature must be in:",
-       "options": [
-        "Celsius",
-        "Fahrenheit",
-        "Kelvin",
-        "Rankine only"
-       ],
-       "correctIndex": 2,
-       "explanation": "The law uses absolute temperature."
-      },
-      {
-       "prompt": "The value of the universal gas constant R is:",
-       "options": [
-        "8.314 J/mol·K",
-        "6.67 × 10⁻¹¹ J/mol·K",
-        "1.38 × 10⁻²³ J/K",
-        "9.8 J/mol·K"
-       ],
-       "correctIndex": 0,
-       "explanation": "R = 8.314 J/mol·K. (k = 1.38 × 10⁻²³ J/K is Boltzmann's constant.)"
+       "explanation": "N molecules × k replaces n moles × R."
       }
      ]
     },
     {
      "id": "energy",
-     "title": "Molecular energy and degrees of freedom",
+     "title": "Kinetic theory, molecular energy and degrees of freedom",
      "body": [
-      "**Kinetic theory assumptions.** (1) A gas has a huge number of molecules moving randomly at many speeds. (2) The molecules are far apart on average, and their size is tiny compared with the distances between them. (3) The molecules **do not interact** except in brief collisions, so between collisions they move freely. (4) Collisions with each other and with the walls are **perfectly elastic.** A statement saying that the molecules interact during ordinary motion, or that collisions are perfectly inelastic, breaks these assumptions.",
-      "**Average kinetic energy** of one molecule's translation is **(3/2)kT**, where k = 1.38 × 10⁻²³ J/K is the Boltzmann constant. At 37 °C = 310.15 K it is 1.5 × 1.38 × 10⁻²³ × 310.15 = **6.42 × 10⁻²¹ J.**",
-      "**Degrees of freedom** are the independent ways a molecule can store energy. A monatomic gas (like helium) has **3** (translation). A diatomic gas (like N₂ or O₂) has **5** (3 translation and 2 rotation) at ordinary temperatures. Each degree of freedom holds (1/2)kT per molecule, or (1/2)RT per mole.",
-      "**Internal energy of n moles:** monatomic **U = (3/2)nRT**, diatomic **U = (5/2)nRT.** At the same temperature, U_diatomic/U_monatomic = 5/3. If a mole of monatomic gas has 3.7 × 10⁴ J, a mole of diatomic gas at the same temperature has 3.7 × 10⁴ × 5/3 = **6.17 × 10⁴ J** (6.2 × 10⁴ J).",
-      "**Common mistakes.** Diatomic molecules have 5 degrees of freedom, not 6. And the internal energy of an ideal gas depends only on temperature."
+      "**Kinetic theory** explains pressure and temperature by the motion of molecules. **Assumptions:** a gas has a huge number of molecules moving randomly; their size is tiny compared with the distances between them; they **do not exert forces on each other** except in brief collisions; and all collisions (with each other and the walls) are **perfectly elastic.** Pressure comes from molecules **hitting the walls and transferring momentum.** The result is **P = (1/3)(N/V) m v̄²**, where v̄² is the mean of the squared speeds.",
+      "Comparing with PV = NkT gives the **average translational kinetic energy of one molecule: (3/2)kT.** It depends only on temperature: doubling the kelvin temperature doubles the average kinetic energy. At 37 °C (310.15 K) it is 1.5 × 1.38 × 10⁻²³ × 310.15 = **6.42 × 10⁻²¹ J.**",
+      "**Degrees of freedom** are the independent ways a molecule can store energy. A monatomic gas such as helium has **3** (translation only). A diatomic gas such as N₂ or O₂ has **5** (3 translation and 2 rotation). Each degree of freedom holds (1/2)kT per molecule, or (1/2)RT per mole.",
+      "**Internal energy** of an ideal gas depends only on temperature. For n moles, **monatomic: U = (3/2)nRT; diatomic: U = (5/2)nRT.** At the same temperature, U(diatomic)/U(mono) = 5/3. If one mole of monatomic gas has 3.7 × 10³ J, then one mole of diatomic gas at the same temperature has (5/3)(3.7 × 10³) = **6.2 × 10³ J.**",
+      "**Common mistakes.** A diatomic molecule has 5 degrees of freedom, not 6 (at ordinary temperatures). And never use Celsius in these formulas."
      ],
      "keyPoints": [
-      "Average KE per molecule = (3/2)kT.",
-      "Monatomic: 3 degrees of freedom; diatomic: 5.",
-      "U = (3/2)nRT (monatomic); U = (5/2)nRT (diatomic)."
+      "P = (1/3)(N/V)mv̄²; average K.E. = (3/2)kT.",
+      "Monatomic 3 degrees of freedom, diatomic 5.",
+      "U = (3/2)nRT (mono); U = (5/2)nRT (diatomic)."
      ],
      "example": {
-      "problem": "Find the internal energy of 2 mol of monatomic gas at 300 K.",
+      "problem": "What is the average translational kinetic energy of a gas molecule at 37 °C?",
       "steps": [
-       "U = (3/2)nRT = 1.5 × 2 × 8.314 × 300.",
-       "= 7483 J."
+       "T = 37 + 273.15 = 310.15 K.",
+       "K.E. = (3/2)kT = 1.5 × 1.38 × 10⁻²³ × 310.15.",
+       "K.E. = 6.42 × 10⁻²¹ J."
       ],
-      "answer": "About 7.5 × 10³ J"
+      "answer": "6.42 × 10⁻²¹ J"
      },
      "exercises": [
       {
-       "prompt": "Which postulate of the kinetic theory is NOT correct?",
+       "prompt": "The average translational kinetic energy of an ideal gas molecule is:",
        "options": [
-        "The molecules are far apart with negligible size",
-        "The molecules interact with one another during ordinary motion",
-        "There are a large number of molecules moving randomly",
-        "The molecules move with a variety of speeds"
-       ],
-       "correctIndex": 1,
-       "explanation": "Molecules interact only during brief collisions."
-      },
-      {
-       "prompt": "What is the average translational kinetic energy of a molecule at 37 °C?",
-       "options": [
-        "6.42 × 10⁻²¹ J",
-        "7.66 × 10⁻²³ J",
-        "1.28 × 10⁻²⁰ J",
-        "1.53 × 10⁻²¹ J"
-       ],
-       "correctIndex": 0,
-       "explanation": "(3/2)kT = 1.5 × 1.38 × 10⁻²³ × 310.15."
-      },
-      {
-       "prompt": "How many degrees of freedom does a nitrogen molecule (N₂) have?",
-       "options": [
-        "3",
-        "6",
-        "4",
-        "5"
-       ],
-       "correctIndex": 3,
-       "explanation": "3 translational plus 2 rotational."
-      },
-      {
-       "prompt": "For a diatomic gas, the internal energy is:",
-       "options": [
-        "½nRT",
-        "(3/2)nRT",
-        "(5/2)nRT",
-        "(7/3)nRT"
+        "(1/2)kT",
+        "3kT",
+        "(3/2)kT",
+        "(5/2)kT"
        ],
        "correctIndex": 2,
-       "explanation": "U = (5/2)nRT."
+       "explanation": "Three translational degrees of freedom, each with (1/2)kT."
       },
       {
-       "prompt": "One mole of a monatomic gas has internal energy 3.7 × 10⁴ J. What is the energy of one mole of a diatomic gas at the same temperature?",
+       "prompt": "If the absolute temperature of an ideal gas doubles, the average kinetic energy of its molecules:",
        "options": [
-        "3.7 × 10⁴ J",
-        "5.6 × 10⁴ J",
-        "2.9 × 10⁴ J",
-        "6.2 × 10⁴ J"
+        "Stays the same",
+        "Quadruples",
+        "Doubles",
+        "Becomes √2 times larger"
        ],
-       "correctIndex": 3,
-       "explanation": "3.7 × 10⁴ × 5/3 = 6.17 × 10⁴."
+       "correctIndex": 2,
+       "explanation": "K.E. = (3/2)kT is proportional to T."
+      },
+      {
+       "prompt": "One mole of monatomic gas has internal energy 3.7 × 10³ J. A mole of diatomic gas at the same temperature has:",
+       "options": [
+        "6.2 × 10³ J",
+        "3.7 × 10³ J",
+        "2.2 × 10³ J",
+        "9.2 × 10³ J"
+       ],
+       "correctIndex": 0,
+       "explanation": "U = (5/2)nRT against (3/2)nRT gives a ratio 5/3, and (5/3) × 3.7 × 10³ = 6.2 × 10³ J."
       }
      ]
     },
@@ -836,442 +1075,581 @@
      "id": "rms",
      "title": "Speeds of molecules",
      "body": [
-      "The **root-mean-square speed** is **v_rms = √(3kT/m)** for one molecule of mass m, or **√(3RT/M)** using the molar mass M in kg/mol. It tells you how fast the molecules typically move. It depends on **temperature** and on the **mass** of the molecule.",
-      "**Temperature change.** v_rms ∝ √T, with T in **kelvin.** From 20 °C to 40 °C: √(313.15/293.15) = 1.0335, so the speed rises by about **3.4%** (the nearest of the options 1%, 2%, 3%, 4% is 3%). From 30 °C to 50 °C: √(323.15/303.15) = 1.0325, a rise of **3.2%.** Using Celsius values directly would be a serious error.",
-      "**Which is faster?** At the same temperature, lighter molecules move faster. At 300 K, √(3RT/M) is 1925 m/s for hydrogen (M = 0.002016) but only 483 m/s for oxygen (M = 0.032).",
-      "**Doubling the temperature (in kelvin)** raises v_rms by a factor of only √2 = 1.41. To double v_rms, you need four times the kelvin temperature.",
-      "**Comparing temperatures in different scales.** Convert all values to a single scale (see Part 1 of the temperature lesson) before deciding which is highest."
+      "The **root-mean-square speed** is **v_rms = √(3kT/m)** for one molecule of mass m, or **√(3RT/M)** using the molar mass M in kg/mol. It is proportional to **√(T/M)**, so it depends on temperature and on the mass of the molecule.",
+      "**Temperature change.** Since v_rms ∝ √T, with T in kelvin, from 20 °C (293.15 K) to 40 °C (313.15 K) the ratio is √(313.15/293.15) = 1.0335. The speed rises by about **3.3%**, a factor of 1.03. From 30 °C to 50 °C it rises by 3.2%. Using Celsius values would be a serious error.",
+      "**Finding a new speed.** A molecule has v_rms = 500 m/s at 20 °C. At 80 °C, v₂ = 500√(353/293) = **549 m/s** (about 550 m/s).",
+      "**Lighter is faster.** At 300 K, √(3RT/M) is 1927 m/s for hydrogen (M = 0.002016 kg/mol) but only 484 m/s for oxygen (M = 0.032 kg/mol). Doubling the kelvin temperature raises v_rms only by √2; to double v_rms you need four times the kelvin temperature."
      ],
      "keyPoints": [
       "v_rms = √(3kT/m) = √(3RT/M).",
-      "v_rms ∝ √T (kelvin).",
-      "Lighter molecules are faster."
+      "v_rms ∝ √T and ∝ 1/√M.",
+      "Always use kelvin."
      ],
      "example": {
       "problem": "By what factor does v_rms change when T rises from 300 K to 1200 K?",
       "steps": [
-       "1200/300 = 4.",
-       "√4 = 2."
+       "The ratio of temperatures is 1200/300 = 4.",
+       "v₂/v₁ = √4 = 2."
       ],
       "answer": "It doubles"
      },
      "exercises": [
       {
-       "prompt": "The temperature of a gas rises from 20 °C to 40 °C. By about what percentage does its r.m.s. speed rise?",
+       "prompt": "By about what percentage does v_rms increase when a gas is heated from 20 °C to 40 °C?",
        "options": [
-        "1%",
-        "2%",
-        "3%",
-        "4%"
+        "10%",
+        "6.8%",
+        "33%",
+        "3.3%"
        ],
-       "correctIndex": 2,
-       "explanation": "√(313.15/293.15) = 1.0335, so 3.4%, nearest 3%."
+       "correctIndex": 3,
+       "explanation": "√(313.15/293.15) = 1.0335, which is an increase of about 3.3%."
       },
       {
-       "prompt": "By what percentage does the r.m.s. speed of gas molecules increase when the temperature rises from 30 °C to 50 °C?",
+       "prompt": "A gas has v_rms = 500 m/s at 20 °C. What is v_rms at 80 °C?",
        "options": [
-        "5.3%",
-        "3.2%",
-        "3.0%",
-        "0.3%"
+        "667 m/s",
+        "549 m/s",
+        "500 m/s",
+        "1000 m/s"
        ],
        "correctIndex": 1,
-       "explanation": "√(323.15/303.15) = 1.0325."
+       "explanation": "v₂ = 500 √(353/293) = 549 m/s."
       },
       {
-       "prompt": "Which molecules move faster at the same temperature?",
+       "prompt": "At the same temperature, which molecules have the largest v_rms?",
        "options": [
-        "Heavier",
-        "Lighter",
-        "They are equal",
-        "It depends on the colour"
+        "Oxygen",
+        "Hydrogen",
+        "Nitrogen",
+        "Carbon dioxide"
        ],
        "correctIndex": 1,
-       "explanation": "v_rms ∝ 1/√m."
-      },
-      {
-       "prompt": "The kelvin temperature of a gas rises by a factor of 4. The r.m.s. speed rises by a factor of:",
-       "options": [
-        "2",
-        "4",
-        "16",
-        "8"
-       ],
-       "correctIndex": 0,
-       "explanation": "v_rms ∝ √T, and √4 = 2."
-      },
-      {
-       "prompt": "v_rms is proportional to:",
-       "options": [
-        "T",
-        "√T",
-        "T²",
-        "1/T"
-       ],
-       "correctIndex": 1,
-       "explanation": "v_rms = √(3kT/m)."
+       "explanation": "v_rms ∝ 1/√M, and hydrogen has the smallest molar mass."
       }
      ]
     }
-   ],
-   "keyFormula": "PV = nRT; ½mv² = (3/2)kT; v_rms = √(3kT/m)"
+   ]
   },
   {
    "id": "thermodynamics",
-   "intro": "Thermodynamics deals with heat, work and energy. You will learn the first law, the main gas processes, how heat engines and the Carnot cycle work, and the meaning of the second law and entropy.",
+   "intro": "Thermodynamics deals with heat, work and energy. You will learn the first law, the main gas processes, how heat engines, the Carnot cycle and refrigerators work, and what the second law and entropy mean.",
+   "keyFormula": "ΔU = Q − W; η = 1 − T_c/T_h; W = nRT ln(V₂/V₁)",
    "sections": [
     {
      "id": "first",
-     "title": "The first law and the processes of a gas",
+     "title": "The first law of thermodynamics",
      "body": [
-      "**The first law of thermodynamics** is energy conservation for heat: **ΔU = Q − W.** ΔU is the change in the internal energy of the system, **Q is the heat added to** the system, and **W is the work done BY the system** on its surroundings. If work is done **on** the system, W is negative.",
-      "**Example.** 75 J of work is done on a system by stirring with a paddle wheel, while 63 J of heat is removed. The work done by the system is W = −75 J, and Q = −63 J (heat leaves). ΔU = Q − W = −63 − (−75) = **+12 J.** The system's energy rises by 12 J.",
-      "**Special processes.** **Isothermal** (constant temperature): ΔU = 0 for an ideal gas, and **W = nRT ln(V₂/V₁).** One mole expanding at 310 K from 12 L to 19 L: W = 8.314 × 310 × ln(19/12) = 2577 × 0.4595 = **1184 J.** **Adiabatic** (no heat flow): **Q = 0**, so ΔU = −W. **Isobaric** (constant pressure): **W = P(V₂ − V₁).** **Isochoric** (constant volume): W = 0.",
-      "**Boiling water.** 1 kg of water at 100 °C becomes steam at 1 atm. The volume goes from 10⁻³ m³ to 1.671 m³. Heat absorbed Q = mL_v = 2265 kJ. Work done by the expansion W = PΔV = 1.01 × 10⁵ × 1.670 = 168.7 kJ. So ΔU = Q − W = 2265 − 168.7 = **2096 kJ.** Most of the heat raises the internal energy, since the molecules are being pulled apart.",
-      "**Which is the defining property of an adiabatic process?** It is dQ = 0. (The relation dU = −dW follows from it.)"
+      "**The first law** is energy conservation for heat and work: **ΔU = Q − W.** Here ΔU is the change in the **internal energy** of the system (the total molecular energy), **Q is the heat added to** the system, and **W is the work done BY the system.** Written with small changes, dQ = dU + dW. If work is done **on** the system, W is negative. If heat is removed, Q is negative.",
+      "**Stirring water.** A system of 3 kg of water has 25 J of work done on it by a paddle wheel, while 63 J of heat is removed. So W = −25 J, Q = −63 J, and ΔU = −63 − (−25) = **−38 J.** The internal energy decreases. If instead 75 J of work is done on 30 kg of water and 63 J of heat is removed, ΔU = −63 + 75 = +12 J.",
+      "**Boiling water.** 1 kg of water at 100 °C becomes steam at 1 atm. The heat absorbed is Q = mL_v = 2265 kJ. The volume goes from 10⁻³ m³ to 1.671 m³, so W = PΔV = 1.01 × 10⁵ × 1.670 = 168.7 kJ. Then ΔU = 2265 − 168.7 = **2096 kJ.** Most of the heat goes into internal energy, because the molecules are pulled apart.",
+      "**Heating a liquid at constant pressure.** A liquid of volume 10 m³ is heated at 10 atm and expands to 10.2 m³ when 100 kcal of heat is supplied. W = PΔV = 1.013 × 10⁶ × 0.2 = 2.03 × 10⁵ J. Q = 100 × 4186 = 4.186 × 10⁵ J. So **ΔU = 2.16 × 10⁵ J.**",
+      "**Mayer's formula.** For an ideal gas the heat capacities at constant pressure and constant volume differ by the gas constant: **C_p − C_v = R** (per mole) and **c_p − c_v = R_specific** (per kilogram). For air, c_p = 993 J/kg·K and R_specific = 287 J/kg·K, so **c_v = 993 − 287 = 706 J/kg·K.**"
      ],
      "keyPoints": [
-      "ΔU = Q − W, with W the work done by the system.",
-      "Isothermal: W = nRT ln(V₂/V₁). Adiabatic: Q = 0.",
-      "Work done on the system counts as negative W."
+      "ΔU = Q − W: Q added to the system, W done by the system.",
+      "Work done on the system is negative.",
+      "C_p − C_v = R."
      ],
      "example": {
-      "problem": "A gas absorbs 500 J of heat and does 200 J of work. Find ΔU.",
+      "problem": "In an isometric (constant-volume) process the internal energy of a system decreases by 50 J. What are the work done and the heat exchanged?",
       "steps": [
-       "ΔU = Q − W = 500 − 200.",
-       "= 300 J."
+       "Constant volume means dV = 0, so W = P dV = 0.",
+       "ΔU = Q − W gives Q = ΔU + W = −50 + 0.",
+       "Q = −50 J, so 50 J of heat is removed from the system."
       ],
-      "answer": "+300 J"
+      "answer": "W = 0; Q = −50 J"
      },
      "exercises": [
       {
-       "prompt": "75 J of work is done on a system by a paddle wheel while 63 J of heat is removed. What is the change in internal energy?",
+       "prompt": "A system receives 500 J of heat and does 200 J of work. The change in internal energy is:",
        "options": [
-        "+12 J",
-        "−12 J",
-        "+21 J",
-        "−21 J"
+        "+700 J",
+        "−300 J",
+        "+100 J",
+        "+300 J"
+       ],
+       "correctIndex": 3,
+       "explanation": "ΔU = Q − W = 500 − 200 = +300 J."
+      },
+      {
+       "prompt": "A system of 3 kg of water has 25 J of work done on it while 63 J of heat is removed. ΔU is:",
+       "options": [
+        "−38 J",
+        "+38 J",
+        "−88 J",
+        "+88 J"
        ],
        "correctIndex": 0,
-       "explanation": "ΔU = Q − W = −63 − (−75) = +12 J."
+       "explanation": "W = −25 J and Q = −63 J, so ΔU = Q − W = −63 + 25 = −38 J."
       },
       {
-       "prompt": "One mole of gas expands isothermally at 310 K from 12 L to 19 L. How much work does it do? (R = 8.314)",
+       "prompt": "The specific heat of air at constant pressure is 993 J/kg·K and R_specific = 287 J/kg·K. Its specific heat at constant volume is:",
        "options": [
-        "1,000 J",
-        "1,200 J",
-        "1,180 J",
-        "910 J"
+        "1280 J/kg·K",
+        "993 J/kg·K",
+        "706 J/kg·K",
+        "3.46 J/kg·K"
        ],
        "correctIndex": 2,
-       "explanation": "W = nRT ln(V₂/V₁) = 8.314 × 310 × ln(19/12) = 1184 J."
-      },
-      {
-       "prompt": "For an adiabatic process:",
-       "options": [
-        "dU = −dW",
-        "dU = dQ",
-        "dQ = 0",
-        "dW = 0"
-       ],
-       "correctIndex": 2,
-       "explanation": "Adiabatic means no heat enters or leaves."
-      },
-      {
-       "prompt": "For an ideal gas, the work done in an isothermal process is:",
-       "options": [
-        "W = nRT ln(V₂/V₁)",
-        "W = P(V₂ − V₁)",
-        "W = nCᵥ(T₂ − T₁)",
-        "W = 2nCᵥ(T₂ − T₁)"
-       ],
-       "correctIndex": 0,
-       "explanation": "Put P = nRT/V into W = ∫P dV."
-      },
-      {
-       "prompt": "1 kg of water at 100 °C boils to steam at 1 atm (V: 10⁻³ m³ to 1.671 m³, L_v = 2265 kJ/kg, 1 atm = 1.01 × 10⁵ N/m²). What is the change in internal energy?",
-       "options": [
-        "16 kJ",
-        "226 kJ",
-        "2,096 kJ",
-        "1,930 kJ"
-       ],
-       "correctIndex": 2,
-       "explanation": "ΔU = 2265 − 168.7 = 2096 kJ."
+       "explanation": "c_v = c_p − R = 993 − 287 = 706 J/kg·K."
       }
      ]
     },
     {
-     "id": "engine",
-     "title": "Heat engines and the Carnot cycle",
+     "id": "process",
+     "title": "Gas processes: isothermal, adiabatic, isobaric and isochoric",
      "body": [
-      "A **heat engine** takes heat Q_h from a **hot source** at high temperature, turns some of it into **work W**, and rejects the rest, Q_c, to a **cold sink** at low temperature. So it works between a source, a sink and a working substance (the gas or steam doing the work). It cannot turn all the heat into work.",
-      "**Efficiency** η = W/Q_h = 1 − Q_c/Q_h. An engine that takes 500 J and does 200 J of work has η = 0.4 = 40%, and rejects 300 J.",
-      "**The Carnot cycle** is the ideal reversible engine. It has four stages: **isothermal expansion, adiabatic expansion, isothermal compression and adiabatic compression.** It has two isothermal and two adiabatic processes. It has **no isobaric stage.**",
-      "**Carnot's theorem:** all reversible engines working between the same two temperatures have the same efficiency, whatever the working substance, and no engine can do better. The efficiency is **η = 1 − T_c/T_h**, with temperatures in **kelvin.**",
-      "**Finding a temperature.** A Carnot engine with η = 75% has a sink at 300 K. Then 0.75 = 1 − 300/T_h, so T_h = 300/0.25 = **1200 K.**",
-      "**Finding the work.** A Carnot engine works between 227 °C (500 K) and 127 °C (400 K) and absorbs 6 × 10⁵ J. η = 1 − 400/500 = 0.2, so W = 0.2 × 6 × 10⁵ = **1.2 × 10⁵ J.**",
-      "**Power.** A reversible engine works between 527 °C (800 K) and 127 °C (400 K). Its efficiency is 1 − 400/800 = 0.5. To give 750 W of useful work it must take in 750/0.5 = 1500 W. With 1 W = 0.239 cal/s, that is 1500 × 0.239 = **358.5 cal/s.**",
-      "**Relative efficiency.** The reservoirs are at 600 K and 200 K, so the Carnot efficiency is 1 − 200/600 = 66.7%. If the engine runs at a relative efficiency of 48% (actual ÷ Carnot), its actual efficiency is 0.48 × 66.7% = **32%.**"
+      "**Isothermal** (constant T): ΔU = 0 for an ideal gas, so Q = W, and **W = nRT ln(V₂/V₁).** One mole expanding at 310 K from 12 L to 19 L does W = 8.314 × 310 × ln(19/12) = **1184 J.** **Isobaric** (constant P): **W = P(V₂ − V₁).** **Isochoric** (constant V): **W = 0**, so Q = ΔU. **Isolated system:** Q = W = 0, so ΔU = 0. **Adiabatic** (no heat flow): **Q = 0**, so ΔU = −W.",
+      "For an **adiabatic** process on an ideal gas, **PVᵞ = constant** and **TVᵞ⁻¹ = constant**, where **γ = C_p/C_v.** An adiabatic expansion cools the gas.",
+      "**Nitrogen example.** 10 litres of nitrogen at 1 atm and 25 °C (298 K) expand reversibly and adiabatically to 20 litres (γ = 1.4). T₂ = T₁(V₁/V₂)^0.4 = 298 × 0.5^0.4 = **226 K** (−47 °C). P₂ = P₁(V₁/V₂)^1.4 = 1 × 0.5^1.4 = **0.379 atm.**",
+      "**Work from the temperature drop.** 0.25 mol of ideal monatomic gas expands rapidly and adiabatically, and T drops from 1150 K to 400 K. Q = 0, so W = −ΔU = −(3/2)nR(T_f − T_i) = 1.5 × 0.25 × 8.315 × 750 = **2339 J**, about 2.3 kJ.",
+      "**Isothermal compression.** A gas at 300 K and 1 atm is compressed from 0.50 litre to 0.25 litre. n = PV/RT = (1.013 × 10⁵ × 0.5 × 10⁻³)/(8.31 × 300) = 0.0203 mol. W = nRT ln(V₂/V₁) = 0.0203 × 8.31 × 300 × ln 0.5 = **−35.1 J** (negative because work is done on the gas)."
      ],
      "keyPoints": [
-      "η = W/Q_h = 1 − Q_c/Q_h; Carnot: η = 1 − T_c/T_h (kelvin).",
-      "Carnot cycle: 2 isothermal and 2 adiabatic stages.",
-      "No engine can turn all the heat into work."
+      "Isothermal: ΔU = 0, W = nRT ln(V₂/V₁).",
+      "Adiabatic: Q = 0, PVᵞ = constant, TVᵞ⁻¹ = constant.",
+      "Isobaric: W = PΔV. Isochoric: W = 0."
      ],
      "example": {
-      "problem": "A Carnot engine works between 600 K and 300 K. Find its efficiency.",
+      "problem": "Ten litres of nitrogen at 1 atm and 25 °C expand reversibly and adiabatically to 20 litres. Find the final temperature and pressure. (γ = 1.4)",
       "steps": [
-       "η = 1 − 300/600 = 0.5.",
-       "That is 50%."
+       "T₁ = 298 K. Use T₁V₁^(γ−1) = T₂V₂^(γ−1).",
+       "T₂ = 298 × (10/20)^0.4 = 298 × 0.758 = 226 K.",
+       "Use P₁V₁^γ = P₂V₂^γ: P₂ = 1 × (10/20)^1.4 = 0.379 atm."
       ],
-      "answer": "50%"
+      "answer": "T₂ ≈ 226 K (−47 °C); P₂ ≈ 0.38 atm"
      },
      "exercises": [
       {
-       "prompt": "The efficiency of a Carnot engine is 75% and its sink is at 300 K. What is the source temperature?",
+       "prompt": "For an ideal gas, what is the change in internal energy in an isothermal process?",
        "options": [
-        "75 K",
-        "150 K",
-        "300 K",
-        "1200 K"
-       ],
-       "correctIndex": 3,
-       "explanation": "T_h = 300/(1 − 0.75) = 1200 K."
-      },
-      {
-       "prompt": "A Carnot engine works between 227 °C and 127 °C and absorbs 6 × 10⁵ J. How much heat becomes work?",
-       "options": [
-        "4.8 × 10⁵ J",
-        "3.5 × 10⁵ J",
-        "1.6 × 10⁵ J",
-        "1.2 × 10⁵ J"
-       ],
-       "correctIndex": 3,
-       "explanation": "η = 1 − 400/500 = 0.2, so W = 1.2 × 10⁵ J."
-      },
-      {
-       "prompt": "Which is NOT a stage of the Carnot cycle?",
-       "options": [
-        "Adiabatic expansion",
-        "Isobaric expansion",
-        "Adiabatic compression",
-        "Isothermal compression"
-       ],
-       "correctIndex": 1,
-       "explanation": "Carnot has two isothermal and two adiabatic stages."
-      },
-      {
-       "prompt": "All reversible engines working between the same two temperatures have the same efficiency. This is:",
-       "options": [
-        "Carnot's theorem",
-        "Clausius' theorem",
-        "Kelvin's theorem",
-        "The mechanical equivalent theorem"
-       ],
-       "correctIndex": 0,
-       "explanation": "That is Carnot's theorem."
-      },
-      {
-       "prompt": "A reversible engine works between 527 °C and 127 °C and delivers 750 W. How many calories per second does it take from the source? (1 W = 0.239 cal/s)",
-       "options": [
-        "750 cal/s",
-        "150 cal/s",
-        "358.5 cal/s",
-        "257.17 cal/s"
+        "Equal to Q",
+        "Equal to −W",
+        "Zero",
+        "Equal to nRT"
        ],
        "correctIndex": 2,
-       "explanation": "η = 0.5, so the input is 1500 W = 358.5 cal/s."
+       "explanation": "Internal energy depends only on temperature, which is constant."
+      },
+      {
+       "prompt": "For an adiabatic process, which statement is correct?",
+       "options": [
+        "dQ = 0",
+        "dW = 0",
+        "dU = 0",
+        "dT = 0"
+       ],
+       "correctIndex": 0,
+       "explanation": "An adiabatic process has no heat exchange. Then dU = −dW."
+      },
+      {
+       "prompt": "An ideal gas expands isothermally at 310 K from 12 litres to 19 litres. For one mole, the work done is about:",
+       "options": [
+        "2577 J",
+        "7.2 J",
+        "518 J",
+        "1184 J"
+       ],
+       "correctIndex": 3,
+       "explanation": "W = nRT ln(V₂/V₁) = 8.314 × 310 × ln(19/12) = 2577 × 0.4595 = 1184 J."
+      }
+     ],
+     "figure": {
+      "file": "phy103-pv-processes.png",
+      "alt": "Pressure against volume graph showing four curves from one starting point: horizontal isobaric line, vertical isochoric line, isothermal curve and a steeper adiabatic curve.",
+      "caption": "The four gas processes on a P–V graph"
+     }
+    },
+    {
+     "id": "engine",
+     "title": "Heat engines and refrigerators",
+     "body": [
+      "A **heat engine** takes heat Q₁ from a hot source at T₁, converts some of it to work W, and rejects the rest, Q₂, to a cold sink at T₂. Its basic parts are the **source, the working substance and the sink.** So **W = Q₁ − Q₂** and the **efficiency** is **η = W/Q₁ = 1 − Q₂/Q₁.** It can never be 100%.",
+      "**Relative efficiency** = actual efficiency ÷ Carnot efficiency. A heat engine works between 400 °C (673 K) and 100 °C (373 K). The Carnot efficiency is 1 − 373/673 = 44.6%. If its relative efficiency is 45%, its thermal efficiency is 0.45 × 44.6% = **20.1%.**",
+      "**A refrigerator** is an engine running backwards. It uses work W to take heat Q_L from the cold space and delivers Q_H = Q_L + W to the hot space. Its **coefficient of performance** is **COP = Q_L/W** (or Q_H/W for a heat pump). A refrigerator that takes 7.5 kW from its cold interior using 2.5 kW of work exhausts 7.5 + 2.5 = **10 kW** to the kitchen, and its COP is 3.",
+      "**Can a claim be true?** A maker claims an engine takes in 9.0 kJ per second at 375 K and gives out 4.0 kJ per second at 225 K. Its efficiency would be 1 − 4.0/9.0 = 55.6%. The Carnot maximum is 1 − 225/375 = 40%. Since 55.6% is above 40%, the claim **breaks the second law** and cannot be believed."
+     ],
+     "keyPoints": [
+      "η = W/Q₁ = 1 − Q₂/Q₁; W = Q₁ − Q₂.",
+      "Relative efficiency = actual η ÷ Carnot η.",
+      "Refrigerator: COP = Q_L/W; Q_H = Q_L + W."
+     ],
+     "example": {
+      "problem": "A Carnot engine works between 450 K and 350 K and takes in 4200 J per cycle. Find the heat rejected, the efficiency and the work done.",
+      "steps": [
+       "Q_c/Q_H = T_c/T_H gives Q_c = 4200 × 350/450 = 3267 J.",
+       "η = 1 − 350/450 = 22.2%.",
+       "W = Q_H − Q_c = 4200 − 3267 = 933 J."
+      ],
+      "answer": "Q_c = 3267 J; η = 22.2%; W = 933 J"
+     },
+     "exercises": [
+      {
+       "prompt": "An engine takes in 500 J of heat and does 200 J of work. Its efficiency and rejected heat are:",
+       "options": [
+        "40% and 200 J",
+        "40% and 300 J",
+        "60% and 300 J",
+        "25% and 300 J"
+       ],
+       "correctIndex": 1,
+       "explanation": "η = 200/500 = 0.4 and Q₂ = 500 − 200 = 300 J."
+      },
+      {
+       "prompt": "A refrigerator takes heat from its cold interior at 7.5 kW using 2.5 kW of work. The rate at which heat is exhausted to the kitchen is:",
+       "options": [
+        "5 kW",
+        "10 kW",
+        "7.5 kW",
+        "3 kW"
+       ],
+       "correctIndex": 1,
+       "explanation": "Q_H = Q_L + W = 7.5 + 2.5 = 10 kW."
       },
       {
        "prompt": "Which best describes a heat engine?",
        "options": [
-        "It converts heat from a hot source into work and rejects some heat to a cold sink",
-        "It uses work to move heat from cold to hot",
-        "It increases the heat of the surroundings by doing work",
-        "It exhausts at a high temperature"
+        "It converts all heat into work",
+        "It moves heat from cold to hot without work",
+        "It creates energy",
+        "It converts heat from a hot source partly into work and rejects the rest to a cold sink"
+       ],
+       "correctIndex": 3,
+       "explanation": "A heat engine always rejects some heat, so η < 1."
+      }
+     ],
+     "figure": {
+      "file": "phy103-heat-engine.png",
+      "alt": "Two diagrams. On the left a heat engine takes heat Q1 from a hot source, outputs work W and rejects Q2 to a cold sink. On the right a refrigerator takes Q_L from a cold region, uses work W and delivers Q_H to a hot region.",
+      "caption": "A heat engine (left) and a refrigerator (right)"
+     }
+    },
+    {
+     "id": "carnot",
+     "title": "The Carnot cycle and Carnot efficiency",
+     "body": [
+      "The **Carnot engine** is the ideal **reversible** engine. Its cycle has four steps: **isothermal expansion** (takes in Q₁ at T₁), **adiabatic expansion** (cools to T₂), **isothermal compression** (gives out Q₂ at T₂) and **adiabatic compression** (warms back to T₁). So it has two isothermal and two adiabatic steps and **no isobaric step.**",
+      "**Carnot's theorem:** all reversible engines between the same two temperatures have the same efficiency, and no engine can do better. For a Carnot engine, Q₂/Q₁ = T₂/T₁, so **η = 1 − T₂/T₁ = (T₁ − T₂)/T₁**, with **temperatures in kelvin.** The efficiency depends only on the two temperatures.",
+      "**Steam point and ice point.** η = 1 − 273.15/373.15 = **26.8%.** **Finding a temperature.** A Carnot engine with η = 75% has its sink at 300 K, so 0.75 = 1 − 300/T₁ and **T₁ = 1200 K.** **Raising the efficiency.** A Carnot engine with cold reservoir at 7 °C (280 K) and η = 50% has T₁ = 560 K. To reach 70%, T₁ = 280/0.3 = 934 K, an increase of **373 K.**",
+      "**Finding the work.** A Carnot engine works between 227 °C (500 K) and 127 °C (400 K) and absorbs 6 × 10⁵ J: η = 1 − 400/500 = 0.2, so W = **1.2 × 10⁵ J.**",
+      "**Two engines in series.** Engine A takes heat at 600 K and rejects at temperature T. Engine B takes that rejected heat and rejects to a reservoir at 150 K. If both do the same work, Q₁ − Q₂ = Q₂ − Q₃, with Q₁/Q₂ = 600/T and Q₃/Q₂ = 150/T. So 600/T − 1 = 1 − 150/T, giving 750/T = 2 and **T = 375 K.**"
+     ],
+     "keyPoints": [
+      "Carnot cycle: 2 isothermal + 2 adiabatic steps.",
+      "η = 1 − T₂/T₁ with kelvin temperatures.",
+      "Q₂/Q₁ = T₂/T₁ for a Carnot engine."
+     ],
+     "example": {
+      "problem": "A Carnot engine works between the steam point and the ice point. Find its efficiency.",
+      "steps": [
+       "T₁ = 373.15 K and T₂ = 273.15 K.",
+       "η = 1 − T₂/T₁ = 1 − 273.15/373.15.",
+       "η = 0.268 = 26.8%."
+      ],
+      "answer": "26.8%"
+     },
+     "exercises": [
+      {
+       "prompt": "Which is NOT a stage of the Carnot cycle?",
+       "options": [
+        "Isobaric expansion",
+        "Isothermal expansion",
+        "Adiabatic compression",
+        "Isothermal compression"
        ],
        "correctIndex": 0,
-       "explanation": "The second option describes a refrigerator."
+       "explanation": "The Carnot cycle has two isothermal and two adiabatic steps."
+      },
+      {
+       "prompt": "A Carnot engine has efficiency 75% and its sink is at 300 K. The source temperature is:",
+       "options": [
+        "400 K",
+        "225 K",
+        "1200 K",
+        "900 K"
+       ],
+       "correctIndex": 2,
+       "explanation": "0.75 = 1 − 300/T₁ gives T₁ = 300/0.25 = 1200 K."
+      },
+      {
+       "prompt": "An ideal gas Carnot engine works between 227 °C and 127 °C and absorbs 6 × 10⁵ J of heat. The work done is:",
+       "options": [
+        "2.4 × 10⁵ J",
+        "6 × 10⁴ J",
+        "1.2 × 10⁵ J",
+        "4.8 × 10⁵ J"
+       ],
+       "correctIndex": 2,
+       "explanation": "η = 1 − 400/500 = 0.2 and W = 0.2 × 6 × 10⁵ = 1.2 × 10⁵ J."
       }
-     ]
+     ],
+     "figure": {
+      "file": "phy103-carnot-cycle.png",
+      "alt": "Pressure against volume graph of the Carnot cycle with points A, B, C and D joined by two isothermal curves and two adiabatic curves.",
+      "caption": "The Carnot cycle on a P–V graph"
+     }
     },
     {
      "id": "second",
-     "title": "The second law and entropy",
+     "title": "The second law, entropy and reversibility",
      "body": [
-      "**The second law of thermodynamics** has several equivalent statements. **Clausius:** heat does not flow by itself from a cold body to a hot one. **Kelvin–Planck:** no engine can take heat from one reservoir and turn it **all** into work. Both say that real processes have a preferred direction.",
-      "The law is **statistical:** it describes what is overwhelmingly probable for huge numbers of molecules. Heat flows from hot to cold because that arrangement of energy is overwhelmingly more likely, not because of an absolute rule on each molecule.",
-      "**Entropy S** measures disorder, or the number of ways energy can be arranged. When heat Q enters at temperature T (kelvin), **ΔS = Q/T.** Melting 1 kg of ice at 273.15 K takes 334,000 J, so ΔS = 334,000/273.15 = **1223 J/K.** For an isolated system, the total entropy never decreases.",
-      "**Reversible and irreversible.** A reversible process can be undone with no net change anywhere. Real processes (friction, Joule heating, heat flowing through a temperature difference, mixing) are **irreversible** and increase the total entropy.",
-      "**A refrigerator** is an engine run backwards. It uses work to move heat from a cold region to a hot one, as described in the Clausius statement. It is allowed, but only when work is put in."
+      "**The second law of thermodynamics.** **Clausius:** heat cannot by itself pass from a colder body to a hotter body without external work. **Kelvin–Planck:** no engine can take heat from one reservoir and turn it all into work. Both say that natural processes have a preferred direction. The law is **statistical**: heat flows from hot to cold because that is overwhelmingly the most probable arrangement for huge numbers of molecules.",
+      "**Entropy S** measures disorder, or the number of ways the energy can be arranged. For heat Q entering reversibly at constant temperature T (kelvin), **ΔS = Q/T.** For an isolated system the entropy never decreases: it rises for spontaneous (irreversible) processes and stays constant for reversible ones.",
+      "**Entropy of melting.** An ice cube of mass 60 g at 0 °C is half melted. The heat needed for 30 g is Q = 30 × 79.7 = 2391 cal (about 10,000 J). ΔS = Q/T = 2391/273 = **8.8 cal/K**, or about **36.6 J/K.**",
+      "**Reversible and irreversible.** A **reversible** process goes by infinitely small changes and can be undone with no net change anywhere. Natural processes such as **conduction, radiation, friction and Joule heating by an electric current** are **irreversible** and raise the total entropy."
      ],
      "keyPoints": [
-      "Second law: heat flows from hot to cold by itself; no engine turns all heat into work.",
-      "ΔS = Q/T (kelvin).",
-      "Real processes are irreversible and raise entropy."
+      "Clausius: heat does not flow from cold to hot without work.",
+      "ΔS = Q/T (T in kelvin).",
+      "Natural processes are irreversible and raise entropy."
      ],
      "example": {
-      "problem": "Find ΔS when 600 J of heat enters a body at 300 K.",
+      "problem": "Find ΔS when 600 J of heat enters a body reversibly at 300 K.",
       "steps": [
-       "ΔS = Q/T = 600/300.",
-       "= 2 J/K."
+       "ΔS = Q/T.",
+       "ΔS = 600/300 = 2 J/K."
       ],
       "answer": "2 J/K"
      },
      "exercises": [
       {
-       "prompt": "The second law of thermodynamics is best described as:",
+       "prompt": "The second law of thermodynamics is also described as:",
        "options": [
         "A statistical formulation",
-        "An impossibility according to the first law",
-        "An impossibility according to the third law",
-        "It cannot be defined"
+        "Conservation of energy",
+        "The basis of temperature",
+        "A law of pressure"
        ],
        "correctIndex": 0,
-       "explanation": "It describes the overwhelmingly probable direction of change."
+       "explanation": "The law says the probable direction of change is towards greater disorder, which is a statistical statement."
       },
       {
-       "prompt": "The Kelvin–Planck statement says that an engine cannot:",
+       "prompt": "What does the second law imply for the entropy of an isolated system?",
        "options": [
-        "Reject heat",
-        "Convert all the heat it takes in into work",
-        "Run at all",
-        "Use a sink"
+        "It always decreases",
+        "It is always zero",
+        "It always doubles",
+        "It does not decrease"
+       ],
+       "correctIndex": 3,
+       "explanation": "Entropy increases in irreversible processes and stays constant in reversible ones."
+      },
+      {
+       "prompt": "Heat produced when electric current passes through a resistance is an example of a(n):",
+       "options": [
+        "Reversible process",
+        "Irreversible process",
+        "Adiabatic expansion",
+        "Isothermal compression"
        ],
        "correctIndex": 1,
-       "explanation": "Some heat must always be rejected."
-      },
-      {
-       "prompt": "When 334,000 J of heat melts ice at 273.15 K, the entropy change is about:",
-       "options": [
-        "1223 J/K",
-        "334,000 J/K",
-        "0 J/K",
-        "91 J/K"
-       ],
-       "correctIndex": 0,
-       "explanation": "ΔS = Q/T = 334,000/273.15."
-      },
-      {
-       "prompt": "Which of these is an irreversible process?",
-       "options": [
-        "Joule heating in a resistor",
-        "A frictionless pendulum in a vacuum",
-        "A perfect isothermal expansion done infinitely slowly",
-        "A perfect elastic collision"
-       ],
-       "correctIndex": 0,
-       "explanation": "Heat produced by current can't turn back into current."
-      },
-      {
-       "prompt": "A refrigerator moves heat from cold to hot by:",
-       "options": [
-        "Doing nothing",
-        "Using work",
-        "Using entropy decrease alone",
-        "Cooling the hot side first"
-       ],
-       "correctIndex": 1,
-       "explanation": "Work must be supplied."
+       "explanation": "Joule heating cannot run in reverse by itself, and it increases entropy."
       }
      ]
     }
-   ],
-   "keyFormula": "ΔU = Q − W; η = 1 − T_c/T_h; W = nRT ln(V₂/V₁)"
+   ]
   },
   {
    "id": "elasticity",
-   "intro": "Elasticity describes how solids stretch and spring back. This lesson covers stress, strain, Hooke's law, the different moduli, and the speed of a pulse on a stressed wire.",
+   "intro": "Elasticity describes how solids stretch, squeeze or twist and spring back. This topic covers stress and strain, Hooke's law, Young's, bulk and shear moduli, Poisson's ratio, the energy stored in a stretched wire, and the speed of a pulse on a stressed wire.",
+   "keyFormula": "stress = F/A; strain = ΔL/L; Y = (F/A)/(ΔL/L); v = √(stress/ρ)",
    "sections": [
     {
      "id": "stress",
-     "title": "Stress, strain and the elastic moduli",
+     "title": "Stress, strain and Hooke's law",
      "body": [
-      "When you pull, push or twist a solid, it deforms. **Stress** is the force per unit area: **stress = F/A** (N/m² = Pa). **Strain** is the fractional change in size, so it has no units. For small stresses the solid returns to its original size when the force is removed. This is the **elastic** region, and the stress beyond which this fails is the **elastic limit.**",
-      "**Example.** A force of 5 N acts on an aluminium cube with sides 15 cm. The area is 0.15² = 0.0225 m². Stress = 5/0.0225 = **222.2 N/m².** (The mass of the cube is not needed.)",
-      "**Hooke's law.** Within the elastic limit, **stress ∝ strain**, and the ratio is the **modulus.** There are three kinds. **Young's modulus E** = tensile stress/tensile strain, for stretching. **Shear modulus** = shear stress/shear strain, for **resistance to shear deformation** (sliding layers, like pushing the top of a book sideways). **Bulk modulus K** = pressure/volume strain, for squeezing.",
-      "**Stretching a wire.** A 2 m steel wire with area 1 mm² (10⁻⁶ m²) carries a 100 N load. E = 2 × 10¹¹ Pa. Stress = 100/10⁻⁶ = 10⁸ Pa. Strain = 10⁸/(2 × 10¹¹) = 5 × 10⁻⁴. Extension = strain × length = 5 × 10⁻⁴ × 2 = **1 × 10⁻³ m = 1 mm.** In one formula, **ΔL = FL/(AE).**"
+      "**Elasticity** is the ability of a body to regain its original shape and size when the deforming force is removed. **Stress** is the restoring force per unit area, **stress = F/A**, with unit N/m² = Pa and dimension ML⁻¹T⁻². **Strain** is the fractional change in a dimension, **ΔL/L₀**, and has no unit.",
+      "**Hooke's law:** within the **elastic limit**, the force is proportional to the extension, **F = kx**, and stress is proportional to strain, so **stress/strain = a constant (the modulus of elasticity).** Beyond the elastic limit the deformation is permanent (**plastic**), and the material finally reaches its **breaking point.**",
+      "**A spring.** A spring stretches 7.50 mm under a 50.0 N weight. k = F/x = 50.0/(7.50 × 10⁻³) = **6.67 × 10³ N/m.** Replace the weight by 125 N: x = F/k = 125/6667 = 0.01875 m = **18.75 mm.**",
+      "**Stress example.** A force of 5 N acts on an aluminium cube with sides 15 cm. The area is 0.15² = 0.0225 m², so the stress is 5/0.0225 = **222 N/m².** (The mass of the cube is not needed.)"
      ],
      "keyPoints": [
-      "Stress = F/A; strain has no units.",
-      "Young's, shear and bulk moduli; modulus = stress/strain.",
-      "ΔL = FL/(AE)."
+      "Stress = F/A (Pa); strain = ΔL/L₀ (no unit).",
+      "Hooke's law: F = kx; stress ∝ strain within the elastic limit.",
+      "Beyond the elastic limit: plastic deformation, then breaking."
      ],
      "example": {
-      "problem": "A rod of area 2 × 10⁻⁴ m² carries a load of 4000 N. Find the stress.",
+      "problem": "A spring stretches 7.50 mm when a 50.0 N weight is hung on it. Find the spring constant.",
       "steps": [
-       "Stress = F/A = 4000/(2 × 10⁻⁴).",
-       "= 2 × 10⁷ Pa."
+       "F = kx, so k = F/x.",
+       "k = 50.0/(7.50 × 10⁻³ m).",
+       "k = 6.67 × 10³ N/m."
       ],
-      "answer": "2 × 10⁷ Pa"
+      "answer": "6.67 × 10³ N/m"
      },
      "exercises": [
       {
-       "prompt": "A force of 5 N acts on an aluminium cube with sides 15 cm. What is the stress?",
+       "prompt": "A spring stretches 7.50 mm under a 50.0 N weight. What is the stretch under 125 N?",
        "options": [
-        "22.2 N/m²",
-        "222.2 N/m²",
-        "333.3 N/m²",
-        "444.4 N/m²"
-       ],
-       "correctIndex": 1,
-       "explanation": "Stress = 5/(0.15²) = 222.2 N/m²."
-      },
-      {
-       "prompt": "Which elastic modulus is associated with a rigid body's resistance to shear deformation?",
-       "options": [
-        "Bulk modulus",
-        "Poisson's modulus",
-        "Young's modulus",
-        "Shear modulus"
+        "7.50 mm",
+        "3.0 mm",
+        "46.9 mm",
+        "18.75 mm"
        ],
        "correctIndex": 3,
-       "explanation": "The shear modulus describes resistance to sliding layers."
+       "explanation": "k = 50/0.0075 = 6667 N/m and x = 125/6667 = 18.75 mm."
       },
       {
        "prompt": "Strain is:",
        "options": [
-        "Force per area",
-        "A fractional change in size",
-        "Force × distance",
-        "Energy per second"
-       ],
-       "correctIndex": 1,
-       "explanation": "It is a ratio and has no units."
-      },
-      {
-       "prompt": "A 2 m steel wire of area 10⁻⁶ m² carries 100 N (E = 2 × 10¹¹ Pa). Its extension is:",
-       "options": [
-        "1 mm",
-        "0.1 mm",
-        "10 mm",
-        "1 m"
+        "A fractional change in a dimension, with no unit",
+        "Force per unit area",
+        "Force times distance",
+        "The same as stress"
        ],
        "correctIndex": 0,
-       "explanation": "ΔL = FL/(AE) = 100 × 2/(10⁻⁶ × 2 × 10¹¹) = 10⁻³ m."
+       "explanation": "Strain = ΔL/L₀, a ratio of two lengths."
       },
       {
        "prompt": "Beyond the elastic limit, a material:",
        "options": [
-        "Returns to its original size",
+        "Returns to its original shape",
+        "Has zero strain",
         "Is permanently deformed",
-        "Becomes stronger",
-        "Has zero strain"
+        "Becomes perfectly elastic"
+       ],
+       "correctIndex": 2,
+       "explanation": "This is the plastic region, ending at the breaking point."
+      }
+     ],
+     "figure": {
+      "file": "phy103-stress-strain.png",
+      "alt": "Stress against strain graph for a metal with a straight Hooke's law region, the elastic limit, a curved plastic region, the ultimate stress and the breaking point.",
+      "caption": "Stress–strain curve of a ductile metal"
+     }
+    },
+    {
+     "id": "moduli",
+     "title": "Young's, bulk and shear moduli",
+     "body": [
+      "**Young's modulus Y** is for stretching or compressing along a line: **Y = (F/A)/(ΔL/L₀) = FL₀/(AΔL).** A large Y means a stiff material. So **ΔL = FL₀/(YA).** **Bulk modulus B** is for uniform squeezing by pressure P: **B = −P/(ΔV/V) = −PV/ΔV** (the minus sign shows that the volume decreases). **Shear (rigidity) modulus G** is for a sideways force F parallel to the area A: **G = (F/A)/θ**, where θ ≈ x/h is the small shear angle.",
+      "**Steel cable.** A load of 4.50 × 10⁴ N hangs on a 15.0 m steel cable of diameter 11.7 mm (Y = 2.00 × 10¹¹ N/m²). A = π(5.85 × 10⁻³)² = 1.075 × 10⁻⁴ m². ΔL = FL₀/(YA) = (4.5 × 10⁴ × 15)/(2 × 10¹¹ × 1.075 × 10⁻⁴) = **0.0314 m = 3.14 cm.**",
+      "**An aluminium wire** of diameter 0.75 mm has A = ¼π d² = 4.418 × 10⁻⁷ m². With a yield stress of 1.30 × 10⁸ N/m² and an ultimate stress of 1.40 × 10⁸ N/m²: the greatest load before permanent deformation is 1.30 × 10⁸ × 4.418 × 10⁻⁷ = **57.4 N**, and the greatest load before breaking is 1.40 × 10⁸ × 4.418 × 10⁻⁷ = **61.8 N.**",
+      "**A steel wire** 2.0 m long and 2.0 mm in diameter carries a 10 kg mass (g = 9.8). The stress is 98/(π × 10⁻⁶) = **3.1 × 10⁷ Pa**, and the elongation is stress × L/Y = 3.1 × 10⁷ × 2/(2 × 10¹¹) = **3.1 × 10⁻⁴ m.** A 50 kg mass on a 4 m wire of diameter 3 mm with Y = 7 × 10¹⁰ N/m² gives ΔL = (490 × 4)/(7.07 × 10⁻⁶ × 7 × 10¹⁰) = **3.96 × 10⁻³ m.**",
+      "**Bulk modulus under the sea.** A sphere shrinks by 0.01% at the bottom of a sea 1 km deep (ρ = 10³ kg/m³). The pressure is ρgh = 10³ × 9.8 × 10³ = 9.8 × 10⁶ Pa, and ΔV/V = 10⁻⁴, so **B = 9.8 × 10⁶/10⁻⁴ = 9.8 × 10¹⁰ N/m².** Water (B = 2.25 × 10⁹ N/m²) needs ΔP = B × 0.001 = 2.25 × 10⁶ Pa to shrink by 0.10%."
+     ],
+     "keyPoints": [
+      "Young's: Y = (F/A)/(ΔL/L₀); ΔL = FL₀/(YA).",
+      "Bulk: B = −P/(ΔV/V). Shear: G = (F/A)/θ.",
+      "Use the cross-section area A = πd²/4."
+     ],
+     "example": {
+      "problem": "An aluminium wire of diameter 0.75 mm has a yield stress of 1.30 × 10⁸ N/m². What is the maximum load before it becomes permanently deformed?",
+      "steps": [
+       "A = ¼πd² = ¼π(7.50 × 10⁻⁴)² = 4.418 × 10⁻⁷ m².",
+       "F = stress × A = 1.30 × 10⁸ × 4.418 × 10⁻⁷.",
+       "F = 57.4 N."
+      ],
+      "answer": "57.4 N"
+     },
+     "exercises": [
+      {
+       "prompt": "A 4.50 × 10⁴ N load hangs on a 15.0 m steel cable of diameter 11.7 mm (Y = 2.00 × 10¹¹ N/m²). The extension is:",
+       "options": [
+        "31.4 cm",
+        "0.314 cm",
+        "3.14 cm",
+        "3.14 m"
+       ],
+       "correctIndex": 2,
+       "explanation": "ΔL = FL₀/(YA) = (4.5 × 10⁴ × 15)/(2 × 10¹¹ × 1.075 × 10⁻⁴) = 0.0314 m."
+      },
+      {
+       "prompt": "Which elastic modulus describes a body's resistance to a sideways (shearing) force?",
+       "options": [
+        "Shear modulus",
+        "Bulk modulus",
+        "Young's modulus",
+        "Poisson's ratio"
+       ],
+       "correctIndex": 0,
+       "explanation": "Shear modulus G = (F/A)/θ."
+      },
+      {
+       "prompt": "A material has tensile stress 2 × 10⁷ Pa and strain 1 × 10⁻³. Its Young's modulus is:",
+       "options": [
+        "2 × 10⁴ Pa",
+        "2 × 10¹⁰ N",
+        "5 × 10⁻¹¹ Pa",
+        "2 × 10¹⁰ Pa"
+       ],
+       "correctIndex": 3,
+       "explanation": "Y = stress/strain = 2 × 10⁷/10⁻³ = 2 × 10¹⁰ Pa."
+      }
+     ],
+     "figure": {
+      "file": "phy103-shear.png",
+      "alt": "A rectangular block deformed into a parallelogram by a sideways force on the top face, with the displacement x and height h marked.",
+      "caption": "Shear: the top face slides sideways by x over a height h"
+     }
+    },
+    {
+     "id": "poisson",
+     "title": "Poisson's ratio and energy stored in a stretched wire",
+     "body": [
+      "When a rod is stretched, it also becomes thinner. **Poisson's ratio δ** = lateral (transverse) strain ÷ longitudinal strain. For a stretched bar, the fractional change in volume is **ΔV/V₀ ≈ (ΔL/L₀)(1 − 2δ).** For most materials δ lies between **0.2 and 0.4.** If δ = 0.5 there is no volume change at all.",
+      "**Example.** A rod is stretched with strain 1 × 10⁻³ and δ = 0.3. Then ΔV/V₀ = 10⁻³ × (1 − 0.6) = **4 × 10⁻⁴.**",
+      "**Energy stored.** A stretched spring stores E = ½kx². For a wire, k = YA/L₀, so the stored energy is **E = ½ × F × ΔL = ½ × (YAΔL) × strain.** The energy per unit volume is **½ × stress × strain.**",
+      "**Example.** A wire 5 m long with radius 1.4 mm is extended by 2 mm by a tension of 110 N. A = π(1.4 × 10⁻³)² = 6.16 × 10⁻⁶ m². Stress = 110/6.16 × 10⁻⁶ = 1.79 × 10⁷ Pa. Strain = 0.002/5 = 4 × 10⁻⁴. Energy per unit volume = ½ × 1.79 × 10⁷ × 4 × 10⁻⁴ = **3.57 × 10³ J/m³** (3.57 kJ/m³)."
+     ],
+     "keyPoints": [
+      "δ = lateral strain/longitudinal strain; typical 0.2 to 0.4.",
+      "ΔV/V₀ ≈ (ΔL/L₀)(1 − 2δ).",
+      "Stored energy = ½ × F × ΔL; per volume ½ × stress × strain."
+     ],
+     "example": {
+      "problem": "A wire 5 m long, radius 1.4 mm, is extended by 2 mm by a force of 110 N. Find the strain energy per unit volume.",
+      "steps": [
+       "A = π(1.4 × 10⁻³)² = 6.16 × 10⁻⁶ m²; stress = 110/A = 1.79 × 10⁷ Pa.",
+       "Strain = 2 × 10⁻³/5 = 4 × 10⁻⁴.",
+       "Energy per volume = ½ × stress × strain = ½ × 1.79 × 10⁷ × 4 × 10⁻⁴ = 3.57 × 10³ J/m³."
+      ],
+      "answer": "3.57 kJ/m³"
+     },
+     "exercises": [
+      {
+       "prompt": "Poisson's ratio is the ratio of:",
+       "options": [
+        "Stress to strain",
+        "Lateral strain to longitudinal strain",
+        "Longitudinal strain to lateral strain",
+        "Force to area"
        ],
        "correctIndex": 1,
-       "explanation": "The deformation is no longer fully recoverable."
+       "explanation": "A stretched rod gets thinner, and δ compares the two strains."
+      },
+      {
+       "prompt": "A stretched wire stores energy per unit volume equal to:",
+       "options": [
+        "stress × strain",
+        "½ × stress × strain",
+        "stress/strain",
+        "½ × stress/strain"
+       ],
+       "correctIndex": 1,
+       "explanation": "The force builds up from zero, so we take half of force × extension."
+      },
+      {
+       "prompt": "For most practical materials, Poisson's ratio lies between:",
+       "options": [
+        "0.8 and 1.0",
+        "2 and 4",
+        "0 and 0.01",
+        "0.2 and 0.4"
+       ],
+       "correctIndex": 3,
+       "explanation": "A value of 0.5 would mean no volume change when stretched."
       }
      ]
     },
     {
      "id": "wave",
-     "title": "Wave speed and the elastic limit",
+     "title": "Wave speed on a stressed wire and the elastic limit",
      "body": [
       "A transverse pulse on a stretched wire travels at **v = √(T/μ)**, where T is the tension and μ is the mass per unit length. If the wire has cross-section A and density ρ, then μ = ρA and the tension is T = stress × A. So **v = √(stress/ρ).**",
-      "**Example.** The elastic limit of a steel wire is 2.70 × 10⁹ Pa and the density of steel is 7.86 × 10³ kg/m³. The greatest stress is the elastic limit, so the **maximum wave speed** is v = √(2.70 × 10⁹/7.86 × 10³) = √(3.435 × 10⁵) = **586 m/s.**",
-      "**What this means.** If the wire is stressed further than the elastic limit it is permanently damaged, so a pulse faster than 586 m/s cannot be sent without exceeding it.",
-      "**Check the units.** Pa = N/m² = kg/(m·s²), so Pa divided by kg/m³ gives m²/s², and the square root is m/s ✓."
+      "**Example.** The elastic limit of a steel wire is 2.70 × 10⁹ Pa and the density of steel is 7.86 × 10³ kg/m³. The greatest stress is the elastic limit, so the **maximum speed** is v = √(2.70 × 10⁹/7.86 × 10³) = √(3.435 × 10⁵) = **586 m/s.**",
+      "**What this means.** If the wire is stressed beyond the elastic limit it is permanently damaged, so no pulse faster than 586 m/s can be sent without exceeding it. **Check the units:** Pa divided by kg/m³ gives m²/s², and the square root is m/s."
      ],
      "keyPoints": [
       "v = √(T/μ) = √(stress/ρ).",
@@ -1280,14 +1658,14 @@
      "example": {
       "problem": "A wire has stress 4 × 10⁸ Pa and density 8000 kg/m³. Find the pulse speed.",
       "steps": [
-       "v = √(4 × 10⁸/8000) = √(5 × 10⁴).",
-       "= 224 m/s."
+       "v = √(stress/ρ) = √(4 × 10⁸/8000).",
+       "v = √(5 × 10⁴) = 224 m/s."
       ],
       "answer": "224 m/s"
      },
      "exercises": [
       {
-       "prompt": "The elastic limit of a steel wire is 2.70 × 10⁹ Pa and its density is 7.86 × 10³ kg/m³. What is the maximum speed of transverse pulses along it?",
+       "prompt": "The elastic limit of a steel wire is 2.70 × 10⁹ Pa and its density is 7.86 × 10³ kg/m³. The maximum speed of transverse pulses along it is:",
        "options": [
         "586 m/s",
         "568 m/s",
@@ -1298,107 +1676,262 @@
        "explanation": "v = √(stress/ρ) = √(2.70 × 10⁹/7.86 × 10³) = 586 m/s."
       },
       {
-       "prompt": "For a stressed wire, the pulse speed is given by:",
+       "prompt": "If the stress in a wire doubles, the pulse speed:",
        "options": [
-        "v = √(stress/ρ)",
-        "v = stress × ρ",
-        "v = stress/ρ",
-        "v = ρ/stress"
+        "Doubles",
+        "Quadruples",
+        "Is multiplied by √2",
+        "Stays the same"
        ],
-       "correctIndex": 0,
-       "explanation": "With T = stress × A and μ = ρA."
+       "correctIndex": 2,
+       "explanation": "v ∝ √stress."
       },
       {
        "prompt": "A wire has μ = 0.01 kg/m under a tension of 100 N. The pulse speed is:",
        "options": [
-        "100 m/s",
         "10 m/s",
         "1000 m/s",
+        "100 m/s",
         "1 m/s"
        ],
-       "correctIndex": 0,
-       "explanation": "v = √(100/0.01) = 100 m/s."
-      },
-      {
-       "prompt": "If the stress doubles (same wire), the pulse speed:",
-       "options": [
-        "Doubles",
-        "Is multiplied by √2",
-        "Quadruples",
-        "Stays the same"
-       ],
-       "correctIndex": 1,
-       "explanation": "v ∝ √stress."
+       "correctIndex": 2,
+       "explanation": "v = √(T/μ) = √(100/0.01) = 100 m/s."
       }
      ]
     }
-   ],
-   "keyFormula": "stress = F/A; modulus = stress/strain; v = √(stress/ρ)"
+   ]
   },
   {
    "id": "fluid-properties",
-   "intro": "Liquids have special properties. You will learn about phases, wetting, surface tension, capillary rise, and viscosity, including why mercury is used in thermometers.",
+   "intro": "This topic covers the states of matter, density and pressure in fluids, Pascal's and Archimedes' principles, viscosity and Stokes' law, and the surface tension of liquids including capillary rise.",
+   "keyFormula": "P = P₀ + ρgh; F_b = ρgV; F = 6πηrv; h = 2T cos θ/(ρgr)",
    "sections": [
     {
-     "id": "surface",
-     "title": "Phases, cohesion, adhesion and surface tension",
+     "id": "states",
+     "title": "States of matter and intermolecular forces",
      "body": [
-      "**Phases.** A substance can be solid, liquid or gas. Two phases can **coexist in equilibrium** along the boundary between them. Water and steam coexist at the boiling point (100 °C at 1 atmosphere), and ice and water coexist at the melting point (0 °C). All three together coexist only at the **triple point** of water (273.16 K).",
-      "**Cohesion** is the attraction between molecules of the **same** substance. **Adhesion** is the attraction between molecules of **different** substances (liquid to container wall).",
-      "**Wetting.** A liquid **wets** a surface and spreads on it when **adhesion is greater than cohesion.** Water on clean glass wets it. If cohesion is greater than adhesion, as for mercury on glass, the liquid does not wet the surface and forms beads.",
-      "**Surface tension** is the tendency of a liquid surface to behave like a stretched skin, a force per unit length (N/m). It comes from the unbalanced attraction on molecules at the surface, so it is the result of **both cohesive forces (inside the liquid) and adhesive forces (at the solid interface).**",
-      "**Capillary rise.** In a narrow tube of radius r, a wetting liquid rises to **h = 2T cos θ/(ρgr)** (with θ the contact angle). For water (T = 0.072 N/m, ρ = 1000 kg/m³) in a tube of radius 0.5 mm, with θ = 0: h = 2 × 0.072/(1000 × 9.8 × 0.0005) = **0.029 m = 2.9 cm.** A narrower tube gives a bigger rise.",
-      "**Mercury** has a large cohesion and does not wet glass, so in a narrow tube it is **pushed down** below the outside level. This is also why it is a good thermometer liquid."
+      "Matter exists as **solid, liquid, gas and plasma** (ionised matter). In a **solid** the molecules vibrate about fixed positions, so it keeps its shape and volume. In a **liquid** they have more energy, so it keeps its volume but takes the shape of its container. In a **gas** they move freely and fill the container.",
+      "**Forces between atoms.** Opposite charges attract and lower the potential energy, while like charges repel and raise it. Atoms settle at an equilibrium separation r₀, where the energy is a minimum. Solids sit near r₀, liquids are slightly further apart and gases much further.",
+      "**Fluids** (liquids and gases) flow under a force. Liquids are nearly incompressible, but gases are easily compressed.",
+      "**Phases in equilibrium.** Two phases can coexist along the boundary between them: ice and water at 0 °C, and water and steam at 100 °C (at 1 atmosphere). All three coexist only at the **triple point** of water (273.16 K)."
      ],
      "keyPoints": [
-      "Wetting: adhesion greater than cohesion.",
-      "Surface tension comes from cohesive and adhesive forces.",
-      "Capillary rise: h = 2T cos θ/(ρgr)."
+      "Solid: fixed shape; liquid: fixed volume; gas: fills the container.",
+      "Atoms settle at the equilibrium separation r₀.",
+      "Triple point of water = 273.16 K."
+     ],
+     "exercises": [
+      {
+       "prompt": "In which state do molecules vibrate about fixed mean positions?",
+       "options": [
+        "Solid",
+        "Liquid",
+        "Gas",
+        "Plasma"
+       ],
+       "correctIndex": 0,
+       "explanation": "The molecules of a solid vibrate about fixed positions, so a solid has a fixed shape."
+      },
+      {
+       "prompt": "At the triple point of water, which phases coexist?",
+       "options": [
+        "Water and steam only",
+        "Ice and water only",
+        "Steam only",
+        "Ice, water and water vapour"
+       ],
+       "correctIndex": 3,
+       "explanation": "The triple point (273.16 K) is the single state where all three phases are in equilibrium."
+      },
+      {
+       "prompt": "Which is true of liquids?",
+       "options": [
+        "They have a fixed shape",
+        "They have a fixed volume but take the shape of the container",
+        "They are highly compressible",
+        "They fill the whole container"
+       ],
+       "correctIndex": 1,
+       "explanation": "Liquids are nearly incompressible and flow."
+      }
+     ]
+    },
+    {
+     "id": "pressure",
+     "title": "Density, pressure and depth",
+     "body": [
+      "**Density** is mass per volume, **ρ = m/V** (kg/m³). Water is 1000 kg/m³. **Specific gravity** (relative density) is the density divided by the density of water, so it has no unit. A liquid of density 800 kg/m³ has specific gravity **0.80.** A material of mass 4 kg and volume 0.002 m³ has density 2000 kg/m³.",
+      "**Pressure** is the normal force per unit area, **P = F/A**, with unit pascal (Pa = N/m²). A force of 100 N on 0.02 m² gives 5000 Pa. In a fluid at rest the pressure acts equally in all directions at a point and perpendicular to any surface.",
+      "**Pressure increases with depth:** **ΔP = ρgh**, and with atmospheric pressure at the surface, **P = P₀ + ρgh.** At the same depth in the same stationary liquid, the pressure is the same at every horizontal position.",
+      "**Examples.** 5 m below the surface of an ocean (ρ = 1000, P₀ = 1.013 × 10⁵ Pa): P = 1.013 × 10⁵ + 1000 × 9.8 × 5 = **1.503 × 10⁵ Pa.** The gauge part alone is 49,000 Pa. A water tank surface 30 m above a kitchen faucet gives a pressure difference of 1000 × 9.8 × 30 = **2.94 × 10⁵ Pa** at the faucet."
+     ],
+     "keyPoints": [
+      "ρ = m/V; P = F/A; unit of P is the pascal.",
+      "P = P₀ + ρgh.",
+      "Specific gravity = ρ/ρ_water."
      ],
      "example": {
-      "problem": "Find the capillary rise of water in a tube of radius 1 mm (T = 0.072 N/m, θ = 0).",
+      "problem": "The surface of the water in a storage tank is 30 m above a kitchen faucet. Find the water pressure at the faucet. (ρ = 1000 kg/m³, g = 9.8 m/s²)",
       "steps": [
-       "h = 2T/(ρgr) = 2 × 0.072/(1000 × 9.8 × 0.001).",
-       "= 0.0147 m = 1.5 cm."
+       "Atmospheric pressure acts on both the tank surface and the faucet outlet, so only the water column counts.",
+       "ΔP = ρgh = 1000 × 9.8 × 30.",
+       "ΔP = 2.94 × 10⁵ Pa."
       ],
-      "answer": "1.5 cm"
+      "answer": "2.94 × 10⁵ Pa"
      },
      "exercises": [
       {
-       "prompt": "For a liquid to wet the walls of a container:",
+       "prompt": "What is the pressure 5 m below the surface of the ocean? (ρ = 1000 kg/m³, g = 9.8 m/s², P₀ = 1.013 × 10⁵ Pa)",
        "options": [
-        "Cohesion is greater than adhesion",
-        "Cohesion equals adhesion",
-        "Cohesion is less than adhesion",
-        "Cohesion and adhesion are equal to unity"
-       ],
-       "correctIndex": 2,
-       "explanation": "Wetting needs adhesion to be stronger than cohesion."
-      },
-      {
-       "prompt": "At the interface between a liquid and a solid, surface tension effects arise as a result of:",
-       "options": [
-        "Cohesive and adhesive forces",
-        "Adhesive forces only",
-        "Cohesive forces only",
-        "Capillary forces"
-       ],
-       "correctIndex": 0,
-       "explanation": "Both forces act together."
-      },
-      {
-       "prompt": "Water rises in a narrow glass tube because:",
-       "options": [
-        "Cohesion is greater than adhesion",
-        "Adhesion is greater than cohesion",
-        "Of gravity pulling upwards",
-        "The tube is hot"
+        "4.9 × 10⁴ Pa",
+        "1.503 × 10⁵ Pa",
+        "1.013 × 10⁵ Pa",
+        "5.0 × 10⁶ Pa"
        ],
        "correctIndex": 1,
-       "explanation": "Water wets glass."
+       "explanation": "P = P₀ + ρgh = 1.013 × 10⁵ + 49,000 = 1.503 × 10⁵ Pa."
       },
       {
-       "prompt": "What happens to the capillary rise if the tube radius is halved?",
+       "prompt": "A force of 100 N acts normally on 0.02 m². The pressure is:",
+       "options": [
+        "2 Pa",
+        "500 Pa",
+        "50,000 Pa",
+        "5000 Pa"
+       ],
+       "correctIndex": 3,
+       "explanation": "P = F/A = 100/0.02 = 5000 Pa."
+      },
+      {
+       "prompt": "What is the specific gravity of a liquid of density 800 kg/m³?",
+       "options": [
+        "0.80",
+        "800",
+        "0.0008",
+        "1.25"
+       ],
+       "correctIndex": 0,
+       "explanation": "S.G. = 800/1000 = 0.80, with no unit."
+      }
+     ],
+     "figure": {
+      "file": "phy103-pressure-depth.png",
+      "alt": "A tank of liquid with horizontal arrows on the side that get longer with depth, and the formula P equals P0 plus rho g h.",
+      "caption": "Pressure increases with depth"
+     }
+    },
+    {
+     "id": "pascal",
+     "title": "Pascal's principle and the hydraulic lift",
+     "body": [
+      "**Pascal's principle:** a pressure change applied to an enclosed fluid is transmitted **undiminished** to every part of the fluid and to the walls of the container.",
+      "A **hydraulic lift** uses this. The pressure under both pistons is the same, so **F₁/A₁ = F₂/A₂**, and a small force on a small piston lifts a large load on a large piston. Hydraulic brakes work in the same way.",
+      "**Garage lift.** The small piston has radius 5.0 cm and the large piston 15 cm. To lift a car of weight 20,000 N: F₁ = 20,000 × (5/15)² = **2.2 × 10³ N.** **Another lift.** Pistons of diameters 10 cm and 50 cm: for 1 N on the small one, the large piston gets 1 × (50/10)² = **25 N.**"
+     ],
+     "keyPoints": [
+      "Pressure applied to an enclosed fluid is transmitted undiminished.",
+      "F₁/A₁ = F₂/A₂.",
+      "The area ratio is the force multiplier."
+     ],
+     "example": {
+      "problem": "A hydraulic lift has pistons of diameters 10 cm and 50 cm. What force acts on the large piston when 1 N acts on the small one?",
+      "steps": [
+       "The pressures are equal: F₁/A₁ = F₂/A₂.",
+       "A₂/A₁ = (50/10)² = 25.",
+       "F₂ = 25 × 1 N = 25 N."
+      ],
+      "answer": "25 N"
+     },
+     "exercises": [
+      {
+       "prompt": "In a hydraulic garage lift, the small piston has radius 5.0 cm and the large piston has radius 15 cm. What force on the small piston lifts a 20,000 N car?",
+       "options": [
+        "6670 N",
+        "20,000 N",
+        "2220 N",
+        "222 N"
+       ],
+       "correctIndex": 2,
+       "explanation": "F₁ = F₂ (A₁/A₂) = 20,000 × (5/15)² = 2222 N."
+      },
+      {
+       "prompt": "A hydraulic lift has piston diameters 10 cm and 50 cm. If 1 N acts on the small piston, the force on the large piston is:",
+       "options": [
+        "5 N",
+        "50 N",
+        "25 N",
+        "10 N"
+       ],
+       "correctIndex": 2,
+       "explanation": "The area ratio is (50/10)² = 25, so the force is 25 N."
+      },
+      {
+       "prompt": "Pascal's principle says that pressure applied to an enclosed fluid is:",
+       "options": [
+        "Transmitted undiminished throughout the fluid",
+        "Lost as heat",
+        "Only felt at the piston",
+        "Doubled at the walls"
+       ],
+       "correctIndex": 0,
+       "explanation": "The pressure is the same in every part of an enclosed fluid."
+      }
+     ],
+     "figure": {
+      "file": "phy103-hydraulic-lift.png",
+      "alt": "A hydraulic lift with a small piston on the left pushed down by a small force and a large piston on the right lifting a load, with the equation F1 over A1 equals F2 over A2.",
+      "caption": "A hydraulic lift multiplies force"
+     }
+    },
+    {
+     "id": "archimedes",
+     "title": "Archimedes' principle and buoyancy",
+     "body": [
+      "**Archimedes' principle:** a body wholly or partly immersed in a fluid experiences an upward force, the **upthrust (buoyant force)**, equal to the **weight of the fluid displaced**: **F_b = ρ_f g V**, where V is the volume of fluid displaced. Doubling the displaced volume doubles the upthrust. A floating body displaces its own weight of fluid, so the fraction of its volume that is immersed is ρ_object/ρ_fluid.",
+      "**Apparent weight.** In a fluid the apparent weight is W′ = W − F_b. A body that displaces 0.003 m³ of water has upthrust 1000 × 9.8 × 0.003 = **29.4 N.**",
+      "**The crown.** A crown of mass 14.7 kg reads 13.4 kg when it is in water. Then W − W′ = ρ_f g V and W = ρ_o g V, so the specific gravity is S.G. = ρ_o/ρ_f = W/(W − W′) = 14.7/(14.7 − 13.4) = **11.3**, which is far below the density of gold (S.G. 19.3), so the crown is not pure gold.",
+      "**The statue.** A 70 kg statue of volume 3.0 × 10⁴ cm³ (0.030 m³) lies on the sea bed (ρ = 1025 kg/m³). The upthrust is 1025 × 9.8 × 0.030 = 301 N. The weight is 70 × 9.8 = 686 N. The force needed to lift it is 686 − 301 = **385 N.**"
+     ],
+     "keyPoints": [
+      "Upthrust = weight of fluid displaced = ρ_f g V.",
+      "Apparent weight = W − F_b.",
+      "S.G. = W/(W − W′) for a fully submerged body."
+     ],
+     "example": {
+      "problem": "A 70 kg statue of volume 3.0 × 10⁴ cm³ lies on the sea bed. How much force is needed to lift it? (ρ_w = 1025 kg/m³, g = 9.8 m/s²)",
+      "steps": [
+       "V = 3.0 × 10⁴ cm³ = 0.030 m³.",
+       "Upthrust = ρgV = 1025 × 9.8 × 0.030 = 301 N.",
+       "Weight = 70 × 9.8 = 686 N.",
+       "Force needed = 686 − 301 = 385 N."
+      ],
+      "answer": "About 385 N"
+     },
+     "exercises": [
+      {
+       "prompt": "A body displaces 0.003 m³ of water. The upthrust on it is (ρ = 1000 kg/m³, g = 9.8 m/s²):",
+       "options": [
+        "2.94 N",
+        "294 N",
+        "0.3 N",
+        "29.4 N"
+       ],
+       "correctIndex": 3,
+       "explanation": "F_b = ρgV = 1000 × 9.8 × 0.003 = 29.4 N."
+      },
+      {
+       "prompt": "A crown of mass 14.7 kg reads 13.4 kg when it is completely under water. Its specific gravity is:",
+       "options": [
+        "1.1",
+        "11.3",
+        "0.91",
+        "14.7"
+       ],
+       "correctIndex": 1,
+       "explanation": "S.G. = 14.7/(14.7 − 13.4) = 11.3."
+      },
+      {
+       "prompt": "What happens to the upthrust if the displaced volume doubles in the same fluid?",
        "options": [
         "It halves",
         "It doubles",
@@ -1406,40 +1939,29 @@
         "It quadruples"
        ],
        "correctIndex": 1,
-       "explanation": "h ∝ 1/r."
-      },
-      {
-       "prompt": "Mercury is a good thermometer liquid because it is easily visible, expands uniformly and:",
-       "options": [
-        "Wets glass",
-        "Does not wet glass",
-        "Is a poor conductor",
-        "Freezes easily"
-       ],
-       "correctIndex": 1,
-       "explanation": "It does not wet glass, so the thread does not stick."
+       "explanation": "F_b = ρgV is proportional to V."
       }
      ]
     },
     {
      "id": "visc",
-     "title": "Viscosity and the flow of liquids",
+     "title": "Viscosity and the type of flow",
      "body": [
-      "**Viscosity** is a fluid's resistance to flow, the 'thickness' of the liquid. Honey is more viscous than water. It comes from the friction between layers of fluid sliding past each other.",
-      "**Newton's law of viscosity:** the force between layers is **F = ηA(v/L)**, where η is the **coefficient of viscosity.** From this, **η = FL/(Av)**, and its dimensions are **ML⁻¹T⁻¹** (unit: Pa·s).",
-      "**Temperature effect.** The viscosity of a **liquid falls** as it is heated (honey flows faster when warm), but the viscosity of a **gas rises** with temperature.",
-      "**Terminal velocity.** A small sphere falling through a liquid speeds up until the viscous drag balances its weight (minus the upthrust). It then falls at a constant speed. A more viscous liquid gives a lower terminal velocity."
+      "**Viscosity** is the internal friction between adjacent layers of a moving fluid, its resistance to flow. Honey is more viscous than water. The force between layers is **F = ηAv/l**, where η is the **coefficient of viscosity**, A the area of the layers, v their relative speed and l their separation. So **η = Fl/(Av)**. The SI unit is **N·s/m² = Pa·s**, and the dimensions are **ML⁻¹T⁻¹.**",
+      "**Temperature.** The viscosity of a **liquid falls** when it is heated, but the viscosity of a **gas rises** with temperature.",
+      "**Streamline and turbulent flow.** Smooth, orderly flow is **streamline (laminar)** below a critical velocity. Above it the flow is **turbulent.** The type of flow is decided by the **Reynolds number N_R = v_c ρ D/η**: below about 2000 the flow is streamline, above 3000 it is turbulent, and between 2000 and 3000 it is unstable (transitional).",
+      "**Example.** What is the velocity of air in a tube of radius 10⁻² m (D = 0.02 m), with ρ = 1.3 kg/m³, N_R = 2000 and η = 187 × 10⁻⁷ N·s/m² = 1.87 × 10⁻⁵ N·s/m²? v = N_R η/(ρD) = (2000 × 1.87 × 10⁻⁵)/(1.3 × 0.02) = **1.44 m/s.**"
      ],
      "keyPoints": [
-      "F = ηA(v/L); η has dimensions ML⁻¹T⁻¹.",
-      "Liquids get less viscous when warm; gases more viscous.",
-      "Terminal velocity: drag balances weight."
+      "F = ηAv/l; η unit Pa·s; dimension ML⁻¹T⁻¹.",
+      "Liquid viscosity falls with temperature; gas viscosity rises.",
+      "N_R < 2000 streamline; N_R > 3000 turbulent."
      ],
      "example": {
-      "problem": "Find the dimensions of η from F = ηA(v/L).",
+      "problem": "Find the dimensions of η from F = ηAv/l.",
       "steps": [
-       "η = FL/(Av).",
-       "(MLT⁻²)(L)/((L²)(LT⁻¹)) = M L² T⁻²/(L³ T⁻¹).",
+       "η = Fl/(Av).",
+       "(MLT⁻²)(L)/((L²)(LT⁻¹)) = ML²T⁻²/(L³T⁻¹).",
        "= ML⁻¹T⁻¹."
       ],
       "answer": "ML⁻¹T⁻¹"
@@ -1448,51 +1970,166 @@
       {
        "prompt": "Which gives the dimensions of the coefficient of viscosity?",
        "options": [
-        "ML⁻¹T⁻¹",
         "ML⁻¹T⁻²",
-        "ML²T",
-        "ML²T⁻²"
+        "ML²T⁻²",
+        "MLT⁻¹",
+        "ML⁻¹T⁻¹"
        ],
-       "correctIndex": 0,
-       "explanation": "η = FL/(Av) = (MLT⁻²)(L)/((L²)(LT⁻¹))."
+       "correctIndex": 3,
+       "explanation": "η = Fl/(Av) = (MLT⁻²)(L)/(L² × LT⁻¹) = ML⁻¹T⁻¹."
       },
       {
        "prompt": "As a liquid is heated, its viscosity usually:",
        "options": [
-        "Rises",
         "Falls",
+        "Rises",
         "Stays the same",
         "Doubles"
        ],
-       "correctIndex": 1,
-       "explanation": "Warm honey flows more easily."
+       "correctIndex": 0,
+       "explanation": "Honey flows faster when warm. (For gases the viscosity rises.)"
       },
       {
-       "prompt": "Viscosity is the resistance of a fluid to:",
+       "prompt": "Flow in a tube with a Reynolds number of 5000 is:",
        "options": [
-        "Flow",
-        "Compression",
-        "Heating",
-        "Evaporating"
+        "Streamline",
+        "Transitional",
+        "Turbulent",
+        "Zero"
        ],
-       "correctIndex": 0,
-       "explanation": "It measures internal friction."
-      },
-      {
-       "prompt": "A sphere falling through a liquid reaches a steady speed when:",
-       "options": [
-        "The drag equals the weight (less the upthrust)",
-        "The sphere stops",
-        "The drag is zero",
-        "The liquid is cold"
-       ],
-       "correctIndex": 0,
-       "explanation": "The net force is then zero."
+       "correctIndex": 2,
+       "explanation": "Above about 3000 the flow is turbulent."
       }
      ]
+    },
+    {
+     "id": "stokes",
+     "title": "Stokes' law, terminal velocity and Poiseuille's equation",
+     "body": [
+      "A sphere of radius r moving at speed v through a fluid of viscosity η feels a drag **F = 6πηrv** (**Stokes' law**). A small sphere falling in a liquid speeds up until **weight = drag + upthrust.** Then it moves at constant speed, the **terminal velocity:** **v = 2r²(ρ_s − ρ_f)g/(9η).** A more viscous liquid gives a lower terminal velocity.",
+      "**Sand in water.** Fine sand is shaken in water 0.3 m deep. What is the radius of the largest particle that is still suspended after 40 minutes? v = S/t = 0.3/2400 = 1.25 × 10⁻⁴ m/s. Then r = √(9ηv/(2(ρ_s − ρ_f)g)) = √(9 × 10⁻³ × 1.25 × 10⁻⁴/(2 × 1600 × 9.8)) = **6.0 × 10⁻⁶ m** (about 6 μm).",
+      "**Poiseuille's equation:** steady streamline flow of volume per second **Q = πr⁴ΔP/(8ηl)** through a horizontal tube of length l and radius r under a pressure difference ΔP. Halving the radius cuts the flow to 1/16."
+     ],
+     "keyPoints": [
+      "Stokes' law: F = 6πηrv.",
+      "Terminal velocity v = 2r²(ρ_s − ρ_f)g/(9η).",
+      "Poiseuille: Q = πr⁴ΔP/(8ηl)."
+     ],
+     "example": {
+      "problem": "Fine sand grains (ρ = 2600 kg/m³) in water (ρ = 1000 kg/m³, η = 10⁻³ N·s/m²) settle through 0.30 m in 40 minutes. Find the radius of the largest grain that stays suspended.",
+      "steps": [
+       "v = S/t = 0.30/2400 = 1.25 × 10⁻⁴ m/s.",
+       "r² = 9ηv/(2(ρ_s − ρ_f)g) = (9 × 10⁻³ × 1.25 × 10⁻⁴)/(2 × 1600 × 9.8) = 3.59 × 10⁻¹¹.",
+       "r = 6.0 × 10⁻⁶ m."
+      ],
+      "answer": "About 6.0 × 10⁻⁶ m"
+     },
+     "exercises": [
+      {
+       "prompt": "A small sphere falling in a liquid reaches terminal velocity when:",
+       "options": [
+        "The drag is zero",
+        "The sphere stops",
+        "Weight equals drag plus upthrust",
+        "The liquid is cold"
+       ],
+       "correctIndex": 2,
+       "explanation": "The net force is then zero, so the speed stays constant."
+      },
+      {
+       "prompt": "In Poiseuille's equation Q = πr⁴ΔP/(8ηl), halving the radius of the tube (everything else the same) changes Q by a factor of:",
+       "options": [
+        "1/16",
+        "1/2",
+        "1/4",
+        "1/8"
+       ],
+       "correctIndex": 0,
+       "explanation": "Q ∝ r⁴, and (1/2)⁴ = 1/16."
+      },
+      {
+       "prompt": "The terminal velocity of a sphere in a liquid is proportional to:",
+       "options": [
+        "r",
+        "r³",
+        "1/r",
+        "r²"
+       ],
+       "correctIndex": 3,
+       "explanation": "v = 2r²(ρ_s − ρ_f)g/(9η)."
+      }
+     ],
+     "figure": {
+      "file": "phy103-stokes.png",
+      "alt": "A grey sphere in a tank of liquid with a red arrow for the weight pointing down, and a green drag arrow and a blue upthrust arrow pointing up.",
+      "caption": "Terminal velocity: weight equals drag plus upthrust"
+     }
+    },
+    {
+     "id": "surface",
+     "title": "Surface tension, cohesion, adhesion and capillary rise",
+     "body": [
+      "**Cohesion** is the attraction between molecules of the **same** substance. **Adhesion** is the attraction between molecules of **different** substances (liquid and container wall). **Surface tension** is the force per unit length (N/m) that makes a liquid surface behave like a stretched skin, from the unbalanced attraction on surface molecules. At the liquid–solid interface it is the result of **both cohesive and adhesive forces.**",
+      "**Wetting.** A liquid **wets** a surface when **adhesion is greater than cohesion** (water on clean glass). If **cohesion is greater than adhesion**, as for mercury on glass, the liquid does not wet the surface and forms beads.",
+      "**Capillary rise.** In a narrow tube of radius r, a wetting liquid rises to **h = 2T cos θ/(ρgr)**, where θ is the contact angle. For water (T = 0.072 N/m) in a tube of radius 0.5 mm with θ = 0, h = 2 × 0.072/(1000 × 9.8 × 0.0005) = **0.029 m = 2.9 cm.** A narrower tube gives a bigger rise (halving r doubles h). Mercury, which does not wet glass, is **pushed down** below the outside level.",
+      "This is why mercury is good in thermometers: it does not wet glass, so the thread does not stick."
+     ],
+     "keyPoints": [
+      "Wetting: adhesion greater than cohesion.",
+      "Surface tension: force per unit length (N/m).",
+      "Capillary rise: h = 2T cos θ/(ρgr)."
+     ],
+     "example": {
+      "problem": "Find the capillary rise of water in a tube of radius 1 mm. (T = 0.072 N/m, θ = 0, ρ = 1000 kg/m³)",
+      "steps": [
+       "h = 2T cos θ/(ρgr).",
+       "h = (2 × 0.072 × 1)/(1000 × 9.8 × 0.001).",
+       "h = 0.0147 m = 1.5 cm."
+      ],
+      "answer": "1.5 cm"
+     },
+     "exercises": [
+      {
+       "prompt": "For a liquid to wet the walls of a container:",
+       "options": [
+        "Cohesion must be greater than adhesion",
+        "Cohesion must be less than adhesion",
+        "They must be equal",
+        "Neither matters"
+       ],
+       "correctIndex": 1,
+       "explanation": "Wetting happens when the attraction to the wall is stronger than that between the liquid molecules."
+      },
+      {
+       "prompt": "At the interface between a liquid and a solid surface, surface tension effects arise as a result of:",
+       "options": [
+        "Cohesive forces only",
+        "Cohesive and adhesive forces",
+        "Adhesive forces only",
+        "Gravitational forces"
+       ],
+       "correctIndex": 1,
+       "explanation": "Both the liquid–liquid and the liquid–solid attractions play a part."
+      },
+      {
+       "prompt": "What happens to the capillary rise if the radius of the tube is halved?",
+       "options": [
+        "It halves",
+        "It stays the same",
+        "It quadruples",
+        "It doubles"
+       ],
+       "correctIndex": 3,
+       "explanation": "h = 2T cos θ/(ρgr) is proportional to 1/r."
+      }
+     ],
+     "figure": {
+      "file": "phy103-capillary.png",
+      "alt": "Two beakers with narrow tubes. Water rises in its tube above the outside level and mercury is pushed below the outside level.",
+      "caption": "Water rises in a narrow tube but mercury is pushed down"
+     }
     }
-   ],
-   "keyFormula": "h = 2T cos θ/(ρgr); η = FL/(Av)"
+   ]
   }
  ]
 }
