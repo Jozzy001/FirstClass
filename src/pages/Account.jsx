@@ -5,6 +5,7 @@ import { doc, setDoc } from 'firebase/firestore'
 import { auth, db } from '../lib/firebase.js'
 import { useAuth } from '../context/AuthContext.jsx'
 import { friendlyAuthError } from '../lib/authErrors.js'
+import { isPaidProfile } from '../lib/admin.js'
 
 const seam = () => (import.meta.env.VITE_E2E && window.__FC_TEST__ && window.__FC_TEST__.changePassword) || null
 
@@ -57,7 +58,11 @@ export default function Account() {
     <div className="max-w-[520px] mx-auto px-5 sm:px-7 py-10 sm:py-14">
       <div className="font-mono text-xs tracking-wider text-flame uppercase mb-2 font-medium">Account</div>
       <h1 className="font-display text-2xl font-semibold mb-1">{profile?.username || 'Your account'}</h1>
-      <p className="text-sm text-graphite/60 mb-6">{profile?.phoneNumber}</p>
+      <p className="text-sm text-graphite/60 mb-1">{profile?.phoneNumber}</p>
+      <p className="text-xs text-graphite/60 mb-6" data-testid="plan-line">
+        Plan: <span className="font-medium">{isPaidProfile(profile) ? 'Paid' : 'Free'}</span>
+        {isPaidProfile(profile) && profile?.planUntil && ` until ${new Date(profile.planUntil).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}`}
+      </p>
 
       <section className="bg-white border border-line rounded-2xl p-6">
         <h2 className="font-display text-lg font-semibold mb-1">Change password</h2>

@@ -377,6 +377,70 @@
           ]
         },
         {
+          "id": "bk-joule",
+          "title": "Joule's experiment: the mechanical equivalent of heat",
+          "body": [
+            "Before about 1840 many people thought heat was a separate fluid. **James Joule** showed that heat is a form of **energy**. In his experiment, two falling weights turn a paddle wheel inside an insulated container of water. The paddles stir the water, and the water slowly gets warmer.",
+            "The work done by the weights is **W = 2mgh** for each fall (two masses m, each falling a height h). If the weights are wound up and released n times, the total work is **W = 2nmgh.** The heat gained by the water is **H = m_w c ΔT** (in calories, if c = 1 cal/g·°C). Joule found that the ratio W/H was always the same number.",
+            "This number is the **mechanical equivalent of heat, J**: **W = JH**, so **J = W/H.** The accepted value is **J = 4.2 J/cal** (more exactly 4.186 J/cal). So 1 calorie of heat needs 4.2 joules of work to produce it. Here J stands for this conversion factor, not for the joule unit.",
+            "Since heat is just energy, today we measure it in joules and the factor is only needed when heat is given in calories. In a real experiment the heat capacity of the paddles and container must be added to that of the water, and a little heat leaks out, so careful readings are needed."
+          ],
+          "figure": {
+            "file": "phy103-bk-joule.png",
+            "alt": "Two masses hang from cords over two pulleys and turn a drum on a vertical shaft with paddles inside an insulated container of water holding a thermometer.",
+            "caption": "Joule's paddle-wheel apparatus: falling weights do work that appears as heat in the water"
+          },
+          "example": {
+            "problem": "Two masses of 10 kg each fall through 1.5 m and are wound up and released 20 times in Joule-type apparatus. The water (1000 g) rises in temperature by 1.4 °C. Find the mechanical equivalent of heat (g = 9.8 m/s²).",
+            "steps": [
+              "Work done = 2nmgh = 2 × 20 × 10 × 9.8 × 1.5 = 5880 J.",
+              "Heat gained = m c ΔT = 1000 g × 1 cal/g·°C × 1.4 °C = 1400 cal.",
+              "J = W/H = 5880/1400 = 4.2 J/cal."
+            ],
+            "answer": "J = 4.2 J/cal"
+          },
+          "keyPoints": [
+            "Joule showed that work can be turned into heat, so heat is a form of energy.",
+            "W = JH, with J = 4.2 J/cal (4.186 more exactly).",
+            "Work done by n falls of two masses: W = 2nmgh."
+          ],
+          "exercises": [
+            {
+              "prompt": "Joule's experiment showed that:",
+              "options": [
+                "Mechanical work can be converted into a definite amount of heat",
+                "Heat is a fluid called caloric",
+                "Water cannot be heated by stirring",
+                "Heat can be created from nothing"
+              ],
+              "correctIndex": 0,
+              "explanation": "The same amount of work always gave the same amount of heat, so heat is a form of energy."
+            },
+            {
+              "prompt": "How many joules of work are equivalent to 500 calories of heat? (J = 4.2 J/cal)",
+              "options": [
+                "119 J",
+                "2.1 J",
+                "2100 J",
+                "21,000 J"
+              ],
+              "correctIndex": 2,
+              "explanation": "W = JH = 4.2 × 500 = 2100 J."
+            },
+            {
+              "prompt": "A 4 kg mass falls through 5.0 m and all its energy becomes heat in water. How many calories of heat appear? (g = 9.8 m/s², J = 4.2 J/cal)",
+              "options": [
+                "About 196 cal",
+                "About 47 cal",
+                "About 820 cal",
+                "About 4.7 cal"
+              ],
+              "correctIndex": 1,
+              "explanation": "W = mgh = 4 × 9.8 × 5.0 = 196 J. H = W/J = 196/4.2 = 46.7 cal."
+            }
+          ]
+        },
+        {
           "id": "mix",
           "title": "Calorimetry and mixing",
           "body": [
@@ -502,6 +566,128 @@
             "alt": "Graph of temperature against heat added for 1 kg of ice at minus 20 degrees to steam at 120 degrees, with five labelled stages and flat parts at 0 and 100 degrees.",
             "caption": "Temperature stays flat while the ice melts and while the water boils"
           }
+        },
+        {
+          "id": "bk-phases",
+          "title": "The phases of water and the heating curve",
+          "body": [
+            "Water exists in three **phases**: **solid (ice), liquid (water) and gas (steam).** In ice the molecules vibrate in fixed places, in water they slide past each other, and in steam they are far apart and move freely. Heat added or removed moves water from one phase to another.",
+            "The picture shows 1 kg of ice at −20 °C heated by a steady 1 kW heater. The temperature rises while one phase is warming, but it stays **flat** while the phase changes, at 0 °C for melting and 100 °C for boiling. In the flat parts two phases exist together (ice and water, then water and steam), and the heat goes into **latent heat** (mL_f and mL_v), not into raising the temperature.",
+            "Look at the slopes. Ice warms by 20 °C in about 42 s, water takes about 420 s to warm by 100 °C, and steam warms quickly again. The slope is different because the specific heat capacity is different: water (4200) needs about twice as much heat per degree as ice (2100) or steam (2010). Boiling takes the longest flat part because L_v (2.26 × 10⁶ J/kg) is about 7 times L_f (3.34 × 10⁵ J/kg).",
+            "At each flat part you can use **Q = mL**, and at each sloping part **Q = mcΔT.** A heater of power P takes time **t = Q/P.** For 1 kg of ice at 0 °C and a 1 kW heater: melting takes 3.34 × 10⁵/1000 = 334 s, and warming the water 0 to 100 °C takes 4.2 × 10⁵/1000 = 420 s."
+          ],
+          "figure": {
+            "file": "phy103-bk-water-phases.png",
+            "alt": "Temperature against time for 1 kg of ice heated at 1 kW: a short slope for ice, a flat part at 0 degrees for melting, a slope for water, a long flat part at 100 degrees for boiling and a short slope for steam, with each phase shaded.",
+            "caption": "Heating curve of water: sloping parts are single phases, flat parts are changes of phase"
+          },
+          "example": {
+            "problem": "How much more heat is needed to turn 1 kg of ice at 0 °C into steam at 100 °C than to warm 1 kg of water from 0 °C to 100 °C? (L_f = 3.4 × 10⁵ J/kg, c_w = 4200 J/kg·°C, L_v = 2.26 × 10⁶ J/kg)",
+            "steps": [
+              "Ice to steam: Q₁ = mL_f + mcΔT + mL_v = 1 × (340,000 + 4200 × 100 + 2,260,000) = 3.02 × 10⁶ J.",
+              "Water 0 to 100 °C: Q₂ = mcΔT = 1 × 4200 × 100 = 0.42 × 10⁶ J.",
+              "Extra heat = Q₁ − Q₂ = (3.02 − 0.42) × 10⁶ = 2.60 × 10⁶ J (this is just mL_f + mL_v)."
+            ],
+            "answer": "2.60 × 10⁶ J"
+          },
+          "keyPoints": [
+            "Flat parts of the curve are changes of phase (Q = mL); sloping parts are single phases (Q = mcΔT).",
+            "Ice and steam have c about 2000 J/kg·K, water 4200 J/kg·K.",
+            "Boiling needs far more heat than melting because L_v is about 7 times L_f."
+          ],
+          "exercises": [
+            {
+              "prompt": "During the flat part of a heating curve at 100 °C, the heat supplied is used to:",
+              "options": [
+                "Raise the temperature of the water",
+                "Raise the temperature of the steam",
+                "Melt the ice",
+                "Change liquid water to steam (latent heat)"
+              ],
+              "correctIndex": 3,
+              "explanation": "At the boiling point the heat breaks the bonds between molecules (Q = mL_v), so the temperature does not rise."
+            },
+            {
+              "prompt": "How long does a 2 kW heater take to melt 0.5 kg of ice already at 0 °C? (L_f = 3.34 × 10⁵ J/kg)",
+              "options": [
+                "167 s",
+                "334 s",
+                "83.5 s",
+                "41.8 s"
+              ],
+              "correctIndex": 2,
+              "explanation": "Q = mL_f = 0.5 × 3.34 × 10⁵ = 1.67 × 10⁵ J. t = Q/P = 1.67 × 10⁵/2000 = 83.5 s."
+            },
+            {
+              "prompt": "Why is the heating curve for liquid water shallower (rises more slowly) than the curve for ice?",
+              "options": [
+                "Water has about twice the specific heat capacity of ice, so it needs more heat per degree and the graph is shallower",
+                "Water has a lower specific heat capacity than ice",
+                "Water is heated by latent heat, so the slope is vertical",
+                "The slope is the same because the heater power is the same"
+              ],
+              "correctIndex": 0,
+              "explanation": "ΔT = Q/(mc). A larger c means less temperature rise for the same heat, so the curve rises more slowly for water."
+            }
+          ]
+        },
+        {
+          "id": "bk-evap",
+          "title": "Evaporation and sublimation",
+          "body": [
+            "**Evaporation** is the change of a liquid to vapour at its **surface** at any temperature below the boiling point. The fastest molecules escape, so the molecules left behind have a lower average energy and the liquid **cools.** This is why sweat cools the body and why a wet cloth on a pot keeps water cool.",
+            "Evaporation is faster when the **surface area** is large, the **temperature** is high, the **air is moving** (it carries vapour away) and the air is **dry** (low humidity). **Boiling** is different: it happens only at the boiling point, throughout the liquid, with bubbles, and needs a steady supply of heat.",
+            "The heat taken from the liquid to evaporate a mass m is **Q = mL_v.** The skin loses a lot of heat this way. Sweat of mass 0.15 kg evaporating takes 0.15 × 2.26 × 10⁶ = 3.4 × 10⁵ J from the body.",
+            "**Sublimation** is the change of a solid straight to vapour without passing through the liquid phase. Examples are dry ice (solid carbon dioxide), naphthalene (moth balls) and iodine. The reverse change, vapour straight to solid (as frost forms), is deposition. The heat needed is **Q = mL_s**, and L_s is about the sum L_f + L_v. For water that is about 3.34 × 10⁵ + 2.26 × 10⁶ ≈ 2.6 × 10⁶ J/kg using the values in this course."
+          ],
+          "example": {
+            "problem": "A student loses 0.15 kg of sweat by evaporation during a 1.0 hour run. Find the heat removed from the body and the average cooling power. (L_v = 2.26 × 10⁶ J/kg)",
+            "steps": [
+              "Q = mL_v = 0.15 × 2.26 × 10⁶ = 3.39 × 10⁵ J.",
+              "Power = Q/t = 3.39 × 10⁵/3600 = 94 W."
+            ],
+            "answer": "3.4 × 10⁵ J, about 94 W"
+          },
+          "keyPoints": [
+            "Evaporation takes place at the surface at any temperature and cools the liquid.",
+            "It is faster with a larger area, higher temperature, moving air and low humidity.",
+            "Sublimation is solid to vapour directly (dry ice, naphthalene); L_s is about L_f + L_v."
+          ],
+          "exercises": [
+            {
+              "prompt": "Why does evaporation cool a liquid?",
+              "options": [
+                "Cold air enters the liquid",
+                "The slowest molecules escape",
+                "Heat is created when molecules leave",
+                "The fastest molecules escape, so the average energy of those left falls"
+              ],
+              "correctIndex": 3,
+              "explanation": "High-energy molecules are the ones that leave the surface, so the remaining liquid has lower average kinetic energy and a lower temperature."
+            },
+            {
+              "prompt": "Which of these is an example of sublimation?",
+              "options": [
+                "Ice melting in a glass",
+                "Moth balls (naphthalene) slowly disappearing in a cupboard",
+                "Steam condensing on a cold window",
+                "Water boiling in a pot"
+              ],
+              "correctIndex": 1,
+              "explanation": "Naphthalene goes directly from solid to vapour without becoming liquid."
+            },
+            {
+              "prompt": "How much heat is needed to evaporate 20 g of water at 100 °C? (L_v = 2.26 × 10⁶ J/kg)",
+              "options": [
+                "4.52 × 10⁷ J",
+                "4.52 × 10⁴ J",
+                "4.52 × 10³ J",
+                "1.13 × 10⁸ J"
+              ],
+              "correctIndex": 1,
+              "explanation": "m = 0.020 kg. Q = mL_v = 0.020 × 2.26 × 10⁶ = 4.52 × 10⁴ J."
+            }
+          ]
         }
       ]
     },
@@ -828,6 +1014,71 @@
             "alt": "A lagged rod with a red hot end on the left and blue cold end on the right, an arrow showing heat flow and the formula for conduction.",
             "caption": "Steady conduction along a lagged rod"
           }
+        },
+        {
+          "id": "bk-thermres",
+          "title": "Thermal resistance R in series and parallel",
+          "body": [
+            "For steady conduction through a slab, H = kA(T_H − T_C)/L can be written **H = ΔT/R**, where **R = L/(kA)** is the **thermal resistance** of the slab (unit K/W). A thick slab (large L) or a poor conductor (small k) has a large R and lets little heat through. This is just like Ohm's law: ΔT acts like voltage, H like current and R like electrical resistance.",
+            "**Slabs in series** (one after another, heat passes through each): the heat flow H is the **same** in every slab, the resistances **add**, **R = R₁ + R₂ + R₃**, and the total temperature drop is shared in proportion to R. The slab with the biggest R takes the biggest drop. The junction temperature is found from T = T_H − H R₁.",
+            "**Paths in parallel** (side by side, each from T_H to T_C): the temperature difference is the **same** for each, the heat flows **add**, **H = H₁ + H₂**, and the combined resistance is given by **1/R = 1/R₁ + 1/R₂.** Parallel paths always give a total R smaller than the smallest single R.",
+            "Thin layers of insulation add a lot of resistance. A ceiling of pine 2 cm thick (R per unit area 0.02/0.11 = 0.18) with 6 cm of glass wool (0.06/0.04 = 1.5) has a total of about 1.68, nine times more than pine alone, so the heat loss drops by about 89%."
+          ],
+          "figure": {
+            "file": "phy103-bk-thermal-resistance.png",
+            "alt": "Left, three slabs in series with the same heat flow and a temperature graph falling by different amounts; right, two bars between two hot and cold plates in parallel with heat flows H1 and H2 adding.",
+            "caption": "Thermal resistances: add R in series, add 1/R in parallel"
+          },
+          "example": {
+            "problem": "A steel bar 0.10 m long (k = 50.2 W/m·K) is welded to a copper bar 0.20 m long (k = 385 W/m·K). Each has square cross-section 0.020 m by 0.020 m and perfectly insulated sides. The free steel end is at 100 °C and the free copper end at 0 °C. Find (a) the rate of heat flow, (b) the junction temperature, (c) the total heat flow if the bars are instead separated and each is placed between 100 °C and 0 °C.",
+            "steps": [
+              "A = 0.020 × 0.020 = 4.0 × 10⁻⁴ m². R_steel = 0.10/(50.2 × 4.0 × 10⁻⁴) = 4.98 K/W. R_copper = 0.20/(385 × 4.0 × 10⁻⁴) = 1.30 K/W.",
+              "(a) In series R = 4.98 + 1.30 = 6.28 K/W, so H = 100/6.28 = 15.9 W.",
+              "(b) Drop across steel = 15.9 × 4.98 = 79.3 °C, so the junction is at 100 − 79.3 = 20.7 °C.",
+              "(c) In parallel H = 100/4.98 + 100/1.30 = 20.1 + 77.0 = 97.1 W."
+            ],
+            "answer": "(a) 15.9 W; (b) 20.7 °C; (c) 97.1 W"
+          },
+          "keyPoints": [
+            "R = L/(kA) and H = ΔT/R.",
+            "Series: same H, R = R₁ + R₂ + ...",
+            "Parallel: same ΔT, H = H₁ + H₂, 1/R = 1/R₁ + 1/R₂."
+          ],
+          "exercises": [
+            {
+              "prompt": "Two slabs have resistances 2 K/W and 3 K/W and are placed in series between 100 °C and 0 °C. What is the heat flow?",
+              "options": [
+                "50 W",
+                "33 W",
+                "0.05 W",
+                "20 W"
+              ],
+              "correctIndex": 3,
+              "explanation": "R = 2 + 3 = 5 K/W. H = ΔT/R = 100/5 = 20 W."
+            },
+            {
+              "prompt": "The same two resistances (2 K/W and 3 K/W) are used in parallel between 100 °C and 0 °C. What is the total heat flow?",
+              "options": [
+                "83 W",
+                "20 W",
+                "50 W",
+                "500 W"
+              ],
+              "correctIndex": 0,
+              "explanation": "H₁ = 100/2 = 50 W and H₂ = 100/3 = 33 W. Total H = 83 W, much more than in series."
+            },
+            {
+              "prompt": "In a series arrangement of slabs, which slab has the largest temperature drop across it?",
+              "options": [
+                "The one with the largest thermal conductivity",
+                "The one nearest the hot end",
+                "The one with the largest thermal resistance",
+                "All slabs have the same drop"
+              ],
+              "correctIndex": 2,
+              "explanation": "H is the same in all, so ΔT = HR is largest where R is largest."
+            }
+          ]
         },
         {
           "id": "conv",

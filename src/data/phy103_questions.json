@@ -400,6 +400,201 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-bk-10-1",
+          "prompt": "At what temperature do the Celsius and Fahrenheit scales give the same reading?",
+          "options": [
+            "0 °C",
+            "−32 °C",
+            "−40 °C (which is also −40 °F)",
+            "+40 °C"
+          ],
+          "correctIndex": 2,
+          "explanation": "Put F = C in (F − 32)/9 = C/5: 5(F − 32) = 9F, so −160 = 4F and F = −40. Both scales read −40.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.10 Example 10.12 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-10-2",
+          "prompt": "A platinum wire has resistance 2.56 Ω at 0 °C, 3.62 Ω at 100 °C and 3.15 Ω at 55 °C. Using t = 100(R_t − R₀)/(R₁₀₀ − R₀), what temperature on the platinum scale corresponds to R = 3.15 Ω?",
+          "options": [
+            "55.66 °C",
+            "56.66 °C",
+            "87.0 °C",
+            "59.0 °C"
+          ],
+          "correctIndex": 0,
+          "explanation": "t = 100 × (3.15 − 2.56)/(3.62 − 2.56) = 100 × 0.59/1.06 = 55.66 °C. (The book prints 56.66 °C, a misprint.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.10 Exercise 10.1a (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-10-3",
+          "prompt": "For the platinum wire of the last question (platinum scale reads 55.66 °C when the true temperature is 55 °C), what is the difference between the true temperature and the platinum-scale temperature?",
+          "options": [
+            "1.66 °C",
+            "0.34 °C",
+            "55.66 °C",
+            "0.66 °C"
+          ],
+          "correctIndex": 3,
+          "explanation": "Difference = 55.66 − 55 = 0.66 °C. The platinum scale reads slightly high at 55 °C because resistance is not exactly linear in temperature.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.10 Exercise 10.1b (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-10-4",
+          "prompt": "A platinum wire has resistance 5.5 Ω at 0 °C, 7.5 Ω at 100 °C and 14.5 Ω at 444.6 °C. Using R_t = R₀(1 + αt + βt²), find α and β.",
+          "options": [
+            "α = 3.64 × 10⁻³ °C⁻¹ and β = 0",
+            "α = 3.62 × 10⁻³ °C⁻¹ and β = 1.28 × 10⁻⁷ °C⁻²",
+            "α = 1.28 × 10⁻⁷ °C⁻¹ and β = 3.62 × 10⁻³ °C⁻²",
+            "α = 3.62 × 10⁻³ °C⁻¹ and β = 1.28 × 10⁻⁵ °C⁻²"
+          ],
+          "correctIndex": 1,
+          "explanation": "At 100 °C: 7.5/5.5 − 1 = 100α + 10⁴β = 0.3636. At 444.6 °C: 14.5/5.5 − 1 = 444.6α + 1.977 × 10⁵β = 1.6364. Solving the two equations gives α = 3.62 × 10⁻³ and β = 1.28 × 10⁻⁷. The unit of β is °C⁻² (the book writes °C⁻¹).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.10 Exercise 10.2 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-10-5",
+          "prompt": "Which of these temperatures is closest to 15 °C?",
+          "options": [
+            "8.3 °F",
+            "50 °F",
+            "27 °F",
+            "40 °F"
+          ],
+          "correctIndex": 1,
+          "explanation": "15 °C = (9/5)(15) + 32 = 59 °F. Of the four values, 50 °F is nearest (9 °F away; 40 °F is 19 °F away).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.10 Exercise 10.3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-10-6",
+          "prompt": "A person running a fever has a body temperature of 39.4 °C. What is this on the Fahrenheit scale?",
+          "options": [
+            "70.9 °F",
+            "53.9 °F",
+            "4.1 °F",
+            "103 °F"
+          ],
+          "correctIndex": 3,
+          "explanation": "F = (9/5)(39.4) + 32 = 70.9 + 32 = 102.9, about 103 °F. Forgetting the +32 gives 70.9.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.10 Exercise 10.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-10-7",
+          "prompt": "A constant-volume gas thermometer reads 180 mmHg at 0 °C and 490 mmHg at 100 °C. Find the temperature when the pressure is 315 mmHg.",
+          "options": [
+            "43.5 °C",
+            "64.3 °C",
+            "27.6 °C",
+            "75.0 °C"
+          ],
+          "correctIndex": 0,
+          "explanation": "t = 100(P − P₀)/(P₁₀₀ − P₀) = 100 × (315 − 180)/(490 − 180) = 100 × 135/310 = 43.5 °C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.10 Exercise 10.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-10-8",
+          "prompt": "At what temperature does the Celsius scale read twice the Fahrenheit scale?",
+          "options": [
+            "−17.8 °C",
+            "+24.6 °C",
+            "−24.6 °C (F = −12.3 °F)",
+            "−40 °C"
+          ],
+          "correctIndex": 2,
+          "explanation": "C = 2F and C = (5/9)(F − 32). So 2F = (5/9)(F − 32), 18F = 5F − 160, F = −12.3 °F and C = 2F = −24.6 °C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.10 Exercise 10.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-10-9",
+          "prompt": "Convert a rise of 3 °C in temperature to a rise on the Fahrenheit scale.",
+          "options": [
+            "37.4 °F",
+            "1.7 °F",
+            "3.0 °F",
+            "5.4 °F"
+          ],
+          "correctIndex": 3,
+          "explanation": "A change of 1 °C equals a change of 1.8 °F, so 3 °C = 3 × 1.8 = 5.4 °F. Do not add 32 to a temperature change (that gives 37.4).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.10 Exercise 10.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-10-10",
+          "prompt": "A lagged copper rod of uniform cross-section and length 60 cm has its free ends held at 120 °C and 0 °C. In the steady state, what is the temperature at a point 20 cm from the hot end?",
+          "options": [
+            "40 °C",
+            "80 °C",
+            "100 °C",
+            "60 °C"
+          ],
+          "correctIndex": 1,
+          "explanation": "The temperature falls uniformly by 120/60 = 2 °C per cm, so after 20 cm it has fallen by 40 °C: 120 − 40 = 80 °C. (The book prints the hot end as 20 °C but its answer, 80 °C, only fits 120 °C.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.10 Exercise 10.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-10-11",
+          "prompt": "Convert 50 °F to degrees Celsius.",
+          "options": [
+            "27.8 °C",
+            "32.4 °C",
+            "10 °C",
+            "−10 °C"
+          ],
+          "correctIndex": 2,
+          "explanation": "C = (5/9)(F − 32) = (5/9)(18) = 10 °C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.10 Exercise 10.9a (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-10-12",
+          "prompt": "The Rankine scale (°R) starts at absolute zero and has degrees the same size as Fahrenheit degrees. Convert 36 °R to degrees Celsius.",
+          "options": [
+            "−253.15 °C",
+            "20 °C",
+            "−20 °C",
+            "−293.15 °C"
+          ],
+          "correctIndex": 0,
+          "explanation": "K = °R/1.8 = 36/1.8 = 20 K, so C = 20 − 273.15 = −253.15 °C. (The book prints −253.3 °C.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.10 Exercise 10.9b (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-10-13",
+          "prompt": "A platinum resistance thermometer has resistance 65.5 Ω at 0 °C and 98 Ω at 100 °C. Its resistance in hot water is 86.8 Ω. Find the temperature of the water.",
+          "options": [
+            "65.5 °C",
+            "66.1 °C",
+            "88.6 °C",
+            "21.3 °C"
+          ],
+          "correctIndex": 0,
+          "explanation": "t = 100(86.8 − 65.5)/(98 − 65.5) = 100 × 21.3/32.5 = 65.5 °C. (The book prints 66.06 °C, which is slightly off.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.10 Exercise 10.10 (practice question, answer rechecked)"
         }
       ]
     },
@@ -872,6 +1067,186 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-bk-11-1",
+          "prompt": "How much heat is needed to change 10 kg of ice at −20 °C into steam at 120 °C? (c_ice = 2100, c_w = 4186, c_s = 2010 J/kg·°C; L_f = 3.33 × 10⁵ J/kg; L_v = 22.26 × 10⁵ J/kg)",
+          "options": [
+            "3.06 × 10⁶ J",
+            "2.98 × 10⁷ J",
+            "3.06 × 10⁷ J",
+            "3.06 × 10⁸ J"
+          ],
+          "correctIndex": 2,
+          "explanation": "Five stages (in 10⁶ J): ice warms 0.42; melts 3.33; water warms 4.186; boils 22.26; steam warms 0.402. Total = 30.6 × 10⁶ = 3.06 × 10⁷ J. Leaving out the two end stages gives 2.98 × 10⁷.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.11 Exercise 11.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-11-2",
+          "prompt": "Steam of mass 5.0 g at 100 °C is passed into a calorimeter that gains 24 J for each °C rise and holds 0.14 kg of water at 25 °C. The final temperature is 45 °C. Find the specific latent heat of vaporization of water from these data (c_w = 4200 J/kg·°C).",
+          "options": [
+            "2.45 × 10⁶ J/kg",
+            "2.2 × 10⁶ J/kg",
+            "2.12 × 10⁶ J/kg",
+            "7.4 × 10⁵ J/kg"
+          ],
+          "correctIndex": 1,
+          "explanation": "Heat lost by steam = 0.005 L_v + 0.005 × 4200 × (100 − 45) = 0.005 L_v + 1155. Heat gained = 0.14 × 4200 × 20 + 24 × 20 = 11,760 + 480 = 12,240 J. So 0.005 L_v = 11,085 and L_v = 2.2 × 10⁶ J/kg. (The book example prints 0.10 × 4200 × 20 as 4400 J, which is wrong; it is 8400 J.)",
+          "needsReview": true,
+          "reviewNote": "Adapted: the start of the book example is not in the photos, so the masses were chosen to give a realistic L_v.",
+          "source": "UNIBEN General Physics textbook, Ch.11 steam-condensation example (tail), adapted (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-11-3",
+          "prompt": "How much more heat is needed to turn 1 kg of ice at 0 °C into steam at 100 °C than to warm 1 kg of water from 0 °C to 100 °C? (L_f = 3.4 × 10⁵ J/kg, c_w = 4200 J/kg·°C, L_v = 2.26 × 10⁶ J/kg)",
+          "options": [
+            "3.02 × 10⁶ J",
+            "2.26 × 10⁶ J",
+            "3.44 × 10⁶ J",
+            "2.60 × 10⁶ J"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ice to steam: 3.4 × 10⁵ + 4.2 × 10⁵ + 2.26 × 10⁶ = 3.02 × 10⁶ J. Warming water 0 to 100 °C: 4.2 × 10⁵ J. Difference = 2.60 × 10⁶ J (this is mL_f + mL_v).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.11 Example 11.20 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-11-4",
+          "prompt": "A 2 kg steel block at 10 °C receives 140 kJ of heat (the book misprints this as 140 kg). What is its final temperature? (c_steel = 460 J/kg·°C)",
+          "options": [
+            "152 °C",
+            "314 °C",
+            "162 °C",
+            "304 °C"
+          ],
+          "correctIndex": 2,
+          "explanation": "ΔT = Q/(mc) = 140,000/(2 × 460) = 152 °C, so the final temperature is 10 + 152 = 162 °C. Giving 152 forgets the starting 10 °C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.11 Exercise 11.2 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-11-5",
+          "prompt": "A heater supplies 240 Btu of energy. What is this in joules? (1 Btu = 1055 J)",
+          "options": [
+            "2.53 × 10⁵ J",
+            "2.53 × 10⁴ J",
+            "6.05 × 10⁴ J",
+            "2.3 × 10⁻¹ J"
+          ],
+          "correctIndex": 0,
+          "explanation": "240 × 1055 = 253,200 J = 2.53 × 10⁵ J. (Multiply by 1055; do not divide.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.11 Exercise 11.3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-11-6",
+          "prompt": "A dinner of 2800 kcal is to be \"used up\" by lifting a 20 kg mass through 1.0 m again and again (ignore lowering; g = 9.8 m/s², 1 kcal = 4186 J). How many lifts are needed?",
+          "options": [
+            "About 5.9 × 10⁵ lifts",
+            "About 6.0 × 10³ lifts",
+            "About 1.2 × 10⁷ lifts",
+            "About 6.0 × 10⁴ lifts"
+          ],
+          "correctIndex": 3,
+          "explanation": "Energy = 2800 × 4186 = 1.17 × 10⁷ J. One lift = mgh = 20 × 9.8 × 1.0 = 196 J. Number = 1.17 × 10⁷/196 ≈ 59,800, about 6.0 × 10⁴.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.11 Exercise 11.4a (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-11-7",
+          "prompt": "Each lift in the last question takes 5.0 s. About how long does the whole job take (59,800 lifts, no resting)?",
+          "options": [
+            "About 83 minutes",
+            "About 83 hours",
+            "About 830 hours",
+            "About 14 hours"
+          ],
+          "correctIndex": 1,
+          "explanation": "Time = 59,800 × 5.0 s = 299,000 s = 299,000/3600 = 83 h. (The book prints \"5.05\", but its answer of 83 h fits 5.0 s.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.11 Exercise 11.4b (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-11-8",
+          "prompt": "A 0.250 kg cup at 20 °C is filled with 0.250 kg of boiling coffee (treat it as boiling water, c = 4200). They settle at 80 °C and no heat is lost. Find the specific heat capacity of the cup material.",
+          "options": [
+            "1.40 × 10⁵ J/kg·°C",
+            "1.40 × 10³ J/kg·°C",
+            "4.2 × 10³ J/kg·°C",
+            "2.1 × 10³ J/kg·°C"
+          ],
+          "correctIndex": 1,
+          "explanation": "Coffee falls from 100 to 80 °C (20 °C); the cup rises from 20 to 80 °C (60 °C). 0.25 × 4200 × 20 = 0.25 × c × 60, so c = 4200/3 = 1400 J/kg·°C. (The book prints 10⁵ by mistake.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.11 Exercise 11.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-11-9",
+          "prompt": "A gas expands against a constant pressure of 1 atm from 10 litres to 16 litres. Find the work done by the gas (1 litre·atm = 101.33 J).",
+          "options": [
+            "1621 J",
+            "101 J",
+            "1013 J",
+            "608 J"
+          ],
+          "correctIndex": 3,
+          "explanation": "W = PΔV = 1 atm × (16 − 10) L = 6 L·atm = 6 × 101.33 = 607.98 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.11 Exercise 11.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-11-10",
+          "prompt": "A waterfall is 500 m high. The water keeps 65% of the heat generated at the bottom. Find the rise in temperature of the water (c = 4200 J/kg·K, g = 9.8 m/s²).",
+          "options": [
+            "0.76 °C",
+            "1.2 °C",
+            "0.41 °C",
+            "1.8 °C"
+          ],
+          "correctIndex": 0,
+          "explanation": "0.65 × mgh = mcΔT, so ΔT = 0.65 × 9.8 × 500/4200 = 0.76 °C. The book prints 1.2 °C, which is the answer for 100% retention.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.11 Exercise 11.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-11-11",
+          "prompt": "A 60 W heater warms a 20 kg metal block for 5 minutes and the block rises by 20 °C. Find the specific heat capacity of the metal.",
+          "options": [
+            "900 J/kg·K",
+            "0.75 J/kg·K",
+            "45 J/kg·K",
+            "180 J/kg·K"
+          ],
+          "correctIndex": 2,
+          "explanation": "Q = Pt = 60 × 300 = 18,000 J. c = Q/(mΔT) = 18,000/(20 × 20) = 45 J/kg·K. Remember to change minutes to seconds.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.11 Exercise 11.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-11-12",
+          "prompt": "60 g of water at 90 °C is poured into a calorimeter containing 20 g of water at 30 °C (ignore the calorimeter). Find the temperature of the mixture.",
+          "options": [
+            "60 °C",
+            "45 °C",
+            "80 °C",
+            "75 °C"
+          ],
+          "correctIndex": 3,
+          "explanation": "T = (60 × 90 + 20 × 30)/(60 + 20) = (5400 + 600)/80 = 75 °C. The simple average (60 °C) ignores the different masses.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.11 Exercise 11.9 (practice question, answer rechecked)"
         }
       ]
     },
@@ -1289,6 +1664,291 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-bk-12-1",
+          "prompt": "The density of iron at 30 °C is 4.8 g/cm³. What is its density at 80 °C? (linear expansivity 1.2 × 10⁻⁵ /K)",
+          "options": [
+            "4.81 g/cm³",
+            "4.79 g/cm³",
+            "4.50 g/cm³",
+            "4.00 g/cm³"
+          ],
+          "correctIndex": 1,
+          "explanation": "γ = 3α = 3.6 × 10⁻⁵ /K. ρ = ρ₀/(1 + γΔT) = 4.8/(1 + 3.6 × 10⁻⁵ × 50) = 4.8/1.0018 = 4.79 g/cm³. The density falls when the volume grows. (The book writes the unit as cm.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-12-2",
+          "prompt": "A steel rod of length 2000 cm is heated from 28 °C to 45 °C (α = 1.2 × 10⁻⁵ /K). Find the change in length.",
+          "options": [
+            "4.1 cm",
+            "0.041 cm",
+            "0.41 cm",
+            "0.67 cm"
+          ],
+          "correctIndex": 2,
+          "explanation": "Δx = αx₀Δθ = 1.2 × 10⁻⁵ × 2000 × 17 = 0.408 cm, about 0.41 cm.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.2b (i) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-12-3",
+          "prompt": "The same steel rod (cross-sectional area 3 × 10³ cm², α = 1.2 × 10⁻⁵ /K, Young modulus 2.0 × 10⁷ N/cm²) is heated through 17 °C and prevented from expanding. Find the force it exerts.",
+          "options": [
+            "1.22 × 10⁷ N",
+            "1.22 × 10⁶ N",
+            "1.22 × 10¹⁰ N",
+            "6.0 × 10⁷ N"
+          ],
+          "correctIndex": 0,
+          "explanation": "F = EAαΔθ = 2.0 × 10⁷ × 3 × 10³ × 1.2 × 10⁻⁵ × 17 = 1.22 × 10⁷ N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.2b (ii) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-12-4",
+          "prompt": "What is the increase in length of a steel bar 1000 cm long at 10 °C when it is heated to 60 °C? (α = 1.2 × 10⁻⁵ °C⁻¹)",
+          "options": [
+            "0.6 cm",
+            "6.0 cm",
+            "0.06 cm",
+            "0.72 cm"
+          ],
+          "correctIndex": 0,
+          "explanation": "Δx = αx₀Δθ = 1.2 × 10⁻⁵ × 1000 × 50 = 0.6 cm.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-12-5",
+          "prompt": "The steel bar of the last question has cross-sectional area 100 cm² and Young modulus 2.0 × 10⁷ N/cm². What force is associated with its expansion if it cannot expand?",
+          "options": [
+            "1.2 × 10⁷ N",
+            "1.2 × 10⁵ N",
+            "1.2 × 10⁶ N",
+            "1.2 × 10⁴ N"
+          ],
+          "correctIndex": 2,
+          "explanation": "F = EAαΔθ = 2.0 × 10⁷ × 100 × 1.2 × 10⁻⁵ × 50 = 1.2 × 10⁶ N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-12-6",
+          "prompt": "A cylindrical metal solid has linear expansivity α. It is heated from 30 °C to 70 °C. What is the ratio of its new volume to its original volume?",
+          "options": [
+            "1 + 40α",
+            "1 + 120α",
+            "1 + 80α",
+            "120α"
+          ],
+          "correctIndex": 1,
+          "explanation": "Δθ = 40 °C and γ = 3α, so V/V₀ = 1 + γΔθ = 1 + 3α × 40 = 1 + 120α.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-12-7",
+          "prompt": "Which statement describes the unusual (anomalous) expansion of water between 0 °C and 80 °C?",
+          "options": [
+            "It expands from 0 °C to 4 °C and contracts above 4 °C",
+            "It expands steadily from 0 °C, with maximum density at 0 °C",
+            "It contracts steadily all the way from 0 °C to 80 °C",
+            "It contracts from 0 °C to 4 °C (maximum density at 4 °C) and expands above 4 °C"
+          ],
+          "correctIndex": 3,
+          "explanation": "On a volume–temperature graph the curve falls to a minimum at 4 °C and then rises. So water has its greatest density (1000 kg/m³) at 4 °C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.7a (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-12-8",
+          "prompt": "Why can fish and other aquatic life survive in a lake whose surface has frozen?",
+          "options": [
+            "Ice is a good conductor, so it keeps the lake warm",
+            "Water is densest at 0 °C and collects at the bottom",
+            "Water at 4 °C is densest and sinks to the bottom, so the bottom stays near 4 °C under the ice",
+            "Ice is denser than water, so it sinks and warms up"
+          ],
+          "correctIndex": 2,
+          "explanation": "As the lake cools, 4 °C water sinks. Colder water and ice (which is less dense) stay on top and insulate the lake, so the bottom stays near 4 °C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.7b (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-12-9",
+          "prompt": "A glass flask plus tube holds 1000 cm³ of oil at 25 °C. The temperature falls to 20 °C. The tube has cross-section 1 cm². Find the fall of the oil level in the tube. (Real expansivity of oil 5.4 × 10⁻⁴ /K; linear expansivity of glass 8.0 × 10⁻⁶ /K)",
+          "options": [
+            "2.58 cm",
+            "2.70 cm",
+            "2.82 cm",
+            "0.12 cm"
+          ],
+          "correctIndex": 0,
+          "explanation": "Oil contracts by 1000 × 5.4 × 10⁻⁴ × 5 = 2.70 cm³. The glass capacity also shrinks by 1000 × 3 × 8 × 10⁻⁶ × 5 = 0.12 cm³, which gives back some room to the oil. Net volume lost = 2.58 cm³, so the level falls 2.58 cm.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-12-10",
+          "prompt": "A gravity bottle with its liquid has mass 65 g at 30 °C. At 100 °C the bottle and the liquid left in it have mass 58 g. The glass alone has mass 30 g and linear expansivity 8 × 10⁻⁶ /K. Find the real expansivity of the liquid.",
+          "options": [
+            "3.57 × 10⁻³ /K",
+            "2.88 × 10⁻³ /K",
+            "3.60 × 10⁻² /K",
+            "3.60 × 10⁻³ /K"
+          ],
+          "correctIndex": 3,
+          "explanation": "Liquid at 30 °C = 35 g; liquid left at 100 °C = 28 g; expelled = 7 g. Apparent γ = 7/(28 × 70) = 3.57 × 10⁻³ /K. Real γ = apparent + γ_glass = 3.57 × 10⁻³ + 3 × 8 × 10⁻⁶ = 3.60 × 10⁻³ /K.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.9 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-12-11",
+          "prompt": "A square metal plate of side 15 cm and thickness 5 mm has linear expansivity 2.0 × 10⁻⁵ /K. It is heated from 25 °C to 80 °C. Find the increase in its volume.",
+          "options": [
+            "0.124 cm³",
+            "0.371 cm³",
+            "0.248 cm³",
+            "3.71 cm³"
+          ],
+          "correctIndex": 1,
+          "explanation": "V₀ = 15 × 15 × 0.5 = 112.5 cm³. γ = 3α = 6 × 10⁻⁵ /K. ΔV = V₀γΔθ = 112.5 × 6 × 10⁻⁵ × 55 = 0.371 cm³. (The book leaves out the minus sign of the exponent in α.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.10 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-12-12",
+          "prompt": "A copper cylinder is 6 cm long and 3 cm in diameter at 30 °C (α = 1.7 × 10⁻⁵ /K). What is its length at 85 °C?",
+          "options": [
+            "6.0560 cm",
+            "6.0056 cm",
+            "6.0006 cm",
+            "5.9944 cm"
+          ],
+          "correctIndex": 1,
+          "explanation": "L = 6[1 + 1.7 × 10⁻⁵ × 55] = 6 × 1.000935 = 6.0056 cm.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.11a (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-12-13",
+          "prompt": "For the same copper cylinder, what is the area of one end at 85 °C?",
+          "options": [
+            "7.069 cm²",
+            "7.088 cm²",
+            "7.075 cm²",
+            "7.082 cm²"
+          ],
+          "correctIndex": 3,
+          "explanation": "A₀ = π(1.5)² = 7.069 cm². Area expansion uses 2α: A = A₀(1 + 2αΔθ) = 7.069 × (1 + 2 × 1.7 × 10⁻⁵ × 55) = 7.069 × 1.001870 = 7.082 cm².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.11b (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-12-14",
+          "prompt": "For the same copper cylinder, what is its volume at 85 °C?",
+          "options": [
+            "42.53 cm³",
+            "42.41 cm³",
+            "42.45 cm³",
+            "42.77 cm³"
+          ],
+          "correctIndex": 0,
+          "explanation": "V₀ = π(1.5)² × 6 = 42.41 cm³. V = V₀(1 + 3αΔθ) = 42.41 × (1 + 3 × 1.7 × 10⁻⁵ × 55) = 42.41 × 1.002805 = 42.53 cm³.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.11c (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-12-15",
+          "prompt": "An iron ball of diameter 15.23 cm rests on a brass ring of internal diameter 15.00 cm at 20 °C. To what temperature must both be heated for the ball to pass through the ring? (α_iron = 1.2 × 10⁻⁵ /K, α_brass = 1.9 × 10⁻⁵ /K)",
+          "options": [
+            "About 2250 °C",
+            "About 520 °C",
+            "About 2270 °C",
+            "About 36 °C"
+          ],
+          "correctIndex": 2,
+          "explanation": "The ring hole expands like brass. Set 15.23(1 + 1.2 × 10⁻⁵θ) = 15.00(1 + 1.9 × 10⁻⁵θ): 0.23 = θ(2.85 × 10⁻⁴ − 1.83 × 10⁻⁴) = 1.02 × 10⁻⁴ θ, so θ = 2250 K and the final temperature is 20 + 2250 = 2270 °C. (This is unrealistic, since brass melts near 900 °C, but it is what the numbers give.) Note 2250 is the rise, not the final temperature.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.12 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-12-16",
+          "prompt": "What is the use of a thermostat in a gas cooker?",
+          "options": [
+            "To put off the heat",
+            "To increase the temperature",
+            "To decrease the temperature",
+            "To regulate (keep steady) the temperature"
+          ],
+          "correctIndex": 3,
+          "explanation": "A thermostat (often a bimetallic strip or similar device) switches the heat on and off to hold the temperature near a set value.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.13 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-12-17",
+          "prompt": "Which of these is a useful application of the expansion of solids?",
+          "options": [
+            "Making a rod shorter by heating it",
+            "A bimetallic strip in a thermostat or fire alarm",
+            "Adding no gaps between railway lines",
+            "Fitting a cold steel tyre to a cold wheel"
+          ],
+          "correctIndex": 1,
+          "explanation": "Different metals expand by different amounts, so a bimetallic strip bends when heated and can switch a circuit. Railway lines need gaps (not no gaps), and steel tyres are fitted by heating them so they expand.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.2a (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-12-18",
+          "prompt": "The resistance of a copper wire follows R = R₀[1 + α(θ − θ₀)] with α = 3.8 × 10⁻³ /K. If the resistance rises by 10%, what is the change in temperature?",
+          "options": [
+            "274 K",
+            "2.63 K",
+            "26.3 K",
+            "0.38 K"
+          ],
+          "correctIndex": 2,
+          "explanation": "1.1R₀ = R₀[1 + 3.8 × 10⁻³Δθ], so Δθ = 0.1/(3.8 × 10⁻³) = 26.3 K (also 26.3 °C, since a change of 1 K equals a change of 1 °C). The book adds 273 and prints 274.096 K, which is wrong: a temperature change needs no conversion to kelvin.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Example 12.11 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-15-6",
+          "prompt": "By how much must the pressure on a litre of water be raised to compress it by 0.10%? (bulk modulus of water 2.2 × 10⁹ Pa)",
+          "options": [
+            "2.2 × 10⁹ Pa",
+            "2.2 × 10³ Pa",
+            "2.2 × 10⁷ Pa",
+            "2.2 × 10⁶ Pa"
+          ],
+          "correctIndex": 3,
+          "explanation": "B = ΔP/(ΔV/V), so ΔP = B × (ΔV/V) = 2.2 × 10⁹ × 0.0010 = 2.2 × 10⁶ Pa.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.15 Exercise 5 (practice question, answer rechecked)"
         }
       ]
     },
@@ -1687,6 +2347,351 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-bk-14-1",
+          "prompt": "Heat flows up through the sea floor with temperature gradient 0.05 °C/m and average thermal conductivity 0.82 J/(m·s·°C). How much heat passes through each square metre of the Earth's surface per second?",
+          "options": [
+            "16.4 J",
+            "0.041 J (0.041 W/m²)",
+            "0.87 J",
+            "0.0041 J"
+          ],
+          "correctIndex": 1,
+          "explanation": "Heat per second per unit area = k × (dT/dx) = 0.82 × 0.05 = 0.041 W/m².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-2",
+          "prompt": "Copper, aluminium and brass slabs, each 10 cm long and 1 cm thick (same cross-section), are placed end to end with aluminium in the middle. The free ends of copper and brass are held at 120 °C and 10 °C. Take k = 397, 238 and 109 W/m·K for Cu, Al and brass. What is the temperature of the copper–aluminium interface?",
+          "options": [
+            "83.3 °C",
+            "90.0 °C",
+            "102.6 °C",
+            "73.5 °C"
+          ],
+          "correctIndex": 2,
+          "explanation": "Same L and A, so R is proportional to 1/k. ΣL/k ∝ 1/397 + 1/238 + 1/109 = 0.015895. The temperature drop across copper = 110 × (1/397)/0.015895 = 17.4 °C, so the interface is at 120 − 17.4 = 102.6 °C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.2a (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-3",
+          "prompt": "Using the slabs of the last question (k = 397, 238, 109 W/m·K), what is the temperature of the aluminium–brass interface?",
+          "options": [
+            "73.5 °C",
+            "46.7 °C",
+            "102.6 °C",
+            "65.0 °C"
+          ],
+          "correctIndex": 0,
+          "explanation": "The drop across aluminium = 110 × (1/238)/0.015895 = 29.1 °C. So the interface is at 102.6 − 29.1 = 73.5 °C (the remaining 63.5 °C drop is across the brass).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.2b (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-4",
+          "prompt": "One end of a 50 cm aluminium rod of diameter 5 cm is at 600 °C and the other at 40 °C. Heat flows along the rod at 150 kcal/hr (1 kcal = 4186 J). Calculate the thermal conductivity of this aluminium.",
+          "options": [
+            "79 W/m·K",
+            "19.8 W/m·K",
+            "158 W/m·K",
+            "0.79 W/m·K"
+          ],
+          "correctIndex": 0,
+          "explanation": "H = 150 × 4186/3600 = 174 W. A = π(0.025)² = 1.96 × 10⁻³ m². k = HL/(AΔT) = 174 × 0.5/(1.96 × 10⁻³ × 560) = 79 W/m·K. (Real aluminium is about 200; the book data give 79. Using the diameter as the radius gives 19.8.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-5",
+          "prompt": "A glass window 0.50 cm thick, 2.0 m by 1.0 m, has −10 °C outside and 20 °C inside. Taking k = 0.8 W/m·K for glass, find the rate of conduction of heat through it.",
+          "options": [
+            "960 W",
+            "96,000 W",
+            "9600 W",
+            "1920 W"
+          ],
+          "correctIndex": 2,
+          "explanation": "H = kAΔT/L = 0.8 × 2.0 × 30/0.005 = 9600 W. Change 0.50 cm to 0.005 m first.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.4a (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-6",
+          "prompt": "For the same window (H = 9600 W), how much heat flows through it in 1.0 hour?",
+          "options": [
+            "3.46 × 10⁶ J",
+            "3.46 × 10⁷ J",
+            "9.6 × 10³ J",
+            "5.76 × 10⁵ J"
+          ],
+          "correctIndex": 1,
+          "explanation": "Q = Ht = 9600 × 3600 = 3.46 × 10⁷ J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.4b (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-7",
+          "prompt": "A picnic box has total wall area 0.80 m², wall thickness 0.02 m and wall conductivity 0.010 W/m·K. It is full of ice at 0 °C and the outside wall is at 30 °C. What is the rate of heat flow into the box?",
+          "options": [
+            "1.2 W",
+            "120 W",
+            "0.12 W",
+            "12 W"
+          ],
+          "correctIndex": 3,
+          "explanation": "H = kAΔT/L = 0.010 × 0.80 × 30/0.02 = 12 W. (The book prints the area as 80 cm²; its answers only fit 0.80 m².)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.6a (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-8",
+          "prompt": "For the same picnic box (H = 12 W), what mass of ice melts in one day? (L_f = 3.34 × 10⁵ J/kg)",
+          "options": [
+            "31 kg",
+            "0.31 kg",
+            "3.1 kg",
+            "3.1 g"
+          ],
+          "correctIndex": 2,
+          "explanation": "Heat in one day = 12 × 86,400 = 1.04 × 10⁶ J. m = Q/L_f = 1.04 × 10⁶/3.34 × 10⁵ = 3.1 kg.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.6b (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-9",
+          "prompt": "A steel bar 0.10 m long (k = 50.2 W/m·K) is welded end to end to a copper bar 0.20 m long (k = 385 W/m·K). Each bar has a square cross-section 0.020 m on a side, and the sides are perfectly insulated. The free end of the steel is at 100 °C and the free end of the copper at 0 °C. Find the total rate of heat flow.",
+          "options": [
+            "15.9 W",
+            "97.1 W",
+            "6.28 W",
+            "100 W"
+          ],
+          "correctIndex": 0,
+          "explanation": "A = 4 × 10⁻⁴ m². R_steel = L/(kA) = 0.10/(50.2 × 4 × 10⁻⁴) = 4.98 K/W. R_copper = 0.20/(385 × 4 × 10⁻⁴) = 1.30 K/W. In series R = 6.28 K/W and H = 100/6.28 = 15.9 W. (The book prints the steel length as 0.01 m, but 15.9 W needs 0.10 m.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.7a (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-10",
+          "prompt": "For the bars of the last question (R_steel = 4.98 K/W, R_copper = 1.30 K/W, H = 15.9 W), what is the temperature at the junction?",
+          "options": [
+            "79.3 °C",
+            "50.0 °C",
+            "66.7 °C",
+            "20.7 °C"
+          ],
+          "correctIndex": 3,
+          "explanation": "Temperature drop across the steel = H × R_steel = 15.9 × 4.98 = 79.3 °C. Junction = 100 − 79.3 = 20.7 °C (most of the drop is in the steel, which has the higher resistance).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.7b (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-11",
+          "prompt": "The same steel bar and copper bar are now separated, and one end of each is held at 100 °C and the other end at 0 °C. What is the total rate of heat flow in the two bars? (R_steel = 4.98 K/W, R_copper = 1.30 K/W)",
+          "options": [
+            "15.9 W",
+            "97.1 W",
+            "6.28 W",
+            "20.1 W"
+          ],
+          "correctIndex": 1,
+          "explanation": "Now the bars are in parallel with the same ΔT = 100 K. H = 100/4.98 + 100/1.30 = 20.1 + 77.0 = 97.1 W. (The book refers to question \"14.2\" but means the bars of 14.7.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-12",
+          "prompt": "A human body has surface area 1.20 m² and surface temperature 30 °C, with emissivity about 1. Find the total rate at which it radiates energy (σ = 5.67 × 10⁻⁸ W/m²K⁴, use T = 303 K).",
+          "options": [
+            "About 72 W",
+            "About 5.7 × 10² W",
+            "About 7.2 × 10² W",
+            "About 1.9 × 10⁴ W"
+          ],
+          "correctIndex": 1,
+          "explanation": "H = eσAT⁴ = 1 × 5.67 × 10⁻⁸ × 1.20 × 303⁴ = 5.67 × 10⁻⁸ × 1.20 × 8.43 × 10⁹ = 573 W.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.9a (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-13",
+          "prompt": "The same body (1.20 m², e = 1, skin at 30 °C) is in surroundings at 20 °C. What is the net rate of heat loss by radiation?",
+          "options": [
+            "573 W",
+            "7.2 W",
+            "144 W",
+            "72 W"
+          ],
+          "correctIndex": 3,
+          "explanation": "H_net = eσA(T⁴ − T_s⁴) = 5.67 × 10⁻⁸ × 1.20 × (303⁴ − 293⁴) = 5.67 × 10⁻⁸ × 1.20 × 1.06 × 10⁹ = 72 W.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.9b (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-14",
+          "prompt": "A thin square steel plate, 0.10 m on a side, is heated in a forge to 800 °C. Its emissivity is 0.60. Taking both faces into account (ignore the edges), what is the total rate of radiation? (σ = 5.67 × 10⁻⁸ W/m²K⁴)",
+          "options": [
+            "About 9.0 × 10² W",
+            "About 4.5 × 10² W",
+            "About 2.8 × 10² W",
+            "About 9.0 × 10⁴ W"
+          ],
+          "correctIndex": 0,
+          "explanation": "A = 2 × 0.10 × 0.10 = 0.020 m² and T = 1073 K. H = 0.60 × 5.67 × 10⁻⁸ × 0.020 × 1073⁴ = 902 W. Using one face gives 451 W; using 800 as the kelvin value gives 278 W.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.10 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-15",
+          "prompt": "A tungsten filament rated at 1 kW has diameter 4 × 10⁻⁴ m and length 0.4 m. Its emissivity is 0.25. Find its operating temperature (surface area = πdL, σ = 5.67 × 10⁻⁸ W/m²K⁴).",
+          "options": [
+            "About 612 K",
+            "About 3.4 × 10² K",
+            "About 3.4 × 10³ K",
+            "About 1.9 × 10³ K"
+          ],
+          "correctIndex": 2,
+          "explanation": "A = π × 4 × 10⁻⁴ × 0.4 = 5.03 × 10⁻⁴ m². T⁴ = P/(eσA) = 1000/(0.25 × 5.67 × 10⁻⁸ × 5.03 × 10⁻⁴) = 1.40 × 10¹⁴, so T = 3440 K. This is a sensible white-hot filament temperature (tungsten melts at about 3700 K).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.11 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-16",
+          "prompt": "A spherical body of diameter 4 cm is kept at 527 °C and radiates as an ideal black body. What power does it radiate? (The book prints 5.27 °C by mistake.)",
+          "options": [
+            "About 29 W",
+            "About 470 W",
+            "About 230 W",
+            "About 117 W"
+          ],
+          "correctIndex": 3,
+          "explanation": "T = 527 + 273 = 800 K. A = 4π(0.02)² = 5.03 × 10⁻³ m². P = σAT⁴ = 5.67 × 10⁻⁸ × 5.03 × 10⁻³ × 800⁴ = 117 W. (The book prints the unit as Pa; power is in W. Using the diameter as the radius gives about 470 W.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.12 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-17",
+          "prompt": "A room has a pine ceiling 3.0 m × 5.0 m and 2.0 cm thick, with a layer of glass wool 6.0 cm thick above it. Inside is 20 °C and the attic is 8.0 °C. Take k = 0.11 W/m·K for pine and 0.040 W/m·K for glass wool. How much energy does the glass wool save in 1.0 hour?",
+          "options": [
+            "About 3.6 × 10⁶ J",
+            "About 3.2 × 10⁶ J",
+            "About 3.9 × 10⁵ J",
+            "About 8.8 × 10² J"
+          ],
+          "correctIndex": 1,
+          "explanation": "A = 15 m², ΔT = 12 K. Without wool: H = kAΔT/L = 0.11 × 15 × 12/0.02 = 990 W. With wool the layers are in series: R per unit area = 0.02/0.11 + 0.06/0.04 = 0.182 + 1.5 = 1.682, H = 15 × 12/1.682 = 107 W. Saved = 883 W, which in 3600 s is 3.2 × 10⁶ J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.13a (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-18",
+          "prompt": "For the same ceiling, what fraction of the heat loss is saved by adding the glass wool?",
+          "options": [
+            "About 11%",
+            "About 50%",
+            "About 89% (the book says about 90%)",
+            "About 99%"
+          ],
+          "correctIndex": 2,
+          "explanation": "Saved/original = 883/990 = 0.89. Equivalently the resistance rises from 0.182 to 1.682 (nine times larger), so the heat flow falls to about 1/9, a saving of about 89%.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.13b (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-19",
+          "prompt": "Skin of emissivity 0.70 and exposed area 0.27 m² is at 37 °C. The air is at 20 °C. What net energy is radiated per second? (σ = 5.67 × 10⁻⁸ W/m²K⁴)",
+          "options": [
+            "About 20 W (a net loss of 20 J/s)",
+            "About 29 W",
+            "About 140 W",
+            "About 3.2 W"
+          ],
+          "correctIndex": 0,
+          "explanation": "H = eσA(T⁴ − T_s⁴) = 0.70 × 5.67 × 10⁻⁸ × 0.27 × (310⁴ − 293⁴) = 20 W lost by the skin.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.14 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-20",
+          "prompt": "The warming of the atmosphere involves which mode of heat transfer?",
+          "options": [
+            "All of them: conduction, convection and radiation",
+            "Conduction only",
+            "Convection only",
+            "Radiation only"
+          ],
+          "correctIndex": 0,
+          "explanation": "The ground is warmed by the Sun (radiation), air touching the ground gains heat by conduction, and the warm air then rises and spreads the heat by convection.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.15 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-21",
+          "prompt": "Water is a poor conductor of heat. Why can a pot of water still be heated quickly all through?",
+          "options": [
+            "Water conducts heat well when it is hot",
+            "Radiation from the pot heats every layer equally",
+            "Heating from below sets up convection currents that carry heat through the whole pot",
+            "The pot walls pass heat to the centre of the water by conduction"
+          ],
+          "correctIndex": 2,
+          "explanation": "Hot water at the bottom expands, becomes less dense and rises, while cooler water sinks. This circulation (convection) spreads heat much faster than conduction can.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.16 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-22",
+          "prompt": "By Newton's law of cooling the rate of heat loss is proportional to the temperature difference with the surroundings. Will hot coffee stay hotter longer if cream (cooler than the coffee) is added right away or just before drinking?",
+          "options": [
+            "If the cream is added just before drinking, because the coffee keeps its high temperature difference",
+            "If the cream is added right away, because the smaller temperature difference then makes the coffee lose heat more slowly",
+            "It makes no difference, since the same amount of cream is added",
+            "If the cream is added just before drinking, because cream stops heat loss by radiation"
+          ],
+          "correctIndex": 1,
+          "explanation": "Adding cream at once lowers the coffee temperature immediately, so ΔT with the room is smaller and the cooling rate is smaller for the rest of the time. Waiting keeps the difference large, so the coffee loses heat faster for longer.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.17 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-14-23",
+          "prompt": "Why can you put a hand into a hot oven without harm for a short time, but a hot pan in the oven burns your hand at once?",
+          "options": [
+            "The air in the oven is cooler than the pan because it is not heated",
+            "Air and metal have the same thermal conductivity but the pan is brighter",
+            "Metal radiates heat but air does not",
+            "Metal is a much better conductor than air and has a large heat capacity, so it delivers heat to the skin much faster"
+          ],
+          "correctIndex": 3,
+          "explanation": "Both are at the same temperature, but air is a poor conductor with low density, so little heat reaches the hand per second. The metal pan conducts heat into the skin quickly.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.18 (practice question, answer rechecked)"
         }
       ]
     },
@@ -1972,6 +2977,51 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-bk-13-7",
+          "prompt": "The density of a gas is 1.775 kg/m³ at 300 K and 10⁵ N/m². Its specific heat capacity at constant pressure is 846 J/kg·K. Find γ = c_p/c_v.",
+          "options": [
+            "1.29",
+            "1.40",
+            "1.67",
+            "0.78"
+          ],
+          "correctIndex": 0,
+          "explanation": "Specific gas constant r = P/(ρT) = 10⁵/(1.775 × 300) = 187.8 J/kg·K. c_v = c_p − r = 846 − 187.8 = 658.2. γ = 846/658.2 = 1.285 ≈ 1.29.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.13 Exercise 13.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-13-12",
+          "prompt": "An ideal gas fills a 1000 cm³ container at 20.0 °C and a pressure of 1.00 × 10⁴ N/m². How many moles of gas are there? (R = 8.31 J/mol·K)",
+          "options": [
+            "4.10 × 10⁻³ mol",
+            "4.10 × 10⁻² mol",
+            "4.10 × 10³ mol",
+            "1.00 × 10⁻³ mol"
+          ],
+          "correctIndex": 0,
+          "explanation": "V = 1000 cm³ = 1.0 × 10⁻³ m³ and T = 293.15 K. n = PV/(RT) = (10⁴ × 10⁻³)/(8.31 × 293.15) = 4.10 × 10⁻³ mol. (Leaving V in cm³ gives a huge wrong value.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.13 Exercise 13.10a (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-13-13",
+          "prompt": "How many molecules are in the container of the last question? (n = 4.10 × 10⁻³ mol, N_A = 6.02 × 10²³ /mol)",
+          "options": [
+            "2.47 × 10²²",
+            "2.47 × 10²⁰",
+            "2.47 × 10²¹",
+            "6.02 × 10²³"
+          ],
+          "correctIndex": 2,
+          "explanation": "N = nN_A = 4.10 × 10⁻³ × 6.02 × 10²³ = 2.47 × 10²¹ molecules.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.13 Exercise 13.10b (practice question, answer rechecked)"
         }
       ]
     },
@@ -2418,6 +3468,171 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-bk-13-1",
+          "prompt": "A Carnot engine has its cold reservoir at 7 °C and an efficiency of 50%. By how many degrees must the hot reservoir temperature be raised to make the efficiency 70%?",
+          "options": [
+            "373 K (373 °C)",
+            "933 K",
+            "560 K",
+            "187 K"
+          ],
+          "correctIndex": 0,
+          "explanation": "T_C = 280 K. η = 1 − T_C/T_H gives T_H = 280/0.5 = 560 K for 50% and 280/0.3 = 933 K for 70%. Increase = 933 − 560 = 373 K.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.13 Exercise 13.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-13-2",
+          "prompt": "Find the efficiency of a Carnot engine working between the steam point and the ice point.",
+          "options": [
+            "26.8%",
+            "73.2%",
+            "36.6%",
+            "100%"
+          ],
+          "correctIndex": 0,
+          "explanation": "η = 1 − T_C/T_H = 1 − 273/373 = 0.268, so 26.8%. (The book prints 26.81%.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.13 Exercise 13.2 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-13-3",
+          "prompt": "A heat engine has half the thermal efficiency of a Carnot engine working between 100 °C and 375 °C. What is the thermal efficiency of the engine?",
+          "options": [
+            "42.4%",
+            "50%",
+            "21.2%",
+            "78.8%"
+          ],
+          "correctIndex": 2,
+          "explanation": "Carnot η = 1 − 373/648 = 0.424. The engine has half of this: 0.212 = 21.2%.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.13 Exercise 13.3a (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-13-4",
+          "prompt": "The engine of the last question takes in heat at 50 kW. At what rate does it exhaust heat?",
+          "options": [
+            "10.6 kW",
+            "39.4 kW",
+            "21.2 kW",
+            "28.8 kW"
+          ],
+          "correctIndex": 1,
+          "explanation": "Work output = 0.212 × 50 = 10.6 kW. Exhaust = 50 − 10.6 = 39.4 kW.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.13 Exercise 13.3b (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-13-5",
+          "prompt": "A refrigerator takes heat from its cold inside at 7.5 kW while the work done on it is at a rate of 2.5 kW. At what rate is heat given out to the kitchen?",
+          "options": [
+            "5 kW",
+            "7.5 kW",
+            "3 kW",
+            "10 kW"
+          ],
+          "correctIndex": 3,
+          "explanation": "Heat out = heat taken in + work = 7.5 + 2.5 = 10 kW (energy is conserved).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.13 Exercise 13.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-13-6",
+          "prompt": "Air in a bicycle pump at 300 K is compressed adiabatically until its pressure rises from 14.7 to 24.5 (same units). Find its temperature. (C_p = 7R/2, so γ = 7/5)",
+          "options": [
+            "500 K",
+            "323 K",
+            "347 K",
+            "387 K"
+          ],
+          "correctIndex": 2,
+          "explanation": "For an adiabatic change T₂ = T₁(P₂/P₁)^((γ−1)/γ) = 300 × (24.5/14.7)^(2/7) = 300 × 1.157 = 347 K. Only the pressure ratio matters.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.13 Exercise 13.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-13-8",
+          "prompt": "A liquid of volume 10 m³ is heated at a constant pressure of 10 atm and expands to 10.2 m³. The heat supplied is 100 kcal. Find the change in internal energy (1 atm = 1.013 × 10⁵ N/m², 1 cal = 4.186 J).",
+          "options": [
+            "6.2 × 10⁵ J",
+            "4.19 × 10⁵ J",
+            "2.03 × 10⁵ J",
+            "2.16 × 10⁵ J"
+          ],
+          "correctIndex": 3,
+          "explanation": "Q = 10⁵ × 4.186 = 4.186 × 10⁵ J. W = PΔV = 10 × 1.013 × 10⁵ × 0.2 = 2.026 × 10⁵ J. ΔU = Q − W = 2.16 × 10⁵ J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.13 Exercise 13.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-13-9",
+          "prompt": "A gas at 300 K and 1 atm is compressed isothermally from 0.50 litre to 0.25 litre. Find the work done on the surroundings by the gas, i.e. W = P₁V₁ ln(V₂/V₁) (1 atm = 1.013 × 10⁵ N/m²).",
+          "options": [
+            "−1.73 kJ",
+            "−35.1 J",
+            "+35.1 J",
+            "−50.7 J"
+          ],
+          "correctIndex": 1,
+          "explanation": "P₁V₁ = 1.013 × 10⁵ × 0.50 × 10⁻³ = 50.65 J. W = 50.65 × ln(0.5) = −35.1 J. The book answer −1.73 kJ is nRT ln(1/2) for exactly 1 mole (8.31 × 300 × ln 0.5), which does not match the data given (the tyre holds only about 0.02 mol).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.13 Exercise 13.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-13-10",
+          "prompt": "Air at 20 °C and 0.75 mHg is compressed isothermally to one third of its volume, then expanded adiabatically until its original volume returns (γ = 29.05/20.75 = 1.40). Find the final pressure.",
+          "options": [
+            "0.75 mHg",
+            "0.483 mHg",
+            "2.25 mHg",
+            "0.250 mHg"
+          ],
+          "correctIndex": 1,
+          "explanation": "After the isothermal step P = 3 × 0.75 = 2.25 mHg. In the adiabatic expansion the volume grows 3 times: P = 2.25 × (1/3)^1.4 = 2.25 × 0.2148 = 0.483 mHg.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.13 Exercise 13.9a (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-13-11",
+          "prompt": "For the same air (γ = 1.40, 293 K after the isothermal step), find the final temperature after the adiabatic expansion back to the original volume.",
+          "options": [
+            "293 K (20 °C)",
+            "98 K (−175 °C)",
+            "244 K (−29 °C)",
+            "189 K (about −84 °C)"
+          ],
+          "correctIndex": 3,
+          "explanation": "T = 293 × (1/3)^(γ−1) = 293 × (1/3)^0.4 = 293 × 0.644 = 189 K. An adiabatic expansion cools the gas.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.13 Exercise 13.9b (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-13-14",
+          "prompt": "A system absorbs 2400 cal of heat reversibly at a steady temperature of 273 K (for example ice melting at 0 °C). What is its entropy change?",
+          "options": [
+            "−8.8 cal/K",
+            "+0.11 cal/K",
+            "+6.6 × 10⁵ cal/K",
+            "+8.8 cal/K"
+          ],
+          "correctIndex": 3,
+          "explanation": "ΔS = Q/T = 2400/273 = +8.8 cal/K (about 36.8 J/K). Heat absorbed gives a positive entropy change. Do not divide T by Q.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.13 entropy example (tail) (practice question, answer rechecked)"
         }
       ]
     },
@@ -2658,6 +3873,96 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-bk-15-1",
+          "prompt": "A femur is approximately a circular rod of radius 2.0 cm. Taking Young's modulus of bone as 1.8 × 10¹⁰ N/m², what force is needed to stretch it by 0.010%?",
+          "options": [
+            "2.3 × 10⁶ N",
+            "2.3 × 10⁴ N",
+            "2.3 × 10³ N",
+            "2.3 × 10⁷ N"
+          ],
+          "correctIndex": 2,
+          "explanation": "0.010% = 1.0 × 10⁻⁴. A = π(0.020)² = 1.257 × 10⁻³ m². F = YA(ΔL/L₀) = 1.8 × 10¹⁰ × 1.257 × 10⁻³ × 1.0 × 10⁻⁴ = 2.3 × 10³ N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.15 Exercise 1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-15-2",
+          "prompt": "A steel wire 2.0 m long and 2.0 mm in diameter supports a 10 kg mass (g = 9.8 m/s²). What is the stress in the wire?",
+          "options": [
+            "3.1 × 10⁷ N/m²",
+            "7.8 × 10⁶ N/m²",
+            "3.1 × 10⁸ N/m²",
+            "98 N/m²"
+          ],
+          "correctIndex": 0,
+          "explanation": "F = 10 × 9.8 = 98 N. A = π(1.0 × 10⁻³)² = 3.14 × 10⁻⁶ m². Stress = F/A = 3.1 × 10⁷ N/m². (Using the diameter as the radius gives 7.8 × 10⁶.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.15 Exercise 2a (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-15-3",
+          "prompt": "For the same wire (stress 3.1 × 10⁷ N/m², length 2.0 m, Y = 2.0 × 10¹¹ N/m²), what is the elongation?",
+          "options": [
+            "1.6 × 10⁻⁴ m",
+            "3.1 × 10⁻³ m",
+            "6.2 × 10⁻⁶ m",
+            "3.1 × 10⁻⁴ m"
+          ],
+          "correctIndex": 3,
+          "explanation": "Strain = stress/Y = 3.1 × 10⁷/2.0 × 10¹¹ = 1.56 × 10⁻⁴. Elongation = strain × L = 1.56 × 10⁻⁴ × 2.0 = 3.1 × 10⁻⁴ m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.15 Exercise 2b (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-15-4",
+          "prompt": "A shear force of 2.0 × 10³ N acts on one face of an aluminium cube of side 15 cm. Taking the shear modulus of aluminium as 2.5 × 10¹⁰ N/m², find the sideways displacement x of the top face (S = (F/A)/(x/h)).",
+          "options": [
+            "3.6 × 10⁻⁶ m",
+            "5.3 × 10⁻⁷ m",
+            "5.3 × 10⁻⁵ m",
+            "8.9 × 10⁻² m"
+          ],
+          "correctIndex": 1,
+          "explanation": "A = 0.15² = 0.0225 m². Shear stress = 2000/0.0225 = 8.9 × 10⁴ N/m². Shear strain x/h = 8.9 × 10⁴/2.5 × 10¹⁰ = 3.6 × 10⁻⁶. x = 3.6 × 10⁻⁶ × 0.15 = 5.3 × 10⁻⁷ m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.15 Exercise 3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-15-7",
+          "prompt": "A 50 kg mass hangs from a wire 4 m long and 3 mm in diameter, with Young's modulus 7 × 10¹⁰ N/m² (g = 9.8 m/s²). Find the elongation.",
+          "options": [
+            "3.96 × 10⁻³ m",
+            "9.9 × 10⁻⁴ m",
+            "1.58 × 10⁻² m",
+            "3.96 × 10⁻⁶ m"
+          ],
+          "correctIndex": 0,
+          "explanation": "F = 490 N. A = π(1.5 × 10⁻³)² = 7.07 × 10⁻⁶ m². Elongation = FL/(AY) = 490 × 4/(7.07 × 10⁻⁶ × 7 × 10¹⁰) = 3.96 × 10⁻³ m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.15 Exercise 6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-12-19",
+          "prompt": "A wire 5 m long with circular cross-section of radius 1.4 mm is stretched by 2 mm by a tension of 110 N. Find the elastic energy stored per unit volume, using (1/2) × stress × strain.",
+          "options": [
+            "1.57 × 10³ J/m³",
+            "7.1 × 10³ J/m³",
+            "3.6 × 10³ J/m³",
+            "1.8 × 10⁷ J/m³"
+          ],
+          "correctIndex": 2,
+          "explanation": "A = π(1.4 × 10⁻³)² = 6.16 × 10⁻⁶ m². Stress = 110/A = 1.79 × 10⁷ N/m². Strain = 0.002/5 = 4.0 × 10⁻⁴. Energy per volume = ½ × 1.79 × 10⁷ × 4.0 × 10⁻⁴ = 3.6 × 10³ J/m³. (The book prints 1.57 kJ; the unit should be J/m³ and the value does not match its own hint. Forgetting the ½ gives 7.1 × 10³.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.3 (practice question, answer rechecked)"
         }
       ]
     },
@@ -3379,6 +4684,81 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy103-bk-15-5",
+          "prompt": "In a hydraulic garage lift the small piston has radius 5.0 cm and the large piston radius 15 cm. What force on the small piston lifts a car of weight 20,000 N on the large piston?",
+          "options": [
+            "6.7 × 10³ N",
+            "2.2 × 10³ N",
+            "1.8 × 10⁵ N",
+            "2.0 × 10⁴ N"
+          ],
+          "correctIndex": 1,
+          "explanation": "Pressure is equal: F₁/A₁ = F₂/A₂, so F₁ = F₂(r₁/r₂)² = 20,000 × (5/15)² = 20,000/9 = 2.2 × 10³ N. Use the ratio of areas (radius squared), not the ratio of radii.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.15 Exercise 4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-15-8",
+          "prompt": "Find the pressure 5 m below the surface of the ocean. Take the density as 1000 kg/m³, atmospheric pressure 1.013 × 10⁵ Pa and g = 9.8 m/s².",
+          "options": [
+            "4.9 × 10⁴ Pa",
+            "1.013 × 10⁵ Pa",
+            "1.50 × 10⁶ Pa",
+            "1.503 × 10⁵ Pa"
+          ],
+          "correctIndex": 3,
+          "explanation": "P = P_atm + ρgh = 1.013 × 10⁵ + 1000 × 9.8 × 5 = 1.013 × 10⁵ + 0.49 × 10⁵ = 1.503 × 10⁵ Pa. (The book prints the unit as kg/m³; pressure is in Pa.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.15 Exercise 7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-15-9",
+          "prompt": "An object of volume 4 × 10⁻⁴ m³ is completely immersed in a fluid and the fluid exerts an upward force (upthrust) of 0.7 N on it. Find the density of the fluid (g = 9.8 m/s²).",
+          "options": [
+            "1790 kg/m³",
+            "179 kg/m³",
+            "17.9 kg/m³",
+            "6000 kg/m³"
+          ],
+          "correctIndex": 1,
+          "explanation": "Upthrust = ρ_f V g, so ρ_f = 0.7/(4 × 10⁻⁴ × 9.8) = 178.6 kg/m³, about 179 kg/m³. (The book also says the fluid has density 5000 kg/m³, which contradicts its own answer, so that line was dropped.)",
+          "needsReview": true,
+          "reviewNote": "The book statement contradicts its own answer (it says the fluid density is 5000 kg/m³ and also asks for it). Question reworded around the book answer 178.57 kg/m³.",
+          "source": "UNIBEN General Physics textbook, Ch.15 Exercise 8 (reworded) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-15-10",
+          "prompt": "In a hydraulic lift the piston P₂ has diameter 50 cm and P₁ has diameter 10 cm. What force acts on P₂ when 1 N is applied to P₁?",
+          "options": [
+            "5 N",
+            "125 N",
+            "25 N",
+            "2.5 N"
+          ],
+          "correctIndex": 2,
+          "explanation": "F₂ = F₁(A₂/A₁) = F₁(d₂/d₁)² = 1 × (50/10)² = 25 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.15 Exercise 9 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-bk-15-11",
+          "prompt": "A solid sphere of density 2600 kg/m³ falls through water (viscosity 1.0 × 10⁻³ Pa·s, density 1000 kg/m³) at a terminal velocity of 1.25 × 10⁻⁴ m/s. Find its radius from r = √[9ηv/(2(ρ_s − ρ_f)g)] (g = 9.8 m/s²).",
+          "options": [
+            "6.0 × 10⁻⁶ m",
+            "3.6 × 10⁻¹¹ m",
+            "1.9 × 10⁻⁵ m",
+            "6.0 × 10⁻³ m"
+          ],
+          "correctIndex": 0,
+          "explanation": "r² = 9 × 10⁻³ × 1.25 × 10⁻⁴/(2 × 1600 × 9.8) = 1.125 × 10⁻⁶/31,360 = 3.59 × 10⁻¹¹ m². r = √(3.59 × 10⁻¹¹) = 5.99 × 10⁻⁶ m. (3.6 × 10⁻¹¹ is r², before taking the square root.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.15 Stokes example (tail) (practice question, answer rechecked)"
         }
       ]
     }

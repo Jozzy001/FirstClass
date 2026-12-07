@@ -3,7 +3,7 @@
 This gives you a working **Admin page** (student count, course chart, student list) without upgrading Firebase and without running any commands. Everything is done in the Firebase console in your browser.
 
 **What works:** seeing students and how the app is used.
-**What does NOT work on the free plan:** the **Reset password** and **Block** buttons (they need Cloud Functions, which need the paid plan). For forgotten passwords, students contact you on WhatsApp, as the login page says.
+**Reset password, Block, Delete and the Free/Paid switch** run on Vercel instead. Finish this guide, then follow `ADMIN_SETUP.md`.
 
 ---
 

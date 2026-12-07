@@ -13,6 +13,7 @@
 const BASE_KEY = 'fc_attempts_v1'
 const STUDIED_KEY = 'fc_studied_v1'
 const LESSON_KEY = 'fc_lessons_v1'
+const DAILY_KEY = 'fc_daily_v1'
 const BASE_DRAFT_PREFIX = 'fc_test_draft_v1_'
 const RECENT_PER_TOPIC = 5 // weak-topic accuracy looks at the latest N runs per topic
 
@@ -249,6 +250,10 @@ export function getActivity() {
     touch(courseCode, topicId, 'read', rec.at)
   }
   for (const t of data.tests) days.add(dayKey(t.takenAt))
+  for (const [day, rec] of Object.entries(readDaily())) {
+    days.add(day)
+    answeredByDay[day] = (answeredByDay[day] || 0) + (rec.total || 0)
+  }
   return { days, answeredByDay, last }
 }
 
@@ -297,6 +302,44 @@ export function recordExercise(courseCode, topicId, sectionId, index, choice, ok
   notify()
 }
 
+// ----- daily challenge -----
+// Stored as { "YYYY-MM-DD": { correct, total, at } }. The first result for a day is kept, so replaying the
+// same five questions can never earn extra XP.
+
+function readDaily() {
+  try {
+    const raw = window.localStorage.getItem(DAILY_KEY + suffix())
+    const data = raw ? JSON.parse(raw) : {}
+    return data && typeof data === 'object' ? data : {}
+  } catch {
+    return {}
+  }
+}
+
+export function getDaily() {
+  return readDaily()
+}
+
+/** Save today's daily challenge result (only the first result of a day is kept). */
+export function recordDaily(day, correct, total) {
+  const data = readDaily()
+  if (data[day]) return false
+  data[day] = { correct, total, at: new Date().toISOString() }
+  try {
+    window.localStorage.setItem(DAILY_KEY + suffix(), JSON.stringify(data))
+  } catch {
+    /* non-fatal */
+  }
+  notify()
+  return true
+}
+
+/** Everything the XP, level and badge calculations read (nothing is stored separately: it is all derived). */
+export function getGameData() {
+  const data = read()
+  return { tests: data.tests, topics: data.topics, studied: readStudied(), lessons: readLessons(), daily: readDaily() }
+}
+
 // ----- cloud sync support -----
 // The cloud copy is a plain snapshot of everything above. Merging only ever ADDS what is
 // missing on one side, so a student's results can never be lost by logging in on a second device.
@@ -312,14 +355,15 @@ export function exportProgress() {
     tests: [...data.tests].sort(byTime).slice(-MAX_TESTS),
     topics: [...data.topics].sort(byTime).slice(-MAX_TOPIC_RUNS),
     studied: readStudied(),
-    lessons: readLessons()
+    lessons: readLessons(),
+    daily: readDaily()
   }
 }
 
 /** Is there anything saved on this device for the current account? */
 export function hasProgress() {
   const p = exportProgress()
-  return p.tests.length + p.topics.length + Object.keys(p.studied).length + Object.keys(p.lessons).length > 0
+  return p.tests.length + p.topics.length + Object.keys(p.studied).length + Object.keys(p.lessons).length + Object.keys(p.daily).length > 0
 }
 
 /** Merge a cloud snapshot into this device. Returns true if the device gained anything. */
@@ -391,6 +435,23 @@ export function mergeProgress(remote) {
     changed = true
     try {
       window.localStorage.setItem(LESSON_KEY + suffix(), JSON.stringify(lessons))
+    } catch {
+      /* non-fatal */
+    }
+  }
+
+  const daily = readDaily()
+  let dailyChanged = false
+  for (const [day, rec] of Object.entries(remote.daily && typeof remote.daily === 'object' ? remote.daily : {})) {
+    if (!daily[day] && rec && typeof rec === 'object' && typeof rec.total === 'number') {
+      daily[day] = rec // the first result of a day wins, on any device
+      dailyChanged = true
+    }
+  }
+  if (dailyChanged) {
+    changed = true
+    try {
+      window.localStorage.setItem(DAILY_KEY + suffix(), JSON.stringify(daily))
     } catch {
       /* non-fatal */
     }

@@ -4,6 +4,357 @@
   "note": "Compiled from 3 past-paper sittings (June 2025, Sept 2024, Oct 2023). Organized by topic for the app. Every question has been checked: correctAnswer is filled in where the physics was verified by calculation; needsReview:true marks questions where the source transcription looked scrambled and the option values don't match any computed result confidently — these should not go live until double-checked against the physical paper.",
   "topics": [
     {
+      "id": "vectors",
+      "title": "Vectors — Scalars, Components and Addition",
+      "questions": [
+        {
+          "id": "phy101-bk-2-1",
+          "prompt": "If vector A is 40 m due south, which vector B is equal to A?",
+          "options": [
+            "B = 40 m due north",
+            "B = 40 m due east",
+            "B = 40 m due south",
+            "B = 20 m due south"
+          ],
+          "correctIndex": 2,
+          "explanation": "Equal vectors need the same magnitude and the same direction. Only 40 m due south matches A. (The size of A in the book is unreadable; 40 m is used here.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Example 2.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-2",
+          "prompt": "An ant is at x = 35 mm, y = 45 mm from the origin. What is the magnitude of its position vector R?",
+          "options": [
+            "57 mm",
+            "80 mm",
+            "28 mm",
+            "3250 mm"
+          ],
+          "correctIndex": 0,
+          "explanation": "|R| = √(35² + 45²) = √3250 = 57.0 mm. Adding 35 + 45 = 80 and leaving out the square root are the usual slips.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Example 2.2 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-3",
+          "prompt": "An ant is at x = 35 mm, y = 45 mm from the origin. What angle does its position vector make with the x-axis?",
+          "options": [
+            "38°",
+            "45°",
+            "128°",
+            "52°"
+          ],
+          "correctIndex": 3,
+          "explanation": "tan θ = Ry/Rx = 45/35 = 1.2857, so θ = tan⁻¹(1.2857) = 52.1°. Using 35/45 would give 38°, the angle with the y-axis.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Example 2.2 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-4",
+          "prompt": "Forces of 2 N, 4√3 N, 8 N, 2√3 N and 4 N act at A along AB, AC, AD, AE and AF of a regular hexagon ABCDEF (30° between successive forces). Find their resultant.",
+          "options": [
+            "20 N at 30° to AB",
+            "20 N at 60° to AB",
+            "10 N at 60° to AB",
+            "27.3 N at 60° to AB"
+          ],
+          "correctIndex": 1,
+          "explanation": "Rx = 2 + 6 + 4 + 0 − 2 = 10 N and Ry = 2√3 + 4√3 + 2√3 + 2√3 = 10√3 N. |R| = √(100 + 300) = 20 N and tan θ = √3, so θ = 60°.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Example 2.3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-5",
+          "prompt": "A particle has velocities 1 m/s, 2 m/s, 3√3 m/s and 4 m/s at 0°, 60°, 150° and 300° to the x-axis. Find the resultant velocity.",
+          "options": [
+            "1 m/s at 60° to the x-axis",
+            "2 m/s at 120° to the x-axis",
+            "1 m/s at 120° to the x-axis",
+            "1 m/s at 300° to the x-axis"
+          ],
+          "correctIndex": 2,
+          "explanation": "Rx = 1 + 1 − 4.5 + 2 = −0.5 and Ry = 0 + 1.732 + 2.598 − 3.464 = 0.866. |R| = √(0.25 + 0.75) = 1 m/s. Rx is negative and Ry positive, so θ = 180° − 60° = 120°.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Example 2.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-6",
+          "prompt": "Forces of 15p, 10p and 5p act on a particle in directions 120° apart. Find their resultant.",
+          "options": [
+            "5√3 p at 30° to the 15p force",
+            "5√3 p at 60° to the 15p force",
+            "10√3 p at 30° to the 15p force",
+            "30p along the 15p force"
+          ],
+          "correctIndex": 0,
+          "explanation": "Rx = 15p − 5p − 2.5p = 7.5p. Ry = 5√3 p − 2.5√3 p = 2.5√3 p. |R| = √(56.25 + 18.75) p = 5√3 p, and tan θ = 2.5√3/7.5 = √3/3, so θ = 30°.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Example 2.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-7",
+          "prompt": "Two forces of 2 N and 3 N act at a point at 60° to each other. What is the magnitude of the resultant?",
+          "options": [
+            "2.65 N",
+            "3.61 N",
+            "5.00 N",
+            "4.36 N"
+          ],
+          "correctIndex": 3,
+          "explanation": "R² = 3² + 2² + 2(3)(2)cos60° = 9 + 4 + 6 = 19, so R = 4.36 N. Using a minus sign gives √7 = 2.65 N, and leaving out the cross term gives √13 = 3.61 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Example 2.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-8",
+          "prompt": "Two forces of 2 N and 3 N act at a point at 60° to each other. What angle does the resultant make with the 2 N force?",
+          "options": [
+            "23.4°",
+            "36.6°",
+            "60.0°",
+            "30.0°"
+          ],
+          "correctIndex": 1,
+          "explanation": "sin α = 3 sin60°/4.36 = 0.596, so α = 36.6° from the 2 N force. The angle with the 3 N force is 60° − 36.6° = 23.4°.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Example 2.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-9",
+          "prompt": "A boy walks 20 m south, then 50 m at 30° north of west, then 30 m north. In what direction is his resultant displacement from his room?",
+          "options": [
+            "51.1° north of west",
+            "38.9° north of east",
+            "38.9° north of west",
+            "38.9° south of west"
+          ],
+          "correctIndex": 2,
+          "explanation": "Rx = −43.3 m and Ry = 35 m. tan φ = 35/43.3 = 0.808, so φ = 38.9° above the west direction. (The book leaves the direction as an assignment.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Example 2.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-10",
+          "prompt": "Two 12.0 N forces, F1 and F2, each make 37° with the x-axis, one pointing up-right and the other up-left. Find F1 + F2.",
+          "options": [
+            "14.4 N along +y",
+            "14.4 N along +x",
+            "7.22 N along +y",
+            "19.2 N along +x"
+          ],
+          "correctIndex": 0,
+          "explanation": "F1 = (9.58, 7.22) N and F2 = (−9.58, 7.22) N. The x parts cancel and the y parts add: 2 × 7.22 = 14.4 N along +y.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Example 2.8a (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-11",
+          "prompt": "Two 12.0 N forces: F1 at 27° above +x and F2 at 37° above −x (F2 = −9.58 i + 7.22 j N). What is the magnitude of F1 + F2?",
+          "options": [
+            "14.4 N",
+            "1.11 N",
+            "24 N",
+            "12.7 N"
+          ],
+          "correctIndex": 3,
+          "explanation": "F1 = (10.69, 5.45) N. Sum = (1.11, 12.67) N. |F1 + F2| = √(1.11² + 12.67²) = 12.7 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Example 2.8b (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-12",
+          "prompt": "F1 = (3.0 N) i − (3.0 N) j and F2 = (−6.0 N) i + (4.5 N) j act on a particle. What is the magnitude of the force F3 that makes the net force zero?",
+          "options": [
+            "4.5 N",
+            "3.4 N",
+            "3.0 N",
+            "6.7 N"
+          ],
+          "correctIndex": 1,
+          "explanation": "F3 = −F1 − F2 = (3.0, −1.5) N. |F3| = √(9 + 2.25) = 3.35 N ≈ 3.4 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Example 2.9 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-13",
+          "prompt": "F1 = (3.0 N) i − (3.0 N) j and F2 = (−6.0 N) i + (4.5 N) j act on a particle. What is the direction of the force F3 that makes the net force zero?",
+          "options": [
+            "26.6° above the +x axis",
+            "63.4° below the +x axis",
+            "26.6° below the +x axis",
+            "26.6° above the −x axis"
+          ],
+          "correctIndex": 2,
+          "explanation": "F3 = (3.0, −1.5) N. tan θ = −1.5/3.0 = −0.5, so θ = −26.6°, that is 26.6° below +x (the book rounds to 27°).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Example 2.9 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-14",
+          "prompt": "A boat sails 3 km east, then 5 km south-east, then a third leg so that it ends 8 km directly east of its start. What is the third leg?",
+          "options": [
+            "3.83 km at 67.5° north of east",
+            "5 km at 45° north of east",
+            "3.83 km at 22.5° north of east",
+            "8.0 km due north"
+          ],
+          "correctIndex": 0,
+          "explanation": "After two legs: (3 + 3.54, −3.54) = (6.54, −3.54) km. The third leg is (8 − 6.54, 3.54) = (1.46, 3.54) km, size 3.83 km, and tan θ = 3.54/1.46 gives 67.5° north of east.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Exercise 2.2 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-15",
+          "prompt": "Displacements A = (5i − 2k) m and B = (−3i + 4j + 6k) m are added. What is the magnitude of the resultant?",
+          "options": [
+            "4.0 m",
+            "12.0 m",
+            "36 m",
+            "6.0 m"
+          ],
+          "correctIndex": 3,
+          "explanation": "A + B = (2, 4, 4) m, so |A + B| = √(4 + 16 + 16) = 6.0 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Exercise 2.3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-16",
+          "prompt": "What is the resultant of two vectors, each of magnitude 10 m, with 120° between them?",
+          "options": [
+            "20 m, at 60° to each vector",
+            "10 m, at 60° to each vector",
+            "17.3 m, at 60° to each vector",
+            "14.1 m, at 45° to each vector"
+          ],
+          "correctIndex": 1,
+          "explanation": "R² = 10² + 10² + 2(10)(10)cos120° = 200 − 100 = 100, so R = 10 m. By symmetry it lies halfway between the vectors, 60° from each.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Exercise 2.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-17",
+          "prompt": "A lady drives 10 km north-west, then 40 km east, then 60 km south. What is her overall displacement from the start?",
+          "options": [
+            "62.3 km at 31.9° south of east",
+            "70.8 km at 48.4° south of east",
+            "62.3 km at 58.1° south of east",
+            "110 km at 58.1° south of east"
+          ],
+          "correctIndex": 2,
+          "explanation": "x = −7.07 + 40 = 32.93 km and y = 7.07 − 60 = −52.93 km. |R| = √(32.93² + 52.93²) = 62.3 km and tan θ = 52.93/32.93 gives 58.1° south of east.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Exercise 2.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-18",
+          "prompt": "A particle of mass 10 000 g is acted on by forces of 2 N, 4√2 N, 6 N and 8 N at 30°, 45°, 60° and 120° to a given direction. What is the magnitude of the resultant force?",
+          "options": [
+            "17.77 N",
+            "21.66 N",
+            "15.3 N",
+            "12.4 N"
+          ],
+          "correctIndex": 0,
+          "explanation": "Rx = 2cos30° + 4 + 6cos60° + 8cos120° = 1.732 + 4 + 3 − 4 = 4.73 N. Ry = 1 + 4 + 5.196 + 6.928 = 17.12 N. |R| = √(4.73² + 17.12²) = 17.77 N. (21.66 N is the sum of the sizes.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Exercise 2.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-19",
+          "prompt": "A particle of mass 10 000 g is acted on by a resultant force of 17.77 N. What is its acceleration?",
+          "options": [
+            "1777 m/s²",
+            "17.77 m/s²",
+            "0.1777 m/s²",
+            "1.777 m/s²"
+          ],
+          "correctIndex": 3,
+          "explanation": "Change the mass to kilograms first: 10 000 g = 10 kg. a = F/m = 17.77/10 = 1.777 m/s².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Exercise 2.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-20",
+          "prompt": "A particle is given displacements of 30 m north-east and 40 m north-west. What third displacement brings it back to the start?",
+          "options": [
+            "50 m at 81.9° east of south",
+            "50 m at 8.1° east of south",
+            "50 m at 8.1° west of south",
+            "70 m at 8.1° east of south"
+          ],
+          "correctIndex": 1,
+          "explanation": "The two given displacements add to (−7.07, 49.5) m. The third must be (7.07, −49.5) m, size 50 m, which is almost due south: tan φ = 7.07/49.5 gives 8.1° east of south. (The book prints 81.9°, which is the angle from the east axis.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Exercise 2.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-21",
+          "prompt": "Four forces of 8 N, 6 N, 2 N and 4 N act at a point O towards North, East, South and West respectively. Find the magnitude of the resultant.",
+          "options": [
+            "10.0 N",
+            "20.0 N",
+            "6.32 N",
+            "2.00 N"
+          ],
+          "correctIndex": 2,
+          "explanation": "North-south: 8 − 2 = 6 N north. East-west: 6 − 4 = 2 N east. |R| = √(6² + 2²) = √40 = 6.32 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Exercise 2.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-22",
+          "prompt": "Four forces of 8 N, 6 N, 2 N and 4 N act at a point towards North, East, South and West respectively. What is the direction of the resultant?",
+          "options": [
+            "71.6° north of east",
+            "18.4° north of east",
+            "71.6° north of west",
+            "36.9° north of east"
+          ],
+          "correctIndex": 0,
+          "explanation": "The resultant is 6 N north and 2 N east. tan θ = 6/2 = 3, so θ = 71.6° north of east.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Exercise 2.9 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-2-23",
+          "prompt": "An object moves 5.0 m north and then 3.0 m east. What are the distance travelled and the magnitude of the displacement?",
+          "options": [
+            "5.8 m, 8.0 m",
+            "8.0 m, 2.0 m",
+            "5.8 m, 5.8 m",
+            "8.0 m, 5.8 m"
+          ],
+          "correctIndex": 3,
+          "explanation": "Distance = 5.0 + 3.0 = 8.0 m. Displacement = √(5² + 3²) = √34 = 5.8 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.2 Exercise 2.10 (practice question, answer rechecked)"
+        }
+      ]
+    },
+    {
       "id": "kinematics",
       "title": "Kinematics — Motion in a Straight Line",
       "questions": [
@@ -315,18 +666,18 @@
         },
         {
           "id": "phy101-kin-24",
-          "prompt": "A particle has velocities of 1 m/s, 2 m/s, √3 m/s and 4 m/s inclined at angles of 0°, 60°, 150° and 300° respectively to an axis. Find the resultant velocity in magnitude and direction.",
+          "prompt": "A particle has velocities of 1 m/s, 2 m/s, 3√3 m/s and 4 m/s inclined at angles of 0°, 60°, 150° and 300° respectively to an axis. Find the resultant velocity in magnitude and direction.",
           "options": [
-            "8 m/s, 120°",
+            "1 m/s, 120°",
             "2 m/s, 120°",
             "1 m/s, 60°",
             "2 m/s, 60°"
           ],
-          "correctIndex": 1,
-          "explanation": "Resolving each velocity into x,y components at its given angle and summing gives a resultant of approximately 2 m/s at 120°.",
+          "correctIndex": 0,
+          "explanation": "Add the x parts: 1 + 2cos60° + 3√3 cos150° + 4cos300° = 1 + 1 − 4.5 + 2 = −0.5. Add the y parts: 2sin60° + 3√3 sin150° + 4sin300° = 1.732 + 2.598 − 3.464 = 0.866. The resultant is √(0.5² + 0.866²) = 1 m/s, at tan⁻¹(0.866/−0.5), which is 120° (second quadrant).",
           "source": "PHY101&103 Oct 2023 (compendium, verified answer key)",
-          "needsReview": true,
-          "reviewNote": "Components of the given velocities sum to about 2.6 m/s at about -19 deg, which matches neither the printed key (1 m/s, 120 deg) nor the earlier keyed option. Needs the original paper."
+          "needsReview": false,
+          "reviewNote": null
         },
         {
           "id": "phy101-kin-25",
@@ -337,10 +688,10 @@
             "7m, 5m",
             "8m, 5m"
           ],
-          "correctIndex": 1,
-          "explanation": "Distance travelled = 4+3 = 7m (path length). Displacement magnitude via Pythagorean resultant of the two legs.",
-          "needsReview": true,
-          "reviewNote": "My direct calculation with the stated 4.0m and 3.0m gives displacement=5m exactly (classic 3-4-5 triangle), but the answer key selects 5.8m. Worth checking if the original numbers were slightly different.",
+          "correctIndex": 2,
+          "explanation": "Distance travelled is the path length: 4 + 3 = 7 m. Displacement is the straight line from start to finish: √(4² + 3²) = 5 m (the 3-4-5 triangle).",
+          "needsReview": false,
+          "reviewNote": null,
           "source": "PHY101&103 Oct 2023 (compendium, verified answer key)"
         },
         {
@@ -371,6 +722,1161 @@
           "correctIndex": 0,
           "explanation": "Time to reach max height = 2.0s (half of 4.0s total flight time). At max height, velocity = 0: u = gt = 10×2 = 20 m/s.",
           "source": "PHY101&103 Oct 2023 (compendium, verified answer key)"
+        },
+        {
+          "id": "phy101-bk-1-1",
+          "prompt": "Convert 648 km to miles (1 km = 0.621 mi).",
+          "options": [
+            "1043 mi",
+            "40.2 mi",
+            "402 mi",
+            "4020 mi"
+          ],
+          "correctIndex": 2,
+          "explanation": "648 km × (0.621 mi / 1 km) = 402 mi. Dividing by 0.621 would give 1043 mi, which is the wrong way round.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.1 Example 1.3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-1-2",
+          "prompt": "Express a velocity of 60 mi/h in ft/s (1 mi = 5280 ft, 1 h = 3600 s).",
+          "options": [
+            "88 ft/s",
+            "316 800 ft/s",
+            "26.8 ft/s",
+            "40.9 ft/s"
+          ],
+          "correctIndex": 0,
+          "explanation": "60 × 5280 ft / 3600 s = 88 ft/s. Forgetting to divide by 3600 gives 316 800.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.1 Example 1.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-1-3",
+          "prompt": "x is a distance, u and v are velocities, a is an acceleration and t is a time. Which equation is dimensionally correct?",
+          "options": [
+            "x = ut + at³",
+            "v² = u² + 2at",
+            "x = at + vt²",
+            "v² = u² + 2ax"
+          ],
+          "correctIndex": 3,
+          "explanation": "In v² = u² + 2ax every term has dimension L²T⁻². In x = ut + at³ the term at³ is LT, not L. In v² = u² + 2at the term 2at is LT⁻¹. In x = at + vt² the terms are LT⁻¹ and LT.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.1 Example 1.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-1-4",
+          "prompt": "What is the dimension of angular momentum (I ω, with I = mr² and ω = 2πf = 1/T)?",
+          "options": [
+            "MLT⁻¹",
+            "ML²T⁻¹",
+            "ML²T⁻²",
+            "ML²T"
+          ],
+          "correctIndex": 1,
+          "explanation": "I = ML² and ω = T⁻¹, so I ω = ML²T⁻¹. The numbers 2 and π have no dimensions.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.1 Example 1.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-1-5",
+          "prompt": "Using F = Gm₁m₂/r², what is the dimension of the gravitational constant G?",
+          "options": [
+            "M⁻¹L³T⁻¹",
+            "ML³T⁻²",
+            "M⁻¹L³T⁻²",
+            "M⁻¹L²T⁻²"
+          ],
+          "correctIndex": 2,
+          "explanation": "G = Fr²/(m₁m₂) = (MLT⁻²)(L²)/M² = M⁻¹L³T⁻². The force has dimension MLT⁻², not MLT⁻¹.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.1 Example 1.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-1-6",
+          "prompt": "A car travels at 25 m/s. What is this speed in mi/h (1 mi = 1609 m)?",
+          "options": [
+            "About 56 mi/h",
+            "90 mi/h",
+            "15.5 mi/h",
+            "0.0155 mi/h"
+          ],
+          "correctIndex": 0,
+          "explanation": "25 m/s × (1 mi/1609 m) × (3600 s/1 h) = 55.9 mi/h, about 56 mi/h. (The 90 value is 25 × 3.6, which gives km/h, not mi/h.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.1 Example 1.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-1-7",
+          "prompt": "The volume of a sphere is given as V = πd³/4, where d is the diameter. Is the equation dimensionally correct?",
+          "options": [
+            "No, because π has a dimension",
+            "No, because V has dimension L²",
+            "No, because 4 has a dimension",
+            "Yes, both sides have dimension L³"
+          ],
+          "correctIndex": 3,
+          "explanation": "V has dimension L³. On the right, π and 4 have no dimension and d³ is L³, so the dimensions match. (The formula is not numerically correct: V = πd³/6.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.1 Exercise 1.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-1-8",
+          "prompt": "If x = gt²/2, where x is a length and t is a time, is it dimensionally correct, and what is the SI unit of g?",
+          "options": [
+            "Correct; m/s",
+            "Correct; m/s²",
+            "Not correct; m/s²",
+            "Correct; m·s²"
+          ],
+          "correctIndex": 1,
+          "explanation": "L = [g]T², so [g] = LT⁻², and the equation is consistent. The SI unit is m/s².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.1 Exercise 1.2 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-1-9",
+          "prompt": "In x = x₀ + vt, x and x₀ are lengths and v is a velocity. What is the dimension of the term vt, and is the equation dimensionally correct?",
+          "options": [
+            "LT⁻¹, so the equation is wrong",
+            "L², so the equation is wrong",
+            "L, so the equation is correct",
+            "LT, so the equation is correct"
+          ],
+          "correctIndex": 2,
+          "explanation": "vt = (LT⁻¹)(T) = L. All three terms have dimension L, so the equation is correct.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.1 Exercise 1.3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-1-10",
+          "prompt": "One student says V = √(2ax) is dimensionally correct, another says it is not. (a = acceleration, x = length, V = velocity.) Who is right?",
+          "options": [
+            "The first: √(2ax) has dimension LT⁻¹",
+            "The second: √(2ax) has dimension L²T⁻²",
+            "The second: √(2ax) has dimension LT⁻²",
+            "The second: √(2ax) has no dimension"
+          ],
+          "correctIndex": 0,
+          "explanation": "√((LT⁻²)(L)) = √(L²T⁻²) = LT⁻¹, the dimension of velocity. The number 2 has no dimension. (The equation is also true numerically, from v² = u² + 2as with u = 0.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.1 Exercise 1.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-1-11",
+          "prompt": "A car travels at a constant 15 m/s. How many miles does it cover in 1 h?",
+          "options": [
+            "54 mi",
+            "9.3 mi",
+            "540 mi",
+            "About 34 mi"
+          ],
+          "correctIndex": 3,
+          "explanation": "15 m/s × 3600 s = 54 000 m = 54 km. 54 000 m ÷ 1609 = 33.6 mi, or 54 × 0.621 = 33.5 mi. The 54 value is in km, not miles.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.1 Exercise 1.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-1-12",
+          "prompt": "Which of these has the same dimension as time? (x = length, a = acceleration, v = velocity)",
+          "options": [
+            "x/a",
+            "√(2x/a)",
+            "√(v/x)",
+            "vx"
+          ],
+          "correctIndex": 1,
+          "explanation": "√(L/(LT⁻²)) = √(T²) = T. The others: x/a = T², √(v/x) = T^(−1/2), vx = L²T⁻¹.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.1 Exercise 1.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-1-13",
+          "prompt": "The area of a room floor is 25 ft². How many m² is this? (1 ft² = 9.29 × 10⁻² m²)",
+          "options": [
+            "269 m²",
+            "7.62 m²",
+            "2.32 m²",
+            "0.232 m²"
+          ],
+          "correctIndex": 2,
+          "explanation": "25 × 0.0929 = 2.32 m². Dividing by 0.0929 would give 269. Using 0.305 (the length factor) gives 7.62, which is wrong for an area.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.1 Exercise 1.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-1-14",
+          "prompt": "What are the dimensions of the coefficient of friction and of viscosity?",
+          "options": [
+            "Dimensionless; ML⁻¹T⁻¹",
+            "MLT⁻²; ML⁻¹T⁻¹",
+            "Dimensionless; MLT⁻²",
+            "LT⁻¹; ML⁻¹T⁻²"
+          ],
+          "correctIndex": 0,
+          "explanation": "μ = F/N is a ratio of two forces, so it is dimensionless. From F = 6πηrv, η = F/(rv) = MLT⁻²/(L·LT⁻¹) = ML⁻¹T⁻¹.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.1 Exercise 1.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-3-1",
+          "prompt": "A car starts from rest and accelerates at 2 m/s² for 15 s, continues at a steady speed for 25 s, then decelerates to rest in 5 s. What is the total distance travelled?",
+          "options": [
+            "1125 m",
+            "975 m",
+            "1050 m",
+            "825 m"
+          ],
+          "correctIndex": 2,
+          "explanation": "Stage 1: ½(2)(15²) = 225 m, reaching 30 m/s. Stage 2: 30 × 25 = 750 m. Stage 3: ½(30)(5) = 75 m. Total = 1050 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.3 Exercise 3.1a (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-3-2",
+          "prompt": "A car starts from rest and accelerates at 2 m/s² for 15 s, continues at a steady speed for 25 s, then decelerates to rest in 5 s. What is the maximum velocity?",
+          "options": [
+            "30 m/s",
+            "15 m/s",
+            "25 m/s",
+            "45 m/s"
+          ],
+          "correctIndex": 0,
+          "explanation": "v = u + at = 0 + 2 × 15 = 30 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.3 Exercise 3.1b (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-3-3",
+          "prompt": "A car starts from rest and accelerates at 2 m/s² for 15 s, continues at a steady speed for 25 s, then decelerates to rest in 5 s. What is the average velocity for the whole journey?",
+          "options": [
+            "21.0 m/s",
+            "15.0 m/s",
+            "30.0 m/s",
+            "23.3 m/s"
+          ],
+          "correctIndex": 3,
+          "explanation": "Total distance 1050 m in 15 + 25 + 5 = 45 s: 1050/45 = 23.3 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.3 Exercise 3.1c (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-3-4",
+          "prompt": "A car starts from rest and accelerates at 2 m/s² for 15 s, continues at a steady speed for 25 s, then decelerates to rest in 5 s. How long does it take to cover two-thirds of the total distance?",
+          "options": [
+            "30.0 s",
+            "30.8 s",
+            "23.3 s",
+            "15.8 s"
+          ],
+          "correctIndex": 1,
+          "explanation": "Two-thirds of 1050 m = 700 m. The first 15 s cover 225 m. The remaining 475 m are at 30 m/s: 475/30 = 15.83 s. Total 30.8 s. (The book's 30.0 is two-thirds of the 45 s, which is not the same as two-thirds of the distance.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.3 Exercise 3.1d (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-3-5",
+          "prompt": "A body moves in the +x direction with x = 3t³ + 2t² + 4t + 5 (SI units). What is its velocity after 5 s?",
+          "options": [
+            "94 m/s",
+            "450 m/s",
+            "249 m/s",
+            "129 m/s"
+          ],
+          "correctIndex": 2,
+          "explanation": "v = dx/dt = 9t² + 4t + 4. At t = 5: 225 + 20 + 4 = 249 m/s. (450 is x itself at t = 5.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.3 Exercise 3.2 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-3-6",
+          "prompt": "A body moves in the +x direction with x = 3t³ + 2t² + 4t + 5 (SI units). What is its acceleration after 5 s?",
+          "options": [
+            "94 m/s²",
+            "249 m/s²",
+            "90 m/s²",
+            "22 m/s²"
+          ],
+          "correctIndex": 0,
+          "explanation": "a = dv/dt = 18t + 4. At t = 5: 90 + 4 = 94 m/s².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.3 Exercise 3.2 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-3-7",
+          "prompt": "A train approaching a terminus covers two successive stretches of 200 m in 10 s and 15 s with uniform retardation. What is its speed at the start of the first 200 m?",
+          "options": [
+            "20.0 m/s",
+            "13.3 m/s",
+            "26.7 m/s",
+            "22.7 m/s"
+          ],
+          "correctIndex": 3,
+          "explanation": "The average speeds are 20 m/s (at t = 5 s) and 13.33 m/s (at t = 17.5 s). a = (13.33 − 20)/12.5 = −0.533 m/s². u = 20 + 0.533 × 5 = 22.67 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.3 Exercise 3.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-3-8",
+          "prompt": "A train approaching a terminus covers two successive stretches of 200 m in 10 s and 15 s with uniform retardation. What total distance does it run, from the start of the first 200 m, before stopping?",
+          "options": [
+            "400 m",
+            "481.7 m",
+            "563 m",
+            "342 m"
+          ],
+          "correctIndex": 1,
+          "explanation": "With u = 22.67 m/s and a = −0.533 m/s², s = u²/(2|a|) = 513.8/1.0667 = 481.7 m. (The book prints 482.1 m.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.3 Exercise 3.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-3-9",
+          "prompt": "A ball is thrown upward at 12 m/s from the top of a building, with the starting point 24 m above the ground. A second ball is dropped from the same point, later, so that both hit the ground at the same time. How much later is the second ball dropped? (g = 10 m/s²)",
+          "options": [
+            "1.25 s",
+            "1.51 s",
+            "2.19 s",
+            "3.70 s"
+          ],
+          "correctIndex": 1,
+          "explanation": "First ball: −24 = 12t − 5t², so 5t² − 12t − 24 = 0 and t = 3.70 s. Dropped ball: 24 = 5t², t = 2.19 s. Delay = 3.70 − 2.19 = 1.51 s. (The book's 1.25 s does not follow from the data.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.3 Exercise 3.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-3-10",
+          "prompt": "Binoculars fall the last 12 m before the ground in 0.38 s. From what height were they dropped? (g = 9.8 m/s²)",
+          "options": [
+            "57 m",
+            "45 m",
+            "12 m",
+            "69 m"
+          ],
+          "correctIndex": 0,
+          "explanation": "For the last 12 m: 12 = v(0.38) + ½(9.8)(0.38²), so v = 29.7 m/s at the start of that stretch. It fell v²/2g = 45.1 m to reach that speed. Total height = 45.1 + 12 = 57 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.3 Exercise 3.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-3-11",
+          "prompt": "Two runners approach each other on a straight track at +4.50 m/s and −3.50 m/s when 100 m apart. How long until they meet?",
+          "options": [
+            "22.2 s",
+            "28.6 s",
+            "100 s",
+            "12.5 s"
+          ],
+          "correctIndex": 3,
+          "explanation": "They close the gap at 4.5 + 3.5 = 8.0 m/s, so t = 100/8.0 = 12.5 s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.3 Exercise 3.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-3-12",
+          "prompt": "Two runners approach each other on a straight track at +4.50 m/s and −3.50 m/s when 100 m apart. Where do they meet, measured from the starting point of the runner on the left?",
+          "options": [
+            "43.8 m",
+            "56.3 m",
+            "50.0 m",
+            "100 m"
+          ],
+          "correctIndex": 1,
+          "explanation": "The left runner moves 4.50 × 12.5 = 56.25 m, which is 56.3 m. The other runner moves 3.5 × 12.5 = 43.75 m from the right.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.3 Exercise 3.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-3-13",
+          "prompt": "A driver at 40 km/h sees a child 13 m ahead. His reaction time is 0.25 s and the car then decelerates at 8 m/s². What total distance does the car travel before stopping?",
+          "options": [
+            "7.7 m",
+            "2.8 m",
+            "10.5 m, so it stops before the child",
+            "18.2 m"
+          ],
+          "correctIndex": 2,
+          "explanation": "u = 40/3.6 = 11.11 m/s. Reaction distance = 11.11 × 0.25 = 2.78 m. Braking distance = u²/2a = 123.5/16 = 7.72 m. Total = 10.5 m, less than 13 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.3 Exercise 3.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-3-14",
+          "prompt": "One stone is thrown up from the ground at 20 m/s while another is dropped from a height at the same time. They collide 2 s after release. From what height was the second stone dropped? (g = 9.8 m/s²)",
+          "options": [
+            "40 m",
+            "20.4 m",
+            "19.6 m",
+            "60.4 m"
+          ],
+          "correctIndex": 0,
+          "explanation": "After 2 s the first stone is at 20(2) − ½(9.8)(4) = 20.4 m. The second has fallen 19.6 m, so h − 19.6 = 20.4 and h = 40 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.3 Exercise 3.9 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-3-15",
+          "prompt": "A truck slows from 26.7 m/s to 6.7 m/s over 800 m. For how long were the brakes applied?",
+          "options": [
+            "30 s",
+            "119 s",
+            "24 s",
+            "48 s"
+          ],
+          "correctIndex": 3,
+          "explanation": "a = (6.7² − 26.7²)/(2 × 800) = −0.4175 m/s². t = (6.7 − 26.7)/(−0.4175) = 47.9 s ≈ 48 s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.3 Exercise 3.10 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-3-16",
+          "prompt": "A truck slows from 26.7 m/s to 6.7 m/s over 800 m at constant deceleration. How much longer does it take to come to rest?",
+          "options": [
+            "32 s",
+            "16 s",
+            "8.0 s",
+            "64 s"
+          ],
+          "correctIndex": 1,
+          "explanation": "a = −0.4175 m/s². t = 6.7/0.4175 = 16.0 s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.3 Exercise 3.10 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-3-17",
+          "prompt": "What is the effective take-off velocity of a ball that bounces to a maximum height of 4 m? (g = 10 m/s²)",
+          "options": [
+            "6.32 m/s",
+            "40 m/s",
+            "8.94 m/s",
+            "4.0 m/s"
+          ],
+          "correctIndex": 2,
+          "explanation": "v² = 2gh = 2 × 10 × 4 = 80, so v = 8.94 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.3 Exercise 3.11 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-1",
+          "prompt": "A particle is projected at 20 m/s at an angle of elevation of 60°. Find its greatest height. (g = 9.8 m/s²)",
+          "options": [
+            "17.7 m",
+            "5.10 m",
+            "15.3 m",
+            "30.6 m"
+          ],
+          "correctIndex": 2,
+          "explanation": "H = u² sin²θ/(2g) = (20² × sin²60°)/(2 × 9.8) = 400 × 0.75/19.6 = 15.3 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-2",
+          "prompt": "A particle is projected at 20 m/s at an angle of elevation of 60°. What is its range on a horizontal plane through the point of projection? (g = 9.8 m/s²)",
+          "options": [
+            "35.3 m",
+            "70.7 m",
+            "40.8 m",
+            "17.7 m"
+          ],
+          "correctIndex": 0,
+          "explanation": "R = u² sin2θ/g = (400 × sin120°)/9.8 = 400 × 0.866/9.8 = 35.3 m. (u²/g = 40.8 m is only the maximum range, at 45°.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-3",
+          "prompt": "A particle is projected at 20 m/s at an angle of elevation of 60°. What is its total time of flight? (g = 9.8 m/s²)",
+          "options": [
+            "1.77 s",
+            "2.04 s",
+            "7.07 s",
+            "3.53 s"
+          ],
+          "correctIndex": 3,
+          "explanation": "T = 2u sinθ/g = 2 × 20 × 0.866/9.8 = 3.53 s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-4",
+          "prompt": "A particle is projected at 20 m/s at an angle of elevation of 60°. Find its speed 0.7 s after projection. (g = 9.8 m/s²)",
+          "options": [
+            "10.5 m/s",
+            "14.5 m/s",
+            "20.0 m/s",
+            "26.2 m/s"
+          ],
+          "correctIndex": 1,
+          "explanation": "Vx = 20 cos60° = 10 m/s. Vy = 20 sin60° − 9.8 × 0.7 = 17.32 − 6.86 = 10.46 m/s. V = √(10² + 10.46²) = 14.5 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-5",
+          "prompt": "A particle is projected at 20 m/s at 60° above the horizontal. What angle does its velocity make with the horizontal 0.7 s later, and is it still rising? (g = 9.8 m/s²)",
+          "options": [
+            "43.7° above the horizontal, still rising",
+            "46.3° below the horizontal, falling",
+            "60° above the horizontal, still rising",
+            "46.3° above the horizontal, still rising"
+          ],
+          "correctIndex": 3,
+          "explanation": "tanθ = Vy/Vx = 10.46/10 = 1.046, so θ = 46.3°. Vy is still positive (the top is at t = 1.77 s), so the particle is still rising.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-6",
+          "prompt": "A ball is thrown at 10 m/s from the top of a wall and hits the ground 65 m below the starting level, 30 m away horizontally. There are two possible paths. What are the two angles of projection? (g = 9.8 m/s²)",
+          "options": [
+            "About 48° and 23°, both above the horizontal",
+            "About 48° above the horizontal and 23° below the horizontal",
+            "About 42° above and 67° below the horizontal",
+            "About 48° below and 23° above the horizontal"
+          ],
+          "correctIndex": 1,
+          "explanation": "Use y = x tanθ − g x²(1 + tan²θ)/(2u²) with y = −65: 44.1k² − 30k − 20.9 = 0 where k = tanθ. k = 1.108 or −0.428, so θ = 47.9° (above) or −23.2° (23° below the horizontal).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.2 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-7",
+          "prompt": "Stone 1 is projected at angle θ₁ and stone 2 at θ₂ with the same speed from the same point, where tanθ₂ = 2 tanθ₁. If R₁ : R₂ = 15 : 25, find h₁ : h₂ (the ratio of the maximum heights).",
+          "options": [
+            "3 : 10",
+            "39 : 125",
+            "3 : 5",
+            "1 : 4"
+          ],
+          "correctIndex": 0,
+          "explanation": "Let t = tanθ₁. sin2θ = 2tanθ/(1 + tan²θ), so R₁/R₂ = (1 + 4t²)/(2(1 + t²)) = 3/5, giving t² = 1/14. Heights go as sin²θ = tan²θ/(1 + tan²θ): h₁/h₂ = (1 + 4t²)/(4(1 + t²)) = (18/14)/(60/14) = 3/10. (Check: θ₁ = 14.96°, θ₂ = 28.13°.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-8",
+          "prompt": "A body is projected horizontally at 30 m/s from the top of a cliff and hits the ground at 50 m/s. Find the time of flight. (g = 10 m/s²)",
+          "options": [
+            "5 s",
+            "3 s",
+            "4 s",
+            "8 s"
+          ],
+          "correctIndex": 2,
+          "explanation": "Vx stays 30 m/s. Vy = √(50² − 30²) = 40 m/s. From Vy = gt: t = 40/10 = 4 s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-9",
+          "prompt": "A body is projected horizontally at 30 m/s from a cliff and hits the ground at 50 m/s. How high is the cliff? (g = 10 m/s²)",
+          "options": [
+            "125 m",
+            "80 m",
+            "45 m",
+            "160 m"
+          ],
+          "correctIndex": 1,
+          "explanation": "Vy = 40 m/s at the ground. Vy² = 2gh gives h = 1600/20 = 80 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-10",
+          "prompt": "A body projected horizontally at 40 m/s from the top of a cliff hits the ground after 3 s. What is its speed at touchdown? (g = 10 m/s²)",
+          "options": [
+            "70 m/s",
+            "30 m/s",
+            "35 m/s",
+            "50 m/s"
+          ],
+          "correctIndex": 3,
+          "explanation": "Vx = 40 m/s, Vy = gt = 30 m/s. V = √(40² + 30²) = 50 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-11",
+          "prompt": "A body projected horizontally at 40 m/s from a cliff hits the ground after 3 s. What is its vertical displacement at touchdown? (g = 10 m/s²)",
+          "options": [
+            "90 m",
+            "30 m",
+            "45 m",
+            "135 m"
+          ],
+          "correctIndex": 2,
+          "explanation": "The starting vertical speed is zero, so S_y = ½gt² = ½ × 10 × 9 = 45 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-12",
+          "prompt": "A body projected horizontally at 40 m/s from a cliff hits the ground after 3 s. What is its horizontal displacement at touchdown?",
+          "options": [
+            "120 m",
+            "150 m",
+            "90 m",
+            "70 m"
+          ],
+          "correctIndex": 0,
+          "explanation": "Horizontal speed is constant: S_x = 40 × 3 = 120 m. (150 m would come from using the resultant speed 50 m/s.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-13",
+          "prompt": "A boy dives horizontally at 2.5 m/s from a board and lands in the pool 3 m from the point vertically below his take-off. How high is the board? (g = 10 m/s²)",
+          "options": [
+            "14.4 m",
+            "3.6 m",
+            "7.2 m",
+            "6.0 m"
+          ],
+          "correctIndex": 2,
+          "explanation": "t = 3/2.5 = 1.2 s. h = ½gt² = ½ × 10 × 1.44 = 7.2 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-14",
+          "prompt": "A body projected horizontally at 30 m/s from the top of a cliff touches the ground at 50 m/s. What horizontal distance does it cover from the cliff? (g = 10 m/s²)",
+          "options": [
+            "120 m",
+            "80 m",
+            "150 m",
+            "240 m"
+          ],
+          "correctIndex": 0,
+          "explanation": "Vy = √(50² − 30²) = 40 m/s, so t = 4 s. x = 30 × 4 = 120 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.9 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-15",
+          "prompt": "A particle is projected at 49 m/s at 30° above the horizontal from the top of a tower 98 m high. How far from the foot of the tower does it hit the ground? (g = 9.8 m/s²)",
+          "options": [
+            "212.2 m",
+            "111.3 m",
+            "647 m",
+            "323.5 m"
+          ],
+          "correctIndex": 3,
+          "explanation": "Take up as positive: −98 = 49 sin30° t − 4.9t², so t² − 5t − 20 = 0 and t = (5 + √105)/2 = 7.62 s (reject the negative root). x = 49 cos30° × 7.62 = 323.5 m. (212 m would be the range on level ground, which ignores the tower.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.10 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-16",
+          "prompt": "A stone is thrown at 45° (for the greatest distance) and stays in the air for 3.97 s. How far does it travel horizontally? (g = 10 m/s²)",
+          "options": [
+            "39.4 m",
+            "78.8 m",
+            "157.6 m",
+            "19.9 m"
+          ],
+          "correctIndex": 1,
+          "explanation": "T = 2u sinθ/g gives u sin45° = gT/2 = 19.85 m/s. At 45° the horizontal component is the same, so x = 19.85 × 3.97 = 78.8 m (that is gT²/2).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.11 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-17",
+          "prompt": "A rocket is fired vertically upwards at 70 m/s. How long does it take to reach a height of 12 000 cm on the way up? (g = 10 m/s²)",
+          "options": [
+            "12 s",
+            "5 s",
+            "7 s",
+            "2 s"
+          ],
+          "correctIndex": 3,
+          "explanation": "12 000 cm = 120 m. V² = 4900 − 2 × 10 × 120 = 2500, so V = 50 m/s. Then 50 = 70 − 10t gives t = 2 s. (t = 12 s is the second time it passes 120 m, on the way down.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.12 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-18",
+          "prompt": "A golfer hits a ball at 35 m/s at 25° above the horizontal. The ball lands at the same level. How long is it in the air? (g = 9.8 m/s²)",
+          "options": [
+            "1.51 s",
+            "3.02 s",
+            "6.47 s",
+            "7.14 s"
+          ],
+          "correctIndex": 1,
+          "explanation": "Vy = 35 sin25° = 14.79 m/s. T = 2Vy/g = 29.58/9.8 = 3.02 s. (The root t = 0 is the starting point.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.13 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-19",
+          "prompt": "A golfer hits a ball at 35 m/s at 25° above the horizontal. The ball lands at the same level. What is its range? (g = 9.8 m/s²)",
+          "options": [
+            "95.8 m",
+            "125.0 m",
+            "52.8 m",
+            "191.5 m"
+          ],
+          "correctIndex": 0,
+          "explanation": "R = u² sin2θ/g = 1225 × sin50°/9.8 = 95.8 m. Check: Vx × T = 31.72 × 3.02 = 95.8 m. (The book rounds this to 96 m.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.13 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-20",
+          "prompt": "A river flows south at 1.0 m/s. A boat with speed 5.0 m/s in still water is pointed due east across the 100 m wide river. How long does it take to reach the opposite shore?",
+          "options": [
+            "100 s",
+            "5 s",
+            "20 s",
+            "16.7 s"
+          ],
+          "correctIndex": 2,
+          "explanation": "Only the across-river speed matters: t = y/V_br = 100/5.0 = 20 s. The current does not change the crossing time.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.14 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-21",
+          "prompt": "A river flows south at 1.0 m/s. A boat (5.0 m/s in still water) is pointed due east across the 100 m wide river. How far downstream does it land?",
+          "options": [
+            "100 m",
+            "20 m",
+            "5 m",
+            "25 m"
+          ],
+          "correctIndex": 1,
+          "explanation": "The current carries the boat for the whole 20 s: x = V_rs t = 1.0 × 20 = 20 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.14 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-22",
+          "prompt": "A river flows south at 1.0 m/s. A boat (5.0 m/s in still water) is pointed due east across the river. What is the velocity of the boat relative to the shore?",
+          "options": [
+            "6.0 m/s at 79° to the shore line",
+            "4.9 m/s at 79° to the shore line",
+            "5.1 m/s at 11° to the shore line",
+            "5.1 m/s at 79° to the shore line"
+          ],
+          "correctIndex": 3,
+          "explanation": "V_bs = V_br + V_rs, and the two are at right angles: V_bs = √(5² + 1²) = 5.1 m/s. The angle with the shore line is tan⁻¹(5/1) = 79°.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.14 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-23",
+          "prompt": "A river flows at 1.0 m/s. A boat with speed 5.0 m/s in still water must travel directly across the river. At what angle must it be pointed, measured from the straight-across line?",
+          "options": [
+            "11.5° downstream",
+            "78.5° upstream",
+            "11.5° upstream",
+            "5.7° upstream"
+          ],
+          "correctIndex": 2,
+          "explanation": "The upstream part of the boat's velocity must cancel the current: V_br sinθ = V_rs, so sinθ = 1/5 and θ = 11.5° upstream (the book rounds to 12°).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.15 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-24",
+          "prompt": "A boat (5.0 m/s in still water) is pointed upstream so that it travels directly across a river flowing at 1.0 m/s. What is its speed relative to the shore?",
+          "options": [
+            "4.9 m/s",
+            "5.1 m/s",
+            "6.0 m/s",
+            "4.0 m/s"
+          ],
+          "correctIndex": 0,
+          "explanation": "V_bs² + V_rs² = V_br², so V_bs = √(25 − 1) = √24 = 4.9 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.15 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-25",
+          "prompt": "The 100 m wide river has current 1.0 m/s and the boat (5.0 m/s in still water) heads upstream so that it goes directly across at 4.9 m/s. How long does the crossing take?",
+          "options": [
+            "19.6 s",
+            "100 s",
+            "20.4 s",
+            "25 s"
+          ],
+          "correctIndex": 2,
+          "explanation": "t = y/V_bs = 100/4.899 = 20.4 s. It is slower than the 20 s of Example 4.14 because the boat spends some of its speed fighting the current.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Example 4.15 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-26",
+          "prompt": "A ball shot at 60° to the ground strikes a building 23 m away at a point 16 m high. Find the speed of the ball as it strikes the wall. (g = 9.8 m/s²)",
+          "options": [
+            "11.0 m/s",
+            "20.9 m/s",
+            "10.4 m/s",
+            "3.6 m/s"
+          ],
+          "correctIndex": 0,
+          "explanation": "First find u from y = x tanθ − g x²/(2u² cos²θ): 16 = 39.84 − 5184/(0.5u²) gives u² = 435, u = 20.9 m/s. Then Vx = u cos60° = 10.43 m/s, t = 23/10.43 = 2.21 s, Vy = 18.06 − 9.8 × 2.21 = −3.55 m/s. V = √(10.43² + 3.55²) = 11.0 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-27",
+          "prompt": "A ball shot at 60° to the ground strikes a building 23 m away at a point 16 m high. What is the direction of its velocity as it strikes the wall? (g = 9.8 m/s²)",
+          "options": [
+            "18.8° above the horizontal",
+            "71.2° below the horizontal",
+            "60° below the horizontal",
+            "18.8° below the horizontal"
+          ],
+          "correctIndex": 3,
+          "explanation": "Vy = −3.55 m/s (downward) and Vx = 10.43 m/s. tanθ = 3.55/10.43, so θ = 18.8° below the horizontal: the ball has already passed its highest point.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-28",
+          "prompt": "A boy dives off a board with a horizontal velocity of 4 m/s and lands in the pool 3 m from the point vertically below his take-off. How high is the board? (g = 9.8 m/s²)",
+          "options": [
+            "5.51 m",
+            "2.76 m",
+            "3.68 m",
+            "1.38 m"
+          ],
+          "correctIndex": 1,
+          "explanation": "t = 3/4 = 0.75 s. h = ½gt² = 4.9 × 0.5625 = 2.76 m. (Example 4.8 uses g = 10, so check which value a question gives.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.2 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-29",
+          "prompt": "What is the least speed of projection that gives a horizontal range of 100 m? (g = 10 m/s²)",
+          "options": [
+            "44.7 m/s",
+            "100 m/s",
+            "22.4 m/s",
+            "31.6 m/s"
+          ],
+          "correctIndex": 3,
+          "explanation": "The least speed is at 45°, where R = u²/g. So u = √(gR) = √1000 = 31.6 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-30",
+          "prompt": "A particle is projected at the least speed (31.6 m/s, at 45°) to reach a horizontal range of 100 m. What is the time of flight? (g = 10 m/s²)",
+          "options": [
+            "2.24 s",
+            "4.47 s",
+            "6.32 s",
+            "3.16 s"
+          ],
+          "correctIndex": 1,
+          "explanation": "T = 2u sinθ/g = 2 × 31.6 × 0.7071/10 = 4.47 s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-31",
+          "prompt": "A particle is fired from the top of a 49 m cliff at 14 m/s at 45° above the horizontal. What is the greatest height it reaches above the sea? (g = 9.8 m/s²)",
+          "options": [
+            "54 m",
+            "5 m",
+            "49 m",
+            "63 m"
+          ],
+          "correctIndex": 0,
+          "explanation": "Rise above the cliff top: (14 sin45°)²/(2 × 9.8) = 98/19.6 = 5 m. Above the sea: 49 + 5 = 54 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-32",
+          "prompt": "A particle is fired from the top of a 49 m cliff at 14 m/s at 45° above the horizontal. How far from the foot of the cliff does it enter the sea? (g = 9.8 m/s²)",
+          "options": [
+            "20.0 m",
+            "60.6 m",
+            "42.9 m",
+            "98 m"
+          ],
+          "correctIndex": 2,
+          "explanation": "−49 = 9.9t − 4.9t² gives t = 4.33 s. x = 14 cos45° × 4.33 = 9.9 × 4.33 = 42.9 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-33",
+          "prompt": "A man on a train walks at 5 km/h in the direction opposite to the train's motion. The train moves at 20 km/h. What is the man's velocity relative to a boy standing by the road?",
+          "options": [
+            "25 km/h in the direction of the train",
+            "15 km/h in the direction of the train",
+            "15 km/h opposite to the train",
+            "5 km/h in the direction of the train"
+          ],
+          "correctIndex": 1,
+          "explanation": "V_mg = V_mt + V_tg = (−5) + 20 = 15 km/h, in the direction the train is moving.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-34",
+          "prompt": "A car travels at 80 km/h on a level road in rain. The tracks of the raindrops on a side window make 30° with the vertical. Neglecting wind, what is the speed of the raindrops relative to the ground?",
+          "options": [
+            "160 km/h",
+            "92.4 km/h",
+            "46.2 km/h",
+            "138.6 km/h"
+          ],
+          "correctIndex": 3,
+          "explanation": "Relative to the car the rain has a horizontal part 80 km/h (from the car's motion) and the vertical part V. tan30° = 80/V, so V = 80/tan30° = 138.6 km/h, straight down. (160 km/h is the rain's speed relative to the car.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-35",
+          "prompt": "Ball 1 is projected at speed v and angle θ₁, ball 2 at the same speed from the same point at angle θ₂, where tanθ₂ = 0.5 tanθ₁. If R₁ : R₂ = 8 : 5, find h₁ : h₂.",
+          "options": [
+            "5 : 16",
+            "4 : 1",
+            "16 : 5",
+            "8 : 5"
+          ],
+          "correctIndex": 2,
+          "explanation": "With t = tanθ₁: R₁/R₂ = 2(1 + t²/4)/(1 + t²) = 8/5 gives t² = 4/11. h ∝ tan²θ/(1 + tan²θ), so h₁/h₂ = (4 + t²)/(1 + t²) = (48/11)/(15/11) = 16/5.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-36",
+          "prompt": "A particle is projected at 30 m/s at an angle tan⁻¹2 to the horizontal. Find the greatest height. (g = 9.8 m/s²)",
+          "options": [
+            "36.7 m",
+            "73.5 m",
+            "45.9 m",
+            "18.4 m"
+          ],
+          "correctIndex": 0,
+          "explanation": "tanθ = 2 so sinθ = 2/√5 = 0.894 and u sinθ = 26.83 m/s. H = (26.83)²/(2 × 9.8) = 36.7 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-37",
+          "prompt": "A particle is projected at 30 m/s at an angle tan⁻¹2. How far has it moved horizontally when it reaches its greatest height? (g = 9.8 m/s²)",
+          "options": [
+            "73.5 m",
+            "26.8 m",
+            "36.7 m",
+            "13.4 m"
+          ],
+          "correctIndex": 2,
+          "explanation": "The top is half way along the range: R/2 = u² sinθ cosθ/g = 900 × 0.894 × 0.447/9.8 = 36.7 m. (73.5 m is the whole range.)",
+          "needsReview": true,
+          "reviewNote": "Book prints no answer and the wording 'corresponding horizontal distance' is read here as the horizontal distance at the greatest height (R/2). If the lecturer meant the full range, the answer is 73.5 m.",
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-38",
+          "prompt": "A particle is projected at 30 m/s at an angle tan⁻¹2. Find the time of flight. (g = 9.8 m/s²)",
+          "options": [
+            "5.48 s",
+            "5.37 s",
+            "2.74 s",
+            "6.12 s"
+          ],
+          "correctIndex": 0,
+          "explanation": "T = 2u sinθ/g = 2 × 26.83/9.8 = 5.48 s. (5.37 s, printed in the book, comes from g = 10.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-39",
+          "prompt": "A stone is projected so that its horizontal range is 24 m and its greatest height is 6 m. Find its speed of projection. (g = 9.8 m/s²)",
+          "options": [
+            "21.7 m/s",
+            "7.7 m/s",
+            "30.6 m/s",
+            "15.3 m/s"
+          ],
+          "correctIndex": 3,
+          "explanation": "tanθ = 4H/R = 24/24 = 1, so θ = 45° and sin2θ = 1. R = u²/g gives u² = 9.8 × 24 = 235.2, so u = 15.3 m/s. (Check: H = 235.2 × 0.5/19.6 = 6 m.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.9 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-40",
+          "prompt": "A football kicked at 45° just clears a goal post of height 2.4 m, which is the greatest height of the ball. At what speed was it kicked? (g = 9.8 m/s²)",
+          "options": [
+            "6.9 m/s",
+            "9.7 m/s",
+            "8.2 m/s",
+            "13.7 m/s"
+          ],
+          "correctIndex": 1,
+          "explanation": "H = u² sin²45°/(2g) = u²/(4g) = 2.4, so u² = 94.08 and u = 9.7 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.10 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-41",
+          "prompt": "A football kicked at 45° just clears a goal post of height 2.4 m, which is the greatest height of the ball. How long does it take to reach the greatest height? (g = 9.8 m/s²)",
+          "options": [
+            "1.40 s",
+            "0.49 s",
+            "0.24 s",
+            "0.70 s"
+          ],
+          "correctIndex": 3,
+          "explanation": "t = u sinθ/g = 9.7 × 0.7071/9.8 = 0.70 s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.10 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-42",
+          "prompt": "A football kicked at 45° just clears a goal post of height 2.4 m, which is the greatest height of the ball. How far from the kick is the foot of the goal post? (g = 9.8 m/s²)",
+          "options": [
+            "9.6 m",
+            "4.8 m",
+            "3.4 m",
+            "2.4 m"
+          ],
+          "correctIndex": 1,
+          "explanation": "x = u cos45° × t = 6.86 × 0.70 = 4.8 m. This is half the range, R/2 = u²/(2g) = 94.08/19.6 = 4.8 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.10 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-43",
+          "prompt": "A swimmer swims north across a river that flows west to east at 0.20 m/s. His speed in still water is 0.15 m/s. What is his velocity relative to the river bank?",
+          "options": [
+            "0.25 m/s at 37° north of east",
+            "0.25 m/s at 53° north of east",
+            "0.35 m/s at 37° north of east",
+            "0.05 m/s due east"
+          ],
+          "correctIndex": 0,
+          "explanation": "The two velocities are at right angles: V = √(0.15² + 0.20²) = 0.25 m/s. tanθ = 0.15/0.20, so θ = 37° north of east.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.11 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-44",
+          "prompt": "A ball is thrown horizontally at 15 m/s from the top of a 6.0 m hill. How far from the point on the ground below the launch point does it land? (g = 9.8 m/s²)",
+          "options": [
+            "33.2 m",
+            "8.3 m",
+            "16.6 m",
+            "15.0 m"
+          ],
+          "correctIndex": 2,
+          "explanation": "t = √(2h/g) = √(12/9.8) = 1.107 s. x = 15 × 1.107 = 16.6 m (the book rounds to 17 m).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.12 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-45",
+          "prompt": "A person in the back of a pickup truck moving at 70 km/h throws a ball at 15 km/h relative to the truck, opposite to its motion. What is the ball's velocity relative to a stationary observer by the road?",
+          "options": [
+            "85 km/h in the direction of the truck's motion",
+            "55 km/h in the direction of the truck's motion",
+            "15 km/h in the direction of the truck's motion",
+            "55 km/h opposite to the truck's motion"
+          ],
+          "correctIndex": 1,
+          "explanation": "V_ball,ground = V_ball,truck + V_truck,ground = −15 + 70 = +55 km/h (forward).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.13 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-4-46",
+          "prompt": "A ball moves at 55 km/h relative to the ground in the direction of a truck's motion. What is its velocity relative to the driver of a car moving in the same direction at 90 km/h?",
+          "options": [
+            "35 km/h in the direction of motion",
+            "145 km/h opposite to the direction of motion",
+            "55 km/h in the direction of motion",
+            "35 km/h opposite to the direction of motion"
+          ],
+          "correctIndex": 3,
+          "explanation": "V_ball,car = V_ball,ground − V_car,ground = 55 − 90 = −35 km/h. To the car driver the ball seems to move backwards at 35 km/h.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.4 Exercise 4.13 (practice question, answer rechecked)"
         }
       ]
     },
@@ -453,10 +1959,10 @@
             "19.8 N",
             "68.8 N"
           ],
-          "correctIndex": 3,
-          "explanation": "The spring lets the system settle to equilibrium rather than free-fall: the hanging 5kg mass's weight sets the string tension, T = m₂g = 5×9.8 = 49N. The pulley redirects the string from horizontal (along the track) to vertical (to the hanging mass) — the net force ON the pulley is the vector sum of the two tension segments at 90°: F = T√2 ≈ 69.3N, closest to the 68.8N option.",
-          "needsReview": true,
-          "reviewNote": "Computed 69.3N is close but not exact to 68.8N — likely just rounding in the source's original working. Reasonably confident in D, but worth a second look.",
+          "correctIndex": 2,
+          "explanation": "The glider and the hanging mass move together. a = m₂g/(m₁ + m₂) = 5×9.8/7 = 7 m/s², so the string tension is T = m₁a = 2×7 = 14 N. The string pulls the pulley 14 N sideways and 14 N downwards, so the force on the pulley is 14√2 = 19.8 N.",
+          "needsReview": false,
+          "reviewNote": null,
           "source": "PHY101 June 2025, Q20"
         },
         {
@@ -604,6 +2110,576 @@
           "correctIndex": 0,
           "explanation": "This requires resolving each force into x and y components (at 0°, 30°, 60°, 90° respectively) and summing — resultant works out to approximately 39N at 48°.",
           "source": "PHY101&103 Oct 2023 (compendium, verified answer key)"
+        },
+        {
+          "id": "phy101-bk-5-101",
+          "prompt": "A 10 kg box rests on a scale on the floor of a lift that moves downward at a constant velocity of 2 m/s. What does the scale read? (g = 10 m/s²)",
+          "options": [
+            "120 N",
+            "80 N",
+            "0 N",
+            "100 N"
+          ],
+          "correctIndex": 3,
+          "explanation": "Constant velocity means a = 0, so N = mg = 10 × 10 = 100 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-102",
+          "prompt": "A 10 kg box rests on a scale in a lift that accelerates downward at 5 m/s². What does the scale read? (g = 10 m/s²)",
+          "options": [
+            "50 N",
+            "150 N",
+            "100 N",
+            "0 N"
+          ],
+          "correctIndex": 0,
+          "explanation": "N = m(g − a) = 10 × (10 − 5) = 50 N, less than the true weight.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-103",
+          "prompt": "A 10 kg box rests on a scale in a lift that accelerates upward at 5 m/s². What does the scale read? (g = 10 m/s²)",
+          "options": [
+            "50 N",
+            "100 N",
+            "150 N",
+            "250 N"
+          ],
+          "correctIndex": 2,
+          "explanation": "N = m(g + a) = 10 × (10 + 5) = 150 N, more than the true weight.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-104",
+          "prompt": "An air-track glider of mass 2.00 kg is connected to a mass of 0.015 kg over a frictionless, massless pulley. What is the acceleration of the glider? (g = 10 m/s²)",
+          "options": [
+            "0.74 m/s²",
+            "0.074 m/s²",
+            "7.4 m/s²",
+            "10 m/s²"
+          ],
+          "correctIndex": 1,
+          "explanation": "a = m₂g/(m₁ + m₂) = 0.015 × 10/2.015 = 0.0744 m/s².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-105",
+          "prompt": "An air-track glider of mass 2.00 kg is connected to a mass of 0.015 kg over a frictionless, massless pulley. What is the tension in the string? (g = 10 m/s²)",
+          "options": [
+            "0.015 N",
+            "1.5 N",
+            "20 N",
+            "0.15 N"
+          ],
+          "correctIndex": 3,
+          "explanation": "T = m₁a = 2.00 × 0.0744 = 0.149 N, about 0.15 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-106",
+          "prompt": "An air-track glider of mass 2.00 kg is connected to a mass of 0.015 kg over a frictionless, massless pulley (g = 10 m/s²). What is the force on the pulley?",
+          "options": [
+            "0.21 N",
+            "0.12 N",
+            "0.30 N",
+            "0.15 N"
+          ],
+          "correctIndex": 0,
+          "explanation": "F = T√2 = 1.414 × 0.149 = 0.21 N. (The book prints 0.12 N, an arithmetic slip. 0.30 N would be 2T, which is for two parallel strings.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-107",
+          "prompt": "A 5 kg particle on a smooth plane of height 4 m and length 20 m is joined over a pulley at the top to a 3 kg mass hanging freely. Find the tension in the string. (g = 10 m/s²)",
+          "options": [
+            "30 N",
+            "7.5 N",
+            "22.5 N",
+            "37.5 N"
+          ],
+          "correctIndex": 2,
+          "explanation": "sin θ = 0.2 and a = (3 − 5 × 0.2)(10)/8 = 2.5 m/s². T = 3(10 − 2.5) = 22.5 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-108",
+          "prompt": "Block m₁ = 3 kg is on a smooth slope of 42° and m₂ = 4.5 kg on a smooth slope of 30°, joined over a pulley at the top (g = 10 m/s²). What is the acceleration?",
+          "options": [
+            "2.2 m/s²",
+            "0.32 m/s²",
+            "1.6 m/s²",
+            "0.032 m/s²"
+          ],
+          "correctIndex": 1,
+          "explanation": "a = (m₂ sin 30° − m₁ sin 42°)g/(m₁ + m₂) = (2.250 − 2.007)(10)/7.5 = 0.32 m/s², with the 4.5 kg block moving down.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-109",
+          "prompt": "Block m₁ = 3 kg is on a smooth 42° slope and m₂ = 4.5 kg on a smooth 30° slope, joined over a pulley (g = 10 m/s²). The blocks are released from rest. How far do they move in 0.75 s?",
+          "options": [
+            "0.24 m",
+            "0.18 m",
+            "0.9 m",
+            "0.09 m"
+          ],
+          "correctIndex": 3,
+          "explanation": "a = 0.3235 m/s². x = ½at² = ½ × 0.3235 × 0.75² = 0.091 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-110",
+          "prompt": "A horizontal force of 150 N is applied to a 35 kg brick on a wooden table with μ = 0.40 (g = 10 m/s²). Does the brick slide?",
+          "options": [
+            "Yes, because 150 N is more than the maximum friction of 140 N",
+            "No, because 150 N is less than the weight of 350 N",
+            "No, because μ is less than 1",
+            "Yes, because 150 N is more than 35 N"
+          ],
+          "correctIndex": 0,
+          "explanation": "Maximum friction = μmg = 0.40 × 35 × 10 = 140 N. The push exceeds it, so the brick slides. Compare with friction, not with the weight.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.9 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-111",
+          "prompt": "A horizontal force of 150 N is applied to a 35 kg brick on a table with μ = 0.40 (g = 10 m/s²). What is its acceleration?",
+          "options": [
+            "4.3 m/s²",
+            "3.9 m/s²",
+            "0.29 m/s²",
+            "2.9 m/s²"
+          ],
+          "correctIndex": 2,
+          "explanation": "a = (F − μmg)/m = (150 − 140)/35 = 0.286 m/s². (The book prints the unit as m/s, a slip.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.9 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-112",
+          "prompt": "A block of weight w on a 30° slope is joined over a pulley to a 50 N weight hanging vertically. μs = 0.3. The system is just about to slide down the plane. Find w.",
+          "options": [
+            "66 N",
+            "208 N",
+            "100 N",
+            "70 N"
+          ],
+          "correctIndex": 1,
+          "explanation": "Parallel: 50 + 0.3(0.866w) = 0.5w, so w = 50/0.2402 = 208 N. 66 N comes from putting friction in the wrong direction, 100 N from ignoring friction.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.10 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-113",
+          "prompt": "A car engine of mass M hangs from a chain joined at O to a chain going to the ceiling at 60° to the ceiling and a horizontal chain going to the wall. The tension in the sloping chain is:",
+          "options": [
+            "11.55 Mg",
+            "0.577 Mg",
+            "Mg",
+            "1.155 Mg"
+          ],
+          "correctIndex": 3,
+          "explanation": "T₃ sin 60° = Mg, so T₃ = Mg/0.866 = 1.155 Mg. (The book prints 11.55 Mg because it wrote Mg as 10Mg.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.11 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-114",
+          "prompt": "A car engine of mass M hangs from a chain joined at O to a sloping chain at 60° to the ceiling and a horizontal chain going to the wall. The tension in the horizontal chain is:",
+          "options": [
+            "0.577 Mg",
+            "5.77 Mg",
+            "1.155 Mg",
+            "0.866 Mg"
+          ],
+          "correctIndex": 0,
+          "explanation": "T₂ = T₃ cos 60° = 1.155 Mg × 0.5 = 0.577 Mg. (The book prints 5.77 Mg, ten times too large.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.11 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-115",
+          "prompt": "An upward force of 1.8 × 10⁴ N acts on a lift of mass 2.1 × 10³ kg. What is the acceleration of the lift? (g = 10 m/s²)",
+          "options": [
+            "1.43 m/s² upward",
+            "8.57 m/s² upward",
+            "1.43 m/s² downward",
+            "10 m/s² downward"
+          ],
+          "correctIndex": 2,
+          "explanation": "a = (F − mg)/m = (18000 − 21000)/2100 = −1.43 m/s², so it is downward. 8.57 m/s² forgets the weight.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.12 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-116",
+          "prompt": "A ball hangs from the ceiling of an accelerating ship. The string makes 35° with the vertical. What is the ship's acceleration? (g = 10 m/s²)",
+          "options": [
+            "5.7 m/s²",
+            "7.0 m/s²",
+            "8.2 m/s²",
+            "14.3 m/s²"
+          ],
+          "correctIndex": 1,
+          "explanation": "T sin θ = ma and T cos θ = mg, so a = g tan 35° = 7.0 m/s². (The book has a typo, T cos 35° = ma, in its working but the answer is right.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.14 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-117",
+          "prompt": "A train at 48 km/h on level ground meets a slope of 1 in 75. The engine pull equals the resistance on both level and slope. How far up the slope does it go before stopping? (g = 9.8 m/s²)",
+          "options": [
+            "340 m",
+            "8800 m",
+            "9.1 m",
+            "680 m"
+          ],
+          "correctIndex": 3,
+          "explanation": "a = g sin θ = 9.8/75 = 0.1307 m/s² and u = 13.33 m/s. s = u²/2a = 177.8/0.2613 = 680 m. 8800 m forgets to convert km/h to m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.15 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-118",
+          "prompt": "A rifle bullet passes through two planks. The second plank has 50% more resistance than the first. The bullet starts at 800 m/s and loses 160 m/s in each plank. The ratio of the thickness of the first plank to the second is:",
+          "options": [
+            "27 : 14",
+            "14 : 27",
+            "9 : 7",
+            "3 : 2"
+          ],
+          "correctIndex": 0,
+          "explanation": "2as₁ = 800² − 640² = 230 400 and 3as₂ = 640² − 480² = 179 200. s₁/s₂ = (230 400/2)/(179 200/3) = 27/14.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.16 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-119",
+          "prompt": "The coefficient of friction between a body and a slope is 0.35. The force needed to start the body moving UP the slope is three times the force needed to start it moving DOWN. The angle of the slope is:",
+          "options": [
+            "19.3°",
+            "5.0°",
+            "9.9°",
+            "29.3°"
+          ],
+          "correctIndex": 2,
+          "explanation": "F = μN + w sin θ and D = μN − w sin θ. F = 3D gives μN = 2w sin θ, so tan θ = μ/2 = 0.175 and θ = 9.9°. (The book gets 19.29°, a slip in the algebra.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.17 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-120",
+          "prompt": "What is the shortest stopping distance of a car travelling at 100 km/h on a level road with μ = 0.5? (g = 10 m/s²)",
+          "options": [
+            "154 m",
+            "77.2 m",
+            "38.6 m",
+            "1000 m"
+          ],
+          "correctIndex": 1,
+          "explanation": "u = 27.78 m/s, a = μg = 5 m/s². s = u²/2a = 771.6/10 = 77.2 m. 154 m forgets the ½.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.18 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-121",
+          "prompt": "What is the shortest stopping distance of a car travelling at 100 km/h on a WET level road with μ = 0.3? (g = 10 m/s²)",
+          "options": [
+            "46.3 m",
+            "257 m",
+            "77.2 m",
+            "128.6 m"
+          ],
+          "correctIndex": 3,
+          "explanation": "u = 27.78 m/s and a = μg = 3 m/s². s = 771.6/6 = 128.6 m. (The book does not work part (b).)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.18 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-122",
+          "prompt": "A uniform 2.0 kg board serves as a seesaw. A 30 kg child sits 2.5 m from the pivot. At what distance must a 25 kg child sit to balance it?",
+          "options": [
+            "3.0 m",
+            "2.1 m",
+            "2.5 m",
+            "3.6 m"
+          ],
+          "correctIndex": 0,
+          "explanation": "30g(2.5) = 25g(x), so x = 75/25 = 3.0 m. (The book prints 2.5 cm, a misprint for 2.5 m.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.19 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-123",
+          "prompt": "A uniform 1500 kg beam, 20 m long, rests on supports at its two ends and carries a 15 000 kg press 5 m from the right support (g = 9.8 m/s²). The force on the right support is:",
+          "options": [
+            "4.41 × 10⁴ N",
+            "1.62 × 10⁵ N",
+            "1.18 × 10⁵ N",
+            "8.2 × 10⁴ N"
+          ],
+          "correctIndex": 2,
+          "explanation": "Torque about the left support: F₂(20) = 1500g(10) + 15 000g(15), so F₂ = 12 000g = 117 600 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.20 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-124",
+          "prompt": "A uniform 1500 kg beam, 20 m long, rests on supports at its two ends and carries a 15 000 kg press 5 m from the right support (g = 9.8 m/s²). The force on the left support is:",
+          "options": [
+            "1.18 × 10⁵ N",
+            "4.41 × 10⁴ N",
+            "1.62 × 10⁵ N",
+            "7.35 × 10⁴ N"
+          ],
+          "correctIndex": 1,
+          "explanation": "F₁ = (1500 + 15 000)g − F₂ = 16 500g − 12 000g = 4500g = 44 100 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Example 5.20 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-125",
+          "prompt": "A box of mass 2.0 kg slides across a level floor and its retardation is measured to be 4.0 m/s². Calculate the coefficient of kinetic friction. (g = 10 m/s²)",
+          "options": [
+            "0.04",
+            "2.5",
+            "8.0",
+            "0.4"
+          ],
+          "correctIndex": 3,
+          "explanation": "μmg = ma, so μ = a/g = 4/10 = 0.4.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Exercise 5.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-126",
+          "prompt": "A body hangs from a spring balance supported from the roof of a lift. The lift accelerates upward at 3 m/s² and the balance reads 50 N. What is the true weight of the body? (g = 10 m/s²)",
+          "options": [
+            "38.46 N",
+            "65 N",
+            "50 N",
+            "35 N"
+          ],
+          "correctIndex": 0,
+          "explanation": "N = m(g + a): 50 = m × 13, so m = 3.846 kg. True weight = mg = 38.46 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Exercise 5.2 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-127",
+          "prompt": "A 0.84 kg glider on a level air track is joined by strings over pulleys to two hanging masses m₁ = 4.85 kg and m₂ = 3.62 kg (g = 9.8 m/s²). What is the acceleration of the masses?",
+          "options": [
+            "0.13 m/s²",
+            "1.4 m/s²",
+            "1.3 m/s²",
+            "2.6 m/s²"
+          ],
+          "correctIndex": 2,
+          "explanation": "a = (4.85 − 3.62)(9.8)/(0.84 + 4.85 + 3.62) = 12.05/9.31 = 1.29 m/s². 1.4 comes from leaving out the glider mass.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Exercise 5.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-128",
+          "prompt": "A 0.84 kg glider is joined by strings over pulleys to hanging masses m₁ = 4.85 kg and m₂ = 3.62 kg (g = 9.8 m/s²). What is the tension T₁ in the string holding the 4.85 kg mass?",
+          "options": [
+            "47.5 N",
+            "41.3 N",
+            "35.5 N",
+            "40.2 N"
+          ],
+          "correctIndex": 1,
+          "explanation": "a = 1.295 m/s². T₁ = m₁(g − a) = 4.85 × (9.8 − 1.295) = 41.3 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Exercise 5.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-129",
+          "prompt": "A 0.84 kg glider is joined by strings over pulleys to hanging masses m₁ = 4.85 kg and m₂ = 3.62 kg (g = 9.8 m/s²). What is the tension T₂ in the string holding the 3.62 kg mass?",
+          "options": [
+            "35.5 N",
+            "41.3 N",
+            "47.5 N",
+            "40.2 N"
+          ],
+          "correctIndex": 3,
+          "explanation": "a = 1.295 m/s². T₂ = m₂(g + a) = 3.62 × (9.8 + 1.295) = 40.2 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Exercise 5.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-131",
+          "prompt": "Two particles of masses 6 kg and 14 kg are joined by a light string over a smooth pulley. What is the tension in the string? (g = 9.8 m/s²)",
+          "options": [
+            "164.6 N",
+            "58.8 N",
+            "82.32 N",
+            "137.2 N"
+          ],
+          "correctIndex": 2,
+          "explanation": "T = 2m₁m₂g/(m₁ + m₂) = 2 × 6 × 14 × 9.8/20 = 82.32 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Exercise 5.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-133",
+          "prompt": "A particle of mass 2500 g is on a smooth plane of height 4 m and length 20 m. It is joined over a pulley at the top to a mass of 1500 g hanging freely. Find the common acceleration. (g = 10 m/s²)",
+          "options": [
+            "3.75 m/s²",
+            "6.7 m/s²",
+            "1.25 m/s²",
+            "2.5 m/s²"
+          ],
+          "correctIndex": 3,
+          "explanation": "Use kg: 2.5 kg and 1.5 kg, sin θ = 0.2. a = (1.5 − 2.5 × 0.2)(10)/4 = 2.5 m/s².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Exercise 5.10 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-134",
+          "prompt": "A particle of mass 2500 g is on a smooth plane of height 4 m and length 20 m. It is joined over a pulley at the top to a mass of 1500 g hanging freely. Find the tension in the string. (g = 10 m/s²)",
+          "options": [
+            "11.25 N",
+            "6.25 N",
+            "15 N",
+            "5 N"
+          ],
+          "correctIndex": 0,
+          "explanation": "T = 1.5(10 − 2.5) = 11.25 N. Check on the slope: T = 2.5(10 × 0.2 + 2.5) = 11.25 N. (The book prints 6.25 N.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Exercise 5.10 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-136",
+          "prompt": "A 25 kg block is joined by a cord to a 15 kg block on a horizontal surface. A force of 120 N pulls on the 15 kg block and μk = 0.20. What is the acceleration? (g = 9.8 m/s²)",
+          "options": [
+            "3.0 m/s²",
+            "1.04 m/s²",
+            "2.27 m/s²",
+            "1.78 m/s²"
+          ],
+          "correctIndex": 1,
+          "explanation": "Friction on both = 0.20 × 40 × 9.8 = 78.4 N. a = (120 − 78.4)/40 = 1.04 m/s². 3.0 forgets friction.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Exercise 5.14 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-137",
+          "prompt": "An air-track glider of mass 5 kg is joined by a string over a frictionless pulley to a hanging mass of 2 kg. What is the acceleration of the glider? (g = 10 m/s²)",
+          "options": [
+            "4.0 m/s²",
+            "2.0 m/s²",
+            "7.14 m/s²",
+            "2.86 m/s²"
+          ],
+          "correctIndex": 3,
+          "explanation": "a = m₂g/(m₁ + m₂) = 2 × 10/7 = 2.86 m/s².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Exercise 5.15 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-138",
+          "prompt": "Two blocks on frictionless inclines are joined by a string over a pulley. The first block is 5 kg on a 30° slope and the second is 8 kg on a 60° slope (g = 10 m/s²). What is the acceleration?",
+          "options": [
+            "3.4 m/s²",
+            "14.8 m/s²",
+            "0.26 m/s²",
+            "6.9 m/s²"
+          ],
+          "correctIndex": 0,
+          "explanation": "a = (8 sin 60° − 5 sin 30°)(10)/13 = (6.928 − 2.5)(10)/13 = 3.4 m/s², with the 8 kg block going down.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Exercise 5.16 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-139",
+          "prompt": "A uniform beam of mass 25 kg and length L is hinged to a wall and held horizontal by a wire attached at its outer end, making 30° with the beam. A 280 kg mass hangs from the end (g = 9.8 m/s²). What is the tension in the wire?",
+          "options": [
+            "2.87 × 10³ N",
+            "4.97 × 10³ N",
+            "5.73 × 10³ N",
+            "1.15 × 10⁴ N"
+          ],
+          "correctIndex": 2,
+          "explanation": "Torque about the hinge: T sin 30° × L = mg(L/2) + Mg L, so T sin 30° = 2866.5 N and T = 5733 N. Components: T_y = 2866 N, Tₓ = 4965 N. Hinge: Hₓ = 4965 N, H_y = 122.5 N.",
+          "needsReview": true,
+          "reviewNote": "The book gives no printed answer and no figure for this exercise. The wire is assumed attached at the beam end at 30° to the beam (not the wall). Check against the original diagram.",
+          "source": "UNIBEN General Physics textbook, Ch.5 Exercise 5.17 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-140",
+          "prompt": "A 5.0 m uniform ladder of mass 12 kg leans against a smooth wall at a point 4.0 m above the ground (g = 9.8 m/s²). What is the force of the wall on the ladder?",
+          "options": [
+            "73.5 N",
+            "44.1 N",
+            "88.2 N",
+            "117.6 N"
+          ],
+          "correctIndex": 1,
+          "explanation": "Torque about the foot: N × 4.0 = 117.6 × 1.5 (foot is 3.0 m from the wall), so N = 44.1 N, horizontal.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Exercise 5.18 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-141",
+          "prompt": "A 5.0 m uniform ladder of mass 12 kg leans against a smooth wall at a point 4.0 m above the ground (g = 9.8 m/s²). What is the vertical (normal) force of the ground on the ladder?",
+          "options": [
+            "44.1 N",
+            "125.6 N",
+            "58.8 N",
+            "117.6 N"
+          ],
+          "correctIndex": 3,
+          "explanation": "Vertical balance: N_ground = weight = 12 × 9.8 = 117.6 N. (The total ground force including friction is 125.6 N.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Exercise 5.18 (practice question, answer rechecked)"
         }
       ]
     },
@@ -706,6 +2782,561 @@
           "correctIndex": 2,
           "explanation": "Equal KE: ½m₁v₁² = ½m₂v₂² → v₂ = v₁√(m₁/m₂) = 400×√(30/40) ≈ 346.4 m/s.",
           "source": "PHY101 Sept 2024, Q30 (hand-typed retype)"
+        },
+        {
+          "id": "phy101-bk-5-130",
+          "prompt": "A 25 kg block is pushed 5 m along a level floor at constant speed by a force at 30° below the horizontal. μ = 0.4, g = 9.8 m/s². How much work is done by the force?",
+          "options": [
+            "637 J",
+            "735 J",
+            "490 J",
+            "1274 J"
+          ],
+          "correctIndex": 0,
+          "explanation": "F cos 30° = 0.4(mg + F sin 30°) gives F = 147.1 N. Work = F cos 30° × 5 = 637 J. (The book prints 735 J, which is F × 5 without the cos 30°.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Exercise 5.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-1",
+          "prompt": "A force of 300 N acts on an object for 30 s and moves it 50 m along the direction of the force. The power expended is:",
+          "options": [
+            "500 W",
+            "15,000 W",
+            "5000 W",
+            "50 W"
+          ],
+          "correctIndex": 0,
+          "explanation": "W = 300 × 50 = 15,000 J, and P = 15,000/30 = 500 W.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-2",
+          "prompt": "A tugboat tows a ship at a constant 50 km/h with a steady rope tension of 200 N. The power output in kW is:",
+          "options": [
+            "10 kW",
+            "2.78 kW",
+            "27.8 kW",
+            "0.278 kW"
+          ],
+          "correctIndex": 1,
+          "explanation": "v = 50/3.6 = 13.89 m/s and P = Fv = 200 × 13.89 = 2778 W = 2.78 kW. The answer 10 kW forgets to convert km/h to m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.2(a) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-3",
+          "prompt": "The tugboat in the last question (2.778 kW) has a power in horsepower of about: (1 kW = 1.34 hp)",
+          "options": [
+            "2.1 hp",
+            "37 hp",
+            "3.7 hp",
+            "1.34 hp"
+          ],
+          "correctIndex": 2,
+          "explanation": "P = 2.778 × 1.34 = 3.72 hp. Dividing by 1.34 gives 2.1 hp, which is wrong.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.2(b) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-4",
+          "prompt": "Find the kinetic energy of an 80 kg person running at 5 m/s.",
+          "options": [
+            "2000 J",
+            "400 J",
+            "200 J",
+            "1000 J"
+          ],
+          "correctIndex": 3,
+          "explanation": "KE = ½mv² = ½ × 80 × 25 = 1000 J. The 2000 J answer forgets the ½; 200 J forgets to square v.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-5",
+          "prompt": "A 700 kg car moving at 30 m/s is stopped in 85 m. The average stopping force is:",
+          "options": [
+            "3706 N",
+            "7412 N",
+            "1853 N",
+            "630,000 N"
+          ],
+          "correctIndex": 0,
+          "explanation": "F d = ½mv² gives F = ½ × 700 × 900/85 = 3706 N. Leaving out the ½ gives 7412 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-6",
+          "prompt": "A pile driver is raised slowly to 1.5 m above the ground and the work done is 115 kJ. Its mass is: (g = 10 m/s²)",
+          "options": [
+            "7.67 × 10² kg",
+            "7.67 × 10³ kg",
+            "1.73 × 10⁴ kg",
+            "1.15 × 10⁵ kg"
+          ],
+          "correctIndex": 1,
+          "explanation": "m = PE/(gh) = 115,000/(10 × 1.5) = 7667 kg.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-7",
+          "prompt": "An object weighing 10 N is at the bottom of a 20 m well. The work needed to raise it through 5 m is:",
+          "options": [
+            "200 J",
+            "150 J",
+            "50 J",
+            "250 J"
+          ],
+          "correctIndex": 2,
+          "explanation": "W = (weight) × (rise) = 10 × 5 = 50 J. The depth of the well does not matter.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-8",
+          "prompt": "A 100 kg satellite in a circular orbit of radius 6.7 × 10⁶ m is raised to an orbit of radius 6.9 × 10⁶ m. The work required is: (G = 6.67 × 10⁻¹¹, M = 6.0 × 10²⁴ kg)",
+          "options": [
+            "1.73 × 10⁹ J",
+            "1.73 × 10⁷ J",
+            "3.4 × 10⁸ J",
+            "1.73 × 10⁸ J"
+          ],
+          "correctIndex": 3,
+          "explanation": "W = GMm(1/r₁ − 1/r₂) = 4.002×10¹⁶ × (1.4925×10⁻⁷ − 1.4493×10⁻⁷) = 1.73 × 10⁸ J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-9",
+          "prompt": "A 0.5 kg ball is dropped from rest at 30 m. Its kinetic energy after falling 15 m is: (g = 10 m/s²)",
+          "options": [
+            "75 J",
+            "150 J",
+            "15 J",
+            "7.5 J"
+          ],
+          "correctIndex": 0,
+          "explanation": "Half of the PE (150 J) has changed to KE, so KE = 75 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.9(a) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-10",
+          "prompt": "The ball above (0.5 kg, 75 J of KE after falling 15 m) has a speed then of:",
+          "options": [
+            "12.2 m/s",
+            "17.3 m/s",
+            "24.5 m/s",
+            "150 m/s"
+          ],
+          "correctIndex": 1,
+          "explanation": "v = √(2KE/m) = √(150/0.5) = √300 = 17.3 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.9(a) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-11",
+          "prompt": "The ball above reaches the ground after falling 30 m from rest. Its speed is: (g = 10 m/s²)",
+          "options": [
+            "17.3 m/s",
+            "30 m/s",
+            "24.5 m/s",
+            "49 m/s"
+          ],
+          "correctIndex": 2,
+          "explanation": "v = √(2gh) = √(600) = 24.5 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.9(b) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-12",
+          "prompt": "A 20 g mass on a smooth surface is attached to a spring with k = 500 N/m. A force compresses the spring by 10 cm. The work done is:",
+          "options": [
+            "25 J",
+            "0.25 J",
+            "5.0 J",
+            "2.5 J"
+          ],
+          "correctIndex": 3,
+          "explanation": "W = ½kx² = ½ × 500 × 0.10² = 2.5 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.10(a) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-13",
+          "prompt": "The mass above (20 g) is released from the spring that stores 2.5 J. Its speed at the equilibrium position is:",
+          "options": [
+            "15.8 m/s",
+            "1.58 m/s",
+            "7.9 m/s",
+            "158 m/s"
+          ],
+          "correctIndex": 0,
+          "explanation": "½mv² = 2.5, so v = √(2 × 2.5/0.020) = √250 = 15.8 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.10(b) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-14",
+          "prompt": "The same mass slides on beyond the equilibrium position on a smooth surface. How far does it go before stopping?",
+          "options": [
+            "5 cm",
+            "10 cm",
+            "20 cm",
+            "15.8 cm"
+          ],
+          "correctIndex": 1,
+          "explanation": "Energy is conserved, so the spring stores 2.5 J again when it is stretched 10 cm.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.10(c) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-15",
+          "prompt": "An instrument package is projected upward from the Earth's surface to reach 800 km. The required initial speed is: (M = 6 × 10²⁴ kg, R = 6.4 × 10⁶ m)",
+          "options": [
+            "3.7 × 10² m/s",
+            "3.7 × 10⁴ m/s",
+            "3.7 × 10³ m/s",
+            "1.1 × 10⁴ m/s"
+          ],
+          "correctIndex": 2,
+          "explanation": "u = √(2GM(1/R − 1/(R + h))) = 3.73 × 10³ m/s. 1.1 × 10⁴ m/s is the escape speed, which is too much.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.11 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-16",
+          "prompt": "A 50 kg package is in a circular orbit 800 km above the Earth (r = 7.2 × 10⁶ m, M = 6 × 10²⁴ kg). Its orbital kinetic energy is:",
+          "options": [
+            "−1.4 × 10⁹ J",
+            "2.8 × 10⁹ J",
+            "7.0 × 10⁸ J",
+            "1.4 × 10⁹ J"
+          ],
+          "correctIndex": 3,
+          "explanation": "KE = GMm/(2r) = 1.39 × 10⁹ J. The total energy is −1.4 × 10⁹ J, but KE itself is positive.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.12 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-17",
+          "prompt": "For the same 50 kg package in orbit at r = 7.2 × 10⁶ m, the total energy KE + V is:",
+          "options": [
+            "−1.4 × 10⁹ J",
+            "+1.4 × 10⁹ J",
+            "−2.8 × 10⁹ J",
+            "zero"
+          ],
+          "correctIndex": 0,
+          "explanation": "E = −GMm/(2r) = −1.39 × 10⁹ J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.12 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-18",
+          "prompt": "An 80 kg skier slides from rest down a slope 110 m high and reaches 20 m/s. How much mechanical energy is lost? (g = 10 m/s²)",
+          "options": [
+            "8.8 × 10⁴ J",
+            "7.2 × 10⁴ J",
+            "1.6 × 10⁴ J",
+            "1.04 × 10⁵ J"
+          ],
+          "correctIndex": 1,
+          "explanation": "Lost = mgh − ½mv² = 88,000 − 16,000 = 72,000 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.13 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-19",
+          "prompt": "A 15 kg block is pulled at constant speed on a rough floor by a force at 45° above the horizontal, μ = 0.30 (g = 9.8). The work done by the force over 15 m is:",
+          "options": [
+            "720 J",
+            "662 J",
+            "509 J",
+            "254 J"
+          ],
+          "correctIndex": 2,
+          "explanation": "N = 147/1.3 = 113.1 N, friction = 33.9 N, W = 33.9 × 15 = 509 J. Using μmg (44.1 N) ignores the upward pull and gives 662 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.14(a) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-20",
+          "prompt": "In the same problem the force does 509 J in 5 minutes. The power is:",
+          "options": [
+            "102 W",
+            "2.4 W",
+            "0.03 W",
+            "1.7 W"
+          ],
+          "correctIndex": 3,
+          "explanation": "P = 509/300 = 1.70 W. Using 5 s instead of 300 s gives 102 W.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.14(b) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-21",
+          "prompt": "In the same problem the work done against friction over 15 m is:",
+          "options": [
+            "509 J",
+            "662 J",
+            "720 J",
+            "0 J"
+          ],
+          "correctIndex": 0,
+          "explanation": "Speed is constant, so the work done against friction equals the work done by the applied force: 509 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.14(c) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-22",
+          "prompt": "A 40 kg block is pushed 5 m at constant speed by a force at 30° below the horizontal, μ = 0.25 (g = 9.8). The work done is:",
+          "options": [
+            "661 J",
+            "573 J",
+            "490 J",
+            "287 J"
+          ],
+          "correctIndex": 1,
+          "explanation": "F = 98/0.741 = 132.2 N and W = F cos 30° × 5 = 573 J. Without cos 30° you get 661 J; 490 J uses μmg × d and ignores the downward push.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.15 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-23",
+          "prompt": "A flea of mass 4.5 × 10⁻⁷ kg jumps 6 cm high. Its kinetic energy as it leaves the ground is: (g = 9.8 m/s²)",
+          "options": [
+            "2.65 × 10⁻⁵ J",
+            "5.3 × 10⁻⁷ J",
+            "2.65 × 10⁻⁷ J",
+            "4.4 × 10⁻⁶ J"
+          ],
+          "correctIndex": 2,
+          "explanation": "KE = mgh = 4.5×10⁻⁷ × 9.8 × 0.06 = 2.65 × 10⁻⁷ J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.16(a) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-24",
+          "prompt": "The flea above leaves the ground with 2.65 × 10⁻⁷ J. Its take-off speed is:",
+          "options": [
+            "1.18 m/s",
+            "0.54 m/s",
+            "2.35 m/s",
+            "1.08 m/s"
+          ],
+          "correctIndex": 3,
+          "explanation": "u = √(2gh) = √(2 × 9.8 × 0.06) = 1.08 m/s. 1.18 is u², not u.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Example 7.16(b) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-25",
+          "prompt": "Two tugboats each pull a supertanker with 1.50 × 10⁶ N, one 16° north of west and the other 16° south of west. The tanker moves 0.65 km west. The total work done is:",
+          "options": [
+            "1.87 × 10⁹ J",
+            "9.4 × 10⁸ J",
+            "1.95 × 10⁹ J",
+            "5.4 × 10⁸ J"
+          ],
+          "correctIndex": 0,
+          "explanation": "W = 2 × 1.5×10⁶ × cos 16° × 650 = 1.87 × 10⁹ J. Leaving out cos 16° gives 1.95 × 10⁹ J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Exercise 7.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-26",
+          "prompt": "Compressing a spring by 4.00 cm needs 12.0 J. The work needed to stretch the same spring by 3.00 cm is:",
+          "options": [
+            "9.0 J",
+            "6.75 J",
+            "16 J",
+            "21.3 J"
+          ],
+          "correctIndex": 1,
+          "explanation": "W ∝ x², so W = 12.0 × (3/4)² = 6.75 J. Simple proportion (9.0 J) is wrong.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Exercise 7.2 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-27",
+          "prompt": "A 600 N woman steps on a bathroom scale with a stiff spring that compresses 1.0 cm. The force constant of the spring is:",
+          "options": [
+            "6.0 × 10³ N/m",
+            "6.0 × 10⁵ N/m",
+            "6.0 × 10⁴ N/m",
+            "3.0 × 10⁴ N/m"
+          ],
+          "correctIndex": 2,
+          "explanation": "k = F/x = 600/0.010 = 60,000 N/m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Exercise 7.3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-28",
+          "prompt": "For the scale above (k = 60,000 N/m, compression 1.0 cm) the total work done on the spring is:",
+          "options": [
+            "6.0 J",
+            "300 J",
+            "0.3 J",
+            "3.0 J"
+          ],
+          "correctIndex": 3,
+          "explanation": "W = ½kx² = ½ × 60,000 × 0.01² = 3.0 J. Using W = Fx gives 6.0 J, which is double.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Exercise 7.3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-29",
+          "prompt": "A 50.0 kg runner climbs a 443 m tower in 15.0 minutes. Her average power output is: (g = 9.8 m/s²)",
+          "options": [
+            "241 W",
+            "246 W",
+            "14,500 W",
+            "120 W"
+          ],
+          "correctIndex": 0,
+          "explanation": "P = mgh/t = 50 × 9.8 × 443/900 = 241 W. Using 15 s instead of 900 s gives 14,500 W.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Exercise 7.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-30",
+          "prompt": "The runner above has an average power of 241 W. In horsepower this is:",
+          "options": [
+            "323 hp",
+            "0.323 hp",
+            "3.23 hp",
+            "0.180 hp"
+          ],
+          "correctIndex": 1,
+          "explanation": "1 hp = 746 W, so 241/746 = 0.323 hp.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Exercise 7.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-31",
+          "prompt": "A motorcycle has 1/28,900 of the mass of a truck. For the same kinetic energy it must travel faster than the truck by a factor of:",
+          "options": [
+            "28,900",
+            "85",
+            "170",
+            "1.7"
+          ],
+          "correctIndex": 2,
+          "explanation": "½mv² equal gives v₂/v₁ = √(m₁/m₂) = √28,900 = 170.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Exercise 7.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-32",
+          "prompt": "A man throws a 0.25 kg ball so that it leaves his hand at 32.0 m/s. The work he did on the ball is:",
+          "options": [
+            "64 J",
+            "256 J",
+            "8 J",
+            "128 J"
+          ],
+          "correctIndex": 3,
+          "explanation": "W = ΔKE = ½ × 0.25 × 32² = 128 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Exercise 7.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-33",
+          "prompt": "A 0.145 kg baseball is thrown straight up at 20.0 m/s. Ignoring air, it rises to a height of: (g = 9.8 m/s²)",
+          "options": [
+            "20.4 m",
+            "40.8 m",
+            "10.2 m",
+            "2.04 m"
+          ],
+          "correctIndex": 0,
+          "explanation": "h = u²/2g = 400/19.6 = 20.4 m. The mass cancels.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Exercise 7.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-34",
+          "prompt": "A weather satellite is in a circular orbit 300 km above the Earth (R = 6380 km, M = 5.97 × 10²⁴ kg). Its speed is:",
+          "options": [
+            "7.90 × 10³ m/s",
+            "7.72 × 10³ m/s",
+            "5.46 × 10³ m/s",
+            "1.12 × 10⁴ m/s"
+          ],
+          "correctIndex": 1,
+          "explanation": "v = √(GM/r) with r = 6.68 × 10⁶ m gives 7.72 × 10³ m/s. 7.90 × 10³ forgets the 300 km height.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Exercise 7.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-35",
+          "prompt": "A 0.5 kg block compresses a spring (k = 100 N/m) by 0.20 m. When released it slides 1.00 m in all on a horizontal table before stopping. The coefficient of kinetic friction is: (g = 9.8 m/s²)",
+          "options": [
+            "0.20",
+            "0.82",
+            "0.41",
+            "0.34"
+          ],
+          "correctIndex": 2,
+          "explanation": "Spring PE = ½ × 100 × 0.04 = 2.0 J = μmg × 1.00 = μ × 4.9, so μ = 0.41. Forgetting the ½ gives 0.82.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Exercise 7.9 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-7-36",
+          "prompt": "What is the escape velocity from the Earth with g = 10 m/s² and R = 6.4 × 10⁶ m?",
+          "options": [
+            "8.0 × 10³ m/s",
+            "1.1 × 10³ m/s",
+            "1.3 × 10⁵ m/s",
+            "1.1 × 10⁴ m/s"
+          ],
+          "correctIndex": 3,
+          "explanation": "vₑ = √(2gR) = √(1.28×10⁸) = 1.13 × 10⁴ m/s. 8.0 × 10³ m/s is √(gR), which is the orbital speed near the surface.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.7 Worked text text (practice question, answer rechecked)"
         }
       ]
     },
@@ -820,6 +3451,576 @@
           "source": "PHY101&103 Oct 2023 (compendium, verified answer key)",
           "needsReview": true,
           "reviewNote": "The 3 kg sphere at 4 m/s is behind the 2 kg sphere at 5 m/s, so they never collide (approach speed is negative). The key 48.7 J comes from applying the formulas mechanically. Held for review; probably the speeds were meant the other way round."
+        },
+        {
+          "id": "phy101-bk-8-1",
+          "prompt": "A rifle of mass 6 kg is fired freely and shoots a 2.5 g bullet at 250 m/s. The recoil velocity of the rifle is:",
+          "options": [
+            "0.104 m/s backwards",
+            "1.04 m/s backwards",
+            "0.0104 m/s backwards",
+            "0.625 m/s backwards"
+          ],
+          "correctIndex": 0,
+          "explanation": "0.0025 × 250 = 6v, so v = 0.625/6 = 0.104 m/s opposite to the bullet.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Example 8.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-2",
+          "prompt": "After the rifle above fires, the momentum of the rifle (taking the bullet's direction as positive) is:",
+          "options": [
+            "+0.625 kg·m/s",
+            "−0.625 kg·m/s",
+            "−0.104 kg·m/s",
+            "0"
+          ],
+          "correctIndex": 1,
+          "explanation": "p = 6 × (−0.104) = −0.625 kg·m/s, equal and opposite to the bullet.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Example 8.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-3",
+          "prompt": "The Saturn V rocket (mass 2.45 × 10⁶ kg, 65% fuel) burns all its fuel with exhaust speed 3100 m/s in gravity-free space. Its burnout velocity is:",
+          "options": [
+            "1340 m/s",
+            "8860 m/s",
+            "3250 m/s",
+            "32.5 m/s"
+          ],
+          "correctIndex": 2,
+          "explanation": "v = 3100 ln(1/0.35) = 3100 × 1.0498 = 3254 m/s. Using ln(1/0.65) gives 1340 m/s; forgetting ln gives 8860 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Example 8.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-4",
+          "prompt": "A rocket far from any planet ejects 1/120 of its mass each second at a relative speed of 2400 m/s. Its initial acceleration is:",
+          "options": [
+            "120 m/s²",
+            "2.0 m/s²",
+            "200 m/s²",
+            "20 m/s²"
+          ],
+          "correctIndex": 3,
+          "explanation": "a = vₑ |dM/dt|/M = 2400/120 = 20 m/s².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Example 8.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-5",
+          "prompt": "A 4 kg ball moving at 8 m/s hits a stationary 12 kg ball and they stick. The final velocity is:",
+          "options": [
+            "2 m/s",
+            "3 m/s",
+            "4 m/s",
+            "1 m/s"
+          ],
+          "correctIndex": 0,
+          "explanation": "32 = 16V, so V = 2 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Example 8.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-6",
+          "prompt": "For the balls above (4 kg at 8 m/s hits 12 kg at rest and they stick), the kinetic energy lost is:",
+          "options": [
+            "128 J",
+            "96 J",
+            "32 J",
+            "160 J"
+          ],
+          "correctIndex": 1,
+          "explanation": "128 J before and 32 J after, so 96 J is lost.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Example 8.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-7",
+          "prompt": "A 70 g projectile lodges in a 265 g ballistic pendulum, which rises 0.2 cm (g = 10 m/s²). The projectile's initial speed is:",
+          "options": [
+            "0.200 m/s",
+            "4.79 m/s",
+            "0.957 m/s",
+            "0.0957 m/s"
+          ],
+          "correctIndex": 2,
+          "explanation": "u₁ = [(0.335)/0.070]√(2 × 10 × 0.002) = 4.786 × 0.2 = 0.957 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Example 8.9(a) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-8",
+          "prompt": "In the ballistic pendulum collision above (70 g into 265 g) the percentage of the original kinetic energy lost is:",
+          "options": [
+            "21%",
+            "95%",
+            "50%",
+            "79%"
+          ],
+          "correctIndex": 3,
+          "explanation": "KE kept = 0.07/0.335 = 21%, so 79% is lost.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Example 8.9(b) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-9",
+          "prompt": "A rock moves right at 5 m/s and strikes a ball moving right at 3 m/s. Afterwards the ball moves at 3.8 m/s and the rock at 2.2 m/s (the book swaps these two numbers). The coefficient of restitution is:",
+          "options": [
+            "0.8",
+            "−0.8",
+            "1.25",
+            "0.4"
+          ],
+          "correctIndex": 0,
+          "explanation": "e = (v_ball − v_rock)/(u_rock − u_ball) = (3.8 − 2.2)/(5 − 3) = 0.8. The book's order of numbers would give a negative e, which is impossible.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Example 8.10 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-10",
+          "prompt": "A 10 g bullet is fired from a 10 kg gun at 720 m/s. The recoil speed of the gun is:",
+          "options": [
+            "72 m/s",
+            "0.72 m/s",
+            "7.2 m/s",
+            "0.072 m/s"
+          ],
+          "correctIndex": 1,
+          "explanation": "0.01 × 720 = 10 v, so v = 0.72 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Example 8.11 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-11",
+          "prompt": "For the bullet and gun above (10 g, 720 m/s; 10 kg, 0.72 m/s), the total kinetic energy is about:",
+          "options": [
+            "2592 J",
+            "5190 J",
+            "2595 J",
+            "1300 J"
+          ],
+          "correctIndex": 2,
+          "explanation": "KE_bullet = 2592 J and KE_gun = 2.592 J, total 2594.6 J. 2592 J leaves out the gun.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Example 8.11 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-12",
+          "prompt": "A 12 kg shell is fired at 800 m/s from an 800 kg barrel. The impulse of the explosion is:",
+          "options": [
+            "960 kg·m/s",
+            "12 kg·m/s",
+            "640,000 kg·m/s",
+            "9600 kg·m/s"
+          ],
+          "correctIndex": 3,
+          "explanation": "Impulse = momentum given to the shell = 12 × 800 = 9600 kg·m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Example 8.12 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-13",
+          "prompt": "For the gun above, the free recoil speed of the 800 kg barrel is:",
+          "options": [
+            "12 m/s",
+            "1.2 m/s",
+            "24 m/s",
+            "0.083 m/s"
+          ],
+          "correctIndex": 0,
+          "explanation": "800u = 9600, so u = 12 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Example 8.12 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-14",
+          "prompt": "A buffer stops the 800 kg barrel (recoiling at 12 m/s) in 0.45 m. The constant force is:",
+          "options": [
+            "2.56 × 10⁵ N",
+            "1.28 × 10⁵ N",
+            "1.28 × 10⁴ N",
+            "6.4 × 10⁴ N"
+          ],
+          "correctIndex": 1,
+          "explanation": "F × 0.45 = ½ × 800 × 144, so F = 128,000 N. Forgetting the ½ gives 2.56 × 10⁵ N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Example 8.12 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-15",
+          "prompt": "The buffer above exerts 128,000 N on the barrel (momentum 9600 kg·m/s). The time of recoil is:",
+          "options": [
+            "0.0375 s",
+            "0.75 s",
+            "0.075 s",
+            "0.15 s"
+          ],
+          "correctIndex": 2,
+          "explanation": "t = momentum/F = 9600/128,000 = 0.075 s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Example 8.12 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-16",
+          "prompt": "A 30 g bullet embeds in an 8 kg block hanging on a 2 m string, which swings to 30° from the vertical. The bullet speed is: (g = 10 m/s²)",
+          "options": [
+            "2.3 m/s",
+            "62 m/s",
+            "1240 m/s",
+            "620 m/s"
+          ],
+          "correctIndex": 3,
+          "explanation": "h = 2(1 − cos 30°) = 0.268 m, v = √(2gh) = 2.315 m/s, and u = 2.315 × 8.03/0.03 = 620 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Example 8.13 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-17",
+          "prompt": "An 8 tonne truck at 6 km/h is overtaken by a 12 tonne truck at 10 km/h. After impact they separate at 1 km/h. The speed of the 12 tonne truck after impact is:",
+          "options": [
+            "8 km/h",
+            "9 km/h",
+            "7 km/h",
+            "10 km/h"
+          ],
+          "correctIndex": 0,
+          "explanation": "12v + 8(v + 1) = 120 + 48, so 20v = 160 and v = 8 km/h (the lighter truck moves at 9 km/h).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Example 8.14 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-18",
+          "prompt": "In the railway truck collision above (12 t at 10 km/h and 8 t at 6 km/h, afterwards 8 km/h and 9 km/h), the kinetic energy lost is:",
+          "options": [
+            "36 kJ",
+            "2.78 kJ",
+            "0.278 kJ",
+            "27.8 kJ"
+          ],
+          "correctIndex": 1,
+          "explanation": "In (km/h)² kg the loss is 36,000. Multiply by (1/3.6)² = 0.0772 to get 2780 J. Forgetting to convert km/h gives 36 kJ.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Example 8.14 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-19",
+          "prompt": "A bat strikes a 0.325 kg baseball and gives it a speed of 35 m/s. The contact time is taken as 0.25 s (as printed in the book). The average force is:",
+          "options": [
+            "11.4 N",
+            "4550 N",
+            "45.5 N",
+            "0.0455 N"
+          ],
+          "correctIndex": 2,
+          "explanation": "F = mv/t = 0.325 × 35/0.25 = 45.5 N. (A real bat contact is about 0.25 ms, which gives 45,500 N.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-20",
+          "prompt": "A 90 kg running back at 5 m/s is tackled head-on by a 120 kg linebacker at 4 m/s. They stick. Taking the running back's direction as positive, the velocity just after is:",
+          "options": [
+            "+0.14 m/s",
+            "4.43 m/s",
+            "−4.5 m/s",
+            "−0.14 m/s"
+          ],
+          "correctIndex": 3,
+          "explanation": "V = (90 × 5 − 120 × 4)/210 = −30/210 = −0.14 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.2 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-21",
+          "prompt": "A 2 kg block of ice moves right at 3.00 m/s on a frictionless surface. A force of 5 N to the right acts for 4 s. Its velocity afterwards is:",
+          "options": [
+            "13 m/s to the right",
+            "23 m/s to the right",
+            "10 m/s to the right",
+            "8 m/s to the right"
+          ],
+          "correctIndex": 0,
+          "explanation": "Impulse = 5 × 4 = 20 N·s, so Δv = 20/2 = 10 m/s, and v = 3 + 10 = 13 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-22",
+          "prompt": "An 18 kg fish swimming right at 3.2 m/s swallows a 2 kg fish swimming left at 7.4 m/s. The speed of the big fish just afterwards is:",
+          "options": [
+            "3.62 m/s",
+            "2.14 m/s",
+            "4.28 m/s",
+            "1.07 m/s"
+          ],
+          "correctIndex": 1,
+          "explanation": "(18 × 3.2 − 2 × 7.4)/20 = 42.8/20 = 2.14 m/s. Adding the momenta (3.62 m/s) forgets that the small fish moves the other way.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-23",
+          "prompt": "A 0.3 kg glider moves right at 0.8 m/s and hits a 0.2 kg glider moving left at 2.2 m/s on a frictionless air track (elastic collision). The final velocities are:",
+          "options": [
+            "0.3 kg: 1.60 m/s right; 0.2 kg: 1.40 m/s left",
+            "0.3 kg: 2.2 m/s left; 0.2 kg: 0.8 m/s right",
+            "0.3 kg: 1.60 m/s left; 0.2 kg: 1.40 m/s right",
+            "0.3 kg: 1.40 m/s left; 0.2 kg: 1.60 m/s right"
+          ],
+          "correctIndex": 2,
+          "explanation": "v₁ = −1.60 m/s and v₂ = +1.40 m/s. Swapping the velocities is only correct for equal masses.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-24",
+          "prompt": "A body of mass m and velocity v hits a stationary body elastically and continues in the same direction at 0.25v. The mass of the stationary body is:",
+          "options": [
+            "0.25 m",
+            "0.75 m",
+            "1.67 m",
+            "0.6 m"
+          ],
+          "correctIndex": 3,
+          "explanation": "(m − m₂)/(m + m₂) = 0.25 gives 0.75m = 1.25m₂, so m₂ = 0.6m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-25",
+          "prompt": "A rocket in deep space ejects 1% of its mass each second at 2200 m/s. Its initial acceleration is:",
+          "options": [
+            "22 m/s²",
+            "2200 m/s²",
+            "0.22 m/s²",
+            "220 m/s²"
+          ],
+          "correctIndex": 0,
+          "explanation": "a = vₑ × (1/100 per second) = 2200 × 0.01 = 22 m/s².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-26",
+          "prompt": "A rocket of mass 7000 kg ejects gas at 2000 m/s relative to it. To have an initial acceleration of 25 m/s² in deep space, the gas ejected in the first second is:",
+          "options": [
+            "8.75 kg",
+            "87.5 kg",
+            "280 kg",
+            "875 kg"
+          ],
+          "correctIndex": 1,
+          "explanation": "Thrust = 7000 × 25 = 175,000 N. Mass per second = 175,000/2000 = 87.5 kg.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-27",
+          "prompt": "A truck moving right at 10 m/s hits a bicycle moving right at 6 m/s. Afterwards the truck moves at 5.5 m/s and the bicycle at 6 m/s (the book prints these two numbers the other way round). The coefficient of restitution is:",
+          "options": [
+            "8",
+            "−0.125",
+            "0.125",
+            "0.5"
+          ],
+          "correctIndex": 2,
+          "explanation": "e = (6 − 5.5)/(10 − 6) = 0.125. With the printed order, e would be negative, which cannot happen.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.9 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-28",
+          "prompt": "The momentum of a 10,000 kg truck at 15 m/s is:",
+          "options": [
+            "1.5 × 10⁴ kg·m/s",
+            "2.25 × 10⁶ kg·m/s",
+            "1.0 × 10⁵ kg·m/s",
+            "1.5 × 10⁵ kg·m/s"
+          ],
+          "correctIndex": 3,
+          "explanation": "p = mv = 10,000 × 15 = 1.5 × 10⁵ kg·m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.10(a) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-29",
+          "prompt": "A 5000 kg truck must have the same momentum as a 10,000 kg truck at 15 m/s. Its speed is:",
+          "options": [
+            "30 m/s",
+            "15 m/s",
+            "60 m/s",
+            "21.2 m/s"
+          ],
+          "correctIndex": 0,
+          "explanation": "5000v = 150,000, so v = 30 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.10(b)(i) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-30",
+          "prompt": "A 5000 kg truck must have the same kinetic energy as a 10,000 kg truck at 15 m/s. Its speed is:",
+          "options": [
+            "30 m/s",
+            "21.2 m/s",
+            "42.4 m/s",
+            "7.5 m/s"
+          ],
+          "correctIndex": 1,
+          "explanation": "½(5000)v² = ½(10,000)(225), so v = 15√2 = 21.2 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.10(b)(ii) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-31",
+          "prompt": "A shuttle burns fuel at a constant 5 kg/s with exhaust speed 150 m/s in deep space. The thrust is:",
+          "options": [
+            "30 N",
+            "155 N",
+            "750 N",
+            "3000 N"
+          ],
+          "correctIndex": 2,
+          "explanation": "F = vₑ |dM/dt| = 150 × 5 = 750 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.11(a) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-32",
+          "prompt": "The shuttle above (thrust 750 N) has a total initial mass of 3050 kg (a 3.0 × 10³ kg craft plus 50 kg of fuel). Its initial acceleration is:",
+          "options": [
+            "2.46 m/s²",
+            "0.0246 m/s²",
+            "5.0 m/s²",
+            "0.246 m/s²"
+          ],
+          "correctIndex": 3,
+          "explanation": "a = F/M = 750/3050 = 0.246 m/s².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.11(b) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-33",
+          "prompt": "A rocket in free space has a total mass of 4 × 10⁵ kg, of which 3.4 × 10⁵ kg is fuel. The exhaust speed is 2 km/s. The burnout speed is:",
+          "options": [
+            "3.79 km/s",
+            "0.33 km/s",
+            "13.3 km/s",
+            "1.90 km/s"
+          ],
+          "correctIndex": 0,
+          "explanation": "M_f = 0.6 × 10⁵ kg, so v = 2 ln(4/0.6) = 2 × 1.897 = 3.79 km/s. The book's printed answer (0.51 m/s) is not correct.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.12 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-34",
+          "prompt": "A 1 kg ball at 4.5 m/s hits a stationary 2 kg ball and they stick together (the book does not say, but this fits its answers). Their common speed is:",
+          "options": [
+            "15 m/s",
+            "1.5 m/s",
+            "3.0 m/s",
+            "2.25 m/s"
+          ],
+          "correctIndex": 1,
+          "explanation": "V = 4.5/3 = 1.5 m/s. The book prints 15, which has lost its decimal point.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.13(a) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-35",
+          "prompt": "For the 1 kg and 2 kg balls that stick (4.5 m/s before, 1.5 m/s after), the fraction of the initial KE that remains is about:",
+          "options": [
+            "67%",
+            "50%",
+            "33%",
+            "100%"
+          ],
+          "correctIndex": 2,
+          "explanation": "KE_f/KE_i = m₁/(m₁ + m₂) = 1/3 = 33%. The book prints 35%.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.13(b) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-36",
+          "prompt": "For the 1 kg and 2 kg balls above, the total momentum after the collision is:",
+          "options": [
+            "1.5 kg·m/s",
+            "9.0 kg·m/s",
+            "0",
+            "4.5 kg·m/s"
+          ],
+          "correctIndex": 3,
+          "explanation": "Momentum is conserved: 1 × 4.5 = 4.5 kg·m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.13(c) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-37",
+          "prompt": "A ball at 5.0 m/s hits an identical ball at rest head-on elastically. The speed of the second ball afterwards is:",
+          "options": [
+            "5.0 m/s",
+            "2.5 m/s",
+            "10 m/s",
+            "0"
+          ],
+          "correctIndex": 0,
+          "explanation": "Equal masses exchange velocities, so the first stops and the second moves at 5.0 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.14 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-8-38",
+          "prompt": "Balls of 2 kg and 6 kg move toward each other at 12 m/s and 4 m/s. After an inelastic head-on collision the 2 kg ball recoils at 8 m/s. The kinetic energy lost is:",
+          "options": [
+            "1.9 × 10² J",
+            "1.1 × 10² J",
+            "85 J",
+            "53 J"
+          ],
+          "correctIndex": 1,
+          "explanation": "Momentum (right positive): 2(12) + 6(−4) = 2(−8) + 6v, so v = 2.67 m/s. KE before = 192 J, after = 64 + 21.3 = 85.3 J, lost = 107 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.8 Exercise 8.15 (practice question, answer rechecked)"
         }
       ]
     },
@@ -1010,6 +4211,396 @@
           "needsReview": true,
           "reviewNote": "This is a conical pendulum problem — the standard relationship is v² = gr²/√(l²−r²), which doesn't match any option as transcribed cleanly. Likely a formatting/transcription issue with how the square roots and exponents came through.",
           "source": "PHY101&103 Oct 2023 (compendium, verified answer key)"
+        },
+        {
+          "id": "phy101-bk-6-142",
+          "prompt": "An artificial satellite is in a circular orbit 630 km above the Earth. What orbital speed is needed? (Mₑ = 5.98 × 10²⁴ kg, Rₑ = 6.38 × 10⁶ m, G = 6.67 × 10⁻¹¹)",
+          "options": [
+            "7.54 × 10³ m/s",
+            "7.91 × 10³ m/s",
+            "3.77 × 10³ m/s",
+            "5.69 × 10⁷ m/s"
+          ],
+          "correctIndex": 0,
+          "explanation": "r = 7.01 × 10⁶ m. v = √(GM/r) = √(3.989 × 10¹⁴/7.01 × 10⁶) = 7.54 × 10³ m/s. 7.91 × 10³ uses r = Rₑ only. 5.69 × 10⁷ forgets the square root.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Example 6.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-143",
+          "prompt": "What is the period of a satellite in a circular orbit 630 km above the Earth? (Mₑ = 5.98 × 10²⁴ kg, Rₑ = 6.38 × 10⁶ m, G = 6.67 × 10⁻¹¹)",
+          "options": [
+            "3.24 hours",
+            "0.81 hours",
+            "1.62 hours",
+            "5.84 hours"
+          ],
+          "correctIndex": 2,
+          "explanation": "T = 2π√(r³/GM) = 5839 s = 1.62 hours.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Example 6.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-144",
+          "prompt": "What is the speed of a satellite in a circular orbit just above the surface of the Earth? (R = 6.4 × 10⁶ m, g = 9.8 m/s²)",
+          "options": [
+            "5.6 × 10³ m/s",
+            "7.92 × 10³ m/s",
+            "1.12 × 10⁴ m/s",
+            "3.96 × 10³ m/s"
+          ],
+          "correctIndex": 1,
+          "explanation": "mv²/R = mg, so v = √(gR) = √(9.8 × 6.4 × 10⁶) = 7.92 × 10³ m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Example 6.9 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-145",
+          "prompt": "The Moon's period about the Earth is 27.5 days and the radius of its orbit is 3.8 × 10⁵ km. Find its centripetal acceleration.",
+          "options": [
+            "2.66 × 10⁻⁵ m/s²",
+            "5.3 × 10⁻³ m/s²",
+            "4.2 × 10⁻³ m/s²",
+            "2.66 × 10⁻³ m/s²"
+          ],
+          "correctIndex": 3,
+          "explanation": "T = 2.376 × 10⁶ s, r = 3.8 × 10⁸ m. a = 4π²r/T² = 2.66 × 10⁻³ m/s². (The book prints 275 days in the question, but its working uses 27.5 days. Using 275 days gives 2.66 × 10⁻⁵.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Example 6.10 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-146",
+          "prompt": "At what altitude above the Earth's surface would g be 4.9 m/s²? (R = 6.4 × 10⁶ m, g at the surface = 9.8 m/s²)",
+          "options": [
+            "2.65 × 10⁶ m",
+            "6.4 × 10⁶ m",
+            "3.2 × 10⁶ m",
+            "9.05 × 10⁶ m"
+          ],
+          "correctIndex": 0,
+          "explanation": "GM = gR² = 4.01 × 10¹⁴. r² = GM/4.9, r = 9.05 × 10⁶ m from the centre. h = r − R = 2.65 × 10⁶ m. 9.05 × 10⁶ m is the distance from the centre, not the altitude.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Example 6.11 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-147",
+          "prompt": "A car goes round a level unbanked curve of radius 250 m at 80 km/h. What minimum coefficient of friction prevents sliding? (g = 9.8 m/s²)",
+          "options": [
+            "2.6",
+            "0.10",
+            "0.20",
+            "0.41"
+          ],
+          "correctIndex": 2,
+          "explanation": "v = 22.22 m/s. μ = v²/(rg) = 493.8/(250 × 9.8) = 0.20. 2.6 comes from using 80 instead of 22.22.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Example 6.12 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-148",
+          "prompt": "A racing car of mass 1000 kg moves round a banked track of radius 100 m at a constant 30 m/s. What is the angle of banking? (g = 10 m/s²)",
+          "options": [
+            "48°",
+            "42°",
+            "24°",
+            "0.9°"
+          ],
+          "correctIndex": 1,
+          "explanation": "tan θ = v²/(rg) = 900/(100 × 10) = 0.9, so θ = 42°. 0.9° forgets the inverse tangent.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Example 6.13 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-149",
+          "prompt": "Calculate the force needed to keep a 0.2 kg particle moving in a horizontal circle of radius 0.5 m with a period of 0.5 s.",
+          "options": [
+            "7.9 N",
+            "1.26 N",
+            "31.6 N",
+            "15.8 N"
+          ],
+          "correctIndex": 3,
+          "explanation": "F = m4π²r/T² = 0.2 × 39.48 × 0.5/0.25 = 15.8 N. (The book prints 15.81 N.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-150",
+          "prompt": "A particle moves in a horizontal circle at constant speed. The direction of the force that keeps it in the circle is:",
+          "options": [
+            "towards the centre of the circle",
+            "away from the centre",
+            "along the tangent, in the direction of motion",
+            "along the tangent, opposite to the motion"
+          ],
+          "correctIndex": 0,
+          "explanation": "The net force is centripetal, directed towards the centre.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-151",
+          "prompt": "A body of mass 0.2 kg is whirled in a horizontal circle by a string inclined at 30° to the vertical. What is the tension in the string? (g = 9.8 m/s²)",
+          "options": [
+            "1.96 N",
+            "1.13 N",
+            "2.26 N",
+            "3.92 N"
+          ],
+          "correctIndex": 2,
+          "explanation": "T cos 30° = mg, so T = 0.2 × 9.8/0.866 = 2.26 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.2 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-152",
+          "prompt": "A 500 g object is whirled in a vertical circle on a 50 cm string that breaks at 20 N. In what position does the string break?",
+          "options": [
+            "At the highest point",
+            "At the lowest point of the circle",
+            "When the string is horizontal",
+            "At the same angle every time"
+          ],
+          "correctIndex": 1,
+          "explanation": "The tension is largest at the lowest point, T = mg + mv²/r, so the string breaks there first.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-153",
+          "prompt": "A 500 g object is whirled in a vertical circle on a 50 cm string that breaks at 20 N. At what angular speed does the string break? (g = 9.8 m/s²)",
+          "options": [
+            "8.9 rad/s",
+            "10.0 rad/s",
+            "6.3 rad/s",
+            "7.8 rad/s"
+          ],
+          "correctIndex": 3,
+          "explanation": "At the lowest point 20 − 0.5 × 9.8 = 0.5 × ω² × 0.5, so ω² = 60.4 and ω = 7.8 rad/s. 8.9 ignores the weight. 10.0 rad/s would be for the top.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-154",
+          "prompt": "A 500 g object is whirled in a vertical circle on a 50 cm string. The axis is 100 cm above the ground. The string breaks at the lowest point with ω = 7.77 rad/s. How far from the point below the breaking point does the object land? (g = 9.8 m/s²)",
+          "options": [
+            "1.24 m",
+            "1.75 m",
+            "0.62 m",
+            "3.9 m"
+          ],
+          "correctIndex": 0,
+          "explanation": "v = ωr = 3.89 m/s, horizontal. It falls 1.0 − 0.5 = 0.5 m: t = √(2 × 0.5/9.8) = 0.32 s. x = 3.89 × 0.32 = 1.24 m. (The book prints 1.21 m.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-155",
+          "prompt": "A pebble of mass m on a string of length L is released from rest with the string horizontal. What is its kinetic energy when the string is vertical?",
+          "options": [
+            "½mgL",
+            "2mgL",
+            "mgL",
+            "√2 mgL"
+          ],
+          "correctIndex": 2,
+          "explanation": "It has fallen a height L, so KE = mgL.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-156",
+          "prompt": "A pebble of mass m on a string of length L is released from rest with the string horizontal. What is its speed when the string is vertical?",
+          "options": [
+            "√(gL)",
+            "√(2gL)",
+            "2gL",
+            "√(gL/2)"
+          ],
+          "correctIndex": 1,
+          "explanation": "½mv² = mgL gives v = √(2gL). (The book prints ±√2 m/s, which is missing g and L.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-157",
+          "prompt": "A pebble of mass m on a string of length L is released from rest with the string horizontal. What is its acceleration when the string is vertical?",
+          "options": [
+            "g, downward",
+            "3g, towards the pivot",
+            "zero",
+            "2g, towards the pivot"
+          ],
+          "correctIndex": 3,
+          "explanation": "At the bottom the speed is v = √(2gL) and the acceleration is centripetal: a = v²/L = 2g, upward towards the pivot.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-158",
+          "prompt": "A pebble of mass m on a string of length L is released from rest with the string horizontal. What is the tension in the string when it is vertical?",
+          "options": [
+            "3mg",
+            "mg",
+            "2mg",
+            "4mg"
+          ],
+          "correctIndex": 0,
+          "explanation": "T − mg = mv²/L = 2mg, so T = 3mg.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.4 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-159",
+          "prompt": "What is the ratio of an object's weight on the Moon to its weight on the Earth, if Mmoon = 0.0123 Mearth and Rmoon = 0.27 Rearth?",
+          "options": [
+            "about 1/81",
+            "about 1/4",
+            "about 1/6",
+            "about 6"
+          ],
+          "correctIndex": 2,
+          "explanation": "g ∝ M/R². Ratio = 0.0123/(0.27)² = 0.169, about 1/6.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-160",
+          "prompt": "Mmoon = 0.0123 Mearth and Rmoon = 0.27 Rearth. What is the acceleration of free fall on the Moon? (g on Earth = 9.8 m/s²)",
+          "options": [
+            "0.12 m/s²",
+            "1.7 m/s²",
+            "2.6 m/s²",
+            "0.45 m/s²"
+          ],
+          "correctIndex": 1,
+          "explanation": "g_moon = 9.8 × 0.0123/(0.27)² = 9.8 × 0.169 = 1.65, about 1.7 m/s².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-161",
+          "prompt": "A 50 kg satellite is to be put into orbit 500 km above the Earth (R = 6400 km, g = 10 m/s²). After launch its vertical velocity is 4000 m/s. What impulse puts it directly into a circular orbit?",
+          "options": [
+            "2.0 × 10⁵ kg m/s, directed 27.5° from the horizontal",
+            "3.85 × 10⁵ kg m/s, horizontal",
+            "4.3 × 10⁵ kg m/s, directed 27.5° above the horizontal",
+            "About 4.3 × 10⁵ kg m/s, directed 27.5° below the horizontal"
+          ],
+          "correctIndex": 3,
+          "explanation": "Orbital speed at r = 6.9 × 10⁶ m: v = √(gR²/r) = 7.7 km/s, so Pₓ = 50 × 7700 = 3.85 × 10⁵. The vertical momentum 50 × 4000 = 2.0 × 10⁵ must be removed. Impulse = (Pₓ, −P_y): magnitude √(3.85² + 2.0²) × 10⁵ = 4.3 × 10⁵ kg m/s, angle tan⁻¹(2.0/3.85) = 27.5° below the horizontal.",
+          "needsReview": true,
+          "reviewNote": "The book prints 2.0 × 10⁵ kg m/s (which is only the vertical momentum) with direction 27.5°, and its hint writes tan θ = Px/Py instead of Py/Px. Our reading is that the final velocity must be horizontal for a circular orbit. Please confirm with the lecturer.",
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.6 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-162",
+          "prompt": "A body of mass 0.5 g is whirled in a horizontal circle at 1000 revolutions per minute. Determine the angular velocity.",
+          "options": [
+            "104.7 rad/s",
+            "1000 rad/s",
+            "16.7 rad/s",
+            "6283 rad/s"
+          ],
+          "correctIndex": 0,
+          "explanation": "ω = 2π × 1000/60 = 104.7 rad/s. 6283 is the value in rad per minute.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.7 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-163",
+          "prompt": "Which statement is Newton's law of universal gravitation?",
+          "options": [
+            "Every particle attracts every other with a force proportional to the sum of their masses and inversely proportional to the distance between them",
+            "Planets move in ellipses with the Sun at one focus",
+            "Every particle attracts every other particle with a force proportional to the product of their masses and inversely proportional to the square of the distance between them",
+            "The square of the period is proportional to the cube of the orbit radius"
+          ],
+          "correctIndex": 2,
+          "explanation": "F = Gm₁m₂/r². The other two statements are Kepler's first and third laws.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-164",
+          "prompt": "A communication satellite orbits at a height of 32 000 km above the Earth (Rₑ = 6.4 × 10⁶ m, Mₑ = 5.98 × 10²⁴ kg, G = 6.67 × 10⁻¹¹). What is its speed?",
+          "options": [
+            "7.9 × 10³ m/s",
+            "3.2 × 10³ m/s",
+            "5.6 × 10³ m/s",
+            "1.04 × 10⁷ m/s"
+          ],
+          "correctIndex": 1,
+          "explanation": "r = 6.4 × 10⁶ + 3.2 × 10⁷ = 3.84 × 10⁷ m. v = √(GM/r) = √(3.989 × 10¹⁴/3.84 × 10⁷) = 3.22 × 10³ m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-165",
+          "prompt": "A communication satellite orbits at a height of 32 000 km above the Earth (r = 3.84 × 10⁷ m, v = 3.22 × 10³ m/s). What is its period of revolution?",
+          "options": [
+            "24.0 hours",
+            "10.4 hours",
+            "41.6 hours",
+            "20.8 hours"
+          ],
+          "correctIndex": 3,
+          "explanation": "T = 2πr/v = 2π × 3.84 × 10⁷/3.22 × 10³ = 7.5 × 10⁴ s = 20.8 hours.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.8 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-166",
+          "prompt": "Escape velocity is:",
+          "options": [
+            "the minimum speed at the surface of a planet needed to escape its gravity completely",
+            "the speed of a satellite just above the surface",
+            "the speed at which an object hits the ground when dropped",
+            "the maximum speed of a rocket in the atmosphere"
+          ],
+          "correctIndex": 0,
+          "explanation": "Escape velocity is the minimum speed that lets an object reach infinity, vₑ = √(2GM/R).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.9 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-6-167",
+          "prompt": "Determine the escape velocity of a rocket from the Earth's surface in km/h. (R = 6.4 × 10⁶ m, g = 9.8 m/s²)",
+          "options": [
+            "1.12 × 10⁴ km/h",
+            "11.2 km/h",
+            "4.0 × 10⁴ km/h",
+            "3.1 × 10³ km/h"
+          ],
+          "correctIndex": 2,
+          "explanation": "vₑ = √(2gR) = 1.12 × 10⁴ m/s = 11.2 km/s. In km/h: 11 200 × 3.6 = 40 320 km/h.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.6 Exercise 6.9 (practice question, answer rechecked)"
         }
       ]
     },
@@ -1123,6 +4714,111 @@
           "correctIndex": 0,
           "explanation": "Angular momentum L = Iω — the rotational analog of linear momentum p = mv, with moment of inertia I playing the role of mass and angular velocity ω playing the role of velocity.",
           "source": "PHY101 June 2025, Q28 (hand-typed retype)"
+        },
+        {
+          "id": "phy101-bk-5-132",
+          "prompt": "A uniform solid sphere rolls down an incline of angle θ without slipping. Its linear acceleration is:",
+          "options": [
+            "(2/3) g sin θ",
+            "(5/7) g sin θ",
+            "g sin θ",
+            "(3/5) g sin θ"
+          ],
+          "correctIndex": 1,
+          "explanation": "For rolling: a = g sin θ/(1 + I/mr²). For a solid sphere I = (2/5)mr², so a = g sin θ/(1 + 2/5) = (5/7)g sin θ. (The book prints (2/3)g sin θ, which is the result for a solid cylinder or disc.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Exercise 5.9 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-5-135",
+          "prompt": "A disc of moment of inertia 2 × 10⁻² kg m² rotates freely about its centre at 20 rad/s. A 0.05 kg piece of wax is dropped on the disc 0.1 m from the axis. What is the new angular velocity?",
+          "options": [
+            "20.5 rad/s",
+            "20.0 rad/s",
+            "19.5 rad/s",
+            "10.0 rad/s"
+          ],
+          "correctIndex": 2,
+          "explanation": "I′ = 0.02 + 0.05(0.1)² = 0.0205 kg m². Iω = I′ω′ gives ω′ = 0.02 × 20/0.0205 = 19.5 rad/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.5 Exercise 5.13 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-9-1",
+          "prompt": "A uniform rod of mass 35 kg and length 5 m rotates about an axis through one end, perpendicular to the rod. Its moment of inertia is:",
+          "options": [
+            "73 kg·m²",
+            "875 kg·m²",
+            "292 kg·m²",
+            "146 kg·m²"
+          ],
+          "correctIndex": 2,
+          "explanation": "I = ⅓ML² = ⅓ × 35 × 25 = 291.67 kg·m².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.9 Example 9.12 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-9-2",
+          "prompt": "The radius of gyration of that rod (35 kg, 5 m, about one end, I = 291.67 kg·m²) is:",
+          "options": [
+            "2.50 m",
+            "1.44 m",
+            "8.33 m",
+            "2.89 m"
+          ],
+          "correctIndex": 3,
+          "explanation": "K = √(I/M) = √8.333 = 2.89 m. The value 8.33 is K², and 1.44 is the centre value.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.9 Example 9.12 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-9-3",
+          "prompt": "The moment of inertia of a thin cylindrical hoop of mass m and radius R is mR². Its radius of gyration is:",
+          "options": [
+            "R",
+            "R/2",
+            "R/√2",
+            "R²"
+          ],
+          "correctIndex": 0,
+          "explanation": "mK² = mR², so K = R.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.9 Exercise 9.1 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-9-4",
+          "prompt": "A car on a track of radius 0.30 km speeds up from rest with α = 5 × 10⁻³ rad/s². The time for one lap is:",
+          "options": [
+            "25.1 s",
+            "50.1 s",
+            "100 s",
+            "10.0 s"
+          ],
+          "correctIndex": 1,
+          "explanation": "2π = ½αt², so t = √(4π/α) = 50.1 s. Using π instead of 2π gives 25.1 s. The book prints 53 s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.9 Exercise 9.2(a) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy101-bk-9-5",
+          "prompt": "For the same car (r = 300 m, α = 5 × 10⁻³ rad/s²), the total acceleration after half a lap is:",
+          "options": [
+            "1.5 m/s²",
+            "9.42 m/s²",
+            "9.54 m/s²",
+            "11.0 m/s²"
+          ],
+          "correctIndex": 2,
+          "explanation": "ω² = 2απ = 0.0314, a_c = 9.42 m/s², a_t = αr = 1.5 m/s², a = √(9.42² + 1.5²) = 9.54 m/s². The book gives a wrong unit.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "UNIBEN General Physics textbook, Ch.9 Exercise 9.2(b) (practice question, answer rechecked)"
         }
       ]
     },

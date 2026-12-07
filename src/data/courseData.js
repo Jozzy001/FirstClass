@@ -42,13 +42,13 @@ export function contentCodeOf(code) {
 const META = {
   PHY101: {
     code: 'PHY101',
-    title: 'Elementary/General Physics I',
+    title: 'General Physics I',
     faculty: 'Sciences',
     creditUnits: 2
   },
   PHY102: {
     code: 'PHY102',
-    title: 'General Physics II — Electricity, Magnetism & Modern Physics',
+    title: 'General Physics II',
     faculty: 'Sciences',
     // creditUnits is a placeholder: confirm against the department handbook before CGPA is relied on
     creditUnits: 2
@@ -93,15 +93,15 @@ const META = {
   },
   CHM107: {
     code: 'CHM107',
-    title: 'Chemistry Practical',
+    title: 'General Chemistry Practical I',
     faculty: 'Sciences',
-    // creditUnits intentionally not set yet: excluded from CGPA until supplied
+    creditUnits: 1, // UNIBEN Kofa portal
   },
   MTH101: {
     code: 'MTH101',
-    title: 'Algebra and Trigonometry',
+    title: 'Elementary Mathematics I (Algebra and Trigonometry)',
     faculty: 'Sciences',
-    // creditUnits intentionally not set yet: excluded from CGPA until supplied
+    creditUnits: 2, // UNIBEN Kofa portal
   },
   MTH103: {
     code: 'MTH103',
@@ -117,21 +117,29 @@ const META = {
   },
   BIO101: {
     code: 'BIO101',
-    title: 'Introductory Biology',
+    title: 'General Biology I',
     faculty: 'Sciences',
-    // title is a placeholder; creditUnits intentionally not set yet
+    creditUnits: 2, // UNIBEN Kofa portal (Life Sciences)
   },
   ZOO101: {
     code: 'ZOO101',
-    title: 'Functional Zoology',
+    title: 'The Mammalian Body',
     faculty: 'Sciences',
-    // title is from the exam paper heading; creditUnits intentionally not set yet
+    creditUnits: 2, // UNIBEN Kofa portal (Life Sciences); title "The Mammalian Body" is the portal's, the papers were headed Functional Zoology
   },
+  COS101: {
+    code: 'COS101',
+    title: 'Introduction to Computing Sciences',
+    faculty: 'Sciences',
+    creditUnits: 3 // UNIBEN Kofa portal (Life Sciences). Content came from papers headed CSC 101/110/111
+  },
+  // Old code kept so accounts that already added CSC101 keep their progress; it is not listed in the catalog.
   CSC101: {
     code: 'CSC101',
-    title: 'Introduction to Computing',
+    title: 'Introduction to Computing Sciences',
     faculty: 'Sciences',
-    // title is from the exam paper heading; creditUnits intentionally not set yet
+    creditUnits: 3,
+    contentFrom: 'COS101'
   },
   CSC102: {
     code: 'CSC102',
@@ -159,9 +167,10 @@ const META = {
   },
   GST111: {
     code: 'GST111',
-    title: 'Communication in English',
+    title: 'Communication in English I',
     faculty: 'General Studies',
-    contentFrom: 'GST101' // UNIBEN's older papers call this course GST 111 "Use of English and Library"; same syllabus as GST101; creditUnits intentionally not set yet
+    contentFrom: 'GST101', // UNIBEN's older papers call this course GST 111 "Use of English and Library"; same syllabus as GST101
+    creditUnits: 2 // UNIBEN Kofa portal
   },
   GST122: {
     code: 'GST122',
@@ -179,7 +188,8 @@ const META = {
     code: 'GST112',
     title: 'Nigerian Peoples and Culture',
     faculty: 'General Studies',
-    contentFrom: 'GST102' // same syllabus as GST102 (Actuarial Science code); creditUnits intentionally not set yet
+    contentFrom: 'GST102', // same syllabus as GST102 (Actuarial Science code)
+    creditUnits: 2 // UNIBEN Kofa portal
   },
   GST121: {
     code: 'GST121',
@@ -201,9 +211,10 @@ const META = {
   },
   MTH102: {
     code: 'MTH102',
-    title: 'Calculus',
+    title: 'Elementary Mathematics II (Calculus)',
     faculty: 'Sciences',
-    // built from the student's easy summary note ("100 Level Calculus"); course code and credit units are placeholders still to be confirmed
+    // built from the student's easy summary note ("100 Level Calculus"); course code and credit units are placeholders still to be confirmed,
+    creditUnits: 2, // UNIBEN Kofa portal
   },
   [GET101.code]: {
     code: GET101.code,

@@ -11,6 +11,8 @@ export default function Login() {
   const [form, setForm] = useState({ phoneNumber: '', password: '' })
   const [error, setError] = useState(null)
   const [loading, setLoading] = useState(false)
+  const [showHelp, setShowHelp] = useState(false)
+  const [showPw, setShowPw] = useState(false)
 
   if (user) return <Navigate to={from} replace />
 
@@ -29,65 +31,93 @@ export default function Login() {
   }
 
   return (
-    <div className="min-h-[calc(100vh-56px)] flex items-center justify-center bg-paper px-6 py-16">
-      <div className="w-full max-w-[420px] bg-white border border-line rounded-lg p-8">
-        <div className="font-mono text-xs tracking-wider text-flame uppercase mb-3 font-medium">Log in</div>
-        <h1 className="font-display text-2xl font-semibold mb-6">Welcome back</h1>
-        <form onSubmit={handleSubmit} className="space-y-4">
+    <div className="min-h-[calc(100vh-56px)] flex items-center justify-center bg-paper px-5 py-14">
+      <div className="w-full max-w-[420px] bg-white border border-line rounded-2xl p-7 sm:p-9 shadow-[0_1px_0_rgba(20,30,60,0.04),0_12px_32px_-18px_rgba(20,30,60,0.25)]">
+        <h1 className="font-display text-[26px] font-semibold leading-tight">Welcome back</h1>
+        <p className="text-sm text-graphite/60 mt-1.5 mb-7">Log in with the phone number you signed up with.</p>
+        <form onSubmit={handleSubmit} className="space-y-5">
           <label className="block">
             <span className="text-[13px] font-medium text-graphite/80">Phone number</span>
             <input
               type="tel"
-            inputMode="tel"
-            placeholder="0803 123 4567"
+              inputMode="tel"
+              placeholder="0803 123 4567"
               required
               autoComplete="tel"
               value={form.phoneNumber}
               onChange={(e) => setForm((f) => ({ ...f, phoneNumber: e.target.value }))}
-              className="mt-1.5 w-full border border-line rounded px-3.5 py-2.5 text-sm focus:outline-none focus:border-cobalt"
+              className="mt-1.5 w-full border border-line rounded-lg px-4 py-3 text-[15px] focus:outline-none focus:border-cobalt focus:ring-2 focus:ring-cobalt/15"
             />
           </label>
-          <label className="block">
-            <span className="text-[13px] font-medium text-graphite/80">Password</span>
-            <input
-              type="password"
-              required
-              autoComplete="current-password"
-              value={form.password}
-              onChange={(e) => setForm((f) => ({ ...f, password: e.target.value }))}
-              className="mt-1.5 w-full border border-line rounded px-3.5 py-2.5 text-sm focus:outline-none focus:border-cobalt"
-            />
-          </label>
-          {error && <div className="text-rose text-sm">{error}</div>}
+          <div>
+            <div className="flex items-baseline justify-between">
+              <label htmlFor="login-password" className="text-[13px] font-medium text-graphite/80">Password</label>
+              <button
+                type="button"
+                onClick={() => setShowHelp((v) => !v)}
+                aria-expanded={showHelp}
+                aria-controls="forgot-help"
+                className="text-[13px] text-cobalt font-medium py-1.5 -my-1.5 px-1 -mx-1"
+                data-testid="forgot-toggle"
+              >
+                Forgot password?
+              </button>
+            </div>
+            <div className="relative mt-1.5">
+              <input
+                id="login-password"
+                type={showPw ? 'text' : 'password'}
+                required
+                autoComplete="current-password"
+                value={form.password}
+                onChange={(e) => setForm((f) => ({ ...f, password: e.target.value }))}
+                className="w-full border border-line rounded-lg pl-4 pr-16 py-3 text-[15px] focus:outline-none focus:border-cobalt focus:ring-2 focus:ring-cobalt/15"
+              />
+              <button
+                type="button"
+                onClick={() => setShowPw((v) => !v)}
+                aria-label={showPw ? 'Hide password' : 'Show password'}
+                aria-pressed={showPw}
+                className="absolute right-1.5 top-1/2 -translate-y-1/2 text-[13px] text-graphite/60 font-medium px-3 py-2.5"
+              >
+                {showPw ? 'Hide' : 'Show'}
+              </button>
+            </div>
+          </div>
+
+          {showHelp && (
+            <div id="forgot-help" className="feedback-in rounded-lg bg-paper-2 border border-line px-4 py-3.5 text-[13px] text-graphite/70" data-testid="forgot-help">
+              <div className="font-medium text-graphite/90 mb-1">Reset your password</div>
+              Message us with the phone number you signed up with and we will help you get back in.
+              <div className="flex flex-wrap gap-x-4 gap-y-1 mt-2">
+                <a
+                  href={whatsappLink('Hello FirstClass support, I forgot my password. My sign-up phone number is: ')}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-cobalt font-medium py-1.5 inline-block"
+                >
+                  WhatsApp {SUPPORT_PHONE_DISPLAY}
+                </a>
+                <a
+                  href={emailLink('FirstClass: password help', 'Hello, I forgot my FirstClass password. My sign-up phone number is: ')}
+                  className="text-cobalt font-medium py-1.5 inline-block break-all"
+                >
+                  {SUPPORT_EMAIL}
+                </a>
+              </div>
+            </div>
+          )}
+
+          {error && <div className="text-rose text-sm" role="alert">{error}</div>}
           <button
             type="submit"
             disabled={loading}
-            className="press w-full bg-cobalt text-white py-3.5 rounded font-medium text-sm disabled:opacity-60"
+            className="press w-full bg-cobalt text-white py-3.5 rounded-lg font-medium text-[15px] disabled:opacity-60"
           >
             {loading ? 'Logging in…' : 'Log in'}
           </button>
         </form>
-        <div className="mt-5 rounded-lg bg-paper-2 border border-line px-4 py-3 text-[13px] text-graphite/70" data-testid="forgot-help">
-          <div className="font-medium text-graphite/90 mb-1">Forgot your password?</div>
-          Message us with the phone number you signed up with and we will help you get back in.
-          <div className="flex flex-wrap gap-x-4 gap-y-1 mt-2">
-            <a
-              href={whatsappLink('Hello FirstClass support, I forgot my password. My sign-up phone number is: ')}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-cobalt font-medium py-1.5 inline-block"
-            >
-              WhatsApp {SUPPORT_PHONE_DISPLAY}
-            </a>
-            <a
-              href={emailLink('FirstClass: password help', 'Hello, I forgot my FirstClass password. My sign-up phone number is: ')}
-              className="text-cobalt font-medium py-1.5 inline-block break-all"
-            >
-              {SUPPORT_EMAIL}
-            </a>
-          </div>
-        </div>
-        <p className="text-sm text-graphite/60 mt-4 text-center">
+        <p className="text-sm text-graphite/60 mt-6 text-center">
           New here? <Link to="/signup" className="text-cobalt font-medium inline-block py-2 px-1">Create an account</Link>
         </p>
       </div>

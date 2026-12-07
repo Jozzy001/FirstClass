@@ -10,10 +10,16 @@ service cloud.firestore {
         && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
     }
 
-    // Each student can read and write their own profile. Admins can read every profile.
+    // Each student can read and change their own profile. Admins can read every profile.
+    // A student can NEVER set their own plan or block flag: those are written only by the
+    // admin API on the server. Deleting an account is also server-only.
     match /users/{uid} {
       allow read: if request.auth != null && (request.auth.uid == uid || isAdmin());
-      allow write: if request.auth != null && request.auth.uid == uid;
+      allow create: if request.auth != null && request.auth.uid == uid
+        && !request.resource.data.keys().hasAny(['plan', 'planUntil', 'planSetAt', 'disabled']);
+      allow update: if request.auth != null && request.auth.uid == uid
+        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['plan', 'planUntil', 'planSetAt', 'disabled']);
+      allow delete: if false;
     }
 
     // A signed-in person can check whether THEY are an admin. Nobody can list or edit this.

@@ -5,6 +5,9 @@ import { getCourse } from '../data/courseData.js'
 import { getCourseProgress } from '../lib/progress.js'
 import { topicHasLesson } from '../lib/lessons.js'
 import { reducedMotion, useCountUp } from '../lib/useMotion.js'
+import Confetti from '../components/Confetti.jsx'
+import { getGameState, takeNewBadges } from '../lib/gamify.js'
+import { getDaily } from '../lib/store.js'
 import { getMotionChoice, setMotionChoice, systemPrefersReduced } from '../lib/motionPref.js'
 import { calculateGPA, classify, findWeakTopics, overallAccuracy, scoreToGrade } from '../lib/grading.js'
 import {
@@ -35,7 +38,7 @@ function greeting() {
 }
 
 export default function Dashboard() {
-  const { profile } = useAuth()
+  const { user, profile } = useAuth()
 
   const data = useMemo(() => {
     const scores = getCourseScores()
@@ -109,6 +112,14 @@ export default function Dashboard() {
       hasAnyActivity: activity.days.size > 0
     }
   }, [profile])
+
+  const game = useMemo(() => getGameState(), [profile])
+  const dailyDone = !!getDaily()[dayKey(new Date())]
+  const [newBadges, setNewBadges] = useState([])
+  useEffect(() => {
+    setNewBadges(takeNewBadges(user?.uid, game.badges))
+  }, [user?.uid, game])
+  const xpShown = useCountUp(game.xp, { delay: 300 })
 
   const { courses, tested, gpa, cls, weak, answeredToday, week, streak, resume, draftCourse } = data
   const name = profile?.username || 'Student'
@@ -218,6 +229,55 @@ export default function Dashboard() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Rank, XP and daily challenge */}
+      {newBadges.length > 0 && (
+        <section className="bg-flame-pale border border-flame/25 rounded-2xl p-5 mb-4 flex items-center gap-4 pop-now" data-testid="new-badge" role="status">
+          <Confetti />
+          <div className="text-3xl" aria-hidden="true">{newBadges[0].icon}</div>
+          <div className="min-w-0">
+            <div className="font-mono text-[11px] text-flame uppercase tracking-wide">Badge unlocked</div>
+            <div className="font-display text-base font-semibold">
+              {newBadges.map((b) => b.name).join(', ')}
+            </div>
+          </div>
+          <Link to="/achievements" className="press ml-auto shrink-0 text-[13px] font-medium text-flame px-3 py-2.5">View</Link>
+        </section>
+      )}
+      <section className="grid gap-4 md:grid-cols-2 mb-4">
+        <Link to="/achievements" className="press block bg-white border border-line rounded-2xl p-5 sm:p-6 rise" style={{ '--i': 3 }} data-testid="rank-card">
+          <div className="flex items-center gap-4">
+            <div className="text-4xl" aria-hidden="true">{game.rank.rank.icon}</div>
+            <div className="min-w-0">
+              <div className="font-mono text-[11px] text-graphite/50 uppercase tracking-wide">Your rank</div>
+              <div className="font-display text-xl font-semibold leading-tight">{game.rank.rank.name}</div>
+            </div>
+            <div className="ml-auto text-right">
+              <div className="font-display text-2xl font-bold leading-none">{xpShown}</div>
+              <div className="font-mono text-[11px] text-graphite/50 uppercase tracking-wide mt-1">XP</div>
+            </div>
+          </div>
+          <div className="h-2 bg-paper-2 rounded-full overflow-hidden mt-4" role="progressbar" aria-valuenow={game.rank.pct} aria-valuemin={0} aria-valuemax={100} aria-label="Progress to next rank">
+            <div className="h-full bg-flame rounded-full transition-all duration-700" style={{ width: `${game.rank.pct}%` }} />
+          </div>
+          <div className="text-xs text-graphite/60 mt-2">
+            {game.rank.next ? `${game.rank.xpToNext} XP to ${game.rank.next.name}` : 'Top rank reached'} · {game.badges.filter((b) => b.earned).length} of {game.badges.length} badges
+          </div>
+        </Link>
+
+        <div className={`rounded-2xl p-5 sm:p-6 flex items-center justify-between gap-4 rise ${dailyDone ? 'bg-mint-pale border border-mint/25' : 'bg-flame text-white'}`} style={{ '--i': 4 }} data-testid="daily-card">
+          <div>
+            <div className={`font-mono text-[11px] uppercase tracking-wide mb-1.5 ${dailyDone ? 'text-mint' : 'text-white/75'}`}>Daily challenge</div>
+            <div className="font-display text-lg font-semibold">{dailyDone ? 'Done for today' : 'Five questions, bonus XP'}</div>
+            <div className={`text-xs mt-1 ${dailyDone ? 'text-graphite/60' : 'text-white/80'}`}>
+              {dailyDone ? 'A new set arrives tomorrow.' : 'Takes about three minutes.'}
+            </div>
+          </div>
+          <Link to="/daily" className={`press shrink-0 px-5 py-3 rounded font-medium text-sm ${dailyDone ? 'border border-mint/40 text-graphite' : 'bg-white text-flame'}`}>
+            {dailyDone ? 'See result' : 'Start'}
+          </Link>
         </div>
       </section>
 

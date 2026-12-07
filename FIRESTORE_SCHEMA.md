@@ -95,3 +95,13 @@ and offline. Nothing about results is in Firestore yet. Consequence: results do 
 student to another phone or browser. To add cloud sync later, mirror `recordTest` and
 `recordTopicPractice` into `users/{uid}/testAttempts` and `users/{uid}/topicResults`; no screen
 needs to change because every screen reads through `store.js`.
+
+## Admin-written fields on `users/{uid}`
+Set only by the Vercel admin API (students are blocked from editing them by `firestore.rules`):
+```
+plan: "free" | "paid"
+planUntil: ISO date or null     // paid plans with a date drop back to free by themselves
+planSetAt: ISO date
+disabled: boolean               // blocked account
+mustChangePassword: boolean     // set on reset, cleared by the student
+```

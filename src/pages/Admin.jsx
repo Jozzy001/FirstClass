@@ -2,10 +2,13 @@ import React, { useEffect, useMemo, useState } from 'react'
 import { Navigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext.jsx'
 import {
+  adminDeleteAccount,
   adminResetPassword,
   adminSetDisabled,
+  adminSetPlan,
   friendlyAdminError,
   generateTempPassword,
+  isPaidProfile,
   loadAdminLog,
   loadStudents,
   whatsappNumber
@@ -59,6 +62,7 @@ export default function Admin() {
       active7: students.filter((s) => within(lastActive(s), 7)).length,
       tests,
       blocked: students.filter((s) => s.disabled).length,
+      paid: students.filter(isPaidProfile).length,
       top
     }
   }, [students])
@@ -98,11 +102,12 @@ export default function Admin() {
 
       {stats && (
         <>
-          <section className="grid grid-cols-2 lg:grid-cols-5 gap-3 mb-6" data-testid="admin-stats">
+          <section className="grid grid-cols-2 lg:grid-cols-6 gap-3 mb-6" data-testid="admin-stats">
             <Stat label="Students" value={stats.total} id="total" />
             <Stat label="Joined this week" value={stats.new7} id="new7" />
             <Stat label="Active this week" value={stats.active7} id="active7" />
             <Stat label="Tests taken" value={stats.tests} id="tests" />
+            <Stat label="Paid plan" value={stats.paid} id="paid" />
             <Stat label="Blocked" value={stats.blocked} id="blocked" />
           </section>
 
@@ -151,6 +156,7 @@ export default function Admin() {
                     <span className="min-w-0">
                       <span className="font-medium text-sm block truncate">
                         {s.username || 'No name'}
+                        {isPaidProfile(s) && <span className="ml-2 text-[11px] font-mono text-cobalt-deep">PAID</span>}
                         {s.disabled && <span className="ml-2 text-[11px] font-mono text-rose">BLOCKED</span>}
                         {s.mustChangePassword && <span className="ml-2 text-[11px] font-mono text-flame">TEMP PASSWORD</span>}
                       </span>
@@ -161,7 +167,14 @@ export default function Admin() {
                       <span className="block">{ago(lastActive(s))}</span>
                     </span>
                   </button>
-                  {openId === s.uid && <StudentPanel s={s} onChange={(p) => patchStudent(s.uid, p)} onLog={() => loadAdminLog().then(setLog).catch(() => {})} />}
+                  {openId === s.uid && (
+                    <StudentPanel
+                      s={s}
+                      onChange={(p) => patchStudent(s.uid, p)}
+                      onDeleted={() => { setStudents((list) => list.filter((x) => x.uid !== s.uid)); setOpenId(null) }}
+                      onLog={() => loadAdminLog().then(setLog).catch(() => {})}
+                    />
+                  )}
                 </li>
               ))}
             </ul>
@@ -170,7 +183,7 @@ export default function Admin() {
           <section className="bg-white border border-line rounded-2xl p-5 sm:p-6">
             <h2 className="font-display text-base font-semibold mb-3">Recent admin actions</h2>
             {log.length === 0 ? (
-              <p className="text-sm text-graphite/60">Nothing yet. Password resets and blocks will be listed here.</p>
+              <p className="text-sm text-graphite/60">Nothing yet. Password resets, blocks, plan changes and deletions will be listed here.</p>
             ) : (
               <ul className="text-sm divide-y divide-line">
                 {log.map((l) => {
@@ -179,7 +192,7 @@ export default function Admin() {
                   return (
                     <li key={l.id} className="py-2 flex flex-wrap justify-between gap-x-4">
                       <span>
-                        <span className="font-medium">{l.action}</span> for {target ? target.username : l.target}
+                        <span className="font-medium">{l.action}</span> for {target ? target.username : l.targetName || l.target}
                         <span className="text-graphite/50"> by {by ? by.username : 'admin'}</span>
                       </span>
                       <span className="text-xs text-graphite/50">{l.at ? new Date(l.at).toLocaleString('en-GB') : ''}</span>
@@ -204,8 +217,10 @@ function Stat({ label, value, id }) {
   )
 }
 
-function StudentPanel({ s, onChange, onLog }) {
-  const [mode, setMode] = useState(null) // null | 'reset' | 'block'
+function StudentPanel({ s, onChange, onLog, onDeleted }) {
+  const [mode, setMode] = useState(null) // null | 'reset' | 'block' | 'plan' | 'delete'
+  const [days, setDays] = useState('') // '' = no end date
+  const [typed, setTyped] = useState('')
   const [pw, setPw] = useState('')
   const [busy, setBusy] = useState(false)
   const [msg, setMsg] = useState(null)
@@ -252,6 +267,36 @@ function StudentPanel({ s, onChange, onLog }) {
     }
   }
 
+  async function doPlan(plan) {
+    setBusy(true)
+    setMsg(null)
+    try {
+      const n = plan === 'paid' && days ? Number(days) : undefined
+      const res = await adminSetPlan(s.uid, plan, n)
+      onChange({ plan: res.plan, planUntil: res.planUntil || null })
+      setMode(null)
+      setMsg(plan === 'paid' ? (res.planUntil ? `Paid plan switched on until ${fmtDate(res.planUntil)}.` : 'Paid plan switched on, with no end date.') : 'Back on the free plan.')
+      onLog()
+    } catch (e) {
+      setMsg(friendlyAdminError(e))
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  async function doDelete() {
+    setBusy(true)
+    setMsg(null)
+    try {
+      await adminDeleteAccount(s.uid, typed)
+      onLog()
+      onDeleted()
+    } catch (e) {
+      setMsg(friendlyAdminError(e))
+      setBusy(false)
+    }
+  }
+
   const waText = done
     ? `Hello ${s.username || ''}, your FirstClass temporary password is: ${done.password}\nLog in with your phone number and this password. You will then be asked to choose your own password.`
     : ''
@@ -265,6 +310,7 @@ function StudentPanel({ s, onChange, onLog }) {
         <Row k="Joined" v={fmtDate(s.createdAt)} />
         <Row k="Last active" v={ago(lastActive(s))} />
         <Row k="Courses" v={(s.courses || []).join(', ') || 'none yet'} />
+        <Row k="Plan" v={isPaidProfile(s) ? (s.planUntil ? `Paid until ${fmtDate(s.planUntil)}` : 'Paid, no end date') : s.plan === 'paid' ? 'Free (paid plan ended)' : 'Free'} />
       </dl>
       {recent.length > 0 && (
         <div className="mb-4">
@@ -336,6 +382,47 @@ function StudentPanel({ s, onChange, onLog }) {
         </div>
       )}
 
+      {mode === 'plan' && (
+        <div className="rounded-lg border border-line bg-white p-4 mb-4 text-sm" data-testid="plan-confirm">
+          {isPaidProfile(s) ? `Move ${s.username} back to the free plan?` : `Switch ${s.username} to the paid plan? No payment is taken.`}
+          {!isPaidProfile(s) && (
+            <label className="block mt-3">
+              <span className="text-xs text-graphite/60 block mb-1">For how long?</span>
+              <select value={days} onChange={(e) => setDays(e.target.value)} className="border border-line rounded px-3 py-2 text-sm bg-white" data-testid="plan-days">
+                <option value="">No end date</option>
+                <option value="30">30 days</option>
+                <option value="90">90 days</option>
+                <option value="180">6 months</option>
+                <option value="365">1 year</option>
+              </select>
+            </label>
+          )}
+          <div className="flex gap-2 mt-3">
+            <button disabled={busy} onClick={() => doPlan(isPaidProfile(s) ? 'free' : 'paid')} className="press bg-flame text-white text-sm font-medium px-4 py-2.5 rounded disabled:opacity-50" data-testid="plan-go">
+              {busy ? 'Working…' : isPaidProfile(s) ? 'Yes, make it free' : 'Yes, switch to paid'}
+            </button>
+            <button onClick={() => setMode(null)} className="press border border-line text-sm px-4 py-2.5 rounded">Cancel</button>
+          </div>
+        </div>
+      )}
+
+      {mode === 'delete' && (
+        <div className="rounded-lg border border-rose/40 bg-white p-4 mb-4 text-sm" data-testid="delete-confirm">
+          <div className="font-medium text-rose mb-1">Delete {s.username || 'this student'} for good?</div>
+          <p className="text-graphite/70 mb-3">Their login, progress and results are erased and cannot be brought back. They can sign up again later as a brand new student. To block someone temporarily, use Block instead.</p>
+          <label className="block">
+            <span className="text-xs text-graphite/60 block mb-1">Type their phone number ({s.phoneNumber || 'none'}) or name ({s.username || 'none'}) to confirm</span>
+            <input value={typed} onChange={(e) => setTyped(e.target.value)} className="border border-line rounded px-3 py-2 text-sm w-full max-w-xs focus:outline-none focus:border-rose" data-testid="delete-input" autoComplete="off" />
+          </label>
+          <div className="flex gap-2 mt-3">
+            <button disabled={busy || !typed.trim()} onClick={doDelete} className="press bg-rose text-white text-sm font-medium px-4 py-2.5 rounded disabled:opacity-50" data-testid="delete-go">
+              {busy ? 'Deleting…' : 'Delete account'}
+            </button>
+            <button onClick={() => { setMode(null); setTyped('') }} className="press border border-line text-sm px-4 py-2.5 rounded">Cancel</button>
+          </div>
+        </div>
+      )}
+
       {msg && <div className="text-sm mb-3 text-graphite/80" data-testid="panel-msg">{msg}</div>}
 
       {!mode && (
@@ -345,6 +432,12 @@ function StudentPanel({ s, onChange, onLog }) {
           </button>
           <button onClick={() => { setMode('block'); setMsg(null) }} className="press border border-line bg-white text-sm font-medium px-4 py-2.5 rounded" data-testid="block-start">
             {s.disabled ? 'Unblock' : 'Block account'}
+          </button>
+          <button onClick={() => { setMode('plan'); setMsg(null); setDays('') }} className="press border border-line bg-white text-sm font-medium px-4 py-2.5 rounded" data-testid="plan-start">
+            {isPaidProfile(s) ? 'Make free' : 'Switch to paid'}
+          </button>
+          <button onClick={() => { setMode('delete'); setMsg(null); setTyped('') }} className="press border border-rose/40 text-rose bg-white text-sm font-medium px-4 py-2.5 rounded" data-testid="delete-start">
+            Delete account
           </button>
         </div>
       )}

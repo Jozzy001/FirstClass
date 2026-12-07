@@ -2,6 +2,447 @@
   "courseCode": "PHY101",
   "topics": [
     {
+      "id": "vectors",
+      "intro": "A vector has both size and direction, so it needs special rules. In this topic you learn the difference between scalars and vectors, unit vectors, how to split a vector into components, and the three ways of adding vectors: graphical, component and parallelogram.",
+      "keyFormula": "Rx = R cos θ; Ry = R sin θ; |R| = √(Rx² + Ry²); tan θ = Ry/Rx",
+      "sections": [
+        {
+          "id": "bk-vec-scalar-vector",
+          "title": "Scalars and vectors",
+          "body": [
+            "A **scalar** is a physical quantity that has **magnitude (size) only.** Examples are speed, distance, temperature, energy, density, mass, volume and time. Scalars are added with ordinary arithmetic: 3 kg + 2 kg = 5 kg.",
+            "A **vector** is a physical quantity that has **both magnitude and direction.** Examples are displacement, velocity, acceleration, force, momentum, electric field and magnetic field. To describe a vector fully you must give the size and the direction, for example 20 m/s due north. Pressure is a scalar, even though it comes from a force, because it has no single direction of its own.",
+            "**How to draw a vector.** The **length** of the line shows the magnitude (using a chosen scale, for example 1 cm = 10 N). The **arrow head** at the end shows the direction. The direction can also be given as an angle **θ measured anticlockwise from the positive horizontal (x) reference line OX.** So OA at θ = 60° points up and to the right, while an angle of 150° points up and to the left.",
+            "**Why vectors need special rules.** Two forces of 3 N and 4 N do not always give 7 N. If they pull in the same direction the total is 7 N. If they pull at right angles the total is 5 N. If they pull in opposite directions the total is 1 N. That is why we need the special addition methods in the next sections."
+          ],
+          "keyPoints": [
+            "Scalar: magnitude only (speed, distance, mass, time, energy, temperature).",
+            "Vector: magnitude and direction (displacement, velocity, acceleration, force, momentum).",
+            "A vector is drawn as an arrow. Length = size, arrow head = direction, angle θ is measured anticlockwise from +x."
+          ],
+          "example": {
+            "problem": "Which of these are vectors: mass, force, speed, velocity, energy, momentum?",
+            "steps": [
+              "Mass, speed and energy have size only, so they are scalars.",
+              "Force, velocity and momentum all need a direction, so they are vectors."
+            ],
+            "answer": "Force, velocity and momentum"
+          },
+          "exercises": [
+            {
+              "prompt": "Which of these is a vector quantity?",
+              "options": [
+                "Temperature",
+                "Density",
+                "Acceleration",
+                "Time"
+              ],
+              "correctIndex": 2,
+              "explanation": "Acceleration needs a direction as well as a size. Temperature, density and time are scalars."
+            },
+            {
+              "prompt": "An angle used to give the direction of a vector is normally measured from:",
+              "options": [
+                "the positive x reference line, anticlockwise",
+                "the negative x line, clockwise",
+                "the vertical line only, clockwise",
+                "the vector itself"
+              ],
+              "correctIndex": 0,
+              "explanation": "By the book's convention, θ is measured anticlockwise from the positive side of the reference line OX."
+            },
+            {
+              "prompt": "A force of 3 N and a force of 4 N act on the same body at right angles. The size of the total force is:",
+              "options": [
+                "7 N",
+                "5 N",
+                "1 N",
+                "12 N"
+              ],
+              "correctIndex": 1,
+              "explanation": "Forces are vectors. At right angles use Pythagoras: √(3² + 4²) = 5 N, not 3 + 4."
+            }
+          ]
+        },
+        {
+          "id": "bk-vec-unit-equal",
+          "title": "Unit vectors and equal vectors",
+          "body": [
+            "A **unit vector** has a **magnitude of exactly one** and is used only to show direction. In a coordinate system we use **i** for the x-axis direction, **j** for the y-axis direction and **k** for the z-axis direction. We will mostly work in two dimensions (x and y).",
+            "A point P with coordinates (x, y) is located by the position vector **r = x i + y j.** The number in front of each unit vector is the component of the vector in that direction. The size of r is |r| = √(x² + y²).",
+            "**Equal vectors.** Two vectors are equal only when they have the **same magnitude and the same direction.** If A = B then |A| = |B| and both point the same way. It does not matter where the vectors are drawn. If they differ in size or direction, they are not equal.",
+            "**Example.** If A = 40 m due south, then B equals A only if B = 40 m due south. A vector of 40 m due north has the same size but the opposite direction, so it is not equal to A."
+          ],
+          "keyPoints": [
+            "Unit vectors: i (x-direction), j (y-direction), k (z-direction), each of magnitude 1.",
+            "r = x i + y j, and |r| = √(x² + y²).",
+            "Equal vectors have the same magnitude and the same direction."
+          ],
+          "example": {
+            "problem": "If A = 40 m due south, what must B be for B to equal A?",
+            "steps": [
+              "Equal vectors need the same magnitude, so B has a size of 40 m.",
+              "They also need the same direction, so B points due south."
+            ],
+            "answer": "B = 40 m due south"
+          },
+          "exercises": [
+            {
+              "prompt": "A unit vector has a magnitude of:",
+              "options": [
+                "0",
+                "1",
+                "10",
+                "depends on the direction"
+              ],
+              "correctIndex": 1,
+              "explanation": "By definition a unit vector has magnitude one. It only shows direction."
+            },
+            {
+              "prompt": "The position vector of the point (3, 4) is r = 3i + 4j. Its magnitude is:",
+              "options": [
+                "7",
+                "12",
+                "5",
+                "3.5"
+              ],
+              "correctIndex": 2,
+              "explanation": "|r| = √(3² + 4²) = √25 = 5."
+            },
+            {
+              "prompt": "Two vectors are equal only if they have:",
+              "options": [
+                "the same magnitude only",
+                "the same direction only",
+                "the same starting point",
+                "the same magnitude and the same direction"
+              ],
+              "correctIndex": 3,
+              "explanation": "Both size and direction must match. The starting point does not matter."
+            }
+          ]
+        },
+        {
+          "id": "bk-vec-resolve",
+          "title": "Resolving a vector into components",
+          "body": [
+            "Any vector R at an angle θ to the positive x-direction can be replaced by two perpendicular parts: a **horizontal component Rx** along OX and a **vertical component Ry** along OY. Finding these parts is called **resolution of the vector.** Look at the right-angled triangle in the figure.",
+            "From the triangle: **Rx = R cos θ** and **Ry = R sin θ.** The horizontal part uses cosine because it is next to the angle, and the vertical part uses sine because it is opposite the angle.",
+            "To go back, use Pythagoras: **|R| = √(Rx² + Ry²).** (Proof: Rx² + Ry² = R² cos²θ + R² sin²θ = R²(cos²θ + sin²θ) = R², because cos²θ + sin²θ = 1.) The direction comes from **tan θ = Ry/Rx**, so **θ = tan⁻¹(Ry/Rx).**",
+            "**Watch the quadrant.** A calculator gives tan⁻¹ between −90° and 90° only. If Rx is negative, the vector points to the left and you must add 180° to that answer. For example Rx = −0.5 and Ry = 0.866 gives tan⁻¹(−1.732) = −60°, so the true angle is −60° + 180° = **120°.** A quick sketch of the components always tells you which quadrant to use."
+          ],
+          "keyPoints": [
+            "Rx = R cos θ and Ry = R sin θ (θ measured from the x-axis).",
+            "|R| = √(Rx² + Ry²) and tan θ = Ry/Rx.",
+            "Sketch the components to find the correct quadrant for θ."
+          ],
+          "figure": {
+            "file": "phy101-bk-resolution.png",
+            "alt": "A vector R at angle θ to the x-axis with its horizontal component Rx = R cos θ and vertical component Ry = R sin θ forming a right-angled triangle.",
+            "caption": "Resolving R into Rx = R cos θ and Ry = R sin θ."
+          },
+          "example": {
+            "problem": "An ant is at the point x = 35 mm, y = 45 mm from the origin. Find the magnitude and direction of its position vector R.",
+            "steps": [
+              "Magnitude: |R| = √(35² + 45²) = √(1225 + 2025) = √3250 = 57 mm.",
+              "Direction: tan θ = Ry/Rx = 45/35 = 1.2857.",
+              "θ = tan⁻¹(1.2857) = 52.1°, which is about 52° above the x-axis."
+            ],
+            "answer": "57 mm at 52° to the x-axis"
+          },
+          "exercises": [
+            {
+              "prompt": "A force of 20 N acts at 30° above the x-axis. Its horizontal component is:",
+              "options": [
+                "17.3 N",
+                "10 N",
+                "20 N",
+                "34.6 N"
+              ],
+              "correctIndex": 0,
+              "explanation": "Fx = F cos 30° = 20 × 0.866 = 17.3 N. The 10 N value is the vertical part, F sin 30°."
+            },
+            {
+              "prompt": "A vector has Rx = 6 and Ry = 8. Its magnitude is:",
+              "options": [
+                "14",
+                "2",
+                "10",
+                "48"
+              ],
+              "correctIndex": 2,
+              "explanation": "|R| = √(36 + 64) = √100 = 10."
+            },
+            {
+              "prompt": "A vector has Rx = −3 and Ry = 4. Its direction, measured anticlockwise from +x, is:",
+              "options": [
+                "53.1°",
+                "−53.1°",
+                "233.1°",
+                "126.9°"
+              ],
+              "correctIndex": 3,
+              "explanation": "tan⁻¹(4/3) = 53.1° is the angle with the negative x-axis. The vector points up and to the left, so θ = 180° − 53.1° = 126.9°."
+            }
+          ]
+        },
+        {
+          "id": "bk-vec-graphical",
+          "title": "Adding vectors: the graphical method",
+          "body": [
+            "Vectors cannot be added with simple algebra. The book gives three methods: **(a) graphical, (b) vectorial or component, and (c) parallelogram.** We start with the graphical method.",
+            "**Steps.** First choose a scale, for example 1 cm = 10 m. Draw the first vector to scale and in its true direction. Then draw the second vector with its **tail at the tip of the first,** and so on for all the vectors (tip to tail). The **resultant** is the straight line from the **start of the first vector to the tip of the last.** Measure its length and multiply by the scale. Measure its angle with a protractor.",
+            "The order does not change the resultant. The method is easy to picture but it is only as accurate as your ruler and protractor, so for exam calculations we use the component method.",
+            "**Example.** A boy walks 20 m south, then 50 m at 30° north of west, then 30 m north. Drawn tip to tail as in the figure, the broken line from the room to his final position is the displacement. Its length is about 55.7 m, and it points about 38.9° north of west. The component method in the next section gives these numbers exactly."
+          ],
+          "keyPoints": [
+            "Draw each vector to scale, tail to the tip of the one before.",
+            "The resultant joins the start of the first vector to the tip of the last.",
+            "Accuracy depends on your drawing, so use components for exact answers."
+          ],
+          "figure": {
+            "file": "phy101-bk-tip-to-tail.png",
+            "alt": "Tip-to-tail drawing of a boy's walk: 20 m south, 50 m at 30 degrees north of west, 30 m north, with the resultant displacement from the room to the final position.",
+            "caption": "Tip-to-tail addition of three displacements. R = 55.7 m at 38.9° north of west."
+          },
+          "example": {
+            "problem": "A boy walks 20 m south, then 50 m at 30° north of west, then 30 m north. Find the size of his displacement from his room.",
+            "steps": [
+              "Take east as +x and north as +y. The legs are (0, −20), (−43.3, 25) and (0, 30) in metres.",
+              "Add the parts: Rx = −43.3 m and Ry = −20 + 25 + 30 = 35 m.",
+              "|R| = √(43.3² + 35²) = 55.68 m. The angle with the west direction is tan⁻¹(35/43.3) = 38.9°."
+            ],
+            "answer": "55.7 m, 38.9° north of west"
+          },
+          "exercises": [
+            {
+              "prompt": "In the tip-to-tail method, the resultant is drawn from:",
+              "options": [
+                "the tip of the first vector to the start of the last",
+                "the tip of the first vector to the tip of the last",
+                "the start of the last vector to the start of the first",
+                "the start of the first vector to the tip of the last"
+              ],
+              "correctIndex": 3,
+              "explanation": "The resultant closes the diagram: from the starting point of the first vector to the end point of the last."
+            },
+            {
+              "prompt": "Two displacements of 3 m east and 4 m north are added graphically. The resultant has a length of:",
+              "options": [
+                "5 m",
+                "7 m",
+                "1 m",
+                "12 m"
+              ],
+              "correctIndex": 0,
+              "explanation": "The two sides are at right angles, so the resultant is √(3² + 4²) = 5 m."
+            },
+            {
+              "prompt": "A drawing uses the scale 1 cm = 10 N. A resultant line measures 4.5 cm. The resultant force is:",
+              "options": [
+                "4.5 N",
+                "14.5 N",
+                "45 N",
+                "450 N"
+              ],
+              "correctIndex": 2,
+              "explanation": "Multiply the length by the scale: 4.5 × 10 = 45 N."
+            }
+          ]
+        },
+        {
+          "id": "bk-vec-component",
+          "title": "Adding vectors: the component method",
+          "body": [
+            "The **vectorial (component) method** is the most exact. **Step 1:** resolve every vector into x and y parts using Rx = R cos θ and Ry = R sin θ, with θ measured anticlockwise from +x. **Step 2:** add all the x parts together and all the y parts together. **Step 3:** use |R| = √(Rx² + Ry²) and tan θ = Ry/Rx for the resultant.",
+            "Useful values: cos 0° = 1, cos 30° = √3/2, cos 60° = ½, cos 90° = 0, cos 120° = −½, cos 150° = −√3/2. sin 0° = 0, sin 30° = ½, sin 60° = √3/2, sin 90° = 1, sin 120° = √3/2, sin 150° = ½. Also cos 300° = ½ and sin 300° = −√3/2.",
+            "**Velocities (book Example 2.4).** A particle has velocities 1, 2, 3√3 and 4 m/s at 0°, 60°, 150° and 300° to the x-axis. Rx = 1 + 1 − 9/2 + 2 = **−½.** Ry = 0 + √3 + 3√3/2 − 2√3 = **√3/2.** So |R| = √(¼ + ¾) = **1 m/s.** Rx is negative and Ry is positive, so the vector is in the second quadrant: θ = 180° − tan⁻¹(√3) = **120°.**",
+            "**Three forces at 120° (book Example 2.5).** Forces 15p, 10p and 5p act at 0°, 120° and 240°. Rx = 15p − 5p − 2.5p = **7.5p.** Ry = 0 + 5√3 p − 2.5√3 p = **2.5√3 p.** |R| = √(56.25 + 18.75) p = √75 p = **5√3 p.** tan θ = (2.5√3)/7.5 = √3/3, so θ = **30°** to the 15p force.",
+            "**Two equal forces on opposite sides (book Example 2.8).** Two 12.0 N forces make 37° with the x-axis, one on each side. F1 = (9.58, 7.22) N and F2 = (−9.58, 7.22) N. The x parts cancel, so the sum is **14.4 N along +y.** If F1 is at 27° instead, F1 = (10.7, 5.45) N. Then the sum is (1.11, 12.7) N and its size is **12.7 N.**"
+          ],
+          "keyPoints": [
+            "Resolve each vector, add the x parts, add the y parts.",
+            "|R| = √(Rx² + Ry²), tan θ = Ry/Rx. Check the quadrant from the signs of Rx and Ry.",
+            "Keep cos and sin values for 30°, 60°, 90°, 120° and 150° in your head."
+          ],
+          "figure": {
+            "file": "phy101-bk-component-add.png",
+            "alt": "Two 12 N force vectors, F1 at 27 degrees and F2 at 37 degrees above the negative x-axis, each with dashed x and y components and the resultant pointing almost straight up.",
+            "caption": "Component addition of F1 and F2: Rx = 1.11 N, Ry = 12.67 N."
+          },
+          "example": {
+            "problem": "Forces of 2 N, 4√3 N, 8 N, 2√3 N and 4 N act at A along AB, AC, AD, AE and AF of a regular hexagon ABCDEF. The angle between successive forces is 30°. Find the resultant.",
+            "steps": [
+              "The forces are at 0°, 30°, 60°, 90° and 120° to AB.",
+              "Rx = 2cos0° + 4√3 cos30° + 8cos60° + 2√3 cos90° + 4cos120° = 2 + 6 + 4 + 0 − 2 = 10 N.",
+              "Ry = 0 + 4√3 sin30° + 8sin60° + 2√3 sin90° + 4sin120° = 2√3 + 4√3 + 2√3 + 2√3 = 10√3 N.",
+              "|R| = √(10² + (10√3)²) = √400 = 20 N. tan θ = 10√3/10 = √3, so θ = 60°."
+            ],
+            "answer": "20 N at 60° to AB"
+          },
+          "exercises": [
+            {
+              "prompt": "A body is pulled by 3 N due east and 4 N due north. The resultant has magnitude:",
+              "options": [
+                "7 N",
+                "1 N",
+                "3.5 N",
+                "5 N"
+              ],
+              "correctIndex": 3,
+              "explanation": "Rx = 3 and Ry = 4, so |R| = √(9 + 16) = 5 N."
+            },
+            {
+              "prompt": "Forces of 10 N at 0° and 10 N at 90° act on a particle. The direction of the resultant is:",
+              "options": [
+                "45° to the x-axis",
+                "30° to the x-axis",
+                "60° to the x-axis",
+                "90° to the x-axis"
+              ],
+              "correctIndex": 0,
+              "explanation": "Rx = 10 and Ry = 10, so tan θ = 1 and θ = 45°."
+            },
+            {
+              "prompt": "A force of 8 N acts at 60° to the x-axis. Its vertical component is:",
+              "options": [
+                "4 N",
+                "6.93 N",
+                "8 N",
+                "13.9 N"
+              ],
+              "correctIndex": 1,
+              "explanation": "Fy = 8 sin 60° = 8 × 0.866 = 6.93 N. The 4 N value is the horizontal part, 8 cos 60°."
+            }
+          ]
+        },
+        {
+          "id": "bk-vec-3d-balance",
+          "title": "Three dimensions, subtraction and the balancing vector",
+          "body": [
+            "In three dimensions we add component by component: if A = ax i + ay j + az k and B = bx i + by j + bz k, then **A + B = (ax + bx) i + (ay + by) j + (az + bz) k.** The size is **|A + B| = √[(ax + bx)² + (ay + by)² + (az + bz)²].**",
+            "For subtraction, subtract each component: **|A − B| = √[(ax − bx)² + (ay − by)² + (az − bz)²].** Be careful with the last term: it is (az − bz), not (az + bz). For example, A = (3, 2, 1) and B = (1, 2, 3) give A − B = (2, 0, −2) and |A − B| = √8 = 2.83.",
+            "**The balancing vector.** If forces F1 and F2 act on a particle and a third force F3 must make the net force zero, then F1 + F2 + F3 = 0, so **F3 = −F1 − F2.** The third force is equal in size to the sum of the others and points in the opposite direction. In the earlier example with two 12.0 N forces at 37°, the balancing force is 14.4 N along −y.",
+            "**Example 2.9 in the book.** F1 = (3.0 N) i − (3.0 N) j and F2 = (−6.0 N) i + (4.5 N) j. Then F1 + F2 = (−3.0, 1.5) N, so F3 = (3.0, −1.5) N. Its size is √(9 + 2.25) = 3.35 N, which is about 3.4 N. Its direction is tan⁻¹(−1.5/3.0) = −26.6°, so it points about 27° below the +x axis."
+          ],
+          "keyPoints": [
+            "Add or subtract the i, j and k components separately.",
+            "|A − B| uses (az − bz)², with a minus sign for every component.",
+            "The balancing force is F3 = −(F1 + F2): same size, opposite direction."
+          ],
+          "example": {
+            "problem": "Two forces F1 = (3.0 N) i − (3.0 N) j and F2 = (−6.0 N) i + (4.5 N) j act on a particle. Find the third force F3 that makes the net force zero.",
+            "steps": [
+              "F3 = −F1 − F2 = (−3.0 i + 3.0 j) − (−6.0 i + 4.5 j) N.",
+              "F3 = (3.0 i − 1.5 j) N.",
+              "|F3| = √(3.0² + 1.5²) = 3.35 N ≈ 3.4 N.",
+              "θ = tan⁻¹(−1.5/3.0) = −26.6°."
+            ],
+            "answer": "3.4 N at about 27° below the +x axis"
+          },
+          "exercises": [
+            {
+              "prompt": "A = (5i − 2k) m and B = (−3i + 4j + 6k) m. The magnitude of A + B is:",
+              "options": [
+                "4.0 m",
+                "12.0 m",
+                "6.0 m",
+                "8.2 m"
+              ],
+              "correctIndex": 2,
+              "explanation": "A + B = (2, 4, 4), so |A + B| = √(4 + 16 + 16) = 6.0 m. 12.0 m would be |A − B|, which is (8, −4, −8)."
+            },
+            {
+              "prompt": "The force that balances 3 N east and 4 N north has size:",
+              "options": [
+                "7 N",
+                "1 N",
+                "3.5 N",
+                "5 N"
+              ],
+              "correctIndex": 3,
+              "explanation": "The two forces add to 5 N, so the balancing force has size 5 N and points the opposite way."
+            },
+            {
+              "prompt": "If A = (1, 2, 2), the magnitude of A is:",
+              "options": [
+                "3",
+                "5",
+                "√5",
+                "9"
+              ],
+              "correctIndex": 0,
+              "explanation": "|A| = √(1 + 4 + 4) = √9 = 3."
+            }
+          ]
+        },
+        {
+          "id": "bk-vec-parallelogram",
+          "title": "Adding vectors: the parallelogram method",
+          "body": [
+            "The **parallelogram law** says: if two vectors acting at a point are drawn as two sides of a parallelogram from that point, their **resultant is the diagonal of the parallelogram** drawn from the same point. In the book's Fig 2.4, with sides OP = a and OR = b, the diagonal OQ = OP + PQ gives **c = a + b.**",
+            "To calculate the diagonal, use the **cosine rule** on the triangle formed by the two sides and the diagonal. If θ is the angle between the two vectors when drawn from the same point, then **R² = F1² + F2² + 2F1F2 cos θ.** (The book writes this as F1² + F2² − 2F1F2 cos(180° − θ), which is the same thing because cos(180° − θ) = −cos θ.)",
+            "For the direction, use the **sine rule.** If α is the angle between R and F2, then **sin α = F1 sin θ / R.** Special cases are worth remembering. At θ = 0° the sizes add. At θ = 180° they subtract. At θ = 90° use Pythagoras. Two equal vectors at 120° give a resultant equal to either one, in the direction halfway between them.",
+            "**Careful with the sign.** In Example 2.6 below, cos 120° = −0.5 (not +0.5), so −2F1F2 cos 120° = −12 × (−0.5) = +6. Then R² = 9 + 4 + 6 = 19 and R = 4.36 N."
+          ],
+          "keyPoints": [
+            "The resultant is the diagonal of the parallelogram from the common point.",
+            "R² = F1² + F2² + 2F1F2 cos θ (θ = angle between the two vectors).",
+            "sin α = F1 sin θ / R gives the angle α between R and F2."
+          ],
+          "figure": {
+            "file": "phy101-bk-parallelogram.png",
+            "alt": "Parallelogram OABC with sides F1 = 3 N and F2 = 2 N at 60 degrees to each other and the diagonal OB as the resultant R = 4.36 N at angle alpha = 36.6 degrees to F2.",
+            "caption": "Parallelogram method for F1 = 3 N and F2 = 2 N at 60°."
+          },
+          "example": {
+            "problem": "Two forces of 2 N and 3 N act at a point O at 60° to each other. Find the magnitude and direction of the resultant.",
+            "steps": [
+              "R² = 3² + 2² + 2(3)(2)cos60° = 9 + 4 + 6 = 19, so R = 4.36 N.",
+              "sin α = F1 sin60°/R = 3 × 0.866/4.36 = 0.596.",
+              "α = 36.6°, measured from the 2 N force."
+            ],
+            "answer": "4.36 N at 36.6° to the 2 N force"
+          },
+          "exercises": [
+            {
+              "prompt": "Two forces of 6 N and 8 N act at right angles. The resultant has size:",
+              "options": [
+                "14 N",
+                "10 N",
+                "2 N",
+                "7 N"
+              ],
+              "correctIndex": 1,
+              "explanation": "At 90°, R = √(6² + 8²) = √100 = 10 N."
+            },
+            {
+              "prompt": "Two vectors, each of magnitude 10 m, have an angle of 120° between them. The resultant has size:",
+              "options": [
+                "10 m",
+                "20 m",
+                "17.3 m",
+                "5 m"
+              ],
+              "correctIndex": 0,
+              "explanation": "R² = 100 + 100 + 2(10)(10)cos120° = 200 − 100 = 100, so R = 10 m."
+            },
+            {
+              "prompt": "In the parallelogram method, the resultant of two vectors is represented by:",
+              "options": [
+                "the shorter side",
+                "the side opposite the first vector",
+                "the diagonal from the point where the two vectors start",
+                "the diagonal joining the tips only"
+              ],
+              "correctIndex": 2,
+              "explanation": "The diagonal drawn from the common starting point is the resultant."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "kinematics",
       "intro": "Kinematics is the study of motion. You will start with units and dimensions, then work through distance and displacement, constant acceleration, free fall, projectiles and circular motion.",
       "sections": [
@@ -85,6 +526,71 @@
               ],
               "correctIndex": 2,
               "explanation": "Force = mass × acceleration = M × LT⁻²."
+            }
+          ]
+        },
+        {
+          "id": "bk-conversion-factors",
+          "title": "Conversion factors",
+          "body": [
+            "A **conversion factor (CF)** changes the units of a quantity from one system to another. Three rules help: **(i)** units can be multiplied and divided like algebra symbols. **(ii)** Every conversion factor, written as a fraction, has a value of 1. **(iii)** Both sides of an equation must match in numbers and in units.",
+            "**Method.** Write the factor as a fraction with the unit you want on top and the unit you want to remove at the bottom, so the old unit cancels. **Example 1.3:** 648 km × (0.621 mi / 1 km) = **402 mi.** **Example 1.4:** 60 mi/h in ft/s: 60 (mi/h) × (5280 ft / 1 mi) × (1 h / 3600 s) = **88 ft/s.**",
+            "**Useful conversion factors.** Length | 1 in = 2.54 cm | 1 ft = 12 in = 0.305 m | 1 yd = 3 ft = 0.914 m | 1 mi = 5280 ft = 1.61 km.",
+            "Time | 1 min = 60 s | 1 h = 60 min = 3600 s | 1 day = 24 h = 86 400 s | 1 year = 365.242 days = 3.156 × 10⁷ s.",
+            "Angle | 1 rad = 57.30° (57° 18′) | 1° = 0.01745 rad | 1 rev/min (rpm) = 0.1047 rad/s | 1 rad/s = 9.55 rpm.",
+            "Area | 1 m² = 10⁴ cm² = 1.55 × 10³ in² = 10.76 ft² | 1 cm² = 10⁻⁴ m² = 0.155 in² | 1 ft² = 144 in² = 9.29 × 10⁻² m² = 929 cm².",
+            "Volume | 1 m³ = 10³ litres = 10⁶ cm³ = 35.3 ft³ = 6.10 × 10⁴ in³ | 1 ft³ = 1728 in³ = 2.83 × 10⁻² m³ = 28.3 litres.",
+            "Force | 1 N = 0.225 lb = 3.60 oz | 1 lb = 16 oz = 4.45 N. Pressure | 1 N/m² = 2.09 × 10⁻² lb/ft² = 1.45 × 10⁻⁴ lb/in² | 1 lb/in² = 144 lb/ft² = 6.90 × 10³ N/m² | 1 atm = 1.013 × 10⁵ N/m² = 14.7 lb/in².",
+            "Energy | 1 J = 0.738 ft·lb = 2.39 × 10⁻⁴ kcal = 6.24 × 10¹⁸ eV | 1 ft·lb = 1.356 J = 1.29 × 10⁻³ Btu = 3.25 × 10⁻⁴ kcal | 1 kcal = 4185 J = 3.97 Btu.",
+            "Power | 1 W = 1 J/s = 0.738 ft·lb/s | 1 kW = 1000 W = 1.34 hp | 1 hp = 550 ft·lb/s = 746 W | 1 refrigeration ton = 12 000 Btu/h. **Speed shortcut:** 1 mi/h = 0.447 m/s, so m/s ÷ 0.447 gives mi/h."
+          ],
+          "keyPoints": [
+            "Multiply by a fraction equal to 1 so the old unit cancels.",
+            "Area factors are squares of length factors and volume factors are cubes.",
+            "Always check that the final units are the ones the question asks for."
+          ],
+          "example": {
+            "problem": "A car travels at 25 m/s. What is this speed in mi/h?",
+            "steps": [
+              "Change metres to miles with (1 mi / 1609 m) and seconds to hours with (3600 s / 1 h).",
+              "25 m/s × (1 mi / 1609 m) × (3600 s / 1 h) = 55.9 mi/h.",
+              "Check: 25 ÷ 0.447 = 55.9 mi/h."
+            ],
+            "answer": "About 56 mi/h"
+          },
+          "exercises": [
+            {
+              "prompt": "Convert 36 km/h to m/s.",
+              "options": [
+                "10 m/s",
+                "129.6 m/s",
+                "36 m/s",
+                "0.6 m/s"
+              ],
+              "correctIndex": 0,
+              "explanation": "36 × 1000 m / 3600 s = 10 m/s. In general, km/h ÷ 3.6 = m/s."
+            },
+            {
+              "prompt": "Convert 3 in to cm (1 in = 2.54 cm).",
+              "options": [
+                "1.18 cm",
+                "0.0833 cm",
+                "30.5 cm",
+                "7.62 cm"
+              ],
+              "correctIndex": 3,
+              "explanation": "3 in × (2.54 cm / 1 in) = 7.62 cm."
+            },
+            {
+              "prompt": "How many cm² are in 2 m²?",
+              "options": [
+                "200 cm²",
+                "2000 cm²",
+                "20 000 cm²",
+                "200 000 cm²"
+              ],
+              "correctIndex": 2,
+              "explanation": "1 m = 100 cm, so 1 m² = 10⁴ cm². Then 2 m² = 2 × 10⁴ = 20 000 cm²."
             }
           ]
         },
@@ -414,6 +920,373 @@
           ]
         },
         {
+          "id": "bk-proj-derive",
+          "title": "Where T, H and R come from",
+          "body": [
+            "Split the launch velocity into two parts: **uₓ = u cos θ** (horizontal) and **u_y = u sin θ** (vertical). Going up, gravity takes **g** off the vertical speed every second: V_y = u sin θ − gt. At the top V_y = 0, so the **time to the top** is t_m = u sin θ/g.",
+            "**Total time of flight (T).** This is the time from the point of projection until the particle hits the plane of projection again. Going up takes t_m and coming down to the same level takes the same time, so **T = 2t_m = 2u sin θ/g.**",
+            "**Maximum height (H).** Use V_y² = u_y² − 2gH with V_y = 0 at the top. This gives **H = u_y²/(2g) = u² sin²θ/(2g).** The other route, H = (u sin θ)t_m − ½g t_m², gives the same answer.",
+            "**Horizontal range (R).** Horizontal speed is constant, so R = uₓT = (u cos θ)(2u sin θ/g) = 2u² sin θ cos θ/g, which is **R = u² sin 2θ/g.** R is greatest when sin 2θ = 1, that is θ = 45°, and then **R_max = u²/g.** Angles θ and 90° − θ give the same range.",
+            "**Golf ball.** A ball is hit at 35 m/s at 25° and lands at the same level. Vₓ = 35 cos 25° = 31.7 m/s and V_y = 35 sin 25° = 14.8 m/s. T = 2(14.79)/9.8 = 3.02 s, and R = 31.7 × 3.02 = 95.8 m. The range equation gives the same: 35² × sin 50°/9.8 = 95.8 m."
+          ],
+          "keyPoints": [
+            "t_m = u sin θ/g, T = 2u sin θ/g.",
+            "H = u² sin²θ/(2g).",
+            "R = u² sin 2θ/g; R_max = u²/g at 45°."
+          ],
+          "example": {
+            "problem": "A particle is projected at 20 m/s at an angle of elevation of 60°. Find (a) the greatest height, (b) the range on a horizontal plane, (c) the total time of flight, (d) the velocity in size and direction after 0.7 s. (g = 9.8 m/s²)",
+            "steps": [
+              "(a) H = u² sin²θ/(2g) = 400 × 0.75/19.6 = 15.31 m.",
+              "(b) R = u² sin 2θ/g = 400 × sin 120°/9.8 = 35.35 m.",
+              "(c) T = 2u sin θ/g = 2 × 20 × 0.866/9.8 = 3.53 s.",
+              "(d) Vₓ = 20 cos 60° = 10 m/s. V_y = 20 sin 60° − 9.8 × 0.7 = 17.32 − 6.86 = 10.46 m/s.",
+              "V = √(10² + 10.46²) = 14.5 m/s. tan θ = 10.46/10 = 1.046, so θ = 46.3° above the horizontal (still rising, since the top is at 1.77 s)."
+            ],
+            "answer": "H = 15.3 m, R = 35.3 m, T = 3.53 s, V = 14.5 m/s at 46.3° above the horizontal"
+          },
+          "exercises": [
+            {
+              "prompt": "A ball is thrown at 30 m/s at 30° above the horizontal. What is its total time of flight? (g = 9.8 m/s²)",
+              "options": [
+                "1.53 s",
+                "6.12 s",
+                "3.06 s",
+                "5.30 s"
+              ],
+              "correctIndex": 2,
+              "explanation": "T = 2u sin θ/g = 2 × 30 × 0.5/9.8 = 3.06 s."
+            },
+            {
+              "prompt": "The same ball (30 m/s at 30°) reaches what greatest height? (g = 9.8 m/s²)",
+              "options": [
+                "11.5 m",
+                "23.0 m",
+                "45.9 m",
+                "5.74 m"
+              ],
+              "correctIndex": 0,
+              "explanation": "H = (u sin θ)²/(2g) = 15²/19.6 = 11.5 m."
+            },
+            {
+              "prompt": "A stone is projected at 20° to the horizontal and lands 40 m away on level ground. At what other angle, with the same speed, would it also land 40 m away?",
+              "options": [
+                "40°",
+                "45°",
+                "70°",
+                "160°"
+              ],
+              "correctIndex": 2,
+              "explanation": "R = u² sin 2θ/g, and sin 2θ is the same for θ and 90° − θ. So 90° − 20° = 70°."
+            }
+          ]
+        },
+        {
+          "id": "bk-proj-back",
+          "title": "Working backwards from R, H or T",
+          "body": [
+            "Many questions give the range, height or time and ask for the speed or angle. Put the formulas side by side and one quantity cancels.",
+            "**Least speed for a given range.** The same speed gives the longest range at 45°, so the least speed that can reach R is at 45°, where R = u²/g. So **u = √(gR).** For R = 100 m and g = 10: u = √1000 = 31.6 m/s, and T = 2u sin 45°/g = 4.47 s.",
+            "**Range and height together.** Divide H = u² sin²θ/(2g) by R = 2u² sin θ cos θ/g. Everything cancels except the angle: **H/R = tan θ/4, so tan θ = 4H/R.** Then u comes from R = u² sin 2θ/g.",
+            "**Time of flight given, thrown at 45°.** From T = 2u sin θ/g, the vertical speed is u_y = gT/2. At 45° the horizontal speed is equal to it, so **R = u_y × T = gT²/2.** For T = 3.97 s and g = 10: R = 10 × 15.76/2 = 78.8 m.",
+            "**Greatest height given.** A football kicked at 45° just clears a post 2.4 m high, which is the top of its flight. H = u²/(4g) = 2.4, so u² = 94.08 and u = 9.7 m/s. The time to the top is u sin 45°/g = 0.70 s, and the horizontal distance is half the range: 4.8 m."
+          ],
+          "keyPoints": [
+            "Least speed for range R: u = √(gR), at 45°.",
+            "tan θ = 4H/R.",
+            "At 45°, R = gT²/2."
+          ],
+          "example": {
+            "problem": "When a stone is projected, its horizontal range is 24 m and its greatest height is 6 m. Find its velocity of projection. (g = 9.8 m/s²)",
+            "steps": [
+              "tan θ = 4H/R = 4 × 6/24 = 1, so θ = 45°.",
+              "At 45°, sin 2θ = 1, so R = u²/g and u² = gR = 9.8 × 24 = 235.2.",
+              "u = √235.2 = 15.3 m/s.",
+              "Check: H = u² sin²45°/(2g) = 235.2 × 0.5/19.6 = 6 m ✓."
+            ],
+            "answer": "15.3 m/s at 45°"
+          },
+          "exercises": [
+            {
+              "prompt": "A stone has a range of 30 m and a greatest height of 10 m. At what angle was it projected?",
+              "options": [
+                "53.1°",
+                "36.9°",
+                "45°",
+                "63.4°"
+              ],
+              "correctIndex": 0,
+              "explanation": "tan θ = 4H/R = 40/30 = 4/3, so θ = 53.1°."
+            },
+            {
+              "prompt": "What is the least speed needed to throw a javelin a horizontal distance of 250 m? (g = 10 m/s²)",
+              "options": [
+                "25 m/s",
+                "70.7 m/s",
+                "158 m/s",
+                "50 m/s"
+              ],
+              "correctIndex": 3,
+              "explanation": "The least speed is at 45° where R = u²/g, so u = √(gR) = √2500 = 50 m/s."
+            },
+            {
+              "prompt": "A ball thrown at 45° stays in the air for 2 s. How far does it travel horizontally? (g = 10 m/s²)",
+              "options": [
+                "10 m",
+                "20 m",
+                "40 m",
+                "14.1 m"
+              ],
+              "correctIndex": 1,
+              "explanation": "At 45°, R = gT²/2 = 10 × 4/2 = 20 m."
+            }
+          ]
+        },
+        {
+          "id": "bk-proj-cliff",
+          "title": "Thrown horizontally from a cliff",
+          "body": [
+            "When a body is projected **horizontally** from a height, the starting vertical speed is zero. Horizontally: Vₓ = u (constant) and S_x = ut. Vertically: V_y = gt, S_y = ½gt² and V_y² = 2gh.",
+            "At touchdown the velocity has two parts, so **V = √(Vₓ² + V_y²).** The book uses g = 10 m/s² for the cliff and diving board examples. Always use the g the question gives.",
+            "**Same method, other numbers.** A body projected at 40 m/s from a cliff lands after 3 s. V_y = 10 × 3 = 30 m/s, so V = √(40² + 30²) = 50 m/s. The vertical drop is ½ × 10 × 9 = 45 m and the horizontal distance is 40 × 3 = 120 m.",
+            "**Diving board.** A boy dives horizontally at 2.5 m/s and lands 3 m from the point below his take-off. Horizontal: 3 = 2.5t, so t = 1.2 s. Height: h = ½ × 10 × 1.2² = 7.2 m."
+          ],
+          "figure": {
+            "file": "phy101-bk-cliff.png",
+            "alt": "A body thrown horizontally at 30 m/s from the top of an 80 m cliff follows a curved path and lands 120 m away with horizontal speed 30 m/s, vertical speed 40 m/s and resultant speed 50 m/s.",
+            "caption": "Horizontal speed stays 30 m/s while the vertical speed grows as gt. After 4 s the speed is 50 m/s."
+          },
+          "keyPoints": [
+            "V_y = gt, S_y = ½gt²; Vₓ = u, S_x = ut.",
+            "Touchdown speed V = √(Vₓ² + V_y²).",
+            "Time of fall depends only on the height."
+          ],
+          "example": {
+            "problem": "A body is projected horizontally at 30 m/s from the top of a cliff and hits the ground at 50 m/s. Find (a) the time of flight, (b) the height of the cliff, (c) the horizontal distance from the cliff. (g = 10 m/s²)",
+            "steps": [
+              "Vₓ = 30 m/s stays constant. At the ground V_y = √(50² − 30²) = 40 m/s.",
+              "(a) V_y = gt gives t = 40/10 = 4 s.",
+              "(b) V_y² = 2gh gives h = 1600/20 = 80 m.",
+              "(c) x = Vₓt = 30 × 4 = 120 m."
+            ],
+            "answer": "t = 4 s, h = 80 m, x = 120 m"
+          },
+          "exercises": [
+            {
+              "prompt": "A ball is thrown horizontally at 20 m/s from the top of a 45 m cliff. How long does it take to land? (g = 10 m/s²)",
+              "options": [
+                "4.5 s",
+                "9 s",
+                "1.5 s",
+                "3 s"
+              ],
+              "correctIndex": 3,
+              "explanation": "h = ½gt², so 45 = 5t², t² = 9 and t = 3 s."
+            },
+            {
+              "prompt": "For the same ball (20 m/s, 45 m cliff, g = 10), how far from the foot of the cliff does it land?",
+              "options": [
+                "20 m",
+                "60 m",
+                "90 m",
+                "45 m"
+              ],
+              "correctIndex": 1,
+              "explanation": "x = ut = 20 × 3 = 60 m."
+            },
+            {
+              "prompt": "What is the ball's speed when it lands? (20 m/s horizontal, 45 m cliff, g = 10 m/s²)",
+              "options": [
+                "36.1 m/s",
+                "50 m/s",
+                "30 m/s",
+                "20 m/s"
+              ],
+              "correctIndex": 0,
+              "explanation": "V_y = gt = 30 m/s. V = √(20² + 30²) = √1300 = 36.1 m/s."
+            }
+          ]
+        },
+        {
+          "id": "bk-proj-tower",
+          "title": "Projected at an angle from a height",
+          "body": [
+            "The ground is now **below** the starting point. Put the start at height h₀ and the ground at zero, take up as positive, and use **h₁ − h₀ = ut sin θ − ½gt².** The ground is 98 m below, so h₁ − h₀ = −98.",
+            "This gives a quadratic equation in t. Solve it and **reject the negative root**, because the particle cannot land before it was thrown. Then the horizontal distance is x = (u cos θ)t.",
+            "The textbook has no example of a projectile on an inclined plane, so none is given here. The method for a launch from a cliff or tower is the one above.",
+            "**Cliff and sea.** A particle is fired from a 49 m cliff at 14 m/s at 45°. It rises (14 sin 45°)²/(2 × 9.8) = 5 m above the cliff top, so the greatest height above the sea is 49 + 5 = **54 m.** It lands when −49 = 9.9t − 4.9t², which gives t = 4.33 s, so it enters the sea at x = 9.9 × 4.33 = **42.9 m** from the cliff."
+          ],
+          "keyPoints": [
+            "Take the ground as height 0 and the start as h₀; use h₁ − h₀ = ut sin θ − ½gt².",
+            "Reject the negative root of the quadratic.",
+            "x = u cos θ × t."
+          ],
+          "example": {
+            "problem": "A particle is projected at 49 m/s at 30° to the horizontal from the top of a tower 98 m high. How far from the foot of the tower does it hit the ground? (g = 9.8 m/s²)",
+            "steps": [
+              "Take up as positive: −98 = 49 sin 30° t − ½(9.8)t², so −98 = 24.5t − 4.9t².",
+              "Divide by 4.9: t² − 5t − 20 = 0.",
+              "t = (5 ± √(25 + 80))/2 = (5 ± 10.25)/2, so t = 7.62 s (reject t = −2.62 s).",
+              "x = 49 cos 30° × 7.62 = 42.44 × 7.62 = 323.5 m."
+            ],
+            "answer": "323.5 m (about 324 m)"
+          },
+          "exercises": [
+            {
+              "prompt": "A ball is thrown at 20 m/s at 30° above the horizontal from the top of a 40 m building. How long is it in the air? (g = 10 m/s²)",
+              "options": [
+                "2 s",
+                "6 s",
+                "4 s",
+                "3.2 s"
+              ],
+              "correctIndex": 2,
+              "explanation": "−40 = 10t − 5t², so t² − 2t − 8 = 0, which is (t − 4)(t + 2) = 0. Reject t = −2: t = 4 s."
+            },
+            {
+              "prompt": "For the same ball, how far from the foot of the building does it land? (g = 10 m/s²)",
+              "options": [
+                "80 m",
+                "69.3 m",
+                "34.6 m",
+                "138.6 m"
+              ],
+              "correctIndex": 1,
+              "explanation": "x = u cos 30° × t = 17.32 × 4 = 69.3 m. (80 m would use u instead of u cos 30°.)"
+            },
+            {
+              "prompt": "A stone is thrown from the top of a 40 m building at 20 m/s. Ignoring air, how does its landing speed change if the throw is horizontal, upward at 30° or downward at 30°? (g = 10 m/s²)",
+              "options": [
+                "It is greatest for the downward throw",
+                "It is greatest for the upward throw",
+                "It is 20 m/s in all three cases",
+                "It is the same in all three cases, 34.6 m/s"
+              ],
+              "correctIndex": 3,
+              "explanation": "Landing speed depends only on the starting speed and the height fallen: v² = u² + 2gh = 400 + 800 = 1200, so v = 34.6 m/s for every angle."
+            }
+          ]
+        },
+        {
+          "id": "bk-proj-path",
+          "title": "The path equation and two possible angles",
+          "body": [
+            "Eliminate t between x = (u cos θ)t and y = (u sin θ)t − ½gt². The result is the **equation of the path:** **y = x tan θ − g x²/(2u² cos²θ) = x tan θ − g x² sec²θ/(2u²).**",
+            "Use sec²θ = 1 + tan²θ and let k = tan θ. The path equation then becomes a **quadratic in k.** A quadratic has two roots, so for a target at a given place there are often **two angles** that work: one steeper and one flatter, and sometimes one below the horizontal.",
+            "For a point below the starting level, y is negative. With x and y known, solve for k and then θ = tan⁻¹k. A negative angle means the ball is thrown **downwards** at that angle below the horizontal."
+          ],
+          "keyPoints": [
+            "y = x tan θ − g x²(1 + tan²θ)/(2u²).",
+            "This is a quadratic in tan θ, so there can be two angles.",
+            "A negative angle means below the horizontal."
+          ],
+          "example": {
+            "problem": "A ball is thrown at 10 m/s from the top of a wall so that it hits the ground 65 m below the starting level and 30 m away horizontally. Show that there are two possible paths and find the angle of each. (g = 9.8 m/s²)",
+            "steps": [
+              "y = −65, x = 30, u = 10. The coefficient g x²/(2u²) = 9.8 × 900/200 = 44.1.",
+              "−65 = 30k − 44.1(1 + k²), so 44.1k² − 30k − 20.9 = 0.",
+              "k = (30 ± √(900 + 4 × 44.1 × 20.9))/(2 × 44.1) = (30 ± √4586.76)/88.2 = (30 ± 67.73)/88.2.",
+              "k = 1.108 or k = −0.428, so θ = 47.9° or θ = −23.2°."
+            ],
+            "answer": "About 48° above the horizontal, or about 23° below the horizontal"
+          },
+          "exercises": [
+            {
+              "prompt": "A ball is thrown at 10 m/s at 45° (g = 10 m/s²). Its path is y = x tan θ − g x²/(2u² cos²θ). What is y when x = 5 m?",
+              "options": [
+                "5.0 m",
+                "3.75 m",
+                "2.5 m",
+                "7.5 m"
+              ],
+              "correctIndex": 2,
+              "explanation": "y = 5 × 1 − 10 × 25/(2 × 100 × 0.5) = 5 − 2.5 = 2.5 m."
+            },
+            {
+              "prompt": "For the same throw (10 m/s at 45°, g = 10), at what value of x is y = 0 again?",
+              "options": [
+                "10 m",
+                "5 m",
+                "20 m",
+                "2.5 m"
+              ],
+              "correctIndex": 0,
+              "explanation": "y = x − x²/10 = 0 gives x = 10 m. This is the range u² sin 90°/g = 100/10 = 10 m."
+            },
+            {
+              "prompt": "Why can a ball thrown from a height sometimes reach the same target by two different angles?",
+              "options": [
+                "Because gravity changes with angle",
+                "Because the horizontal speed is not constant",
+                "The path equation is a quadratic in tan θ with two roots",
+                "Because the ball has two speeds"
+              ],
+              "correctIndex": 2,
+              "explanation": "Putting x and y into the path equation gives a quadratic in tan θ. Two real roots mean two angles."
+            }
+          ]
+        },
+        {
+          "id": "bk-proj-ratio",
+          "title": "Ratio problems with two stones",
+          "body": [
+            "Two stones leave the same point with the same speed at angles θ₁ and θ₂. Their ranges are R ∝ sin 2θ and their heights h ∝ sin²θ. If the angles are linked by tan θ₂ = n tan θ₁, put **t = tan θ₁** and use two identities: **sin 2θ = 2 tan θ/(1 + tan²θ)** and **sin²θ = tan²θ/(1 + tan²θ).**",
+            "Use the ratio of ranges to find t², then put t² into the ratio of heights. The speed v and g cancel, so you never need their values.",
+            "**Careful.** Do not write sin 2θ₂ = sin 4θ₁. That is only true if θ₂ = 2θ₁, and here it is tan θ₂ that is double, not θ₂. Using it gives the wrong answer."
+          ],
+          "keyPoints": [
+            "R ∝ sin 2θ, h ∝ sin²θ for the same speed.",
+            "Put t = tan θ₁, then sin 2θ = 2t/(1 + t²), sin²θ = t²/(1 + t²).",
+            "Check with the angles: they must give the stated R ratio."
+          ],
+          "example": {
+            "problem": "Stone 1 is projected at speed v at angle θ₁ and stone 2 at the same speed from the same point at angle θ₂, where tan θ₂ = 2 tan θ₁. If R₁ : R₂ = 15 : 25, find h₁ : h₂.",
+            "steps": [
+              "Let t = tan θ₁, so tan θ₂ = 2t.",
+              "R₁/R₂ = [2t/(1 + t²)] ÷ [4t/(1 + 4t²)] = (1 + 4t²)/(2(1 + t²)) = 15/25 = 3/5.",
+              "5(1 + 4t²) = 6(1 + t²), so 14t² = 1 and t² = 1/14.",
+              "h₁/h₂ = [t²/(1 + t²)] ÷ [4t²/(1 + 4t²)] = (1 + 4t²)/(4(1 + t²)) = (18/14)/(60/14) = 3/10.",
+              "Check: θ₁ = 14.96°, θ₂ = 28.13°. sin 2θ₁/sin 2θ₂ = 0.6 ✓."
+            ],
+            "answer": "h₁ : h₂ = 3 : 10"
+          },
+          "exercises": [
+            {
+              "prompt": "Two stones with the same speed from the same point are projected at 30° and 60°. What is the ratio of their ranges R₁ : R₂?",
+              "options": [
+                "1 : 1",
+                "1 : 3",
+                "1 : 2",
+                "1 : √3"
+              ],
+              "correctIndex": 0,
+              "explanation": "sin 60° = sin 120°, so the ranges are equal: 1 : 1 (complementary angles)."
+            },
+            {
+              "prompt": "For the same stones (30° and 60°), what is the ratio of the maximum heights h₁ : h₂?",
+              "options": [
+                "1 : 1",
+                "1 : 2",
+                "3 : 1",
+                "1 : 3"
+              ],
+              "correctIndex": 3,
+              "explanation": "h ∝ sin²θ: sin²30° : sin²60° = 0.25 : 0.75 = 1 : 3."
+            },
+            {
+              "prompt": "Two balls have the same speed and start point. θ₁ = 45° and tan θ₂ = 2 tan θ₁. What is R₁ : R₂?",
+              "options": [
+                "4 : 5",
+                "5 : 4",
+                "1 : 2",
+                "1 : 4"
+              ],
+              "correctIndex": 1,
+              "explanation": "With t = 1: R₁/R₂ = (1 + 4t²)/(2(1 + t²)) = 5/4. Check: sin 90°/sin 126.9° = 1/0.8 = 1.25."
+            }
+          ]
+        },
+        {
           "id": "circ",
           "title": "Circular motion and angular speed",
           "body": [
@@ -491,6 +1364,252 @@
               ],
               "correctIndex": 0,
               "explanation": "60 rev/min = 1 rev/s = 2π rad/s."
+            }
+          ]
+        },
+        {
+          "id": "bk-rel-line",
+          "title": "Relative velocity in a straight line",
+          "body": [
+            "Any velocity you measure depends on who is measuring. A passenger on a moving car sees a thrown ball differently from a person standing by the road. So every velocity is **relative** to something.",
+            "We write **V_cg** for the velocity of the **c**ar relative to the **g**round: the first letter is the object and the second is the observer. To add velocities, use the **subscript rule: V_bg = V_bc + V_cg.** The two inner letters (c) are the same, and the outer letters (b and g) match the left side. This is a good check that you wrote the equation correctly.",
+            "**Same direction:** the velocities subtract. **Opposite directions:** the speeds add. In a line, choose one direction as positive and give the other direction a minus sign, then add.",
+            "**Man on a train.** A train moves at 20 km/h. A man walks at 5 km/h towards the back (opposite to the train). Relative to a boy by the road, V_mg = V_mt + V_tg = −5 + 20 = **15 km/h** in the direction of the train."
+          ],
+          "keyPoints": [
+            "V_cg: first letter is the object, second is the observer.",
+            "V_bg = V_bc + V_cg (inner subscripts match).",
+            "Pick one positive direction and use signs."
+          ],
+          "example": {
+            "problem": "A person in the back of a pickup truck moving at 70 km/h throws a ball at 15 km/h relative to the truck, opposite to the truck's motion. Find the ball's velocity (a) relative to a stationary observer by the road, (b) relative to the driver of a car moving in the same direction as the truck at 90 km/h.",
+            "steps": [
+              "Take the truck's direction as positive.",
+              "(a) V_ball,ground = V_ball,truck + V_truck,ground = −15 + 70 = +55 km/h.",
+              "(b) V_ball,car = V_ball,ground − V_car,ground = 55 − 90 = −35 km/h.",
+              "The minus sign means the ball seems to move backwards, opposite to the direction of the truck and car."
+            ],
+            "answer": "(a) 55 km/h in the truck's direction; (b) 35 km/h opposite to the direction of motion"
+          },
+          "exercises": [
+            {
+              "prompt": "Car A moves at 90 km/h and car B at 60 km/h in the same direction on the same road. What is the velocity of A relative to B?",
+              "options": [
+                "150 km/h in the direction of travel",
+                "30 km/h opposite to the direction of travel",
+                "60 km/h in the direction of travel",
+                "30 km/h in the direction of travel"
+              ],
+              "correctIndex": 3,
+              "explanation": "V_AB = V_AG − V_BG = 90 − 60 = +30 km/h."
+            },
+            {
+              "prompt": "Two cars approach each other head-on at 60 km/h and 40 km/h. How fast does each seem to approach the other?",
+              "options": [
+                "20 km/h",
+                "100 km/h",
+                "50 km/h",
+                "2400 km/h"
+              ],
+              "correctIndex": 1,
+              "explanation": "They move in opposite directions, so the speeds add: 60 + 40 = 100 km/h."
+            },
+            {
+              "prompt": "A bus moves at 36 km/h. A man in it walks towards the back at 3 km/h. What is his velocity relative to the road?",
+              "options": [
+                "33 km/h in the direction of the bus",
+                "39 km/h in the direction of the bus",
+                "3 km/h in the direction of the bus",
+                "33 km/h opposite to the bus"
+              ],
+              "correctIndex": 0,
+              "explanation": "V_mg = V_mb + V_bg = −3 + 36 = 33 km/h forward."
+            }
+          ]
+        },
+        {
+          "id": "bk-rel-rain",
+          "title": "Rain seen from a moving car",
+          "body": [
+            "A car moves at 80 km/h on a level road in rain with no wind. Raindrops fall straight down relative to the ground, but the tracks on the side window slant at 30° to the vertical. The car's motion makes the rain seem to come at the car from the front.",
+            "Use **V_rc = V_rg + V_gc.** V_rg is vertical (the rain's true velocity). V_gc is the velocity of the ground relative to the car: 80 km/h backwards. The two are at right angles, and V_rc (the slanting track) is the hypotenuse.",
+            "From the right-angled triangle, **tan 30° = 80/V_rg**, so V_rg = 80/tan 30° = **138.6 km/h** straight down. The rain's speed relative to the car is 80/sin 30° = 160 km/h."
+          ],
+          "keyPoints": [
+            "Rain relative to car = rain relative to ground + ground relative to car.",
+            "The window track angle with the vertical: tan θ = car speed/rain speed.",
+            "The question asks for the rain relative to the ground unless it says otherwise."
+          ],
+          "example": {
+            "problem": "A car travelling at 80 km/h on a level road in rain makes tracks at 30° to the vertical on a side window. Neglecting wind, find the velocity of the raindrops.",
+            "steps": [
+              "Horizontal part of the rain relative to the car = 80 km/h (the car's speed).",
+              "tan 30° = 80/V, where V is the vertical rain speed.",
+              "V = 80/tan 30° = 80/0.5774 = 138.6 km/h."
+            ],
+            "answer": "138.6 km/h, straight down"
+          },
+          "exercises": [
+            {
+              "prompt": "A car travels at 60 km/h. The tracks of rain on a side window make 45° with the vertical. What is the speed of the rain relative to the ground (no wind)?",
+              "options": [
+                "84.9 km/h",
+                "30 km/h",
+                "60 km/h",
+                "120 km/h"
+              ],
+              "correctIndex": 2,
+              "explanation": "tan 45° = 60/V gives V = 60 km/h."
+            },
+            {
+              "prompt": "A car travels at 90 km/h and the rain falls vertically at 30 km/h. What angle do the rain tracks on the side window make with the vertical?",
+              "options": [
+                "18.4°",
+                "71.6°",
+                "45°",
+                "60°"
+              ],
+              "correctIndex": 1,
+              "explanation": "tan θ = 90/30 = 3, so θ = 71.6°."
+            },
+            {
+              "prompt": "In the example (car 80 km/h, tracks at 30° to the vertical), what is the speed of the rain relative to the car?",
+              "options": [
+                "138.6 km/h",
+                "92.4 km/h",
+                "80 km/h",
+                "160 km/h"
+              ],
+              "correctIndex": 3,
+              "explanation": "V_rc = 80/sin 30° = 160 km/h. (138.6 km/h is the rain relative to the ground.)"
+            }
+          ]
+        },
+        {
+          "id": "bk-river-drift",
+          "title": "Crossing a river: heading straight across",
+          "body": [
+            "A boat's velocity relative to the shore is the vector sum of its velocity relative to the river and the river's velocity relative to the shore: **V_bs = V_br + V_rs.** (b = boat, r = river, s = shore. The inner subscripts r match.)",
+            "Treat the two directions separately. **Across the river** only the boat's own speed matters, so **t = y/V_br**, where y is the width. **Along the river** only the current acts, so the **drift** downstream is **x = V_rs t.** The current does not change the crossing time.",
+            "The resultant is the hypotenuse: **V_bs = √(V_br² + V_rs²)**, at an angle tan⁻¹(V_br/V_rs) measured from the shore line (the bank).",
+            "**Swimmer.** A swimmer heads north at 0.15 m/s across a river flowing east at 0.20 m/s. His velocity relative to the bank is √(0.15² + 0.20²) = **0.25 m/s**, at tan⁻¹(0.15/0.20) = **37° north of east.**"
+          ],
+          "figure": {
+            "file": "phy101-bk-river-drift.png",
+            "alt": "A river flows south between two banks. A boat pointed straight east across the 100 m river at 5 m/s is carried 20 m downstream and travels along a slanted path at 5.1 m/s, 79 degrees to the bank.",
+            "caption": "Heading straight across: crossing time 20 s, drift 20 m, speed over the ground 5.1 m/s."
+          },
+          "keyPoints": [
+            "V_bs = V_br + V_rs.",
+            "Crossing time t = width/V_br; drift x = V_rs t.",
+            "Resultant speed √(V_br² + V_rs²)."
+          ],
+          "example": {
+            "problem": "A river flows south at 1.0 m/s. A boat whose speed in still water is 5.0 m/s is directed east across the 100 m wide river. (a) How long does it take to reach the opposite shore? (b) How far downstream does it land? (c) What is the velocity of the boat relative to the shore?",
+            "steps": [
+              "(a) t = y/V_br = 100/5.0 = 20 s.",
+              "(b) x = V_rs t = 1.0 × 20 = 20 m.",
+              "(c) V_bs = √(5² + 1²) = √26 = 5.1 m/s.",
+              "Angle with the shore line: tan⁻¹(5/1) = 79°."
+            ],
+            "answer": "20 s; 20 m downstream; 5.1 m/s at 79° to the shore line"
+          },
+          "exercises": [
+            {
+              "prompt": "A boat with speed 4 m/s in still water is pointed straight across an 80 m wide river flowing at 2 m/s. How long does the crossing take?",
+              "options": [
+                "40 s",
+                "13.3 s",
+                "20 s",
+                "17.9 s"
+              ],
+              "correctIndex": 2,
+              "explanation": "t = y/V_br = 80/4 = 20 s. The current does not affect it."
+            },
+            {
+              "prompt": "For the same boat and river, how far downstream does the boat land?",
+              "options": [
+                "40 m",
+                "80 m",
+                "20 m",
+                "160 m"
+              ],
+              "correctIndex": 0,
+              "explanation": "x = V_rs t = 2 × 20 = 40 m."
+            },
+            {
+              "prompt": "What is the boat's speed relative to the shore?",
+              "options": [
+                "6 m/s",
+                "2 m/s",
+                "4.47 m/s",
+                "3.46 m/s"
+              ],
+              "correctIndex": 2,
+              "explanation": "V_bs = √(4² + 2²) = √20 = 4.47 m/s."
+            }
+          ]
+        },
+        {
+          "id": "bk-river-direct",
+          "title": "Crossing a river: going straight across",
+          "body": [
+            "To go **directly across**, the boat must be pointed a little **upstream.** The upstream part of the boat's velocity then cancels the current, and the boat's velocity relative to the shore points straight across. The equation V_bs = V_br + V_rs is still true, but now the three vectors form a right-angled triangle with **V_br as the hypotenuse.**",
+            "The angle θ upstream from the straight-across line comes from **sin θ = V_rs/V_br.** The speed over the ground is **V_bs = √(V_br² − V_rs²).** The crossing time is **t = y/V_bs**, using the smaller speed V_bs, not V_br.",
+            "If the current is as fast as the boat or faster, then V_rs/V_br ≥ 1 and there is no angle that works: the boat cannot go straight across."
+          ],
+          "figure": {
+            "file": "phy101-bk-river-direct.png",
+            "alt": "Left: a boat on a south-flowing river points slightly upstream and travels straight east across it. Right: the velocity triangle with V_br = 5 m/s as hypotenuse, V_rs = 1 m/s and V_bs = 4.9 m/s, and angle theta = 11.5 degrees.",
+            "caption": "Pointing 11.5° upstream, the boat goes straight across at 4.9 m/s and takes 20.4 s."
+          },
+          "keyPoints": [
+            "Point upstream so that V_br sin θ = V_rs.",
+            "V_bs = √(V_br² − V_rs²).",
+            "Crossing time t = y/V_bs."
+          ],
+          "example": {
+            "problem": "For the boat in the previous section (V_br = 5 m/s, current 1 m/s, river 100 m wide), the person wants to travel directly across. (a) At what angle upstream must the boat be directed? (b) What is the speed across the river? (c) How long does the crossing take?",
+            "steps": [
+              "(a) sin θ = V_rs/V_br = 1/5 = 0.2, so θ = 11.5° upstream (about 12°) from the straight-across line.",
+              "(b) V_bs = √(V_br² − V_rs²) = √(25 − 1) = √24 = 4.9 m/s.",
+              "(c) t = y/V_bs = 100/4.899 = 20.4 s."
+            ],
+            "answer": "11.5° upstream; 4.9 m/s; 20.4 s"
+          },
+          "exercises": [
+            {
+              "prompt": "A boat with speed 5 m/s in still water must go straight across a river flowing at 3 m/s. At what angle upstream from the straight-across line must it point?",
+              "options": [
+                "36.9°",
+                "53.1°",
+                "31.0°",
+                "60°"
+              ],
+              "correctIndex": 0,
+              "explanation": "sin θ = 3/5 = 0.6, so θ = 36.9°."
+            },
+            {
+              "prompt": "For that boat and river, what is its speed relative to the shore?",
+              "options": [
+                "5.83 m/s",
+                "2 m/s",
+                "8 m/s",
+                "4 m/s"
+              ],
+              "correctIndex": 3,
+              "explanation": "V_bs = √(5² − 3²) = √16 = 4 m/s (a 3-4-5 triangle)."
+            },
+            {
+              "prompt": "If the river is 120 m wide, how long does the straight-across crossing take (boat 5 m/s, current 3 m/s)?",
+              "options": [
+                "24 s",
+                "30 s",
+                "40 s",
+                "20.6 s"
+              ],
+              "correctIndex": 1,
+              "explanation": "t = y/V_bs = 120/4 = 30 s."
             }
           ]
         }
@@ -583,6 +1702,73 @@
           ]
         },
         {
+          "id": "bk-lift",
+          "title": "Lifts and elevators (apparent weight)",
+          "body": [
+            "**Two forces act on a person or box in a lift:** the weight w = mg pulling down, and the normal force N from the floor pushing up. A bathroom scale in the lift reads N. This reading is called the **apparent weight.** The **true weight** is always w = mg.",
+            "**Lift at rest or moving at constant speed.** Constant velocity means a = 0, so the net force is zero: N − mg = 0, so **N = mg.** The scale reads the true weight. Moving at constant speed (up or down) feels exactly the same as standing still.",
+            "**Lift accelerating upward.** The net force must point up: N − mg = ma, so **N = m(g + a).** The scale reads MORE than the true weight and you feel heavier. **Lift accelerating downward.** The net force points down: mg − N = ma, so **N = m(g − a).** The scale reads LESS than the true weight and you feel lighter.",
+            "**Only the direction of the acceleration matters, not the direction of motion.** A lift moving up but slowing down is accelerating downward, so you feel lighter. If the cable breaks, a = g and N = m(g − g) = 0: the scale reads zero (free fall).",
+            "**Finding a from the cable pull (book Example 5.12).** An upward force of 1.8 × 10⁴ N acts on a lift of mass 2.1 × 10³ kg (g = 10). Net force = F − mg = 18000 − 21000 = −3000 N. So a = −3000/2100 = **−1.43 m/s²**, which means 1.43 m/s² **downward.** The pull is smaller than the weight, so the lift is accelerating downward.",
+            "**Finding the true weight from a reading (book Exercise 5.2).** A spring balance in a lift accelerating upward at 3 m/s² reads 50 N. Then N = m(g + a) gives m = 50/13 = 3.846 kg, so the true weight is mg = 3.846 × 10 = **38.46 N.**"
+          ],
+          "keyPoints": [
+            "Scale reading N = m(g + a) going up faster, N = m(g − a) going down faster.",
+            "At constant velocity N = mg (true weight).",
+            "Direction of acceleration decides, not direction of motion.",
+            "If the lift is in free fall, N = 0."
+          ],
+          "example": {
+            "problem": "A 10 kg box rests on a scale on the floor of a lift (g = 10 m/s²). Find the scale reading when the lift (a) moves down at a constant 2 m/s, (b) accelerates downward at 5 m/s², (c) accelerates upward at 5 m/s². (Book Example 5.4)",
+            "steps": [
+              "(a) Constant velocity, so a = 0 and N = mg = 10 × 10 = 100 N.",
+              "(b) Accelerating downward: N = m(g − a) = 10 × (10 − 5) = 50 N. This is less than the true weight.",
+              "(c) Accelerating upward: N = m(g + a) = 10 × (10 + 5) = 150 N. This is more than the true weight."
+            ],
+            "answer": "(a) 100 N, (b) 50 N, (c) 150 N"
+          },
+          "figure": {
+            "file": "phy101-bk-lift.png",
+            "alt": "Three free-body diagrams of a 10 kg box in a lift: constant speed N = 100 N, accelerating up N = 150 N, accelerating down N = 50 N.",
+            "caption": "A 10 kg box in a lift (g = 10 m/s²). The longer the upward arrow N, the heavier the box feels."
+          },
+          "exercises": [
+            {
+              "prompt": "A 60 kg student stands on a scale in a lift that accelerates upward at 2 m/s². What does the scale read? (g = 10 m/s²)",
+              "options": [
+                "720 N",
+                "480 N",
+                "600 N",
+                "120 N"
+              ],
+              "correctIndex": 0,
+              "explanation": "N = m(g + a) = 60 × (10 + 2) = 720 N."
+            },
+            {
+              "prompt": "The same student is in a lift that is moving upward at a constant 3 m/s. What does the scale read? (g = 10 m/s²)",
+              "options": [
+                "780 N",
+                "420 N",
+                "180 N",
+                "600 N"
+              ],
+              "correctIndex": 3,
+              "explanation": "Constant velocity means a = 0, so N = mg = 600 N. Speed does not matter, only acceleration."
+            },
+            {
+              "prompt": "A lift is moving upward but slowing down. A passenger's apparent weight is:",
+              "options": [
+                "more than the true weight",
+                "less than the true weight",
+                "equal to the true weight",
+                "zero"
+              ],
+              "correctIndex": 1,
+              "explanation": "Slowing down while going up means the acceleration points downward, so N = m(g − a), which is less than mg."
+            }
+          ]
+        },
+        {
           "id": "friction",
           "title": "Friction and the circular road",
           "body": [
@@ -662,6 +1848,68 @@
               ],
               "correctIndex": 0,
               "explanation": "f = μmg = 0.2 × 10 × 9.8 = 19.6 N."
+            }
+          ]
+        },
+        {
+          "id": "bk-friction-level",
+          "title": "Friction on level ground: will it slide, and how far?",
+          "body": [
+            "**How friction builds up.** Push a brick on the floor gently. The friction force grows to match your push, so the brick stays still. This is **static friction**, and it can be any value up to a maximum **Fs(max) = μsN.** When your push is bigger than this maximum, the brick slides. Then the friction is **kinetic: Fk = μkN**, and the net force is (push − Fk). On level ground N = mg.",
+            "**Will it move? (book Example 5.9).** A horizontal force of 150 N pushes a 35 kg brick on a wooden table, μ = 0.40, g = 10. Maximum friction = μmg = 0.40 × 35 × 10 = **140 N.** Since 150 N is more than 140 N, the brick moves. Net force = 150 − 140 = 10 N, so a = 10/35 = **0.286 m/s².**",
+            "**Finding μ from a deceleration (book Exercise 5.1).** A box slides along a floor and its retardation is 4.0 m/s² (g = 10). Friction is the only horizontal force: μmg = ma, so **μ = a/g = 4/10 = 0.4.** The mass cancels, and μ has no unit.",
+            "**Stopping distance of a car (book Example 5.18).** When the wheels lock, friction slows the car: μmg = ma, so **a = μg** (the mass cancels). Then v² = u² − 2as with v = 0 gives **s = u²/(2μg).** Convert first: 100 km/h = 100/3.6 = 27.78 m/s. On a dry road, μ = 0.5, g = 10: a = 5 m/s², s = 771.6/10 = **77.2 m.** On a wet road, μ = 0.3: a = 3 m/s², s = 771.6/6 = **128.6 m.** (The book works only part (a); part (b) is solved here.) A wet road makes the stopping distance 1.67 times longer.",
+            "**Two blocks joined by a cord (book Exercise 5.14).** A 25 kg block is joined by a cord to a 15 kg block. A pull F = 120 N acts on the 15 kg block, μk = 0.20, g = 9.8. Treat the two as one body of 40 kg: friction = 0.20 × 40 × 9.8 = 78.4 N, so **a = (120 − 78.4)/40 = 1.04 m/s².** The cord tension follows from the 25 kg block: T − 0.20 × 25 × 9.8 = 25 × 1.04, so T = 49 + 26 = **75 N.**",
+            "**Work done when pushing at an angle (book Exercise 5.6).** A 25 kg block is pushed 5 m at constant speed by a force F directed 30° below the horizontal, μ = 0.4, g = 9.8. The vertical part of the push adds to the load: N = mg + F sin 30°. Constant speed: F cos 30° = μN = 0.4(245 + 0.5F). So F(0.866 − 0.2) = 98 and F = 147.1 N. Work done = F cos 30° × 5 = 127.4 × 5 = **637 J.** (The book gives 735 J, which is F × 5 with the cos 30° left out.)"
+          ],
+          "keyPoints": [
+            "Max static friction μsN; sliding friction μkN; on level ground N = mg.",
+            "Braking on level ground: a = μg and s = u²/(2μg), independent of mass.",
+            "Convert km/h to m/s by dividing by 3.6 before using the equations.",
+            "For a force at an angle, find N first, then friction."
+          ],
+          "example": {
+            "problem": "A 35 kg brick lies on a table with μ = 0.40. A horizontal force of 150 N is applied. Does it slide? If so, find a. (g = 10 m/s²)",
+            "steps": [
+              "Maximum friction = μmg = 0.40 × 35 × 10 = 140 N.",
+              "150 N > 140 N, so the brick slides.",
+              "a = (150 − 140)/35 = 0.286 m/s²."
+            ],
+            "answer": "It slides, with a = 0.286 m/s²"
+          },
+          "exercises": [
+            {
+              "prompt": "A 8 kg crate on a floor has μ = 0.30. A horizontal push of 30 N is applied. What is the acceleration? (g = 10 m/s²)",
+              "options": [
+                "3.75 m/s²",
+                "0 (it does not move)",
+                "0.75 m/s²",
+                "2.25 m/s²"
+              ],
+              "correctIndex": 2,
+              "explanation": "Maximum friction = 0.30 × 8 × 10 = 24 N. The push is bigger, so it moves: a = (30 − 24)/8 = 0.75 m/s²."
+            },
+            {
+              "prompt": "A car moving at 72 km/h brakes with locked wheels on a level road with μ = 0.4. How far does it slide? (g = 10 m/s²)",
+              "options": [
+                "50 m",
+                "180 m",
+                "25 m",
+                "100 m"
+              ],
+              "correctIndex": 0,
+              "explanation": "u = 72/3.6 = 20 m/s and a = μg = 4 m/s². s = u²/(2a) = 400/8 = 50 m."
+            },
+            {
+              "prompt": "A heavier car and a lighter car brake with locked wheels from the same speed on the same road. Which stops in the shorter distance?",
+              "options": [
+                "The heavier car",
+                "The lighter car",
+                "It depends only on the engine",
+                "They stop in the same distance"
+              ],
+              "correctIndex": 3,
+              "explanation": "s = u²/(2μg) does not contain the mass, so both stop in the same distance."
             }
           ]
         },
@@ -747,6 +1995,69 @@
           ]
         },
         {
+          "id": "bk-three-masses",
+          "title": "A block between two hanging masses",
+          "body": [
+            "**The set-up.** A block M sits on a smooth table. A string from its right side goes over a pulley to a hanging mass m₁. A second string from its left side goes over another pulley to a hanging mass m₂. If m₁ > m₂, everything accelerates towards m₁ with the same acceleration a. The two strings have **different tensions T₁ and T₂**, because the block M has mass.",
+            "**Write F = ma for each body.** For m₁ (moving down): m₁g − T₁ = m₁a. For m₂ (moving up): T₂ − m₂g = m₂a. For the block: T₁ − T₂ = Ma. Add the three equations. T₁ and T₂ cancel: **a = (m₁ − m₂)g/(m₁ + m₂ + M).** Then **T₁ = m₁(g − a)** and **T₂ = m₂(g + a).**",
+            "**Check.** The book's glider exercise (Exercise 5.5): glider M = 0.84 kg, m₁ = 4.85 kg, m₂ = 3.62 kg, g = 9.8. Then a = (4.85 − 3.62)(9.8)/(0.84 + 4.85 + 3.62) = 12.05/9.31 = **1.29 m/s²** towards the 4.85 kg mass. T₁ = 4.85(9.8 − 1.29) = **41.3 N** and T₂ = 3.62(9.8 + 1.29) = **40.2 N.** The difference T₁ − T₂ = 1.09 N equals Ma = 0.84 × 1.29. It works.",
+            "**A tiny hanging mass and a heavy glider (book Example 5.6).** A 2.00 kg glider on a smooth track is joined over a pulley to a 0.015 kg mass (g = 10). a = m₂g/(m₁ + m₂) = 0.15/2.015 = **0.074 m/s².** T = m₁a = 2.00 × 0.0744 = **0.149 N.** The force on the pulley is the sum of two forces at 90°, T horizontal and T vertical, so F = T√2 = 1.414 × 0.149 = **0.21 N.** (The book prints 0.12 N, which is an arithmetic slip: 1.414 × 0.15 = 0.21.)"
+          ],
+          "keyPoints": [
+            "With a block in the middle the two tensions are different: T₁ − T₂ = Ma.",
+            "a = (m₁ − m₂)g/(m₁ + m₂ + M).",
+            "Force on a pulley with perpendicular strings = T√2; with two parallel strings = 2T."
+          ],
+          "example": {
+            "problem": "A 2 kg block on a smooth table is joined by strings over pulleys to hanging masses m₁ = 5 kg (right) and m₂ = 3 kg (left). Find a. (g = 10)",
+            "steps": [
+              "a = (m₁ − m₂)g/(m₁ + m₂ + M) = (5 − 3)(10)/(5 + 3 + 2).",
+              "a = 20/10 = 2 m/s²."
+            ],
+            "answer": "2 m/s² towards the 5 kg mass"
+          },
+          "figure": {
+            "file": "phy101-bk-three-masses.png",
+            "alt": "A block M on a smooth table joined by strings over pulleys at both edges to hanging masses m1 on the right and m2 on the left.",
+            "caption": "T₁ and T₂ are different because the middle block M has mass."
+          },
+          "exercises": [
+            {
+              "prompt": "A block M sits between two hanging masses m₁ > m₂ and the system accelerates. Which statement about the two strings is correct?",
+              "options": [
+                "T₁ = T₂ always",
+                "T₂ is greater than T₁",
+                "Both tensions equal m₁g",
+                "T₁ (the string to m₁) is greater than T₂"
+              ],
+              "correctIndex": 3,
+              "explanation": "T₁ − T₂ = Ma, which is positive, so T₁ > T₂. Also T₁ = m₁(g − a) is less than m₁g."
+            },
+            {
+              "prompt": "A 1 kg block on a smooth table is joined to hanging masses 3 kg (right) and 2 kg (left). Find a. (g = 10 m/s²)",
+              "options": [
+                "1.0 m/s²",
+                "1.67 m/s²",
+                "2.5 m/s²",
+                "5.0 m/s²"
+              ],
+              "correctIndex": 1,
+              "explanation": "a = (3 − 2)(10)/(3 + 2 + 1) = 10/6 = 1.67 m/s²."
+            },
+            {
+              "prompt": "A 2.00 kg glider is pulled by a 0.015 kg hanging mass over a pulley (g = 10 m/s²). The tension in the string is about:",
+              "options": [
+                "0.015 N",
+                "1.5 N",
+                "0.15 N",
+                "20 N"
+              ],
+              "correctIndex": 2,
+              "explanation": "a = 0.15/2.015 = 0.0744 m/s² and T = m₁a = 2.00 × 0.0744 = 0.149 N."
+            }
+          ]
+        },
+        {
           "id": "incline",
           "title": "Inclined planes",
           "body": [
@@ -828,6 +2139,71 @@
           ]
         },
         {
+          "id": "bk-double-incline",
+          "title": "Two blocks on two slopes joined over a pulley",
+          "body": [
+            "**The set-up.** Block m₁ sits on a smooth slope at angle θ. Block m₂ sits on the other smooth slope at angle α. A light string joins them over a pulley at the top. Each block has a pull down its own slope: m₁g sin θ and m₂g sin α. The string tension T acts up the slope on each block.",
+            "**Equations.** Suppose m₂ slides down. For m₁: T − m₁g sin θ = m₁a. For m₂: m₂g sin α − T = m₂a. Adding: **a = (m₂ sin α − m₁ sin θ)g/(m₁ + m₂).** If a comes out positive, the direction you guessed (m₂ down) is right. If it is negative, m₁ actually slides down.",
+            "**Book Example 5.8.** m₁ = 3 kg on θ = 42°, m₂ = 4.5 kg on α = 30°, g = 10. m₂ sin α = 4.5 × 0.5 = 2.250 and m₁ sin θ = 3 × 0.6691 = 2.007. So a = (2.250 − 2.007)(10)/7.5 = **0.32 m/s²**, with the 4.5 kg block moving down. In 0.75 s, starting from rest: x = ½at² = ½(0.3235)(0.75)² = **0.09 m.** The tension is T = m₁(g sin θ + a) = 3(6.691 + 0.3235) = 21.0 N. (The book points to equation (5.23) for the first step but the formula it uses is (5.30).)",
+            "**Book Exercise 5.16.** m₁ = 5 kg at 30° and m₂ = 8 kg at 60°, g = 10: a = (8 sin 60° − 5 sin 30°)(10)/13 = (6.928 − 2.5)(10)/13 = **3.4 m/s²**, with the 8 kg block moving down.",
+            "**A slope with a hanging mass in kilograms and grams (book Exercise 5.10).** A 2500 g particle on a smooth plane 4 m high and 20 m long is joined over a pulley at the top to a 1500 g mass hanging freely. Change grams to kg first: 2.5 kg and 1.5 kg. sin θ = 4/20 = 0.2. With g = 10: a = (1.5 − 2.5 × 0.2)(10)/4 = **2.5 m/s²** and T = 1.5(10 − 2.5) = **11.25 N.** (Check on the slope side: T = 2.5(10 × 0.2 + 2.5) = 11.25 N.) The book's printed answer 6.25 N does not match."
+          ],
+          "keyPoints": [
+            "Each block has a pull m g sin(angle) down its own slope.",
+            "a = (m₂ sin α − m₁ sin θ)g/(m₁ + m₂); a positive value means m₂ goes down.",
+            "Convert grams to kilograms before using F = ma.",
+            "Check the tension from BOTH blocks: the two answers must agree."
+          ],
+          "example": {
+            "problem": "Block m₁ = 5 kg is on a 30° slope and m₂ = 8 kg on a 60° slope, joined over a pulley (smooth). Find a. (g = 10)",
+            "steps": [
+              "m₂ sin 60° = 6.928 and m₁ sin 30° = 2.5.",
+              "a = (6.928 − 2.5)(10)/13 = 3.4 m/s²."
+            ],
+            "answer": "3.4 m/s², with the 8 kg block going down"
+          },
+          "figure": {
+            "file": "phy101-bk-double-incline.png",
+            "alt": "Two blocks on opposite smooth slopes, 42 degrees and 30 degrees, joined by a string over a pulley at the top.",
+            "caption": "Book Example 5.8: m₁ = 3 kg on 42°, m₂ = 4.5 kg on 30°."
+          },
+          "exercises": [
+            {
+              "prompt": "Two blocks of equal mass m are joined over a pulley on slopes of 30° and 60° (both smooth). Which way do they move?",
+              "options": [
+                "The block on the 60° slope goes down",
+                "The block on the 30° slope goes down",
+                "They do not move",
+                "They both go up"
+              ],
+              "correctIndex": 0,
+              "explanation": "Pull down the slope is mg sin 60° = 0.866mg on one side and mg sin 30° = 0.5mg on the other. The larger pull wins."
+            },
+            {
+              "prompt": "Block m₁ = 3 kg on a 42° slope and m₂ = 4.5 kg on a 30° slope (smooth, g = 10 m/s²). How far do they move in 0.75 s from rest?",
+              "options": [
+                "0.24 m",
+                "0.18 m",
+                "0.9 m",
+                "0.09 m"
+              ],
+              "correctIndex": 3,
+              "explanation": "a = 0.3235 m/s². x = ½at² = ½ × 0.3235 × 0.5625 = 0.091 m."
+            },
+            {
+              "prompt": "A 2.5 kg block on a smooth plane (sin θ = 0.2) is joined over a pulley to a 1.5 kg hanging mass. g = 10 m/s². The tension in the string is:",
+              "options": [
+                "15 N",
+                "11.25 N",
+                "6.25 N",
+                "5 N"
+              ],
+              "correctIndex": 1,
+              "explanation": "a = (15 − 5)/4 = 2.5 m/s². T = 1.5(10 − 2.5) = 11.25 N."
+            }
+          ]
+        },
+        {
           "id": "resolve",
           "title": "Adding several forces",
           "body": [
@@ -905,6 +2281,364 @@
               ],
               "correctIndex": 1,
               "explanation": "√(36 + 64) = 10 N."
+            }
+          ]
+        },
+        {
+          "id": "bk-friction-slope",
+          "title": "Friction on a slope",
+          "body": [
+            "**A block at rest on a rough slope** (angle θ, weight w). Resolve the forces along the slope and perpendicular to it. Along the slope: **Ff − w sin θ = 0.** Perpendicular to the slope: **N − w cos θ = 0.** The block slides down if w sin θ is bigger than the greatest friction force.",
+            "**Angle of repose.** The block is just about to slide when Ff = μN. Dividing the two equations gives **μ = Ff/N = tan θ.** So a block stays at rest on a slope as long as tan θ ≤ μ. If μ = 0.35, the steepest slope is θ = tan⁻¹(0.35) = 19.3°.",
+            "**Block on a slope pulled by a hanging weight (book Example 5.10).** A block of weight w on a 30° slope is joined over a pulley to a 50 N weight hanging down. μs = 0.3. The system is just about to slide DOWN the slope, so the string tension (50 N) and friction both act up the slope. Parallel to the slope: T + Ff = w sin 30°. Perpendicular: N = w cos 30° = 0.866w. So 50 + 0.3(0.866w) = 0.5w, which gives 50 = 0.2402w and **w = 208 N.**",
+            "**Force to move a body up or down a slope (book Example 5.17).** To move a body UP the slope, F = μN + w sin θ. To move it DOWN, the push D must only cover what friction holds back beyond gravity: D = μN − w sin θ. If F = 3D: μN + w sin θ = 3μN − 3w sin θ, so 4w sin θ = 2μN, which gives **μN = 2w sin θ.** With N = w cos θ: **tan θ = μ/2.** For μ = 0.35, tan θ = 0.175 and **θ = 9.9°.** (The book gets μN = w sin θ and θ = 19.3°, which is a slip in the algebra: 19.3° would make D = 0, not F = 3D.)",
+            "**A train on an incline (book Example 5.15).** A train at 48 km/h on level ground has engine pull equal to resistance. On a slope of 1 in 75 (sin θ = 1/75), with the same pull and the same resistance, only the weight component retards it: a = g sin θ = 9.8/75 = 0.1307 m/s². Speed u = 48/3.6 = 13.33 m/s. From v² = u² − 2as with v = 0: s = u²/(2a) = 177.8/0.2613 = **680 m.**"
+          ],
+          "keyPoints": [
+            "On a slope: N = w cos θ, and the push down the slope is w sin θ.",
+            "Angle of repose: tan θ = μ.",
+            "Friction opposes the way the block is about to slide.",
+            "In 'a slope of 1 in n', sin θ = 1/n."
+          ],
+          "example": {
+            "problem": "What is the steepest slope on which a block with μs = 0.5 stays at rest?",
+            "steps": [
+              "At the limit, tan θ = μ = 0.5.",
+              "θ = tan⁻¹(0.5) = 26.6°."
+            ],
+            "answer": "26.6°"
+          },
+          "exercises": [
+            {
+              "prompt": "A block just starts to slide on a board when it is tilted to 25°. What is μs between block and board?",
+              "options": [
+                "0.42",
+                "0.47",
+                "2.14",
+                "0.91"
+              ],
+              "correctIndex": 1,
+              "explanation": "At the limit μ = tan θ = tan 25° = 0.466."
+            },
+            {
+              "prompt": "A train moving at 36 km/h meets a slope of 1 in 100 with no extra engine pull. How far up the slope does it go before stopping? (g = 10 m/s²)",
+              "options": [
+                "50 m",
+                "1000 m",
+                "500 m",
+                "250 m"
+              ],
+              "correctIndex": 2,
+              "explanation": "u = 10 m/s, a = g sin θ = 10/100 = 0.1 m/s². s = u²/(2a) = 100/0.2 = 500 m."
+            },
+            {
+              "prompt": "A body has μ = 0.4 on a slope. The force needed to start it moving up the slope is twice the force needed to start it moving down. Which relation gives the angle?",
+              "options": [
+                "tan θ = μ/3",
+                "tan θ = μ",
+                "tan θ = μ/2",
+                "tan θ = 3μ"
+              ],
+              "correctIndex": 0,
+              "explanation": "F = 2D: μN + w sin θ = 2μN − 2w sin θ, so 3w sin θ = μN, and tan θ = μ/3."
+            }
+          ]
+        },
+        {
+          "id": "bk-pendulum-ship",
+          "title": "A hanging ball in an accelerating ship or car",
+          "body": [
+            "**What you see.** A ball hangs from the ceiling of a ship (or a car). When the ship speeds up, the ball lags behind and the string makes an angle θ with the vertical. The ball is accelerating with the ship, in the forward direction.",
+            "**Forces on the ball:** the weight mg down and the tension T along the string. The string leans back by θ, so T has a vertical part T cos θ and a horizontal part T sin θ pointing forward. Vertically nothing accelerates: **T cos θ = mg.** Horizontally the ball accelerates with the ship: **T sin θ = ma.**",
+            "**Divide the two equations.** T cancels and so does m: **tan θ = a/g, so a = g tan θ.** The angle gives the acceleration directly, whatever the mass of the ball. (The book prints T cos 35° = ma in its second equation, which is a typo for T cos 35° = mg.)",
+            "**Book Example 5.14.** The pendulum makes 35° with the vertical. a = g tan 35° = 10 × 0.7002 = **7.0 m/s².** In the other direction, a car accelerating at 2 m/s² (g = 10) has a hanging ball at tan θ = 0.2, so θ = 11.3°."
+          ],
+          "keyPoints": [
+            "T cos θ = mg and T sin θ = ma.",
+            "a = g tan θ; mass and tension cancel.",
+            "The ball leans backwards, opposite to the acceleration."
+          ],
+          "example": {
+            "problem": "A ball hangs in a train. When the train accelerates, the string makes 20° with the vertical. Find the acceleration. (g = 10)",
+            "steps": [
+              "tan 20° = a/g.",
+              "a = 10 × 0.364 = 3.64 m/s²."
+            ],
+            "answer": "3.6 m/s²"
+          },
+          "exercises": [
+            {
+              "prompt": "A ball hangs in a car that accelerates at 5 m/s² (g = 10 m/s²). The string makes an angle with the vertical of:",
+              "options": [
+                "30°",
+                "63.4°",
+                "26.6°",
+                "45°"
+              ],
+              "correctIndex": 2,
+              "explanation": "tan θ = a/g = 0.5, so θ = 26.6°."
+            },
+            {
+              "prompt": "If the ship's acceleration doubles, tan θ:",
+              "options": [
+                "doubles",
+                "halves",
+                "stays the same",
+                "becomes four times larger"
+              ],
+              "correctIndex": 0,
+              "explanation": "tan θ = a/g, so tan θ is proportional to a."
+            },
+            {
+              "prompt": "A ball is hung from the ceiling of a ship. The string makes 35° with the vertical. What is the acceleration of the ship? (g = 10 m/s²)",
+              "options": [
+                "5.7 m/s²",
+                "8.2 m/s²",
+                "14.3 m/s²",
+                "7.0 m/s²"
+              ],
+              "correctIndex": 3,
+              "explanation": "a = g tan 35° = 10 × 0.700 = 7.0 m/s²."
+            }
+          ]
+        },
+        {
+          "id": "bk-bullet-planks",
+          "title": "A bullet through planks (resisting force and v² = u² − 2as)",
+          "body": [
+            "**Idea.** A bullet slows down inside a plank because the plank pushes back with a resisting force R. The bullet loses speed uniformly, so we can use **v² = u² − 2as** with a = R/m. The thickness of the plank is s.",
+            "**Book Example 5.16.** The bullet starts at 800 m/s and loses 160 m/s in each plank. The resistance of the second plank is 50% more than the first. If the first plank causes retardation a, the second causes **1.5a** (same bullet mass). First plank: 640² = 800² − 2as₁, so 2as₁ = 230400. Second plank: 480² = 640² − 2(1.5a)s₂, so 3as₂ = 179200.",
+            "**Divide.** (2as₁)/(3as₂) = 230400/179200 = 1.286. So s₁/s₂ = 1.286 × 3/2 = 1.929 = **27/14.** The first plank is 27 units thick for every 14 units of the second. (The book's result is correct.)",
+            "**Using the force.** If a 0.02 kg bullet enters a plank at 400 m/s and leaves at 300 m/s, and the plank is 0.1 m thick: a = (400² − 300²)/(2 × 0.1) = 3.5 × 10⁵ m/s², so the resisting force is R = ma = 0.02 × 3.5 × 10⁵ = 7000 N."
+          ],
+          "keyPoints": [
+            "Resisting force R = ma, and v² = u² − 2as gives the thickness s.",
+            "50% more resistance means 1.5 times the retardation.",
+            "Divide the two equations so the unknown a cancels."
+          ],
+          "example": {
+            "problem": "A bullet moving at 400 m/s enters a plank 0.1 m thick and leaves at 300 m/s. Find its retardation.",
+            "steps": [
+              "v² = u² − 2as, so 300² = 400² − 2a(0.1).",
+              "a = (160000 − 90000)/0.2 = 3.5 × 10⁵ m/s²."
+            ],
+            "answer": "3.5 × 10⁵ m/s²"
+          },
+          "exercises": [
+            {
+              "prompt": "A bullet of mass 0.02 kg slows from 400 m/s to 300 m/s in a plank 0.1 m thick. The average resisting force is:",
+              "options": [
+                "700 N",
+                "7000 N",
+                "70 000 N",
+                "140 N"
+              ],
+              "correctIndex": 1,
+              "explanation": "a = (400² − 300²)/(2 × 0.1) = 3.5 × 10⁵ m/s². R = 0.02 × 3.5 × 10⁵ = 7000 N."
+            },
+            {
+              "prompt": "A second plank gives 50% more resistance than the first. Compared with the first, its retardation on the same bullet is:",
+              "options": [
+                "0.5 times as large",
+                "2 times as large",
+                "1.5 times as large",
+                "the same"
+              ],
+              "correctIndex": 2,
+              "explanation": "Same mass, so a = R/m is 1.5 times larger."
+            },
+            {
+              "prompt": "A bullet loses 160 m/s in each of two planks, starting at 800 m/s. The speed after the second plank is:",
+              "options": [
+                "480 m/s",
+                "640 m/s",
+                "320 m/s",
+                "160 m/s"
+              ],
+              "correctIndex": 0,
+              "explanation": "800 − 160 = 640 m/s after the first plank, 640 − 160 = 480 m/s after the second."
+            }
+          ]
+        },
+        {
+          "id": "bk-equilibrium",
+          "title": "Conditions for equilibrium",
+          "body": [
+            "**Equilibrium** means there is no acceleration. A body at rest is in **static equilibrium.** A body moving at constant velocity in a straight line is in **dynamic equilibrium.** Both obey the same two conditions.",
+            "**First condition (translational equilibrium): the resultant force is zero.** In components: **ΣFₓ = 0 and ΣF_y = 0** (and ΣF_z = 0 in three dimensions). Another way to say it: the forces up equal the forces down, and the forces to the left equal the forces to the right.",
+            "**Second condition (rotational equilibrium): the resultant torque is zero, Στ = 0.** Then there is no angular acceleration about any axis. Another way to say it: the clockwise torques equal the anticlockwise torques. The first condition alone is **not enough.** Two equal and opposite forces on the two ends of a ruler, along different lines, add up to zero force but still make the ruler spin.",
+            "**Concurrent forces.** If all the forces pass through one point (for example chains meeting at a knot), they cannot turn the knot, so only the first condition is needed. A body held by three forces that are not parallel is in equilibrium only if the three lines of action meet at one point, and the three forces can then be drawn as a closed triangle.",
+            "**Method.** Draw a free-body diagram. Choose x and y axes. Resolve every force into components. Write ΣFₓ = 0 and ΣF_y = 0 (and Στ = 0 if the forces do not meet at a point). Solve.",
+            "**Book Example 5.11 (corrected).** A car engine of mass M hangs from a chain (tension T₁). The chain is joined at a knot O to a chain T₃ going up to the ceiling at 60° to the ceiling, and a horizontal chain T₂ going to the wall. At O, vertical: T₃ sin 60° = T₁ = **Mg.** So **T₃ = Mg/sin 60° = 1.155 Mg.** Horizontal: T₂ = T₃ cos 60° = 1.155 Mg × 0.5 = **0.577 Mg.** For M = 100 kg and g = 10: T₁ = 1000 N, T₃ = 1155 N, T₂ = 577 N. (The book writes Mg = 10Mg and so gets answers ten times too large. The 10 is the value of g, and it is already inside Mg.)"
+          ],
+          "keyPoints": [
+            "Equilibrium: ΣFₓ = 0, ΣF_y = 0 and Στ = 0.",
+            "Static: at rest. Dynamic: constant velocity.",
+            "Concurrent forces need only ΣF = 0.",
+            "T₁ = Mg, not 10Mg: do not count g twice."
+          ],
+          "example": {
+            "problem": "A 100 kg engine hangs from a chain T₁ joined at O to a horizontal chain T₂ and a chain T₃ at 60° to the horizontal. Find T₁, T₂ and T₃. (g = 10)",
+            "steps": [
+              "T₁ = Mg = 100 × 10 = 1000 N.",
+              "T₃ sin 60° = 1000, so T₃ = 1000/0.866 = 1155 N.",
+              "T₂ = T₃ cos 60° = 1155 × 0.5 = 577 N."
+            ],
+            "answer": "T₁ = 1000 N, T₂ = 577 N, T₃ = 1155 N"
+          },
+          "figure": {
+            "file": "phy101-bk-chains.png",
+            "alt": "An engine hangs from a chain T1 joined at point O to a horizontal chain T2 going to the wall and a chain T3 going up to the ceiling at 60 degrees.",
+            "caption": "Book Example 5.11: three chains meeting at the knot O."
+          },
+          "exercises": [
+            {
+              "prompt": "A body is in equilibrium. Which statement must be true?",
+              "options": [
+                "Only the resultant force is zero",
+                "The body must be at rest",
+                "Only the resultant torque is zero",
+                "The resultant force and the resultant torque are both zero"
+              ],
+              "correctIndex": 3,
+              "explanation": "Both conditions are needed: ΣF = 0 and Στ = 0. The body may be at rest or moving at constant velocity."
+            },
+            {
+              "prompt": "A knot O supports a weight of 200 N hanging from it, a horizontal rope, and a rope at 30° above the horizontal. The tension in the sloping rope is:",
+              "options": [
+                "200 N",
+                "400 N",
+                "173 N",
+                "346 N"
+              ],
+              "correctIndex": 1,
+              "explanation": "Vertical: T sin 30° = 200, so T = 200/0.5 = 400 N."
+            },
+            {
+              "prompt": "In the engine example the weight is Mg and the sloping chain makes 60° with the ceiling. The tension T₃ in the sloping chain is:",
+              "options": [
+                "11.55 Mg",
+                "0.577 Mg",
+                "1.155 Mg",
+                "0.866 Mg"
+              ],
+              "correctIndex": 2,
+              "explanation": "T₃ sin 60° = Mg, so T₃ = Mg/0.866 = 1.155 Mg."
+            }
+          ]
+        },
+        {
+          "id": "bk-torque-balance",
+          "title": "Balancing torques: seesaws, beams and ladders",
+          "body": [
+            "**Torque** = force × perpendicular distance from the pivot. For a body in equilibrium, take torques about any point you like. Clockwise torques equal anticlockwise torques. **Choose the pivot where an unknown force acts, so that force drops out of the torque equation.** The weight of a uniform beam acts at its centre.",
+            "**Seesaw (book Example 5.19).** A uniform board is centred over the pivot, so its own weight gives no torque. A 30 kg child sits 2.5 m from the pivot (the book prints 2.5 cm, which is a misprint). Where must a 25 kg child sit? 30g(2.5) = 25g(x), so **x = 75/25 = 3.0 m.** The lighter child must sit farther out.",
+            "**Beam on two supports (book Example 5.20).** A uniform 1500 kg beam, 20 m long, rests on supports at its two ends. A 15 000 kg press sits 5 m from the right support, so 15 m from the left support. Take torques about the left support (F₁ drops out): F₂(20) = 1500g(10) + 15 000g(15). So F₂ = 240 000g/20 = 12 000g = **117 600 N** (g = 9.8). Then F₁ = (1500 + 15 000)g − F₂ = 16 500g − 12 000g = 4500g = **44 100 N.** (The book has a typo, 15 000 kg in place of 1500 kg in its force equation, and it labels F₁ as F₂.)",
+            "**Ladder against a smooth wall (book Exercise 5.18).** A 5.0 m uniform ladder of mass 12 kg touches the wall 4.0 m up, so the foot is 3.0 m from the wall (3-4-5 triangle). The wall is smooth, so the wall force is horizontal. Weight W = 12 × 9.8 = 117.6 N acts 1.5 m from the wall. Torque about the foot: N_wall × 4.0 = 117.6 × 1.5, so **N_wall = 44.1 N.** Horizontal balance at the ground: friction = **44.1 N.** Vertical balance: ground normal force = **117.6 N.** The ground pushes with √(117.6² + 44.1²) = **125.6 N**, at 69.4° above the horizontal."
+          ],
+          "keyPoints": [
+            "Στ = 0: clockwise torque = anticlockwise torque, about ANY pivot.",
+            "Pick the pivot where an unknown force acts so that force disappears.",
+            "The weight of a uniform beam acts at its middle.",
+            "After the torque equation, use ΣF_y = 0 and ΣFₓ = 0."
+          ],
+          "example": {
+            "problem": "A 40 kg child sits 1.5 m from the pivot of a light seesaw. Where must a 30 kg child sit to balance it?",
+            "steps": [
+              "40g(1.5) = 30g(x).",
+              "x = 60/30 = 2.0 m."
+            ],
+            "answer": "2.0 m from the pivot on the other side"
+          },
+          "exercises": [
+            {
+              "prompt": "A weightless plank rests on two supports 4 m apart. A 60 kg load sits 1 m from the left support. The force on the right support is: (g = 10 m/s²)",
+              "options": [
+                "150 N",
+                "450 N",
+                "600 N",
+                "300 N"
+              ],
+              "correctIndex": 0,
+              "explanation": "Torque about the left support: F_right × 4 = 600 × 1, so F_right = 150 N. The left support carries 450 N."
+            },
+            {
+              "prompt": "A 5 m ladder leans on a smooth wall, touching it 4 m up. The ladder weighs 100 N. The force of the wall on the ladder is:",
+              "options": [
+                "75 N",
+                "100 N",
+                "50 N",
+                "37.5 N"
+              ],
+              "correctIndex": 3,
+              "explanation": "The foot is 3 m from the wall and the weight acts 1.5 m from the wall. N × 4 = 100 × 1.5, so N = 37.5 N."
+            },
+            {
+              "prompt": "Why can we choose ANY point as the pivot when writing Στ = 0 for a body in equilibrium?",
+              "options": [
+                "Because forces are zero at the pivot",
+                "Because if the net torque is zero about one point, it is zero about every point",
+                "Because the weight always acts at the pivot",
+                "Because torque has no direction"
+              ],
+              "correctIndex": 1,
+              "explanation": "For a body in equilibrium the net force is zero too, so the net torque is the same about every point."
+            }
+          ]
+        },
+        {
+          "id": "bk-stability",
+          "title": "Stability and balance",
+          "body": [
+            "**Three kinds of equilibrium.** Push a body slightly away from its resting position. If it **returns,** the equilibrium is **stable.** If it moves **further away,** it is **unstable.** If it **stays** in its new position, it is **neutral.**",
+            "**Examples.** A ball hanging on a string is stable: pull it aside and it swings back. A pencil standing on its point is unstable: the smallest tilt gives a torque that makes it fall further. A ball on a flat table is neutral: it stays wherever you put it. In the picture, a ball in a bowl is stable, a ball on top of a hill is unstable, and a ball on a flat surface is neutral.",
+            "**Centre of gravity (CG).** An object whose CG is **below** its point of support is stable. When the CG is **above** the base, stability depends on the base: the object stays up as long as the vertical line through its CG falls **inside the base.** If the line falls outside, the weight gives a torque about the edge and the object topples.",
+            "**The rule for stability: the larger the base and the lower the CG, the more stable the object.** A brick lying on its widest face is more stable than the same brick standing on its end. Four-legged animals are more stable than people because they have a wide base and a low CG.",
+            "**People keep their CG over their feet.** When you walk, or carry a heavy load, you lean so that the CG of you and the load stays over your feet. This is why a person carrying a heavy bag on one side leans to the other side. It also explains why human backs carry large forces and why many people suffer low back pain."
+          ],
+          "keyPoints": [
+            "Stable: returns. Unstable: moves further away. Neutral: stays put.",
+            "Vertical line from the CG must fall inside the base.",
+            "Wide base + low CG = very stable."
+          ],
+          "figure": {
+            "file": "phy101-bk-stability.png",
+            "alt": "Top row: a ball in a bowl (stable), on a hill (unstable), on a flat surface (neutral). Bottom row: a wide low brick (very stable), a tall narrow brick (easily upset), a tilted brick whose CG is outside the base (topples).",
+            "caption": "Stable, unstable and neutral equilibrium, and the effect of base width and CG height."
+          },
+          "exercises": [
+            {
+              "prompt": "A pencil standing on its sharp point is in:",
+              "options": [
+                "stable equilibrium",
+                "neutral equilibrium",
+                "unstable equilibrium",
+                "no equilibrium at all"
+              ],
+              "correctIndex": 2,
+              "explanation": "A small tilt gives a torque that increases the tilt, so it is unstable."
+            },
+            {
+              "prompt": "A sphere resting on a horizontal table top is in:",
+              "options": [
+                "neutral equilibrium",
+                "stable equilibrium",
+                "unstable equilibrium",
+                "dynamic equilibrium"
+              ],
+              "correctIndex": 0,
+              "explanation": "If it is moved to a new position, it stays there: neutral equilibrium."
+            },
+            {
+              "prompt": "Which change makes a loaded truck LESS likely to topple on a bend?",
+              "options": [
+                "Putting the heavy load on the roof",
+                "Making the wheels closer together",
+                "Making the truck taller",
+                "Putting the heavy load low down on the bed"
+              ],
+              "correctIndex": 3,
+              "explanation": "A lower CG and a wider base both increase stability, so the load should be kept low."
             }
           ]
         }
@@ -998,6 +2732,71 @@
           ]
         },
         {
+          "id": "bk-wep-spring-work",
+          "title": "Work done by a variable force and the spring",
+          "body": [
+            "A constant force does work W = Fd. On a graph of force against displacement this is the **area of a rectangle** (height F, width d). This idea works for every force: **work = the area under the force-displacement graph.**",
+            "Many forces change as the body moves. A spring is the common example. By **Hooke's law** the force needed to stretch or compress a spring by x is **F = kx**, where **k** is the spring constant (force constant) in N/m. A stiff spring has a large k.",
+            "As the spring is stretched, the force rises steadily from 0 to kx. The graph is a straight line through the origin, so the area under it is a **triangle**: W = ½ × base × height = ½ × x × kx = **½kx².** The same answer comes from the **average force**: F̄ = (0 + kx)/2, so W = F̄ x = ½kx². With calculus, W = ∫F dx = ∫₀ˣ kx dx = ½kx².",
+            "Take care: do **not** use W = (kx) × x. That would use the final force for the whole stretch and give **double** the correct work. To go from x₁ to x₂, W = ½k(x₂² − x₁²). Because work depends on x², **doubling the stretch gives 4 times the work.**"
+          ],
+          "keyPoints": [
+            "Work = area under the force-displacement graph.",
+            "Spring: F = kx and W = ½kx² (a triangle).",
+            "Doubling the stretch makes the work 4 times bigger."
+          ],
+          "example": {
+            "problem": "To compress a spring by 4.00 cm from its natural length, 12.0 J of work must be done. How much work is needed to stretch the same spring by 3.00 cm?",
+            "steps": [
+              "First find k from W = ½kx²: k = 2W/x² = 2 × 12.0/(0.0400)² = 15,000 N/m.",
+              "Now W = ½kx² = ½ × 15,000 × (0.0300)² = 6.75 J.",
+              "Shortcut: W ∝ x², so W = 12.0 × (3/4)² = 6.75 J."
+            ],
+            "answer": "6.75 J"
+          },
+          "exercises": [
+            {
+              "prompt": "A spring with k = 200 N/m is stretched 0.10 m from its natural length. The work done is:",
+              "options": [
+                "2.0 J",
+                "1.0 J",
+                "20 J",
+                "0.10 J"
+              ],
+              "correctIndex": 1,
+              "explanation": "W = ½kx² = ½ × 200 × 0.10² = 1.0 J. The answer 2.0 J comes from the wrong formula W = kx × x.",
+              "hint": "Use the triangle area, not the full rectangle."
+            },
+            {
+              "prompt": "A spring is stretched by x. If it is stretched to 2x instead, the work needed becomes:",
+              "options": [
+                "2 times as much",
+                "8 times as much",
+                "4 times as much",
+                "the same"
+              ],
+              "correctIndex": 2,
+              "explanation": "W = ½kx² depends on x², so doubling x gives 4W."
+            },
+            {
+              "prompt": "The area under a force-displacement graph represents:",
+              "options": [
+                "power",
+                "momentum",
+                "spring constant",
+                "work done"
+              ],
+              "correctIndex": 3,
+              "explanation": "Force × distance = work, so the area under the graph is the work done."
+            }
+          ],
+          "figure": {
+            "file": "phy101-bk-force-extension.png",
+            "alt": "Two force-displacement graphs: a rectangle for a constant force and a triangle for a spring force.",
+            "caption": "Work is the area under the graph: a rectangle for a constant force, a triangle for the spring force F = kx."
+          }
+        },
+        {
           "id": "power",
           "title": "Power",
           "body": [
@@ -1075,6 +2874,421 @@
               ],
               "correctIndex": 2,
               "explanation": "Input = 4/0.8 = 5 kW."
+            }
+          ]
+        },
+        {
+          "id": "bk-wep-power-units",
+          "title": "Power: F·v, km/h and horsepower",
+          "body": [
+            "Power can also be found from the force and the speed: **P = W/t = Fd/t = Fv.** Always change the speed to **m/s** first. To change km/h to m/s, **divide by 3.6** (50 km/h = 13.89 m/s).",
+            "Besides the watt, engines are often rated in **horsepower (hp).** **1 hp = 746 W**, which means **1 kW = 1.34 hp.** To go from kW to hp, multiply by 1.34. To go back, divide.",
+            "**A force of 300 N acts for 30 s** and moves an object 50 m along the force. The work is 300 × 50 = 15,000 J, so P = 15,000/30 = **500 W.** The book stops before the final number, so remember to finish the arithmetic."
+          ],
+          "keyPoints": [
+            "P = Fv with v in m/s.",
+            "km/h ÷ 3.6 = m/s.",
+            "1 kW = 1.34 hp (1 hp = 746 W)."
+          ],
+          "example": {
+            "problem": "A tugboat tows a ship at a steady 50 km/h. The tow rope tension stays at 200 N. Find the power output of the tugboat in (a) kilowatts and (b) horsepower.",
+            "steps": [
+              "v = 50/3.6 = 13.89 m/s.",
+              "(a) P = Fv = 200 × 13.89 = 2778 W = 2.778 kW.",
+              "(b) P = 2.778 × 1.34 = 3.72 hp."
+            ],
+            "answer": "2.78 kW; 3.7 hp"
+          },
+          "exercises": [
+            {
+              "prompt": "A car moves at 72 km/h. In m/s this is:",
+              "options": [
+                "20 m/s",
+                "72 m/s",
+                "259 m/s",
+                "7.2 m/s"
+              ],
+              "correctIndex": 0,
+              "explanation": "72 ÷ 3.6 = 20 m/s."
+            },
+            {
+              "prompt": "A motor rated at 3.0 kW has a power in horsepower of about:",
+              "options": [
+                "2.2 hp",
+                "4.0 hp",
+                "0.40 hp",
+                "4020 hp"
+              ],
+              "correctIndex": 1,
+              "explanation": "1 kW = 1.34 hp, so 3.0 × 1.34 = 4.02 hp."
+            },
+            {
+              "prompt": "A motor lifts a 50 kg load through 10 m in 20 s. Find its power. (g = 10 m/s²)",
+              "options": [
+                "25 W",
+                "500 W",
+                "250 W",
+                "5000 W"
+              ],
+              "correctIndex": 2,
+              "explanation": "Work = mgh = 50 × 10 × 10 = 5000 J, and P = 5000/20 = 250 W."
+            }
+          ]
+        },
+        {
+          "id": "bk-wep-kinetic",
+          "title": "Kinetic energy and the work-energy theorem",
+          "body": [
+            "**Energy is the capacity to do work.** It comes in many forms: kinetic, potential, electrical, thermal, light, sound. In mechanics we mostly meet **kinetic energy** (energy of motion) and **potential energy** (energy of position, stored energy).",
+            "Let a constant force F act on a mass m over a distance d (θ = 0°). W = Fd = (ma)d. From v² = u² + 2ad we get ad = (v² − u²)/2. So **W = ½m(v² − u²) = change in kinetic energy.** This is the **work-energy theorem.** If the body starts from rest, **KE = ½mv².**",
+            "If the force opposes the motion (a brake), the angle between F and d is **180°**, so cos 180° = −1 and the work is **negative**: the body loses kinetic energy. The kinetic energy of an 80 kg person running at 5 m/s is ½ × 80 × 25 = **1000 J.**"
+          ],
+          "keyPoints": [
+            "Work done on a body = change in KE = ½m(v² − u²).",
+            "KE = ½mv² (u = 0).",
+            "A braking force does negative work (θ = 180°)."
+          ],
+          "example": {
+            "problem": "A 700 kg car moving at 30 m/s on a level road is brought to rest in 85 m. Find the stopping force.",
+            "steps": [
+              "Change in KE = ½ × 700 × (0² − 30²) = −315,000 J.",
+              "Work done by the brake = F d cos 180° = −F × 85.",
+              "So F × 85 = 315,000 and F = 3706 N."
+            ],
+            "answer": "3706 N"
+          },
+          "exercises": [
+            {
+              "prompt": "A 2 kg ball moves at 3 m/s. Its kinetic energy is:",
+              "options": [
+                "18 J",
+                "6 J",
+                "4.5 J",
+                "9 J"
+              ],
+              "correctIndex": 3,
+              "explanation": "KE = ½mv² = ½ × 2 × 9 = 9 J."
+            },
+            {
+              "prompt": "If the speed of a body doubles, its kinetic energy:",
+              "options": [
+                "becomes 4 times",
+                "doubles",
+                "becomes 8 times",
+                "stays the same"
+              ],
+              "correctIndex": 0,
+              "explanation": "KE ∝ v², so doubling v multiplies KE by 4."
+            },
+            {
+              "prompt": "A 1000 kg car at 20 m/s is stopped in 40 m. The average braking force is:",
+              "options": [
+                "10,000 N",
+                "5000 N",
+                "500 N",
+                "20,000 N"
+              ],
+              "correctIndex": 1,
+              "explanation": "ΔKE = ½ × 1000 × 400 = 200,000 J, and F = 200,000/40 = 5000 N."
+            }
+          ]
+        },
+        {
+          "id": "bk-wep-potential",
+          "title": "Potential energy: spring, gravity and the well",
+          "body": [
+            "**Potential energy (PE)** is stored energy that depends on position. It does not depend on the path taken. The book uses the letter V for it.",
+            "**Spring PE.** The work done in stretching or compressing a spring is stored in it: **PE = ½kx²** (taking x₀ = 0 at the natural length).",
+            "**Gravitational PE.** The work done in lifting an object is stored as **PE = mgh**, where h is measured from a chosen zero (reference) level. A pile driver raised slowly 1.5 m with 115 kJ of work (g = 10) has m = PE/(gh) = 115,000/(10 × 1.5) = **7.67 × 10³ kg.**",
+            "**The gravitational well.** If the ground (h = 0) is taken as zero, a point at the bottom of a 20 m well has h = −20 m, so its PE is **negative.** The higher up the well, the less negative the PE. Only the **change** in PE matters: W = ΔV = mg(h₂ − h₁), so the zero level can be chosen anywhere. The formula mgh is good only near the Earth's surface."
+          ],
+          "keyPoints": [
+            "Spring PE = ½kx²; gravity PE = mgh.",
+            "PE depends on the reference level; the change in PE does not.",
+            "W = mg(h₂ − h₁) to move between two levels."
+          ],
+          "example": {
+            "problem": "An object weighing 10 N is at the bottom of a 20 m well. How much work is needed to raise it through 5 m?",
+            "steps": [
+              "Take the top of the well as zero: h₁ = −20 m and h₂ = −15 m.",
+              "W = ΔV = mg(h₂ − h₁) = 10[−15 − (−20)] = 10 × 5 = 50 J.",
+              "Taking the bottom as zero gives the same: 10 × 5 = 50 J."
+            ],
+            "answer": "50 J"
+          },
+          "exercises": [
+            {
+              "prompt": "A 2 kg mass is raised 3 m. Its gain in gravitational PE is: (g = 10 m/s²)",
+              "options": [
+                "6 J",
+                "20 J",
+                "60 J",
+                "30 J"
+              ],
+              "correctIndex": 2,
+              "explanation": "PE = mgh = 2 × 10 × 3 = 60 J."
+            },
+            {
+              "prompt": "A 20 N weight at the bottom of a 12 m well is raised 5 m. The work done is:",
+              "options": [
+                "240 J",
+                "60 J",
+                "20 J",
+                "100 J"
+              ],
+              "correctIndex": 3,
+              "explanation": "W = (weight) × (rise) = 20 × 5 = 100 J."
+            },
+            {
+              "prompt": "Ground level is taken as zero. A 5 kg mass is 2 m down a well. Its PE is: (g = 10 m/s²)",
+              "options": [
+                "−100 J",
+                "+100 J",
+                "−10 J",
+                "0 J"
+              ],
+              "correctIndex": 0,
+              "explanation": "PE = mgh with h = −2 m gives 5 × 10 × (−2) = −100 J."
+            }
+          ]
+        },
+        {
+          "id": "bk-wep-mutual",
+          "title": "Gravitational potential well and escape velocity",
+          "body": [
+            "Far from the Earth, gravity is not constant (F = GMm/r²), so mgh no longer works. The **mutual gravitational PE** of two masses is **V = −GMm/r.** The zero is at r = ∞, so V is **always negative.** On the Earth's surface (r = R) we sit at the bottom of a deep well.",
+            "The work to move a mass from r₁ to a larger r₂ is **W = ΔV = V₂ − V₁ = GMm(1/r₁ − 1/r₂)**, which is positive. A 100 kg satellite raised from an orbit of radius 6.7 × 10⁶ m to 6.9 × 10⁶ m needs W = 6.67 × 10⁻¹¹ × 100 × 6.0 × 10²⁴ × (1/6.7×10⁶ − 1/6.9×10⁶) = **1.73 × 10⁸ J.** (The book rounds this to 2 × 10⁸ J, which is not accurate.)",
+            "To leave the Earth for ever, an object must climb out of the well to V = 0. The work needed is **GMm/R.** If its kinetic energy supplies this, ½mv² = GMm/R, so the **escape velocity** is **vₑ = √(2GM/R) = √(2gR)**, since g = GM/R². With g = 10 m/s² and R = 6.4 × 10⁶ m, vₑ = **1.1 × 10⁴ m/s** (about 11 km/s).",
+            "**Reaching a height without escaping.** Use energy conservation: ½mu² = GMm(1/R − 1/(R + h)). For h = 800 km (R + h = 7.2 × 10⁶ m, M = 6 × 10²⁴ kg), u = √(2 × 6.67×10⁻¹¹ × 6×10²⁴ × (1/6.4×10⁶ − 1/7.2×10⁶)) = **3.73 × 10³ m/s.** The book prints 3.7 × 10² m/s, which is a slip of the power of ten."
+          ],
+          "keyPoints": [
+            "V = −GMm/r, zero at infinity.",
+            "Work from r₁ to r₂ = GMm(1/r₁ − 1/r₂).",
+            "Escape velocity vₑ = √(2GM/R) = √(2gR) ≈ 11 km/s."
+          ],
+          "example": {
+            "problem": "What initial speed must an instrument package have at the Earth's surface to rise to a height of 800 km? (M = 6 × 10²⁴ kg, R = 6.4 × 10⁶ m, G = 6.67 × 10⁻¹¹)",
+            "steps": [
+              "Energy conservation: ½mu² = GMm(1/R − 1/(R + h)), with R + h = 7.2 × 10⁶ m.",
+              "1/R − 1/(R + h) = 1.5625×10⁻⁷ − 1.3889×10⁻⁷ = 1.736×10⁻⁸ m⁻¹.",
+              "u² = 2 × 4.002×10¹⁴ × 1.736×10⁻⁸ = 1.390×10⁷, so u = 3.73 × 10³ m/s."
+            ],
+            "answer": "3.73 × 10³ m/s"
+          },
+          "exercises": [
+            {
+              "prompt": "The gravitational potential energy of two masses at infinite separation is:",
+              "options": [
+                "maximum and positive",
+                "zero",
+                "−GMm",
+                "infinite"
+              ],
+              "correctIndex": 1,
+              "explanation": "The zero of V = −GMm/r is taken at r = ∞."
+            },
+            {
+              "prompt": "Escape velocity from the Earth's surface is given by:",
+              "options": [
+                "√(GM/R)",
+                "2GM/R",
+                "√(2GM/R)",
+                "√(GM/2R)"
+              ],
+              "correctIndex": 2,
+              "explanation": "Setting ½mv² = GMm/R gives v = √(2GM/R)."
+            },
+            {
+              "prompt": "If the distance r between two masses is doubled, their mutual PE (−GMm/r) becomes:",
+              "options": [
+                "twice as negative",
+                "one quarter as negative",
+                "positive",
+                "half as negative"
+              ],
+              "correctIndex": 3,
+              "explanation": "V ∝ 1/r, so doubling r halves the size of V. It is still negative."
+            }
+          ],
+          "figure": {
+            "file": "phy101-bk-potential-well.png",
+            "alt": "Graph of potential energy against distance from the Earth's centre, a curve rising from -GMm/R at the surface towards zero at infinity.",
+            "caption": "The Earth's potential well: V = −GMm/r is most negative at the surface and rises to zero at infinity."
+          }
+        },
+        {
+          "id": "bk-wep-orbit-energy",
+          "title": "Energy of a satellite in orbit",
+          "body": [
+            "In a circular orbit gravity gives the centripetal force: GMm/r² = mv²/r, so **v = √(GM/r)** and **KE = ½mv² = GMm/(2r).** The potential energy is V = −GMm/r.",
+            "The total energy is E = KE + V = GMm/(2r) − GMm/r = **−GMm/(2r).** So **KE = |E|** and the PE is exactly twice as negative as the total. The negative total shows the satellite is bound to the Earth.",
+            "**Speed of a weather satellite.** A satellite 300 km above the Earth (R = 6380 km, M = 5.97 × 10²⁴ kg) has r = 6.68 × 10⁶ m, so v = √(6.67×10⁻¹¹ × 5.97×10²⁴/6.68×10⁶) = **7.72 × 10³ m/s.** (The book prints 7730 m/s; the rounding differs slightly.)"
+          ],
+          "keyPoints": [
+            "v = √(GM/r), KE = GMm/(2r).",
+            "Total energy E = −GMm/(2r) = −KE.",
+            "Orbital KE is positive; total E is negative."
+          ],
+          "example": {
+            "problem": "A 50 kg instrument package is in a circular orbit 800 km above the Earth. Find its orbital kinetic energy. (M = 6 × 10²⁴ kg, R = 6.4 × 10⁶ m)",
+            "steps": [
+              "r = R + h = 6.4×10⁶ + 0.8×10⁶ = 7.2×10⁶ m.",
+              "E = −GMm/(2r) = −(6.67×10⁻¹¹ × 6×10²⁴ × 50)/(2 × 7.2×10⁶) = −1.39 × 10⁹ J.",
+              "KE = |E| = 1.4 × 10⁹ J."
+            ],
+            "answer": "KE ≈ 1.4 × 10⁹ J (E = −1.4 × 10⁹ J)"
+          },
+          "exercises": [
+            {
+              "prompt": "For a satellite in a circular orbit, the total energy E and the kinetic energy KE are related by:",
+              "options": [
+                "E = −KE",
+                "E = KE",
+                "E = 2 KE",
+                "E = 0"
+              ],
+              "correctIndex": 0,
+              "explanation": "KE = GMm/2r and E = −GMm/2r."
+            },
+            {
+              "prompt": "A satellite moves to an orbit of 4 times the radius. Its orbital speed becomes:",
+              "options": [
+                "double",
+                "half",
+                "a quarter",
+                "four times"
+              ],
+              "correctIndex": 1,
+              "explanation": "v ∝ 1/√r, and √4 = 2, so v halves."
+            },
+            {
+              "prompt": "A 100 kg satellite orbits at r = 7.0 × 10⁶ m. Its kinetic energy is about: (M = 6 × 10²⁴ kg)",
+              "options": [
+                "5.7 × 10⁹ J",
+                "2.9 × 10⁷ J",
+                "2.9 × 10⁹ J",
+                "−2.9 × 10⁹ J"
+              ],
+              "correctIndex": 2,
+              "explanation": "KE = GMm/(2r) = 6.67×10⁻¹¹ × 6×10²⁴ × 100/(1.4×10⁷) = 2.86 × 10⁹ J."
+            }
+          ]
+        },
+        {
+          "id": "bk-wep-conservation",
+          "title": "Conservation of mechanical energy",
+          "body": [
+            "The **principle of conservation of energy:** in an isolated system, energy is never created or destroyed. It only changes form. For a mechanical system, **E = KE + PE = constant.**",
+            "A force is **conservative** if the work it does over a round trip is zero. Gravity and the spring force are conservative. For them, ΔKE = −ΔV, so **½mv² + V = ½mu² + V₀.** Friction is **non-conservative**: mechanical energy is lost as heat, **Q = E₀ − E.** The total energy is still conserved, but not as mechanical energy.",
+            "**A flea jumps.** A flea of mass 4.5 × 10⁻⁷ kg jumps 6 cm high (the book prints the exponent without its minus sign). Its KE at take-off equals its PE at the top: mgh = 4.5×10⁻⁷ × 9.8 × 0.06 = **2.65 × 10⁻⁷ J.** Then u = √(2gh) = **1.08 m/s.**",
+            "**A skier.** An 80 kg skier starts from rest at a height of 110 m and reaches the bottom at 20 m/s. If there were no friction, E₀ = mgh = 80 × 10 × 110 = 8.8 × 10⁴ J. But the final KE = ½ × 80 × 20² = 1.6 × 10⁴ J. The system is **not conservative** and Q = 7.2 × 10⁴ J of mechanical energy was lost.",
+            "**A spring.** A 20 g mass on a smooth surface compresses a spring (k = 500 N/m) by 10 cm. The work done is ½kx² = ½ × 500 × 0.10² = **2.5 J.** When released, all of it becomes KE at x = 0: v = √(2 × 2.5/0.020) = **15.8 m/s.** With no friction it stops again 10 cm beyond x = 0."
+          ],
+          "keyPoints": [
+            "E = KE + PE is constant when only conservative forces act.",
+            "With friction: KE₀ + V₀ = KE + V + Q.",
+            "Check a problem: compare mgh with the final ½mv²."
+          ],
+          "example": {
+            "problem": "A 0.5 kg ball is dropped from rest at a height of 30 m. (a) Find its KE and speed after falling 15 m. (b) With what speed does it hit the ground? (g = 10 m/s²)",
+            "steps": [
+              "Total energy E = mgh = 0.5 × 10 × 30 = 150 J.",
+              "(a) After 15 m: PE = 0.5 × 10 × 15 = 75 J, so KE = 150 − 75 = 75 J. v = √(2 × 75/0.5) = 17.3 m/s.",
+              "(b) At the ground all the energy is KE: v = √(2gh) = √(2 × 10 × 30) = 24.5 m/s."
+            ],
+            "answer": "(a) 75 J, 17.3 m/s; (b) 24.5 m/s"
+          },
+          "exercises": [
+            {
+              "prompt": "A 2 kg ball is dropped from 20 m. Ignoring air, its speed on reaching the ground is: (g = 10 m/s²)",
+              "options": [
+                "400 m/s",
+                "40 m/s",
+                "14 m/s",
+                "20 m/s"
+              ],
+              "correctIndex": 3,
+              "explanation": "v = √(2gh) = √(2 × 10 × 20) = √400 = 20 m/s. The mass does not matter."
+            },
+            {
+              "prompt": "Which quantity is NOT conserved when friction acts on a sliding body?",
+              "options": [
+                "mechanical energy",
+                "total energy",
+                "momentum of the Earth and body together",
+                "charge"
+              ],
+              "correctIndex": 0,
+              "explanation": "Friction turns mechanical energy into heat, so KE + PE falls. Total energy is still conserved."
+            },
+            {
+              "prompt": "A skier of mass 80 kg slides down a 110 m slope and reaches 20 m/s. The mechanical energy lost is: (g = 10 m/s²)",
+              "options": [
+                "8.8 × 10⁴ J",
+                "7.2 × 10⁴ J",
+                "1.6 × 10⁴ J",
+                "1.04 × 10⁵ J"
+              ],
+              "correctIndex": 1,
+              "explanation": "Lost = mgh − ½mv² = 88,000 − 16,000 = 72,000 J."
+            }
+          ]
+        },
+        {
+          "id": "bk-wep-friction-work",
+          "title": "Work and friction at an angle",
+          "body": [
+            "A block pulled or pushed at constant speed has no net force, so **the horizontal part of the applied force equals friction**, F cos θ = μN. The normal force N changes when the applied force has a vertical part.",
+            "**Pulling upward at an angle** (θ above horizontal): N + F sin θ = mg, so N is **smaller** than mg. **Pushing downward at an angle:** N = mg + F sin θ, so N is **bigger.**",
+            "**Pushing a block.** A 40 kg block is pushed 5 m at constant speed by a force at 30° below the horizontal, with μ = 0.25 (g = 9.8). F cos 30° = 0.25(392 + F sin 30°) gives 0.866F = 98 + 0.125F, so F = 98/0.741 = 132.2 N. Work = F cos 30° × d = 132.2 × 0.866 × 5 = **573 J.** Here N = 392 + 66.1 = 458 N and friction = 0.25 × 458 = 114.5 N."
+          ],
+          "keyPoints": [
+            "Constant speed: F cos θ = μN.",
+            "Pull up: N = mg − F sin θ. Push down: N = mg + F sin θ.",
+            "Work by F = work against friction at constant speed."
+          ],
+          "example": {
+            "problem": "A 15 kg block is pulled at constant speed along a rough floor by a force at 45° above the horizontal, μ = 0.30. It moves 15 m in 5 minutes. Find the work done by the force, the power and the work against friction. (g = 9.8 m/s²)",
+            "steps": [
+              "Horizontal: F cos 45° = 0.3N. Vertical: N + F sin 45° = 147. Since F cos 45° = F sin 45°, N + 0.3N = 147, so N = 113.1 N.",
+              "F = 0.3 × 113.1/0.7071 = 47.98 N.",
+              "(a) Work = F cos 45° × 15 = 0.3 × 113.1 × 15 = 509 J. (b) P = 509/300 = 1.70 W. (c) Work against friction = μN × 15 = 509 J, the same as (a)."
+            ],
+            "answer": "(a) 509 J; (b) 1.70 W; (c) 509 J"
+          },
+          "exercises": [
+            {
+              "prompt": "A block is pulled at constant speed by a rope sloping upward. Compared with mg, the normal force is:",
+              "options": [
+                "larger",
+                "equal",
+                "smaller",
+                "zero"
+              ],
+              "correctIndex": 2,
+              "explanation": "The vertical part of the pull helps to support the block, so N = mg − F sin θ."
+            },
+            {
+              "prompt": "A 40 kg block is pushed at constant speed along a floor with F = 132.2 N at 30° below the horizontal and μ = 0.25. The friction force is: (g = 9.8)",
+              "options": [
+                "98 N",
+                "33.1 N",
+                "132.2 N",
+                "114.5 N"
+              ],
+              "correctIndex": 3,
+              "explanation": "N = 392 + 132.2 sin 30° = 458.1 N, and friction = 0.25 × 458.1 = 114.5 N."
+            },
+            {
+              "prompt": "A block moves at constant speed. The work done by the applied force equals:",
+              "options": [
+                "the work done against friction",
+                "zero",
+                "mgh",
+                "the change in kinetic energy"
+              ],
+              "correctIndex": 0,
+              "explanation": "Constant speed means no change in KE, so the work put in equals the work lost to friction."
             }
           ]
         }
@@ -1330,6 +3544,370 @@
               "explanation": "e must lie between 0 and 1, so a negative result signals impossible numbers."
             }
           ]
+        },
+        {
+          "id": "bk-mom-recoil",
+          "title": "Recoil of a gun and explosions",
+          "body": [
+            "When a gun fires, the gun and bullet push on each other with equal and opposite forces. If no outside horizontal force acts, the **total momentum stays zero**: 0 = m_b v_b + m_g v_g. The gun moves **backwards**, which is called **recoil.**",
+            "**Rifle and bullet.** A rifle of mass 6 kg fires a 2.5 g bullet at 250 m/s. The bullet's momentum is 0.0025 × 250 = 0.625 kg·m/s forward. So v_R = −0.625/6 = **−0.104 m/s** and the rifle's momentum is **−0.625 kg·m/s**: equal and opposite.",
+            "**Energy is not shared like momentum.** The momenta are equal, but KE = p²/2m, so the light bullet gets almost all the energy. For a 10 g bullet at 720 m/s fired from a 10 kg gun, v_g = 0.01 × 720/10 = 0.72 m/s, and KE_bullet = 2592 J but KE_gun = only 2.592 J. The total is about 2595 J.",
+            "**A buffer stops the barrel.** A 12 kg shell leaves an 800 kg barrel at 800 m/s. The impulse is 12 × 800 = 9600 kg·m/s and the free recoil speed is 9600/800 = **12 m/s.** If a buffer stops the barrel in 0.45 m, then F × 0.45 = ½ × 800 × 12², so **F = 1.28 × 10⁵ N.** The time is t = impulse/F = 9600/128,000 = **0.075 s.**"
+          ],
+          "keyPoints": [
+            "Recoil: m_b v_b + m_g v_g = 0.",
+            "Momenta are equal and opposite; the lighter body has the bigger KE.",
+            "Stopping distance: F d = ½mv²; stopping time: F t = mv."
+          ],
+          "example": {
+            "problem": "A policeman holds a 6 kg rifle loosely and fires a 2.5 g bullet at 250 m/s. Find the recoil velocity of the rifle.",
+            "steps": [
+              "Take the bullet's direction as positive. Total momentum = 0.",
+              "0.0025 × 250 + 6 v_R = 0, so 0.625 + 6 v_R = 0.",
+              "v_R = −0.625/6 = −0.104 m/s."
+            ],
+            "answer": "0.104 m/s backwards"
+          },
+          "exercises": [
+            {
+              "prompt": "A 2 kg gun fires a 20 g bullet at 300 m/s. The recoil speed of the gun is:",
+              "options": [
+                "0.03 m/s",
+                "3 m/s",
+                "30 m/s",
+                "6000 m/s"
+              ],
+              "correctIndex": 1,
+              "explanation": "0.02 × 300 = 2 × v, so v = 3 m/s."
+            },
+            {
+              "prompt": "After a gun is fired freely, compare the momenta of the bullet and the gun:",
+              "options": [
+                "the gun has more",
+                "the bullet has more",
+                "equal in size and opposite in direction",
+                "both are zero"
+              ],
+              "correctIndex": 2,
+              "explanation": "The total was zero before, so they must cancel."
+            },
+            {
+              "prompt": "Which has the larger kinetic energy after the gun is fired?",
+              "options": [
+                "the gun",
+                "they are equal",
+                "neither has any",
+                "the bullet"
+              ],
+              "correctIndex": 3,
+              "explanation": "Momenta are equal but KE = p²/2m, so the smaller mass has the larger KE."
+            }
+          ]
+        },
+        {
+          "id": "bk-mom-inelastic",
+          "title": "Totally inelastic collisions and lost energy",
+          "body": [
+            "In an **inelastic collision** momentum is conserved but kinetic energy is not: **KE before = KE after + Q**, where Q is the energy lost (as heat, sound, damage). In a **totally inelastic collision** the bodies **stick** and move off together: **m₁u₁ + m₂u₂ = (m₁ + m₂)V.**",
+            "Special case u₂ = 0: V = m₁u₁/(m₁ + m₂). Since KE = p²/2m and p is unchanged, **KE_f/KE_i = m₁/(m₁ + m₂).** This is the **fraction kept.** The fraction lost is 1 − m₁/(m₁ + m₂) = m₂/(m₁ + m₂).",
+            "**Use signs for direction.** A 90 kg running back at 5 m/s is tackled head-on by a 120 kg linebacker at 4 m/s the other way, and they stick. Taking the first direction as positive, V = (90 × 5 − 120 × 4)/210 = **−0.14 m/s**: they move slowly in the linebacker's direction.",
+            "**Railway trucks.** An 8 tonne truck at 6 km/h is overtaken by a 12 tonne truck at 10 km/h. After impact they separate at 1 km/h. Let the heavy truck move at v and the light one at v + 1: 12v + 8(v + 1) = 12 × 10 + 8 × 6, so v = **8 km/h** and the light truck moves at **9 km/h.** The KE lost is 36,000 (km/h)² kg × (1/3.6)² = **2.78 kJ.** You can work in km/h for momentum, but change to m/s for energy."
+          ],
+          "keyPoints": [
+            "Sticking: m₁u₁ + m₂u₂ = (m₁ + m₂)V.",
+            "If m₂ is at rest, KE kept = m₁/(m₁ + m₂).",
+            "Change km/h to m/s before calculating energy."
+          ],
+          "example": {
+            "problem": "A 4 kg ball moving at 8 m/s hits a stationary 12 kg ball and they stick. Find the final velocity and the kinetic energy lost.",
+            "steps": [
+              "Momentum: 4 × 8 + 0 = (4 + 12)V, so V = 32/16 = 2 m/s.",
+              "KE before = ½ × 4 × 64 = 128 J. KE after = ½ × 16 × 4 = 32 J.",
+              "Lost = 128 − 32 = 96 J (75% of the original, which is 12/16)."
+            ],
+            "answer": "V = 2 m/s; 96 J lost"
+          },
+          "exercises": [
+            {
+              "prompt": "A 3 kg ball hits a 3 kg ball at rest and they stick. The fraction of the KE that is kept is:",
+              "options": [
+                "1/2",
+                "1/3",
+                "1/4",
+                "all of it"
+              ],
+              "correctIndex": 0,
+              "explanation": "KE kept = m₁/(m₁ + m₂) = 3/6 = 1/2."
+            },
+            {
+              "prompt": "What is the coefficient of restitution when the bodies stick together?",
+              "options": [
+                "1",
+                "0",
+                "0.5",
+                "−1"
+              ],
+              "correctIndex": 1,
+              "explanation": "They do not separate at all, so e = 0."
+            },
+            {
+              "prompt": "Two bodies stick together after collision. Which quantity is NOT conserved?",
+              "options": [
+                "momentum",
+                "total energy",
+                "kinetic energy",
+                "mass"
+              ],
+              "correctIndex": 2,
+              "explanation": "Part of the KE becomes heat and sound."
+            }
+          ]
+        },
+        {
+          "id": "bk-mom-elastic",
+          "title": "Elastic collisions in one dimension",
+          "body": [
+            "In an **elastic collision** both momentum and kinetic energy are conserved. Perfectly elastic collisions happen between atoms and sub-atomic particles. Steel or glass balls are nearly elastic. Use: **m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂** and **½m₁u₁² + ½m₂u₂² = ½m₁v₁² + ½m₂v₂².**",
+            "Dividing these two equations removes the masses and gives a useful shortcut: **u₁ − u₂ = v₂ − v₁.** The speed of approach equals the speed of separation (e = 1). The book prints this line with the wrong signs (u₂ − u₁ = v₂ − v₁), so use the corrected form. Solving gives **v₁ = [(m₁ − m₂)/(m₁ + m₂)]u₁ + [2m₂/(m₁ + m₂)]u₂** and **v₂ = [2m₁/(m₁ + m₂)]u₁ + [(m₂ − m₁)/(m₁ + m₂)]u₂.**",
+            "**Special cases.** (1) **Equal masses:** the velocities are **exchanged**, v₁ = u₂ and v₂ = u₁. A ball hitting an identical ball at rest stops, and the second moves off at the same speed. (2) **Light body hits a very heavy one** (m₁ ≪ m₂): v₁ = −u₁ + 2u₂ and v₂ ≈ u₂. A ball bounces back from a wall. (3) **Heavy body hits a very light one** (m₁ ≫ m₂): v₁ ≈ u₁ and v₂ = 2u₁ − u₂, so the light body shoots off at about twice the speed.",
+            "**Unknown mass.** An object of mass m with speed v hits a stationary body elastically and continues in the same direction at 0.25v. Using v₁ = [(m − m₂)/(m + m₂)]v = 0.25v gives m − m₂ = 0.25m + 0.25m₂, so 0.75m = 1.25m₂ and **m₂ = 0.6m.**"
+          ],
+          "keyPoints": [
+            "Elastic: momentum and KE conserved, e = 1.",
+            "Approach speed = separation speed: u₁ − u₂ = v₂ − v₁.",
+            "Equal masses swap velocities."
+          ],
+          "example": {
+            "problem": "A 0.3 kg glider moves right at 0.8 m/s on a frictionless air track. It meets a 0.2 kg glider moving left at 2.2 m/s in an elastic collision. Find the final velocity of each.",
+            "steps": [
+              "Take right as positive: u₁ = +0.8, u₂ = −2.2.",
+              "v₁ = (0.1/0.5)(0.8) + (0.4/0.5)(−2.2) = 0.16 − 1.76 = −1.60 m/s.",
+              "v₂ = (0.6/0.5)(0.8) + (−0.1/0.5)(−2.2) = 0.96 + 0.44 = +1.40 m/s.",
+              "Check: approach speed 3.0 m/s = separation speed 1.40 − (−1.60) = 3.0 m/s."
+            ],
+            "answer": "0.3 kg glider: 1.60 m/s to the left; 0.2 kg glider: 1.40 m/s to the right"
+          },
+          "exercises": [
+            {
+              "prompt": "A ball moving at 5.0 m/s hits an identical ball at rest in a head-on elastic collision. After the collision:",
+              "options": [
+                "both move at 2.5 m/s",
+                "the first rebounds at 5.0 m/s",
+                "both stop",
+                "the first stops and the second moves at 5.0 m/s"
+              ],
+              "correctIndex": 3,
+              "explanation": "Equal masses exchange velocities."
+            },
+            {
+              "prompt": "In an elastic head-on collision, the speed of separation is:",
+              "options": [
+                "equal to the speed of approach",
+                "half the speed of approach",
+                "zero",
+                "twice the speed of approach"
+              ],
+              "correctIndex": 0,
+              "explanation": "e = 1 means separation speed = approach speed."
+            },
+            {
+              "prompt": "A very heavy ball at rest is hit by a light ball moving at u. The light ball:",
+              "options": [
+                "stops",
+                "bounces back at about u",
+                "continues at u",
+                "moves at 2u"
+              ],
+              "correctIndex": 1,
+              "explanation": "For m₁ ≪ m₂ and u₂ = 0, v₁ ≈ −u₁."
+            }
+          ],
+          "figure": {
+            "file": "phy101-bk-collisions.png",
+            "alt": "Before and after pictures of an elastic collision where the bodies bounce apart and a totally inelastic one where they stick.",
+            "caption": "Elastic collision (top) and totally inelastic collision (bottom): momentum is conserved in both."
+          }
+        },
+        {
+          "id": "bk-mom-2d",
+          "title": "Collisions in two dimensions",
+          "body": [
+            "The book states that collisions in 2 or 3 dimensions are handled \"in a similar manner\": apply conservation of momentum **separately in each direction** (x and y). Momentum is a vector, so the x-parts must balance and the y-parts must balance.",
+            "Steps: (1) choose x and y axes. (2) Write p_x before = p_x after. (3) Write p_y before = p_y after. (4) Solve for the two unknowns, then find the speed with **v = √(v_x² + v_y²)** and the direction with **tan θ = v_y/v_x.** If the collision is elastic, KE is also conserved. If the bodies stick, they share one final velocity.",
+            "**Equal masses.** In an elastic collision of a moving body with an identical body at rest (not head-on), the two bodies leave at **90° to each other.**"
+          ],
+          "keyPoints": [
+            "Conserve momentum separately along x and along y.",
+            "v = √(vx² + vy²); tan θ = vy/vx.",
+            "Equal masses, elastic, target at rest: paths at 90°."
+          ],
+          "example": {
+            "problem": "A 3 kg block moving east at 4 m/s collides with a 2 kg block moving north at 6 m/s. They stick together. Find their velocity.",
+            "steps": [
+              "x: 3 × 4 = 5 v_x, so v_x = 12/5 = 2.4 m/s east.",
+              "y: 2 × 6 = 5 v_y, so v_y = 12/5 = 2.4 m/s north.",
+              "v = √(2.4² + 2.4²) = 3.39 m/s, and tan θ = 1, so θ = 45° north of east."
+            ],
+            "answer": "3.39 m/s at 45° north of east"
+          },
+          "exercises": [
+            {
+              "prompt": "A 1 kg ball moving east at 3 m/s hits a 1 kg ball moving north at 3 m/s and they stick. Their speed is:",
+              "options": [
+                "3.00 m/s",
+                "4.24 m/s",
+                "2.12 m/s",
+                "1.50 m/s"
+              ],
+              "correctIndex": 2,
+              "explanation": "v_x = v_y = 3/2 = 1.5 m/s, so v = √(1.5² + 1.5²) = 2.12 m/s."
+            },
+            {
+              "prompt": "When bodies collide in two dimensions, momentum is conserved:",
+              "options": [
+                "along x only",
+                "only for the total speed",
+                "only if KE is conserved",
+                "separately along x and along y"
+              ],
+              "correctIndex": 3,
+              "explanation": "Momentum is a vector, so each component is conserved."
+            },
+            {
+              "prompt": "A ball hits an identical ball at rest, not head-on, in an elastic collision. The two balls move off:",
+              "options": [
+                "at 90° to each other",
+                "in the same direction",
+                "in opposite directions",
+                "at 45° to each other"
+              ],
+              "correctIndex": 0,
+              "explanation": "For equal masses, elastic, target at rest, the final velocities are perpendicular."
+            }
+          ]
+        },
+        {
+          "id": "bk-mom-pendulum",
+          "title": "The ballistic pendulum",
+          "body": [
+            "A **ballistic pendulum** measures the speed of a bullet. The bullet embeds in a hanging block. The collision conserves **momentum** but not energy. Then the swing upward conserves **mechanical energy.** Use the two laws one after the other, never together.",
+            "**Step 1 (collision):** m₁u₁ = (m₁ + m₂)v. **Step 2 (swing):** ½(m₁ + m₂)v² = (m₁ + m₂)gh. This gives **u₁ = [(m₁ + m₂)/m₁]√(2gh).**",
+            "**A projectile of 70 g lodges in a pendulum of 265 g** and the combined mass rises 0.2 cm (g = 10). u₁ = (0.335/0.070) × √(2 × 10 × 0.002) = 4.786 × 0.2 = **0.957 m/s.** The KE kept is m₁/(m₁ + m₂) = 0.07/0.335 = 0.21, so **79%** of the original KE is lost."
+          ],
+          "keyPoints": [
+            "Collision: conserve momentum. Swing: conserve energy.",
+            "u₁ = [(m₁ + m₂)/m₁]√(2gh).",
+            "Height from the string: h = L(1 − cos θ)."
+          ],
+          "example": {
+            "problem": "A 30 g bullet is fired into a 8 kg wooden block hanging on a 2 m string. The bullet stays inside and the string swings to 30° from the vertical. Find the bullet's speed. (g = 10 m/s²)",
+            "steps": [
+              "Height gained: h = L(1 − cos 30°) = 2(1 − 0.8660) = 0.268 m.",
+              "Speed just after impact: v = √(2gh) = √(2 × 10 × 0.268) = 2.315 m/s.",
+              "Momentum: 0.03 u = 8.03 × 2.315, so u = 619.6 m/s.",
+              "Check with the book: PE = 8.03 × 10 × 0.268 = 21.5 J (the book writes N, but it is joules)."
+            ],
+            "answer": "about 620 m/s (619.6 m/s)"
+          },
+          "exercises": [
+            {
+              "prompt": "In a ballistic pendulum, which law is used for the bullet hitting the block?",
+              "options": [
+                "conservation of mechanical energy",
+                "conservation of momentum",
+                "Hooke's law",
+                "Kepler's law"
+              ],
+              "correctIndex": 1,
+              "explanation": "Energy is lost in the impact, so only momentum is conserved there."
+            },
+            {
+              "prompt": "A string of length 2 m swings through 30° from the vertical. The height gained is:",
+              "options": [
+                "1.00 m",
+                "0.134 m",
+                "0.268 m",
+                "1.73 m"
+              ],
+              "correctIndex": 2,
+              "explanation": "h = L(1 − cos 30°) = 2 × 0.134 = 0.268 m."
+            },
+            {
+              "prompt": "A 0.05 kg bullet embeds in a 0.95 kg block. What fraction of the KE is kept?",
+              "options": [
+                "95%",
+                "50%",
+                "100%",
+                "5%"
+              ],
+              "correctIndex": 3,
+              "explanation": "KE kept = m₁/(m₁ + m₂) = 0.05/1.00 = 5%."
+            }
+          ],
+          "figure": {
+            "file": "phy101-bk-ballistic-pendulum.png",
+            "alt": "A bullet hitting a hanging block, then the block swinging up through a height h.",
+            "caption": "Ballistic pendulum: momentum is conserved in the impact, then energy is conserved in the swing."
+          }
+        },
+        {
+          "id": "bk-mom-rocket",
+          "title": "Rocket propulsion and thrust",
+          "body": [
+            "A rocket moves forward because it throws exhaust gas backward. Total momentum is conserved, so the gas takes momentum one way and the rocket takes it the other way. Let the exhaust leave at speed **vₑ relative to the rocket.**",
+            "In a small time the rocket loses mass δM and gains speed δv: M dv = −vₑ dM. Integrating from the start (Mᵢ, vᵢ) to the end (M_f, v_f) gives the **velocity equation: v_f − vᵢ = vₑ ln(Mᵢ/M_f).** The more fuel burnt (the smaller M_f), the greater the speed. Doubling vₑ doubles the gain in speed.",
+            "The force that pushes the rocket is the **thrust: F = M dv/dt = vₑ |dM/dt|** (positive, since dM/dt is negative). The **acceleration is a = F/M = (vₑ/M)|dM/dt|.** Notice that as fuel burns, M falls and a increases. Gravity is neglected in these equations (deep space).",
+            "**The initial acceleration** of a rocket in deep space that ejects 1/120 of its mass each second at 2400 m/s: |dM/dt| = Mᵢ/120, so a = 2400/120 = **20 m/s².** (The book statement says 1/20, but its working uses 1/120, which gives its answer of 20 m/s².)"
+          ],
+          "keyPoints": [
+            "v_f − vᵢ = vₑ ln(Mᵢ/M_f).",
+            "Thrust F = vₑ × (mass burnt per second).",
+            "a = F/M, and a grows as the mass falls."
+          ],
+          "example": {
+            "problem": "The Saturn V rocket had a mass of 2.45 × 10⁶ kg, 65% of it fuel. Starting from rest with no gravity, find the burnout velocity if the exhaust speed was 3100 m/s.",
+            "steps": [
+              "After burning all the fuel, M_f = 35% of Mᵢ, so Mᵢ/M_f = 1/0.35 = 2.857.",
+              "ln(2.857) = 1.0498.",
+              "v = vₑ ln(Mᵢ/M_f) = 3100 × 1.0498 = 3254 m/s."
+            ],
+            "answer": "3.25 × 10³ m/s (the book prints 32.50 m/s, which is a misplaced decimal point)"
+          },
+          "exercises": [
+            {
+              "prompt": "A shuttle burns fuel at 5 kg/s with exhaust speed 150 m/s. The thrust is:",
+              "options": [
+                "750 N",
+                "30 N",
+                "155 N",
+                "0.033 N"
+              ],
+              "correctIndex": 0,
+              "explanation": "F = vₑ |dM/dt| = 150 × 5 = 750 N."
+            },
+            {
+              "prompt": "A rocket in deep space ejects gas at 2000 m/s. Its mass is 7000 kg and it needs a = 25 m/s². Mass ejected per second:",
+              "options": [
+                "8.75 kg",
+                "87.5 kg",
+                "280 kg",
+                "875 kg"
+              ],
+              "correctIndex": 1,
+              "explanation": "Thrust = 25 × 7000 = 175,000 N, and dM/dt = F/vₑ = 175,000/2000 = 87.5 kg/s."
+            },
+            {
+              "prompt": "If the exhaust speed of a rocket is doubled and the mass ratio stays the same, the gain in speed:",
+              "options": [
+                "stays the same",
+                "becomes 4 times",
+                "doubles",
+                "is halved"
+              ],
+              "correctIndex": 2,
+              "explanation": "v_f − vᵢ = vₑ ln(Mᵢ/M_f), directly proportional to vₑ."
+            }
+          ]
         }
       ],
       "keyFormula": "p = mv; FΔt = mv − mu; e = (v₂ − v₁)/(u₁ − u₂)"
@@ -1420,6 +3998,66 @@
           ]
         },
         {
+          "id": "bk-horizontal-circles",
+          "title": "Worked examples: horizontal circles",
+          "body": [
+            "**Always start with the centripetal force:** F = mv²/r = mω²r = m4π²r/T². It points to the centre. Find which real force provides it.",
+            "**Force from the period (book Exercise 6.1).** A 0.2 kg particle moves in a horizontal circle of radius 0.5 m with period 0.5 s. F = m4π²r/T² = 0.2 × 39.48 × 0.5/0.25 = **15.8 N**, directed **towards the centre** of the circle. (The book prints 15.81 N.)",
+            "**Revolutions per minute to rad/s (book Exercise 6.7).** 1000 revolutions per minute: ω = 2π × 1000/60 = **104.7 rad/s.** The mass (0.5 g) is not needed for ω.",
+            "**Level curve (book Example 6.12).** A car goes round a flat curve of radius 250 m at 80 km/h. v = 80/3.6 = 22.22 m/s. Friction supplies the centripetal force: μmg = mv²/r, so **μ = v²/(rg)** = 493.8/(250 × 9.8) = **0.20.**",
+            "**Banked track (book Example 6.13).** A 1000 kg car goes round a banked track of radius 100 m at 30 m/s (the book's wording about 'reaction at the horizontal radius' is garbled; the radius is 100 m). N cos θ = mg and N sin θ = mv²/r. Divide: **tan θ = v²/(rg)** = 900/(100 × 10) = 0.9, so **θ = 42°.**",
+            "**Conical pendulum (book Exercise 6.2, part i).** A 0.2 kg body is whirled in a horizontal circle on a string that makes 30° with the vertical. Vertical balance: T cos 30° = mg, so **T = 0.2 × 9.8/0.866 = 2.26 N.** (Part ii of the book exercise asks for the speed but gives neither the length nor the radius, so it cannot be solved from the printed data.)"
+          ],
+          "keyPoints": [
+            "F = mv²/r = mω²r = m4π²r/T², pointing to the centre.",
+            "Level curve: μ = v²/(rg). Banked: tan θ = v²/(rg).",
+            "ω = 2π × (revolutions per minute)/60."
+          ],
+          "example": {
+            "problem": "A car rounds a level curve of radius 100 m at 72 km/h. What is the least μ needed? (g = 10)",
+            "steps": [
+              "v = 72/3.6 = 20 m/s.",
+              "μ = v²/(rg) = 400/(100 × 10) = 0.4."
+            ],
+            "answer": "0.4"
+          },
+          "exercises": [
+            {
+              "prompt": "A car goes round a banked track of radius 50 m at 20 m/s (g = 10 m/s²), with no friction needed. The banking angle is about:",
+              "options": [
+                "21.8°",
+                "51.3°",
+                "0.8°",
+                "38.7°"
+              ],
+              "correctIndex": 3,
+              "explanation": "tan θ = v²/(rg) = 400/500 = 0.8, so θ = 38.7°."
+            },
+            {
+              "prompt": "A wheel turns at 600 revolutions per minute. Its angular velocity is:",
+              "options": [
+                "10 rad/s",
+                "62.8 rad/s",
+                "3770 rad/s",
+                "31.4 rad/s"
+              ],
+              "correctIndex": 1,
+              "explanation": "ω = 2π × 600/60 = 62.8 rad/s."
+            },
+            {
+              "prompt": "A particle moves in a horizontal circle of radius 1 m with period 2 s. Its mass is 0.5 kg. The centripetal force is:",
+              "options": [
+                "2.47 N",
+                "19.7 N",
+                "4.93 N",
+                "0.79 N"
+              ],
+              "correctIndex": 2,
+              "explanation": "F = m4π²r/T² = 0.5 × 39.48 × 1/4 = 4.93 N."
+            }
+          ]
+        },
+        {
           "id": "grav",
           "title": "Gravitation",
           "body": [
@@ -1497,6 +4135,65 @@
               ],
               "correctIndex": 0,
               "explanation": "G is the universal gravitational constant."
+            }
+          ]
+        },
+        {
+          "id": "bk-g-altitude",
+          "title": "Weight and g at a height; weight on the Moon",
+          "body": [
+            "**Mass stays the same, weight changes.** Your mass is the same everywhere. Your weight is W = mg, and g gets smaller as you go higher, because g = GM/r² where r is measured from the **centre** of the Earth. At the surface g = GM/R². So **GM = gR²** (the book writes GM/Rₑ here, which is missing the square).",
+            "**Weight at a height h.** g_h = GM/(R + h)² = g × R²/(R + h)². At a height R above the surface the distance from the centre is 2R, so g is **one quarter.** A 60 kg person weighs 588 N on the ground and 147 N at that height, but the mass is still 60 kg.",
+            "**Book Example 6.11: at what altitude is g = 4.9 m/s²?** Take g = 9.8 m/s² and R = 6.4 × 10⁶ m. Then GM = gR² = 9.8 × (6.4 × 10⁶)² = 4.01 × 10¹⁴. Set GM/r² = 4.9: r² = 4.01 × 10¹⁴/4.9 = 8.19 × 10¹³, so **r = 9.05 × 10⁶ m** from the centre. The altitude is h = r − R = 9.05 × 10⁶ − 6.4 × 10⁶ = **2.65 × 10⁶ m.** (Shortcut: g is half, so r² is double, so r = R√2 = 1.414R and h = 0.414R.)",
+            "**Weight on the Moon (book Exercise 6.5).** The Moon has mass 0.0123 of the Earth's and radius 0.27 of the Earth's. Then g_moon/g_earth = 0.0123/(0.27)² = 0.0123/0.0729 = 0.169, which is about **1/6.** So an object weighs about one sixth of its Earth weight on the Moon, and g_moon = 0.169 × 9.8 = **1.7 m/s².**"
+          ],
+          "keyPoints": [
+            "GM = gR² (square the radius).",
+            "g at a height: g_h = gR²/(R + h)², distance measured from the Earth's centre.",
+            "Mass does not change with height. Weight does.",
+            "Moon: weight ratio ≈ 1/6, g ≈ 1.7 m/s²."
+          ],
+          "example": {
+            "problem": "At what height above the surface is g equal to a quarter of its surface value? (R = 6.4 × 10⁶ m)",
+            "steps": [
+              "g ∝ 1/r², so r² = 4R², r = 2R.",
+              "h = r − R = R = 6.4 × 10⁶ m."
+            ],
+            "answer": "6.4 × 10⁶ m"
+          },
+          "exercises": [
+            {
+              "prompt": "A satellite is at height R above the Earth's surface (distance 2R from the centre). Compared with its weight on the ground, its weight there is:",
+              "options": [
+                "one half",
+                "one quarter",
+                "the same",
+                "double"
+              ],
+              "correctIndex": 1,
+              "explanation": "g ∝ 1/r², and r doubles, so g and the weight fall to 1/4."
+            },
+            {
+              "prompt": "At what altitude is g equal to half its surface value? (R = 6.4 × 10⁶ m, take √2 = 1.414)",
+              "options": [
+                "6.4 × 10⁶ m",
+                "3.2 × 10⁶ m",
+                "2.65 × 10⁶ m",
+                "9.05 × 10⁶ m"
+              ],
+              "correctIndex": 2,
+              "explanation": "r² = 2R² so r = 1.414R = 9.05 × 10⁶ m. The altitude is r − R = 2.65 × 10⁶ m."
+            },
+            {
+              "prompt": "A 70 kg astronaut goes to the Moon, where g is about 1.7 m/s². Her mass there is:",
+              "options": [
+                "70 kg",
+                "11.9 kg",
+                "119 kg",
+                "700 kg"
+              ],
+              "correctIndex": 0,
+              "explanation": "Mass does not change with place. Her weight on the Moon would be 70 × 1.7 = 119 N."
             }
           ]
         },
@@ -1602,6 +4299,304 @@
               ],
               "correctIndex": 3,
               "explanation": "The last is Newton's law of universal gravitation."
+            }
+          ]
+        },
+        {
+          "id": "bk-orbital-period",
+          "title": "Orbital period and speed of a satellite",
+          "body": [
+            "**Orbital period T** is the time for one complete revolution. Distance = circumference of the orbit = 2πr, and speed = v, so **T = 2πr/v.** For an orbit at height h above the surface, **r = Rₑ + h.**",
+            "**Using v = √(GM/r):** T = 2πr/√(GM/r). Square both sides: T² = 4π²r³/(GM). So **T = 2π√(r³/GM).** This is Kepler's third law: T² is proportional to r³. The mass of the satellite does not appear: any satellite at the same radius has the same period.",
+            "**Book Example 6.7.** A satellite orbits 630 km above the Earth (Mₑ = 5.98 × 10²⁴ kg, Rₑ = 6.38 × 10⁶ m, G = 6.67 × 10⁻¹¹). r = 6.38 × 10⁶ + 0.63 × 10⁶ = 7.01 × 10⁶ m. GM = 3.989 × 10¹⁴. **v = √(GM/r) = √(5.69 × 10⁷) = 7.54 × 10³ m/s.** **T = 2π√(r³/GM) = 5839 s = 1.62 hours.**",
+            "**Speed just above the surface (book Example 6.9).** Gravity gives the centripetal force: mv²/R = mg, so **v = √(gR)** = √(9.8 × 6.4 × 10⁶) = **7.92 × 10³ m/s** (about 7.9 km/s). The period is T = 2π√(R/g) = 5077 s, about 85 minutes. A satellite at greater height moves slower and takes longer."
+          ],
+          "keyPoints": [
+            "T = 2πr/v and T = 2π√(r³/GM), with r = Rₑ + h.",
+            "Period does not depend on the satellite's mass.",
+            "Just above the surface, v = √(gR) ≈ 7.9 km/s.",
+            "Higher orbit: smaller speed, longer period."
+          ],
+          "example": {
+            "problem": "Find the speed of a satellite 630 km above the Earth. (G = 6.67 × 10⁻¹¹, Mₑ = 5.98 × 10²⁴ kg, Rₑ = 6.38 × 10⁶ m)",
+            "steps": [
+              "r = 6.38 × 10⁶ + 0.63 × 10⁶ = 7.01 × 10⁶ m.",
+              "v = √(GM/r) = √(3.989 × 10¹⁴/7.01 × 10⁶) = 7.54 × 10³ m/s."
+            ],
+            "answer": "7.54 × 10³ m/s (7.54 km/s)"
+          },
+          "exercises": [
+            {
+              "prompt": "Two satellites of different masses orbit at the same radius. Their periods are:",
+              "options": [
+                "the same",
+                "larger for the heavier one",
+                "smaller for the heavier one",
+                "larger for the lighter one"
+              ],
+              "correctIndex": 0,
+              "explanation": "T = 2π√(r³/GM) has no satellite mass in it."
+            },
+            {
+              "prompt": "A satellite is moved to an orbit with four times the radius. Its period becomes:",
+              "options": [
+                "4 times as long",
+                "16 times as long",
+                "2 times as long",
+                "8 times as long"
+              ],
+              "correctIndex": 3,
+              "explanation": "T ∝ r^(3/2), and 4^(3/2) = 8."
+            },
+            {
+              "prompt": "A satellite just above the Earth's surface (R = 6.4 × 10⁶ m, g = 9.8 m/s²) has orbital speed:",
+              "options": [
+                "11.2 × 10³ m/s",
+                "7.9 × 10³ m/s",
+                "5.6 × 10³ m/s",
+                "9.8 × 10³ m/s"
+              ],
+              "correctIndex": 1,
+              "explanation": "v = √(gR) = √(9.8 × 6.4 × 10⁶) = 7.92 × 10³ m/s."
+            }
+          ]
+        },
+        {
+          "id": "bk-sync-orbit",
+          "title": "Synchronous (parking) orbit",
+          "body": [
+            "**What it is.** A communication satellite is often placed in an orbit where it seems to **stand still above one point** on the Earth. This is called a **synchronous orbit,** a **stationary orbit,** a **geostationary orbit** or a **parking orbit.**",
+            "**Properties.** (1) The period equals the Earth's rotation period: **T = 24 h = 8.64 × 10⁴ s.** (2) It moves in the **same direction** as the Earth turns, from west to east. (3) The orbit lies in the **plane of the equator,** directly above it. (4) There is only one height that works. (5) A dish on the ground can point at it and never needs to move. It is used for television, telephone and weather satellites.",
+            "**The orbit radius (book Examples 6.8 and 6.14).** Use T = 2π√(r³/GM) and solve for r: **r = (GMT²/4π²)^(1/3).** With T = 8.64 × 10⁴ s, GM = 6.67 × 10⁻¹¹ × 5.98 × 10²⁴ = 3.989 × 10¹⁴: r = (7.54 × 10²²)^(1/3) = **4.22 × 10⁷ m.** The height above the surface is h = r − Rₑ = 4.225 × 10⁷ − 0.638 × 10⁷ = **3.59 × 10⁷ m,** about 36 000 km. That is about 6.6 Earth radii from the centre.",
+            "**The speed.** v = 2πr/T = 2π × 4.22 × 10⁷/8.64 × 10⁴ = **3.07 × 10³ m/s.** (A more exact value uses the sidereal day of 23 h 56 min, which gives h = 3.58 × 10⁷ m. The book and most exams use 24 h.)",
+            "**An orbit that is NOT synchronous (book Exercise 6.8).** A communication satellite at a height of 32 000 km: r = 6.4 × 10⁶ + 3.2 × 10⁷ = 3.84 × 10⁷ m. v = √(GM/r) = √(3.989 × 10¹⁴/3.84 × 10⁷) = **3.22 × 10³ m/s.** T = 2πr/v = 2π × 3.84 × 10⁷/3222.9 = 7.49 × 10⁴ s = **20.8 hours.** This is less than 24 hours, so the satellite would drift ahead of the Earth. It is too low to be geostationary."
+          ],
+          "keyPoints": [
+            "Synchronous orbit: T = 24 h, above the equator, west to east.",
+            "r = (GMT²/4π²)^(1/3) = 4.22 × 10⁷ m; h = r − Rₑ = 3.59 × 10⁷ m.",
+            "Speed ≈ 3.07 km/s.",
+            "Lower than this height gives a period shorter than 24 h."
+          ],
+          "example": {
+            "problem": "Find the radius of the orbit of a satellite that stays above one point on the Earth. (G = 6.67 × 10⁻¹¹, Mₑ = 5.98 × 10²⁴ kg)",
+            "steps": [
+              "T = 24 × 3600 = 8.64 × 10⁴ s.",
+              "r³ = GMT²/(4π²) = 3.989 × 10¹⁴ × 7.465 × 10⁹/39.48 = 7.54 × 10²².",
+              "r = 4.22 × 10⁷ m."
+            ],
+            "answer": "4.22 × 10⁷ m"
+          },
+          "figure": {
+            "file": "phy101-bk-sync-orbit.png",
+            "alt": "The Earth seen from above the North pole with a circular synchronous orbit of radius 6.6 Earth radii in the equatorial plane; the satellite moves in the same direction as the Earth spins.",
+            "caption": "A synchronous orbit: r = 4.22 × 10⁷ m, height 3.59 × 10⁷ m, period 24 h."
+          },
+          "exercises": [
+            {
+              "prompt": "A geostationary satellite orbits:",
+              "options": [
+                "over the poles, with period 90 minutes",
+                "in any plane, with period 12 h",
+                "in the equatorial plane, west to east, with period 24 h",
+                "in the equatorial plane, east to west, with period 24 h"
+              ],
+              "correctIndex": 2,
+              "explanation": "It must turn with the Earth: same direction, same period, and the only plane that keeps it fixed over a point is the equator."
+            },
+            {
+              "prompt": "The period of a geostationary satellite is:",
+              "options": [
+                "8.64 × 10⁴ s",
+                "3.6 × 10³ s",
+                "8.64 × 10³ s",
+                "3.15 × 10⁷ s"
+              ],
+              "correctIndex": 0,
+              "explanation": "24 hours × 3600 s = 8.64 × 10⁴ s."
+            },
+            {
+              "prompt": "A satellite at height 32 000 km above the Earth has period about 20.8 hours. Compared with the Earth's rotation it:",
+              "options": [
+                "stays above one point",
+                "goes round slower",
+                "moves in the opposite direction",
+                "goes round faster, so it is not geostationary"
+              ],
+              "correctIndex": 3,
+              "explanation": "20.8 h < 24 h, so it goes round faster than the Earth turns. A satellite must be higher (3.59 × 10⁷ m) to have a 24 h period."
+            }
+          ]
+        },
+        {
+          "id": "bk-moon-accel",
+          "title": "The Moon and centripetal acceleration",
+          "body": [
+            "**The Moon is falling around the Earth.** It moves in a nearly circular orbit, so it has centripetal acceleration **a = v²/r = 4π²r/T²,** supplied by the Earth's gravity.",
+            "**Book Example 6.10.** The Moon's period is 27.5 days (the book prints 275 days, but its working uses 27.5, and the true value is about 27.3). T = 27.5 × 24 × 3600 = 2.376 × 10⁶ s. The orbit radius is 3.8 × 10⁵ km = 3.8 × 10⁸ m. v = 2πr/T = 2π × 3.8 × 10⁸/2.376 × 10⁶ = 1.005 × 10³ m/s. So **a = v²/r = 2.66 × 10⁻³ m/s².**",
+            "**Compare with g.** The Moon is about 60 Earth radii away, and gravity follows the inverse-square law, so the acceleration at the Moon should be about g/60² = 9.8/3600 = 2.7 × 10⁻³ m/s². This matches, which is how Newton showed that the force that holds the Moon is the same gravity that makes an apple fall."
+          ],
+          "keyPoints": [
+            "a = v²/r = 4π²r/T² for any circular orbit.",
+            "Use T in seconds and r in metres.",
+            "The Moon's acceleration is about g/3600."
+          ],
+          "example": {
+            "problem": "A planet moves in a circle of radius 1.5 × 10¹¹ m with period 3.16 × 10⁷ s. Find its centripetal acceleration.",
+            "steps": [
+              "a = 4π²r/T² = 39.48 × 1.5 × 10¹¹/(3.16 × 10⁷)².",
+              "= 5.92 × 10¹²/9.99 × 10¹⁴ = 5.9 × 10⁻³ m/s²."
+            ],
+            "answer": "5.9 × 10⁻³ m/s²"
+          },
+          "exercises": [
+            {
+              "prompt": "The Moon's centripetal acceleration is about 2.7 × 10⁻³ m/s². Compared with g = 9.8 m/s², it is about:",
+              "options": [
+                "1/60 of g",
+                "1/3600 of g",
+                "1/6 of g",
+                "equal to g"
+              ],
+              "correctIndex": 1,
+              "explanation": "9.8/(2.7 × 10⁻³) = 3600, which is 60²."
+            },
+            {
+              "prompt": "A satellite has a period of 5400 s in an orbit of radius 6.9 × 10⁶ m. Its centripetal acceleration is:",
+              "options": [
+                "0.93 m/s²",
+                "9.8 m/s²",
+                "9.34 m/s²",
+                "1.7 m/s²"
+              ],
+              "correctIndex": 2,
+              "explanation": "a = 4π²r/T² = 39.48 × 6.9 × 10⁶/(5400)² = 9.34 m/s²."
+            },
+            {
+              "prompt": "If T is mistakenly used in days instead of seconds in a = 4π²r/T², the answer will be:",
+              "options": [
+                "wrong by a huge factor",
+                "slightly too small",
+                "correct if r is in km",
+                "the same"
+              ],
+              "correctIndex": 0,
+              "explanation": "One day is 86 400 s, so T² is off by a factor of about 7.5 × 10⁹."
+            }
+          ]
+        },
+        {
+          "id": "bk-vertical-circle",
+          "title": "Motion in a vertical circle",
+          "body": [
+            "**Speed changes in a vertical circle,** because gravity speeds the object up on the way down and slows it down on the way up. The tension is also different at different points.",
+            "**Tension at the lowest point:** the string pulls up, the weight pulls down, and the net force points up to the centre: **T − mg = mv²/r,** so **T = mg + mv²/r.** This is the **largest** tension, so a string that is slowly spun faster will break at the **lowest point.** At the highest point the net force towards the centre is T + mg = mv²/r, so T = mv²/r − mg, which is smaller.",
+            "**Book Exercise 6.3.** A 0.5 kg object on a 0.5 m string (breaking tension 20 N) is whirled in a vertical circle, with the axis 1.0 m above the ground. At the lowest point: 20 − 0.5 × 9.8 = 0.5 × ω² × 0.5, so ω² = 60.4 and **ω = 7.8 rad/s.** (With g = 10 the answer is 7.75 rad/s, which the book rounds to 7.7.) The speed is v = ωr = 3.89 m/s, horizontal. The lowest point is 1.0 − 0.5 = 0.5 m above the ground, so the fall time is t = √(2 × 0.5/9.8) = 0.32 s and it lands **x = 3.89 × 0.32 = 1.24 m** away (the book says 1.21 m).",
+            "**Book Exercise 6.4.** A pebble of mass m on a string of length L is released from rest with the string horizontal. At the lowest point it has fallen a height L. Energy: **kinetic energy = mgL.** Then ½mv² = mgL, so **v = √(2gL)** (the book prints √2 m/s, which is missing g and L). Acceleration (towards the centre, up): a = v²/L = **2g.** Tension: T − mg = mv²/L = 2mg, so **T = 3mg.**"
+          ],
+          "keyPoints": [
+            "Lowest point: T = mg + mv²/r. Highest point: T = mv²/r − mg.",
+            "The string breaks where the tension is greatest: the lowest point.",
+            "Swinging down a height L from rest: v = √(2gL), a = 2g, T = 3mg."
+          ],
+          "example": {
+            "problem": "A 2 kg stone swings on a 1 m string. At the lowest point its speed is 4 m/s. Find the tension. (g = 10)",
+            "steps": [
+              "T − mg = mv²/r.",
+              "T = 2 × 10 + 2 × 16/1 = 52 N."
+            ],
+            "answer": "52 N"
+          },
+          "exercises": [
+            {
+              "prompt": "A stone is whirled in a vertical circle on a string. Where is the tension greatest?",
+              "options": [
+                "At the highest point",
+                "Level with the centre",
+                "It is the same everywhere",
+                "At the lowest point"
+              ],
+              "correctIndex": 3,
+              "explanation": "At the lowest point T = mg + mv²/r, both terms add."
+            },
+            {
+              "prompt": "A pebble is released from rest with its string horizontal. At the lowest point the tension is:",
+              "options": [
+                "mg",
+                "3mg",
+                "2mg",
+                "mg/3"
+              ],
+              "correctIndex": 1,
+              "explanation": "v² = 2gL, so T = mg + mv²/L = mg + 2mg = 3mg."
+            },
+            {
+              "prompt": "A 1 kg mass swings on a 2 m string. At the lowest point the speed is 4 m/s. The tension is: (g = 10 m/s²)",
+              "options": [
+                "8 N",
+                "10 N",
+                "18 N",
+                "26 N"
+              ],
+              "correctIndex": 2,
+              "explanation": "T = mg + mv²/r = 10 + 16/2 = 18 N."
+            }
+          ]
+        },
+        {
+          "id": "bk-escape",
+          "title": "Escape velocity",
+          "body": [
+            "**Escape velocity** is the minimum speed an object must be given at the surface of a planet so that it can go off to infinity and never fall back (ignoring air resistance). It is the speed at which the kinetic energy equals the energy needed to climb out: ½mv² = GMm/R.",
+            "**Formula.** **vₑ = √(2GM/R) = √(2gR).** For the Earth: vₑ = √(2 × 9.8 × 6.4 × 10⁶) = 1.12 × 10⁴ m/s = **11.2 km/s.** It is **√2 = 1.414 times** the orbital speed just above the surface (7.92 km/s).",
+            "**In km/h (book Exercise 6.9c).** 11 200 m/s × 3.6 = 40 320 km/h, about **4.0 × 10⁴ km/h.**",
+            "**What a rocket meets on the way up** (book Exercise 6.9b): air resistance (drag) and heating in the atmosphere, g getting smaller with height, the Earth's rotation, the pull of the Moon and Sun, the cold and vacuum of space, radiation and small meteoroids."
+          ],
+          "keyPoints": [
+            "Escape velocity vₑ = √(2GM/R) = √(2gR); for Earth about 11.2 km/s.",
+            "vₑ = √2 × (orbital speed near the surface).",
+            "Multiply m/s by 3.6 to get km/h."
+          ],
+          "example": {
+            "problem": "Find the escape velocity from a planet with g = 4 m/s² and radius 3 × 10⁶ m.",
+            "steps": [
+              "vₑ = √(2gR) = √(2 × 4 × 3 × 10⁶).",
+              "= √(2.4 × 10⁷) = 4.9 × 10³ m/s."
+            ],
+            "answer": "4.9 km/s"
+          },
+          "exercises": [
+            {
+              "prompt": "The escape velocity from the Earth is about:",
+              "options": [
+                "11.2 km/s",
+                "7.9 km/s",
+                "3.1 km/s",
+                "40 km/s"
+              ],
+              "correctIndex": 0,
+              "explanation": "vₑ = √(2gR) = √(2 × 9.8 × 6.4 × 10⁶) = 11.2 km/s."
+            },
+            {
+              "prompt": "Compared with the speed of a satellite orbiting just above the surface, the escape velocity is:",
+              "options": [
+                "2 times larger",
+                "the same",
+                "half as large",
+                "√2 times larger"
+              ],
+              "correctIndex": 3,
+              "explanation": "vₑ = √(2gR) and v_orbit = √(gR), so the ratio is √2."
+            },
+            {
+              "prompt": "An escape velocity of 11.2 km/s is, in km/h, about:",
+              "options": [
+                "4.0 × 10³ km/h",
+                "4.0 × 10⁴ km/h",
+                "1.1 × 10⁴ km/h",
+                "3.1 km/h"
+              ],
+              "correctIndex": 1,
+              "explanation": "11.2 × 1000 × 3.6 = 40 320 km/h."
             }
           ]
         }
@@ -1851,6 +4846,124 @@
               ],
               "correctIndex": 1,
               "explanation": "The area falls to 1/9, so the speed rises 9 times."
+            }
+          ]
+        },
+        {
+          "id": "bk-rot-gyration",
+          "title": "Radius of gyration: rod about its end and a hoop",
+          "body": [
+            "Remember **I = MK²** defines the radius of gyration K. So **K = √(I/M).** The value of I depends on the axis chosen.",
+            "**Uniform rod about an axis through one end, perpendicular to the rod:** **I = ⅓ML².** This is bigger than the centre value (1/12)ML² because the mass is further from the axis.",
+            "**A thin hoop** of radius R has I = MR², so K² = I/M = R² and **K = R.** All the mass of a hoop is at the same distance R from the axis, so the radius of gyration is the radius itself."
+          ],
+          "keyPoints": [
+            "Rod about its end: I = ⅓ML², so K = L/√3.",
+            "Rod about its centre: I = (1/12)ML², K = L/√12.",
+            "Hoop: K = R."
+          ],
+          "example": {
+            "problem": "Find the radius of gyration of a uniform rod of mass 35 kg and length 5 m about an axis through one end, perpendicular to the rod.",
+            "steps": [
+              "I = ⅓ML² = ⅓ × 35 × 5² = 291.67 kg·m².",
+              "K² = I/M = 291.67/35 = 8.333 m².",
+              "K = √8.333 = 2.89 m."
+            ],
+            "answer": "2.89 m"
+          },
+          "exercises": [
+            {
+              "prompt": "A uniform rod of mass 3 kg and length 2 m rotates about one end. Its moment of inertia is:",
+              "options": [
+                "1 kg·m²",
+                "2 kg·m²",
+                "12 kg·m²",
+                "4 kg·m²"
+              ],
+              "correctIndex": 3,
+              "explanation": "I = ⅓ML² = ⅓ × 3 × 4 = 4 kg·m²."
+            },
+            {
+              "prompt": "The radius of gyration of a thin hoop of radius R is:",
+              "options": [
+                "R",
+                "R/2",
+                "R/√2",
+                "R√2"
+              ],
+              "correctIndex": 0,
+              "explanation": "I = MR² = MK², so K = R."
+            },
+            {
+              "prompt": "A uniform rod of length 6 m is turned about one end. Its radius of gyration is:",
+              "options": [
+                "1.73 m",
+                "3.46 m",
+                "2.00 m",
+                "6.00 m"
+              ],
+              "correctIndex": 1,
+              "explanation": "K = L/√3 = 6/1.732 = 3.46 m."
+            }
+          ]
+        },
+        {
+          "id": "bk-rot-angular-kin",
+          "title": "Angular acceleration on a circular track",
+          "body": [
+            "For constant angular acceleration α from rest, the circular version of the equations of motion is: **θ = ½αt²** and **ω² = 2αθ** (ω = αt). The linear and angular quantities are linked by s = rθ, v = rω and **a_t = rα.**",
+            "A body speeding up on a circle has two accelerations. The **tangential acceleration a_t = rα** changes the speed. The **radial (centripetal) acceleration a_c = ω²r** changes the direction. They are at right angles, so the **total acceleration** is **a = √(a_t² + a_c²).**",
+            "Remember that α is in **rad/s²** and a lap is **2π radians.** The book's answer to part (b) gives a unit of rad/s for an acceleration, which cannot be right: the answer must be in m/s²."
+          ],
+          "keyPoints": [
+            "θ = ½αt²; ω² = 2αθ; one lap = 2π rad.",
+            "a_t = rα (speed); a_c = ω²r (direction).",
+            "Total a = √(a_t² + a_c²)."
+          ],
+          "example": {
+            "problem": "A car on a circular track of radius 0.30 km accelerates from rest with a constant angular acceleration of 5 × 10⁻³ rad/s². (a) How long does one lap take? (b) Find the total acceleration after half a lap.",
+            "steps": [
+              "r = 300 m, α = 5 × 10⁻³ rad/s².",
+              "(a) One lap: θ = 2π = ½αt², so t = √(4π/α) = √(12.566/0.005) = 50.1 s.",
+              "(b) Half a lap: θ = π, so ω² = 2αθ = 2 × 0.005 × π = 0.0314 rad²/s².",
+              "a_c = ω²r = 0.0314 × 300 = 9.42 m/s². a_t = αr = 0.005 × 300 = 1.5 m/s².",
+              "a = √(9.42² + 1.5²) = 9.54 m/s²."
+            ],
+            "answer": "(a) 50.1 s; (b) 9.54 m/s²"
+          },
+          "exercises": [
+            {
+              "prompt": "A wheel starts from rest with α = 2 rad/s². Its angular speed after 5 s is:",
+              "options": [
+                "25 rad/s",
+                "2.5 rad/s",
+                "10 rad/s",
+                "7 rad/s"
+              ],
+              "correctIndex": 2,
+              "explanation": "ω = αt = 2 × 5 = 10 rad/s."
+            },
+            {
+              "prompt": "A point 2 m from the axis of a wheel with α = 3 rad/s² has tangential acceleration:",
+              "options": [
+                "1.5 m/s²",
+                "3 m/s²",
+                "18 m/s²",
+                "6 m/s²"
+              ],
+              "correctIndex": 3,
+              "explanation": "a_t = rα = 2 × 3 = 6 m/s²."
+            },
+            {
+              "prompt": "A point 0.5 m from the axis moves with ω = 10 rad/s. Its radial acceleration is:",
+              "options": [
+                "50 m/s²",
+                "5 m/s²",
+                "20 m/s²",
+                "500 m/s²"
+              ],
+              "correctIndex": 0,
+              "explanation": "a_c = ω²r = 100 × 0.5 = 50 m/s²."
             }
           ]
         }

@@ -13,6 +13,8 @@ import Practice from './pages/Practice.jsx'
 import Test from './pages/Test.jsx'
 import Results from './pages/Results.jsx'
 import Account from './pages/Account.jsx'
+import DailyChallenge from './pages/DailyChallenge.jsx'
+import Achievements from './pages/Achievements.jsx'
 import AppHeader from './components/AppHeader.jsx'
 
 // Admin code is only downloaded when an admin opens the page, so students never carry it.
@@ -88,6 +90,8 @@ export default function App() {
       <Route path="/course/:code/practice/:topicId" element={<RequireAuth><Practice /></RequireAuth>} />
       <Route path="/course/:code/test" element={<RequireAuth><Test /></RequireAuth>} />
       <Route path="/results" element={<RequireAuth><Results /></RequireAuth>} />
+      <Route path="/daily" element={<RequireAuth><DailyChallenge /></RequireAuth>} />
+      <Route path="/achievements" element={<RequireAuth><Achievements /></RequireAuth>} />
       <Route path="/account" element={<RequireAuth><Account /></RequireAuth>} />
       <Route
         path="/admin"

@@ -1,5 +1,5 @@
 // Admin-only helpers. Everything here is protected twice: the Firestore rules only let admins
-// read other students' profiles, and the server functions refuse anyone who is not an admin.
+// read other students' profiles, and the admin API (api/admin.js) refuses anyone who is not an admin.
 
 import { collection, doc, getDoc, getDocs, limit, orderBy, query } from 'firebase/firestore'
 import { db } from './firebase.js'
@@ -36,13 +36,35 @@ export async function loadAdminLog() {
   })
 }
 
+/** Calls the admin API on this site (api/admin.js). Sends the login token so the server knows who is asking. */
 async function call(name, data) {
   const s = seam()
   if (s) return s[name] ? s[name](data) : { admin: false }
-  const [{ getFunctions, httpsCallable }, { default: app }] = await Promise.all([import('firebase/functions'), import('./firebase.js')])
-  const fn = httpsCallable(getFunctions(app, 'us-central1'), name)
-  const res = await fn(data)
-  return res.data
+  const [{ auth }] = await Promise.all([import('./firebase.js')])
+  const me = auth.currentUser
+  if (!me) throw Object.assign(new Error('Please log in again.'), { code: 'unauthenticated' })
+  const token = await me.getIdToken()
+  let res
+  try {
+    res = await fetch('/api/admin', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+      body: JSON.stringify({ action: name, ...data })
+    })
+  } catch {
+    throw Object.assign(new Error('offline'), { code: 'unavailable' })
+  }
+  let body = null
+  try {
+    body = await res.json()
+  } catch {
+    /* not JSON: the admin API is not on this site (for example, a local test server) */
+  }
+  if (!res.ok) {
+    const e = (body && body.error) || {}
+    throw Object.assign(new Error(e.message || 'Request failed'), { code: e.code || (res.status === 404 ? 'not-deployed' : 'internal') })
+  }
+  return body
 }
 
 /**
@@ -71,8 +93,10 @@ export async function claimAdminIfListed(uid) {
   return false
 }
 
-export const adminResetPassword = (uid, newPassword) => call('adminResetPassword', { uid, newPassword })
-export const adminSetDisabled = (uid, disabled) => call('adminSetDisabled', { uid, disabled })
+export const adminResetPassword = (uid, newPassword) => call('resetPassword', { uid, newPassword })
+export const adminSetDisabled = (uid, disabled) => call('setDisabled', { uid, disabled })
+export const adminDeleteAccount = (uid, confirm) => call('deleteAccount', { uid, confirm })
+export const adminSetPlan = (uid, plan, days) => call('setPlan', { uid, plan, days })
 
 /** A readable one-time password with no look-alike characters (no 0/O, 1/l/I). */
 export function generateTempPassword() {
@@ -94,8 +118,16 @@ export function friendlyAdminError(err) {
   const code = err && err.code ? String(err.code).replace('functions/', '') : ''
   if (code === 'permission-denied') return 'Your account is not set up as an admin.'
   if (code === 'unauthenticated') return 'Please log in again.'
-  if (code === 'not-found' && err.message && /function/i.test(err.message)) return 'The admin tools are not switched on yet. Finish the setup guide first.'
+  if (code === 'not-deployed') return 'The admin tools are not switched on yet. Finish the setup guide first.'
+  if (code === 'not-configured') return err.message
   if (code === 'unavailable' || code === 'network-request-failed') return 'No internet connection. Try again.'
   if (err && err.message && ['invalid-argument', 'failed-precondition', 'not-found'].includes(code)) return err.message
   return 'Something went wrong. Please try again.'
+}
+
+/** Is this profile on the paid plan right now? A paid plan with an end date drops back to free by itself. */
+export function isPaidProfile(profile) {
+  if (!profile || profile.plan !== 'paid') return false
+  if (!profile.planUntil) return true
+  return Date.parse(profile.planUntil) > Date.now()
 }
