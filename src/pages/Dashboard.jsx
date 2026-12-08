@@ -39,6 +39,25 @@ function greeting() {
   return h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening'
 }
 
+const DEPT_KEY = 'fc_dept_prompt_dismissed'
+function DepartmentPrompt({ profile }) {
+  const [hidden, setHidden] = useState(() => {
+    try { return localStorage.getItem(DEPT_KEY) === '1' } catch { return false }
+  })
+  if (hidden || !profile || profile.department) return null
+  function dismiss() {
+    try { localStorage.setItem(DEPT_KEY, '1') } catch { /* storage unavailable: it will show again next visit */ }
+    setHidden(true)
+  }
+  return (
+    <div className="bg-cobalt-pale border border-cobalt/15 rounded-xl px-4 py-3 mb-5 flex flex-wrap items-center gap-x-4 gap-y-2" data-testid="dept-prompt">
+      <span className="text-sm flex-1 min-w-[200px]">Tell us your department. It's optional and never changes your courses.</span>
+      <Link to="/account" className="press text-sm font-medium text-cobalt px-2 py-2" data-testid="dept-prompt-add">Add it</Link>
+      <button onClick={dismiss} className="press text-sm text-graphite/55 px-2 py-2" aria-label="Hide this message">Not now</button>
+    </div>
+  )
+}
+
 export default function Dashboard() {
   const { user, profile, isAdmin } = useAuth()
 
@@ -169,6 +188,7 @@ export default function Dashboard() {
       </div>
 
       <MotionNotice />
+      <DepartmentPrompt profile={profile} />
 
       {/* Headline stats */}
       <section className="grid gap-4 md:grid-cols-[1.3fr_1fr_1fr] mb-4">
