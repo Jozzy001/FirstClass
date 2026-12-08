@@ -48,5 +48,5 @@ export const formatNaira = (n) => `₦${Number(n).toLocaleString('en-NG')}`
 export function describeDays(days) {
   if (days >= 330) return 'a full year'
   const months = Math.round(days / 30)
-  return months >= 2 ? `about ${months} months` : `${days} days`
+  return months >= 2 ? `${months} months` : `${days} days`
 }

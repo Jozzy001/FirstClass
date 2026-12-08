@@ -3,9 +3,10 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext.jsx'
 import { isPaidProfile } from '../lib/admin.js'
 import { PAYWALL_ON } from '../data/plans.js'
-import { describeDays, formatNaira, friendlyPayError, payQuote, payStart } from '../lib/pay.js'
+import { formatNaira, friendlyPayError, payQuote, payStart } from '../lib/pay.js'
 import { whatsappLink, SUPPORT_PHONE_DISPLAY } from '../lib/support.js'
 import { BANK, bankReady } from '../data/bank.js'
+import PriceTag from '../components/PriceTag.jsx'
 
 const fmtDate = (iso) => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
 
@@ -81,11 +82,8 @@ export default function Unlock() {
 
         {quote.state === 'ready' && (
           <>
-            <div className="flex items-baseline gap-2 mb-1">
-              <span className="font-display text-3xl font-bold" data-testid="unlock-price">{formatNaira(quote.priceNgn)}</span>
-              <span className="text-sm text-graphite/60">for {describeDays(quote.days)}</span>
-            </div>
-            <p className="text-xs text-graphite/55 mb-4">One payment, no subscription. It does not renew by itself.{paid && ' Paying again adds more time on top of what you have left.'}</p>
+            <PriceTag price={quote.priceNgn} days={quote.days} testid="unlock-price" />
+            <p className="text-xs text-graphite/55 mt-2 mb-4">One payment, no subscription. It does not renew by itself.{paid && ' Paying again adds more time on top of what you have left.'}</p>
             <button onClick={pay} disabled={busy} className="press w-full bg-flame text-white py-3.5 rounded font-medium text-sm disabled:opacity-60" data-testid="unlock-pay">
               {busy ? 'Opening payment…' : paid ? 'Add another semester' : `Pay ${formatNaira(quote.priceNgn)} with Paystack`}
             </button>
@@ -95,11 +93,8 @@ export default function Unlock() {
 
         {quote.state === 'off' && bankReady() && (
           <div data-testid="unlock-transfer">
-            <div className="flex items-baseline gap-2 mb-1">
-              <span className="font-display text-3xl font-bold" data-testid="unlock-price">{formatNaira(BANK.PRICE_NGN)}</span>
-              <span className="text-sm text-graphite/60">for {describeDays(BANK.DAYS)}</span>
-            </div>
-            <p className="text-xs text-graphite/55 mb-4">One payment, no subscription. It does not renew by itself.</p>
+            <PriceTag testid="unlock-price" />
+            <p className="text-xs text-graphite/55 mt-2 mb-4">One payment, no subscription. It does not renew by itself.</p>
             <div className="rounded-lg border border-line bg-paper px-4 py-3 text-sm mb-4" data-testid="bank-details">
               <div className="text-xs text-graphite/55 mb-1">Send {formatNaira(BANK.PRICE_NGN)} by bank transfer to</div>
               <div className="font-mono text-lg font-semibold tracking-wide select-all" data-testid="bank-number">{BANK.ACCOUNT_NUMBER}</div>
@@ -110,7 +105,7 @@ export default function Unlock() {
             <ol className="text-sm text-graphite/75 space-y-1.5 mb-4 list-decimal pl-5">
               <li>Make the transfer from your bank app.</li>
               <li>Send your receipt to <span className="font-medium">{SUPPORT_PHONE_DISPLAY}</span> on WhatsApp. The green button below does it for you.</li>
-              <li>We confirm it and unlock your account, usually within a few hours.</li>
+              <li>Your account usually unlocks within a few minutes.</li>
             </ol>
             <a href={whatsappLink(`Hello, I have paid ${formatNaira(BANK.PRICE_NGN)} for FirstClass. My username is ${profile?.username || ''} and my phone number is ${profile?.phoneNumber || ''}. Here is my payment screenshot.`)} target="_blank" rel="noopener noreferrer" className="press block text-center bg-mint text-white py-3.5 rounded font-medium text-sm" data-testid="unlock-paid-whatsapp">
               I have paid: send screenshot on WhatsApp

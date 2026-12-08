@@ -5,7 +5,8 @@ export const BANK = {
   ACCOUNT_NUMBER: '8168334155',          // e.g. '0123456789' (10 digits)
   ACCOUNT_NAME: 'Odiase Joshua Osahenrumwen',            // exactly as your bank shows it
   BANK_NAME: 'OPay',               // e.g. 'Moniepoint' or 'OPay'
-  PRICE_NGN: 2500,             // price of one semester, in naira
+  PRICE_NGN: 2500,             // the price students pay
+  WAS_PRICE_NGN: 5000,         // crossed-out "old price" for the offer. Set to 0 to hide it. Only keep it if you really will charge this later
   DAYS: 150                    // how long one payment lasts (150 days is about one semester)
 }
 
