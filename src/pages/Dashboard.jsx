@@ -1,7 +1,9 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext.jsx'
+import { hasFullAccess, topicLocked } from '../data/plans.js'
 import { getCourse } from '../data/courseData.js'
+import { programmeEntry } from '../data/programmes.js'
 import { getCourseProgress } from '../lib/progress.js'
 import { topicHasLesson } from '../lib/lessons.js'
 import { reducedMotion, useCountUp } from '../lib/useMotion.js'
@@ -38,7 +40,7 @@ function greeting() {
 }
 
 export default function Dashboard() {
-  const { user, profile } = useAuth()
+  const { user, profile, isAdmin } = useAuth()
 
   const data = useMemo(() => {
     const scores = getCourseScores()
@@ -51,7 +53,8 @@ export default function Dashboard() {
     const myCodes = profile?.courses || []
     const courses = myCodes.map((code) => {
       const course = getCourse(code)
-      if (!course) return { code, ready: false }
+      const own = programmeEntry(profile?.programme, code) // this department's own title and units, if it has them
+      if (!course) return { code, ready: false, title: own?.title }
       const topics = course.topics
       const progress = getCourseProgress(course)
       const next = progress.nextTopic
@@ -59,8 +62,8 @@ export default function Dashboard() {
       return {
         code,
         ready: true,
-        title: course.title,
-        creditUnits: course.creditUnits,
+        title: own?.title || course.title,
+        creditUnits: own?.units ?? course.creditUnits,
         total: progress.total,
         covered: progress.done,
         pct: progress.pct,
@@ -149,8 +152,8 @@ export default function Dashboard() {
       label: 'Start here',
       title: c.next ? c.next.title : c.title,
       sub: c.code,
-      to: c.next ? `/course/${c.code}/read/${c.next.id}` : `/course/${c.code}`,
-      cta: 'Start reading'
+      to: c.next && !topicLocked(c.next, profile, isAdmin) ? `/course/${c.code}/read/${c.next.id}` : `/course/${c.code}`,
+      cta: c.next && topicLocked(c.next, profile, isAdmin) ? 'See your topics' : 'Start reading'
     }
   }
 
@@ -379,10 +382,13 @@ function Ring({ pct, hit }) {
 }
 
 function CourseProgressCard({ c, index = 0 }) {
+  const { profile, isAdmin } = useAuth()
+  const full = hasFullAccess(profile, isAdmin)
   if (!c.ready) {
     return (
       <div className="bg-white border border-line rounded-xl p-5 opacity-70">
-        <div className="font-mono text-xs text-cobalt-deep font-medium mb-2">{c.code}</div>
+        <div className="font-mono text-xs text-cobalt-deep font-medium mb-2">{String(c.code).split('~')[0]}</div>
+        {c.title && <div className="text-sm font-medium mb-1">{c.title}</div>}
         <div className="text-sm text-graphite/60">Notes and questions for this course are coming soon.</div>
       </div>
     )
@@ -413,13 +419,13 @@ function CourseProgressCard({ c, index = 0 }) {
 
       <div className="mt-auto flex gap-2">
         <Link
-          to={c.next ? `/course/${c.code}/read/${c.next.id}` : `/course/${c.code}`}
+          to={c.next && !topicLocked(c.next, profile, isAdmin) ? `/course/${c.code}/read/${c.next.id}` : c.next ? `/unlock?course=${encodeURIComponent(c.code)}` : `/course/${c.code}`}
           className="press flex-1 text-center text-[13px] font-medium bg-cobalt text-white py-2.5 rounded"
         >
-          {c.covered === 0 ? 'Start' : c.next ? 'Continue' : 'Revise'}
+          {c.covered === 0 ? 'Start' : c.next ? (topicLocked(c.next, profile, isAdmin) ? 'Unlock' : 'Continue') : 'Revise'}
         </Link>
-        <Link to={`/course/${c.code}/test`} className="press flex-1 text-center text-[13px] font-medium border border-line py-2.5 rounded hover:border-cobalt">
-          {c.draft ? 'Resume test' : c.last ? 'Retake test' : 'Take test'}
+        <Link to={full ? `/course/${c.code}/test` : `/unlock?course=${encodeURIComponent(c.code)}&why=test`} className="press flex-1 text-center text-[13px] font-medium border border-line py-2.5 rounded hover:border-cobalt">
+          {!full ? '🔒 Test' : c.draft ? 'Resume test' : c.last ? 'Retake test' : 'Take test'}
         </Link>
       </div>
     </div>

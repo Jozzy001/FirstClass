@@ -39,12 +39,21 @@ service cloud.firestore {
 
     match /users/{uid} {
       allow read: if request.auth != null && (request.auth.uid == uid || isAdmin());
-      allow write: if request.auth != null && request.auth.uid == uid;
+      allow create: if request.auth != null && request.auth.uid == uid
+        && !request.resource.data.keys().hasAny(['plan', 'planUntil', 'planSetAt', 'disabled']);
+      allow update: if request.auth != null && request.auth.uid == uid
+        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['plan', 'planUntil', 'planSetAt', 'disabled']);
+      allow delete: if false;
     }
 
     match /admins/{uid} {
       allow get: if request.auth != null && request.auth.uid == uid;
       allow list, write: if false;
+    }
+
+    match /payments/{ref} {
+      allow read: if isAdmin();
+      allow write: if false;
     }
 
     match /adminLog/{id} {

@@ -56,6 +56,12 @@ export default function Admin() {
       for (const c of s.courses || []) courseCount[c] = (courseCount[c] || 0) + 1
     }
     const top = Object.entries(courseCount).sort((a, b) => b[1] - a[1]).slice(0, 8)
+    const deptCount = {}
+    for (const s of students) {
+      const d = (s.department || '').trim()
+      if (d) deptCount[d.toLowerCase()] = { name: deptCount[d.toLowerCase()]?.name || d, n: (deptCount[d.toLowerCase()]?.n || 0) + 1 }
+    }
+    const depts = Object.values(deptCount).sort((a, b) => b.n - a.n).slice(0, 8)
     return {
       total: students.length,
       new7: students.filter((s) => within(s.createdAt, 7)).length,
@@ -63,7 +69,8 @@ export default function Admin() {
       tests,
       blocked: students.filter((s) => s.disabled).length,
       paid: students.filter(isPaidProfile).length,
-      top
+      top,
+      depts
     }
   }, [students])
 
@@ -77,6 +84,7 @@ export default function Admin() {
       (s) =>
         (s.username || '').toLowerCase().includes(needle) ||
         (s.email || '').toLowerCase().includes(needle) ||
+        (s.department || '').toLowerCase().includes(needle) ||
         (digits &&
           (String(s.phoneNumber || '').replace(/\D/g, '').includes(digits) ||
             normalizePhone(s.phoneNumber).includes(digits) ||
@@ -128,6 +136,20 @@ export default function Admin() {
             </section>
           )}
 
+          {stats.depts.length > 0 && (
+            <section className="bg-white border border-line rounded-2xl p-5 sm:p-6 mb-6" data-testid="admin-depts">
+              <h2 className="font-display text-base font-semibold mb-3">Departments students entered</h2>
+              <ul className="text-sm grid sm:grid-cols-2 gap-x-8">
+                {stats.depts.map((d) => (
+                  <li key={d.name} className="flex justify-between border-b border-line/60 py-1.5">
+                    <span className="truncate pr-3">{d.name}</span>
+                    <span className="font-mono text-xs">{d.n}</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
           <section className="bg-white border border-line rounded-2xl overflow-hidden mb-6">
             <div className="p-4 sm:p-5 border-b border-line">
               <label className="block">
@@ -136,7 +158,7 @@ export default function Admin() {
                   type="search"
                   value={q}
                   onChange={(e) => setQ(e.target.value)}
-                  placeholder="Search by name, phone number or email"
+                  placeholder="Search by name, phone number, email or department"
                   className="w-full border border-line rounded px-3.5 py-2.5 text-sm focus:outline-none focus:border-cobalt"
                   data-testid="admin-search"
                 />
@@ -193,7 +215,8 @@ export default function Admin() {
                     <li key={l.id} className="py-2 flex flex-wrap justify-between gap-x-4">
                       <span>
                         <span className="font-medium">{l.action}</span> for {target ? target.username : l.targetName || l.target}
-                        <span className="text-graphite/50"> by {by ? by.username : 'admin'}</span>
+                        {l.amountNgn ? <span className="text-graphite/70"> (₦{Number(l.amountNgn).toLocaleString('en-NG')})</span> : null}
+                        <span className="text-graphite/50"> by {l.by === 'paystack' ? 'Paystack' : by ? by.username : 'admin'}</span>
                       </span>
                       <span className="text-xs text-graphite/50">{l.at ? new Date(l.at).toLocaleString('en-GB') : ''}</span>
                     </li>
@@ -219,7 +242,7 @@ function Stat({ label, value, id }) {
 
 function StudentPanel({ s, onChange, onLog, onDeleted }) {
   const [mode, setMode] = useState(null) // null | 'reset' | 'block' | 'plan' | 'delete'
-  const [days, setDays] = useState('') // '' = no end date
+  const [days, setDays] = useState('150') // default one semester; '' = no end date
   const [typed, setTyped] = useState('')
   const [pw, setPw] = useState('')
   const [busy, setBusy] = useState(false)
@@ -307,6 +330,7 @@ function StudentPanel({ s, onChange, onLog, onDeleted }) {
         <Row k="Phone" v={s.phoneNumber} />
         <Row k="Email" v={s.email || 'not given'} />
         <Row k="Faculty" v={s.faculty} />
+        <Row k="Department" v={s.department} />
         <Row k="Joined" v={fmtDate(s.createdAt)} />
         <Row k="Last active" v={ago(lastActive(s))} />
         <Row k="Courses" v={(s.courses || []).join(', ') || 'none yet'} />
@@ -389,6 +413,7 @@ function StudentPanel({ s, onChange, onLog, onDeleted }) {
             <label className="block mt-3">
               <span className="text-xs text-graphite/60 block mb-1">For how long?</span>
               <select value={days} onChange={(e) => setDays(e.target.value)} className="border border-line rounded px-3 py-2 text-sm bg-white" data-testid="plan-days">
+                <option value="150">1 semester (150 days)</option>
                 <option value="">No end date</option>
                 <option value="30">30 days</option>
                 <option value="90">90 days</option>

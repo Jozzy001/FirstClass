@@ -91,6 +91,16 @@ const META = {
     contentFrom: 'CHM101',
     topics: ['redox-electrochemistry', 'acids-bases', 'colligative-properties', 'chemical-equilibrium', 'nuclear-chemistry']
   },
+  // Life Sciences, Engineering and Industrial Physics call General Chemistry II "CHM102" (2 units). Same syllabus as
+  // CHM122, so it shares those five topics. If the CHM102 outline also has organic chemistry, that part is still to come.
+  CHM102: {
+    code: 'CHM102',
+    title: 'General Chemistry II',
+    faculty: 'Sciences',
+    creditUnits: 2, // UNIBEN Kofa portal and Industrial Physics outline
+    contentFrom: 'CHM101',
+    topics: ['redox-electrochemistry', 'acids-bases', 'colligative-properties', 'chemical-equilibrium', 'nuclear-chemistry']
+  },
   CHM107: {
     code: 'CHM107',
     title: 'General Chemistry Practical I',
@@ -105,9 +115,9 @@ const META = {
   },
   MTH103: {
     code: 'MTH103',
-    title: 'Vectors, Geometry and Dynamics',
+    title: 'Elementary Mathematics III (Vectors, Geometry and Dynamics)',
     faculty: 'Sciences',
-    // creditUnits intentionally not set yet: excluded from CGPA until supplied
+    creditUnits: 2 // UNIBEN Industrial Mathematics and Industrial Physics 100L outlines
   },
   BOT101: {
     code: 'BOT101',
@@ -141,17 +151,27 @@ const META = {
     creditUnits: 3,
     contentFrom: 'COS101'
   },
+  // Industrial Physics lists this as COS102 "Problem Solving" (2 units, core). Industrial Mathematics uses the same
+  // code for a different course, "Introduction to Software Packages" (3 units, elective); that one has no content yet.
+  COS102: {
+    code: 'COS102',
+    title: 'Problem Solving',
+    faculty: 'Sciences',
+    creditUnits: 2 // UNIBEN Industrial Physics 100L outline. Content came from papers headed CSC 102
+  },
+  // Old code kept so accounts that already added CSC102 keep their progress; it is not listed in the catalog.
   CSC102: {
     code: 'CSC102',
-    title: 'Programming Essentials',
+    title: 'Problem Solving',
     faculty: 'Sciences',
-    // title is a placeholder; creditUnits intentionally not set yet
+    creditUnits: 2,
+    contentFrom: 'COS102'
   },
   STA112: {
     code: 'STA112',
-    title: 'Probability I',
+    title: 'Introduction to Statistics and Probability',
     faculty: 'Sciences',
-    // title is from the exam paper heading; creditUnits intentionally not set yet
+    creditUnits: 3 // UNIBEN Industrial Mathematics 100L outline. The practice papers were headed "Probability I"
   },
   GST101: {
     code: 'GST101',

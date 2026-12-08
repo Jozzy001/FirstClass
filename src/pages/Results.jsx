@@ -1,4 +1,5 @@
 import { useCountUp } from '../lib/useMotion.js'
+import { programmeEntry } from '../data/programmes.js'
 import React, { useMemo } from 'react'
 import { Link } from 'react-router-dom'
 import { getAllCourses } from '../data/courseData.js'
@@ -20,8 +21,8 @@ export default function Results() {
       .filter((c) => scores[c.code])
       .map((c) => ({
         courseCode: c.code,
-        title: c.title,
-        creditUnits: c.creditUnits,
+        title: programmeEntry(profile?.programme, c.code)?.title || c.title,
+        creditUnits: programmeEntry(profile?.programme, c.code)?.units ?? c.creditUnits,
         score: scores[c.code].latest.score,
         best: scores[c.code].best.score,
         attempts: scores[c.code].attempts
@@ -34,7 +35,7 @@ export default function Results() {
     const weak = findWeakTopics(getTopicStats()).slice(0, 6)
 
     return { tested, untested, gpa, weak, titleByCode }
-  }, [])
+  }, [profile])
 
   const { tested, untested, gpa, weak, titleByCode } = data
   const cls = classify(gpa.gpa)

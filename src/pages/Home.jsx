@@ -1,6 +1,7 @@
 import { SUPPORT_EMAIL, SUPPORT_PHONE_DISPLAY, emailLink, whatsappLink } from '../lib/support.js'
 import React, { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { PAYWALL_ON } from '../data/plans.js'
 import { getAllCourses } from '../data/courseData.js'
 import { reducedMotion, useCountUp } from '../lib/useMotion.js'
 
@@ -23,7 +24,9 @@ const FEATURES = [
 ]
 
 const FAQ = [
-  { q: 'Is it free?', a: 'Yes. Everything is free while FirstClass is new. If we add paid features later, you will be told clearly before anything changes.' },
+  { q: 'Is it free?', a: PAYWALL_ON
+      ? 'Starting is free: the first topic of every course, daily challenges, XP and badges cost nothing. To open every topic and the timed course tests, you pay once per semester. There is no subscription and nothing renews by itself.'
+      : 'Yes. Everything is free while FirstClass is new. If we add paid features later, you will be told clearly before anything changes.' },
   { q: 'Do I need an email address?', a: 'No. You sign up and log in with your phone number and a password. Email is optional.' },
   { q: 'Which devices does it work on?', a: 'Phones, tablets and computers. Open FirstClass in your browser, or add it to your home screen or desktop to use it like an app.' },
   { q: 'I forgot my password. What do I do?', a: `Message us on WhatsApp (${SUPPORT_PHONE_DISPLAY}) or email ${SUPPORT_EMAIL} with the phone number you signed up with, and we will help you get back in.` },

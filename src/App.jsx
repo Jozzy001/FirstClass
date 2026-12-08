@@ -7,6 +7,8 @@ import { useAuth } from './context/AuthContext.jsx'
 import SignUp from './pages/SignUp.jsx'
 import PickFaculty from './pages/PickFaculty.jsx'
 import AddCourses from './pages/AddCourses.jsx'
+import PickProgramme from './pages/PickProgramme.jsx'
+import { programmesFor } from './data/programmes.js'
 import CourseTopics from './pages/CourseTopics.jsx'
 import Reader from './pages/Reader.jsx'
 import Practice from './pages/Practice.jsx'
@@ -15,6 +17,9 @@ import Results from './pages/Results.jsx'
 import Account from './pages/Account.jsx'
 import DailyChallenge from './pages/DailyChallenge.jsx'
 import Achievements from './pages/Achievements.jsx'
+import Unlock from './pages/Unlock.jsx'
+import PaymentDone from './pages/PaymentDone.jsx'
+import { TopicGate, TestGate } from './components/Gates.jsx'
 import AppHeader from './components/AppHeader.jsx'
 
 // Admin code is only downloaded when an admin opens the page, so students never carry it.
@@ -66,7 +71,11 @@ function Root() {
   }
   if (profile === undefined) return <Splash />
   if (!profile?.faculty) return <Navigate to="/pick-faculty" replace />
-  if (!profile.courses?.length) return <Navigate to="/add-courses" replace />
+  if (!profile.courses?.length) {
+    // New students pick a department first when we have department lists for their faculty.
+    if (!profile.programme && programmesFor(profile.faculty).length) return <Navigate to="/pick-programme" replace />
+    return <Navigate to="/add-courses" replace />
+  }
   return <Dashboard />
 }
 
@@ -84,11 +93,14 @@ export default function App() {
       <Route path="/login" element={<Login />} />
       <Route path="/signup" element={<SignUp />} />
       <Route path="/pick-faculty" element={<RequireAuth><PickFaculty /></RequireAuth>} />
+      <Route path="/pick-programme" element={<RequireAuth><PickProgramme /></RequireAuth>} />
       <Route path="/add-courses" element={<RequireAuth><AddCourses /></RequireAuth>} />
       <Route path="/course/:code" element={<RequireAuth><CourseTopics /></RequireAuth>} />
-      <Route path="/course/:code/read/:topicId" element={<RequireAuth><Reader /></RequireAuth>} />
-      <Route path="/course/:code/practice/:topicId" element={<RequireAuth><Practice /></RequireAuth>} />
-      <Route path="/course/:code/test" element={<RequireAuth><Test /></RequireAuth>} />
+      <Route path="/course/:code/read/:topicId" element={<RequireAuth><TopicGate><Reader /></TopicGate></RequireAuth>} />
+      <Route path="/course/:code/practice/:topicId" element={<RequireAuth><TopicGate><Practice /></TopicGate></RequireAuth>} />
+      <Route path="/course/:code/test" element={<RequireAuth><TestGate><Test /></TestGate></RequireAuth>} />
+      <Route path="/unlock" element={<RequireAuth><Unlock /></RequireAuth>} />
+      <Route path="/payment/done" element={<RequireAuth><PaymentDone /></RequireAuth>} />
       <Route path="/results" element={<RequireAuth><Results /></RequireAuth>} />
       <Route path="/daily" element={<RequireAuth><DailyChallenge /></RequireAuth>} />
       <Route path="/achievements" element={<RequireAuth><Achievements /></RequireAuth>} />

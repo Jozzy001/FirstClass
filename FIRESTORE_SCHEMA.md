@@ -105,3 +105,17 @@ planSetAt: ISO date
 disabled: boolean               // blocked account
 mustChangePassword: boolean     // set on reset, cleared by the student
 ```
+
+## Department (programme) on `users/{uid}`
+```
+programme: "life-sciences" | "industrial-physics" | ... | "none" | null   // see src/data/programmes.js
+courses:   ["BIO101", ..., "COS102~IMT"]   // ids; "CODE~DEPT" only when one department's course shares a code with a different course
+```
+
+## Department (information only)
+`department: "Physics"` on `users/{uid}`: free text the student typed (max 80 characters), optional. It never changes which courses they see.
+Suggestions per faculty live in `src/data/departments.js`; the admin page counts and searches by it.
+
+## payments/{paystackReference}
+Written only by the server (api/_lib/pay.js) after Paystack confirms a payment. One document per payment, so a payment can never unlock twice.
+Fields: uid, amountNgn, days, paidAt, planUntil. Admins can read; nobody else can.

@@ -1,5 +1,7 @@
 import React from 'react'
 import { useParams, Link } from 'react-router-dom'
+import { useAuth } from '../context/AuthContext.jsx'
+import { hasFullAccess, topicLocked } from '../data/plans.js'
 import { getCourse } from '../data/courseData.js'
 import { getCourseScores } from '../lib/store.js'
 import { scoreToGrade } from '../lib/grading.js'
@@ -7,6 +9,8 @@ import { getCourseProgress } from '../lib/progress.js'
 
 export default function CourseTopics() {
   const { code } = useParams()
+  const { profile, isAdmin } = useAuth()
+  const full = hasFullAccess(profile, isAdmin)
   const course = getCourse(code)
   const last = getCourseScores()[code]?.latest
   const progress = course ? getCourseProgress(course) : null
@@ -48,9 +52,15 @@ export default function CourseTopics() {
             {last ? `Latest: ${last.score}/100 · Grade ${scoreToGrade(last.score).letter}` : 'Scored out of 100 · counts toward your CGPA'}
           </div>
         </div>
-        <Link to={`/course/${course.code}/test`} className="press bg-flame text-white px-5 py-3 rounded font-medium text-sm">
-          {last ? 'Retake test' : 'Take the test'}
-        </Link>
+        {full ? (
+          <Link to={`/course/${course.code}/test`} className="press bg-flame text-white px-5 py-3 rounded font-medium text-sm">
+            {last ? 'Retake test' : 'Take the test'}
+          </Link>
+        ) : (
+          <Link to={`/unlock?course=${encodeURIComponent(course.code)}&why=test`} className="press bg-flame text-white px-5 py-3 rounded font-medium text-sm" data-testid="test-locked">
+            🔒 Unlock the test
+          </Link>
+        )}
       </div>
 
       <div className="space-y-3">
@@ -63,8 +73,8 @@ export default function CourseTopics() {
               <div className="font-mono text-xs text-cobalt-deep mb-1 flex items-center gap-2">
                 Topic {i + 1}
                 {!topic.isFree && (
-                  <span className="bg-flame-pale text-flame px-1.5 py-0.5 rounded text-[11px] uppercase">
-                    Premium
+                  <span className="bg-flame-pale text-flame px-1.5 py-0.5 rounded text-[11px] uppercase" data-testid={topicLocked(topic, profile, isAdmin) ? `locked-${topic.id}` : undefined}>
+                    {topicLocked(topic, profile, isAdmin) ? '🔒 Locked' : 'Premium'}
                   </span>
                 )}
               </div>
@@ -82,6 +92,13 @@ export default function CourseTopics() {
                 })()}
               </div>
             </div>
+            {topicLocked(topic, profile, isAdmin) ? (
+              <div className="sm:flex-shrink-0">
+                <Link to={`/unlock?course=${encodeURIComponent(course.code)}`} className="press block text-center bg-flame text-white px-5 py-2.5 rounded text-sm font-medium" data-testid={`unlock-${topic.id}`}>
+                  Unlock
+                </Link>
+              </div>
+            ) : (
             <div className="flex gap-2 sm:flex-shrink-0 [&>a]:flex-1 sm:[&>a]:flex-none [&>a]:text-center">
               <Link
                 to={`/course/${course.code}/read/${topic.id}`}
@@ -96,6 +113,7 @@ export default function CourseTopics() {
                 Practice
               </Link>
             </div>
+            )}
           </div>
         ))}
       </div>

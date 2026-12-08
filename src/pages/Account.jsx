@@ -6,6 +6,8 @@ import { auth, db } from '../lib/firebase.js'
 import { useAuth } from '../context/AuthContext.jsx'
 import { friendlyAuthError } from '../lib/authErrors.js'
 import { isPaidProfile } from '../lib/admin.js'
+import { PAYWALL_ON } from '../data/plans.js'
+import { cleanDepartment, DEPARTMENT_SUGGESTIONS, MAX_DEPARTMENT_LENGTH } from '../data/departments.js'
 
 const seam = () => (import.meta.env.VITE_E2E && window.__FC_TEST__ && window.__FC_TEST__.changePassword) || null
 
@@ -17,6 +19,58 @@ async function changePassword(user, current, next) {
   await reauthenticateWithCredential(fbUser, cred) // proves it is really the student, not someone on a borrowed phone
   await updatePassword(fbUser, next)
   await setDoc(doc(db, 'users', user.uid), { mustChangePassword: false }, { merge: true })
+}
+
+const deptSeam = () => (import.meta.env.VITE_E2E && window.__FC_TEST__ && window.__FC_TEST__.saveDepartment) || null
+
+async function saveDepartment(uid, value) {
+  const s = deptSeam()
+  if (s) return s(value)
+  await setDoc(doc(db, 'users', uid), { department: value || null }, { merge: true })
+}
+
+function DepartmentCard({ profile, user, refreshProfile }) {
+  const [value, setValue] = useState(profile?.department || '')
+  const [state, setState] = useState({ busy: false, done: false, error: null })
+  const changed = cleanDepartment(value) !== (profile?.department || '')
+  async function save(e) {
+    e.preventDefault()
+    setState({ busy: true, done: false, error: null })
+    try {
+      await saveDepartment(user.uid, cleanDepartment(value))
+      await refreshProfile()
+      setState({ busy: false, done: true, error: null })
+    } catch {
+      setState({ busy: false, done: false, error: 'Could not save. Check your connection and try again.' })
+    }
+  }
+  return (
+    <section className="bg-white border border-line rounded-2xl p-6 mb-5" data-testid="department-card">
+      <h2 className="font-display text-lg font-semibold mb-1">Your department</h2>
+      <p className="text-xs text-graphite/55 mb-3">Optional, and it never changes your courses.</p>
+      <form onSubmit={save} className="flex flex-col sm:flex-row gap-2">
+        <input
+          value={value}
+          onChange={(e) => { setValue(e.target.value); setState({ busy: false, done: false, error: null }) }}
+          list="account-department-suggestions"
+          maxLength={MAX_DEPARTMENT_LENGTH}
+          placeholder="Type your department"
+          className="flex-1 min-w-0 border border-line rounded px-3.5 py-3 text-sm bg-white focus:outline-none focus:border-cobalt"
+          aria-label="Your department"
+          data-testid="account-department-input"
+          autoComplete="off"
+        />
+        <datalist id="account-department-suggestions">
+          {(DEPARTMENT_SUGGESTIONS[profile?.faculty] || []).map((d) => <option key={d} value={d} />)}
+        </datalist>
+        <button type="submit" disabled={state.busy || !changed} className="press bg-cobalt text-white px-5 py-3 rounded font-medium text-sm disabled:opacity-40" data-testid="account-department-save">
+          {state.busy ? 'Saving…' : 'Save'}
+        </button>
+      </form>
+      {state.done && <div className="text-sm text-mint font-medium mt-2" data-testid="account-department-done">Saved.</div>}
+      {state.error && <div className="text-sm text-rose mt-2">{state.error}</div>}
+    </section>
+  )
 }
 
 export default function Account() {
@@ -62,7 +116,12 @@ export default function Account() {
       <p className="text-xs text-graphite/60 mb-6" data-testid="plan-line">
         Plan: <span className="font-medium">{isPaidProfile(profile) ? 'Paid' : 'Free'}</span>
         {isPaidProfile(profile) && profile?.planUntil && ` until ${new Date(profile.planUntil).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}`}
+        {PAYWALL_ON && (
+          <> · <Link to="/unlock" className="text-cobalt font-medium" data-testid="account-unlock">{isPaidProfile(profile) ? 'Add time' : 'Unlock everything'}</Link></>
+        )}
       </p>
+
+      <DepartmentCard profile={profile} user={user} refreshProfile={refreshProfile} />
 
       <section className="bg-white border border-line rounded-2xl p-6">
         <h2 className="font-display text-lg font-semibold mb-1">Change password</h2>
