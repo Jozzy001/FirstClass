@@ -19,6 +19,7 @@ import DailyChallenge from './pages/DailyChallenge.jsx'
 import Achievements from './pages/Achievements.jsx'
 import Unlock from './pages/Unlock.jsx'
 import PaymentDone from './pages/PaymentDone.jsx'
+import { previewingAsStudent } from './data/plans.js'
 import { TopicGate, TestGate } from './components/Gates.jsx'
 import AppHeader from './components/AppHeader.jsx'
 
@@ -42,6 +43,18 @@ function PasswordBanner() {
     <div className="bg-flame-pale border-b border-flame/20 px-4 py-2.5 text-center text-[13.5px]" data-testid="password-banner">
       You are using a temporary password.{' '}
       <Link to="/account" className="font-medium text-flame underline underline-offset-2 inline-block py-1">Choose your own password</Link>
+    </div>
+  )
+}
+
+// Shown to an admin who turned on "view as a student", so they never forget it is on.
+function PreviewBanner() {
+  const { isAdmin } = useAuth()
+  if (!isAdmin || !previewingAsStudent()) return null
+  return (
+    <div className="bg-cobalt-pale border-b border-cobalt/20 px-4 py-2.5 text-center text-[13.5px]" data-testid="preview-banner">
+      You are viewing FirstClass as a student.{' '}
+      <Link to="/account" className="font-medium text-cobalt underline underline-offset-2 inline-block py-1">Go back to admin view</Link>
     </div>
   )
 }
@@ -87,6 +100,7 @@ export default function App() {
     <>
     <AppHeader />
     <PasswordBanner />
+    <PreviewBanner />
     <div key={location.pathname} className="page-in">
     <Routes location={location}>
       <Route path="/" element={<Root />} />

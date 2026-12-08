@@ -4,7 +4,7 @@ import { useAuth } from '../context/AuthContext.jsx'
 import { isPaidProfile } from '../lib/admin.js'
 import { PAYWALL_ON } from '../data/plans.js'
 import { describeDays, formatNaira, friendlyPayError, payQuote, payStart } from '../lib/pay.js'
-import { whatsappLink } from '../lib/support.js'
+import { whatsappLink, SUPPORT_PHONE_DISPLAY } from '../lib/support.js'
 import { BANK, bankReady } from '../data/bank.js'
 
 const fmtDate = (iso) => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
@@ -109,7 +109,7 @@ export default function Unlock() {
             </div>
             <ol className="text-sm text-graphite/75 space-y-1.5 mb-4 list-decimal pl-5">
               <li>Make the transfer from your bank app.</li>
-              <li>Tap the green button below and send us your payment screenshot.</li>
+              <li>Send your receipt to <span className="font-medium">{SUPPORT_PHONE_DISPLAY}</span> on WhatsApp. The green button below does it for you.</li>
               <li>We confirm it and unlock your account, usually within a few hours.</li>
             </ol>
             <a href={whatsappLink(`Hello, I have paid ${formatNaira(BANK.PRICE_NGN)} for FirstClass. My username is ${profile?.username || ''} and my phone number is ${profile?.phoneNumber || ''}. Here is my payment screenshot.`)} target="_blank" rel="noopener noreferrer" className="press block text-center bg-mint text-white py-3.5 rounded font-medium text-sm" data-testid="unlock-paid-whatsapp">

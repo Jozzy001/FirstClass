@@ -1,6 +1,8 @@
 # Switching on the paywall (Paystack)
 
-The paywall is built but OFF. Nothing changes for students until step 6.
+The paywall is ON by default (first topic free, the rest locked). Students pay by bank transfer using the details in `src/data/bank.js`. Paystack (steps below) comes later, once you have a domain. To switch the paywall off in an emergency, add `VITE_PAYWALL_ON` = `0` in Vercel and redeploy.
+
+As an admin you always see everything unlocked. To see what students see, open Account and tap "View as a student".
 
 ## What students get
 - Free: the first topic of every course (lesson + practice), XP, badges, daily challenge.
@@ -18,7 +20,7 @@ The paywall is built but OFF. Nothing changes for students until step 6.
 4. **Paystack dashboard > Settings > API Keys & Webhooks.** Set Webhook URL to `https://firstclassng.vercel.app/api/paystack-webhook`. (Students are unlocked when they return from payment; the webhook is the backup if they close the page.)
 5. **Firebase > Authentication > Settings > Authorized domains:** make sure `firstclassng.vercel.app` is listed.
 6. **Test with a non-admin account** using Paystack test cards (Paystack docs list them). Pay, return to the app, confirm topics unlock and the Admin log shows a payment.
-7. **Go live:** switch to `sk_live_` key, then add `VITE_PAYWALL_ON` = `1` and Redeploy. To turn the paywall off again, delete that variable and redeploy.
+7. **Go live:** switch to `sk_live_` key and Redeploy. Students then see the Pay button instead of the bank details.
 
 ## Before you charge real people
 - Tell existing students first (the site currently says everything is free).

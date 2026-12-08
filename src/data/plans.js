@@ -1,5 +1,4 @@
-// The paywall. It is OFF until the build has VITE_PAYWALL_ON=1 (set in Vercel, then redeploy), so the code can be
-// shipped and tested before any student is asked to pay.
+// The paywall. It is ON. To switch it off in an emergency, set VITE_PAYWALL_ON=0 in Vercel and redeploy.
 //
 // What is free: the first topic of every course (lesson and practice), plus XP, badges and the daily challenge.
 // What needs the paid plan: every later topic, and the timed course tests that count toward CGPA.
@@ -7,11 +6,20 @@
 // SEMESTER_PRICE_NGN and SEMESTER_DAYS), never here.
 import { isPaidProfile } from '../lib/admin.js'
 
-export const PAYWALL_ON = import.meta.env.VITE_PAYWALL_ON === '1'
+export const PAYWALL_ON = import.meta.env.VITE_PAYWALL_ON !== '0'
+
+// An admin can look at the app the way a student sees it (locks included). Kept on this device only.
+const PREVIEW_KEY = 'fc_preview_student'
+export function previewingAsStudent() {
+  try { return localStorage.getItem(PREVIEW_KEY) === '1' } catch { return false }
+}
+export function setPreviewAsStudent(on) {
+  try { on ? localStorage.setItem(PREVIEW_KEY, '1') : localStorage.removeItem(PREVIEW_KEY) } catch { /* storage unavailable */ }
+}
 
 /** Can this student open everything? Always true while the paywall is off. */
 export function hasFullAccess(profile, isAdmin) {
-  return !PAYWALL_ON || !!isAdmin || isPaidProfile(profile)
+  return !PAYWALL_ON || (!!isAdmin && !previewingAsStudent()) || isPaidProfile(profile)
 }
 
 /** Is this topic closed to this student right now? */

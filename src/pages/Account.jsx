@@ -6,7 +6,7 @@ import { auth, db } from '../lib/firebase.js'
 import { useAuth } from '../context/AuthContext.jsx'
 import { friendlyAuthError } from '../lib/authErrors.js'
 import { isPaidProfile } from '../lib/admin.js'
-import { PAYWALL_ON } from '../data/plans.js'
+import { PAYWALL_ON, previewingAsStudent, setPreviewAsStudent } from '../data/plans.js'
 import { cleanDepartment, DEPARTMENT_SUGGESTIONS, MAX_DEPARTMENT_LENGTH } from '../data/departments.js'
 
 const seam = () => (import.meta.env.VITE_E2E && window.__FC_TEST__ && window.__FC_TEST__.changePassword) || null
@@ -74,7 +74,7 @@ function DepartmentCard({ profile, user, refreshProfile }) {
 }
 
 export default function Account() {
-  const { user, profile, refreshProfile, logOut } = useAuth()
+  const { user, profile, isAdmin, refreshProfile, logOut } = useAuth()
   const navigate = useNavigate()
   const [form, setForm] = useState({ current: '', next: '', again: '' })
   const [state, setState] = useState({ busy: false, error: null, done: false })
@@ -120,6 +120,16 @@ export default function Account() {
           <> · <Link to="/unlock" className="text-cobalt font-medium" data-testid="account-unlock">{isPaidProfile(profile) ? 'Add time' : 'Unlock everything'}</Link></>
         )}
       </p>
+
+      {isAdmin && PAYWALL_ON && (
+        <section className="bg-white border border-line rounded-2xl p-6 mb-5" data-testid="preview-card">
+          <h2 className="font-display text-lg font-semibold mb-1">See the app as a student</h2>
+          <p className="text-xs text-graphite/55 mb-3">Admins can open everything. Turn this on to see the locks and the Unlock page exactly as a free student does. Only this device is affected.</p>
+          <button onClick={() => { setPreviewAsStudent(!previewingAsStudent()); window.location.assign('/account') }} className="press bg-cobalt text-white px-5 py-3 rounded font-medium text-sm" data-testid="preview-toggle">
+            {previewingAsStudent() ? 'Go back to admin view' : 'View as a student'}
+          </button>
+        </section>
+      )}
 
       <DepartmentCard profile={profile} user={user} refreshProfile={refreshProfile} />
 

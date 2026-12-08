@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext.jsx'
-import { PAYWALL_ON } from '../data/plans.js'
+import { PAYWALL_ON, previewingAsStudent } from '../data/plans.js'
 import { isPaidProfile } from '../lib/admin.js'
 
 export default function AppHeader() {
@@ -75,7 +75,7 @@ export default function AppHeader() {
                   <NavLink to="/results" className={row}>Results</NavLink>
                   <NavLink to="/achievements" className={row}>Badges and rank</NavLink>
                   <NavLink to="/account" className={row} data-testid="menu-account">Account</NavLink>
-                  {PAYWALL_ON && !isAdmin && (
+                  {PAYWALL_ON && (!isAdmin || previewingAsStudent()) && (
                     <NavLink to="/unlock" className={row} data-testid="menu-unlock">{paid ? 'My plan' : 'Unlock everything'}</NavLink>
                   )}
                   {isAdmin && <NavLink to="/admin" className={row} data-testid="admin-link-mobile">Admin</NavLink>}
