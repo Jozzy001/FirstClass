@@ -62,7 +62,27 @@ export default function Admin() {
       if (d) deptCount[d.toLowerCase()] = { name: deptCount[d.toLowerCase()]?.name || d, n: (deptCount[d.toLowerCase()]?.n || 0) + 1 }
     }
     const depts = Object.values(deptCount).sort((a, b) => b.n - a.n).slice(0, 8)
+
+    // Students per faculty, and inside each faculty, per department (typed names are merged ignoring capitals and extra spaces).
+    const byFaculty = {}
+    for (const s of students) {
+      const fname = (s.faculty || '').trim() || 'Not chosen yet'
+      const f = (byFaculty[fname] ||= { name: fname, n: 0, paid: 0, depts: {}, noDept: 0 })
+      f.n += 1
+      if (isPaidProfile(s)) f.paid += 1
+      const raw = (s.department || '').replace(/\s+/g, ' ').trim()
+      if (!raw) f.noDept += 1
+      else {
+        const key = raw.toLowerCase()
+        const d = (f.depts[key] ||= { name: raw, n: 0 })
+        d.n += 1
+      }
+    }
+    const faculties = Object.values(byFaculty)
+      .map((f) => ({ ...f, depts: Object.values(f.depts).sort((a, b) => b.n - a.n || a.name.localeCompare(b.name)) }))
+      .sort((a, b) => b.n - a.n || a.name.localeCompare(b.name))
     return {
+      faculties,
       total: students.length,
       new7: students.filter((s) => within(s.createdAt, 7)).length,
       active7: students.filter((s) => within(lastActive(s), 7)).length,
@@ -136,19 +156,46 @@ export default function Admin() {
             </section>
           )}
 
-          {stats.depts.length > 0 && (
-            <section className="bg-white border border-line rounded-2xl p-5 sm:p-6 mb-6" data-testid="admin-depts">
-              <h2 className="font-display text-base font-semibold mb-3">Departments students entered</h2>
-              <ul className="text-sm grid sm:grid-cols-2 gap-x-8">
-                {stats.depts.map((d) => (
-                  <li key={d.name} className="flex justify-between border-b border-line/60 py-1.5">
-                    <span className="truncate pr-3">{d.name}</span>
-                    <span className="font-mono text-xs">{d.n}</span>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
+          <section className="bg-white border border-line rounded-2xl p-5 sm:p-6 mb-6" data-testid="admin-faculties">
+            <h2 className="font-display text-base font-semibold mb-1">Students by faculty</h2>
+            <p className="text-xs text-graphite/55 mb-4">Tap a faculty to see its departments. Departments are what students typed themselves.</p>
+            <div className="space-y-2">
+              {stats.faculties.map((f) => (
+                <details key={f.name} className="group border border-line rounded-xl" data-testid="faculty-row">
+                  <summary className="list-none cursor-pointer px-4 py-3 flex items-center gap-3">
+                    <span className="text-graphite/40 group-open:rotate-90 transition-transform text-xs" aria-hidden="true">▶</span>
+                    <span className="flex-1 min-w-0">
+                      <span className="flex justify-between gap-3 text-sm">
+                        <span className="font-medium truncate">{f.name}</span>
+                        <span className="font-mono text-xs shrink-0" data-testid="faculty-count">{f.n} <span className="text-graphite/45">· {Math.round((f.n / stats.total) * 100)}%</span></span>
+                      </span>
+                      <span className="block h-2 rounded-full bg-paper-2 overflow-hidden mt-2">
+                        <span className="block h-full bg-cobalt rounded-full" style={{ width: `${Math.max(3, (f.n / stats.faculties[0].n) * 100)}%` }} />
+                      </span>
+                    </span>
+                  </summary>
+                  <div className="px-4 pb-4 pt-1 text-sm" data-testid="faculty-depts">
+                    {f.paid > 0 && <div className="text-xs text-graphite/60 mb-2">{f.paid} on the paid plan</div>}
+                    {f.depts.length === 0 && <div className="text-graphite/55 text-xs">No department entered yet.</div>}
+                    <ul>
+                      {f.depts.map((d) => (
+                        <li key={d.name} className="flex justify-between border-b border-line/60 py-1.5">
+                          <span className="truncate pr-3">{d.name}</span>
+                          <span className="font-mono text-xs">{d.n}</span>
+                        </li>
+                      ))}
+                      {f.depts.length > 0 && f.noDept > 0 && (
+                        <li className="flex justify-between py-1.5 text-graphite/55">
+                          <span>No department given</span>
+                          <span className="font-mono text-xs">{f.noDept}</span>
+                        </li>
+                      )}
+                    </ul>
+                  </div>
+                </details>
+              ))}
+            </div>
+          </section>
 
           <section className="bg-white border border-line rounded-2xl overflow-hidden mb-6">
             <div className="p-4 sm:p-5 border-b border-line">

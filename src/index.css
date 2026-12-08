@@ -92,3 +92,10 @@ html[data-motion="reduced"] *, html[data-motion="reduced"] *::before, html[data-
   body { background: white !important; }
   .print-slip { border: 1px solid #14171C !important; border-radius: 0 !important; }
 }
+
+/* Scroll reveal on the landing page. Only hides things when animations are on. */
+html[data-motion="full"] .reveal { transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out); transition-delay: var(--d, 0ms); }
+html[data-motion="full"] .reveal:not(.in) { opacity: 0; transform: translateY(26px); }
+html[data-motion="full"] .reveal[data-from="left"]:not(.in) { transform: translateX(-34px); }
+html[data-motion="full"] .reveal[data-from="right"]:not(.in) { transform: translateX(34px); }
+html[data-motion="full"] .reveal[data-from="scale"]:not(.in) { transform: scale(0.94); }

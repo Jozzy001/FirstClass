@@ -2,6 +2,7 @@ import { SUPPORT_EMAIL, SUPPORT_PHONE_DISPLAY, emailLink, whatsappLink } from '.
 import React, { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { PAYWALL_ON } from '../data/plans.js'
+import Reveal from '../components/Reveal.jsx'
 import PriceTag from '../components/PriceTag.jsx'
 import { BANK } from '../data/bank.js'
 import { getAllCourses } from '../data/courseData.js'
@@ -25,6 +26,9 @@ const FEATURES = [
   { icon: '🔥', title: 'Habits that stick', body: 'A daily question goal, a study streak and a focus timer help you build a steady revision routine.' }
 ]
 
+// A few well-known courses shown first; the rest appear under "View all courses".
+const FEATURED = ['PHY101', 'CHM101', 'MTH101', 'BIO101', 'COS101', 'STA112', 'GST102', 'GET101']
+
 const FAQ = [
   { q: 'Is it free?', a: PAYWALL_ON
       ? `You can try it free: the first topic of every course, the daily challenge, XP and badges cost nothing. Full access, which opens every topic and the timed course tests, is ₦${BANK.PRICE_NGN.toLocaleString('en-NG')} for 5 months. You pay once by bank transfer, nothing renews by itself, and your account usually unlocks within a few minutes.`
@@ -37,6 +41,8 @@ const FAQ = [
 
 export default function Home() {
   const courses = getAllCourses()
+  const [showAll, setShowAll] = useState(false)
+  const shownCourses = showAll ? courses : FEATURED.map((code) => courses.find((c) => c.code === code)).filter(Boolean)
   const topicCount = courses.reduce((s, c) => s + c.topics.length, 0)
   const questionCount = courses.reduce((s, c) => s + c.topics.reduce((a, t) => a + t.questionCount, 0), 0)
 
@@ -96,12 +102,12 @@ export default function Home() {
         <div className="max-w-[1120px] mx-auto">
           <SectionHead kicker="How it works" title="From sign-up to your CGPA in three steps" />
           <div className="grid md:grid-cols-3 gap-4">
-            {STEPS.map((s) => (
-              <div key={s.n} className="bg-white border border-line rounded-xl p-6">
+            {STEPS.map((s, i) => (
+              <Reveal key={s.n} delay={i * 120} className="bg-white border border-line rounded-xl p-6">
                 <div className="font-mono text-xs text-flame font-medium mb-3">{s.n}</div>
                 <div className="font-display text-[17px] font-semibold mb-2 leading-snug">{s.title}</div>
                 <p className="text-sm text-graphite/65 leading-relaxed">{s.body}</p>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -112,12 +118,12 @@ export default function Home() {
         <div className="max-w-[1120px] mx-auto">
           <SectionHead kicker="What you get" title="Everything you need to revise properly" />
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {FEATURES.map((f) => (
-              <div key={f.title} className="bg-white border border-line rounded-xl p-6">
+            {FEATURES.map((f, i) => (
+              <Reveal key={f.title} delay={(i % 3) * 110} className="bg-white border border-line rounded-xl p-6">
                 <div className="text-2xl mb-3" aria-hidden="true">{f.icon}</div>
                 <div className="font-display text-[15.5px] font-semibold mb-1.5">{f.title}</div>
                 <p className="text-sm text-graphite/65 leading-relaxed">{f.body}</p>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -125,11 +131,11 @@ export default function Home() {
 
       {/* Pricing */}
       {PAYWALL_ON && (
-        <section className="px-5 sm:px-7 py-16 sm:py-20" data-testid="pricing">
+        <section className="px-5 sm:px-7 py-16 sm:py-20 overflow-x-clip" data-testid="pricing">
           <div className="max-w-[860px] mx-auto">
             <SectionHead kicker="Pricing" title="Try it free. Get full access when you are ready." />
             <div className="grid gap-4 sm:grid-cols-2">
-              <div className="bg-white border border-line rounded-2xl p-6">
+              <Reveal from="left" className="bg-white border border-line rounded-2xl p-6">
                 <div className="font-display text-lg font-semibold mb-1">Free</div>
                 <div className="font-display text-3xl font-bold mb-3">₦0</div>
                 <ul className="text-sm text-graphite/75 space-y-2">
@@ -138,8 +144,8 @@ export default function Home() {
                   <li>✓ Dashboard and streak</li>
                 </ul>
                 <Link to="/signup" className="press block text-center border border-line bg-white py-3 rounded font-medium text-sm mt-5">Start free</Link>
-              </div>
-              <div className="bg-graphite text-white rounded-2xl p-6">
+              </Reveal>
+              <Reveal from="right" delay={140} className="bg-graphite text-white rounded-2xl p-6">
                 <div className="font-display text-lg font-semibold mb-1">Full access</div>
                 <div className="mb-3 [&_*]:text-white [&_.line-through]:text-white/50 [&_.bg-flame-pale]:bg-flame">
                   <PriceTag testid="home-price" />
@@ -151,7 +157,7 @@ export default function Home() {
                 </ul>
                 <Link to="/signup" className="press block text-center bg-flame text-white py-3 rounded font-medium text-sm mt-5">Create your account</Link>
                 <p className="text-xs text-white/50 mt-3">One payment by bank transfer. No subscription. Your account usually unlocks within a few minutes.</p>
-              </div>
+              </Reveal>
             </div>
           </div>
         </section>
@@ -162,13 +168,18 @@ export default function Home() {
         <div className="max-w-[1120px] mx-auto">
         <SectionHead kicker="Course library" title="Courses you can study today" />
         <div className="flex flex-wrap gap-2.5 mb-6">
-          {courses.map((c) => (
-            <div key={c.code} className="bg-white border border-line rounded-lg px-4 py-2.5">
+          {shownCourses.map((c, i) => (
+            <Reveal key={c.code} from="scale" delay={Math.min(i, 8) * 60} className="bg-white border border-line rounded-lg px-4 py-2.5">
               <span className="font-mono text-xs text-cobalt-deep font-medium mr-2">{c.code}</span>
               <span className="text-sm">{c.title}</span>
-            </div>
+            </Reveal>
           ))}
         </div>
+        {courses.length > FEATURED.length && (
+          <button onClick={() => setShowAll((v) => !v)} className="press text-sm font-medium text-cobalt py-2 mb-2" aria-expanded={showAll} data-testid="courses-toggle">
+            {showAll ? 'Show fewer courses' : `View all ${courses.length} courses`}
+          </button>
+        )}
         <p className="text-sm text-graphite/60">
           More courses are added regularly. <Link to="/signup" className="text-cobalt font-medium inline-block py-2">Create a free account</Link> to open them.
         </p>
@@ -180,14 +191,14 @@ export default function Home() {
         <div className="max-w-[760px] mx-auto">
           <SectionHead kicker="Questions" title="Quick answers" />
           <div className="space-y-3">
-            {FAQ.map((f) => (
-              <details key={f.q} className="bg-white border border-line rounded-lg px-5 py-4 group">
+            {FAQ.map((f, i) => (
+              <Reveal as="details" key={f.q} delay={i * 70} className="bg-white border border-line rounded-lg px-5 py-4 group">
                 <summary className="font-medium text-[15px] cursor-pointer list-none flex justify-between items-center gap-4">
                   {f.q}
                   <span className="text-graphite/40 group-open:rotate-45 transition-transform text-lg leading-none">+</span>
                 </summary>
                 <p className="text-sm text-graphite/65 mt-3 leading-relaxed">{f.a}</p>
-              </details>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -195,6 +206,7 @@ export default function Home() {
 
       {/* Final call to action */}
       <section className="bg-graphite text-white text-center py-16 sm:py-20 px-5 sm:px-7">
+        <Reveal>
         <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-3.5">Ready to start your first topic?</h2>
         <p className="text-white/60 text-[15.5px] mb-7 max-w-[480px] mx-auto">
           {PAYWALL_ON ? 'Try it free. Create your account, pick your courses, and unlock everything whenever you are ready.' : 'Create your free account, pick your courses, and your dashboard will be ready in a minute.'}
@@ -203,6 +215,7 @@ export default function Home() {
           <Link to="/signup" className="press bg-flame text-white px-6 py-3.5 rounded font-medium text-sm">Create your account</Link>
           <Link to="/login" className="press border border-white/25 px-6 py-3.5 rounded font-medium text-sm">Log in</Link>
         </div>
+        </Reveal>
       </section>
 
       <footer className="bg-graphite border-t border-white/10 py-6 text-center text-xs text-white/50">
@@ -224,10 +237,10 @@ export default function Home() {
 
 function SectionHead({ kicker, title }) {
   return (
-    <div className="max-w-[600px] mb-9">
+    <Reveal className="max-w-[600px] mb-9">
       <div className="font-mono text-xs tracking-wider text-flame uppercase mb-3 font-medium">{kicker}</div>
       <h2 className="font-display text-2xl sm:text-[28px] font-semibold -tracking-wide leading-tight">{title}</h2>
-    </div>
+    </Reveal>
   )
 }
 
