@@ -1,10 +1,7 @@
 import { SUPPORT_EMAIL, SUPPORT_PHONE_DISPLAY, emailLink, whatsappLink } from '../lib/support.js'
 import React, { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { PAYWALL_ON } from '../data/plans.js'
 import Reveal from '../components/Reveal.jsx'
-import PriceTag from '../components/PriceTag.jsx'
-import { BANK } from '../data/bank.js'
 import { getAllCourses } from '../data/courseData.js'
 import { reducedMotion, useCountUp } from '../lib/useMotion.js'
 
@@ -30,9 +27,7 @@ const FEATURES = [
 const FEATURED = ['PHY101', 'CHM101', 'MTH101', 'BIO101', 'COS101', 'STA112', 'GST102', 'GET101']
 
 const FAQ = [
-  { q: 'Is it free?', a: PAYWALL_ON
-      ? `You can try it free: the first topic of every course, the daily challenge, XP and badges cost nothing. Full access, which opens every topic and the timed course tests, is ₦${BANK.PRICE_NGN.toLocaleString('en-NG')} for 5 months. You pay once by bank transfer, nothing renews by itself, and your account usually unlocks within a few minutes.`
-      : 'Yes. Everything is free while FirstClass is new. If we add paid features later, you will be told clearly before anything changes.' },
+  { q: 'Is it free?', a: 'Yes. Everything is free. If we add paid features later, you will be told clearly before anything changes.' },
   { q: 'Do I need an email address?', a: 'No. You sign up and log in with your phone number and a password. Email is optional.' },
   { q: 'Which devices does it work on?', a: 'Phones, tablets and computers. Open FirstClass in your browser, or add it to your home screen or desktop to use it like an app.' },
   { q: 'I forgot my password. What do I do?', a: `Message us on WhatsApp (${SUPPORT_PHONE_DISPLAY}) or email ${SUPPORT_EMAIL} with the phone number you signed up with, and we will help you get back in.` },
@@ -79,7 +74,7 @@ export default function Home() {
               </Link>
             </div>
             <div className="text-[12.5px] text-graphite/50 mt-4">
-              {PAYWALL_ON ? 'Try it free · No card needed · Sign up with your phone number' : 'No card needed · Sign up with your phone number'}
+              Free · No card needed · Sign up with your phone number
             </div>
           </div>
 
@@ -129,39 +124,23 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Pricing */}
-      {PAYWALL_ON && (
-        <section className="px-5 sm:px-7 py-16 sm:py-20 overflow-x-clip" data-testid="pricing">
-          <div className="max-w-[860px] mx-auto">
-            <SectionHead kicker="Pricing" title="Try it free. Get full access when you are ready." />
-            <div className="grid gap-4 sm:grid-cols-2">
-              <Reveal from="left" className="bg-white border border-line rounded-2xl p-6">
-                <div className="font-display text-lg font-semibold mb-1">Free</div>
-                <div className="font-display text-3xl font-bold mb-3">₦0</div>
-                <ul className="text-sm text-graphite/75 space-y-2">
-                  <li>✓ First topic of every course</li>
-                  <li>✓ Daily challenge, XP and badges</li>
-                  <li>✓ Dashboard and streak</li>
-                </ul>
-                <Link to="/signup" className="press block text-center border border-line bg-white py-3 rounded font-medium text-sm mt-5">Start free</Link>
-              </Reveal>
-              <Reveal from="right" delay={140} className="bg-graphite text-white rounded-2xl p-6">
-                <div className="font-display text-lg font-semibold mb-1">Full access</div>
-                <div className="mb-3 [&_*]:text-white [&_.line-through]:text-white/50 [&_.bg-flame-pale]:bg-flame">
-                  <PriceTag testid="home-price" />
-                </div>
-                <ul className="text-sm text-white/80 space-y-2">
-                  <li>✓ Every topic, every lesson, every practice set</li>
-                  <li>✓ Timed course tests and your CGPA slip</li>
-                  <li>✓ Weak-topic tracking across all topics</li>
-                </ul>
-                <Link to="/signup" className="press block text-center bg-flame text-white py-3 rounded font-medium text-sm mt-5">Create your account</Link>
-                <p className="text-xs text-white/50 mt-3">One payment by bank transfer. No subscription. Your account usually unlocks within a few minutes.</p>
-              </Reveal>
-            </div>
-          </div>
-        </section>
-      )}
+      {/* Pricing: free only for now */}
+      <section className="px-5 sm:px-7 py-16 sm:py-20 overflow-x-clip" data-testid="pricing">
+        <div className="max-w-[860px] mx-auto">
+          <SectionHead kicker="Pricing" title="Free." />
+          <Reveal from="scale" className="bg-white border border-line rounded-2xl p-6 max-w-[420px] mx-auto">
+            <div className="font-display text-lg font-semibold mb-1">Free</div>
+            <div className="font-display text-3xl font-bold mb-3" data-testid="home-price">₦0</div>
+            <ul className="text-sm text-graphite/75 space-y-2">
+              <li>✓ Every topic, every lesson, every practice set</li>
+              <li>✓ Timed course tests and your CGPA slip</li>
+              <li>✓ Daily challenge, XP and badges</li>
+              <li>✓ Dashboard, streak and weak-topic tracking</li>
+            </ul>
+            <Link to="/signup" className="press block text-center bg-flame text-white py-3 rounded font-medium text-sm mt-5">Start free</Link>
+          </Reveal>
+        </div>
+      </section>
 
       {/* Courses available */}
       <section className="px-5 sm:px-7 py-16 sm:py-20" data-testid="course-showcase">
@@ -209,7 +188,7 @@ export default function Home() {
         <Reveal>
         <h2 className="font-display text-2xl sm:text-3xl font-semibold mb-3.5">Ready to start your first topic?</h2>
         <p className="text-white/60 text-[15.5px] mb-7 max-w-[480px] mx-auto">
-          {PAYWALL_ON ? 'Try it free. Create your account, pick your courses, and unlock everything whenever you are ready.' : 'Create your free account, pick your courses, and your dashboard will be ready in a minute.'}
+          Create your free account, pick your courses, and your dashboard will be ready in a minute.
         </p>
         <div className="flex gap-3 justify-center flex-wrap">
           <Link to="/signup" className="press bg-flame text-white px-6 py-3.5 rounded font-medium text-sm">Create your account</Link>

@@ -6,7 +6,7 @@
 // If the network is slow or down, nothing breaks: the app just keeps working locally and
 // pushes the next time something changes.
 
-import { doc, getDoc, setDoc } from 'firebase/firestore'
+import { doc, getDoc, updateDoc } from 'firebase/firestore'
 import { db } from './firebase.js'
 import { exportProgress, hasProgress, mergeProgress, onStoreChange } from './store.js'
 
@@ -19,7 +19,9 @@ const firestoreRemote = {
     return snap.exists() ? snap.data().progress || null : null
   },
   async set(uid, progress) {
-    await setDoc(doc(db, 'users', uid), { progress, progressUpdatedAt: new Date().toISOString() }, { merge: true })
+    // updateDoc, not setDoc: it fails when the profile no longer exists (a deleted student), instead of
+    // quietly re-creating an empty profile with no phone number or name.
+    await updateDoc(doc(db, 'users', uid), { progress, progressUpdatedAt: new Date().toISOString() })
   }
 }
 

@@ -801,7 +801,11 @@ function StudentPanel({ s, promoter, referrer, onPromoChange, onChange, onLog, o
           <div className="font-medium text-rose mb-1">Delete {s.username || 'this student'} for good?</div>
           <p className="text-graphite/70 mb-3">Their login, progress and results are erased and cannot be brought back. They can sign up again later as a brand new student. To block someone temporarily, use Block instead.</p>
           <label className="block">
-            <span className="text-xs text-graphite/60 block mb-1">Type their phone number ({s.phoneNumber || 'none'}) or name ({s.username || 'none'}) to confirm</span>
+            <span className="text-xs text-graphite/60 block mb-1">
+              {!s.phoneNumber && !s.username
+                ? 'This account has no phone number or name (the sign-up was never finished). Type DELETE to confirm.'
+                : `Type their phone number (${s.phoneNumber || 'none'}) or name (${s.username || 'none'}) to confirm`}
+            </span>
             <input value={typed} onChange={(e) => setTyped(e.target.value)} className="border border-line rounded px-3 py-2 text-sm w-full max-w-xs focus:outline-none focus:border-rose" data-testid="delete-input" autoComplete="off" />
           </label>
           <div className="flex gap-2 mt-3">

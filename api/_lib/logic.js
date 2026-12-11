@@ -84,6 +84,7 @@ export async function setDisabled({ db, auth, now }, callerUid, data) {
  * Delete a student's account for good: their login, their profile and everything saved with it.
  * The phone number becomes free, so the same person can sign up again from scratch.
  * `confirm` must repeat the student's phone number or username exactly, a guard against a wrong click.
+ * An incomplete account with neither is confirmed by typing DELETE.
  */
 export async function deleteAccount({ db, auth, now, wipeUser }, callerUid, data) {
   await requireAdmin(db, callerUid)
@@ -95,7 +96,10 @@ export async function deleteAccount({ db, auth, now, wipeUser }, callerUid, data
   const phone = String(profile.phoneNumber || '')
   const name = String(profile.username || '')
   const typed = typeof data.confirm === 'string' ? data.confirm.trim() : ''
-  if (!typed || (typed !== phone && typed.toLowerCase() !== name.toLowerCase())) {
+  // An incomplete account (no phone number and no name, e.g. a sign-up that never finished) has nothing to type,
+  // so for those the word DELETE is the confirmation.
+  const matches = !phone && !name ? typed.toUpperCase() === 'DELETE' : typed === phone || (!!name && typed.toLowerCase() === name.toLowerCase())
+  if (!typed || !matches) {
     throw new AdminError('invalid-argument', 'The confirmation did not match this student.')
   }
   try {

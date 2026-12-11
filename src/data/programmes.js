@@ -88,12 +88,16 @@ export const PROGRAMMES = [
   {
     id: 'engineering-100',
     faculty: 'Engineering',
-    name: 'Engineering, 100 level (all departments)',
-    note: 'General 100 level courses shared by the engineering departments; departmental courses are not listed',
+    name: 'Engineering, 100 level (general courses)',
+    note: 'General courses every engineering department takes (from the Electrical and Electronic Engineering outline). Practicals, drawing and departmental courses are deliberately left out.',
     courses: [
-      ['GST111', 1, C], ['GST112', 1, C], ['MTH101', 1, C], ['MTH103', 1, C], ['STA112', 1, C], ['PHY101', 1, C], ['PHY103', 1, C],
-      ['PHY104', 1, C], ['PHY107', 1, C], ['CHM101', 1, C], ['CHM107', 1, C], ['GET101', 1, C],
-      ['MTH102', 2, C], ['PHY102', 2, C], ['PHY108', 2, C], ['CHM102', 2, C], ['GET102', 2, C]
+      ['GST111', 1, C], ['GST112', 1, C], ['CHM101', 1, C], ['PHY101', 1, C, { title: 'General Physics I (Mechanics)' }],
+      ['PHY103', 1, C, { title: 'General Physics III (Behaviour of Matter)' }],
+      ['PHY104', 1, C, { title: 'General Physics IV (Waves, Vibration and Optics)' }],
+      ['MTH101', 1, C], ['MTH102', 1, C], ['GET101', 1, C], ['STA112', 1, C, { title: 'Probability I' }],
+      ['CHM102', 2, C], ['PHY102', 2, C, { title: 'General Physics II (Electricity and Magnetism)' }], ['MTH103', 2, C],
+      // Engineering's own MTH104 (Elementary Mathematics IV); Industrial Mathematics has a different MTH104.
+      ['MTH104', 2, C, { id: 'MTH104~ENG', title: 'Elementary Mathematics IV', units: 2 }]
     ]
   }
 ]

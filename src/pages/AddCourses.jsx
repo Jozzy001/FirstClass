@@ -15,7 +15,7 @@ const COURSE_CATALOG = [
   // faculty prospectus screenshots); `units` is only used here while a course has no content yet (once it does,
   // creditUnits in courseData.js is used).
   { code: 'MTH101', title: 'Elementary Mathematics I (Algebra and Trigonometry)', faculty: 'Sciences', dept: 'Life Sciences, Engineering, Industrial Mathematics, Industrial Physics · 1st semester' },
-  { code: 'MTH103', title: 'Elementary Mathematics III (Vectors, Geometry and Dynamics)', faculty: 'Sciences', dept: 'Engineering, Industrial Mathematics · 1st semester; Industrial Physics · 2nd semester' },
+  { code: 'MTH103', title: 'Elementary Mathematics III (Vectors, Geometry and Dynamics)', faculty: 'Sciences', dept: 'Engineering · 2nd semester; Industrial Mathematics · 1st semester; Industrial Physics · 2nd semester' },
   { code: 'BOT101', title: 'Introduction to Plant Biology I', faculty: 'Sciences' },
   { code: 'BIO101', title: 'General Biology I', faculty: 'Sciences', dept: 'Life Sciences · 1st semester' },
   { code: 'ZOO101', title: 'The Mammalian Body', faculty: 'Sciences', dept: 'Life Sciences · 1st semester' },
@@ -39,14 +39,13 @@ const COURSE_CATALOG = [
   { code: 'PHY103', title: 'General Physics III', faculty: 'Sciences', dept: 'Engineering, Industrial Mathematics, Industrial Physics · 1st semester' },
   { code: 'PHY104', title: 'General Physics IV', faculty: 'Sciences', dept: 'Engineering, Industrial Physics · 1st semester' },
   { code: 'CHM101', title: 'General Chemistry I', faculty: 'Sciences', dept: 'Life Sciences, Engineering, Industrial Physics · 1st semester' },
-  { code: 'CHM107', title: 'General Chemistry Practical I', faculty: 'Sciences', dept: 'Life Sciences, Engineering, Industrial Physics · 1st semester' },
+  { code: 'CHM107', title: 'General Chemistry Practical I', faculty: 'Sciences', dept: 'Life Sciences, Industrial Physics · 1st semester' },
   { code: 'CHM111', title: 'General Chemistry I', faculty: 'Sciences', dept: 'Chemistry · 1st semester' },
   { code: 'CHM122', title: 'General Chemistry II', faculty: 'Sciences', dept: 'Chemistry · 2nd semester' },
-  { code: 'ENG102', title: 'Engineering Drawing', faculty: 'Engineering' },
   { code: 'GST121', title: 'Peace and Conflict Resolution', faculty: 'General Studies' },
   { code: 'EDF101', title: 'History of Education', faculty: 'Education' },
   { code: 'GST124', title: 'Philosophy and Logic', faculty: 'General Studies' },
-  { code: 'MTH102', title: 'Elementary Mathematics II (Calculus)', faculty: 'Sciences', dept: 'Life Sciences, Engineering · 2nd semester; Industrial Mathematics · 2nd semester; Industrial Physics · 1st semester' },
+  { code: 'MTH102', title: 'Elementary Mathematics II (Calculus)', faculty: 'Sciences', dept: 'Engineering · 1st semester; Life Sciences · 2nd semester; Industrial Mathematics · 2nd semester; Industrial Physics · 1st semester' },
   { code: GET101.code, title: GET101.title, faculty: GET101.faculty, dept: GET101.dept },
   { code: 'GST111', title: 'Communication in English I', faculty: 'General Studies', dept: 'All 100 level departments · 1st semester' },
   { code: 'GST112', title: 'Nigerian Peoples and Culture', faculty: 'General Studies', dept: 'All 100 level departments · 1st semester' },
@@ -58,12 +57,13 @@ const COURSE_CATALOG = [
   { code: 'CHM102', title: 'Organic Chemistry', faculty: 'Sciences', dept: 'Life Sciences, Engineering, Industrial Physics · 2nd semester', units: 2 },
   { code: 'CHM108', title: 'General Chemistry Practical II', faculty: 'Sciences', dept: 'Life Sciences, Industrial Physics · 2nd semester', units: 2 },
   { code: 'ZOO102', title: 'Animal Diversity', faculty: 'Sciences', dept: 'Life Sciences · 2nd semester', units: 2 },
-  { code: 'PHY107', title: 'General Physics Practical I', faculty: 'Sciences', dept: 'Life Sciences, Engineering, Industrial Physics · 1st semester', units: 1 },
-  { code: 'PHY108', title: 'General Physics Practical II', faculty: 'Sciences', dept: 'Life Sciences, Engineering, Industrial Physics · 2nd semester', units: 1 },
+  { code: 'PHY107', title: 'General Physics Practical I', faculty: 'Sciences', dept: 'Life Sciences, Industrial Physics · 1st semester', units: 1 },
+  { code: 'PHY108', title: 'General Physics Practical II', faculty: 'Sciences', dept: 'Life Sciences, Industrial Physics · 2nd semester', units: 1 },
 
-  // ---- Engineering, 100 level, content coming soon. Departmental courses (CPE102, CPE112) are deliberately not listed:
-  // FirstClass covers general faculty courses only. Units not seen yet.
-  { code: 'GET102', title: 'Engineering Graphics and Solid Modelling I', faculty: 'Engineering', dept: 'Engineering · 2nd semester' },
+  // ---- Engineering, 100 level: general courses only. Practicals, drawing and departmental courses are deliberately not listed.
+  // Engineering's MTH104 is Elementary Mathematics IV; Industrial Mathematics' MTH104 is Elementary Mechanics I (different faculties,
+  // different course), so Engineering's has its own id.
+  { code: 'MTH104', id: 'MTH104~ENG', title: 'Elementary Mathematics IV', faculty: 'Engineering', dept: 'Engineering · 2nd semester', units: 2 },
 
   // ---- Accounting (Faculty of Management Sciences prospectus) and Actuarial Science, 100 level
   { code: 'AMS101', title: 'Principles of Management', faculty: 'Management Sciences', dept: 'Accounting, Actuarial Science · 1st semester', units: 2 },

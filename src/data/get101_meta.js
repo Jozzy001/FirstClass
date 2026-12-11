@@ -6,6 +6,6 @@ export const GET101 = {
   code: 'GET101',
   title: 'Engineer in Society',
   faculty: 'Engineering',
-  creditUnits: 1, // UNIBEN course list: GET101 Engineer in Society, 1st semester (units from an unverified list; confirm on Kofa)
+  creditUnits: 1, // UNIBEN course list: GET101 Engineer in Society, 1st semester (1 unit confirmed by the Electrical and Electronic Engineering outline)
   dept: 'Engineering · 100 level · 1st semester'
 }

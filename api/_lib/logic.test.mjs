@@ -84,6 +84,14 @@ m = make({ admins: ['boss'], users: {}, profiles: { orphan: { phoneNumber: '0801
 await L.deleteAccount(m.deps, 'boss', { uid: 'orphan', confirm: 'Zed' })
 assert(!m.docs.has('users/orphan'))
 
+// An incomplete account (no phone number and no name) is confirmed by typing DELETE
+m = make({ admins: ['boss'], users: {}, profiles: { ghost: { progress: {} } } })
+await rejects(L.deleteAccount(m.deps, 'boss', { uid: 'ghost', confirm: 'none' }), 'invalid-argument')
+await rejects(L.deleteAccount(m.deps, 'boss', { uid: 'ghost', confirm: '' }), 'invalid-argument')
+assert(m.docs.has('users/ghost'))
+assert.deepStrictEqual(await L.deleteAccount(m.deps, 'boss', { uid: 'ghost', confirm: ' delete ' }), { ok: true })
+assert(!m.docs.has('users/ghost'))
+
 // ---- plan ----
 m = make({ admins: ['boss'], users: { s1: {} }, profiles: { s1: { username: 'Ada' } } })
 await rejects(L.setPlan(m.deps, 'boss', { uid: 's1', plan: 'gold' }), 'invalid-argument')
