@@ -19,12 +19,15 @@ import DailyChallenge from './pages/DailyChallenge.jsx'
 import Achievements from './pages/Achievements.jsx'
 import Unlock from './pages/Unlock.jsx'
 import PaymentDone from './pages/PaymentDone.jsx'
+import Messages from './pages/Messages.jsx'
+import Promoter from './pages/Promoter.jsx'
 import { previewingAsStudent } from './data/plans.js'
 import { TopicGate, TestGate } from './components/Gates.jsx'
 import AppHeader from './components/AppHeader.jsx'
 
 // Admin code is only downloaded when an admin opens the page, so students never carry it.
 const Admin = lazy(() => import('./pages/Admin.jsx'))
+const AdminInbox = lazy(() => import('./pages/AdminInbox.jsx'))
 
 // Everything except the landing, sign-up and log-in pages needs a signed-in student.
 function RequireAuth({ children }) {
@@ -119,6 +122,18 @@ export default function App() {
       <Route path="/daily" element={<RequireAuth><DailyChallenge /></RequireAuth>} />
       <Route path="/achievements" element={<RequireAuth><Achievements /></RequireAuth>} />
       <Route path="/account" element={<RequireAuth><Account /></RequireAuth>} />
+      <Route path="/messages" element={<RequireAuth><Messages /></RequireAuth>} />
+      <Route path="/promoter" element={<RequireAuth><Promoter /></RequireAuth>} />
+      <Route
+        path="/admin/inbox"
+        element={
+          <RequireAuth>
+            <Suspense fallback={<Splash />}>
+              <AdminInbox />
+            </Suspense>
+          </RequireAuth>
+        }
+      />
       <Route
         path="/admin"
         element={

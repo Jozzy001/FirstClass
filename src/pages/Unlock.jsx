@@ -11,7 +11,7 @@ import PriceTag from '../components/PriceTag.jsx'
 const fmtDate = (iso) => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
 
 export default function Unlock() {
-  const { profile } = useAuth()
+  const { profile, appConfig } = useAuth()
   const [params] = useSearchParams()
   const course = params.get('course')
   const why = params.get('why')
@@ -42,6 +42,16 @@ export default function Unlock() {
 
   const help = whatsappLink(`Hello, I want to unlock FirstClass. My name is ${profile?.username || ''} and my number is ${profile?.phoneNumber || ''}.`)
   const stuck = whatsappLink(`Hello, I paid for FirstClass but it is still locked. My name is ${profile?.username || ''} and my number is ${profile?.phoneNumber || ''}.`)
+
+  if (appConfig.freeMode && PAYWALL_ON) {
+    return (
+      <div className="max-w-[520px] mx-auto px-5 sm:px-7 py-12 text-center" data-testid="unlock-freemode">
+        <h1 className="font-display text-2xl font-semibold mb-2">FirstClass is free right now</h1>
+        <p className="text-sm text-graphite/65 mb-6">Every topic and every course test is open to you. Enjoy, and keep going. We will tell you before anything changes.</p>
+        <Link to={course ? `/course/${course}` : '/'} className="text-cobalt font-medium">{course ? `Back to ${course}` : 'Back to dashboard'}</Link>
+      </div>
+    )
+  }
 
   if (!PAYWALL_ON) {
     return (

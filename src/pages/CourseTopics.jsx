@@ -9,7 +9,7 @@ import { getCourseProgress } from '../lib/progress.js'
 
 export default function CourseTopics() {
   const { code } = useParams()
-  const { profile, isAdmin } = useAuth()
+  const { profile, isAdmin, appConfig } = useAuth()
   const full = hasFullAccess(profile, isAdmin)
   const course = getCourse(code)
   const last = getCourseScores()[code]?.latest
@@ -72,7 +72,7 @@ export default function CourseTopics() {
             <div>
               <div className="font-mono text-xs text-cobalt-deep mb-1 flex items-center gap-2">
                 Topic {i + 1}
-                {!topic.isFree && (
+                {!topic.isFree && !appConfig.freeMode && (
                   <span className="bg-flame-pale text-flame px-1.5 py-0.5 rounded text-[11px] uppercase" data-testid={topicLocked(topic, profile, isAdmin) ? `locked-${topic.id}` : undefined}>
                     {topicLocked(topic, profile, isAdmin) ? '🔒 Locked' : 'Premium'}
                   </span>

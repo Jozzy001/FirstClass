@@ -5,11 +5,13 @@ import {
   onAuthStateChanged,
   signOut
 } from 'firebase/auth'
-import { doc, setDoc, getDoc } from 'firebase/firestore'
+import { collection, doc, setDoc, getDoc, onSnapshot, query, where } from 'firebase/firestore'
 import { auth, db } from '../lib/firebase.js'
 import { setStoreUser } from '../lib/store.js'
 import { startAutoSync, stopAutoSync, syncDown } from '../lib/sync.js'
 import { checkIsAdmin, claimAdminIfListed } from '../lib/admin.js'
+import { getAppConfig, startAppConfig } from '../lib/appConfig.js'
+import { tryPendingReferral } from '../lib/referral.js'
 import { isValidPhone, logInWithCandidates, normalizePhone, phoneToEmail } from '../lib/phone.js'
 
 const AuthContext = createContext(null)
@@ -35,6 +37,10 @@ export function AuthProvider({ children }) {
   const [profileError, setProfileError] = useState(false)
   const [loading, setLoading] = useState(true)
   const [isAdmin, setIsAdmin] = useState(false)
+  const [appConfig, setAppConfig] = useState(getAppConfig)
+  const [configError, setConfigError] = useState(false)
+  const [promoter, setPromoter] = useState(null) // the promoter record, or null if this person is not an active promoter
+  const [unread, setUnread] = useState(0) // unread messages: a student's own, or the admin's whole inbox
   const signingUp = useRef(false) // sign-up writes the profile itself, so the listener must not race it
 
   const handleAuthChange = useCallback(async (firebaseUser) => {
@@ -89,6 +95,48 @@ export function AuthProvider({ children }) {
     return onAuthStateChanged(auth, handleAuthChange)
   }, [handleAuthChange])
 
+  // Live app settings (free mode, exam date). Listens while someone is signed in.
+  const uid = user ? user.uid : null
+  useEffect(() => {
+    if (!uid) return undefined
+    setConfigError(false)
+    return startAppConfig(
+      (c) => {
+        setAppConfig(c)
+        setConfigError(false)
+      },
+      () => setConfigError(true) // rules not published yet, or offline: keep the last known settings
+    )
+  }, [uid])
+
+  // Live promoter status and unread-message count. Quietly does nothing if the rules are not published yet.
+  useEffect(() => {
+    if (!uid) {
+      setPromoter(null)
+      setUnread(0)
+      return undefined
+    }
+    if (import.meta.env.VITE_E2E && window.__FC_TEST__) {
+      setPromoter(window.__FC_TEST__.promoter || null)
+      setUnread(window.__FC_TEST__.unread || 0)
+      return undefined
+    }
+    const stops = [
+      onSnapshot(doc(db, 'promoters', uid), (s) => setPromoter(s.exists() && s.data().active ? s.data() : null), () => setPromoter(null))
+    ]
+    if (isAdmin) {
+      stops.push(onSnapshot(query(collection(db, 'threads'), where('unreadForAdmin', '==', true)), (s) => setUnread(s.size), () => setUnread(0)))
+    } else {
+      stops.push(onSnapshot(doc(db, 'threads', uid), (s) => setUnread(s.exists() && s.data().unreadForStudent ? 1 : 0), () => setUnread(0)))
+    }
+    return () => stops.forEach((stop) => stop())
+  }, [uid, isAdmin])
+
+  // A referral code typed at sign-up that could not be sent (for example, no signal) is retried quietly after login.
+  useEffect(() => {
+    if (uid && profile) tryPendingReferral()
+  }, [uid, !!profile]) // eslint-disable-line react-hooks/exhaustive-deps
+
   async function signUp({ phoneNumber, password, username, email, faculty }) {
     if (!isValidPhone(phoneNumber)) {
       throw Object.assign(new Error('bad phone'), { code: 'auth/invalid-phone' })
@@ -135,7 +183,7 @@ export function AuthProvider({ children }) {
   }
 
   return (
-    <AuthContext.Provider value={{ user, profile, profileError, loading, isAdmin, signUp, logIn, logOut, refreshProfile }}>
+    <AuthContext.Provider value={{ user, profile, profileError, loading, isAdmin, appConfig, configError, promoter, unread, signUp, logIn, logOut, refreshProfile }}>
       {children}
     </AuthContext.Provider>
   )

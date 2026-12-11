@@ -119,3 +119,19 @@ Suggestions per faculty live in `src/data/departments.js`; the admin page counts
 ## payments/{paystackReference}
 Written only by the server (api/_lib/pay.js) after Paystack confirms a payment. One document per payment, so a payment can never unlock twice.
 Fields: uid, amountNgn, days, paidAt, planUntil. Admins can read; nobody else can.
+
+
+## config/app
+App-wide settings, readable by any signed-in student, written only by the admin API (action `setAppConfig`).
+- `freeMode` (boolean): true opens every paywall for everyone.
+- `examDate` (string `YYYY-MM-DD`, or empty to hide the countdown) and `examLabel` (string, up to 60 characters).
+- `updatedAt`, `updatedBy`.
+
+## Promoters, referrals, payouts, messages (all written only by the admin API)
+- `promoters/{uid}`: `code`, `username`, `active`, `bank` (`bankName`, `accountNumber`, `accountName`) or null. A promoter reads their own; the admin reads all.
+- `promoterCodes/{CODE}`: `uid`, `active`. Server only; the public sign-up check goes through `/api/referral`.
+- `referrals/{studentUid}`: `promoterUid`, `code`, `studentName`, `joinedAt`, `paid`, and once paid `paidAt`, `commission` (the amount on that day), `paymentRef`. No phone numbers.
+- `payouts/{id}`: `promoterUid`, `amount`, `note`, `by`, `at`. Earned = sum of `commission` on paid referrals; paid out = sum of payouts; outstanding = earned minus paid out.
+- `users/{uid}`: `referredBy`, `referralCode`, `referredAt` (set by the server only).
+- `threads/{studentUid}` (`studentName`, `lastText`, `lastFrom`, `lastAt`, `unreadForAdmin`, `unreadForStudent`, `promoterRequest`) with `messages/{id}` (`from`, `text`, `kind`, `at`).
+- `config/app` also holds `promoterRate`.

@@ -595,6 +595,336 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "UNIBEN General Physics textbook, Ch.10 Exercise 10.10 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-ex-01",
+          "prompt": "Which thermometer does not need to touch the hot body?",
+          "options": [
+            "Thermoelectric thermometer",
+            "Liquid-in-glass thermometer",
+            "Resistance thermometer",
+            "Pyrometer"
+          ],
+          "correctIndex": 3,
+          "explanation": "A pyrometer measures the radiation from a hot body, so no contact is needed. The paper listed it as 'None of the above (pyrometer)'.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "PHY 111 past papers (2014 and March 2017), answers worked out here"
+        },
+        {
+          "id": "phy103-ex-02",
+          "prompt": "Which thermometer depends on the Seebeck effect?",
+          "options": [
+            "Thermoelectric thermometer",
+            "Gas thermometer",
+            "Resistance thermometer",
+            "Pyrometer"
+          ],
+          "correctIndex": 0,
+          "explanation": "The Seebeck effect produces a voltage between two different metals held at different temperatures, which is how a thermocouple works.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "PHY 111 past papers (2014 and March 2017), answers worked out here"
+        },
+        {
+          "id": "phy103-ex-03",
+          "prompt": "If C, F, K and R are the Celsius, Fahrenheit, Kelvin and Rankine scales, which relation is NOT correct?",
+          "options": [
+            "C = 0.556(R − 492)",
+            "F = R − 460",
+            "F = 0.556(K − 32) + 273",
+            "F = 1.8C + 32"
+          ],
+          "correctIndex": 2,
+          "explanation": "The correct link is F = 1.8(K − 273) + 32. The relation given mixes a Celsius-style factor with Kelvin and is wrong.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "PHY 111 past papers (2014 and March 2017), answers worked out here"
+        },
+        {
+          "id": "phy103-ex3-051",
+          "prompt": "A clinical thermometer has a constriction in its stem in order to:",
+          "options": [
+            "make the mercury expand faster",
+            "protect the bulb from breaking",
+            "increase the range of the thermometer",
+            "keep the mercury thread from falling back, so the reading can be taken later"
+          ],
+          "correctIndex": 3,
+          "explanation": "Mercury breaks at the narrow part as it cools, so the highest reading stays until the thermometer is shaken.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-052",
+          "prompt": "A thermocouple thermometer depends on the variation with temperature of the:",
+          "options": [
+            "electromotive force (e.m.f.)",
+            "pressure of a gas",
+            "length of a mercury thread",
+            "volume of a liquid"
+          ],
+          "correctIndex": 0,
+          "explanation": "The e.m.f. of a junction of two different metals depends on the junction temperature.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-053",
+          "prompt": "A constant-volume gas thermometer measures temperature through changes in the gas:",
+          "options": [
+            "volume",
+            "pressure",
+            "mass",
+            "colour"
+          ],
+          "correctIndex": 1,
+          "explanation": "With volume held fixed, pressure varies with temperature (P ∝ T).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-054",
+          "prompt": "A liquid-in-glass thermometer responds quickly when its bulb is:",
+          "options": [
+            "thick-walled and the liquid is a poor conductor",
+            "very large and thick",
+            "thin-walled and the liquid is a good conductor",
+            "made of plastic"
+          ],
+          "correctIndex": 2,
+          "explanation": "Fast heat transfer into the liquid and a small heat capacity give a short response time.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-055",
+          "prompt": "Alcohol is used instead of mercury in thermometers for very low temperatures because alcohol has a:",
+          "options": [
+            "higher boiling point",
+            "higher density",
+            "higher conductivity",
+            "much lower freezing point"
+          ],
+          "correctIndex": 3,
+          "explanation": "Alcohol freezes near −115 °C, while mercury freezes near −39 °C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-056",
+          "prompt": "Water is a poor choice of thermometric liquid mainly because it:",
+          "options": [
+            "expands irregularly (anomalously) between 0 °C and 4 °C",
+            "has a high boiling point",
+            "is colourless",
+            "has a low specific heat capacity"
+          ],
+          "correctIndex": 0,
+          "explanation": "Water contracts as it warms from 0 °C to 4 °C, so a reading could correspond to two temperatures.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-057",
+          "prompt": "A thermopile is used to detect:",
+          "options": [
+            "sound",
+            "radiant heat energy",
+            "pressure",
+            "humidity"
+          ],
+          "correctIndex": 1,
+          "explanation": "It is a set of thermocouples in series that produce an e.m.f. from absorbed radiation.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex4-001",
+          "prompt": "A resistance thermometer reads 80.35 Ω at the triple point of water and 86.28 Ω at an unknown temperature. The temperature is:",
+          "options": [
+            "273.2 K",
+            "293.3 K",
+            "86.3 K",
+            "253.5 K"
+          ],
+          "correctIndex": 1,
+          "explanation": "T = (R/R_tr) × 273.16 = (86.28/80.35)(273.16) = 293.3 K.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-002",
+          "prompt": "A copper-wire thermometer shows 2.56, 3.62 and 3.15 Ω at 0°C, 100°C and 55°C. The platinum-scale reading at the 55°C point is:",
+          "options": [
+            "55°C",
+            "59.0°C",
+            "55.66°C",
+            "53.2°C"
+          ],
+          "correctIndex": 2,
+          "explanation": "(3.15 − 2.56)/(3.62 − 2.56) × 100 = 55.66°C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-003",
+          "prompt": "36°R (Rankine) is equal to:",
+          "options": [
+            "−423.9°C",
+            "20°C",
+            "−273°C",
+            "−253.3°C"
+          ],
+          "correctIndex": 3,
+          "explanation": "F = R − 460 = −424°F, then C = 5/9(−424 − 32) = −253.3°C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-004",
+          "prompt": "A fever of 39.4°C is ________ on the Fahrenheit scale.",
+          "options": [
+            "103°F",
+            "70.9°F",
+            "126.9°F",
+            "39.4°F"
+          ],
+          "correctIndex": 0,
+          "explanation": "F = 9/5(39.4) + 32 = 102.9°F.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-005",
+          "prompt": "A temperature rise of 3°C corresponds to a rise of ________ °F.",
+          "options": [
+            "37.4",
+            "5.4",
+            "1.7",
+            "3"
+          ],
+          "correctIndex": 1,
+          "explanation": "ΔF = (9/5)ΔC = 5.4.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-006",
+          "prompt": "The resistance of a wire rises by 10% for a temperature coefficient of 3.8 × 10⁻³ K⁻¹. The temperature rise is about:",
+          "options": [
+            "2.6 K",
+            "38 K",
+            "26.3 K",
+            "10 K"
+          ],
+          "correctIndex": 2,
+          "explanation": "0.1 = 3.8 × 10⁻³ ΔT gives ΔT = 26.3 K.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-007",
+          "prompt": "A platinum wire has R = R₀(1 + at + bt²) with a = 3.8 × 10⁻³ and b = −5.6 × 10⁻⁷. The platinum-scale reading at a true 200°C is about:",
+          "options": [
+            "200°C",
+            "203°C",
+            "190°C",
+            "197°C"
+          ],
+          "correctIndex": 3,
+          "explanation": "c = 200(a + 200b)/(a + 100b) = 200(3.688 × 10⁻³)/(3.744 × 10⁻³) = 197°C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-008",
+          "prompt": "A platinum wire has resistances 5.5, 7.5 and 14.5 Ω at 0°C, 100°C and 444.6°C. In R = R₀(1 + αt + βt²), α is about:",
+          "options": [
+            "3.62 × 10⁻³ °C⁻¹",
+            "1.28 × 10⁻⁷ °C⁻¹",
+            "3.62 × 10⁻⁵ °C⁻¹",
+            "5.5 × 10⁻³ °C⁻¹"
+          ],
+          "correctIndex": 0,
+          "explanation": "Solving 100α + 10⁴β = 0.3636 and 444.6α + 444.6²β = 1.636 gives α = 3.62 × 10⁻³ and β = 1.28 × 10⁻⁷.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-009",
+          "prompt": "For the same wire, β is about:",
+          "options": [
+            "3.62 × 10⁻³ °C⁻²",
+            "1.28 × 10⁻⁷ °C⁻²",
+            "1.28 × 10⁻⁵ °C⁻²",
+            "−1.28 × 10⁻⁷ °C⁻²"
+          ],
+          "correctIndex": 1,
+          "explanation": "See the simultaneous equations for α and β above.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-010",
+          "prompt": "Mercury is a good thermometric liquid mainly because it:",
+          "options": [
+            "has a high specific heat",
+            "freezes at −114.9°C",
+            "does not wet glass and expands uniformly",
+            "is a poor conductor of heat"
+          ],
+          "correctIndex": 2,
+          "explanation": "It also conducts heat well and is easy to see in a narrow bore.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-011",
+          "prompt": "The radiation pyrometer is used to measure:",
+          "options": [
+            "temperatures below −39°C",
+            "the pressure of a gas",
+            "small temperature differences in water",
+            "very high temperatures without touching the body"
+          ],
+          "correctIndex": 3,
+          "explanation": "It measures the radiation from the hot body.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-012",
+          "prompt": "The thermoelectric thermometer works on the:",
+          "options": [
+            "Seebeck effect",
+            "Doppler effect",
+            "photoelectric effect",
+            "Joule effect"
+          ],
+          "correctIndex": 0,
+          "explanation": "Heating one junction of two dissimilar metals gives an EMF.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
         }
       ]
     },
@@ -1247,6 +1577,306 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "UNIBEN General Physics textbook, Ch.11 Exercise 11.9 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-ex-09",
+          "prompt": "Equal masses of aluminium and copper at the same temperature are heated through the same temperature rise. Which needs more heat?",
+          "options": [
+            "Copper",
+            "They need the same",
+            "It depends on the temperature",
+            "Aluminium"
+          ],
+          "correctIndex": 3,
+          "explanation": "Q = mcΔT. Aluminium has the larger specific heat capacity (about 900 J/kg·K against 385 for copper).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "PHY 111 past papers (2014 and March 2017), answers worked out here"
+        },
+        {
+          "id": "phy103-ex3-062",
+          "prompt": "Equal masses of iron and water receive the same amount of heat. The iron’s temperature rises more because iron has a:",
+          "options": [
+            "higher specific heat capacity",
+            "higher density",
+            "lower specific heat capacity",
+            "lower melting point"
+          ],
+          "correctIndex": 2,
+          "explanation": "ΔT = Q/(mc), so for the same Q and m, a smaller c gives a larger ΔT.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex4-013",
+          "prompt": "A gas expands from 10 to 16 litres against a constant 1 atm. The work done is (1 L·atm = 101.33 J):",
+          "options": [
+            "101 J",
+            "608 J",
+            "60.8 J",
+            "1013 J"
+          ],
+          "correctIndex": 1,
+          "explanation": "W = PΔV = 6 L·atm = 6 × 101.33 = 608 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-014",
+          "prompt": "A machine converts 25.7 W entirely into heat for 5 s. The heat in kilocalories is:",
+          "options": [
+            "3.07 kcal",
+            "0.128 kcal",
+            "3.07 × 10⁻² kcal",
+            "128.5 kcal"
+          ],
+          "correctIndex": 2,
+          "explanation": "Energy = 128.5 J = 128.5/4186 kcal.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-015",
+          "prompt": "Water falling 51 m converts all its potential energy to heat. The temperature rise of the water is about (c = 4200 J/kg·K):",
+          "options": [
+            "1.2°C",
+            "0.012°C",
+            "2.5°C",
+            "0.12°C"
+          ],
+          "correctIndex": 3,
+          "explanation": "ΔT = gh/c = 9.81 × 51/4200.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-016",
+          "prompt": "A 500 m waterfall retains 65% of the heat generated. The temperature rise is about (g = 10 m/s²):",
+          "options": [
+            "1.8°C",
+            "2.4°C",
+            "1.2°C",
+            "0.65°C"
+          ],
+          "correctIndex": 0,
+          "explanation": "0.65(4200)ΔT = 10 × 500, so ΔT = 5000/2730.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-017",
+          "prompt": "70 kg of water at 26°C is mixed with 10 kg at 90°C. The final temperature is:",
+          "options": [
+            "58°C",
+            "34°C",
+            "60°C",
+            "40°C"
+          ],
+          "correctIndex": 1,
+          "explanation": "70(T − 26) = 10(90 − T) gives T = 34°C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-018",
+          "prompt": "60 g of water at 90°C is mixed with 20 g at 30°C. The final temperature is:",
+          "options": [
+            "60°C",
+            "65°C",
+            "75°C",
+            "80°C"
+          ],
+          "correctIndex": 2,
+          "explanation": "60(90 − T) = 20(T − 30) gives T = 75°C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-019",
+          "prompt": "The heat needed to turn 10 g of ice at 0°C into water at 10°C is (L_f = 336000 J/kg, c = 4200 J/kg·K):",
+          "options": [
+            "420 J",
+            "3360 J",
+            "7200 J",
+            "3780 J"
+          ],
+          "correctIndex": 3,
+          "explanation": "0.01(336000) + 0.01(4200)(10) = 3360 + 420.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-020",
+          "prompt": "The heat released when 10 g of steam at 100°C condenses and cools to water at 45°C is (L_v = 2.26 × 10⁶ J/kg):",
+          "options": [
+            "24910 J",
+            "22600 J",
+            "2310 J",
+            "28000 J"
+          ],
+          "correctIndex": 0,
+          "explanation": "22600 + 0.01(4200)(55) = 22600 + 2310.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-021",
+          "prompt": "1 kg of water is heated from 25°C to 40°C in 20 min. The heater power is:",
+          "options": [
+            "63 W",
+            "52.5 W",
+            "3.15 W",
+            "315 W"
+          ],
+          "correctIndex": 1,
+          "explanation": "Q = 4200 × 15 = 63000 J, so P = 63000/1200.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-022",
+          "prompt": "The same heater warms 1 kg of glycerin by 15°C in 12 min. The specific heat of glycerin is:",
+          "options": [
+            "4200 J/kg·K",
+            "1512 J/kg·K",
+            "2520 J/kg·K",
+            "2100 J/kg·K"
+          ],
+          "correctIndex": 2,
+          "explanation": "E = 52.5 × 720 = 37800 J, so c = 37800/15.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-023",
+          "prompt": "A calorimeter (60 J/K) holds 0.15 kg of water at 20°C. 1 kg of a liquid at 90°C is added and the mixture settles at 45°C. The specific heat of the liquid is about:",
+          "options": [
+            "4200 J/kg·K",
+            "1500 J/kg·K",
+            "337 J/kg·K",
+            "383 J/kg·K"
+          ],
+          "correctIndex": 3,
+          "explanation": "1500 + 15750 = 45c, so c = 383.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-024",
+          "prompt": "How much heat turns 1 kg of ice at 0°C into steam at 100°C?",
+          "options": [
+            "3.02 × 10⁶ J",
+            "2.6 × 10⁶ J",
+            "4.2 × 10⁵ J",
+            "2.26 × 10⁶ J"
+          ],
+          "correctIndex": 0,
+          "explanation": "340000 + 420000 + 2260000 = 3.02 × 10⁶ J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-025",
+          "prompt": "The heat needed to change 10 kg of ice at −20°C to steam at 120°C is about:",
+          "options": [
+            "3.06 × 10⁶ J",
+            "3.06 × 10⁷ J",
+            "2.3 × 10⁷ J",
+            "4.1 × 10⁷ J"
+          ],
+          "correctIndex": 1,
+          "explanation": "10(42000 + 333000 + 418600 + 2226000 + 40200) = 3.06 × 10⁷ J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-026",
+          "prompt": "A 0.25 kg cup at 20°C is filled with 0.25 kg of boiling coffee and they settle at 80°C. The specific heat of the cup is:",
+          "options": [
+            "4200 J/kg·K",
+            "350 J/kg·K",
+            "1400 J/kg·K",
+            "700 J/kg·K"
+          ],
+          "correctIndex": 2,
+          "explanation": "c(60) = 4200(20), so c = 1400.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-027",
+          "prompt": "A heater supplies 240 BTU. In joules this is about:",
+          "options": [
+            "2.53 × 10³ J",
+            "6.05 × 10⁴ J",
+            "1.0 × 10⁶ J",
+            "2.53 × 10⁵ J"
+          ],
+          "correctIndex": 3,
+          "explanation": "240 × 252 cal × 4.186 J/cal = 253169 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-028",
+          "prompt": "A 2800 kcal meal is “worked off” by lifting a 20 kg mass 1 m (g = 10 m/s²). The number of lifts is about:",
+          "options": [
+            "58600",
+            "5860",
+            "586000",
+            "2800"
+          ],
+          "correctIndex": 0,
+          "explanation": "11.72 × 10⁶ J ÷ 200 J = 58604.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-029",
+          "prompt": "At one lift every 5 s, the lifting in the last question takes about:",
+          "options": [
+            "8.1 hours",
+            "81 hours",
+            "810 hours",
+            "16 hours"
+          ],
+          "correctIndex": 1,
+          "explanation": "58604 × 5 s = 293020 s = 81.4 h.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-030",
+          "prompt": "Latent heat of vaporization of a substance is greater than its latent heat of fusion because:",
+          "options": [
+            "the temperature rises more",
+            "vapour has less energy than liquid",
+            "more energy is needed to separate the molecules completely",
+            "fusion needs no heat"
+          ],
+          "correctIndex": 2,
+          "explanation": "Boiling overcomes the attraction between molecules entirely, whereas melting only loosens them.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
         }
       ]
     },
@@ -1949,6 +2579,366 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "UNIBEN General Physics textbook, Ch.15 Exercise 5 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-ex-04",
+          "prompt": "A steel beam is 5.0 m long at 68 °F. On a hot day the temperature rises to 40 °C. What is the change in length? (α = 12 × 10⁻⁶ /°C)",
+          "options": [
+            "0.9 mm",
+            "1.2 mm",
+            "1.0 mm",
+            "1.4 mm"
+          ],
+          "correctIndex": 1,
+          "explanation": "68 °F = 20 °C, so ΔT = 20 °C. ΔL = αLΔT = 12 × 10⁻⁶ × 5.0 × 20 = 1.2 × 10⁻³ m.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "PHY 111 past papers (2014 and March 2017), answers worked out here"
+        },
+        {
+          "id": "phy103-ex-05",
+          "prompt": "A 5.0 m steel beam (α = 12 × 10⁻⁶ /°C, Y = 20 × 10¹⁰ N/m², area 60 cm²) has its ends against rigid supports while heated from 20 °C to 40 °C. What force does it exert on the supports?",
+          "options": [
+            "2.6 × 10⁵ N",
+            "2.7 × 10⁵ N",
+            "2.9 × 10⁵ N",
+            "2.88 × 10⁵ N"
+          ],
+          "correctIndex": 3,
+          "explanation": "F = YAαΔT = (20 × 10¹⁰)(60 × 10⁻⁴)(12 × 10⁻⁶)(20) = 2.88 × 10⁵ N.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "PHY 111 past papers (2014 and March 2017), answers worked out here"
+        },
+        {
+          "id": "phy103-ex-06",
+          "prompt": "Which relation between the expansion coefficients is NOT correct? (α linear, β area, γ volume)",
+          "options": [
+            "β = ½γ",
+            "α = β/2",
+            "α = γ/3",
+            "γ = (3/2)β"
+          ],
+          "correctIndex": 0,
+          "explanation": "β = 2α and γ = 3α, so β = (2/3)γ, not ½γ.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "PHY 111 past papers (2014 and March 2017), answers worked out here"
+        },
+        {
+          "id": "phy103-ex3-058",
+          "prompt": "A clock with a metal balance wheel will lose time in hot weather because the wheel:",
+          "options": [
+            "contracts, making each swing slower",
+            "becomes magnetic",
+            "expands, making each swing slower",
+            "gets heavier"
+          ],
+          "correctIndex": 2,
+          "explanation": "A larger wheel has a larger moment of inertia, which lengthens the period.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-059",
+          "prompt": "A thick glass cup often cracks when hot liquid is poured into it because the:",
+          "options": [
+            "outer wall expands before the inner wall",
+            "glass melts",
+            "glass contracts uniformly",
+            "inner wall expands before the outer wall does"
+          ],
+          "correctIndex": 3,
+          "explanation": "The uneven expansion sets up stresses that can crack the glass.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-060",
+          "prompt": "A floating ice cube in a glass of water filled to the brim melts. The water level:",
+          "options": [
+            "stays the same, with no overflow",
+            "rises and spills",
+            "falls below the brim",
+            "falls then rises"
+          ],
+          "correctIndex": 0,
+          "explanation": "Floating ice displaces its own weight of water, which equals the volume of the water it becomes.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-061",
+          "prompt": "When water is heated from 0 °C to 30 °C, its density:",
+          "options": [
+            "falls steadily",
+            "first rises up to 4 °C, then falls",
+            "rises steadily",
+            "stays constant"
+          ],
+          "correctIndex": 1,
+          "explanation": "Water is densest at about 4 °C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex4-031",
+          "prompt": "A 1500 cm steel girder (α = 1.2 × 10⁻⁵ /°C) is heated from 5°C to 25°C. Its length increases by:",
+          "options": [
+            "3.6 cm",
+            "0.036 cm",
+            "1.8 cm",
+            "0.36 cm"
+          ],
+          "correctIndex": 3,
+          "explanation": "ΔL = αLΔT = 1.2 × 10⁻⁵ × 1500 × 20.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-032",
+          "prompt": "A steel girder (cross-section 3000 cm², E = 2 × 10⁷ N/cm², α = 1.2 × 10⁻⁵ /°C) is heated by 20°C and prevented from expanding. The force is:",
+          "options": [
+            "1.44 × 10⁷ N",
+            "1.44 × 10⁶ N",
+            "7.2 × 10⁶ N",
+            "2.4 × 10⁷ N"
+          ],
+          "correctIndex": 0,
+          "explanation": "F = AEαΔT = 3000 × 2 × 10⁷ × 1.2 × 10⁻⁵ × 20.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-033",
+          "prompt": "A 2000 cm steel rod is heated from 28°C to 45°C (α = 1.2 × 10⁻⁵ /°C). Its length increases by:",
+          "options": [
+            "4.1 cm",
+            "0.41 cm",
+            "0.041 cm",
+            "0.20 cm"
+          ],
+          "correctIndex": 1,
+          "explanation": "ΔL = 1.2 × 10⁻⁵ × 2000 × 17.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-034",
+          "prompt": "A 1000 cm steel bar is heated from 10°C to 60°C (α = 1.2 × 10⁻⁵ /°C). Its length increases by:",
+          "options": [
+            "6 cm",
+            "0.06 cm",
+            "0.6 cm",
+            "1.2 cm"
+          ],
+          "correctIndex": 2,
+          "explanation": "ΔL = 1.2 × 10⁻⁵ × 1000 × 50.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-035",
+          "prompt": "10 cm³ of gasoline (γ = 9.6 × 10⁻⁴ /K) is warmed from 0°C to 30°C. Its volume increases by:",
+          "options": [
+            "2.9 cm³",
+            "0.029 cm³",
+            "0.96 cm³",
+            "0.29 cm³"
+          ],
+          "correctIndex": 3,
+          "explanation": "ΔV = 9.6 × 10⁻⁴ × 10 × 30 = 0.288 cm³.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-036",
+          "prompt": "A square plate of side 15 cm and thickness 5 mm (α = 2 × 10⁻⁵ /K) is heated by 55°C. The increase in volume is about:",
+          "options": [
+            "3.7 × 10⁻⁷ m³",
+            "3.7 × 10⁻⁵ m³",
+            "1.2 × 10⁻⁷ m³",
+            "7.4 × 10⁻⁷ m³"
+          ],
+          "correctIndex": 0,
+          "explanation": "V = 1.125 × 10⁻⁴ m³ and γ = 6 × 10⁻⁵ /K, so ΔV = 6 × 10⁻⁵ × 1.125 × 10⁻⁴ × 55.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-037",
+          "prompt": "A solid metal cylinder has linear expansivity α. Heating it from 30°C to 70°C changes its volume by the ratio V₂/V₁ ≈",
+          "options": [
+            "1 + 40α",
+            "1 + 120α",
+            "1 + 80α",
+            "1 + 40α³"
+          ],
+          "correctIndex": 1,
+          "explanation": "V₂/V₁ = 1 + 3αΔT = 1 + 3α(40).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-038",
+          "prompt": "The relation between linear, area and volume expansivities of an isotropic solid is:",
+          "options": [
+            "β = α/2 and γ = α/3",
+            "β = α² and γ = α³",
+            "β = 2α and γ = 3α",
+            "β = 3α and γ = 2α"
+          ],
+          "correctIndex": 2,
+          "explanation": "Area has two length dimensions and volume has three.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-039",
+          "prompt": "An iron tyre of inside diameter 0.992 m is to fit a wheel of diameter 1 m (α = 1.2 × 10⁻⁵ /°C). Starting at 20°C it must be heated to about:",
+          "options": [
+            "672°C",
+            "20.7°C",
+            "1000°C",
+            "692°C"
+          ],
+          "correctIndex": 3,
+          "explanation": "ΔT = 0.008/(1.2 × 10⁻⁵ × 0.992) = 672°C, so T = 692°C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-040",
+          "prompt": "A lead rod is 100 cm long. An iron rod expands equally with it at all temperatures if its length is (α_lead = 27 × 10⁻⁶, α_iron = 12 × 10⁻⁶ /°C):",
+          "options": [
+            "225 cm",
+            "44 cm",
+            "100 cm",
+            "150 cm"
+          ],
+          "correctIndex": 0,
+          "explanation": "27 × 100 = 12 × L, so L = 225 cm.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-041",
+          "prompt": "A circular hole in an aluminium plate is 2.54 cm across at 0°C (α = 2.29 × 10⁻⁵ /°C). At 100°C its diameter is about:",
+          "options": [
+            "2.552 cm",
+            "2.546 cm",
+            "2.54 cm",
+            "2.60 cm"
+          ],
+          "correctIndex": 1,
+          "explanation": "d = 2.54(1 + 2.29 × 10⁻³) = 2.546 cm. A hole expands as the solid material would.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-042",
+          "prompt": "A brass rod 1500 cm long at 10°C (α = 1.9 × 10⁻⁵ /°C) must expand by 9 mm. It must be heated to about:",
+          "options": [
+            "31.6°C",
+            "60°C",
+            "41.6°C",
+            "10.6°C"
+          ],
+          "correctIndex": 2,
+          "explanation": "ΔT = 0.9/(1.9 × 10⁻⁵ × 1500) = 31.6°C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-043",
+          "prompt": "A Pyrex beaker holding 250 cm³ of water at 20°C is heated to 60°C (γ_water = 2.1 × 10⁻⁴, γ_Pyrex = 0.09 × 10⁻⁴ /°C). The water that overflows is:",
+          "options": [
+            "2.1 cm³",
+            "0.09 cm³",
+            "2.19 cm³",
+            "2.01 cm³"
+          ],
+          "correctIndex": 3,
+          "explanation": "Water expands 2.1 cm³ and the beaker 0.09 cm³, so the overflow is the difference.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-044",
+          "prompt": "A density bottle empty weighs 16.5 g. Filled with paraffin at 25°C it weighs 45.2 g and after heating to 80°C and cooling it weighs 43.5 g. The apparent expansivity is about:",
+          "options": [
+            "1.14 × 10⁻³ /K",
+            "6.3 × 10⁻² /K",
+            "1.17 × 10⁻³ /K",
+            "4.4 × 10⁻⁵ /K"
+          ],
+          "correctIndex": 0,
+          "explanation": "γₐ = 1.7/(27 × 55) = 1.14 × 10⁻³ /K.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-045",
+          "prompt": "With γ_glass = 2.7 × 10⁻⁵ /K, the real expansivity of that paraffin is about:",
+          "options": [
+            "1.14 × 10⁻³ /K",
+            "1.17 × 10⁻³ /K",
+            "1.11 × 10⁻³ /K",
+            "2.7 × 10⁻⁵ /K"
+          ],
+          "correctIndex": 1,
+          "explanation": "γ_real = γ_apparent + γ_container = 1.14 × 10⁻³ + 0.027 × 10⁻³.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-046",
+          "prompt": "The density of brass is 15.2 g/cm³ at 0°C (γ = 5.7 × 10⁻⁵ /K). At 60°C it is about:",
+          "options": [
+            "15.3 g/cm³",
+            "14.0 g/cm³",
+            "15.1 g/cm³",
+            "15.2 g/cm³"
+          ],
+          "correctIndex": 2,
+          "explanation": "d = 15.2/(1 + 5.7 × 10⁻⁵ × 60) = 15.15.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-047",
+          "prompt": "The density of iron is 4.8 g/cm³ at 30°C (α = 1.2 × 10⁻⁵ /K). At 80°C it is about:",
+          "options": [
+            "4.81 g/cm³",
+            "4.8 g/cm³",
+            "4.2 g/cm³",
+            "4.79 g/cm³"
+          ],
+          "correctIndex": 3,
+          "explanation": "d = 4.8/(1 + 3.6 × 10⁻⁵ × 50) = 4.791.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
         }
       ]
     },
@@ -2692,6 +3682,306 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "UNIBEN General Physics textbook, Ch.14 Exercise 14.18 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-ex3-041",
+          "prompt": "Silvering the walls of a vacuum flask mainly reduces heat loss by:",
+          "options": [
+            "conduction",
+            "radiation",
+            "convection",
+            "evaporation"
+          ],
+          "correctIndex": 1,
+          "explanation": "Shiny surfaces reflect radiation and are poor emitters; the vacuum already stops conduction and convection.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-042",
+          "prompt": "The vacuum between the double walls of a flask prevents heat transfer by:",
+          "options": [
+            "radiation only",
+            "evaporation only",
+            "conduction and convection",
+            "none of these"
+          ],
+          "correctIndex": 2,
+          "explanation": "Both need a material medium, and a vacuum has none.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-043",
+          "prompt": "A metal blade feels colder than a wooden handle at the same room temperature because the metal:",
+          "options": [
+            "has a lower temperature",
+            "has a higher specific heat capacity only",
+            "radiates more heat",
+            "conducts heat away from your hand faster"
+          ],
+          "correctIndex": 3,
+          "explanation": "Both are at the same temperature, but metal’s higher thermal conductivity drains heat from your skin faster.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-044",
+          "prompt": "A kettle covered in soot cools faster than a polished one because soot is a:",
+          "options": [
+            "better radiator of heat",
+            "better reflector of heat",
+            "poorer conductor of heat",
+            "better insulator"
+          ],
+          "correctIndex": 0,
+          "explanation": "Dull, dark surfaces are good emitters and absorbers of radiation; shiny ones reflect it.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-045",
+          "prompt": "Thermal radiation travels as:",
+          "options": [
+            "sound waves needing air",
+            "infrared electromagnetic waves, needing no medium",
+            "convection currents in a fluid",
+            "vibrating molecules in solids"
+          ],
+          "correctIndex": 1,
+          "explanation": "Radiation is how the Sun’s heat reaches Earth through space.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-046",
+          "prompt": "Convection currents in a fluid are set up because the heated fluid:",
+          "options": [
+            "becomes denser and rises",
+            "becomes denser and sinks",
+            "becomes less dense and rises",
+            "does not change density"
+          ],
+          "correctIndex": 2,
+          "explanation": "Warm fluid expands, becomes lighter and rises while cooler, denser fluid sinks to replace it.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-047",
+          "prompt": "The sea breeze that blows by day goes from:",
+          "options": [
+            "the land to the sea",
+            "north to south always",
+            "the upper air to the sea",
+            "the sea to the land"
+          ],
+          "correctIndex": 3,
+          "explanation": "Land warms faster, so air above it rises and cooler sea air flows in to replace it.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-048",
+          "prompt": "A car radiator cools the engine mainly by:",
+          "options": [
+            "convection of the coolant and the air around it",
+            "radiation only",
+            "conduction through the tyres",
+            "evaporation of petrol"
+          ],
+          "correctIndex": 0,
+          "explanation": "Coolant circulates by convection and air flowing past the fins carries the heat away.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-049",
+          "prompt": "Cooking pots are made of metal because metals:",
+          "options": [
+            "are good insulators",
+            "are good conductors of heat",
+            "have low melting points",
+            "have high specific heat capacity only"
+          ],
+          "correctIndex": 1,
+          "explanation": "High thermal conductivity moves heat quickly from the fire to the food.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-050",
+          "prompt": "The rate at which a hot body loses heat to its surroundings depends on the:",
+          "options": [
+            "mass of the surroundings only",
+            "colour of the room",
+            "temperature difference between the body and its surroundings",
+            "time of day"
+          ],
+          "correctIndex": 2,
+          "explanation": "Newton’s law of cooling: the rate of loss is proportional to the excess temperature.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex4-069",
+          "prompt": "Heat flows at 142 kcal/hr along a 30 cm aluminium rod of diameter 2.5 cm with ends at 500°C and 20°C. The thermal conductivity is about:",
+          "options": [
+            "21 W/m·°C",
+            "210 W/m·°C",
+            "2100 W/m·°C",
+            "49 W/m·°C"
+          ],
+          "correctIndex": 1,
+          "explanation": "H = 165 W and A = 4.91 × 10⁻⁴ m², so k = HL/(AΔT) = 165(0.3)/(4.91 × 10⁻⁴ × 480).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-070",
+          "prompt": "The temperature gradient in the earth beneath the ocean is 0.07°C/m and k = 0.84 W/m·°C. The heat flow per square metre is:",
+          "options": [
+            "12 W/m²",
+            "0.588 W/m²",
+            "0.0588 W/m²",
+            "0.07 W/m²"
+          ],
+          "correctIndex": 2,
+          "explanation": "H/A = k × gradient.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-071",
+          "prompt": "A 50 cm rod of diameter 5 cm has ends at 600°C and 40°C and conducts 150 kcal/hr. The conductivity is about:",
+          "options": [
+            "7.9 W/m·°C",
+            "174 W/m·°C",
+            "790 W/m·°C",
+            "79 W/m·°C"
+          ],
+          "correctIndex": 3,
+          "explanation": "H = 174.4 W, so k = 174.4(0.5)/(1.96 × 10⁻³ × 560).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-072",
+          "prompt": "A radiator (e = 0.70, area 1.5 m²) is at 100°C in 20°C surroundings. The net radiated power is about:",
+          "options": [
+            "714 W",
+            "7140 W",
+            "71 W",
+            "1020 W"
+          ],
+          "correctIndex": 0,
+          "explanation": "1.5(0.70)(5.67 × 10⁻⁸)(373⁴ − 293⁴) = 713.6 W.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-073",
+          "prompt": "A 100 W filament at 2460 K has emissivity 0.35. Its surface area is about:",
+          "options": [
+            "1.4 × 10⁻² m²",
+            "1.4 × 10⁻⁴ m²",
+            "7.3 × 10⁻⁶ m²",
+            "1.4 × 10⁻⁶ m²"
+          ],
+          "correctIndex": 1,
+          "explanation": "A = H/(σeT⁴) = 100/(5.67 × 10⁻⁸ × 0.35 × 2460⁴).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-074",
+          "prompt": "Human skin (e = 0.7, area 0.27 m², 37°C) in 20°C air radiates a net power of about:",
+          "options": [
+            "200 W",
+            "2 W",
+            "20 W",
+            "100 W"
+          ],
+          "correctIndex": 2,
+          "explanation": "0.27(0.7)(5.67 × 10⁻⁸)(310⁴ − 293⁴) = 20 W.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-075",
+          "prompt": "A black sphere of radius 2 cm at −83°C in 27°C walls absorbs net 1.849 W. The Stefan constant implied is about:",
+          "options": [
+            "5.4 × 10⁻⁶ W/m²K⁴",
+            "1.7 × 10⁻⁷ W/m²K⁴",
+            "5.67 × 10⁻⁸ W/m²K⁴",
+            "5.4 × 10⁻⁸ W/m²K⁴"
+          ],
+          "correctIndex": 3,
+          "explanation": "σ = 1.849/(16π × 10⁻⁴(300⁴ − 190⁴)) = 5.41 × 10⁻⁸.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-076",
+          "prompt": "If the Sun radiates 6.3 × 10⁷ W/m², its surface temperature is about (σ = 5.67 × 10⁻⁸):",
+          "options": [
+            "5800 K",
+            "58000 K",
+            "580 K",
+            "2900 K"
+          ],
+          "correctIndex": 0,
+          "explanation": "T = (6.3 × 10⁷/5.67 × 10⁻⁸)^(1/4) = 5774 K.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-077",
+          "prompt": "Heat transfer that needs no medium is:",
+          "options": [
+            "conduction",
+            "radiation",
+            "convection",
+            "forced convection"
+          ],
+          "correctIndex": 1,
+          "explanation": "Radiation travels as electromagnetic waves, as sunlight crosses space.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-078",
+          "prompt": "Convection can occur only in:",
+          "options": [
+            "solids",
+            "vacuum",
+            "fluids",
+            "metals"
+          ],
+          "correctIndex": 2,
+          "explanation": "It needs the bulk movement of a heated fluid.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
         }
       ]
     },
@@ -3022,6 +4312,201 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "UNIBEN General Physics textbook, Ch.13 Exercise 13.10b (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-ex-07",
+          "prompt": "A low-density gas in a rigid container is heated from 20 °C to 60 °C. By what factor does the pressure change?",
+          "options": [
+            "1.12",
+            "1.15",
+            "1.14",
+            "1.50"
+          ],
+          "correctIndex": 2,
+          "explanation": "At constant volume P ∝ T: 333 K/293 K ≈ 1.14.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "PHY 111 past papers (2014 and March 2017), answers worked out here"
+        },
+        {
+          "id": "phy103-ex-08",
+          "prompt": "A low-density gas is kept at constant pressure while its temperature rises from 10 °C to 40 °C. What is the percentage change in volume?",
+          "options": [
+            "0.11%",
+            "About 10%",
+            "0.06%",
+            "1.11%"
+          ],
+          "correctIndex": 1,
+          "explanation": "V ∝ T: (313 − 283)/283 ≈ 10.6%, which is nearest to 10%.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "PHY 111 past papers (2014 and March 2017), answers worked out here"
+        },
+        {
+          "id": "phy103-ex3-035",
+          "prompt": "At constant pressure, the volume of a fixed mass of gas is directly proportional to its absolute temperature. This is:",
+          "options": [
+            "Boyle’s law",
+            "the pressure law",
+            "Dalton’s law",
+            "Charles’s law"
+          ],
+          "correctIndex": 3,
+          "explanation": "V ∝ T at constant pressure is Charles’s law (T in kelvin).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-036",
+          "prompt": "At constant volume, the pressure of a fixed mass of gas is directly proportional to its absolute temperature. This is the:",
+          "options": [
+            "pressure law (Gay-Lussac’s law)",
+            "Charles’s law",
+            "Boyle’s law",
+            "law of partial pressures"
+          ],
+          "correctIndex": 0,
+          "explanation": "P ∝ T at constant volume is the pressure law.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-037",
+          "prompt": "As a gas bubble rises in water at constant temperature, its volume increases because:",
+          "options": [
+            "its temperature rises",
+            "the pressure on it falls (Boyle’s law)",
+            "its mass increases",
+            "gravity weakens"
+          ],
+          "correctIndex": 1,
+          "explanation": "At constant temperature PV is constant, so lower pressure means larger volume.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-038",
+          "prompt": "The average kinetic energy of the molecules of a gas is directly proportional to its:",
+          "options": [
+            "pressure",
+            "volume",
+            "absolute (kelvin) temperature",
+            "density"
+          ],
+          "correctIndex": 2,
+          "explanation": "From kinetic theory, mean KE = (3/2)kT.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-039",
+          "prompt": "The pressure a gas exerts on the walls of its container is caused by:",
+          "options": [
+            "molecules attracting each other",
+            "the weight of the gas",
+            "chemical reactions with the wall",
+            "molecules colliding with the walls"
+          ],
+          "correctIndex": 3,
+          "explanation": "Each collision gives the wall a small impulse; the average over many collisions is a steady pressure.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex3-040",
+          "prompt": "Heating a gas in a sealed rigid container increases its pressure because the molecules:",
+          "options": [
+            "move faster and hit the walls harder and more often",
+            "become larger",
+            "become heavier",
+            "stop colliding with each other"
+          ],
+          "correctIndex": 0,
+          "explanation": "Volume is fixed, so the higher molecular speed raises both collision rate and impulse.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex4-048",
+          "prompt": "Gas at 6 × 10⁻³ m³ is compressed at constant temperature until its pressure doubles. The new volume is:",
+          "options": [
+            "3 × 10⁻³ m³",
+            "12 × 10⁻³ m³",
+            "6 × 10⁻³ m³",
+            "1.5 × 10⁻³ m³"
+          ],
+          "correctIndex": 0,
+          "explanation": "P₁V₁ = P₂V₂ gives V₂ = V₁/2.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-049",
+          "prompt": "A 0.5 m³ tank holds oxygen at 1.5 × 10⁶ N/m² and 20°C (R = 8.31 J/mol·K). The number of moles is about:",
+          "options": [
+            "10.3",
+            "308",
+            "3.1",
+            "1.5 × 10⁴"
+          ],
+          "correctIndex": 1,
+          "explanation": "n = PV/RT = 7.5 × 10⁵/(8.31 × 293).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-050",
+          "prompt": "A gas of volume 1000 cm³ at 20°C and 1 × 10⁴ N/m² contains about ________ molecules.",
+          "options": [
+            "2.5 × 10²³",
+            "6.0 × 10²³",
+            "2.5 × 10²¹",
+            "4.1 × 10⁻³"
+          ],
+          "correctIndex": 2,
+          "explanation": "n = PV/RT = 4.1 × 10⁻³ mol and N = n N_A = 2.5 × 10²¹.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-051",
+          "prompt": "A gas molecule has r.m.s. speed 500 m/s at 20°C. At 80°C it is about:",
+          "options": [
+            "1500 m/s",
+            "610 m/s",
+            "500 m/s",
+            "549 m/s"
+          ],
+          "correctIndex": 3,
+          "explanation": "v₂ = 500√(353/293) = 549 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-052",
+          "prompt": "Raising a gas from 20°C to 40°C increases the r.m.s. speed by about:",
+          "options": [
+            "3%",
+            "2%",
+            "6%",
+            "7%"
+          ],
+          "correctIndex": 0,
+          "explanation": "√(313/293) = 1.033.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
         }
       ]
     },
@@ -3633,6 +5118,276 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "UNIBEN General Physics textbook, Ch.13 entropy example (tail) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-ex-11",
+          "prompt": "For an adiabatic process (W = work done on the system):",
+          "options": [
+            "ΔU = ΔQ",
+            "ΔQ = ΔW",
+            "ΔU = ΔW",
+            "ΔU = 0"
+          ],
+          "correctIndex": 2,
+          "explanation": "No heat enters or leaves (Q = 0), so the first law gives ΔU = W.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "PHY 111 past papers (2014 and March 2017), answers worked out here"
+        },
+        {
+          "id": "phy103-ex-12",
+          "prompt": "Which of these are components of a Carnot engine: a cylinder, a source, a sink and an insulating cap?",
+          "options": [
+            "Only the cylinder, source and sink",
+            "All of them",
+            "Only the source, sink and insulating cap",
+            "Only the cylinder and insulating cap"
+          ],
+          "correctIndex": 1,
+          "explanation": "A Carnot engine has the working cylinder, a hot source, a cold sink and an insulating stand or cap.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "PHY 111 past papers (2014 and March 2017), answers worked out here"
+        },
+        {
+          "id": "phy103-ex4-053",
+          "prompt": "25 J of work is done on 3 kg of water by stirring while 63 J of heat is removed. The change in internal energy is:",
+          "options": [
+            "+38 J",
+            "−38 J",
+            "−88 J",
+            "+88 J"
+          ],
+          "correctIndex": 1,
+          "explanation": "dU = dQ − dW = −63 − (−25) = −38 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-054",
+          "prompt": "A refrigerator takes heat from its interior at 7.5 kW using 2.5 kW of work. It exhausts heat to the kitchen at:",
+          "options": [
+            "5 kW",
+            "7.5 kW",
+            "10 kW",
+            "3 kW"
+          ],
+          "correctIndex": 2,
+          "explanation": "Q_hot = Q_cold + W.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-055",
+          "prompt": "A Carnot engine between 450 K and 350 K takes 4200 J per cycle. The heat rejected is about:",
+          "options": [
+            "933 J",
+            "4200 J",
+            "3500 J",
+            "3267 J"
+          ],
+          "correctIndex": 3,
+          "explanation": "Q₂ = Q₁(T₂/T₁) = 4200 × 350/450.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-056",
+          "prompt": "For that engine, the work done per cycle is about:",
+          "options": [
+            "933 J",
+            "3267 J",
+            "4200 J",
+            "100 J"
+          ],
+          "correctIndex": 0,
+          "explanation": "W = Q₁ − Q₂ = 4200 − 3267.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-057",
+          "prompt": "The efficiency of that Carnot engine (450 K and 350 K) is:",
+          "options": [
+            "2.22%",
+            "22.2%",
+            "28.6%",
+            "77.8%"
+          ],
+          "correctIndex": 1,
+          "explanation": "η = (450 − 350)/450.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-058",
+          "prompt": "A Carnot engine with sink at 7°C has 50% efficiency. Raising it to 70% needs the source raised by:",
+          "options": [
+            "93 K",
+            "280 K",
+            "373 K",
+            "560 K"
+          ],
+          "correctIndex": 2,
+          "explanation": "T₁ = 560 K for 50% and 933 K for 70%, a difference of 373 K.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-059",
+          "prompt": "An engine runs between 400°C and 100°C with relative efficiency 45%. Its Carnot efficiency is:",
+          "options": [
+            "75%",
+            "20.1%",
+            "30%",
+            "44.6%"
+          ],
+          "correctIndex": 3,
+          "explanation": "(673 − 373)/673 = 0.446.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-060",
+          "prompt": "The thermal efficiency of that engine is about:",
+          "options": [
+            "20.1%",
+            "44.6%",
+            "45%",
+            "99%"
+          ],
+          "correctIndex": 0,
+          "explanation": "η_th = 0.45 × 44.6%.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-061",
+          "prompt": "An ideal gas does 25 J of work in an isothermal process. The change in internal energy is:",
+          "options": [
+            "25 J",
+            "zero",
+            "−25 J",
+            "50 J"
+          ],
+          "correctIndex": 1,
+          "explanation": "For an ideal gas U depends only on T.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-062",
+          "prompt": "0.0203 mol of ideal gas is compressed isothermally at 300 K from 0.5 L to 0.25 L (R = 8.31). The work done by the gas is about:",
+          "options": [
+            "−1730 J",
+            "+35 J",
+            "−35 J",
+            "−17.3 J"
+          ],
+          "correctIndex": 2,
+          "explanation": "n = PV/RT = (1.013 × 10⁵)(0.5 × 10⁻³)/(8.31 × 300) = 0.0203 mol, and W = nRT ln(V₂/V₁) = 50.6 ln0.5 = −35.1 J. The negative sign means work is done on the gas.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-063",
+          "prompt": "Nitrogen (γ = 1.4) at 25°C and 1 atm expands adiabatically from 10 L to 20 L. The final temperature is about:",
+          "options": [
+            "298 K",
+            "149 K",
+            "212 K",
+            "226 K"
+          ],
+          "correctIndex": 3,
+          "explanation": "T₂ = T₁(V₁/V₂)^0.4 = 298 × 0.758.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-064",
+          "prompt": "For that expansion, the final pressure is about:",
+          "options": [
+            "0.379 atm",
+            "0.5 atm",
+            "0.25 atm",
+            "0.758 atm"
+          ],
+          "correctIndex": 0,
+          "explanation": "P₂ = (V₁/V₂)^1.4 = 2^−1.4.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-065",
+          "prompt": "In an isochoric (constant volume) process the internal energy falls by 50 J. The heat exchanged is:",
+          "options": [
+            "50 J added",
+            "50 J removed from the system",
+            "zero",
+            "100 J removed"
+          ],
+          "correctIndex": 1,
+          "explanation": "W = 0, so dQ = dU = −50 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-066",
+          "prompt": "In an adiabatic process the work done by the gas equals:",
+          "options": [
+            "the heat added",
+            "zero",
+            "the decrease in internal energy",
+            "the increase in internal energy"
+          ],
+          "correctIndex": 2,
+          "explanation": "dQ = 0 gives dW = −dU.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-067",
+          "prompt": "The Clausius statement of the second law says that:",
+          "options": [
+            "heat cannot flow at all",
+            "all heat can be turned into work",
+            "energy is created in a refrigerator",
+            "heat cannot flow from a cold body to a hot body without outside work"
+          ],
+          "correctIndex": 3,
+          "explanation": "A refrigerator therefore needs work input.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-068",
+          "prompt": "The coefficient of performance of a Carnot refrigerator between T₂ (cold) and T₁ (hot) is:",
+          "options": [
+            "T₂/(T₁ − T₂)",
+            "(T₁ − T₂)/T₁",
+            "T₁/(T₁ − T₂)",
+            "T₂/T₁"
+          ],
+          "correctIndex": 0,
+          "explanation": "K = Q₂/W = T₂/(T₁ − T₂).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
         }
       ]
     },
@@ -3963,6 +5718,156 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "UNIBEN General Physics textbook, Ch.12 Exercise 12.3 (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-ex-10",
+          "prompt": "Which modulus is also called the modulus of rigidity?",
+          "options": [
+            "Shear modulus",
+            "Bulk modulus",
+            "Young's modulus",
+            "Poisson's ratio"
+          ],
+          "correctIndex": 0,
+          "explanation": "The shear modulus measures resistance to shear, and is also called the modulus of rigidity.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "PHY 111 past papers (2014 and March 2017), answers worked out here"
+        },
+        {
+          "id": "phy103-ex3-010",
+          "prompt": "A wire 5 m long with radius 1.4 mm carries a tension of 110 N and stretches 2 mm. The elastic energy stored per unit volume is about:",
+          "options": [
+            "1.8 × 10³ J/m³",
+            "7.1 × 10³ J/m³",
+            "3.6 × 10³ J/m³",
+            "3.6 × 10⁶ J/m³"
+          ],
+          "correctIndex": 2,
+          "explanation": "A = πr² = 6.16 × 10⁻⁶ m². Stress = 110/A = 1.79 × 10⁷ Pa; strain = 0.002/5 = 4 × 10⁻⁴. Energy density = ½ × stress × strain ≈ 3.6 × 10³ J/m³.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY101/PHY111 study summaries and past-question solutions, answer re-checked"
+        },
+        {
+          "id": "phy103-ex4-079",
+          "prompt": "A spring stretches 7.5 mm under 50 N. The spring constant is about:",
+          "options": [
+            "6.7 N/m",
+            "375 N/m",
+            "3.7 × 10⁻⁴ N/m",
+            "6.7 × 10³ N/m"
+          ],
+          "correctIndex": 3,
+          "explanation": "k = F/e = 50/0.0075.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-080",
+          "prompt": "The same spring carries 125 N instead. The extension is about:",
+          "options": [
+            "1.9 cm",
+            "0.19 cm",
+            "3.8 cm",
+            "0.75 cm"
+          ],
+          "correctIndex": 0,
+          "explanation": "e = 125/6667 = 0.01875 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-081",
+          "prompt": "A wire (d = 0.617 mm, L = 0.984 m) stretches 1.3 mm under 8 kg (g = 10 m/s²). Young’s modulus is about:",
+          "options": [
+            "2 × 10⁹ N/m²",
+            "2 × 10¹¹ N/m²",
+            "2 × 10⁸ N/m²",
+            "2 × 10¹³ N/m²"
+          ],
+          "correctIndex": 1,
+          "explanation": "E = (80/2.99 × 10⁻⁷)/(1.3 × 10⁻³/0.984).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-082",
+          "prompt": "A 15 m steel cable of diameter 11.7 mm carries 4.5 × 10⁴ N (E = 2 × 10¹¹ N/m²). It stretches by about:",
+          "options": [
+            "0.31 cm",
+            "31 cm",
+            "3.1 cm",
+            "3.1 mm"
+          ],
+          "correctIndex": 2,
+          "explanation": "e = FL/(AE) = 4.5 × 10⁴ × 15/(1.075 × 10⁻⁴ × 2 × 10¹¹).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-083",
+          "prompt": "A 2 m steel wire of diameter 2 mm supports 10 kg (g = 10 m/s²). The stress is about:",
+          "options": [
+            "3.2 × 10⁴ N/m²",
+            "1.0 × 10⁸ N/m²",
+            "3.2 × 10¹⁰ N/m²",
+            "3.2 × 10⁷ N/m²"
+          ],
+          "correctIndex": 3,
+          "explanation": "σ = 100/(π × 10⁻⁶).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-084",
+          "prompt": "A 5 m wire of radius 1.4 mm stretches 2 mm under 110 N. The strain energy per unit volume is about:",
+          "options": [
+            "3.6 kJ/m³",
+            "36 kJ/m³",
+            "0.36 kJ/m³",
+            "7.1 kJ/m³"
+          ],
+          "correctIndex": 0,
+          "explanation": "½ × stress × strain = ½(1.79 × 10⁷)(4 × 10⁻⁴).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-085",
+          "prompt": "The shear modulus is defined as:",
+          "options": [
+            "stress per unit volume strain",
+            "shear stress per unit shear angle",
+            "stretch per unit length",
+            "force per unit area"
+          ],
+          "correctIndex": 1,
+          "explanation": "G = (F/A)/φ, with φ in radians.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-ex4-086",
+          "prompt": "Beyond the elastic limit a material:",
+          "options": [
+            "returns to its original shape",
+            "obeys Hooke’s law exactly",
+            "undergoes plastic deformation",
+            "has zero strain"
+          ],
+          "correctIndex": 2,
+          "explanation": "The strain grows faster than the stress and some deformation is permanent.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY 111 Made Easy"
         }
       ]
     },

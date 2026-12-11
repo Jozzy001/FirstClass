@@ -1,3 +1,6 @@
+import ExamCountdown from '../components/ExamCountdown.jsx'
+import PromoterInvite from '../components/PromoterInvite.jsx'
+import ReferralNote from '../components/ReferralNote.jsx'
 import React, { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext.jsx'
@@ -188,7 +191,10 @@ export default function Dashboard() {
       </div>
 
       <MotionNotice />
+      <ReferralNote />
       <DepartmentPrompt profile={profile} />
+      <ExamCountdown />
+      <PromoterInvite />
 
       {/* Headline stats */}
       <section className="grid gap-4 md:grid-cols-[1.3fr_1fr_1fr] mb-4">

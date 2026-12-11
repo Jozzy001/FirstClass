@@ -1,0 +1,1002 @@
+{
+ "courseCode": "CHM108",
+ "topics": [
+  {
+   "id": "lab-safety",
+   "intro": "Safety questions are easy marks. The pattern never changes: prepare, protect, ask and act fast.",
+   "keyFormula": "Prepare (read the experiment) · Protect (goggles all the time) · Ask (never guess) · Act fast (flush 15–20 min; alarm + evacuate + fire dept)",
+   "sections": [
+    {
+     "id": "before-and-during",
+     "title": "Before and during the practical",
+     "body": [
+      "**Before entering**: read the assigned experiment first, so you know the procedure, reagents and hazards before you reach the bench.",
+      "**Goggles**: wear safety goggles **all of the time** while in the laboratory. Spills, splashes and minor reactions nearby can affect anyone, even if your own work involves no fumes.",
+      "**Unclear step**: never guess. **Ask the instructor** directly.",
+      "**Ignoring the rules** endangers everyone in the room and can lead to **dismissal from the laboratory**, not just a fine or a change of seat."
+     ],
+     "keyPoints": [
+      "Read the experiment before you enter.",
+      "Goggles all the time, not only when there are fumes.",
+      "Unclear step: ask the instructor, never guess.",
+      "Ignoring rules endangers everyone and can mean dismissal."
+     ],
+     "exercises": [
+      {
+       "prompt": "A student's experiment gives off no fumes. Should she wear goggles?",
+       "options": [
+        "No, goggles are only for fumes",
+        "Only when handling acids",
+        "Yes, because splashes nearby can affect anyone",
+        "Only during clean-up"
+       ],
+       "correctIndex": 2,
+       "explanation": "Goggles are needed all the time in the laboratory."
+      },
+      {
+       "prompt": "You do not understand a step. What should you do?",
+       "options": [
+        "Ask the instructor directly",
+        "Guess the likely step",
+        "Skip the step",
+        "Copy a classmate"
+       ],
+       "correctIndex": 0,
+       "explanation": "Never guess. The instructor is the right person to ask."
+      },
+      {
+       "prompt": "Ignoring laboratory rules can lead to",
+       "options": [
+        "only a small fine",
+        "only a change of seat",
+        "a bonus mark",
+        "dismissal from the laboratory"
+       ],
+       "correctIndex": 3,
+       "explanation": "It also endangers everyone in the room."
+      },
+      {
+       "prompt": "Why read the assigned experiment first?",
+       "options": [
+        "To finish before classmates",
+        "To know the procedure, reagents and hazards in advance",
+        "Because goggles are then unnecessary",
+        "Because the instructor never explains"
+       ],
+       "correctIndex": 1,
+       "explanation": "Preparation is the first step of the safety pattern."
+      }
+     ],
+     "figure": {
+      "file": "chm108-safety.png",
+      "alt": "A workflow with four rows: before lab, read the experiment, its reagents and hazards; inside the lab, wear goggles all the time, ask the instructor about unclear steps, and know that ignoring rules can mean dismissal; chemical on skin, flush with running water for 15 to 20 minutes and seek medical attention; fire, sound the alarm, evacuate and call the fire department, all three together.",
+      "caption": "Laboratory safety and emergency workflow"
+     }
+    },
+    {
+     "id": "emergencies",
+     "title": "Emergencies: skin spills and fire",
+     "body": [
+      "**Chemical on skin**: immediately flush the area with plenty of **running water** (eyewash station or safety shower) for about **15–20 minutes**, then **seek medical attention** promptly.",
+      "**Laboratory fire**: do **all three steps together**: activate the **fire alarm**, **evacuate** to a safe point, and call the **fire department**.",
+      "**Exam trap**: goggles are needed all the time, not only when fumes are present. For a skin spill, flush first and do not delay; use plain running water, not swimming-pool water. For a fire, all three actions are correct together, not just one."
+     ],
+     "keyPoints": [
+      "Skin spill: flush with running water 15–20 minutes, then seek medical attention.",
+      "Use an eyewash station or safety shower.",
+      "Fire: alarm + evacuate + call the fire department, all together.",
+      "Use plain running water, never pool water."
+     ],
+     "exercises": [
+      {
+       "prompt": "How long should a chemical be flushed off the skin?",
+       "options": [
+        "About 15–20 seconds",
+        "About 1 minute",
+        "About 15–20 minutes",
+        "About 2 hours"
+       ],
+       "correctIndex": 2,
+       "explanation": "Prolonged flushing removes the chemical, then medical attention follows."
+      },
+      {
+       "prompt": "In a laboratory fire you should",
+       "options": [
+        "activate the alarm, evacuate and call the fire department",
+        "only activate the alarm",
+        "only call the fire department",
+        "finish the experiment first"
+       ],
+       "correctIndex": 0,
+       "explanation": "All three actions are correct together."
+      },
+      {
+       "prompt": "Which water should be used to flush a skin spill?",
+       "options": [
+        "Swimming-pool water",
+        "Water from a used beaker",
+        "A neutralising solution",
+        "Plain running water"
+       ],
+       "correctIndex": 3,
+       "explanation": "Use plain running water."
+      },
+      {
+       "prompt": "After flushing a skin spill, you should",
+       "options": [
+        "return to work quietly",
+        "seek medical attention promptly",
+        "cover it and wait until tomorrow",
+        "ignore it"
+       ],
+       "correctIndex": 1,
+       "explanation": "Medical attention follows flushing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "carbonyl-structure",
+   "intro": "Every compound in the next three topics has a C=O group. Learn its shape once and the rest follows.",
+   "keyFormula": "C=O carbon: sp², 3 σ bonds + 1 π bond, trigonal planar, about 120°",
+   "sections": [
+    {
+     "id": "carbonyl-group",
+     "title": "The carbonyl group",
+     "body": [
+      "A **carbonyl group** is a carbon double-bonded to an oxygen, **C=O**.",
+      "The carbonyl carbon is **sp² hybridised**, with **3 σ bonds and 1 π bond**.",
+      "The **π bond** forms by **sideways overlap** of the unhybridised p orbitals on C and O. It lies above and below the plane of the σ bonds.",
+      "The shape is **trigonal planar**, with bond angles of about **120°**."
+     ],
+     "keyPoints": [
+      "Carbonyl: C=O.",
+      "Carbonyl carbon is sp²: 3 σ bonds + 1 π bond.",
+      "π bond: sideways overlap of p orbitals.",
+      "Trigonal planar, about 120°."
+     ],
+     "exercises": [
+      {
+       "prompt": "The carbonyl carbon is",
+       "options": [
+        "sp hybridised",
+        "sp³ hybridised",
+        "sp² hybridised",
+        "sp³d hybridised"
+       ],
+       "correctIndex": 2,
+       "explanation": "Three regions of electron density give sp²."
+      },
+      {
+       "prompt": "The shape around the carbonyl carbon is",
+       "options": [
+        "trigonal planar",
+        "tetrahedral",
+        "linear",
+        "bent"
+       ],
+       "correctIndex": 0,
+       "explanation": "Three σ bonds spread out at about 120°."
+      },
+      {
+       "prompt": "The π bond in C=O forms by",
+       "options": [
+        "head-on overlap of sp² orbitals",
+        "overlap of two s orbitals",
+        "transfer of an electron",
+        "sideways overlap of unhybridised p orbitals"
+       ],
+       "correctIndex": 3,
+       "explanation": "Sideways overlap gives the π bond above and below the plane."
+      },
+      {
+       "prompt": "How many σ bonds does the carbonyl carbon of propanone form?",
+       "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+       ],
+       "correctIndex": 1,
+       "explanation": "One σ to each CH₃ and one σ to O (the π bond is extra)."
+      }
+     ],
+     "figure": {
+      "file": "chm108-carbonyl-bonding.png",
+      "alt": "The carbonyl carbon is sp2 with three sigma bonds at 120 degrees and one pi bond. The pi bond is drawn as a cloud above and below the C=O axis, from sideways overlap of unhybridised p orbitals. Below are a carboxylic acid R-COOH with C=O and OH on the same carbon, and an ester R-COOR prime with C=O plus an ether-like C-O-C link.",
+      "caption": "Bonding in the carbonyl group"
+     }
+    },
+    {
+     "id": "related-groups",
+     "title": "Related groups: acid, ester and amine",
+     "body": [
+      "**Carboxylic acid, –COOH**: one carbon holds both a C=O and an –OH. Electron withdrawal by the C=O and **resonance in the carboxylate ion (R–COO⁻)** explain the acidity.",
+      "**Ester, –COOR′**: the carbonyl carbon is attached to an oxygen that is bonded to another carbon, an **ether-like C–O–C** link on a carbonyl.",
+      "**Amine, R–NH₂, R₂NH, R₃N**: nitrogen derivatives of ammonia. They contain **no oxygen and no carbonyl group**.",
+      "**Exam trap**: amines are **not** carbonyl compounds, because they have no C=O.",
+      "**Acetaldehyde (CH₃CHO)** occurs naturally in ripening fruit and is used as a flavouring and aroma compound and as a chemical precursor. It is not a preservative, a sweetener or a hormone."
+     ],
+     "keyPoints": [
+      "–COOH: C=O and –OH on one carbon.",
+      "Ester –COOR′: C=O plus a C–O–C link.",
+      "Amines: nitrogen derivatives of ammonia, no C=O.",
+      "Acetaldehyde: flavouring, aroma compound, chemical precursor."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which group has NO carbonyl group?",
+       "options": [
+        "Ester",
+        "Carboxylic acid",
+        "Amine",
+        "Ketone"
+       ],
+       "correctIndex": 2,
+       "explanation": "Amines have no C=O."
+      },
+      {
+       "prompt": "–COOR′ is the group of an",
+       "options": [
+        "ester",
+        "carboxylic acid",
+        "amine",
+        "aldehyde"
+       ],
+       "correctIndex": 0,
+       "explanation": "The carbonyl carbon is attached to –OR′."
+      },
+      {
+       "prompt": "Which factors explain the acidity of carboxylic acids?",
+       "options": [
+        "Hydrogen bonding and a high boiling point",
+        "Nitrogen and sp³ hybridisation",
+        "Ring strain and π stacking",
+        "Electron withdrawal by C=O and resonance in the carboxylate ion"
+       ],
+       "correctIndex": 3,
+       "explanation": "The carboxylate ion R–COO⁻ is stabilised by resonance."
+      },
+      {
+       "prompt": "Acetaldehyde is used as a",
+       "options": [
+        "preservative",
+        "flavouring and aroma compound",
+        "sweetener",
+        "hormone"
+       ],
+       "correctIndex": 1,
+       "explanation": "It is also a chemical precursor."
+      }
+     ],
+     "example": {
+      "problem": "How many σ bonds are in ethanal, CH₃CHO?",
+      "steps": [
+       "Count the C–H bonds: 3 in CH₃ and 1 in CHO, which is 4.",
+       "Add the C–C bond: 1.",
+       "Add the σ bond of C=O: 1."
+      ],
+      "answer": "6 σ bonds (and 1 π bond)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aldehydes-ketones",
+   "intro": "This lesson covers the key aldehydes and ketones and their names, how to reduce them, three ways to make a ketone, and the 2,4-DNPH test.",
+   "keyFormula": "Ketone + 2[H] → 2° alcohol; aldehyde + 2[H] → 1° alcohol; 2,4-DNPH + C=O → hydrazone + H₂O",
+   "sections": [
+    {
+     "id": "key-compounds",
+     "title": "Key compounds and their names",
+     "body": [
+      "**Formaldehyde** (methanal, HCHO) is the simplest aldehyde: **two H** on the carbonyl carbon. **Acetaldehyde** (ethanal, CH₃CHO) is also an aldehyde.",
+      "**Acetone** (propanone, CH₃COCH₃) is the simplest ketone. **Methyl ethyl ketone** (butanone, CH₃COCH₂CH₃), **diethyl ketone** (pentan-3-one, C₂H₅COC₂H₅), **benzophenone** (diphenylmethanone, C₆H₅COC₆H₅) and **acetophenone** (1-phenylethanone, C₆H₅COCH₃) are the others.",
+      "**Simple ketone**: two **identical** groups on the carbonyl carbon (acetone, diethyl ketone, benzophenone). **Mixed ketone**: two **different** groups (acetophenone: phenyl and methyl; butanone: methyl and ethyl).",
+      "**Acetone** is flammable, volatile and widely used as a solvent. It is not a nutrient. In the body, raised acetone is a waste product of fat breakdown linked to ketosis. **Butanone** is also called methyl ethyl ketone (MEK)."
+     ],
+     "keyPoints": [
+      "Methanal HCHO: simplest aldehyde. Acetone: simplest ketone.",
+      "Simple ketone: two identical groups. Mixed: two different groups.",
+      "Butanone = methyl ethyl ketone (MEK).",
+      "Acetone: flammable, volatile, solvent."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which is a mixed ketone?",
+       "options": [
+        "Acetone",
+        "Diethyl ketone",
+        "Acetophenone",
+        "Benzophenone"
+       ],
+       "correctIndex": 2,
+       "explanation": "It has a phenyl and a methyl group on the carbonyl carbon."
+      },
+      {
+       "prompt": "Another name for butanone is",
+       "options": [
+        "methyl ethyl ketone",
+        "diethyl ketone",
+        "dimethyl ketone",
+        "methyl phenyl ketone"
+       ],
+       "correctIndex": 0,
+       "explanation": "Its carbonyl carbon has a methyl and an ethyl group."
+      },
+      {
+       "prompt": "The IUPAC name of diethyl ketone is",
+       "options": [
+        "butanone",
+        "propanone",
+        "pentanal",
+        "pentan-3-one"
+       ],
+       "correctIndex": 3,
+       "explanation": "C₂H₅COC₂H₅ has five carbons with C=O at carbon 3."
+      },
+      {
+       "prompt": "Which compound has two H atoms on the carbonyl carbon?",
+       "options": [
+        "CH₃CHO",
+        "HCHO",
+        "CH₃COCH₃",
+        "C₆H₅COCH₃"
+       ],
+       "correctIndex": 1,
+       "explanation": "Methanal is the simplest aldehyde."
+      }
+     ],
+     "figure": {
+      "file": "chm108-compounds.png",
+      "alt": "Key aldehydes and ketones. Aldehydes have at least one H on the carbonyl carbon: formaldehyde (methanal, HCHO) and acetaldehyde (ethanal, CH3CHO). Ketones have two carbon groups on the carbonyl carbon: acetone (propanone, simple), butanone (methyl ethyl ketone, mixed) and diethyl ketone (pentan-3-one, simple). Aromatic ketones: acetophenone (1-phenylethanone, mixed) and benzophenone (diphenylmethanone, simple).",
+      "caption": "Key aldehydes and ketones"
+     }
+    },
+    {
+     "id": "reduction",
+     "title": "Reduction of aldehydes and ketones",
+     "body": [
+      "**Reduction** means adding hydrogen to a compound. The reducing agents are **NaBH₄, LiAlH₄ or H₂/Ni**.",
+      "**Ketone + 2[H]** gives a **secondary (2°) alcohol**. Propanone gives propan-2-ol.",
+      "**Aldehyde + 2[H]** gives a **primary (1°) alcohol**. Ethanal gives ethanol; methanal gives methanol."
+     ],
+     "keyPoints": [
+      "Reduction = adding hydrogen.",
+      "Reducing agents: NaBH₄, LiAlH₄, H₂/Ni.",
+      "Ketone gives 2° alcohol; aldehyde gives 1° alcohol."
+     ],
+     "exercises": [
+      {
+       "prompt": "Reducing propanone gives",
+       "options": [
+        "propan-1-ol",
+        "propanal",
+        "propan-2-ol",
+        "propanoic acid"
+       ],
+       "correctIndex": 2,
+       "explanation": "A ketone gives a secondary alcohol."
+      },
+      {
+       "prompt": "Reducing ethanal gives",
+       "options": [
+        "ethanol",
+        "propan-2-ol",
+        "ethanoic acid",
+        "methanol"
+       ],
+       "correctIndex": 0,
+       "explanation": "An aldehyde gives a primary alcohol."
+      },
+      {
+       "prompt": "Which is NOT a reducing agent for carbonyl compounds?",
+       "options": [
+        "NaBH₄",
+        "LiAlH₄",
+        "H₂/Ni",
+        "K₂Cr₂O₇"
+       ],
+       "correctIndex": 3,
+       "explanation": "K₂Cr₂O₇ is an oxidising agent."
+      }
+     ],
+     "figure": {
+      "file": "chm108-reduction.png",
+      "alt": "A ketone R-CO-R prime is reduced with 2[H] (NaBH4, LiAlH4 or H2/Ni) to a secondary alcohol, and an aldehyde R-CHO is reduced with 2[H] to a primary alcohol.",
+      "caption": "Reduction of aldehydes and ketones"
+     }
+    },
+    {
+     "id": "making-ketones",
+     "title": "Three ways to make a ketone",
+     "body": [
+      "**1. Oxidise a secondary alcohol**, for example with **K₂Cr₂O₇/H₂SO₄**.",
+      "**2. Heat calcium acetate**: (CH₃COO)₂Ca gives **CH₃COCH₃ + CaCO₃**.",
+      "**3. Hydrate an alkyne** with **H₂O/HgSO₄/H₂SO₄**. Propyne gives an **enol** first, which becomes propanone."
+     ],
+     "keyPoints": [
+      "Oxidise a 2° alcohol with K₂Cr₂O₇/H₂SO₄.",
+      "Heat calcium acetate: propanone + CaCO₃.",
+      "Hydrate propyne: enol first, then propanone."
+     ],
+     "exercises": [
+      {
+       "prompt": "Heating calcium acetate gives",
+       "options": [
+        "ethanoic acid and CaO",
+        "propanone and calcium carbonate",
+        "ethanal and calcium",
+        "ethanol and CaCO₃"
+       ],
+       "correctIndex": 1,
+       "explanation": "(CH₃COO)₂Ca gives CH₃COCH₃ + CaCO₃."
+      },
+      {
+       "prompt": "Which alcohol is oxidised to butanone?",
+       "options": [
+        "Butan-1-ol",
+        "Ethanol",
+        "Butan-2-ol",
+        "Propan-1-ol"
+       ],
+       "correctIndex": 2,
+       "explanation": "Only a secondary alcohol gives a ketone."
+      },
+      {
+       "prompt": "Hydration of propyne gives an enol and then",
+       "options": [
+        "propanone",
+        "propanal",
+        "propan-2-ol",
+        "propanoic acid"
+       ],
+       "correctIndex": 0,
+       "explanation": "The enol rearranges to the ketone."
+      }
+     ],
+     "figure": {
+      "file": "chm108-ketone-routes.png",
+      "alt": "Three ways to make a ketone: oxidise a secondary alcohol R2CH-OH with K2Cr2O7 and H2SO4 to R2C=O; heat calcium acetate to give CH3COCH3 and CaCO3; hydrate propyne CH3C triple bond CH with H2O, HgSO4 and H2SO4 through an enol to give CH3COCH3.",
+      "caption": "Three ways to make a ketone"
+     }
+    },
+    {
+     "id": "dnph",
+     "title": "The 2,4-DNPH test",
+     "body": [
+      "**2,4-Dinitrophenylhydrazine (2,4-DNPH)** condenses with the C=O of an aldehyde or ketone, **loses H₂O** and forms a **hydrazone**. The hydrazone is a **coloured precipitate**, so the test confirms that a **carbonyl group** is present.",
+      "**Exam trap**: 2,4-DNPH is positive for **both** aldehydes and ketones. It **cannot tell them apart**. Use it to confirm a ketone when the oxidation tests are negative."
+     ],
+     "keyPoints": [
+      "2,4-DNPH + C=O gives a coloured hydrazone + H₂O.",
+      "Positive for both aldehydes and ketones.",
+      "Use it to confirm a ketone when the oxidation tests are negative."
+     ],
+     "exercises": [
+      {
+       "prompt": "2,4-DNPH forms what with a ketone?",
+       "options": [
+        "An ester",
+        "A carboxylate",
+        "A phenoxide",
+        "A hydrazone"
+       ],
+       "correctIndex": 3,
+       "explanation": "It condenses with C=O and loses H₂O."
+      },
+      {
+       "prompt": "Can 2,4-DNPH separate an aldehyde from a ketone?",
+       "options": [
+        "Yes, only aldehydes react",
+        "No, it is positive for both",
+        "Yes, only ketones react",
+        "Yes, by a Cu₂O precipitate"
+       ],
+       "correctIndex": 1,
+       "explanation": "It only shows that C=O is present."
+      },
+      {
+       "prompt": "A compound is not oxidised by KMnO₄ or Fehling's but gives a coloured precipitate with 2,4-DNPH. It is most likely",
+       "options": [
+        "an aldehyde",
+        "a carboxylic acid",
+        "a ketone",
+        "an amine"
+       ],
+       "correctIndex": 2,
+       "explanation": "A carbonyl compound that resists oxidation is a ketone."
+      }
+     ],
+     "figure": {
+      "file": "chm108-dnph.png",
+      "alt": "An aldehyde or ketone R-CO-R prime reacts with 2,4-DNPH (H2N-NH-Ar) and loses water to form a hydrazone, which is a coloured precipitate. Ar is 2,4-dinitrophenyl: a benzene ring with NO2 groups at positions 2 and 4 and the attachment point at position 1.",
+      "caption": "Condensation with 2,4-DNPH gives a hydrazone"
+     }
+    }
+   ]
+  },
+  {
+   "id": "carbonyl-tests",
+   "intro": "The tests separate aldehydes from ketones. An aldehyde has an oxidisable C–H bond on the carbonyl carbon. A ketone does not.",
+   "keyFormula": "Aldehyde: KMnO₄ fades, Fehling's/Benedict's brick-red Cu₂O. Ketone: no change. 2,4-DNPH: both positive.",
+   "sections": [
+    {
+     "id": "fehlings",
+     "title": "Fehling's solution",
+     "body": [
+      "**Fehling's A**: aqueous **copper(II) sulfate**, CuSO₄, which supplies **Cu²⁺** ions. **Fehling's B**: a clear alkaline solution of **potassium sodium tartrate (Rochelle salt)** and NaOH. It keeps Cu²⁺ dissolved at high pH.",
+      "**On warming**, an aldehyde such as CH₃CHO is oxidised to a **carboxylate**, and Cu²⁺ is reduced to a **brick-red precipitate of Cu₂O**.",
+      "**No positive test**: ketones (acetone, butanone) and carboxylic acids (acetic acid).",
+      "**Benedict's solution** works by the same Cu²⁺ to Cu₂O chemistry, using **citrate instead of tartrate**, and can replace Fehling's.",
+      "**Exam trap**: aromatic aldehydes such as **benzaldehyde also fail** Fehling's test, so a negative result does not always mean a ketone."
+     ],
+     "keyPoints": [
+      "Fehling's A: CuSO₄ (Cu²⁺). Fehling's B: Rochelle salt + NaOH.",
+      "Aldehyde: brick-red Cu₂O on warming.",
+      "Ketones, acids and aromatic aldehydes: no precipitate.",
+      "Benedict's uses citrate and works the same way."
+     ],
+     "exercises": [
+      {
+       "prompt": "A positive Fehling's test gives",
+       "options": [
+        "a brick-red precipitate of Cu₂O",
+        "a purple colour",
+        "a coloured hydrazone",
+        "a violet complex"
+       ],
+       "correctIndex": 0,
+       "explanation": "The aldehyde is oxidised and Cu²⁺ is reduced to Cu₂O."
+      },
+      {
+       "prompt": "Which compound gives a negative Fehling's test?",
+       "options": [
+        "Ethanal",
+        "Methanal",
+        "Propanal",
+        "Benzaldehyde"
+       ],
+       "correctIndex": 3,
+       "explanation": "Aromatic aldehydes also fail Fehling's test."
+      },
+      {
+       "prompt": "What does the tartrate in Fehling's B do?",
+       "options": [
+        "Oxidises the aldehyde",
+        "Keeps Cu²⁺ dissolved at high pH",
+        "Acts as the indicator",
+        "Supplies sodium only"
+       ],
+       "correctIndex": 1,
+       "explanation": "Without it Cu(OH)₂ would precipitate."
+      },
+      {
+       "prompt": "Benedict's solution differs from Fehling's because it uses",
+       "options": [
+        "silver instead of copper",
+        "a hydrazine",
+        "citrate instead of tartrate",
+        "acidified permanganate"
+       ],
+       "correctIndex": 2,
+       "explanation": "The Cu²⁺ to Cu₂O chemistry is the same."
+      }
+     ],
+     "figure": {
+      "file": "chm108-fehlings.png",
+      "alt": "Fehling's A, copper sulfate, mixed with Fehling's B, Rochelle salt and NaOH, gives a deep blue solution. On warming, an aldehyde RCHO such as CH3CHO gives a brick-red Cu2O precipitate as RCHO becomes RCOO minus. A ketone or acid such as acetone, butanone or CH3COOH leaves the solution blue with no precipitate.",
+      "caption": "Fehling's test"
+     }
+    },
+    {
+     "id": "compare-tests",
+     "title": "Comparing the three tests",
+     "body": [
+      "**Acidified KMnO₄**: aldehydes are **positive**, the purple MnO₄⁻ fades to pale or colourless **Mn²⁺**. Ketones are negative, the purple stays. Aldehydes have a carbonyl C–H bond that oxidises to –COOH. Ketones lack it.",
+      "**Fehling's or Benedict's (warmed)**: aldehydes give **brick-red Cu₂O**. Ketones give no precipitate.",
+      "**2,4-DNPH**: **both** give a coloured hydrazone, because both contain C=O.",
+      "So methanal and ethanal are positive in all four tests. Propanone, butanone, pentan-3-one, diphenylmethanone and 1-phenylethanone are positive only with 2,4-DNPH. Benzaldehyde is positive with KMnO₄ and 2,4-DNPH only."
+     ],
+     "keyPoints": [
+      "KMnO₄: aldehyde purple fades (Mn²⁺); ketone purple stays.",
+      "Fehling's/Benedict's: aldehyde brick-red; ketone none.",
+      "2,4-DNPH: both positive.",
+      "Ketones fail the oxidation tests because they lack the carbonyl C–H."
+     ],
+     "exercises": [
+      {
+       "prompt": "Why do ketones fail the oxidation tests?",
+       "options": [
+        "They lack the carbonyl C–H bond that oxidises",
+        "They contain no oxygen",
+        "They contain Cu²⁺",
+        "They are too acidic"
+       ],
+       "correctIndex": 0,
+       "explanation": "Only aldehydes have a C–H on the carbonyl carbon."
+      },
+      {
+       "prompt": "Which test is positive for both ethanal and propanone?",
+       "options": [
+        "Fehling's",
+        "Benedict's",
+        "Acidified KMnO₄",
+        "2,4-DNPH"
+       ],
+       "correctIndex": 3,
+       "explanation": "Both contain C=O."
+      },
+      {
+       "prompt": "Which pair of tests separates ethanal from propanone?",
+       "options": [
+        "2,4-DNPH only",
+        "Fehling's solution and acidified KMnO₄",
+        "Blue litmus only",
+        "NaHCO₃ only"
+       ],
+       "correctIndex": 1,
+       "explanation": "Both are oxidation tests, which only the aldehyde passes."
+      },
+      {
+       "prompt": "Acidified permanganate changes from purple to",
+       "options": [
+        "brick-red Cu₂O",
+        "a violet complex",
+        "pale or colourless Mn²⁺",
+        "a yellow hydrazone"
+       ],
+       "correctIndex": 2,
+       "explanation": "MnO₄⁻ is reduced to Mn²⁺."
+      }
+     ],
+     "example": {
+      "problem": "A compound decolourises acidified KMnO₄, gives a brick-red precipitate with Fehling's solution and a coloured precipitate with 2,4-DNPH. What is it?",
+      "steps": [
+       "Decolourises KMnO₄ and gives Cu₂O: it is oxidised, so it has a carbonyl C–H.",
+       "Coloured precipitate with 2,4-DNPH: it has a C=O.",
+       "Passes Fehling's: it is not an aromatic aldehyde."
+      ],
+      "answer": "An aliphatic aldehyde, such as ethanal"
+     }
+    }
+   ]
+  },
+  {
+   "id": "acids-esters-phenols",
+   "intro": "This lesson covers phenol, salicylic acid and sodium carbonate, esterification, and how to tell a carboxylic acid from a phenol.",
+   "keyFormula": "Acid (pKₐ 4–5): fizzes with NaHCO₃, blue litmus red. Phenol (pKₐ ≈ 10): no fizz, violet with FeCl₃.",
+   "sections": [
+    {
+     "id": "key-compounds",
+     "title": "Phenol, salicylic acid and sodium carbonate",
+     "body": [
+      "**Phenol** (C₆H₅OH) is an aromatic compound with **–OH attached directly to a benzene ring**. It is only **weakly acidic**, with **pKₐ about 10**. It is not a carboxylic acid and not a basic salt. Carboxylic acids have pKₐ about 4–5, so they are the stronger acids.",
+      "**Salicylic acid** is **2-hydroxybenzoic acid**. It is classed as a **carboxylic acid** because –COOH is its principal functional group, even though it also has a phenolic –OH.",
+      "**Sodium carbonate (Na₂CO₃)** is the salt of a strong base (NaOH) and a weak acid (H₂CO₃). It hydrolyses in water, **CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻**, so the solution is **basic** (pH above 7)."
+     ],
+     "keyPoints": [
+      "Phenol: C₆H₅OH, weakly acidic, pKₐ about 10.",
+      "Carboxylic acids: pKₐ about 4–5, stronger than phenol.",
+      "Salicylic acid: 2-hydroxybenzoic acid, a carboxylic acid with a phenolic –OH.",
+      "Na₂CO₃ is basic: CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻."
+     ],
+     "exercises": [
+      {
+       "prompt": "The pKₐ of phenol is about",
+       "options": [
+        "10",
+        "4–5",
+        "1",
+        "14"
+       ],
+       "correctIndex": 0,
+       "explanation": "Phenol is only weakly acidic."
+      },
+      {
+       "prompt": "Salicylic acid is",
+       "options": [
+        "4-hydroxybenzoic acid",
+        "benzoic acid",
+        "phenylethanoic acid",
+        "2-hydroxybenzoic acid"
+       ],
+       "correctIndex": 3,
+       "explanation": "The –OH is next to the –COOH."
+      },
+      {
+       "prompt": "Sodium carbonate solution is basic because",
+       "options": [
+        "Na⁺ hydrolyses to give OH⁻",
+        "CO₃²⁻ hydrolyses to give OH⁻",
+        "it contains NaOH",
+        "it releases H⁺"
+       ],
+       "correctIndex": 1,
+       "explanation": "CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻."
+      },
+      {
+       "prompt": "Which is the stronger acid?",
+       "options": [
+        "Phenol (pKₐ about 10)",
+        "They are equal",
+        "A carboxylic acid (pKₐ 4–5)",
+        "Neither is acidic"
+       ],
+       "correctIndex": 2,
+       "explanation": "A lower pKₐ means a stronger acid."
+      }
+     ]
+    },
+    {
+     "id": "esterification",
+     "title": "Esterification",
+     "body": [
+      "**Esterification**: heating a carboxylic acid with an alcohol in the presence of an **acid catalyst** (such as H₂SO₄) gives an **ester and water**. The reaction is **reversible**. Esters have a **sweet, fruity smell**.",
+      "**Worked example**: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O. Ethanoic acid and ethanol give **ethyl ethanoate**.",
+      "**Naming**: the alkyl group comes from the **alcohol**, the –oate part from the **acid**. Ethanoic acid + methanol gives methyl ethanoate. Methanoic acid + ethanol gives ethyl methanoate."
+     ],
+     "keyPoints": [
+      "Acid + alcohol ⇌ ester + water (acid catalyst, reversible).",
+      "Esters smell sweet and fruity.",
+      "Name: alkyl (alcohol) + alkanoate (acid)."
+     ],
+     "exercises": [
+      {
+       "prompt": "Esterification produces an ester and",
+       "options": [
+        "water",
+        "carbon dioxide",
+        "hydrogen",
+        "ammonia"
+       ],
+       "correctIndex": 0,
+       "explanation": "RCOOH + R′OH ⇌ RCOOR′ + H₂O."
+      },
+      {
+       "prompt": "Ethanoic acid and ethanol give",
+       "options": [
+        "methyl ethanoate",
+        "ethyl methanoate",
+        "propyl ethanoate",
+        "ethyl ethanoate"
+       ],
+       "correctIndex": 3,
+       "explanation": "Alkyl from the alcohol, alkanoate from the acid."
+      },
+      {
+       "prompt": "Propanoic acid and ethanol give",
+       "options": [
+        "propyl ethanoate",
+        "ethyl propanoate",
+        "ethyl ethanoate",
+        "propyl propanoate"
+       ],
+       "correctIndex": 1,
+       "explanation": "Ethyl comes from ethanol and propanoate from propanoic acid."
+      },
+      {
+       "prompt": "Esterification is",
+       "options": [
+        "irreversible and base-catalysed",
+        "irreversible and needs no catalyst",
+        "reversible and acid-catalysed",
+        "a reduction"
+       ],
+       "correctIndex": 2,
+       "explanation": "The ⇌ sign shows it is reversible."
+      }
+     ],
+     "figure": {
+      "file": "chm108-esterification.png",
+      "alt": "Ethanoic acid plus ethanol, with concentrated H2SO4 and heat, reacts reversibly to give ethyl ethanoate (sweet, fruity smell) and water. General equation RCOOH + R prime OH in equilibrium with RCOOR prime + H2O; the OH of the acid is replaced by OR prime.",
+      "caption": "Esterification (reversible)"
+     }
+    },
+    {
+     "id": "acid-vs-phenol",
+     "title": "Telling a carboxylic acid from a phenol",
+     "body": [
+      "**Neutral aqueous FeCl₃**: carboxylic acid gives **no phenolic colour**. Phenol gives a **coloured complex**, usually **violet** (sometimes blue or green).",
+      "**NaHCO₃**: carboxylic acid gives **brisk fizzing (CO₂)**. Phenol gives **no fizzing**, because it is too weakly acidic.",
+      "**Blue litmus**: carboxylic acid turns it **red**. Phenol leaves it **blue**.",
+      "**Phenolphthalein + NaOH**: a carboxylic acid neutralises the NaOH, so the **pink disappears**. Phenol does not neutralise it, so the **pink stays**.",
+      "**Exam trap**: a basic salt such as sodium carbonate also leaves blue litmus blue, so litmus alone cannot separate phenol from a base. **Salicylic acid** is a carboxylic acid that also has a phenolic –OH, so it **fizzes with NaHCO₃ and gives a violet colour with FeCl₃**."
+     ],
+     "keyPoints": [
+      "FeCl₃: phenol violet; acid no colour.",
+      "NaHCO₃: acid fizzes (CO₂); phenol no fizz.",
+      "Blue litmus: acid red; phenol stays blue.",
+      "Phenolphthalein/NaOH: acid removes the pink; phenol leaves it.",
+      "Salicylic acid: fizzes and gives violet."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which test fizzes with a carboxylic acid but not with phenol?",
+       "options": [
+        "NaHCO₃",
+        "Neutral FeCl₃",
+        "Blue litmus",
+        "Phenolphthalein"
+       ],
+       "correctIndex": 0,
+       "explanation": "Phenol is too weakly acidic to release CO₂."
+      },
+      {
+       "prompt": "A violet colour with neutral FeCl₃ shows",
+       "options": [
+        "a carboxylic acid group only",
+        "an ester",
+        "a ketone",
+        "a phenolic –OH"
+       ],
+       "correctIndex": 3,
+       "explanation": "Salicylic acid also gives violet because it has a phenolic –OH."
+      },
+      {
+       "prompt": "Salicylic acid with NaHCO₃ and FeCl₃ gives",
+       "options": [
+        "no fizzing and no colour",
+        "fizzing and a violet colour",
+        "fizzing only",
+        "a violet colour only"
+       ],
+       "correctIndex": 1,
+       "explanation": "It has both –COOH and a phenolic –OH."
+      },
+      {
+       "prompt": "Why does the pink of phenolphthalein stay with phenol and NaOH?",
+       "options": [
+        "Phenol is a strong acid",
+        "Phenol is a base",
+        "The weak acid does not neutralise the NaOH",
+        "Phenol oxidises the indicator"
+       ],
+       "correctIndex": 2,
+       "explanation": "The solution stays alkaline."
+      },
+      {
+       "prompt": "Which two substances both leave blue litmus blue?",
+       "options": [
+        "Phenol and sodium carbonate",
+        "Ethanoic acid and phenol",
+        "Ethanoic acid and salicylic acid",
+        "Salicylic acid and sodium carbonate"
+       ],
+       "correctIndex": 0,
+       "explanation": "Neither is acidic enough to turn it red."
+      }
+     ],
+     "figure": {
+      "file": "chm108-acid-or-phenol.png",
+      "alt": "A flowchart for an unknown sample. Add NaHCO3 solution: fizzing with CO2 gas shows a carboxylic acid; no fizzing means it is not a carboxylic acid, so check with FeCl3. Add neutral aqueous FeCl3: a coloured complex, violet, blue or green, shows a phenol. Phenol, pKa about 10, is too weak an acid to fizz with NaHCO3 or turn blue litmus red; carboxylic acids, pKa about 4 to 5, do both.",
+      "caption": "Telling a carboxylic acid from a phenol"
+     }
+    }
+   ]
+  },
+  {
+   "id": "exam-revision-sheet",
+   "intro": "A quick-fire sheet of the pairs that come up easily in objective questions, plus six questions to test yourself.",
+   "keyFormula": "Aldehydes oxidised, ketones not · 2,4-DNPH both · reduction: ketone 2°, aldehyde 1° · acid fizzes, phenol violet with FeCl₃",
+   "sections": [
+    {
+     "id": "pairs",
+     "title": "If you see this, think that",
+     "body": [
+      "**Aldehyde and ketone tests**: aldehydes are oxidised (KMnO₄, Fehling's, Benedict's). Ketones are not.",
+      "**2,4-DNPH**: positive for both. The product is a **hydrazone**.",
+      "**Reduction**: ketone gives a **2° alcohol**. Aldehyde gives a **1° alcohol**.",
+      "**Names**: acetone is propanone. Butanone is methyl ethyl ketone.",
+      "**Carbonyl carbon**: sp², 3 σ bonds + 1 π bond, trigonal planar, about 120°.",
+      "**Acid versus phenol**: the acid fizzes with NaHCO₃ and turns blue litmus red. Phenol does neither but gives a coloured FeCl₃ complex.",
+      "**Sodium carbonate**: basic in water, by hydrolysis of CO₃²⁻.",
+      "**Skin exposure**: running water for about 15–20 minutes, then medical attention. **Fire**: alarm, evacuate and call the fire department, all three together."
+     ],
+     "keyPoints": [
+      "Aldehydes oxidised; ketones not.",
+      "2,4-DNPH: both, gives a hydrazone.",
+      "Ketone gives 2° alcohol; aldehyde gives 1° alcohol.",
+      "Acetone = propanone; butanone = MEK.",
+      "Carbonyl carbon: sp², 120°.",
+      "Acid fizzes with NaHCO₃; phenol gives coloured FeCl₃ complex.",
+      "Na₂CO₃ is basic.",
+      "Skin: 15–20 minutes. Fire: all three."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which test is positive for both aldehydes and ketones?",
+       "options": [
+        "Fehling's",
+        "Benedict's",
+        "Acidified KMnO₄",
+        "2,4-DNPH"
+       ],
+       "correctIndex": 3,
+       "explanation": "It only detects C=O."
+      },
+      {
+       "prompt": "A ketone is reduced to a",
+       "options": [
+        "1° alcohol",
+        "2° alcohol",
+        "carboxylic acid",
+        "ester"
+       ],
+       "correctIndex": 1,
+       "explanation": "The –OH carbon carries two carbon groups."
+      },
+      {
+       "prompt": "A phenol gives which colour with neutral FeCl₃?",
+       "options": [
+        "Brick-red",
+        "Colourless",
+        "Violet",
+        "Orange"
+       ],
+       "correctIndex": 2,
+       "explanation": "Phenols form a coloured complex with Fe³⁺."
+      },
+      {
+       "prompt": "Sodium carbonate in water is",
+       "options": [
+        "basic",
+        "acidic",
+        "neutral",
+        "an ester"
+       ],
+       "correctIndex": 0,
+       "explanation": "CO₃²⁻ hydrolyses to give OH⁻."
+      }
+     ]
+    },
+    {
+     "id": "test-yourself",
+     "title": "Test yourself",
+     "body": [
+      "Cover the answers below and try these first.",
+      "**1. Why do aldehydes, but not ketones, decolourise acidified KMnO₄?** Aldehydes have an oxidisable carbonyl C–H bond, and ketones do not.",
+      "**2. What does 2,4-DNPH form with a ketone?** A hydrazone, a coloured precipitate.",
+      "**3. What is the product of reducing propanone?** Propan-2-ol, a secondary alcohol.",
+      "**4. Which test fizzes with a carboxylic acid but not with phenol?** NaHCO₃.",
+      "**5. Why is sodium carbonate solution basic?** CO₃²⁻ hydrolyses to give OH⁻.",
+      "**6. What should you do first after a chemical spills on your skin?** Flush with plenty of running water for about 15–20 minutes, then seek medical attention."
+     ],
+     "keyPoints": [
+      "Aldehydes have an oxidisable carbonyl C–H; ketones do not.",
+      "2,4-DNPH + ketone: a hydrazone.",
+      "Reducing propanone: propan-2-ol.",
+      "NaHCO₃ fizzes with an acid, not phenol.",
+      "CO₃²⁻ hydrolyses to give OH⁻.",
+      "Skin spill: flush 15–20 minutes, then medical attention."
+     ],
+     "exercises": [
+      {
+       "prompt": "What is the product of reducing propanone?",
+       "options": [
+        "Propan-1-ol",
+        "Propanal",
+        "Propanoic acid",
+        "Propan-2-ol"
+       ],
+       "correctIndex": 3,
+       "explanation": "A ketone gives a secondary alcohol."
+      },
+      {
+       "prompt": "What should you do first after a chemical spills on your skin?",
+       "options": [
+        "Wipe it with a dry towel",
+        "Flush with running water for about 15–20 minutes",
+        "Finish the experiment",
+        "Apply cream"
+       ],
+       "correctIndex": 1,
+       "explanation": "Flush first, then seek medical attention."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,3 +1,6 @@
+import ReferralBox from '../components/ReferralBox.jsx'
+import { applyReferralCode, friendlyAdminError } from '../lib/admin.js'
+import { tidyCode } from '../lib/referral.js'
 import React, { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { EmailAuthProvider, reauthenticateWithCredential, updatePassword } from 'firebase/auth'
@@ -73,8 +76,42 @@ function DepartmentCard({ profile, user, refreshProfile }) {
   )
 }
 
+// A student who forgot to enter a promoter's code can still add it for 24 hours after signing up.
+function LateReferral() {
+  const { profile, promoter, refreshProfile } = useAuth()
+  const [code, setCode] = useState('')
+  const [st, setSt] = useState('empty')
+  const [busy, setBusy] = useState(false)
+  const [msg, setMsg] = useState(null)
+  const joined = profile && Date.parse(profile.createdAt)
+  const hoursLeft = Number.isFinite(joined) ? 24 - (Date.now() - joined) / 3600000 : 0
+  if (!profile || profile.referredBy || promoter || profile.plan === 'paid' || hoursLeft <= 0) return null
+  async function add() {
+    setBusy(true)
+    setMsg(null)
+    try {
+      const r = await applyReferralCode(tidyCode(code))
+      setMsg({ ok: true, text: `Done. You were referred by ${r.name}.` })
+      await refreshProfile()
+    } catch (e) {
+      setMsg({ ok: false, text: friendlyAdminError(e) })
+    }
+    setBusy(false)
+  }
+  return (
+    <section className="mb-5" data-testid="late-referral">
+      <ReferralBox value={code} onChange={setCode} onStatus={setSt} compact />
+      <button disabled={busy || st !== 'valid'} onClick={add} className="press -mt-2 mb-1 w-full bg-flame text-white py-3 rounded font-medium text-sm disabled:opacity-50" data-testid="late-referral-add">
+        {busy ? 'Adding…' : 'Add this code'}
+      </button>
+      <p className="text-[11.5px] text-graphite/50 text-center">You can add a code for about {Math.max(1, Math.floor(hoursLeft))} more hour{Math.floor(hoursLeft) <= 1 ? '' : 's'}.</p>
+      {msg && <div className={`text-sm mt-2 ${msg.ok ? 'text-mint' : 'text-rose'}`} role="status">{msg.text}</div>}
+    </section>
+  )
+}
+
 export default function Account() {
-  const { user, profile, isAdmin, refreshProfile, logOut } = useAuth()
+  const { user, profile, isAdmin, appConfig, promoter, refreshProfile, logOut } = useAuth()
   const navigate = useNavigate()
   const [form, setForm] = useState({ current: '', next: '', again: '' })
   const [state, setState] = useState({ busy: false, error: null, done: false })
@@ -114,12 +151,14 @@ export default function Account() {
       <h1 className="font-display text-2xl font-semibold mb-1">{profile?.username || 'Your account'}</h1>
       <p className="text-sm text-graphite/60 mb-1">{profile?.phoneNumber}</p>
       <p className="text-xs text-graphite/60 mb-6" data-testid="plan-line">
-        Plan: <span className="font-medium">{isPaidProfile(profile) ? 'Paid' : 'Free'}</span>
+        Plan: <span className="font-medium">{isPaidProfile(profile) ? 'Paid' : appConfig.freeMode ? 'Free: everything is open right now' : 'Free'}</span>
         {isPaidProfile(profile) && profile?.planUntil && ` until ${new Date(profile.planUntil).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}`}
-        {PAYWALL_ON && (
+        {PAYWALL_ON && !appConfig.freeMode && (
           <> · <Link to="/unlock" className="text-cobalt font-medium" data-testid="account-unlock">{isPaidProfile(profile) ? 'Add time' : 'Unlock everything'}</Link></>
         )}
       </p>
+
+      <LateReferral />
 
       {isAdmin && PAYWALL_ON && (
         <section className="bg-white border border-line rounded-2xl p-6 mb-5" data-testid="preview-card">

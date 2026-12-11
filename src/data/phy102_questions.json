@@ -409,6 +409,141 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy102-ex2-103",
+          "prompt": "The force between q₁ = −2.00 μC and q₂ = +3.50 μC, 15 cm apart in air, is:",
+          "options": [
+            "2.8 N, repulsive",
+            "0.42 N, attractive",
+            "18.7 N, attractive",
+            "2.8 N, attractive"
+          ],
+          "correctIndex": 3,
+          "explanation": "F = kq₁q₂/r² = 9 × 10⁹ × 2.00 × 10⁻⁶ × 3.50 × 10⁻⁶/0.15² = 2.8 N. Opposite charges attract.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-104",
+          "prompt": "Two small spheres 30.0 cm apart carry equal charges and repel with a force of 2.30 × 10⁻²² N. The number of excess electrons on each is:",
+          "options": [
+            "300",
+            "3000",
+            "30",
+            "1.7 × 10⁻¹⁷"
+          ],
+          "correctIndex": 0,
+          "explanation": "F = k(ne)²/r² gives n² = Fr²/(ke²) = 2.30 × 10⁻²² × 0.09/(9 × 10⁹ × 2.56 × 10⁻³⁸) = 9 × 10⁴, so n = 300.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-105",
+          "prompt": "Quarks, with charges of ±⅓e and ±⅔e, are an exception to which principle?",
+          "options": [
+            "conservation of charge",
+            "quantisation of charge",
+            "superposition",
+            "Coulomb’s inverse-square law"
+          ],
+          "correctIndex": 1,
+          "explanation": "Free charges come in whole multiples of e, but quarks carry fractions of e (and never occur alone).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-106",
+          "prompt": "The net electrostatic force from several point charges is found using the principle of:",
+          "options": [
+            "conservation of energy",
+            "Gauss’s law only",
+            "superposition",
+            "symmetry only"
+          ],
+          "correctIndex": 2,
+          "explanation": "The total force is the vector sum of the forces from each charge taken separately.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-107",
+          "prompt": "The force between two +3.00 μC and +5.00 μC charges 30 cm apart in free space is:",
+          "options": [
+            "1.5 N, attractive",
+            "0.15 N, repulsive",
+            "4.5 N, repulsive",
+            "1.5 N, repulsive"
+          ],
+          "correctIndex": 3,
+          "explanation": "F = kq₁q₂/r² = 9 × 10⁹ × 3 × 10⁻⁶ × 5 × 10⁻⁶/0.09 = 1.5 N. Like charges repel.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-108",
+          "prompt": "The force between two 5 μC charges 5 cm apart is:",
+          "options": [
+            "90 N",
+            "9 N",
+            "450 N",
+            "22.5 N"
+          ],
+          "correctIndex": 0,
+          "explanation": "F = 9 × 10⁹ × (5 × 10⁻⁶)²/(0.05)² = 90 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-109",
+          "prompt": "The electron in a hydrogen atom would have to be moved how far from the proton for their attraction to equal the electron’s weight (g = 10 m/s²)?",
+          "options": [
+            "5.0 × 10⁻¹¹ m",
+            "5.03 m",
+            "25.3 m",
+            "0.50 m"
+          ],
+          "correctIndex": 1,
+          "explanation": "ke²/r² = m_e g, so r = √(ke²/(m_eg)) = √(9 × 10⁹ × 2.56 × 10⁻³⁸/(9.11 × 10⁻³¹ × 10)) = 5.03 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-110",
+          "prompt": "Q₁ = −2.00 μC at (0, 0), Q₂ = +4.00 μC at (0, 10 cm) and Q₃ = −3.00 μC at (15 cm, 0). The total force on Q₁ is:",
+          "options": [
+            "(2.4 î + 7.2 ĵ) N",
+            "(−2.4 î − 7.2 ĵ) N",
+            "(−2.4 î + 7.2 ĵ) N",
+            "(7.2 î − 2.4 ĵ) N"
+          ],
+          "correctIndex": 2,
+          "explanation": "Q₂ attracts Q₁ along +y: 9 × 10⁹ × 2 × 4 × 10⁻¹²/0.01 = 7.2 N. Q₃ repels Q₁ along −x: 9 × 10⁹ × 2 × 3 × 10⁻¹²/0.0225 = 2.4 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-111",
+          "prompt": "For the force (−2.4 î + 7.2 ĵ) N on Q₁, the magnitude and the angle with the +x axis are:",
+          "options": [
+            "7.6 N at 72°",
+            "9.6 N at 108°",
+            "7.6 N at 18°",
+            "7.6 N at 108°"
+          ],
+          "correctIndex": 3,
+          "explanation": "|F| = √(2.4² + 7.2²) = 7.6 N. The x-component is negative and the y-component positive, so θ = 180° − tan⁻¹(7.2/2.4) = 180° − 71.6° = 108.4°.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
         }
       ]
     },
@@ -805,6 +940,51 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy102-ex2-112",
+          "prompt": "The electric field 3 cm from an infinite line charge of 18.0 μC/cm in a medium of εr = 1.5 is about:",
+          "options": [
+            "7.2 × 10⁸ N/C",
+            "7.2 × 10¹¹ N/C",
+            "4.8 × 10⁸ N/C",
+            "1.1 × 10⁹ N/C"
+          ],
+          "correctIndex": 0,
+          "explanation": "λ = 18 μC/cm = 1.8 × 10⁻³ C/m. E = λ/(2π r ε₀ εr) = 1.8 × 10⁻³/(2π × 0.03 × 8.85 × 10⁻¹² × 1.5) ≈ 7.2 × 10⁸ N/C. (The source answer printed 10¹¹ in one place; the working gives 10⁸.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-113",
+          "prompt": "The electric field 0.3 m from a point charge of 5.0 × 10⁻¹⁰ C in air is:",
+          "options": [
+            "15 N/C",
+            "50 N/C",
+            "150 N/C",
+            "500 N/C"
+          ],
+          "correctIndex": 1,
+          "explanation": "E = kQ/r² = 9 × 10⁹ × 5 × 10⁻¹⁰/0.09 = 50 N/C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-114",
+          "prompt": "Charges 3q at (0, 2a) and −q at (a, 0) are separated by √5 a. The magnitude of the force between them is:",
+          "options": [
+            "3kq²/a²",
+            "0.75 kq²/a²",
+            "0.6 kq²/a²",
+            "1.5 kq²/a²"
+          ],
+          "correctIndex": 2,
+          "explanation": "F = k(3q)(q)/(5a²) = 0.6kq²/a².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
         }
       ]
     },
@@ -1156,6 +1336,51 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy102-ex2-100",
+          "prompt": "The electric flux through a spherical surface around a 2 μC charge is:",
+          "options": [
+            "2.26 × 10⁵ N·m²/C",
+            "1.8 × 10⁴ N·m²/C",
+            "2.26 × 10⁻⁵ N·m²/C",
+            "4.5 × 10⁵ N·m²/C"
+          ],
+          "correctIndex": 0,
+          "explanation": "Gauss’s law: Φ = Q/ε₀ = 2 × 10⁻⁶/8.85 × 10⁻¹² = 2.26 × 10⁵ N·m²/C, whatever the radius.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-101",
+          "prompt": "The electric field of a large uniform sheet of charge with surface density σ is:",
+          "options": [
+            "σ/ε₀",
+            "σ/(2ε₀)",
+            "σ/(4πε₀)",
+            "σ/(2πε₀)"
+          ],
+          "correctIndex": 1,
+          "explanation": "Gauss’s law with a pillbox gives E = σ/2ε₀, independent of distance.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-102",
+          "prompt": "The electric field between concentric spherical shells (a < r < b), with +Q on the inner shell, is proportional to:",
+          "options": [
+            "1/r",
+            "r",
+            "1/r²",
+            "1/r³"
+          ],
+          "correctIndex": 2,
+          "explanation": "A Gaussian sphere of radius r encloses Q, so E = Q/(4πε₀r²).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
         }
       ]
     },
@@ -1492,6 +1717,36 @@
           "needsReview": false,
           "reviewNote": "Source item was generic filler; rewritten as a specific question about the preceding problem.",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy102-ex2-115",
+          "prompt": "The work done in moving a charge once round a closed path in an electrostatic field is:",
+          "options": [
+            "qV",
+            "equal to the path length",
+            "always positive",
+            "zero"
+          ],
+          "correctIndex": 3,
+          "explanation": "The electrostatic force is conservative.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-116",
+          "prompt": "For an electric field in vacuum, the energy density is 2.5 J/m³. The field strength is about:",
+          "options": [
+            "7.5 × 10⁵ V/m",
+            "3.8 × 10⁵ V/m",
+            "2.3 × 10⁻¹² V/m",
+            "5.6 × 10¹¹ V/m"
+          ],
+          "correctIndex": 0,
+          "explanation": "u = ½ε₀E², so E = √(2u/ε₀) = √(5/8.85 × 10⁻¹²) = 7.5 × 10⁵ V/m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
         }
       ]
     },
@@ -1903,6 +2158,141 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy102-ex2-090",
+          "prompt": "3 μF and 6 μF capacitors are connected in parallel across 100 V. The total charge is:",
+          "options": [
+            "2.0 × 10⁻⁴ C",
+            "3.0 × 10⁻⁴ C",
+            "9.0 × 10⁻⁴ C",
+            "9.0 × 10⁻⁶ C"
+          ],
+          "correctIndex": 2,
+          "explanation": "C = 3 + 6 = 9 μF. Q = CV = 9 × 10⁻⁶ × 100 = 9.0 × 10⁻⁴ C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-091",
+          "prompt": "The energy density of an electric field E in free space is:",
+          "options": [
+            "ε₀E²",
+            "E²/(2ε₀)",
+            "½ε₀E",
+            "½ε₀E²"
+          ],
+          "correctIndex": 3,
+          "explanation": "This is the energy stored per unit volume in a capacitor’s field.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-092",
+          "prompt": "A dielectric of κ = 4 is inserted into a capacitor that stays connected to a 12 V battery. The charge on the plates:",
+          "options": [
+            "increases by a factor of 4",
+            "falls to a quarter",
+            "stays the same",
+            "increases by a factor of 2"
+          ],
+          "correctIndex": 0,
+          "explanation": "The voltage is fixed at 12 V and C rises by κ, so Q = CV rises by the same factor.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-093",
+          "prompt": "The force between the plates of a charged parallel-plate capacitor (charge Q, plate area A) is:",
+          "options": [
+            "Q²/(ε₀A)",
+            "Q²/(2ε₀A)",
+            "Q/(2ε₀A)",
+            "Q²/(4πε₀A)"
+          ],
+          "correctIndex": 1,
+          "explanation": "Each plate sits in the field of the other, E = σ/2ε₀, so F = QE = Q²/(2ε₀A).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-094",
+          "prompt": "The energy of a charged capacitor is stored in:",
+          "options": [
+            "the plates themselves",
+            "the connecting wires",
+            "the electric field between the plates",
+            "the dielectric’s atoms only"
+          ],
+          "correctIndex": 2,
+          "explanation": "The energy density ½ε₀E² is spread through the field region.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-095",
+          "prompt": "Three identical capacitors C are connected in series. The equivalent capacitance is:",
+          "options": [
+            "3C",
+            "C",
+            "2C/3",
+            "C/3"
+          ],
+          "correctIndex": 3,
+          "explanation": "1/C_eq = 3/C, so C_eq = C/3.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-096",
+          "prompt": "A 1 μF capacitor is charged to 300 V. The energy stored is:",
+          "options": [
+            "4.5 × 10⁻² J",
+            "9.0 × 10⁻² J",
+            "4.5 × 10⁻⁴ J",
+            "0.3 J"
+          ],
+          "correctIndex": 0,
+          "explanation": "U = ½CV² = ½ × 10⁻⁶ × 300² = 0.045 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-097",
+          "prompt": "Parallel plates of area 2000 cm², 1 cm apart, are charged to 3000 V and then disconnected. The charge on them is about:",
+          "options": [
+            "5.3 × 10⁻¹⁰ C",
+            "5.3 × 10⁻⁷ C",
+            "1.8 × 10⁻¹⁰ C",
+            "5.3 × 10⁻⁵ C"
+          ],
+          "correctIndex": 1,
+          "explanation": "C = ε₀A/d = 8.85 × 10⁻¹² × 0.2/0.01 = 1.77 × 10⁻¹⁰ F. Q = CV = 1.77 × 10⁻¹⁰ × 3000 = 5.3 × 10⁻⁷ C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-098",
+          "prompt": "A 4.0 μF capacitor is made from a 50 cm-wide plastic sheet (κ = 2.8, thickness 0.2 × 10⁻² cm) between foils. The length of sheet needed is:",
+          "options": [
+            "3.23 m",
+            "0.65 m",
+            "6.46 m",
+            "12.9 m"
+          ],
+          "correctIndex": 2,
+          "explanation": "d = 2 × 10⁻⁵ m. A = Cd/(κε₀) = 4 × 10⁻⁶ × 2 × 10⁻⁵/(2.8 × 8.85 × 10⁻¹²) = 3.23 m². Length = A/0.50 = 6.46 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
         }
       ]
     },
@@ -2209,6 +2599,21 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy102-ex2-099",
+          "prompt": "The net electric field inside a dielectric placed in an external field is:",
+          "options": [
+            "greater than the external field",
+            "equal to the external field",
+            "zero in every case",
+            "less than the external field"
+          ],
+          "correctIndex": 3,
+          "explanation": "The induced surface charges set up a field opposing the external one, reducing the net field by a factor κ.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
         }
       ]
     },
@@ -2650,6 +3055,246 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy102-ex2-052",
+          "prompt": "A 4 μF capacitor charged to 200 V discharges through a 10 kΩ resistor. The voltage after 0.08 s is:",
+          "options": [
+            "27 V",
+            "100 V",
+            "74 V",
+            "7 V"
+          ],
+          "correctIndex": 0,
+          "explanation": "τ = RC = 10⁴ × 4 × 10⁻⁶ = 0.04 s. V = 200e^(−2) ≈ 27 V.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-053",
+          "prompt": "A battery of emf 12 V and internal resistance 1 Ω is connected across a 5 Ω load. The terminal voltage is:",
+          "options": [
+            "12 V",
+            "10 V",
+            "9 V",
+            "2 V"
+          ],
+          "correctIndex": 1,
+          "explanation": "I = 12/(5 + 1) = 2 A, so V = ε − Ir = 12 − 2(1) = 10 V.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-054",
+          "prompt": "Maximum power is transferred from a source of internal resistance r when the load resistance is:",
+          "options": [
+            "R = 2r",
+            "R = r/2",
+            "R = r",
+            "R = 0"
+          ],
+          "correctIndex": 2,
+          "explanation": "P = ε²R/(R + r)² is greatest when R = r.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-055",
+          "prompt": "A galvanometer (R_g = 25 Ω, I_g = 1.0 mA) is converted into a 0–10 V voltmeter. The series resistor needed is:",
+          "options": [
+            "10 000 Ω",
+            "9.975 Ω",
+            "25 Ω",
+            "9975 Ω"
+          ],
+          "correctIndex": 3,
+          "explanation": "R = V/I_g − R_g = 10/0.001 − 25 = 9975 Ω.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-056",
+          "prompt": "A 100 μA galvanometer (R_g = 500 Ω) is converted into a 0.5 A ammeter. The shunt resistance is about:",
+          "options": [
+            "0.1 Ω",
+            "500 Ω",
+            "0.01 Ω",
+            "1.0 Ω"
+          ],
+          "correctIndex": 0,
+          "explanation": "S = I_gR_g/(I − I_g) = (100 × 10⁻⁶ × 500)/(0.5 − 10⁻⁴) ≈ 0.1 Ω.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-057",
+          "prompt": "The resistivity of a semiconductor usually:",
+          "options": [
+            "increases as the temperature rises",
+            "decreases as the temperature rises",
+            "is independent of temperature",
+            "becomes infinite at high temperature"
+          ],
+          "correctIndex": 1,
+          "explanation": "More charge carriers are freed at higher temperature, outweighing extra scattering.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-058",
+          "prompt": "A heater element of 8 Ω is connected across 50 V. Its power is:",
+          "options": [
+            "400 W",
+            "6.25 W",
+            "312.5 W",
+            "50 W"
+          ],
+          "correctIndex": 2,
+          "explanation": "P = V²/R = 2500/8 = 312.5 W.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-059",
+          "prompt": "A 200 W refrigerator runs continuously for 90 days. At ₦5.00 per kWh the cost is:",
+          "options": [
+            "₦216",
+            "₦21 600",
+            "₦90",
+            "₦2160"
+          ],
+          "correctIndex": 3,
+          "explanation": "Energy = 0.2 kW × 24 h × 90 = 432 kWh. Cost = 432 × 5 = ₦2160.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-060",
+          "prompt": "A wire has a free-electron density of 10²⁴ m⁻³, cross-section 10⁻⁴ m² and drift speed 3.0 × 10⁻² m/s. The current is:",
+          "options": [
+            "0.48 A",
+            "4.8 A",
+            "0.048 A",
+            "4.8 × 10⁻³ A"
+          ],
+          "correctIndex": 0,
+          "explanation": "I = nevA = 10²⁴ × 1.6 × 10⁻¹⁹ × 3.0 × 10⁻² × 10⁻⁴ = 0.48 A.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-061",
+          "prompt": "A copper wire of cross-section 3.0 × 10⁻⁶ m² carries 10.0 A. Copper has density 8.95 g/cm³ and molar mass 63.5 g/mol, one free electron per atom. The drift velocity is about:",
+          "options": [
+            "2.5 × 10⁻² m/s",
+            "2.5 × 10⁻⁴ m/s",
+            "2.5 × 10⁻⁶ m/s",
+            "2.5 m/s"
+          ],
+          "correctIndex": 1,
+          "explanation": "n = (8.95 × 10⁶ g/m³ ÷ 63.5) × 6.02 × 10²³ ≈ 8.5 × 10²⁸ m⁻³. v = I/(nAe) = 10/(8.5 × 10²⁸ × 3.0 × 10⁻⁶ × 1.6 × 10⁻¹⁹) ≈ 2.5 × 10⁻⁴ m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-062",
+          "prompt": "A lightning bolt carries 20 000 C/s for 100 μs. The number of electrons transferred is about:",
+          "options": [
+            "1.25 × 10²³",
+            "1.6 × 10⁻¹⁵",
+            "1.25 × 10¹⁹",
+            "2.0 × 10⁴"
+          ],
+          "correctIndex": 2,
+          "explanation": "Q = It = 20 000 × 10⁻⁴ = 2 C. N = Q/e = 2/(1.6 × 10⁻¹⁹) = 1.25 × 10¹⁹.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-063",
+          "prompt": "A 1800 Ω heater on 240 V is used to supply 4.8 kJ of energy. The time needed is:",
+          "options": [
+            "75 s",
+            "300 s",
+            "15 s",
+            "150 s"
+          ],
+          "correctIndex": 3,
+          "explanation": "P = V²/R = 57 600/1800 = 32 W. t = E/P = 4800/32 = 150 s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-064",
+          "prompt": "The free-electron density of gold (density 19.3 × 10³ kg/m³, molar mass 197 g/mol, one electron per atom) is about:",
+          "options": [
+            "5.9 × 10²⁸ m⁻³",
+            "5.9 × 10²⁰ m⁻³",
+            "5.9 × 10²² m⁻³",
+            "3.5 × 10²⁵ m⁻³"
+          ],
+          "correctIndex": 0,
+          "explanation": "n = N_Aρ/M = 6.02 × 10²³ × 19.3 × 10⁶ g/m³ ÷ 197 = 5.9 × 10²⁸ m⁻³.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-065",
+          "prompt": "A carbon rod of diameter 1 mm and resistivity 3.5 × 10⁻⁵ Ω·m must have a resistance of 10 Ω. Its length is about:",
+          "options": [
+            "0.45 m",
+            "0.22 m",
+            "22 m",
+            "2.2 m"
+          ],
+          "correctIndex": 1,
+          "explanation": "A = π(0.5 × 10⁻³)² = 7.85 × 10⁻⁷ m². L = RA/ρ = 10 × 7.85 × 10⁻⁷/3.5 × 10⁻⁵ ≈ 0.22 m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-066",
+          "prompt": "Open-circuit, a cell reads 3.08 V. With a load carrying 1.65 A the terminal voltage is 2.97 V. The internal resistance is:",
+          "options": [
+            "1.8 Ω",
+            "0.11 Ω",
+            "0.067 Ω",
+            "0.60 Ω"
+          ],
+          "correctIndex": 2,
+          "explanation": "Lost volts = 3.08 − 2.97 = 0.11 V, so r = 0.11/1.65 = 0.067 Ω. (The load resistance is 2.97/1.65 = 1.8 Ω.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-067",
+          "prompt": "A cell has emf ε and internal resistance r. Which statement is incorrect?",
+          "options": [
+            "The terminal voltage is ε − Ir when current flows",
+            "Every real battery has some internal resistance",
+            "The terminal voltage equals ε on open circuit",
+            "The terminal voltage always equals the emf"
+          ],
+          "correctIndex": 3,
+          "explanation": "When current flows the terminal voltage is ε − Ir, which is less than ε.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
         }
       ]
     },
@@ -3031,6 +3676,51 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy102-ex2-068",
+          "prompt": "At a junction, 2 A enters on one branch and 3 A leaves on another. The current in the third branch is:",
+          "options": [
+            "1 A entering",
+            "1 A leaving",
+            "5 A entering",
+            "5 A leaving"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kirchhoff’s current law: 2 + x = 3, so x = 1 A flowing into the junction. (The source key printed “1 A leaving”.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-069",
+          "prompt": "A Wheatstone bridge with arms P, Q (one side) and R, S is balanced when:",
+          "options": [
+            "P × Q = R × S",
+            "P/Q = R/S",
+            "P + Q = R + S",
+            "P/R = S/Q"
+          ],
+          "correctIndex": 1,
+          "explanation": "At balance no current flows through the galvanometer and the ratios of the arms are equal.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-070",
+          "prompt": "Kirchhoff’s two laws are based on conservation of:",
+          "options": [
+            "mass and momentum",
+            "charge and momentum",
+            "charge and energy",
+            "energy and mass"
+          ],
+          "correctIndex": 2,
+          "explanation": "The current law is conservation of charge. The voltage law is conservation of energy.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
         }
       ]
     },
@@ -3457,6 +4147,771 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy102-ex2-001",
+          "prompt": "A uniform magnetic field of 0.65 T passes through a rectangular loop of area 3.5 × 10⁻³ m². The normal to the loop makes 30° with the field. The magnetic flux is:",
+          "options": [
+            "2.28 × 10⁻³ Wb",
+            "1.97 × 10⁻³ Wb",
+            "1.14 × 10⁻³ Wb",
+            "3.5 × 10⁻³ Wb"
+          ],
+          "correctIndex": 1,
+          "explanation": "Φ = BA cos θ = 0.65 × 3.5 × 10⁻³ × cos 30° = 1.97 × 10⁻³ Wb.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-002",
+          "prompt": "B = (2.0 î + 4.0 ĵ) T. The magnetic flux through a 2.0 m² planar surface in the YZ-plane (normal along +x) is:",
+          "options": [
+            "8.0 Wb",
+            "12.0 Wb",
+            "4.0 Wb",
+            "2.0 Wb"
+          ],
+          "correctIndex": 2,
+          "explanation": "Φ = B·A = (2.0 î + 4.0 ĵ)·(2.0 î) = 4.0 Wb. Only the component of B along the normal counts.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-003",
+          "prompt": "According to Gauss’s law for magnetism, the net magnetic flux through any closed surface is:",
+          "options": [
+            "equal to μ₀ times the enclosed current",
+            "equal to the enclosed charge divided by ε₀",
+            "proportional to the surface area",
+            "zero"
+          ],
+          "correctIndex": 3,
+          "explanation": "Magnetic monopoles do not exist: every field line that enters a closed surface also leaves it.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-004",
+          "prompt": "A 1.5 m straight wire carries 4.0 A at 37° to a uniform 0.5 T field (sin 37° ≈ 0.6). The magnetic force on it is:",
+          "options": [
+            "1.8 N",
+            "3.0 N",
+            "2.4 N",
+            "1.2 N"
+          ],
+          "correctIndex": 0,
+          "explanation": "F = BIL sin θ = 0.5 × 4.0 × 1.5 × 0.6 = 1.8 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-005",
+          "prompt": "A square coil of 200 turns, side 10 cm, rotates at 5 Hz in a 0.05 T field. The maximum induced emf is:",
+          "options": [
+            "0.50 V",
+            "3.14 V",
+            "31.4 V",
+            "6.28 V"
+          ],
+          "correctIndex": 1,
+          "explanation": "ε_max = NABω = 200 × 0.01 × 0.05 × (2π × 5) = 3.14 V.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-006",
+          "prompt": "Lenz’s law states that:",
+          "options": [
+            "the induced current always increases the flux",
+            "the induced emf is proportional to the resistance",
+            "the induced current opposes the change in flux that produced it",
+            "the induced current is always in phase with the flux"
+          ],
+          "correctIndex": 2,
+          "explanation": "Lenz’s law is the minus sign in ε = −N dΦ/dt and follows from conservation of energy.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-007",
+          "prompt": "A 50-turn circular coil of radius 0.10 m lies perpendicular to a 0.4 T field. The field falls to zero in 0.5 s. The average induced emf is:",
+          "options": [
+            "0.63 V",
+            "12.6 V",
+            "0.40 V",
+            "1.26 V"
+          ],
+          "correctIndex": 3,
+          "explanation": "|ε| = NΔΦ/Δt = 50 × (0.4 × π × 0.10²)/0.5 = 50 × 0.012566/0.5 ≈ 1.26 V.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-008",
+          "prompt": "The magnetic field 10 cm from a long straight wire carrying 5.0 A is:",
+          "options": [
+            "1.0 × 10⁻⁵ T",
+            "3.1 × 10⁻⁵ T",
+            "2.0 × 10⁻⁶ T",
+            "1.0 × 10⁻⁷ T"
+          ],
+          "correctIndex": 0,
+          "explanation": "B = μ₀I/(2πr) = (4π × 10⁻⁷ × 5.0)/(2π × 0.10) = 1.0 × 10⁻⁵ T.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-009",
+          "prompt": "Two long parallel wires 20 cm apart each carry 10 A in the same direction. The force per unit length is:",
+          "options": [
+            "1.0 × 10⁻⁴ N/m, repulsive",
+            "1.0 × 10⁻⁴ N/m, attractive",
+            "2.0 × 10⁻⁴ N/m, attractive",
+            "1.0 × 10⁻⁶ N/m, attractive"
+          ],
+          "correctIndex": 1,
+          "explanation": "F/L = μ₀I₁I₂/(2πd) = (2 × 10⁻⁷ × 10 × 10)/0.20 = 1.0 × 10⁻⁴ N/m. Parallel currents attract.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-010",
+          "prompt": "A uniform field in a cylindrical region of radius 10 cm increases at 0.5 T/s. The induced electric field at r = 5 cm from the axis has magnitude:",
+          "options": [
+            "0.025 V/m",
+            "0.25 V/m",
+            "0.0125 V/m",
+            "0.0063 V/m"
+          ],
+          "correctIndex": 2,
+          "explanation": "Inside the region E = (r/2)(dB/dt) = (0.05/2)(0.5) = 0.0125 V/m. (The source key printed 0.011 V/m; the formula gives 0.0125.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-011",
+          "prompt": "A rectangular coil of 100 turns, 5 cm × 10 cm, carries 2 A in a 0.4 T field. The maximum torque is:",
+          "options": [
+            "0.04 N·m",
+            "4.0 N·m",
+            "0.2 N·m",
+            "0.4 N·m"
+          ],
+          "correctIndex": 3,
+          "explanation": "τ_max = NIAB = 100 × 2 × (0.05 × 0.10) × 0.4 = 0.4 N·m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-012",
+          "prompt": "A circular coil of radius 0.20 m with 50 turns carries 1.5 A. Its magnetic dipole moment is:",
+          "options": [
+            "9.42 A·m²",
+            "4.71 A·m²",
+            "1.88 A·m²",
+            "0.19 A·m²"
+          ],
+          "correctIndex": 0,
+          "explanation": "μ = NIA = 50 × 1.5 × π(0.20)² = 9.42 A·m².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-013",
+          "prompt": "A positive particle moving at 2 × 10⁶ m/s perpendicular to B = 0.1 T follows a circle of radius 0.21 m. Its charge-to-mass ratio is:",
+          "options": [
+            "4.8 × 10⁷ C/kg",
+            "9.5 × 10⁷ C/kg",
+            "9.5 × 10⁶ C/kg",
+            "1.9 × 10⁸ C/kg"
+          ],
+          "correctIndex": 1,
+          "explanation": "From r = mv/(qB): q/m = v/(Br) = 2 × 10⁶/(0.1 × 0.21) ≈ 9.5 × 10⁷ C/kg.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-014",
+          "prompt": "An electron circles with radius 0.05 m in a field of 2.0 mT. Its angular speed is:",
+          "options": [
+            "3.5 × 10¹¹ rad/s",
+            "7.0 × 10⁹ rad/s",
+            "3.5 × 10⁸ rad/s",
+            "1.8 × 10⁸ rad/s"
+          ],
+          "correctIndex": 2,
+          "explanation": "ω = eB/m = (1.6 × 10⁻¹⁹ × 2.0 × 10⁻³)/(9.1 × 10⁻³¹) ≈ 3.5 × 10⁸ rad/s. The radius cancels. (The source key printed 3.5 × 10¹¹, which is a slip of three powers of ten.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-015",
+          "prompt": "A proton is accelerated from rest through a potential difference V and then enters a perpendicular magnetic field. Its kinetic energy is:",
+          "options": [
+            "eV/2",
+            "2eV",
+            "eVB",
+            "eV"
+          ],
+          "correctIndex": 3,
+          "explanation": "The work done by the electric field becomes kinetic energy: KE = qV = eV. The magnetic field does no work.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-016",
+          "prompt": "An instrument that uses the torque on a current-carrying coil in a magnetic field to measure current is the:",
+          "options": [
+            "galvanometer",
+            "voltmeter without a coil",
+            "transformer",
+            "potentiometer"
+          ],
+          "correctIndex": 0,
+          "explanation": "The deflection of the coil is proportional to the current through it.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-017",
+          "prompt": "The Hall voltage is V_H = IB/(net). If B is doubled with everything else fixed, V_H:",
+          "options": [
+            "halves",
+            "doubles",
+            "stays the same",
+            "quadruples"
+          ],
+          "correctIndex": 1,
+          "explanation": "V_H is directly proportional to B.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-018",
+          "prompt": "A copper strip 1.0 mm thick carries 20 A in a field of 1.0 T and the Hall voltage is 1.25 μV. The charge-carrier density is:",
+          "options": [
+            "1.0 × 10²⁵ m⁻³",
+            "8.0 × 10²⁸ m⁻³",
+            "1.0 × 10²⁹ m⁻³",
+            "2.0 × 10²⁹ m⁻³"
+          ],
+          "correctIndex": 2,
+          "explanation": "n = IB/(V_H e t) = 20 × 1.0/(1.25 × 10⁻⁶ × 1.6 × 10⁻¹⁹ × 1.0 × 10⁻³) = 1.0 × 10²⁹ m⁻³.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-019",
+          "prompt": "A correct unit for magnetic permeability is:",
+          "options": [
+            "T·A/m",
+            "Wb/m",
+            "H·m",
+            "T·m/A"
+          ],
+          "correctIndex": 3,
+          "explanation": "From B = μ₀I/(2πr), μ = Br/I, so the unit is T·m/A (equivalent to H/m).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-020",
+          "prompt": "A solenoid has 1000 turns, cross-section 10 cm² and length 0.5 m. Its self-inductance is:",
+          "options": [
+            "2.51 mH",
+            "1.26 mH",
+            "25.1 mH",
+            "5.03 mH"
+          ],
+          "correctIndex": 0,
+          "explanation": "L = μ₀N²A/l = (4π × 10⁻⁷ × 10⁶ × 10⁻³)/0.5 = 2.51 × 10⁻³ H.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-021",
+          "prompt": "A current of 2.0 A produces a flux of 8.0 × 10⁻³ Wb through an inductor. Its inductance is:",
+          "options": [
+            "16 mH",
+            "4 mH",
+            "0.25 H",
+            "1.6 mH"
+          ],
+          "correctIndex": 1,
+          "explanation": "L = Φ/I = 8.0 × 10⁻³/2.0 = 4 × 10⁻³ H.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-022",
+          "prompt": "The energy stored in a 100 mH inductor carrying 5 A is:",
+          "options": [
+            "2.5 J",
+            "0.5 J",
+            "1.25 J",
+            "12.5 J"
+          ],
+          "correctIndex": 2,
+          "explanation": "U = ½LI² = ½(0.100)(25) = 1.25 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-023",
+          "prompt": "The magnetic energy density inside a long solenoid is:",
+          "options": [
+            "B²/μ₀",
+            "μ₀B²/2",
+            "B/(2μ₀)",
+            "B²/(2μ₀)"
+          ],
+          "correctIndex": 3,
+          "explanation": "Energy per unit volume in a magnetic field is u_B = B²/(2μ₀).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-024",
+          "prompt": "A series RL circuit has R = 10 Ω and L = 2 H. Its time constant is:",
+          "options": [
+            "0.2 s",
+            "5 s",
+            "20 s",
+            "0.5 s"
+          ],
+          "correctIndex": 0,
+          "explanation": "τ = L/R = 2/10 = 0.2 s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-025",
+          "prompt": "In the RL circuit with τ = 0.2 s, the time to reach 95% of the steady current is about (ln 20 ≈ 3.0):",
+          "options": [
+            "0.2 s",
+            "0.6 s",
+            "0.4 s",
+            "1.0 s"
+          ],
+          "correctIndex": 1,
+          "explanation": "1 − e^(−t/τ) = 0.95, so t = τ ln 20 = 0.2 × 3.0 = 0.6 s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-026",
+          "prompt": "A charge of 5.0 μC moves at 2 × 10⁶ m/s at 45° to a 0.5 T field. The magnetic force is:",
+          "options": [
+            "5.0 × 10⁻³ N",
+            "7.1 × 10⁻³ N",
+            "3.5 × 10⁻³ N",
+            "0"
+          ],
+          "correctIndex": 2,
+          "explanation": "F = qvB sin θ = 5.0 × 10⁻⁶ × 2 × 10⁶ × 0.5 × 0.707 ≈ 3.5 × 10⁻³ N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-027",
+          "prompt": "Ampère’s circuital law in magnetostatics is analogous to which law in electrostatics?",
+          "options": [
+            "Coulomb’s law",
+            "Ohm’s law",
+            "Faraday’s law",
+            "Gauss’s law"
+          ],
+          "correctIndex": 3,
+          "explanation": "Both let a symmetric field be found from an enclosed source (current or charge).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-028",
+          "prompt": "Two coaxial solenoids have N₁ = 500, N₂ = 200, length 0.5 m and area 10 cm². The mutual inductance is:",
+          "options": [
+            "2.5 × 10⁻⁴ H",
+            "1.3 × 10⁻⁵ H",
+            "1.3 × 10⁻⁴ H",
+            "5.0 × 10⁻⁴ H"
+          ],
+          "correctIndex": 0,
+          "explanation": "M = μ₀N₁N₂A/l = (4π × 10⁻⁷ × 500 × 200 × 10⁻³)/0.5 = 2.5 × 10⁻⁴ H (= 8π × 10⁻⁵ H). (The source key printed 4π × 10⁻⁶ H, which is too small by a factor of 20.)",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-029",
+          "prompt": "A solenoid with 200 turns per metre carries 3 A. The field inside is:",
+          "options": [
+            "3.77 × 10⁻⁴ T",
+            "7.54 × 10⁻⁴ T",
+            "7.54 × 10⁻³ T",
+            "2.4 × 10⁻⁴ T"
+          ],
+          "correctIndex": 1,
+          "explanation": "B = μ₀nI = 4π × 10⁻⁷ × 200 × 3 = 7.54 × 10⁻⁴ T.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-030",
+          "prompt": "A paramagnetic material has relative permeability μ_r = 1.02. Its magnetic susceptibility is:",
+          "options": [
+            "1.02",
+            "−0.02",
+            "0.02",
+            "2.02"
+          ],
+          "correctIndex": 2,
+          "explanation": "χ_m = μ_r − 1 = 0.02.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-031",
+          "prompt": "A material with a negative magnetic susceptibility is:",
+          "options": [
+            "paramagnetic",
+            "ferromagnetic",
+            "ferrimagnetic",
+            "diamagnetic"
+          ],
+          "correctIndex": 3,
+          "explanation": "Diamagnetic materials weakly oppose an applied field, so χ_m < 0.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-032",
+          "prompt": "A charge q of mass m moves in a circle of radius r in a field B. Its kinetic energy is proportional to:",
+          "options": [
+            "q²B²r²/m",
+            "qBr",
+            "mBr/q",
+            "q²B/(mr²)"
+          ],
+          "correctIndex": 0,
+          "explanation": "r = mv/(qB), so v = qBr/m and KE = ½mv² = q²B²r²/(2m).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-033",
+          "prompt": "A coil with L = 5 H and R = 20 Ω is connected to a 100 V dc supply. At steady state the current is:",
+          "options": [
+            "20 A",
+            "5 A",
+            "0.2 A",
+            "100 A"
+          ],
+          "correctIndex": 1,
+          "explanation": "At steady state the inductor has no back-emf, so I = V/R = 100/20 = 5 A.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-034",
+          "prompt": "A magnetic dipole in a non-uniform magnetic field experiences:",
+          "options": [
+            "a torque only",
+            "a net force only",
+            "a net force and a torque",
+            "neither"
+          ],
+          "correctIndex": 2,
+          "explanation": "A uniform field gives only a torque. A field gradient adds a net force.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-035",
+          "prompt": "Transformer cores are made of laminated iron sheets to reduce:",
+          "options": [
+            "copper losses",
+            "flux leakage only",
+            "hysteresis only",
+            "eddy-current losses"
+          ],
+          "correctIndex": 3,
+          "explanation": "Laminations break up the paths of the circulating eddy currents.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-036",
+          "prompt": "A cyclotron accelerates protons in a field of 1.0 T up to a maximum radius of 0.5 m. The maximum kinetic energy is about:",
+          "options": [
+            "1.9 × 10⁻¹² J",
+            "3.8 × 10⁻¹² J",
+            "1.9 × 10⁻¹⁵ J",
+            "1.2 × 10⁻¹¹ J"
+          ],
+          "correctIndex": 0,
+          "explanation": "KE = q²B²r²/(2m) = (1.6 × 10⁻¹⁹ × 1.0 × 0.5)²/(2 × 1.67 × 10⁻²⁷) ≈ 1.9 × 10⁻¹² J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-037",
+          "prompt": "The emf induced in a conductor moving through a magnetic field is called:",
+          "options": [
+            "back emf only",
+            "motional emf",
+            "contact emf",
+            "thermoelectric emf"
+          ],
+          "correctIndex": 1,
+          "explanation": "ε = BLv arises from the magnetic force on the charges in the moving conductor.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-038",
+          "prompt": "The magnetic force on a current-carrying wire is greatest when the angle between the wire and the field is:",
+          "options": [
+            "0°",
+            "45°",
+            "90°",
+            "180°"
+          ],
+          "correctIndex": 2,
+          "explanation": "F = BIL sin θ is greatest when sin θ = 1.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-039",
+          "prompt": "A parallel-plate capacitor carries a displacement current of 0.2 A. The rate of change of electric flux between its plates is:",
+          "options": [
+            "1.8 × 10⁻¹² V·m/s",
+            "2.26 × 10⁷ V·m/s",
+            "4.5 × 10¹⁰ V·m/s",
+            "2.26 × 10¹⁰ V·m/s"
+          ],
+          "correctIndex": 3,
+          "explanation": "I_d = ε₀ dΦ_E/dt, so dΦ_E/dt = 0.2/(8.85 × 10⁻¹²) = 2.26 × 10¹⁰ V·m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-040",
+          "prompt": "The SI unit of magnetic flux is the:",
+          "options": [
+            "weber",
+            "tesla",
+            "henry",
+            "gauss"
+          ],
+          "correctIndex": 0,
+          "explanation": "1 Wb = 1 T·m².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-041",
+          "prompt": "If the number of turns in a coil is doubled and the rate of change of flux is tripled, the induced emf is multiplied by:",
+          "options": [
+            "5",
+            "6",
+            "9",
+            "2"
+          ],
+          "correctIndex": 1,
+          "explanation": "ε = N dΦ/dt, so the factor is 2 × 3 = 6.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-042",
+          "prompt": "In a uniform magnetic field the field lines are:",
+          "options": [
+            "circular",
+            "closer together at the edges",
+            "parallel and equally spaced",
+            "radial"
+          ],
+          "correctIndex": 2,
+          "explanation": "Uniform means constant magnitude and direction everywhere.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-043",
+          "prompt": "The work done by a uniform magnetic field on a charged particle moving in a circle is:",
+          "options": [
+            "qvB",
+            "½mv²",
+            "qvBr",
+            "zero"
+          ],
+          "correctIndex": 3,
+          "explanation": "The magnetic force is always perpendicular to the velocity, so it does no work and the speed stays constant.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-044",
+          "prompt": "A magnetic dipole of 0.5 A·m² sits in a 2.0 T field at 30° to it. The torque is:",
+          "options": [
+            "0.5 N·m",
+            "1.0 N·m",
+            "0.87 N·m",
+            "0.25 N·m"
+          ],
+          "correctIndex": 0,
+          "explanation": "τ = μB sin θ = 0.5 × 2.0 × sin 30° = 0.5 N·m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-045",
+          "prompt": "A loop of area 0.1 m² is perpendicular to a field that grows from 0 to 1.0 T in 0.2 s. The average induced emf is:",
+          "options": [
+            "0.2 V",
+            "0.5 V",
+            "2.0 V",
+            "0.1 V"
+          ],
+          "correctIndex": 1,
+          "explanation": "|ε| = AΔB/Δt = 0.1 × 1.0/0.2 = 0.5 V.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-046",
+          "prompt": "Which statement is NOT a property of ferromagnetic materials?",
+          "options": [
+            "They are strongly attracted by magnetic fields",
+            "They can be permanently magnetised",
+            "They are repelled by magnetic fields",
+            "They lose ferromagnetism above the Curie temperature"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ferromagnets are strongly attracted. Repulsion by a field is characteristic of diamagnetic materials.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-047",
+          "prompt": "The field at the centre of a circular loop of radius 5 cm carrying 1.0 A is:",
+          "options": [
+            "6.3 × 10⁻⁶ T",
+            "2.5 × 10⁻⁵ T",
+            "1.26 × 10⁻⁴ T",
+            "1.26 × 10⁻⁵ T"
+          ],
+          "correctIndex": 3,
+          "explanation": "B = μ₀I/(2R) = (4π × 10⁻⁷ × 1.0)/(2 × 0.05) = 1.26 × 10⁻⁵ T.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-048",
+          "prompt": "A 2 m wire moves at 20 m/s perpendicular to a 0.5 T field. The induced emf is:",
+          "options": [
+            "20 V",
+            "10 V",
+            "40 V",
+            "5 V"
+          ],
+          "correctIndex": 0,
+          "explanation": "ε = BLv = 0.5 × 2 × 20 = 20 V.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-049",
+          "prompt": "The magnetic flux through a coil is Φ = (6t² + 7t) mWb. The magnitude of the induced emf at t = 3 s is:",
+          "options": [
+            "25 mV",
+            "43 mV",
+            "61 mV",
+            "18 mV"
+          ],
+          "correctIndex": 1,
+          "explanation": "|ε| = dΦ/dt = (12t + 7) mV = 12(3) + 7 = 43 mV.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-050",
+          "prompt": "A wire 0.50 m long lies along +x and carries 0.5 A in B = (0.03 ĵ + 0.01 k̂) T. The force on it is:",
+          "options": [
+            "(2.5 ĵ − 7.5 k̂) × 10⁻³ N",
+            "(−2.5 ĵ + 0.75 k̂) × 10⁻³ N",
+            "(−2.5 ĵ + 7.5 k̂) × 10⁻³ N",
+            "(7.5 ĵ − 2.5 k̂) × 10⁻³ N"
+          ],
+          "correctIndex": 2,
+          "explanation": "F = I L × B = 0.25(î × (0.03 ĵ + 0.01 k̂)) = 0.25(0.03 k̂ − 0.01 ĵ) = (−2.5 ĵ + 7.5 k̂) × 10⁻³ N, using î × ĵ = k̂ and î × k̂ = −ĵ.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-051",
+          "prompt": "The magnetic field at the centre of a circular arc of radius r carrying current I and subtending angle θ (in radians) is:",
+          "options": [
+            "μ₀Iθ/(2πr)",
+            "μ₀I/(2πr)",
+            "μ₀Iθ r/(4π)",
+            "μ₀Iθ/(4πr)"
+          ],
+          "correctIndex": 3,
+          "explanation": "For θ = 2π this reduces to μ₀I/(2r), the field of a full loop.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
         }
       ]
     },
@@ -3853,6 +5308,291 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy102-ex2-071",
+          "prompt": "The average power in a purely resistive ac circuit is:",
+          "options": [
+            "V₀I₀",
+            "½V_rms I_rms",
+            "V_rms/I_rms",
+            "V_rms I_rms"
+          ],
+          "correctIndex": 3,
+          "explanation": "With φ = 0, cos φ = 1, so P = V_rms I_rms (= ½V₀I₀).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-072",
+          "prompt": "For v(t) = 170 sin(120πt), the peak voltage and the frequency are:",
+          "options": [
+            "170 V and 60 Hz",
+            "120 V and 170 Hz",
+            "170 V and 120 Hz",
+            "120 V and 60 Hz"
+          ],
+          "correctIndex": 0,
+          "explanation": "V₀ = 170 V and 2πf = 120π, so f = 60 Hz.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-073",
+          "prompt": "A series ac circuit has X_L = 40 Ω, X_C = 20 Ω and R = 15 Ω. The power factor is:",
+          "options": [
+            "0.75",
+            "0.6",
+            "0.8",
+            "0.375"
+          ],
+          "correctIndex": 1,
+          "explanation": "Z = √(15² + 20²) = 25 Ω. cos φ = R/Z = 15/25 = 0.6.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-074",
+          "prompt": "At resonance in a series RLC circuit:",
+          "options": [
+            "X_L > X_C and Z is maximum",
+            "R = 0",
+            "X_L = X_C and the impedance is purely resistive",
+            "the current is zero"
+          ],
+          "correctIndex": 2,
+          "explanation": "The reactances cancel, so Z = R, which is the minimum, and the current is a maximum.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-075",
+          "prompt": "The quality factor of a series RLC circuit is:",
+          "options": [
+            "Q = R√(L/C)",
+            "Q = √(LC)/R",
+            "Q = R/√(LC)",
+            "Q = (1/R)√(L/C)"
+          ],
+          "correctIndex": 3,
+          "explanation": "Q = ω₀L/R = (1/R)√(L/C). A larger Q gives a sharper resonance.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-076",
+          "prompt": "An ideal transformer has V_p = 220 V, V_s = 110 V and N_p = 100 turns. The secondary has:",
+          "options": [
+            "50 turns",
+            "200 turns",
+            "100 turns",
+            "25 turns"
+          ],
+          "correctIndex": 0,
+          "explanation": "N_s = N_p V_s/V_p = 100 × 110/220 = 50 turns.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-077",
+          "prompt": "An ideal transformer has I_p = 2 A, V_p = 120 V and I_s = 5 A. The secondary voltage is:",
+          "options": [
+            "300 V",
+            "48 V",
+            "120 V",
+            "24 V"
+          ],
+          "correctIndex": 1,
+          "explanation": "Power in = power out: V_s = V_pI_p/I_s = 120 × 2/5 = 48 V.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-078",
+          "prompt": "In a step-down transformer, the secondary current is:",
+          "options": [
+            "less than the primary current",
+            "equal to the primary current",
+            "greater than the primary current",
+            "zero"
+          ],
+          "correctIndex": 2,
+          "explanation": "Voltage falls by the turns ratio and the current rises by the same ratio, since V_pI_p = V_sI_s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-079",
+          "prompt": "An ac source has a peak value of 169.7 V. Its rms value is:",
+          "options": [
+            "169.7 V",
+            "240 V",
+            "85 V",
+            "120 V"
+          ],
+          "correctIndex": 3,
+          "explanation": "V_rms = V₀/√2 = 169.7/1.414 = 120 V.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-080",
+          "prompt": "For I = 4 sin(120πt) A, the rms current and the frequency are:",
+          "options": [
+            "2√2 A and 60 Hz",
+            "4 A and 120 Hz",
+            "2 A and 60 Hz",
+            "4√2 A and 60 Hz"
+          ],
+          "correctIndex": 0,
+          "explanation": "I_rms = 4/√2 = 2√2 A and f = 120π/2π = 60 Hz.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-081",
+          "prompt": "For I = 10 sin(250πt) A, the frequency is:",
+          "options": [
+            "250 Hz",
+            "125 Hz",
+            "50 Hz",
+            "500 Hz"
+          ],
+          "correctIndex": 1,
+          "explanation": "2πf = 250π, so f = 125 Hz.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-082",
+          "prompt": "A transformer has 250 primary turns and 1000 secondary turns. A 240 V dc supply is connected to the primary. The steady secondary voltage is:",
+          "options": [
+            "960 V",
+            "60 V",
+            "0 V",
+            "240 V"
+          ],
+          "correctIndex": 2,
+          "explanation": "Direct current produces a constant flux, so no emf is induced in the secondary.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-083",
+          "prompt": "Ordinary ac meters read:",
+          "options": [
+            "peak values",
+            "average values over a cycle",
+            "peak-to-peak values",
+            "root-mean-square values"
+          ],
+          "correctIndex": 3,
+          "explanation": "They are calibrated so that the reading gives the equivalent dc value.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-084",
+          "prompt": "A 120 V to 12 V step-down transformer has a primary-to-secondary turns ratio of:",
+          "options": [
+            "10 : 1",
+            "1 : 10",
+            "12 : 1",
+            "1 : 12"
+          ],
+          "correctIndex": 0,
+          "explanation": "N_p/N_s = V_p/V_s = 120/12 = 10.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-085",
+          "prompt": "A transformer has 5500 primary turns connected to 240 V and gives 120 V. The secondary has:",
+          "options": [
+            "11 000 turns",
+            "2750 turns",
+            "5500 turns",
+            "1375 turns"
+          ],
+          "correctIndex": 1,
+          "explanation": "N_s = 5500 × 120/240 = 2750.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-086",
+          "prompt": "A 50 μF capacitor carries a 2 A rms current at 100 Hz. The rms voltage across it is about:",
+          "options": [
+            "6.4 V",
+            "637 V",
+            "63.7 V",
+            "0.63 V"
+          ],
+          "correctIndex": 2,
+          "explanation": "X_C = 1/(2π × 100 × 50 × 10⁻⁶) = 31.8 Ω. V = IX_C = 2 × 31.8 = 63.7 V.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-087",
+          "prompt": "A 10 μF capacitor in series with a 1 kΩ resistor is driven at 25 Hz. The capacitive reactance is:",
+          "options": [
+            "63.7 Ω",
+            "1570 Ω",
+            "0.16 Ω",
+            "637 Ω"
+          ],
+          "correctIndex": 3,
+          "explanation": "X_C = 1/(2πfC) = 1/(2π × 25 × 10 × 10⁻⁶) = 637 Ω.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-088",
+          "prompt": "A resistor and an ideal inductor are in series across a 17 V source. The voltage across the resistor is 8 V. The voltage across the inductor is:",
+          "options": [
+            "15 V",
+            "9 V",
+            "25 V",
+            "12 V"
+          ],
+          "correctIndex": 0,
+          "explanation": "The two voltages are 90° out of phase, so 17² = 8² + V_L² and V_L = √(289 − 64) = 15 V.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ex2-089",
+          "prompt": "A coil (L = 0.26 H, R = 18 Ω) is connected across a 120 V, 45 Hz supply. The current is about:",
+          "options": [
+            "6.7 A",
+            "1.6 A",
+            "0.8 A",
+            "16 A"
+          ],
+          "correctIndex": 1,
+          "explanation": "X_L = 2π × 45 × 0.26 = 73.5 Ω. Z = √(18² + 73.5²) = 75.7 Ω. I = 120/75.7 = 1.6 A.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "PHY102 practice and exercise sets, answer re-checked"
         }
       ]
     },

@@ -1,7 +1,7 @@
 // Admin-only helpers. Everything here is protected twice: the Firestore rules only let admins
 // read other students' profiles, and the admin API (api/admin.js) refuses anyone who is not an admin.
 
-import { collection, doc, getDoc, getDocs, limit, orderBy, query } from 'firebase/firestore'
+import { collection, doc, getDoc, getDocs, limit, orderBy, query, where } from 'firebase/firestore'
 import { db } from './firebase.js'
 
 const seam = () => (import.meta.env.VITE_E2E && window.__FC_TEST__ && window.__FC_TEST__.admin) || null
@@ -96,7 +96,8 @@ export async function claimAdminIfListed(uid) {
 export const adminResetPassword = (uid, newPassword) => call('resetPassword', { uid, newPassword })
 export const adminSetDisabled = (uid, disabled) => call('setDisabled', { uid, disabled })
 export const adminDeleteAccount = (uid, confirm) => call('deleteAccount', { uid, confirm })
-export const adminSetPlan = (uid, plan, days) => call('setPlan', { uid, plan, days })
+export const adminSetPlan = (uid, plan, days, upgradeType) => call('setPlan', { uid, plan, days, upgradeType })
+export const adminSetAppConfig = (settings) => call('setAppConfig', settings)
 
 /** A readable one-time password with no look-alike characters (no 0/O, 1/l/I). */
 export function generateTempPassword() {
@@ -131,3 +132,67 @@ export function isPaidProfile(profile) {
   if (!profile.planUntil) return true
   return Date.parse(profile.planUntil) > Date.now()
 }
+
+// ---- Promoters, referrals and messages ----------------------------------------------------------------
+
+export const adminMakePromoter = (uid) => call('makePromoter', { uid })
+export const adminRemovePromoter = (uid) => call('removePromoter', { uid })
+export const adminRecordPayout = (uid, amount, note) => call('recordPayout', { uid, amount, note })
+export const saveBankDetails = (b) => call('saveBank', b)
+export const applyReferralCode = (code) => call('applyReferral', { code })
+export const requestToBePromoter = () => call('requestPromoter', {})
+export const sendChatMessage = (text, uid) => call('sendMessage', uid ? { uid, text } : { text })
+export const markChatRead = (uid) => call('markRead', uid ? { uid } : {})
+
+/** Checks a code while someone is signing up (no login yet). Returns { valid, name? }. Never throws. */
+export async function previewReferralCode(code) {
+  const s = seam()
+  if (s && s.previewReferral) return s.previewReferral(code)
+  try {
+    const res = await fetch('/api/referral', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ code }) })
+    return await res.json()
+  } catch {
+    return { valid: false, unavailable: true }
+  }
+}
+
+const toIso = (v) => (v && v.toDate ? v.toDate().toISOString() : v || null)
+
+/** Admin: every promoter, referral and payout. Fine for hundreds of promoters; paginate beyond that. */
+export async function loadPromoterData() {
+  const s = seam()
+  if (s && s.promoterData) return s.promoterData
+  const [p, r, o] = await Promise.all([
+    getDocs(query(collection(db, 'promoters'), limit(1000))),
+    getDocs(query(collection(db, 'referrals'), limit(10000))),
+    getDocs(query(collection(db, 'payouts'), limit(5000)))
+  ])
+  return {
+    promoters: p.docs.map((d) => ({ uid: d.id, ...d.data(), createdAt: toIso(d.data().createdAt) })),
+    referrals: r.docs.map((d) => ({ studentUid: d.id, ...d.data() })),
+    payouts: o.docs.map((d) => ({ id: d.id, ...d.data(), at: toIso(d.data().at) }))
+  }
+}
+
+/** A promoter's own referrals and payouts. */
+export async function loadMyPromoterData(uid) {
+  const s = seam()
+  if (s && s.myPromoterData) return s.myPromoterData
+  const [r, o] = await Promise.all([
+    getDocs(query(collection(db, 'referrals'), where('promoterUid', '==', uid), limit(5000))),
+    getDocs(query(collection(db, 'payouts'), where('promoterUid', '==', uid), limit(1000)))
+  ])
+  return {
+    referrals: r.docs.map((d) => ({ studentUid: d.id, ...d.data() })),
+    payouts: o.docs.map((d) => ({ id: d.id, ...d.data(), at: toIso(d.data().at) }))
+  }
+}
+
+/** Earned, paid out and outstanding, worked out from the records. */
+export function balanceOf(referrals, payouts) {
+  const earned = referrals.filter((r) => r.paid).reduce((a, r) => a + (Number(r.commission) || 0), 0)
+  const paidOut = payouts.reduce((a, p) => a + (Number(p.amount) || 0), 0)
+  return { earned, paidOut, outstanding: earned - paidOut, signedUp: referrals.length, paid: referrals.filter((r) => r.paid).length }
+}
+
+export const PROMOTER_LINK = (code) => `${window.location.origin}/signup?ref=${code}`

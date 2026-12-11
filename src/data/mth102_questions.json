@@ -1278,6 +1278,246 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy 100 Level Calculus 500-MCQ set (answer key checked)"
+        },
+        {
+          "id": "mth102-ex2-001",
+          "prompt": "If f(x) = −x² − 1 for x < 0, f(0) = −1 and f(x) = x² for x > 0, then f(−3) =",
+          "options": [
+            "−10",
+            "−1",
+            "9",
+            "10"
+          ],
+          "correctIndex": 0,
+          "explanation": "−3 < 0, so f(−3) = −(−3)² − 1 = −10.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-002",
+          "prompt": "If f is the function in the last question, then [f(3) − f(−3)]/6 =",
+          "options": [
+            "3",
+            "19/6",
+            "0",
+            "−1/6"
+          ],
+          "correctIndex": 1,
+          "explanation": "f(3) = 9 and f(−3) = −10, so (9 + 10)/6 = 19/6.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-003",
+          "prompt": "If f(x) = x², then [f(x + h) − f(x)]/h =",
+          "options": [
+            "h(2x + h)",
+            "x² + 2xh + h²",
+            "2x + h",
+            "x² − 2xh + h²"
+          ],
+          "correctIndex": 2,
+          "explanation": "(x² + 2xh + h² − x²)/h = 2x + h.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-004",
+          "prompt": "The domain of g(x) = 1/√(2 − x) + 5 is:",
+          "options": [
+            "x ≤ 2",
+            "x > 2",
+            "x ≠ 2",
+            "x < 2"
+          ],
+          "correctIndex": 3,
+          "explanation": "We need 2 − x > 0 because the root is in a denominator.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-005",
+          "prompt": "A function is bijective when it is:",
+          "options": [
+            "both injective and surjective",
+            "surjective only",
+            "injective only",
+            "monotone"
+          ],
+          "correctIndex": 0,
+          "explanation": "Bijective = one-to-one and onto.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-006",
+          "prompt": "Which of these is one-to-one on (0, ∞)?",
+          "options": [
+            "f(x) = sin x",
+            "f(x) = 4x + 7",
+            "f(x) = (x − 1)(x − 3)",
+            "all of them"
+          ],
+          "correctIndex": 1,
+          "explanation": "sin x repeats values, and (x − 1)(x − 3) takes the same value at x = 0.5 and x = 3.5. A straight line with a non-zero slope is one-to-one.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-007",
+          "prompt": "If f(x) = 2x² + x + 5, the non-zero value c with f(c) = f(0) is:",
+          "options": [
+            "1/2",
+            "−2",
+            "−1/2",
+            "2"
+          ],
+          "correctIndex": 2,
+          "explanation": "2c² + c = 0 gives c = 0 or c = −1/2.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-008",
+          "prompt": "f(x) = x² on the interval (0, ∞) is:",
+          "options": [
+            "strictly decreasing",
+            "constant",
+            "not monotone",
+            "strictly increasing"
+          ],
+          "correctIndex": 3,
+          "explanation": "For 0 < a < b we have a² < b².",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-009",
+          "prompt": "If g(x) = 2x for x < 0 and 2x + 1 for x > 0, then [g(2) − g(−2)]/3 =",
+          "options": [
+            "3",
+            "−3",
+            "1",
+            "9/3 − 1"
+          ],
+          "correctIndex": 0,
+          "explanation": "g(2) = 5 and g(−2) = −4, so 9/3 = 3.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-010",
+          "prompt": "The domain of m(x) = √(9 − x²) is:",
+          "options": [
+            "(−3, 3)",
+            "[−3, 3]",
+            "(−∞, ∞)",
+            "(−5, 5)"
+          ],
+          "correctIndex": 1,
+          "explanation": "We need 9 − x² ≥ 0, so −3 ≤ x ≤ 3.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-011",
+          "prompt": "With X = {1, 2, 3} and Y = {a, b, c}, the set k = {(a, 1), (a, 2)} is:",
+          "options": [
+            "a function from X to Y",
+            "a continuous function",
+            "not a function from X to Y",
+            "a differentiable function"
+          ],
+          "correctIndex": 2,
+          "explanation": "The element a would have two images, and the domain is not X.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-012",
+          "prompt": "If k(x) = ½(x + 2/x), then k(2) =",
+          "options": [
+            "2",
+            "7/2",
+            "3",
+            "3/2"
+          ],
+          "correctIndex": 3,
+          "explanation": "½(2 + 1) = 3/2.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-013",
+          "prompt": "If d(s) = 20 + ½s², then d(x + y) =",
+          "options": [
+            "20 + ½(x + y)²",
+            "20 + ½(x² + y²)",
+            "20 + x² + y² + 2xy",
+            "½(x² + y²) + 2xy + 20"
+          ],
+          "correctIndex": 0,
+          "explanation": "Replace s by x + y. Expanded: ½(x² + y²) + xy + 20.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-014",
+          "prompt": "f(x) = √(x − 3) is undefined whenever:",
+          "options": [
+            "x = 3",
+            "x < 3",
+            "x > 3",
+            "x ≥ 3"
+          ],
+          "correctIndex": 1,
+          "explanation": "A square root of a negative number is not real.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-015",
+          "prompt": "f is increasing on an interval I if, for x₁, x₂ in I:",
+          "options": [
+            "x₁ ≤ x₂ implies f(x₂) ≤ f(x₁)",
+            "x₁ < x₂ implies f(x₂) < f(x₁)",
+            "x₁ ≤ x₂ implies f(x₁) ≤ f(x₂)",
+            "f(x₁) = f(x₂) for every pair"
+          ],
+          "correctIndex": 2,
+          "explanation": "Bigger input never gives a smaller output.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-016",
+          "prompt": "f is decreasing on an interval I if, for x₁, x₂ in I:",
+          "options": [
+            "x₁ ≤ x₂ implies f(x₁) ≤ f(x₂)",
+            "x₁ < x₂ implies f(x₁) < f(x₂)",
+            "f(x₁) = f(x₂) for every pair",
+            "x₁ ≤ x₂ implies f(x₂) ≤ f(x₁)"
+          ],
+          "correctIndex": 3,
+          "explanation": "Bigger input never gives a larger output.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
         }
       ]
     },
@@ -2408,6 +2648,576 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy 100 Level Calculus 500-MCQ set (answer key checked)"
+        },
+        {
+          "id": "mth102-ex2-017",
+          "prompt": "lim (x → 2) (x³ − 4x)/(x − 2) =",
+          "options": [
+            "8",
+            "12",
+            "14",
+            "does not exist"
+          ],
+          "correctIndex": 0,
+          "explanation": "x³ − 4x = x(x − 2)(x + 2), so the limit is x(x + 2) = 8.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-018",
+          "prompt": "lim (x → 0) (1 − cos x)/x =",
+          "options": [
+            "1",
+            "0",
+            "2",
+            "does not exist"
+          ],
+          "correctIndex": 1,
+          "explanation": "(1 − cos x)/x = [(1 − cos x)/x²]·x → ½ · 0 = 0.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-019",
+          "prompt": "If f(x) = 2x + 1 for x ≤ 0 and x² − x for x > 0, then lim (x → 3) f(x) =",
+          "options": [
+            "1",
+            "0",
+            "6",
+            "does not exist"
+          ],
+          "correctIndex": 2,
+          "explanation": "Near x = 3 we use x² − x = 9 − 3 = 6.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-020",
+          "prompt": "lim (n → ∞) (n² + 1)/(2n³ − 1) =",
+          "options": [
+            "1/2",
+            "2",
+            "∞",
+            "0"
+          ],
+          "correctIndex": 3,
+          "explanation": "The denominator has the higher power.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-021",
+          "prompt": "lim (x → ∞) (5x² − 3x + 2)/(2x² + 4x + 1) =",
+          "options": [
+            "5/2",
+            "2/5",
+            "0",
+            "∞"
+          ],
+          "correctIndex": 0,
+          "explanation": "Equal powers: the limit is the ratio of leading coefficients.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-022",
+          "prompt": "lim (x → 3) (x² − 9)/(x² − 2x − 3) =",
+          "options": [
+            "−1",
+            "3/2",
+            "2/3",
+            "3"
+          ],
+          "correctIndex": 1,
+          "explanation": "(x − 3)(x + 3)/[(x − 3)(x + 1)] = (x + 3)/(x + 1) = 6/4.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-023",
+          "prompt": "lim (x → −2) (3x + 6)/(x³ + 8) =",
+          "options": [
+            "3/4",
+            "0",
+            "1/4",
+            "does not exist"
+          ],
+          "correctIndex": 2,
+          "explanation": "3(x + 2)/[(x + 2)(x² − 2x + 4)] = 3/12 = 1/4.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-024",
+          "prompt": "lim (x → 0) 2 sin ax /(3 sin bx) =",
+          "options": [
+            "a/b",
+            "2b/(3a)",
+            "0",
+            "2a/(3b)"
+          ],
+          "correctIndex": 3,
+          "explanation": "sin ax ≈ ax and sin bx ≈ bx for small x.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-025",
+          "prompt": "lim (x → 2) (x³ + 5x² − x + 4) =",
+          "options": [
+            "30",
+            "28",
+            "32",
+            "40"
+          ],
+          "correctIndex": 0,
+          "explanation": "8 + 20 − 2 + 4 = 30.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-026",
+          "prompt": "If f(x) = x³, then lim (x → 1) [f(x) − f(1)]/(x − 1) =",
+          "options": [
+            "1",
+            "3",
+            "2",
+            "0"
+          ],
+          "correctIndex": 1,
+          "explanation": "This is f′(1) = 3(1)² = 3.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-027",
+          "prompt": "lim (n → ∞) (2n³ + 3n²)/(n³ + 1) =",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "correctIndex": 2,
+          "explanation": "Divide by n³: (2 + 3/n)/(1 + 1/n³) → 2.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-028",
+          "prompt": "k(x) = x for x < 4 and x + 4 for x ≥ 4. Then lim (x → 4) k(x):",
+          "options": [
+            "equals 4",
+            "equals 8",
+            "equals 0",
+            "does not exist"
+          ],
+          "correctIndex": 3,
+          "explanation": "The left limit is 4 and the right limit is 8.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-029",
+          "prompt": "lim (x → ∞) 1/x² =",
+          "options": [
+            "0",
+            "1",
+            "∞",
+            "−∞"
+          ],
+          "correctIndex": 0,
+          "explanation": "The denominator grows without bound.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-030",
+          "prompt": "lim (x → −3) (x² − 9)/(x + 3) =",
+          "options": [
+            "−3",
+            "−6",
+            "3",
+            "6"
+          ],
+          "correctIndex": 1,
+          "explanation": "(x − 3)(x + 3)/(x + 3) = x − 3 = −6.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-031",
+          "prompt": "If g(x) = x for x < 4 and x + 4 for x ≥ 4, then lim (x → 4⁺) g(x) =",
+          "options": [
+            "4",
+            "0",
+            "8",
+            "does not exist"
+          ],
+          "correctIndex": 2,
+          "explanation": "For x slightly above 4 we use x + 4.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-032",
+          "prompt": "lim (x → −1) (x + 3)(2x − 1)/(x² + 3x − 2) =",
+          "options": [
+            "−3/2",
+            "−6",
+            "1",
+            "3/2"
+          ],
+          "correctIndex": 3,
+          "explanation": "Numerator: 2 · (−3) = −6. Denominator: 1 − 3 − 2 = −4. −6/−4 = 3/2.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-033",
+          "prompt": "lim (x → ∞) (1 + 1/x)ˣ =",
+          "options": [
+            "e",
+            "1",
+            "0",
+            "∞"
+          ],
+          "correctIndex": 0,
+          "explanation": "This is a standard definition of e.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-034",
+          "prompt": "lim (x → 0) 2 tan x / x =",
+          "options": [
+            "0",
+            "2",
+            "1/2",
+            "does not exist"
+          ],
+          "correctIndex": 1,
+          "explanation": "tan x / x → 1.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-035",
+          "prompt": "lim (x → 0) 3 sin 10x / sin 3x =",
+          "options": [
+            "10/3",
+            "30",
+            "10",
+            "3"
+          ],
+          "correctIndex": 2,
+          "explanation": "3 · (10x)/(3x) = 10.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-036",
+          "prompt": "lim (h → 0) 2cos(x + h/2) sin(h/2)/h =",
+          "options": [
+            "sin x",
+            "−sin x",
+            "sin x cos x",
+            "cos x"
+          ],
+          "correctIndex": 3,
+          "explanation": "sin(h/2)/(h/2) → 1, leaving cos x. This is the derivative of sin x.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-037",
+          "prompt": "lim (h → 0) (√(x + h) − √x)/h =",
+          "options": [
+            "1/(2√x)",
+            "2√x",
+            "√x",
+            "1/√x"
+          ],
+          "correctIndex": 0,
+          "explanation": "Multiply by the conjugate: 1/(√(x + h) + √x) → 1/(2√x).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-038",
+          "prompt": "F(x) = 1/(5 − √(x² + 16)) is discontinuous where:",
+          "options": [
+            "x = ±5",
+            "x = ±3",
+            "x = ±4",
+            "x = 0"
+          ],
+          "correctIndex": 1,
+          "explanation": "5 − √(x² + 16) = 0 gives x² = 9.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-039",
+          "prompt": "Which function is continuous everywhere on the real line?",
+          "options": [
+            "1/x",
+            "tan x",
+            "any polynomial, such as 4x² + 3",
+            "ln x"
+          ],
+          "correctIndex": 2,
+          "explanation": "Polynomials are continuous for all real x.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-040",
+          "prompt": "A function is continuous on an interval if it is:",
+          "options": [
+            "defined at every point of the interval only",
+            "differentiable only at the end points",
+            "bounded on the interval",
+            "continuous at every point of the interval"
+          ],
+          "correctIndex": 3,
+          "explanation": "Being defined everywhere is not enough.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-041",
+          "prompt": "r(x) = 1/(3x² − 5x − 2) is discontinuous at:",
+          "options": [
+            "x = −1/3 and x = 2",
+            "x = −1/3 only",
+            "x = 3 and x = −2",
+            "x = 1/3 and x = −2"
+          ],
+          "correctIndex": 0,
+          "explanation": "3x² − 5x − 2 = (3x + 1)(x − 2).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-042",
+          "prompt": "g(x) = 4/(2x − 2) is discontinuous at:",
+          "options": [
+            "x = 2",
+            "x = 1",
+            "x = −2",
+            "x = 0"
+          ],
+          "correctIndex": 1,
+          "explanation": "2x − 2 = 0 when x = 1.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-043",
+          "prompt": "h(x) = −1 for x ≤ −2, mx + n for −2 < x < 3, and 3x for x ≥ 3. For h to be continuous:",
+          "options": [
+            "m = −2 and n = 3",
+            "m = 3 and n = 2",
+            "m = 2 and n = 3",
+            "m = n = 3"
+          ],
+          "correctIndex": 2,
+          "explanation": "−2m + n = −1 and 3m + n = 9. Subtracting gives 5m = 10, so m = 2 and n = 3.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-044",
+          "prompt": "g(x) = x² − 1 for x < −2 and x + 5 for x ≥ −2. At x = −2, g is:",
+          "options": [
+            "discontinuous",
+            "continuous only from the left",
+            "undefined",
+            "continuous"
+          ],
+          "correctIndex": 3,
+          "explanation": "Left limit 4 − 1 = 3, right limit and value −2 + 5 = 3.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-045",
+          "prompt": "f(x) = a − 5x for x < 2, 3b + ax for 2 ≤ x < 4, x − b for x ≥ 4. The limits at 2 and 4 exist when:",
+          "options": [
+            "a = 13/2 and b = −11/2",
+            "a = 13/2 and b = 11/2",
+            "a = 10/3 and b = 13/5",
+            "a = −1 and b = −2"
+          ],
+          "correctIndex": 0,
+          "explanation": "At 2: a − 10 = 3b + 2a. At 4: 3b + 4a = 4 − b. So b = 1 − a and 13 = 2a.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-046",
+          "prompt": "f(x) = 4 − x² for x ≤ 1 and 2 + x² for x > 1. At x = 1, f is:",
+          "options": [
+            "discontinuous",
+            "continuous",
+            "continuous only on the left",
+            "continuous only on the right"
+          ],
+          "correctIndex": 1,
+          "explanation": "Both sides give 3.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-047",
+          "prompt": "f(x) = √(x² + 1) at x = 0 is:",
+          "options": [
+            "continuous only on the right",
+            "continuous only on the left",
+            "continuous",
+            "not continuous"
+          ],
+          "correctIndex": 2,
+          "explanation": "It is the composition of continuous functions, and f(0) = 1.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-048",
+          "prompt": "f(x) = −x³ for x < −1, ax − b for −1 ≤ x < 1, 5x for x ≥ 1 is continuous at −1 and 1 when:",
+          "options": [
+            "a = −2 and b = −3",
+            "a = −2 and b = 3",
+            "a = 0 and b = 1",
+            "a = 2 and b = −3"
+          ],
+          "correctIndex": 3,
+          "explanation": "At −1: −a − b = 1. At 1: a − b = 5. Adding gives b = −3, a = 2.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-049",
+          "prompt": "f(x) = x − 2 for x < 3, f(3) = 1, 4 − x for x > 3. At x = 3, f is:",
+          "options": [
+            "continuous",
+            "discontinuous",
+            "continuous only on the left",
+            "continuous only on the right"
+          ],
+          "correctIndex": 0,
+          "explanation": "Left limit 1, right limit 1, f(3) = 1.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-050",
+          "prompt": "If f is continuous at x₀, which of these must hold?",
+          "options": [
+            "only that f is defined at x₀",
+            "f is defined at x₀, the limit exists and equals f(x₀)",
+            "only that the limit exists",
+            "only that f is differentiable at x₀"
+          ],
+          "correctIndex": 1,
+          "explanation": "Continuity needs all three conditions.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-051",
+          "prompt": "f(x) = 1/(x − 3) for x ≠ 3 and f(3) = 4. Then f is continuous:",
+          "options": [
+            "at x = 3",
+            "nowhere",
+            "for all x except x = 3",
+            "everywhere"
+          ],
+          "correctIndex": 2,
+          "explanation": "The limit at 3 does not exist.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-052",
+          "prompt": "f(x) = √x is continuous at x = 0:",
+          "options": [
+            "from the left only",
+            "from both sides",
+            "from neither side",
+            "from the right only"
+          ],
+          "correctIndex": 3,
+          "explanation": "f is not defined for x < 0.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-053",
+          "prompt": "f(x) = 1 for x ≤ 1, cx + k for 1 < x < 4, −2x for x ≥ 4 is continuous when:",
+          "options": [
+            "c = −3 and k = 4",
+            "c = 3 and k = −2",
+            "c = −3 and k = −4",
+            "c = 1 and k = 0"
+          ],
+          "correctIndex": 0,
+          "explanation": "c + k = 1 and 4c + k = −8, so 3c = −9.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-054",
+          "prompt": "g(x) = −x² − 1 for x < 0 and x² for x ≥ 0. At x = 0, g is:",
+          "options": [
+            "continuous",
+            "not continuous",
+            "continuous only on the left",
+            "continuous only on the right"
+          ],
+          "correctIndex": 1,
+          "explanation": "The left limit is −1 but g(0) = 0.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
         }
       ]
     },
@@ -4063,6 +4873,936 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy 100 Level Calculus 500-MCQ set (answer key checked)"
+        },
+        {
+          "id": "mth102-ex2-055",
+          "prompt": "If y²(x + 1) = x², then dy/dx =",
+          "options": [
+            "2y(x + 1)/(2x − y²)",
+            "(x + 2y²)/(3x(y + 1))",
+            "(2x − y²)/(2y(x + 1))",
+            "(2x + y²)/(2y(x + 1))"
+          ],
+          "correctIndex": 2,
+          "explanation": "2y y′(x + 1) + y² = 2x.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-056",
+          "prompt": "If y = 1/(1 + x), then dy/dx =",
+          "options": [
+            "(1 + x)⁻¹",
+            "2(1 + x)²",
+            "−4(1 + x)⁻¹",
+            "−(1 + x)⁻²"
+          ],
+          "correctIndex": 3,
+          "explanation": "Power rule with the chain rule.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-057",
+          "prompt": "If f(x) = sin 3x/(x + 1), then f′(x) =",
+          "options": [
+            "[3(x + 1)cos 3x − sin 3x]/(x + 1)²",
+            "3 cos 3x",
+            "−sin 3x/(x + 1)²",
+            "[3 cos 3x − sin 3x]/(x + 1)²"
+          ],
+          "correctIndex": 0,
+          "explanation": "Quotient rule.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-058",
+          "prompt": "If y = e^(sin 3x), then dy/dx =",
+          "options": [
+            "3 sin 3x · e^(sin 3x)",
+            "3 cos 3x · e^(sin 3x)",
+            "cos 3x",
+            "e^(sin 3x)"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chain rule.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-059",
+          "prompt": "If x = kt⁷ and y = kt⁵, then dy/dx =",
+          "options": [
+            "7t²/5",
+            "7t²",
+            "5/(7t²)",
+            "5/t⁷"
+          ],
+          "correctIndex": 2,
+          "explanation": "dy/dx = 5kt⁴/7kt⁶.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-060",
+          "prompt": "The derivative of sin³x is:",
+          "options": [
+            "3 cos²x",
+            "cos³x sin²x",
+            "3 sin²x",
+            "3 sin²x cos x"
+          ],
+          "correctIndex": 3,
+          "explanation": "Chain rule.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-061",
+          "prompt": "If y = (4x² + 3)(3x³ + 5x), then dy/dx =",
+          "options": [
+            "60x⁴ + 87x² + 15",
+            "60x⁴ + 33x² + 15",
+            "8x(3x³ + 5x)",
+            "(9x² + 5)(4x² + 3)"
+          ],
+          "correctIndex": 0,
+          "explanation": "Product rule: 8x(3x³ + 5x) + (4x² + 3)(9x² + 5) = 24x⁴ + 40x² + 36x⁴ + 47x² + 15.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-062",
+          "prompt": "The derivative of sin(3x² − 1) is:",
+          "options": [
+            "cos(3x² − 1)",
+            "6x cos(3x² − 1)",
+            "cos 6x",
+            "6x sin 6x"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chain rule.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-063",
+          "prompt": "The derivative of (x³ − 2x² + 6)³ is:",
+          "options": [
+            "3(x³ − 2x² + 6)²",
+            "3(3x² − 4x)²",
+            "3(x³ − 2x² + 6)²(3x² − 4x)",
+            "3x² − 4x"
+          ],
+          "correctIndex": 2,
+          "explanation": "Chain rule.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-064",
+          "prompt": "If y = 5ˣ, then dy/dx =",
+          "options": [
+            "x·5ˣ⁻¹",
+            "5x⁴",
+            "5ˣ",
+            "5ˣ ln 5"
+          ],
+          "correctIndex": 3,
+          "explanation": "d/dx aˣ = aˣ ln a.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-065",
+          "prompt": "If y = ln(cos x), then dy/dx =",
+          "options": [
+            "−tan x",
+            "−sin x",
+            "cos x/sin x",
+            "sec x"
+          ],
+          "correctIndex": 0,
+          "explanation": "(−sin x)/cos x.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-066",
+          "prompt": "If f(x) = −x⁴/2 + 3x³ − 2x, then f′(x) =",
+          "options": [
+            "2x³ − 9x² + 2",
+            "−2x³ + 9x² − 2",
+            "−2x³ − 9x² − 2",
+            "−2x³ − 9x² + 2"
+          ],
+          "correctIndex": 1,
+          "explanation": "Differentiate term by term.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-067",
+          "prompt": "If f(x) = eˣ + e⁻ˣ, then f′(x) =",
+          "options": [
+            "−eˣ − e⁻ˣ",
+            "eˣ + e⁻ˣ",
+            "eˣ − e⁻ˣ",
+            "2eˣ"
+          ],
+          "correctIndex": 2,
+          "explanation": "The derivative of e⁻ˣ is −e⁻ˣ.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-068",
+          "prompt": "If f(x) = aˣ, then f′(x) =",
+          "options": [
+            "x aˣ⁻¹",
+            "aˣ",
+            "ln a",
+            "aˣ ln a"
+          ],
+          "correctIndex": 3,
+          "explanation": "Standard result.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-069",
+          "prompt": "If f(x) = sin x / x, then f′(x) =",
+          "options": [
+            "(x cos x − sin x)/x²",
+            "(x sin x − cos x)/x²",
+            "(−x cos x − sin x)/x²",
+            "(x cos x + sin x)/x²"
+          ],
+          "correctIndex": 0,
+          "explanation": "Quotient rule.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-070",
+          "prompt": "If x = at² and y = 2at, then dy/dx =",
+          "options": [
+            "t",
+            "1/t",
+            "2/t",
+            "t²"
+          ],
+          "correctIndex": 1,
+          "explanation": "dy/dt = 2a and dx/dt = 2at.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-071",
+          "prompt": "If y = e^(x²), then dy/dx =",
+          "options": [
+            "e^(x²)",
+            "x² e^(x²)",
+            "2x e^(x²)",
+            "2x eˣ"
+          ],
+          "correctIndex": 2,
+          "explanation": "Chain rule.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-072",
+          "prompt": "If x² + y² = 25, then dy/dx =",
+          "options": [
+            "−y/x",
+            "x/y",
+            "y/x",
+            "−x/y"
+          ],
+          "correctIndex": 3,
+          "explanation": "2x + 2y y′ = 0.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-073",
+          "prompt": "Differentiating [(1 − x²)/(1 + x²)]² with respect to x gives:",
+          "options": [
+            "−8x(1 − x²)/(1 + x²)³",
+            "−5x(2 − x²)/(1 + x²)²",
+            "5x(1 − x²)/(1 + x²)²",
+            "8x(1 − x²)/(1 + x²)³"
+          ],
+          "correctIndex": 0,
+          "explanation": "Let u = (1 − x²)/(1 + x²). Then u′ = −4x/(1 + x²)², and 2uu′ gives the answer.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-074",
+          "prompt": "If y = sin⁻¹ x, then dy/dx =",
+          "options": [
+            "−1/√(1 − x²)",
+            "1/√(1 − x²)",
+            "2/√(1 − x²)",
+            "1/(1 + x²)"
+          ],
+          "correctIndex": 1,
+          "explanation": "Standard result.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-075",
+          "prompt": "The derivative of y = x^(sin x) is:",
+          "options": [
+            "x^(cos x)[sin x/x + cos x ln x]",
+            "x^(sin x)[sin x/x − cos x ln x]",
+            "x^(sin x)[sin x/x + cos x ln x]",
+            "sin x · x^(sin x − 1)"
+          ],
+          "correctIndex": 2,
+          "explanation": "Logarithmic differentiation.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-076",
+          "prompt": "The derivative of 4x³ − x⁻² is:",
+          "options": [
+            "12x² − 2x⁻³",
+            "12x² − 2x⁻¹",
+            "12x² + 2x⁻¹",
+            "12x² + 2x⁻³"
+          ],
+          "correctIndex": 3,
+          "explanation": "d/dx(−x⁻²) = +2x⁻³.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-077",
+          "prompt": "The derivative of 2x³ − x² + 5 is:",
+          "options": [
+            "6x² − 2x",
+            "6x² + 2x",
+            "3x² − 2x + 5",
+            "6x² − 2x + 5"
+          ],
+          "correctIndex": 0,
+          "explanation": "The constant has zero derivative.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-078",
+          "prompt": "If y = tan x, then dy/dx =",
+          "options": [
+            "sec x",
+            "sec²x",
+            "cos²x",
+            "cot x"
+          ],
+          "correctIndex": 1,
+          "explanation": "Standard result.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-079",
+          "prompt": "If f(x) = x² cos x, then f′(x) =",
+          "options": [
+            "2x cos x + x² sin x",
+            "2x − x² sin x",
+            "2x cos x − x² sin x",
+            "−2x sin x"
+          ],
+          "correctIndex": 2,
+          "explanation": "Product rule.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-080",
+          "prompt": "If f(x) = 3x² − 18x + 7, then f′(x) = 0 when x =",
+          "options": [
+            "6",
+            "9",
+            "−3",
+            "3"
+          ],
+          "correctIndex": 3,
+          "explanation": "6x − 18 = 0.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-081",
+          "prompt": "If f(x) = ¼x⁴ − ½x⁻², then f′(x) =",
+          "options": [
+            "x³ + x⁻³",
+            "x³ − x⁻³",
+            "x³ + x⁻¹",
+            "x⁴ + x⁻³"
+          ],
+          "correctIndex": 0,
+          "explanation": "−½ · (−2)x⁻³ = x⁻³.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-082",
+          "prompt": "If f(x) = 2 ln x, then f′(x) =",
+          "options": [
+            "1/x",
+            "2/x",
+            "ln x",
+            "2x"
+          ],
+          "correctIndex": 1,
+          "explanation": "Constant multiple rule.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-083",
+          "prompt": "If y = 2cos x(sin x − cos x), then dy/dx =",
+          "options": [
+            "2cos x(cos x − sin x) + 2 sin x(sin x − cos x)",
+            "2cos x(cos x + sin x) + 2 sin x(sin x − cos x)",
+            "2cos x(cos x + sin x) − 2 sin x(sin x − cos x)",
+            "2cos x(cos x − sin x) + 2 sin x(sin x + cos x)"
+          ],
+          "correctIndex": 2,
+          "explanation": "Product rule: derivative of cos x is −sin x, and the derivative of (sin x − cos x) is cos x + sin x.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-084",
+          "prompt": "If f(x) = x ln x, then f′(x) =",
+          "options": [
+            "x + ln x",
+            "1/x + ln x",
+            "1 + x ln x",
+            "1 + ln x"
+          ],
+          "correctIndex": 3,
+          "explanation": "Product rule.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-085",
+          "prompt": "The derivative of cos x/sin x is:",
+          "options": [
+            "−csc²x",
+            "sec²x",
+            "−csc x",
+            "sec x"
+          ],
+          "correctIndex": 0,
+          "explanation": "d/dx cot x = −csc²x.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-086",
+          "prompt": "If y = (x² + 3x + 2)²⁰, then dy/dx =",
+          "options": [
+            "20(x² + 3x + 2)¹⁹",
+            "20(x² + 3x + 2)¹⁹(2x + 3)",
+            "(x² + 3x + 2)²⁰(2x + 3)",
+            "20(2x + 3)"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chain rule.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-087",
+          "prompt": "If y = (x³ − 1)^(1/2), then dy/dx =",
+          "options": [
+            "½(x³ − 1)^(−1/2)",
+            "3x²/(x³ − 1)²",
+            "3x²/[2√(x³ − 1)]",
+            "½(x³ − 1)^(7/2)"
+          ],
+          "correctIndex": 2,
+          "explanation": "½(x³ − 1)^(−1/2) · 3x².",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-088",
+          "prompt": "The slope of the curve x² + y² − 12x + 4y − 5 = 0 at the point (0, 1) is:",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "2"
+          ],
+          "correctIndex": 3,
+          "explanation": "2x + 2y y′ − 12 + 4y′ = 0. At (0, 1): 6y′ = 12.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-089",
+          "prompt": "On the curve x³ + y³ = 9, dy/dx at (1, 2) is:",
+          "options": [
+            "−1/4",
+            "−4",
+            "4",
+            "1/4"
+          ],
+          "correctIndex": 0,
+          "explanation": "y′ = −x²/y² = −1/4.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-090",
+          "prompt": "If y = x^(5x), then dy/dx =",
+          "options": [
+            "5x^(5x)",
+            "5x^(5x)(1 + ln x)",
+            "5x^(5x − 1)",
+            "5x^(5x)/(1 + ln x)"
+          ],
+          "correctIndex": 1,
+          "explanation": "ln y = 5x ln x.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-091",
+          "prompt": "Differentiate y = ln(x² + 2x + 5).",
+          "options": [
+            "1/(x² + 2x + 5)",
+            "(x + 1)/(x² + 2x + 5)",
+            "(2x + 2)/(x² + 2x + 5)",
+            "2x + 2"
+          ],
+          "correctIndex": 2,
+          "explanation": "u′/u.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-092",
+          "prompt": "Differentiate y = (x − 4)/(x² + 1).",
+          "options": [
+            "(1 − 8x + x²)/(x² + 1)²",
+            "(x² + 1 − 2x(x − 4))/(x² + 1)",
+            "1/(2x)",
+            "(1 + 8x − x²)/(x² + 1)²"
+          ],
+          "correctIndex": 3,
+          "explanation": "Numerator: (x² + 1) − 2x(x − 4) = −x² + 8x + 1.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-093",
+          "prompt": "If y = (x³ − 2)x², then y′ =",
+          "options": [
+            "5x⁴ − 4x",
+            "3x²·2x",
+            "x⁴ − 4x",
+            "5x⁴ − 2x"
+          ],
+          "correctIndex": 0,
+          "explanation": "y = x⁵ − 2x².",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-094",
+          "prompt": "If y = (x² − 1)³, then y″ =",
+          "options": [
+            "6x(x² − 1)²",
+            "30x⁴ − 36x² + 6",
+            "30x⁴ − 12x²",
+            "6(x² − 1)²"
+          ],
+          "correctIndex": 1,
+          "explanation": "y′ = 6x(x² − 1)², then differentiate again.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-095",
+          "prompt": "Differentiate y = (4x + 1)(1 − x)³.",
+          "options": [
+            "(1 − x)²(16x − 1)",
+            "4(1 − x)³",
+            "(1 − x)²(1 − 16x)",
+            "(1 − x)³ − 12(4x + 1)"
+          ],
+          "correctIndex": 2,
+          "explanation": "4(1 − x)³ − 3(4x + 1)(1 − x)² = (1 − x)²(4 − 4x − 12x − 3).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-096",
+          "prompt": "Differentiate y = (2 − x)/(3x + 1).",
+          "options": [
+            "7/(3x + 1)²",
+            "−5/(3x + 1)²",
+            "−1/(3x + 1)²",
+            "−7/(3x + 1)²"
+          ],
+          "correctIndex": 3,
+          "explanation": "[−(3x + 1) − 3(2 − x)]/(3x + 1)².",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-097",
+          "prompt": "Differentiate y = √(3 − 2x).",
+          "options": [
+            "−1/√(3 − 2x)",
+            "1/√(3 − 2x)",
+            "−2/√(3 − 2x)",
+            "−1/(2√(3 − 2x))"
+          ],
+          "correctIndex": 0,
+          "explanation": "½(3 − 2x)^(−1/2) · (−2).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-098",
+          "prompt": "If y = 2/(5x + 1)², then y′ =",
+          "options": [
+            "−4/(5x + 1)³",
+            "−20/(5x + 1)³",
+            "−2/(5x + 1)³",
+            "−10/(5x + 1)³"
+          ],
+          "correctIndex": 1,
+          "explanation": "y = 2(5x + 1)⁻².",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-099",
+          "prompt": "Differentiate y = √(x² + 2x − 1).",
+          "options": [
+            "(2x + 2)/√(x² + 2x − 1)",
+            "1/(2√(x² + 2x − 1))",
+            "(x + 1)/√(x² + 2x − 1)",
+            "(x + 1)√(x² + 2x − 1)"
+          ],
+          "correctIndex": 2,
+          "explanation": "(2x + 2)/(2√·).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-100",
+          "prompt": "Differentiate y = x/√(1 − x²).",
+          "options": [
+            "1/√(1 − x²)",
+            "(1 − x²)^(−1/2)",
+            "x²(1 − x²)^(−3/2)",
+            "(1 − x²)^(−3/2)"
+          ],
+          "correctIndex": 3,
+          "explanation": "Quotient rule simplifies to 1/(1 − x²)^(3/2).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-101",
+          "prompt": "If y = tan⁻¹(x/2), then dy/dx =",
+          "options": [
+            "2/(x² + 4)",
+            "1/(x² + 4)",
+            "2/(1 + x²)",
+            "1/(1 + x²/4)"
+          ],
+          "correctIndex": 0,
+          "explanation": "(1/2)/(1 + x²/4).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-102",
+          "prompt": "If y = ln(sec x + tan x), then y′ =",
+          "options": [
+            "tan x",
+            "sec x",
+            "sec x tan x",
+            "sec²x"
+          ],
+          "correctIndex": 1,
+          "explanation": "sec x(sec x + tan x)/(sec x + tan x).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-103",
+          "prompt": "Differentiate y = ln(x√(x² + 1)).",
+          "options": [
+            "1/x + 1/(x² + 1)",
+            "(x² + 1)/x",
+            "(2x² + 1)/(x(x² + 1))",
+            "2x/(x² + 1)"
+          ],
+          "correctIndex": 2,
+          "explanation": "ln x + ½ ln(x² + 1) gives 1/x + x/(x² + 1).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-104",
+          "prompt": "If y = x² sin(1/x), x ≠ 0, then dy/dx =",
+          "options": [
+            "2x sin(1/x) + cos(1/x)",
+            "2x cos(1/x)",
+            "x² cos(1/x)",
+            "2x sin(1/x) − cos(1/x)"
+          ],
+          "correctIndex": 3,
+          "explanation": "Product rule with the chain rule.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-105",
+          "prompt": "Differentiate y = 1/(2 sin 2x).",
+          "options": [
+            "−cos 2x/sin²2x",
+            "cos 2x/sin²2x",
+            "−1/(4 sin 2x)",
+            "−cos 2x/(2 sin²2x)"
+          ],
+          "correctIndex": 0,
+          "explanation": "y = ½(sin 2x)⁻¹.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-106",
+          "prompt": "If y = e⁻²ˣ cos 2x, then dy/dx =",
+          "options": [
+            "−2e⁻²ˣ(cos 2x − sin 2x)",
+            "−2e⁻²ˣ(cos 2x + sin 2x)",
+            "e⁻²ˣ(−2 cos 2x + 2 sin 2x)",
+            "−2e⁻²ˣ sin 2x"
+          ],
+          "correctIndex": 1,
+          "explanation": "−2e⁻²ˣcos 2x − 2e⁻²ˣsin 2x.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-107",
+          "prompt": "If y = sec²√x, then dy/dx =",
+          "options": [
+            "2 sec√x tan√x",
+            "sec²√x/(2√x)",
+            "sec²√x tan√x/√x",
+            "sec²√x tan√x/(2√x)"
+          ],
+          "correctIndex": 2,
+          "explanation": "2 sec√x · sec√x tan√x · 1/(2√x).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-108",
+          "prompt": "Differentiate y = (1 + x²)/(1 − x²).",
+          "options": [
+            "−4x/(1 − x²)²",
+            "2x/(1 − x²)²",
+            "4x/(1 + x²)²",
+            "4x/(1 − x²)²"
+          ],
+          "correctIndex": 3,
+          "explanation": "[2x(1 − x²) + 2x(1 + x²)]/(1 − x²)².",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-109",
+          "prompt": "If x³ − xy + y³ = 1, then dy/dx =",
+          "options": [
+            "(y − 3x²)/(3y² − x)",
+            "(3x² − y)/(3y² − x)",
+            "(y + 3x²)/(3y² + x)",
+            "(3x² + y)/(x − 3y²)"
+          ],
+          "correctIndex": 0,
+          "explanation": "3x² − y − xy′ + 3y²y′ = 0.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-110",
+          "prompt": "If x + cos(x + y) = 0, then dy/dx =",
+          "options": [
+            "1/sin(x + y) + 1",
+            "1/sin(x + y) − 1",
+            "sin(x + y) − 1",
+            "−1/sin(x + y)"
+          ],
+          "correctIndex": 1,
+          "explanation": "1 − sin(x + y)(1 + y′) = 0.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-111",
+          "prompt": "If 3x² − 2xy + 5y² = 1, then dy/dx =",
+          "options": [
+            "(3x − y)/(5y − x)",
+            "(y + 3x)/(5y + x)",
+            "(y − 3x)/(5y − x)",
+            "(2y − 6x)/(5y − x)"
+          ],
+          "correctIndex": 2,
+          "explanation": "6x − 2y − 2xy′ + 10yy′ = 0.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-112",
+          "prompt": "If x = t − sin t and y = 1 − cos t, then dy/dx =",
+          "options": [
+            "tan(t/2)",
+            "−cot(t/2)",
+            "cos t",
+            "cot(t/2)"
+          ],
+          "correctIndex": 3,
+          "explanation": "sin t/(1 − cos t) = cot(t/2).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-113",
+          "prompt": "If x = 1/(1 − t) and y = 1 − ln(1 − t), then dy/dx =",
+          "options": [
+            "1 − t",
+            "1/(1 − t)",
+            "t − 1",
+            "(1 − t)²"
+          ],
+          "correctIndex": 0,
+          "explanation": "dy/dt = 1/(1 − t) and dx/dt = 1/(1 − t)².",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-114",
+          "prompt": "If f(x) = ln x³, then f″(3) =",
+          "options": [
+            "1/3",
+            "−1/3",
+            "−1/9",
+            "1/9"
+          ],
+          "correctIndex": 1,
+          "explanation": "f = 3 ln x, f″ = −3/x².",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-115",
+          "prompt": "If y = eˣ(x − 1), then y″(0) =",
+          "options": [
+            "0",
+            "−1",
+            "1",
+            "2"
+          ],
+          "correctIndex": 2,
+          "explanation": "y′ = xeˣ and y″ = (x + 1)eˣ.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-116",
+          "prompt": "For f(x) = x/(x − 1)², f′(x) exists for:",
+          "options": [
+            "all x",
+            "x > 1 only",
+            "x ≠ 0",
+            "all x ≠ 1"
+          ],
+          "correctIndex": 3,
+          "explanation": "f′(x) = −(x + 1)/(x − 1)³ is undefined at x = 1.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
         }
       ]
     },
@@ -5043,6 +6783,171 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy 100 Level Calculus 500-MCQ set (answer key checked)"
+        },
+        {
+          "id": "mth102-ex2-117",
+          "prompt": "The curve y = x/(x + 1) has tangent at x = 1 with equation:",
+          "options": [
+            "y = (x + 1)/4",
+            "y = (x − 1)/4",
+            "y = x − 1",
+            "y = x + 1"
+          ],
+          "correctIndex": 0,
+          "explanation": "y(1) = ½ and y′ = 1/(x + 1)² = ¼. So y − ½ = ¼(x − 1).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-118",
+          "prompt": "The normal to y = (x² − x)(x − 2) at x = 1 is:",
+          "options": [
+            "y = x + 1",
+            "y = x − 1",
+            "y = −x + 1",
+            "y = −(x + 1)"
+          ],
+          "correctIndex": 1,
+          "explanation": "y(1) = 0 and y′(1) = −1, so the normal slope is 1.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-119",
+          "prompt": "The maximum point of y = x³ + 3x² + 2x is near:",
+          "options": [
+            "(−0.423, −0.385)",
+            "(0.423, 0.385)",
+            "(−1.577, 0.385)",
+            "(1.577, −0.385)"
+          ],
+          "correctIndex": 2,
+          "explanation": "y′ = 3x² + 6x + 2 = 0 gives x = −1 ± 0.577. The first is a maximum because y″ = 6x + 6 is negative at x = −1.577.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-120",
+          "prompt": "If f(x) = x³/3 − 3x²/2 + 2x, then f′(x) = 0 when x =",
+          "options": [
+            "−1 or 2",
+            "1 or −2",
+            "−1 or −2",
+            "1 or 2"
+          ],
+          "correctIndex": 3,
+          "explanation": "x² − 3x + 2 = (x − 1)(x − 2).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-121",
+          "prompt": "If f(x) = 2x² + 3, then c such that f′(c) = f(1) − f(0) is:",
+          "options": [
+            "1/2",
+            "−1/2",
+            "2",
+            "−2"
+          ],
+          "correctIndex": 0,
+          "explanation": "4c = 5 − 3 = 2.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-122",
+          "prompt": "The tangent to y = 2x³ − x² + 3x at x = 2 is:",
+          "options": [
+            "y = 23x + 28",
+            "y = 23x − 28",
+            "y = 18x − 18",
+            "y = 23x − 18"
+          ],
+          "correctIndex": 1,
+          "explanation": "y(2) = 18 and y′(2) = 24 − 4 + 3 = 23.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-123",
+          "prompt": "The normal to y = 2x³ − x² + 3x at x = 2 has slope:",
+          "options": [
+            "23",
+            "1/23",
+            "−1/23",
+            "−23"
+          ],
+          "correctIndex": 2,
+          "explanation": "The normal slope is the negative reciprocal of 23.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-124",
+          "prompt": "For y = x³ + x² − x + 7, the local maximum is at x =",
+          "options": [
+            "1/3",
+            "1",
+            "−1/3",
+            "−1"
+          ],
+          "correctIndex": 3,
+          "explanation": "y′ = (3x − 1)(x + 1), and y″ is negative at x = −1.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-125",
+          "prompt": "For y = x³ + x² − x + 7, the local minimum value is:",
+          "options": [
+            "184/27",
+            "8",
+            "7",
+            "5/27"
+          ],
+          "correctIndex": 0,
+          "explanation": "At x = 1/3: 1/27 + 1/9 − 1/3 + 7 = 184/27.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-126",
+          "prompt": "f(x) = 2x² + kx + 9 has the x-axis as a tangent when k =",
+          "options": [
+            "±6",
+            "±6√2",
+            "±3√2",
+            "±12"
+          ],
+          "correctIndex": 1,
+          "explanation": "Discriminant zero: k² − 72 = 0.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-127",
+          "prompt": "y = 5 + 4x − x² − x³ is decreasing when:",
+          "options": [
+            "−1 < x < 1/3",
+            "x > 0",
+            "x < (−1 − √13)/3 or x > (−1 + √13)/3",
+            "−2 < x < 2"
+          ],
+          "correctIndex": 2,
+          "explanation": "y′ = 4 − 2x − 3x² < 0.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
         }
       ]
     },
@@ -6548,6 +8453,591 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy 100 Level Calculus 500-MCQ set (answer key checked)"
+        },
+        {
+          "id": "mth102-ex2-128",
+          "prompt": "∫(5 + 2x²)¹⁷ x dx =",
+          "options": [
+            "17(5 + 2x²)¹⁶x + C",
+            "−(5 + 2x²)¹⁸/72 + C",
+            "(5 + 2x²)¹⁸/18 + C",
+            "(5 + 2x²)¹⁸/72 + C"
+          ],
+          "correctIndex": 3,
+          "explanation": "Let u = 5 + 2x², du = 4x dx.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-129",
+          "prompt": "∫x² ln x dx =",
+          "options": [
+            "(x³/3)(ln x − 1/3) + C",
+            "(x²/2)(ln x − 1/2) + C",
+            "(x³/3)(ln x + 1/3) + C",
+            "(x³/3)(1/3 − ln x) + C"
+          ],
+          "correctIndex": 0,
+          "explanation": "Integration by parts.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-130",
+          "prompt": "∫₀^(π/2) sin x dx =",
+          "options": [
+            "0",
+            "1",
+            "−1",
+            "2"
+          ],
+          "correctIndex": 1,
+          "explanation": "[−cos x] from 0 to π/2 = 0 + 1.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-131",
+          "prompt": "If F(x) = ∫x² dx, then F(3) − F(0) =",
+          "options": [
+            "0",
+            "27",
+            "9",
+            "cannot be found"
+          ],
+          "correctIndex": 2,
+          "explanation": "[x³/3] from 0 to 3.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-132",
+          "prompt": "∫(cos x − sin x) dx =",
+          "options": [
+            "cos x − sin x + C",
+            "sin x − cos x + C",
+            "−cos x − sin x + C",
+            "sin x + cos x + C"
+          ],
+          "correctIndex": 3,
+          "explanation": "The integral of −sin x is +cos x.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-133",
+          "prompt": "∫e²ˣ dx =",
+          "options": [
+            "e²ˣ/2 + C",
+            "e²ˣ + C",
+            "2e²ˣ + C",
+            "e²ˣ/4 + C"
+          ],
+          "correctIndex": 0,
+          "explanation": "Divide by the inner derivative.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-134",
+          "prompt": "∫tan x dx =",
+          "options": [
+            "ln|cos x| + C",
+            "ln|sec x| + C",
+            "ln|sin x| + C",
+            "−ln|sin x| + C"
+          ],
+          "correctIndex": 1,
+          "explanation": "−ln|cos x| = ln|sec x|.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-135",
+          "prompt": "∫(3x³ − 7)/x dx =",
+          "options": [
+            "x³/3 − 7 ln|x| + C",
+            "x³ + 7 ln|x| + C",
+            "x³ − 7 ln|x| + C",
+            "3x³ − 7 ln|x| + C"
+          ],
+          "correctIndex": 2,
+          "explanation": "Split: 3x² − 7/x.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-136",
+          "prompt": "∫x² cos(4x³) dx =",
+          "options": [
+            "sin(4x³) + C",
+            "(1/12) cos(4x³) + C",
+            "(1/4) sin(4x³) + C",
+            "(1/12) sin(4x³) + C"
+          ],
+          "correctIndex": 3,
+          "explanation": "Let u = 4x³, du = 12x² dx.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-137",
+          "prompt": "∫2 cos 3x cos x dx =",
+          "options": [
+            "sin 4x/4 + sin 2x/2 + C",
+            "sin 4x + sin 2x + C",
+            "sin 4x/2 + sin 2x/4 + C",
+            "cos 4x/4 + cos 2x/2 + C"
+          ],
+          "correctIndex": 0,
+          "explanation": "2 cos A cos B = cos(A + B) + cos(A − B).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-138",
+          "prompt": "∫dx/(a² + x²) =",
+          "options": [
+            "tan⁻¹(x/a) + C",
+            "(1/a) tan⁻¹(x/a) + C",
+            "a tan⁻¹(x/a) + C",
+            "(1/a) tan⁻¹(a/x) + C"
+          ],
+          "correctIndex": 1,
+          "explanation": "Standard integral.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-139",
+          "prompt": "∫(eᵃˣ/a) dx =",
+          "options": [
+            "eᵃˣ/a + C",
+            "eᵃˣ + C",
+            "eᵃˣ/a² + C",
+            "a eᵃˣ + C"
+          ],
+          "correctIndex": 2,
+          "explanation": "Treat 1/a as a constant.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-140",
+          "prompt": "∫x e^(−x²) dx =",
+          "options": [
+            "½e^(−x²) + C",
+            "−e^(−x²) + C",
+            "−2e^(−x²) + C",
+            "−½e^(−x²) + C"
+          ],
+          "correctIndex": 3,
+          "explanation": "Let u = −x².",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-141",
+          "prompt": "∫x√(3x² − 7) dx =",
+          "options": [
+            "(3x² − 7)^(3/2)/9 + C",
+            "(3x² − 7)^(3/2)/3 + C",
+            "(3x² − 7)^(3/2)/6 + C",
+            "2(3x² − 7)^(3/2)/9 + C"
+          ],
+          "correctIndex": 0,
+          "explanation": "u = 3x² − 7, du = 6x dx, so ⅙ · (2/3)u^(3/2).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-142",
+          "prompt": "∫√((x² + 9)⁷) x dx =",
+          "options": [
+            "(x² + 9)^(9/2)/18 + C",
+            "(x² + 9)^(9/2)/9 + C",
+            "(x² + 9)^(7/2)/7 + C",
+            "2(x² + 9)^(9/2)/9 + C"
+          ],
+          "correctIndex": 1,
+          "explanation": "½ · (2/9)u^(9/2).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-143",
+          "prompt": "∫√x dx =",
+          "options": [
+            "(3/2)x^(3/2) + C",
+            "x^(−1/2)/2 + C",
+            "(2/3)x^(3/2) + C",
+            "(2/3)x^(1/2) + C"
+          ],
+          "correctIndex": 2,
+          "explanation": "Power rule.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-144",
+          "prompt": "∫₂⁴ x/√(x² − 2) dx =",
+          "options": [
+            "√14 + √2",
+            "2√14",
+            "√12",
+            "√14 − √2"
+          ],
+          "correctIndex": 3,
+          "explanation": "[√(x² − 2)] from 2 to 4.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-145",
+          "prompt": "∫₀¹ x²/(x³ + 1)⁵ dx =",
+          "options": [
+            "5/64",
+            "1/4",
+            "15/64",
+            "1/64"
+          ],
+          "correctIndex": 0,
+          "explanation": "u = x³ + 1: (1/3)[−u⁻⁴/4] from 1 to 2 = (1/12)(1 − 1/16).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-146",
+          "prompt": "∫₀¹ (5x − 1) dx =",
+          "options": [
+            "−3/2",
+            "3/2",
+            "4",
+            "5/2"
+          ],
+          "correctIndex": 1,
+          "explanation": "5/2 − 1.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-147",
+          "prompt": "∫₀¹ 5√x dx =",
+          "options": [
+            "5/3",
+            "10",
+            "10/3",
+            "5/2"
+          ],
+          "correctIndex": 2,
+          "explanation": "5 · (2/3).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-148",
+          "prompt": "∫₁² (x + 1/x)² dx =",
+          "options": [
+            "5/2",
+            "29/3",
+            "13/6",
+            "29/6"
+          ],
+          "correctIndex": 3,
+          "explanation": "∫(x² + 2 + 1/x²) = [x³/3 + 2x − 1/x] = (8/3 + 4 − ½) − (1/3 + 2 − 1).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-149",
+          "prompt": "∫₁⁴ (x² + 1)/√x dx =",
+          "options": [
+            "72/5",
+            "36/5",
+            "14",
+            "16"
+          ],
+          "correctIndex": 0,
+          "explanation": "∫(x^(3/2) + x^(−1/2)) = [(2/5)x^(5/2) + 2x^(1/2)]: (64/5 + 4) − (2/5 + 2).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-150",
+          "prompt": "∫x cos(2x²) dx =",
+          "options": [
+            "½ sin(2x²) + C",
+            "¼ sin(2x²) + C",
+            "sin(2x²) + C",
+            "−¼ sin(2x²) + C"
+          ],
+          "correctIndex": 1,
+          "explanation": "u = 2x², du = 4x dx.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-151",
+          "prompt": "∫8x³/√(5 − x⁴) dx =",
+          "options": [
+            "4√(5 − x⁴) + C",
+            "−2√(5 − x⁴) + C",
+            "−4√(5 − x⁴) + C",
+            "−8√(5 − x⁴) + C"
+          ],
+          "correctIndex": 2,
+          "explanation": "u = 5 − x⁴, du = −4x³ dx.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-152",
+          "prompt": "∫dx/√(7x + 6) =",
+          "options": [
+            "2√(7x + 6) + C",
+            "(1/7)√(7x + 6) + C",
+            "(7/2)√(7x + 6) + C",
+            "(2/7)√(7x + 6) + C"
+          ],
+          "correctIndex": 3,
+          "explanation": "u = 7x + 6.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-153",
+          "prompt": "∫x/(7x² + 3)⁵ dx =",
+          "options": [
+            "−1/[56(7x² + 3)⁴] + C",
+            "−1/[14(7x² + 3)⁴] + C",
+            "1/[56(7x² + 3)⁴] + C",
+            "−1/[28(7x² + 3)⁴] + C"
+          ],
+          "correctIndex": 0,
+          "explanation": "u = 7x² + 3, du = 14x dx: (1/14)(−u⁻⁴/4).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-154",
+          "prompt": "∫x³(x⁴ − 5)⁴ dx =",
+          "options": [
+            "(x⁴ − 5)⁵/5 + C",
+            "(x⁴ − 5)⁵/20 + C",
+            "(x⁴ − 5)⁵/4 + C",
+            "(x⁴ − 5)⁵/16 + C"
+          ],
+          "correctIndex": 1,
+          "explanation": "u = x⁴ − 5, du = 4x³ dx.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-155",
+          "prompt": "∫sin(6x − 2) dx =",
+          "options": [
+            "cos(6x − 2)/6 + C",
+            "−6 cos(6x − 2) + C",
+            "−cos(6x − 2)/6 + C",
+            "−cos(6x − 2) + C"
+          ],
+          "correctIndex": 2,
+          "explanation": "Divide by the inner derivative.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-156",
+          "prompt": "∫sin x/(9 + cos x)⁵ dx =",
+          "options": [
+            "−1/[4(9 + cos x)⁴] + C",
+            "1/[5(9 + cos x)⁶] + C",
+            "−1/(9 + cos x)⁴ + C",
+            "1/[4(9 + cos x)⁴] + C"
+          ],
+          "correctIndex": 3,
+          "explanation": "u = 9 + cos x, du = −sin x dx.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-157",
+          "prompt": "∫3x²∛(9 + 3x³) dx =",
+          "options": [
+            "¼(9 + 3x³)^(4/3) + C",
+            "(9 + 3x³)^(4/3) + C",
+            "¾(9 + 3x³)^(4/3) + C",
+            "⅓(9 + 3x³)^(4/3) + C"
+          ],
+          "correctIndex": 0,
+          "explanation": "u = 9 + 3x³, du = 9x² dx, so ⅓ · ¾u^(4/3).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-158",
+          "prompt": "∫(x + 14)/[(x + 5)(x + 2)] dx =",
+          "options": [
+            "3 ln|x + 2| − 4 ln|x + 5| + C",
+            "4 ln|x + 2| − 3 ln|x + 5| + C",
+            "4 ln|x + 5| − 3 ln|x + 2| + C",
+            "ln|(x + 5)(x + 2)| + C"
+          ],
+          "correctIndex": 1,
+          "explanation": "Partial fractions: 4/(x + 2) − 3/(x + 5).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-159",
+          "prompt": "∫(5x − 2)/(x + 3)² dx =",
+          "options": [
+            "5 ln|x + 3| − 17/(x + 3) + C",
+            "5/(x + 3) + C",
+            "5 ln|x + 3| + 17/(x + 3) + C",
+            "5x ln|x + 3| + C"
+          ],
+          "correctIndex": 2,
+          "explanation": "5/(x + 3) − 17/(x + 3)².",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-160",
+          "prompt": "∫₂³ dx/(x² − 1) =",
+          "options": [
+            "ln(3/2)",
+            "½ ln 3",
+            "½ ln 2",
+            "½ ln(3/2)"
+          ],
+          "correctIndex": 3,
+          "explanation": "½ ln|(x − 1)/(x + 1)| from 2 to 3 = ½(ln ½ − ln ⅓).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-161",
+          "prompt": "∫dx/[(x + 4)(x − 1)] =",
+          "options": [
+            "⅕ ln|(x − 1)/(x + 4)| + C",
+            "⅕ ln|(x + 4)/(x − 1)| + C",
+            "5 ln|(x − 1)/(x + 4)| + C",
+            "ln|(x − 1)(x + 4)| + C"
+          ],
+          "correctIndex": 0,
+          "explanation": "⅕[1/(x − 1) − 1/(x + 4)].",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-162",
+          "prompt": "∫e^(3x + 1) dx =",
+          "options": [
+            "3e^(3x + 1) + C",
+            "e^(3x + 1)/3 + C",
+            "e^(3x + 1) + C",
+            "e^(3x + 1)/(3x + 1) + C"
+          ],
+          "correctIndex": 1,
+          "explanation": "Divide by the inner derivative.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-163",
+          "prompt": "∫ln x dx =",
+          "options": [
+            "x ln x + x + C",
+            "1/x + C",
+            "x ln x − x + C",
+            "x ln x + C"
+          ],
+          "correctIndex": 2,
+          "explanation": "By parts.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-164",
+          "prompt": "∫₀¹ x sin x dx =",
+          "options": [
+            "sin 1 + cos 1",
+            "cos 1 − sin 1",
+            "1 − cos 1",
+            "sin 1 − cos 1"
+          ],
+          "correctIndex": 3,
+          "explanation": "[−x cos x + sin x] from 0 to 1.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-165",
+          "prompt": "∫x³ sin x dx =",
+          "options": [
+            "−x³cos x + 3x²sin x + 6x cos x − 6 sin x + C",
+            "x³cos x − 3x²sin x − 6x cos x + 6 sin x + C",
+            "−x³cos x − 3x²sin x + 6x cos x + 6 sin x + C",
+            "−x³cos x + 3x²sin x − 6x cos x − 6 sin x + C"
+          ],
+          "correctIndex": 0,
+          "explanation": "Repeated integration by parts.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-166",
+          "prompt": "∫cos 4x dx =",
+          "options": [
+            "4 sin 4x + C",
+            "sin 4x/4 + C",
+            "−sin 4x/4 + C",
+            "sin 4x + C"
+          ],
+          "correctIndex": 1,
+          "explanation": "Divide by the inner derivative.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
         }
       ]
     },
@@ -7528,6 +10018,81 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy 100 Level Calculus 500-MCQ set (answer key checked)"
+        },
+        {
+          "id": "mth102-ex2-167",
+          "prompt": "The area under y = x² between x = 2 and x = 3 is:",
+          "options": [
+            "18/3",
+            "5",
+            "19/3",
+            "27/3"
+          ],
+          "correctIndex": 2,
+          "explanation": "(27 − 8)/3.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-168",
+          "prompt": "The line y = 5x lies above the curve y = x² + 6 between x = 2 and x = 3. The enclosed area is:",
+          "options": [
+            "6",
+            "5",
+            "1/3",
+            "1/6"
+          ],
+          "correctIndex": 3,
+          "explanation": "∫(5x − x² − 6)dx = [5x²/2 − x³/3 − 6x] from 2 to 3 = −9/2 + 14/3.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-169",
+          "prompt": "∫₁² x³ dx =",
+          "options": [
+            "15/4",
+            "1",
+            "4",
+            "17/4"
+          ],
+          "correctIndex": 0,
+          "explanation": "(16 − 1)/4.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-170",
+          "prompt": "The area bounded by y = 2x² + 6x + 5, the x-axis and x = 1, x = 4 is:",
+          "options": [
+            "100",
+            "102",
+            "98",
+            "108"
+          ],
+          "correctIndex": 1,
+          "explanation": "[2x³/3 + 3x² + 5x] from 1 to 4 = (128/3 + 48 + 20) − (2/3 + 3 + 5).",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
+        },
+        {
+          "id": "mth102-ex2-171",
+          "prompt": "∫₋₄⁴ √(16 − x²) dx =",
+          "options": [
+            "16π",
+            "4π",
+            "8π",
+            "32"
+          ],
+          "correctIndex": 2,
+          "explanation": "This is the area of a semicircle of radius 4.",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "MTH 102 potential questions and CA material, answer recomputed"
         }
       ]
     }

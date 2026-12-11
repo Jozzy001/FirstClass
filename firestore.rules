@@ -16,9 +16,9 @@ service cloud.firestore {
     match /users/{uid} {
       allow read: if request.auth != null && (request.auth.uid == uid || isAdmin());
       allow create: if request.auth != null && request.auth.uid == uid
-        && !request.resource.data.keys().hasAny(['plan', 'planUntil', 'planSetAt', 'disabled']);
+        && !request.resource.data.keys().hasAny(['plan', 'planUntil', 'planSetAt', 'disabled', 'referredBy', 'referralCode', 'referredAt']);
       allow update: if request.auth != null && request.auth.uid == uid
-        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['plan', 'planUntil', 'planSetAt', 'disabled']);
+        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['plan', 'planUntil', 'planSetAt', 'disabled', 'referredBy', 'referralCode', 'referredAt']);
       allow delete: if false;
     }
 
@@ -26,6 +26,50 @@ service cloud.firestore {
     match /admins/{uid} {
       allow get: if request.auth != null && request.auth.uid == uid;
       allow list, write: if false;
+    }
+
+    // App-wide settings (free mode, exam countdown date). Any signed-in student can read them;
+    // only the admin API on the server can change them.
+    match /config/{name} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    // Promoters. A promoter can read their own record (code and bank details); the admin can read all.
+    // Only the admin API on the server can create or change them.
+    match /promoters/{uid} {
+      allow get: if request.auth != null && (request.auth.uid == uid || isAdmin());
+      allow list: if isAdmin();
+      allow write: if false;
+    }
+
+    // Code lookup table. Server only: the public sign-up check goes through the API, never straight to the database.
+    match /promoterCodes/{code} {
+      allow read, write: if false;
+    }
+
+    // One record per referred student (name, join date, paid or not; never a phone number).
+    // A promoter can read only their own; the admin can read all; only the server writes.
+    match /referrals/{studentUid} {
+      allow read: if request.auth != null && (resource.data.promoterUid == request.auth.uid || isAdmin());
+      allow write: if false;
+    }
+
+    // Payouts the admin has recorded. A promoter can read only their own.
+    match /payouts/{id} {
+      allow read: if request.auth != null && (resource.data.promoterUid == request.auth.uid || isAdmin());
+      allow write: if false;
+    }
+
+    // Messages between the admin and a student. One conversation per student (the document id is the student's id).
+    // The student reads their own, the admin reads all, and only the server writes (it checks length and rate).
+    match /threads/{uid} {
+      allow read: if request.auth != null && (request.auth.uid == uid || isAdmin());
+      allow write: if false;
+      match /messages/{id} {
+        allow read: if request.auth != null && (request.auth.uid == uid || isAdmin());
+        allow write: if false;
+      }
     }
 
     // Payments confirmed by Paystack. Written only by the server; admins can read them.

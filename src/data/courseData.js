@@ -91,21 +91,26 @@ const META = {
     contentFrom: 'CHM101',
     topics: ['redox-electrochemistry', 'acids-bases', 'colligative-properties', 'chemical-equilibrium', 'nuclear-chemistry']
   },
-  // Life Sciences, Engineering and Industrial Physics call General Chemistry II "CHM102" (2 units). Same syllabus as
-  // CHM122, so it shares those five topics. If the CHM102 outline also has organic chemistry, that part is still to come.
+  // CHM102 here is Organic Chemistry (Life Sciences, Engineering and Industrial Physics, 2 units). It has its own
+  // content. The General Chemistry II topics (redox, acids and bases, colligative properties, equilibrium, nuclear
+  // chemistry) now live under CHM122 only.
   CHM102: {
     code: 'CHM102',
-    title: 'General Chemistry II',
+    title: 'Organic Chemistry',
     faculty: 'Sciences',
     creditUnits: 2, // UNIBEN Kofa portal and Industrial Physics outline
-    contentFrom: 'CHM101',
-    topics: ['redox-electrochemistry', 'acids-bases', 'colligative-properties', 'chemical-equilibrium', 'nuclear-chemistry']
   },
   CHM107: {
     code: 'CHM107',
     title: 'General Chemistry Practical I',
     faculty: 'Sciences',
     creditUnits: 1, // UNIBEN Kofa portal
+  },
+  CHM108: {
+    code: 'CHM108',
+    title: 'General Chemistry Practical II',
+    faculty: 'Sciences',
+    creditUnits: 2, // UNIBEN programme outlines list CHM108 at 2 units; confirm against the handbook
   },
   MTH101: {
     code: 'MTH101',
@@ -130,6 +135,12 @@ const META = {
     title: 'General Biology I',
     faculty: 'Sciences',
     creditUnits: 2, // UNIBEN Kofa portal (Life Sciences)
+  },
+  BIO102: {
+    code: 'BIO102',
+    title: 'General Biology II',
+    faculty: 'Sciences',
+    creditUnits: 2,
   },
   ZOO101: {
     code: 'ZOO101',

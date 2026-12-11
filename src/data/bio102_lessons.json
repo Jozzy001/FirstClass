@@ -1,0 +1,1684 @@
+{
+  "courseCode": "BIO102",
+  "topics": [
+    {
+      "id": "plant-respiration",
+      "keyFormula": "Glucose → 2 pyruvate (net 2 ATP) → acetyl-CoA → Krebs → ETC (about 36–38 ATP); final acceptor O₂ → H₂O",
+      "intro": "This lesson follows glucose through the four stages of aerobic respiration, shows where each stage happens and how much ATP it gives, and explains what changes when oxygen is missing.",
+      "sections": [
+        {
+          "id": "stages",
+          "title": "The four stages and where they happen",
+          "body": [
+            "**Respiration** breaks down glucose to release energy as **ATP**, the cell's energy currency. It has four stages.",
+            "**Glycolysis** happens in the **cytoplasm**: one glucose becomes **2 pyruvate**, with a net gain of **2 ATP** and 2 NADH. The **link reaction** (pyruvate → acetyl-CoA, releasing CO₂) and the **Krebs cycle** both happen in the **mitochondrial matrix**. In the Krebs cycle acetyl-CoA joins oxaloacetate to form **citrate**, and CO₂, NADH, FADH₂ and a little ATP are produced.",
+            "The **electron transport chain (ETC)** is on the **inner mitochondrial membrane**. Protons are pumped into the intermembrane space and flow back through **ATP synthase**. **Oxygen** is the **final electron acceptor** and forms water."
+          ],
+          "keyPoints": [
+            "Glycolysis: cytoplasm. Link reaction and Krebs cycle: matrix. ETC: inner membrane.",
+            "Oxygen is the final electron acceptor and forms water.",
+            "The ETC makes most of the ATP."
+          ],
+          "exercises": [
+            {
+              "prompt": "Glycolysis takes place in the ________.",
+              "options": [
+                "cytoplasm",
+                "mitochondrial matrix",
+                "inner mitochondrial membrane",
+                "nucleus"
+              ],
+              "correctIndex": 0,
+              "explanation": "Glycolysis is the only stage outside the mitochondrion."
+            },
+            {
+              "prompt": "The final electron acceptor in the electron transport chain is ________.",
+              "options": [
+                "NAD⁺",
+                "oxygen",
+                "carbon dioxide",
+                "pyruvate"
+              ],
+              "correctIndex": 1,
+              "explanation": "Oxygen accepts electrons and protons to form water."
+            },
+            {
+              "prompt": "Citrate is formed in the ________.",
+              "options": [
+                "glycolysis pathway",
+                "electron transport chain",
+                "Krebs cycle",
+                "fermentation pathway"
+              ],
+              "correctIndex": 2,
+              "explanation": "Acetyl-CoA joins oxaloacetate to make citrate at the start of the Krebs cycle."
+            }
+          ],
+          "figure": {
+            "file": "bio102-respiration.png",
+            "alt": "Four boxes in a row: glycolysis in the cytoplasm, the link reaction and the Krebs cycle in the mitochondrial matrix, and the electron transport chain on the inner membrane.",
+            "caption": "The four stages of aerobic respiration and their locations"
+          }
+        },
+        {
+          "id": "atp-anaerobic",
+          "title": "ATP yield and respiration without oxygen",
+          "body": [
+            "Aerobic respiration gives about **36–38 ATP** per glucose, and most of it comes from the ETC. **Substrate-level phosphorylation** makes ATP directly in glycolysis and the Krebs cycle.",
+            "Without oxygen only **glycolysis** can carry on. In plants and yeast the pyruvate is turned into **ethanol and CO₂** (alcoholic fermentation), still with a net gain of **2 ATP**. In animals the product is **lactate**.",
+            "**Why it matters:** anaerobic respiration releases far less energy, so cells that depend on it must use a lot of glucose."
+          ],
+          "keyPoints": [
+            "Aerobic: about 36–38 ATP per glucose.",
+            "Anaerobic in plants and yeast: ethanol + CO₂, net 2 ATP.",
+            "Anaerobic in animals: lactate."
+          ],
+          "exercises": [
+            {
+              "prompt": "Anaerobic respiration in yeast produces ________.",
+              "options": [
+                "lactate only",
+                "water and oxygen",
+                "glucose and starch",
+                "ethanol and carbon dioxide"
+              ],
+              "correctIndex": 3,
+              "explanation": "Yeast ferments pyruvate to ethanol and CO₂."
+            },
+            {
+              "prompt": "The only stage of respiration that can work without oxygen is ________.",
+              "options": [
+                "glycolysis",
+                "the Krebs cycle",
+                "the link reaction",
+                "the electron transport chain"
+              ],
+              "correctIndex": 0,
+              "explanation": "Glycolysis does not use oxygen directly."
+            },
+            {
+              "prompt": "Net ATP gain from glycolysis is ________.",
+              "options": [
+                "4",
+                "2",
+                "36",
+                "38"
+              ],
+              "correctIndex": 1,
+              "explanation": "Glycolysis uses 2 ATP and makes 4, a net of 2."
+            }
+          ]
+        },
+        {
+          "id": "coenzymes-factors",
+          "title": "Coenzymes, inhibitors and temperature",
+          "body": [
+            "**NAD⁺** (made from the vitamin **niacin**) and **FAD** (made from **riboflavin**) carry electrons to the ETC. **PFK-1** is the main control enzyme of glycolysis.",
+            "**Cyanide** blocks **cytochrome oxidase**, the last carrier of the ETC, so respiration stops. The rate of respiration rises with temperature up to an **optimum**, then falls as enzymes **denature**."
+          ],
+          "keyPoints": [
+            "NAD⁺ comes from niacin and FAD from riboflavin.",
+            "Cyanide blocks cytochrome oxidase.",
+            "Rate rises with temperature up to an optimum, then falls."
+          ],
+          "exercises": [
+            {
+              "prompt": "Cyanide stops respiration by blocking ________.",
+              "options": [
+                "hexokinase",
+                "ATP synthase only in plants",
+                "cytochrome oxidase",
+                "PFK-1"
+              ],
+              "correctIndex": 2,
+              "explanation": "Cytochrome oxidase passes electrons to oxygen at the end of the ETC."
+            },
+            {
+              "prompt": "The vitamin used to make FAD is ________.",
+              "options": [
+                "niacin",
+                "vitamin C",
+                "thiamine",
+                "riboflavin"
+              ],
+              "correctIndex": 3,
+              "explanation": "FAD comes from riboflavin; NAD⁺ comes from niacin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fungi",
+      "keyFormula": "Fungi: chitin wall, absorptive heterotrophs, glycogen store; Zygo- / Asco- / Basidio- / Deuteromycota",
+      "intro": "This lesson covers what makes a fungus a fungus, how its body is built, the four main groups, and the useful and harmful things fungi do.",
+      "sections": [
+        {
+          "id": "features-body",
+          "title": "Features and body plan",
+          "body": [
+            "Fungi are **eukaryotic heterotrophs** with **chitin** in their cell walls. They have no chlorophyll, store food as **glycogen** and feed by **absorption**: they secrete enzymes onto food and absorb the digested products. They live as **saprophytes** or **parasites**.",
+            "The body is a **mycelium** made of **hyphae**. Hyphae may be **septate** (divided by cross-walls with pores) or **coenocytic** (no septa, many nuclei in one cytoplasm). **Rhizoids** anchor and absorb, **stolons** spread horizontally and **haustoria** penetrate host cells in parasites. **Yeast** is a single-celled fungus that reproduces by **budding**."
+          ],
+          "keyPoints": [
+            "Chitin wall, glycogen store, absorptive nutrition.",
+            "Septate hyphae have cross-walls; coenocytic hyphae do not.",
+            "Haustoria are used by parasitic fungi."
+          ],
+          "exercises": [
+            {
+              "prompt": "The cell wall of fungi is made mainly of ________.",
+              "options": [
+                "chitin",
+                "cellulose",
+                "peptidoglycan",
+                "lignin"
+              ],
+              "correctIndex": 0,
+              "explanation": "Fungal walls contain chitin."
+            },
+            {
+              "prompt": "Yeast reproduces asexually mainly by ________.",
+              "options": [
+                "binary fission",
+                "budding",
+                "fragmentation only",
+                "conjugation"
+              ],
+              "correctIndex": 1,
+              "explanation": "A bud forms and pinches off the parent yeast cell."
+            },
+            {
+              "prompt": "Hyphae with no cross-walls are called ________.",
+              "options": [
+                "septate",
+                "haustorial",
+                "coenocytic",
+                "mycorrhizal"
+              ],
+              "correctIndex": 2,
+              "explanation": "Coenocytic hyphae have many nuclei in one continuous cytoplasm."
+            }
+          ],
+          "figure": {
+            "file": "bio102-hyphae.png",
+            "alt": "A septate hypha divided by cross-walls beside a coenocytic hypha with many nuclei in one tube.",
+            "caption": "Septate and coenocytic hyphae"
+          }
+        },
+        {
+          "id": "groups",
+          "title": "The four groups of fungi",
+          "body": [
+            "**Zygomycota** (*Rhizopus*, *Mucor*) make sporangiospores and a thick-walled **zygospore** in sexual reproduction. **Ascomycota**, the sac fungi (yeast, *Aspergillus*), make **ascospores in asci** and **conidia** asexually. **Basidiomycota**, the club fungi (mushrooms, rusts, smuts), make **basidiospores** on basidia.",
+            "**Deuteromycota** are the **imperfect fungi**: no sexual stage has been seen."
+          ],
+          "keyPoints": [
+            "Zygo: zygospore. Asco: ascospores in asci. Basidio: basidiospores. Deutero: no known sexual stage.",
+            "Mushrooms are Basidiomycota."
+          ],
+          "exercises": [
+            {
+              "prompt": "Mushrooms belong to the ________.",
+              "options": [
+                "Zygomycota",
+                "Ascomycota",
+                "Deuteromycota",
+                "Basidiomycota"
+              ],
+              "correctIndex": 3,
+              "explanation": "Mushrooms are club fungi that make basidiospores."
+            },
+            {
+              "prompt": "Fungi with no known sexual stage are the ________.",
+              "options": [
+                "Deuteromycota",
+                "Ascomycota",
+                "Zygomycota",
+                "Basidiomycota"
+              ],
+              "correctIndex": 0,
+              "explanation": "They are called imperfect fungi."
+            },
+            {
+              "prompt": "Ascospores are formed inside ________.",
+              "options": [
+                "basidia",
+                "asci",
+                "zygospores",
+                "sporangia"
+              ],
+              "correctIndex": 1,
+              "explanation": "Asci are the sacs that give Ascomycota their name."
+            }
+          ]
+        },
+        {
+          "id": "uses-harm",
+          "title": "Partnerships, uses and harm",
+          "body": [
+            "A **lichen** is a partnership of a **fungus and an alga** (or cyanobacterium). **Mycorrhiza** is a partnership between a fungus and plant **roots**. Both are mutualisms.",
+            "**Uses:** *Saccharomyces cerevisiae* for baking and brewing, *Penicillium* for penicillin and cheese, *Aspergillus niger* for citric acid. **Harm:** **aflatoxins** from *Aspergillus flavus*, **ergot** from *Claviceps*, and diseases such as ringworm, athlete's foot and candidiasis."
+          ],
+          "keyPoints": [
+            "Lichen = fungus + alga. Mycorrhiza = fungus + root.",
+            "Penicillium: penicillin. Aspergillus niger: citric acid.",
+            "Aflatoxins come from Aspergillus flavus."
+          ],
+          "exercises": [
+            {
+              "prompt": "A lichen is a partnership between a fungus and ________.",
+              "options": [
+                "a moss",
+                "a bacterium only",
+                "an alga",
+                "a fern"
+              ],
+              "correctIndex": 2,
+              "explanation": "The partner is an alga or cyanobacterium."
+            },
+            {
+              "prompt": "Penicillin is obtained from ________.",
+              "options": [
+                "Rhizopus",
+                "Claviceps",
+                "Agaricus",
+                "Penicillium"
+              ],
+              "correctIndex": 3,
+              "explanation": "Penicillium notatum and relatives make penicillin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plant-physiology",
+      "keyFormula": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂; Calvin cycle (stroma, Rubisco); light reactions (thylakoid)",
+      "intro": "This lesson explains the two stages of photosynthesis, how water travels up a plant, and how sugars are moved around.",
+      "sections": [
+        {
+          "id": "photosynthesis",
+          "title": "The two stages of photosynthesis",
+          "body": [
+            "Photosynthesis is **6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂**, powered by light. **Chlorophyll a** is the main pigment, with **magnesium** at its centre, and it absorbs mainly **blue and red** light; green is reflected.",
+            "The **light reactions** are in the **thylakoid membranes** (grana). They split water, release **O₂** and make **ATP and NADPH**. The **Calvin cycle** is in the **stroma**: **Rubisco** fixes CO₂ and the cycle uses ATP and NADPH to make sugar.",
+            "**C₄ plants** fix CO₂ first in mesophyll cells using **PEP carboxylase**. **CAM plants** open their stomata at night."
+          ],
+          "keyPoints": [
+            "Light reactions: thylakoid, make ATP, NADPH and O₂.",
+            "Calvin cycle: stroma, Rubisco fixes CO₂.",
+            "Chlorophyll a contains magnesium."
+          ],
+          "exercises": [
+            {
+              "prompt": "The Calvin cycle takes place in the ________.",
+              "options": [
+                "stroma",
+                "thylakoid membrane",
+                "mitochondrial matrix",
+                "cytoplasm only"
+              ],
+              "correctIndex": 0,
+              "explanation": "The stroma is the fluid around the grana."
+            },
+            {
+              "prompt": "The enzyme that fixes CO₂ in the Calvin cycle is ________.",
+              "options": [
+                "ATP synthase",
+                "Rubisco",
+                "amylase",
+                "catalase"
+              ],
+              "correctIndex": 1,
+              "explanation": "Rubisco attaches CO₂ to RuBP."
+            },
+            {
+              "prompt": "The oxygen released in photosynthesis comes from ________.",
+              "options": [
+                "carbon dioxide",
+                "glucose",
+                "water",
+                "ATP"
+              ],
+              "correctIndex": 2,
+              "explanation": "Water is split in the light reactions."
+            }
+          ],
+          "figure": {
+            "file": "bio102-photosynthesis.png",
+            "alt": "Light reactions in the thylakoid membranes pass ATP and NADPH to the Calvin cycle in the stroma, which returns ADP and NADP⁺.",
+            "caption": "Photosynthesis in the chloroplast"
+          }
+        },
+        {
+          "id": "water-transport",
+          "title": "How water moves up a plant",
+          "body": [
+            "Water enters **root hairs** and crosses the cortex by the **apoplast** (cell walls) and **symplast** (cytoplasm) routes. The **Casparian strip** in the **endodermis** blocks the apoplast route and forces water through the cell membranes.",
+            "Water rises in the **xylem** mainly because of **transpiration pull** (the **cohesion–tension** theory), helped by **root pressure** and **capillarity**. **Guard cells** open and close the **stomata**, and **potassium ions** drive the movement. **Guttation** is loss of liquid water through **hydathodes**."
+          ],
+          "keyPoints": [
+            "Casparian strip is in the endodermis.",
+            "Transpiration pull is the main force for the ascent of sap.",
+            "Guard cells and K⁺ control stomata."
+          ],
+          "exercises": [
+            {
+              "prompt": "The main force that lifts water up tall trees is ________.",
+              "options": [
+                "root pressure",
+                "guttation",
+                "active transport in phloem",
+                "transpiration pull"
+              ],
+              "correctIndex": 3,
+              "explanation": "Evaporation from leaves pulls a cohesive water column up the xylem."
+            },
+            {
+              "prompt": "The Casparian strip is found in the ________.",
+              "options": [
+                "endodermis",
+                "epidermis",
+                "phloem",
+                "palisade layer"
+              ],
+              "correctIndex": 0,
+              "explanation": "It is a waterproof band in the endodermal cell walls."
+            },
+            {
+              "prompt": "Guttation occurs through ________.",
+              "options": [
+                "lenticels",
+                "hydathodes",
+                "stomata only at noon",
+                "root caps"
+              ],
+              "correctIndex": 1,
+              "explanation": "Hydathodes at leaf margins exude water droplets."
+            }
+          ]
+        },
+        {
+          "id": "translocation",
+          "title": "Moving sugars, and dry-habitat plants",
+          "body": [
+            "**Phloem** (sieve tubes with companion cells) carries **sucrose** and amino acids, and flow can go in **both directions** in different tubes. The **pressure-flow hypothesis** explains this **translocation**.",
+            "**Xerophytes** save water with **sunken stomata**, thick cuticles and deep roots. **Hydrophytes** have large air spaces. **Lenticels** let woody stems exchange gases."
+          ],
+          "keyPoints": [
+            "Phloem moves sucrose by translocation (pressure flow).",
+            "Xerophytes: sunken stomata, deep roots.",
+            "Lenticels: gas exchange in woody stems."
+          ],
+          "exercises": [
+            {
+              "prompt": "Sugars are carried in plants mainly in the form of ________.",
+              "options": [
+                "glucose polymers (starch)",
+                "cellulose",
+                "sucrose",
+                "fructose polymers only"
+              ],
+              "correctIndex": 2,
+              "explanation": "Sucrose is the main transport sugar in phloem."
+            },
+            {
+              "prompt": "Sunken stomata are an adaptation of ________.",
+              "options": [
+                "hydrophytes",
+                "mosses in water",
+                "floating algae",
+                "xerophytes"
+              ],
+              "correctIndex": 3,
+              "explanation": "They reduce water loss in dry habitats."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plant-growth-development",
+      "keyFormula": "Auxin: elongation; GA: stem and germination; cytokinin: division; ABA: stress; ethylene: ripening",
+      "intro": "This lesson covers where plants grow, which hormone does what, and how plants respond to light, gravity, day length and cold.",
+      "sections": [
+        {
+          "id": "meristems",
+          "title": "Where and how plants grow",
+          "body": [
+            "Plant growth is **indeterminate**: it continues for life from **meristems**. **Apical meristems** give **primary growth** (length) and the **vascular cambium** gives **secondary growth** (girth). Growth over time follows an **S-shaped (sigmoid)** curve.",
+            "A root has these zones from the tip: **root cap** (protection), **zone of cell division**, **zone of elongation**, **zone of maturation**."
+          ],
+          "keyPoints": [
+            "Apical meristem: length. Vascular cambium: girth.",
+            "Root zones: cap, division, elongation, maturation."
+          ],
+          "exercises": [
+            {
+              "prompt": "Increase in the girth of a stem is called ________.",
+              "options": [
+                "secondary growth",
+                "primary growth",
+                "etiolation",
+                "vernalisation"
+              ],
+              "correctIndex": 0,
+              "explanation": "It comes from the vascular cambium."
+            },
+            {
+              "prompt": "The zone of a root that protects the tip is the ________.",
+              "options": [
+                "zone of maturation",
+                "root cap",
+                "zone of elongation",
+                "pericycle"
+              ],
+              "correctIndex": 1,
+              "explanation": "The root cap shields the growing tip as it pushes through soil."
+            }
+          ]
+        },
+        {
+          "id": "hormones",
+          "title": "Plant hormones",
+          "body": [
+            "**Auxin** causes cell elongation, phototropism and apical dominance. **Gibberellin** (first found in rice infected with *Gibberella*) promotes stem elongation and breaks seed dormancy. **Cytokinin** promotes cell division and delays leaf senescence. **Abscisic acid** closes stomata and keeps seeds dormant. **Ethylene** ripens fruit and causes senescence and abscission."
+          ],
+          "keyPoints": [
+            "Know one main job for each hormone.",
+            "ABA is the stress hormone.",
+            "Ethylene is a gas that ripens fruit."
+          ],
+          "exercises": [
+            {
+              "prompt": "The hormone that closes stomata during water stress is ________.",
+              "options": [
+                "auxin",
+                "cytokinin",
+                "abscisic acid",
+                "gibberellin"
+              ],
+              "correctIndex": 2,
+              "explanation": "ABA is the stress hormone."
+            },
+            {
+              "prompt": "A hormone that ripens fruit is ________.",
+              "options": [
+                "cytokinin",
+                "auxin",
+                "gibberellin",
+                "ethylene"
+              ],
+              "correctIndex": 3,
+              "explanation": "Ethylene is a gas that triggers ripening."
+            },
+            {
+              "prompt": "Delaying leaf senescence is a main effect of ________.",
+              "options": [
+                "cytokinin",
+                "ethylene",
+                "abscisic acid",
+                "gibberellin"
+              ],
+              "correctIndex": 0,
+              "explanation": "Cytokinins keep leaves green and promote cell division."
+            }
+          ],
+          "figure": {
+            "file": "bio102-hormones.png",
+            "alt": "Table of five plant hormones and their main effects.",
+            "caption": "Plant hormones at a glance"
+          }
+        },
+        {
+          "id": "responses",
+          "title": "Tropisms, day length and cold",
+          "body": [
+            "A **tropism** is directional growth towards or away from a stimulus (photo-, geo-, thigmo-, hydro-). Roots are **positively geotropic**; shoots are **negatively geotropic**. **Nastic** movements are not directional (for example *Mimosa*).",
+            "**Photoperiodism** is the response to day length, detected by **phytochrome**. Wheat is a **long-day** plant; soybean is a **short-day** plant. **Vernalisation** is flowering brought on by cold. **Etiolation** is pale, elongated growth in darkness."
+          ],
+          "keyPoints": [
+            "Roots: positive geotropism. Shoots: negative geotropism.",
+            "Phytochrome detects day length.",
+            "Vernalisation = cold-induced flowering."
+          ],
+          "exercises": [
+            {
+              "prompt": "Plant roots show ________.",
+              "options": [
+                "negative geotropism",
+                "positive geotropism",
+                "negative hydrotropism",
+                "positive phototropism"
+              ],
+              "correctIndex": 1,
+              "explanation": "Roots grow towards gravity."
+            },
+            {
+              "prompt": "Flowering induced by a period of cold is called ________.",
+              "options": [
+                "etiolation",
+                "guttation",
+                "vernalisation",
+                "abscission"
+              ],
+              "correctIndex": 2,
+              "explanation": "Winter cereals need this chilling."
+            },
+            {
+              "prompt": "The pigment that detects day length is ________.",
+              "options": [
+                "chlorophyll b",
+                "anthocyanin",
+                "carotene",
+                "phytochrome"
+              ],
+              "correctIndex": 3,
+              "explanation": "Phytochrome switches between two forms in red and far-red light."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plant-nutrients",
+      "keyFormula": "N, P, K primary; Ca, Mg, S secondary; Fe, Zn, B, Cu, Mo micronutrients",
+      "intro": "This lesson sorts plant mineral nutrients into groups, links each to its job and deficiency sign, and shows how legumes get nitrogen.",
+      "sections": [
+        {
+          "id": "groups-roles",
+          "title": "Macronutrients and micronutrients",
+          "body": [
+            "**Macronutrients** are needed in large amounts: **N, P, K** (primary) and **Ca, Mg, S** (secondary). **Micronutrients** (Fe, Zn, B, Cu, Mo) are needed in tiny amounts but are still essential.",
+            "Key roles: **nitrogen** in amino acids and chlorophyll; **phosphorus** in ATP and nucleic acids; **potassium** in enzymes and stomata; **calcium** in cell walls (**calcium pectate**); **magnesium** at the centre of **chlorophyll**; **sulphur** in cysteine and methionine; **iron** in cytochromes; **boron** in pollen tube growth; **molybdenum** in **nitrogenase** and nitrate reductase."
+          ],
+          "keyPoints": [
+            "Macro: N, P, K, Ca, Mg, S.",
+            "Mg is at the centre of chlorophyll.",
+            "Ca forms calcium pectate in cell walls."
+          ],
+          "exercises": [
+            {
+              "prompt": "The metal at the centre of a chlorophyll molecule is ________.",
+              "options": [
+                "magnesium",
+                "iron",
+                "calcium",
+                "potassium"
+              ],
+              "correctIndex": 0,
+              "explanation": "Chlorophyll has a magnesium ion in its porphyrin ring."
+            },
+            {
+              "prompt": "Calcium helps to build the ________.",
+              "options": [
+                "ribosome",
+                "middle lamella (as calcium pectate)",
+                "mitochondrial membrane",
+                "starch grain"
+              ],
+              "correctIndex": 1,
+              "explanation": "Calcium pectate binds neighbouring cell walls."
+            },
+            {
+              "prompt": "Which is a micronutrient?",
+              "options": [
+                "Nitrogen",
+                "Calcium",
+                "Boron",
+                "Sulphur"
+              ],
+              "correctIndex": 2,
+              "explanation": "Boron is needed in very small amounts."
+            }
+          ],
+          "figure": {
+            "file": "bio102-nutrients.png",
+            "alt": "Table of eight mineral nutrients with their role and deficiency sign.",
+            "caption": "Mineral nutrients, roles and deficiency signs"
+          }
+        },
+        {
+          "id": "nitrogen",
+          "title": "Nitrogen uptake and fixation",
+          "body": [
+            "Plants take up most of their nitrogen as **nitrate (NO₃⁻)**. **Legumes** have **root nodules** containing **Rhizobium** bacteria, which **fix atmospheric N₂** into ammonia using nitrogenase. **Molybdenum** is part of that enzyme, so a shortage harms nodulation."
+          ],
+          "keyPoints": [
+            "Nitrate is the main form of N taken up.",
+            "Rhizobium in root nodules fixes N₂.",
+            "Molybdenum is needed for nitrogenase."
+          ],
+          "exercises": [
+            {
+              "prompt": "Nitrogen-fixing bacteria in legume root nodules are ________.",
+              "options": [
+                "Nitrosomonas",
+                "Penicillium",
+                "Lactobacillus",
+                "Rhizobium"
+              ],
+              "correctIndex": 3,
+              "explanation": "Rhizobium lives in the nodules of legumes."
+            },
+            {
+              "prompt": "Plants absorb most nitrogen as ________.",
+              "options": [
+                "nitrate",
+                "nitrogen gas",
+                "nitrous oxide",
+                "urea only"
+              ],
+              "correctIndex": 0,
+              "explanation": "Soil nitrate is the main absorbed form."
+            }
+          ]
+        },
+        {
+          "id": "mobility",
+          "title": "Reading deficiency signs",
+          "body": [
+            "**Mobile** nutrients (N, P, K, Mg) are moved from old leaves to new growth, so deficiency shows first in **older leaves**. **Immobile** nutrients (Ca, Fe, B) stay put, so deficiency shows first in **young leaves** and growing tips.",
+            "Examples: **nitrogen** deficiency gives pale, yellow older leaves (**chlorosis**); **iron** deficiency gives yellow young leaves with green veins."
+          ],
+          "keyPoints": [
+            "Mobile nutrient shortage: older leaves first.",
+            "Immobile nutrient shortage: young leaves first."
+          ],
+          "exercises": [
+            {
+              "prompt": "Iron deficiency first shows in the ________.",
+              "options": [
+                "oldest leaves",
+                "young leaves",
+                "roots only",
+                "seeds only"
+              ],
+              "correctIndex": 1,
+              "explanation": "Iron is immobile in the plant."
+            },
+            {
+              "prompt": "Nitrogen deficiency first shows in the ________.",
+              "options": [
+                "youngest leaves",
+                "flowers only",
+                "older leaves",
+                "root cap"
+              ],
+              "correctIndex": 2,
+              "explanation": "Nitrogen is mobile and is moved to young growth."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "animal-kingdom",
+      "keyFormula": "Predator: eyes forward (depth); prey: eyes sideways (field of view)",
+      "intro": "This lesson compares plants and animals, explains why five kingdoms replaced two, and links body structures to what they do.",
+      "sections": [
+        {
+          "id": "kingdoms",
+          "title": "Five kingdoms, plants and animals",
+          "body": [
+            "The old two-kingdom system was replaced in the late 1960s by the **five-kingdom system**: **Monera, Protista, Plantae, Fungi, Animalia**. Organisms such as **Euglena**, which move and also photosynthesise, did not fit two kingdoms. **Archaea** is a **domain**, not one of the five kingdoms.",
+            "**Plants** have cellulose walls, store **starch**, and grow from **meristems** without a fixed final size. **Animals** have flexible membranes, store **glycogen** and grow to a **determinate** size. All animals have **Hox genes** that control body plan."
+          ],
+          "keyPoints": [
+            "Five kingdoms: Monera, Protista, Plantae, Fungi, Animalia.",
+            "Plants store starch; animals store glycogen.",
+            "Hox genes control body plan."
+          ],
+          "exercises": [
+            {
+              "prompt": "Euglena was hard to place in the two-kingdom system because it ________.",
+              "options": [
+                "has no cells",
+                "is a fungus",
+                "lives only in the sea",
+                "moves and also makes food by photosynthesis"
+              ],
+              "correctIndex": 3,
+              "explanation": "It has traits of both plants and animals."
+            },
+            {
+              "prompt": "Animals store carbohydrate mainly as ________.",
+              "options": [
+                "glycogen",
+                "starch",
+                "cellulose",
+                "chitin"
+              ],
+              "correctIndex": 0,
+              "explanation": "Plants store starch."
+            },
+            {
+              "prompt": "Genes that control the body plan of animals are called ________ genes.",
+              "options": [
+                "Rhizo",
+                "Hox",
+                "Meristem",
+                "Sex"
+              ],
+              "correctIndex": 1,
+              "explanation": "Hox genes lay out the head-to-tail body plan."
+            }
+          ]
+        },
+        {
+          "id": "structure-function",
+          "title": "Structures and what they do",
+          "body": [
+            "**Amphibian skin** is moist for gas exchange. **Reptile scales** prevent water loss. **Feathers** give flight, insulation and display. **Chitin** forms the exoskeleton of arthropods. **Bird wings** are modified forelimbs; **bat wings** are skin stretched over long finger bones. Marine mammals have **flippers**.",
+            "**Herbivores** have flat grinding teeth. Mouthparts follow diet: butterflies **suck**, beetles **chew**, mosquitoes **pierce and suck**."
+          ],
+          "keyPoints": [
+            "Moist skin: amphibian gas exchange.",
+            "Scales: stop water loss in reptiles.",
+            "Mouthpart shape follows diet."
+          ],
+          "exercises": [
+            {
+              "prompt": "Reptile scales mainly help to ________.",
+              "options": [
+                "absorb oxygen",
+                "produce milk",
+                "reduce water loss",
+                "hold the young"
+              ],
+              "correctIndex": 2,
+              "explanation": "Dry scaly skin prevents dehydration on land."
+            },
+            {
+              "prompt": "The exoskeleton of arthropods is made of ________.",
+              "options": [
+                "keratin",
+                "cellulose",
+                "calcium phosphate only",
+                "chitin"
+              ],
+              "correctIndex": 3,
+              "explanation": "Chitin is a tough polysaccharide."
+            },
+            {
+              "prompt": "A mosquito feeds by ________.",
+              "options": [
+                "piercing and sucking",
+                "chewing",
+                "filtering",
+                "licking only"
+              ],
+              "correctIndex": 0,
+              "explanation": "Its mouthparts form a needle-like tube."
+            }
+          ]
+        },
+        {
+          "id": "senses",
+          "title": "Eyes, ears and defence",
+          "body": [
+            "**Forward-facing eyes** give **overlapping fields** and **depth perception**, which suits **predators**. **Side-facing eyes** give a **wide field of view**, which suits **prey**. **Bats** use **echolocation**. **Owls** have **asymmetrical ears** to locate sound. **Hedgehogs** and **porcupines** have defensive quills; **cacti** have spines."
+          ],
+          "keyPoints": [
+            "Eyes forward: depth. Eyes sideways: wide view.",
+            "Bats: echolocation."
+          ],
+          "exercises": [
+            {
+              "prompt": "Eyes on the sides of the head give a ________.",
+              "options": [
+                "strong depth perception",
+                "wide field of view",
+                "narrow field only",
+                "better hearing"
+              ],
+              "correctIndex": 1,
+              "explanation": "This helps prey spot danger from many directions."
+            },
+            {
+              "prompt": "Bats find prey in the dark using ________.",
+              "options": [
+                "infrared vision",
+                "electric fields",
+                "echolocation",
+                "taste receptors"
+              ],
+              "correctIndex": 2,
+              "explanation": "They emit sound and listen for echoes."
+            }
+          ],
+          "figure": {
+            "file": "bio102-eye-position.png",
+            "alt": "Top view of two heads: a predator with forward-facing eyes and overlapping fields, and a prey animal with side-facing eyes and wide fields.",
+            "caption": "Eye position and field of view"
+          }
+        }
+      ]
+    },
+    {
+      "id": "viruses",
+      "keyFormula": "Baltimore: I dsDNA, II ssDNA, III dsRNA, IV +ssRNA, V −ssRNA, VI retro, VII DNA via RNA",
+      "intro": "This lesson explains what a virus is made of, how viruses are detected and grown, and how they are classified.",
+      "sections": [
+        {
+          "id": "structure",
+          "title": "What a virus is",
+          "body": [
+            "Viruses are **non-cellular obligate intracellular parasites**: they cannot make energy or proteins on their own. They have **no nucleus, ribosomes or mitochondria**. Most are **20–300 nm** across, so an **electron microscope** is needed to see them.",
+            "A complete particle is a **virion**: nucleic acid inside a protein **capsid** made of **capsomeres** (helical, icosahedral or complex). **Naked** viruses have only a capsid. **Enveloped** viruses also carry a **lipid envelope** taken from the host cell, with **glycoproteins** for attachment. **RNA viruses mutate fast** because RNA copying lacks proofreading."
+          ],
+          "keyPoints": [
+            "A virion = nucleic acid + capsid (+ envelope).",
+            "Obligate intracellular parasites; seen only with an electron microscope.",
+            "RNA viruses mutate fast."
+          ],
+          "exercises": [
+            {
+              "prompt": "The protein coat of a virus is called the ________.",
+              "options": [
+                "envelope",
+                "capsomere only",
+                "plasmid",
+                "capsid"
+              ],
+              "correctIndex": 3,
+              "explanation": "Capsids are built from many capsomeres."
+            },
+            {
+              "prompt": "A complete virus particle is called a ________.",
+              "options": [
+                "virion",
+                "viroid",
+                "prion",
+                "plasmid"
+              ],
+              "correctIndex": 0,
+              "explanation": "A virion is the whole infectious particle."
+            },
+            {
+              "prompt": "Viruses are called obligate parasites because they ________.",
+              "options": [
+                "feed on dead matter",
+                "can multiply only inside living host cells",
+                "make their own ATP",
+                "have a nucleus"
+              ],
+              "correctIndex": 1,
+              "explanation": "They depend on host machinery."
+            }
+          ]
+        },
+        {
+          "id": "detection",
+          "title": "Growing and detecting viruses",
+          "body": [
+            "In **cell culture** many viruses cause a **cytopathic effect**, for example **syncytia** (fused, multinucleated cells). **ELISA** detects viral antigens or antibodies. **PCR** amplifies DNA; **RT-PCR** first copies RNA into **cDNA**. **Haemagglutination** (red blood cell clumping) is used for influenza and measles."
+          ],
+          "keyPoints": [
+            "RT-PCR is used for RNA viruses.",
+            "ELISA detects antigens or antibodies."
+          ],
+          "exercises": [
+            {
+              "prompt": "RT-PCR is used to detect ________.",
+              "options": [
+                "only DNA viruses",
+                "proteins directly",
+                "RNA viruses (RNA is first copied into cDNA)",
+                "lipid envelopes"
+              ],
+              "correctIndex": 2,
+              "explanation": "Reverse transcriptase makes cDNA first."
+            },
+            {
+              "prompt": "Fused multinucleated cells in culture are called ________.",
+              "options": [
+                "plaques",
+                "virions",
+                "capsomeres",
+                "syncytia"
+              ],
+              "correctIndex": 3,
+              "explanation": "They are a typical cytopathic effect."
+            }
+          ]
+        },
+        {
+          "id": "classification",
+          "title": "Classifying viruses",
+          "body": [
+            "The **ICTV** names virus groups: order names end in **-virales** and family names in **-viridae**. The **Baltimore system** groups viruses by how they make mRNA: **I** dsDNA, **II** ssDNA, **III** dsRNA, **IV** +ssRNA (genome acts as mRNA; coronaviruses), **V** −ssRNA (influenza), **VI** retroviruses (HIV, using **reverse transcriptase**), **VII** gapped dsDNA copied through RNA (hepatitis B).",
+            "By host, viruses are **bacteriophages**, plant viruses (TMV), animal viruses and **mycoviruses** (fungi). **Zoonotic spillover** is the jump from animals to humans."
+          ],
+          "keyPoints": [
+            "Baltimore classes I–VII.",
+            "Class IV genome can act directly as mRNA.",
+            "HIV is class VI."
+          ],
+          "exercises": [
+            {
+              "prompt": "HIV belongs to Baltimore class ________.",
+              "options": [
+                "VI",
+                "IV",
+                "II",
+                "VII"
+              ],
+              "correctIndex": 0,
+              "explanation": "Retroviruses use reverse transcriptase."
+            },
+            {
+              "prompt": "Viruses that infect bacteria are called ________.",
+              "options": [
+                "mycoviruses",
+                "bacteriophages",
+                "viroids",
+                "prions"
+              ],
+              "correctIndex": 1,
+              "explanation": "Phage means bacteria-eater."
+            },
+            {
+              "prompt": "Family names of viruses end in ________.",
+              "options": [
+                "-virales",
+                "-virus only",
+                "-viridae",
+                "-aceae"
+              ],
+              "correctIndex": 2,
+              "explanation": "Orders end in -virales."
+            }
+          ],
+          "figure": {
+            "file": "bio102-baltimore.png",
+            "alt": "Seven rows, classes I to VII, each showing a genome type with an arrow to mRNA and an example virus.",
+            "caption": "Baltimore classification"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ecological-adaptations",
+      "keyFormula": "Morphological / physiological / behavioural adaptations",
+      "intro": "This lesson shows how animals fit their habitats through body form, body chemistry and behaviour.",
+      "sections": [
+        {
+          "id": "camouflage-mimicry",
+          "title": "Camouflage, warning colours and mimicry",
+          "body": [
+            "An **adaptation** helps an organism survive and reproduce in its habitat. **Camouflage** types: **background matching** (the peppered moth; industrial melanism), **disruptive coloration** (zebra stripes), **countershading** (dark above, light below) and **masquerade** (stick insect).",
+            "In **Batesian mimicry** a **harmless** species copies a harmful one: the **viceroy** copies the toxic **monarch**. In **Müllerian mimicry** several **harmful** species share warning colours."
+          ],
+          "keyPoints": [
+            "Camouflage: matching, disruptive, countershading, masquerade.",
+            "Batesian: harmless mimics harmful.",
+            "Müllerian: harmful species share a warning pattern."
+          ],
+          "exercises": [
+            {
+              "prompt": "A harmless species that copies a harmful one shows ________ mimicry.",
+              "options": [
+                "Müllerian",
+                "Mertensian",
+                "Darwinian",
+                "Batesian"
+              ],
+              "correctIndex": 3,
+              "explanation": "The viceroy butterfly imitates the monarch."
+            },
+            {
+              "prompt": "Zebra stripes are an example of ________.",
+              "options": [
+                "disruptive coloration",
+                "countershading",
+                "masquerade",
+                "thanatosis"
+              ],
+              "correctIndex": 0,
+              "explanation": "Stripes break up the animal's outline."
+            },
+            {
+              "prompt": "Dark back and light belly is called ________.",
+              "options": [
+                "masquerade",
+                "countershading",
+                "Batesian mimicry",
+                "warning coloration"
+              ],
+              "correctIndex": 1,
+              "explanation": "It evens out shadow so the body looks flat."
+            }
+          ],
+          "figure": {
+            "file": "bio102-mimicry.png",
+            "alt": "Two boxes explaining Batesian mimicry and Müllerian mimicry with an example.",
+            "caption": "Batesian and Müllerian mimicry"
+          }
+        },
+        {
+          "id": "form-size",
+          "title": "Body form and size",
+          "body": [
+            "**Surface-area-to-volume ratio:** small animals such as **shrews** have a high ratio, lose heat quickly and must eat often. Large animals such as elephants have a low ratio and lose heat slowly. **Streamlined bodies** reduce drag in water. **Gliding skin flaps** help flying squirrels. Armour and spines protect: **pangolin** keratin scales, **sea urchin** spines."
+          ],
+          "keyPoints": [
+            "Small body: high SA:V, fast heat loss.",
+            "Streamlined body reduces drag."
+          ],
+          "exercises": [
+            {
+              "prompt": "A shrew must eat almost constantly because it has a ________.",
+              "options": [
+                "low metabolic rate",
+                "thick fat layer",
+                "high surface-area-to-volume ratio",
+                "large body mass"
+              ],
+              "correctIndex": 2,
+              "explanation": "Heat escapes quickly from a small body."
+            },
+            {
+              "prompt": "Pangolin scales are made of ________.",
+              "options": [
+                "chitin",
+                "bone only",
+                "cellulose",
+                "keratin"
+              ],
+              "correctIndex": 3,
+              "explanation": "Keratin is the protein in hair and nails."
+            }
+          ]
+        },
+        {
+          "id": "physiology-behaviour",
+          "title": "Physiological and behavioural adaptations",
+          "body": [
+            "**Physiological:** **countercurrent heat exchange** in penguin feet; **osmoregulation** with the shark rectal gland; **myoglobin** in diving mammals; **estivation** in lungfish; **camel humps** store fat for energy. **Kangaroo rats** make very concentrated urine.",
+            "**Behavioural:** **migration** (monarch butterflies, wildebeest), **thanatosis** (the opossum \"plays dead\"), **basking**, courtship, and **altruism** such as meerkat sentinels."
+          ],
+          "keyPoints": [
+            "Countercurrent exchange conserves heat.",
+            "Camel hump stores fat, not water.",
+            "Thanatosis = playing dead."
+          ],
+          "exercises": [
+            {
+              "prompt": "A camel's hump stores ________.",
+              "options": [
+                "fat",
+                "water",
+                "air",
+                "blood"
+              ],
+              "correctIndex": 0,
+              "explanation": "The fat is an energy reserve."
+            },
+            {
+              "prompt": "\"Playing dead\" to escape a predator is called ________.",
+              "options": [
+                "estivation",
+                "thanatosis",
+                "hibernation",
+                "masquerade"
+              ],
+              "correctIndex": 1,
+              "explanation": "The opossum is a classic example."
+            },
+            {
+              "prompt": "Estivation is dormancy during ________.",
+              "options": [
+                "cold winters",
+                "breeding",
+                "hot dry periods",
+                "migration"
+              ],
+              "correctIndex": 2,
+              "explanation": "Lungfish estivate in a mucus cocoon."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "respiration-excretion-digestion",
+      "keyFormula": "Birds: crop → proventriculus → gizzard; uric acid, no bladder",
+      "intro": "This lesson compares how vertebrates breathe, remove nitrogen waste and digest food.",
+      "sections": [
+        {
+          "id": "respiration",
+          "title": "Breathing in vertebrates",
+          "body": [
+            "**Fish** use **gills**: filaments full of blood vessels, covered by an **operculum** in bony fish. **Amphibian** larvae use gills; adults use **lungs and skin**. **Birds** have small rigid lungs with **air sacs**, no diaphragm and **one-way airflow**, and gas exchange happens in **air capillaries**. In **mammals** the first gas-exchange site is the **respiratory bronchiole**."
+          ],
+          "keyPoints": [
+            "Bird lungs: air sacs, one-way flow, air capillaries.",
+            "Mammals: gas exchange begins in respiratory bronchioles."
+          ],
+          "exercises": [
+            {
+              "prompt": "Gas exchange in a bird lung occurs in the ________.",
+              "options": [
+                "air sacs",
+                "trachea",
+                "bronchi",
+                "air capillaries"
+              ],
+              "correctIndex": 3,
+              "explanation": "The air sacs store and move air; they do not exchange gases."
+            },
+            {
+              "prompt": "Adult amphibians breathe with lungs and ________.",
+              "options": [
+                "skin",
+                "gills only",
+                "book lungs",
+                "spiracles"
+              ],
+              "correctIndex": 0,
+              "explanation": "Moist skin exchanges gas."
+            }
+          ]
+        },
+        {
+          "id": "excretion",
+          "title": "Nitrogenous waste",
+          "body": [
+            "**Aquatic animals** (most fish, tadpoles) lose **ammonia**, which is very toxic but dissolves easily. **Mammals and adult amphibians** excrete **urea**. **Birds and terrestrial reptiles** excrete **uric acid**, a semi-solid that saves water; birds have **no urinary bladder**. Marine reptiles and birds have **salt glands**. Mammalian kidneys have about a million **nephrons**; **filtration** happens in the **glomerulus**."
+          ],
+          "keyPoints": [
+            "Ammonia: aquatic. Urea: mammals. Uric acid: birds and land reptiles.",
+            "Birds have no urinary bladder."
+          ],
+          "exercises": [
+            {
+              "prompt": "The main nitrogenous waste of birds is ________.",
+              "options": [
+                "ammonia",
+                "uric acid",
+                "urea",
+                "creatinine"
+              ],
+              "correctIndex": 1,
+              "explanation": "Uric acid is excreted as a paste and saves water."
+            },
+            {
+              "prompt": "Filtration in the mammalian nephron occurs in the ________.",
+              "options": [
+                "loop of Henle",
+                "collecting duct",
+                "glomerulus",
+                "bladder"
+              ],
+              "correctIndex": 2,
+              "explanation": "Blood is filtered through the glomerulus into Bowman's capsule."
+            },
+            {
+              "prompt": "Which animal excretes mostly ammonia?",
+              "options": [
+                "A bird",
+                "A snake",
+                "A lizard",
+                "A bony fish"
+              ],
+              "correctIndex": 3,
+              "explanation": "Water around the fish washes ammonia away."
+            }
+          ]
+        },
+        {
+          "id": "digestion",
+          "title": "Digestion in vertebrates",
+          "body": [
+            "A bird's gut runs: **mouth (no teeth) → crop (stores food) → proventriculus (secretes enzymes and acid) → gizzard (grinds with grit) → intestine → cloaca**. **Sharks** have a **spiral valve** in the intestine. **Herbivorous mammals** such as cattle use microbes in fermentation chambers like the **rumen**."
+          ],
+          "keyPoints": [
+            "Bird: crop stores, proventriculus digests, gizzard grinds.",
+            "Spiral valve in sharks."
+          ],
+          "exercises": [
+            {
+              "prompt": "In birds, food is ground up in the ________.",
+              "options": [
+                "gizzard",
+                "crop",
+                "proventriculus",
+                "cloaca"
+              ],
+              "correctIndex": 0,
+              "explanation": "The gizzard has strong muscle and swallowed grit."
+            },
+            {
+              "prompt": "The part of a bird's gut that stores food is the ________.",
+              "options": [
+                "gizzard",
+                "crop",
+                "proventriculus",
+                "caecum"
+              ],
+              "correctIndex": 1,
+              "explanation": "The crop is a storage pouch in the oesophagus."
+            }
+          ],
+          "figure": {
+            "file": "bio102-bird-gut.png",
+            "alt": "Six boxes in order: mouth, crop, proventriculus, gizzard, intestine, cloaca.",
+            "caption": "Digestive tract of a bird"
+          }
+        }
+      ]
+    },
+    {
+      "id": "circulation-reproduction",
+      "keyFormula": "Heart chambers: fish 2, amphibian 3, reptile 3 (croc 4), bird 4, mammal 4",
+      "intro": "This lesson compares vertebrate hearts and then the ways animals reproduce.",
+      "sections": [
+        {
+          "id": "hearts",
+          "title": "Vertebrate hearts",
+          "body": [
+            "Vertebrates have **closed circulation**. **Fish** have a **two-chambered** heart (one atrium, one ventricle) with a single circuit. **Amphibians** have **three** chambers (two atria, one ventricle). **Most reptiles** have three chambers with a partial septum; **crocodilians** have **four**, and the **foramen of Panizza** links the two aortic roots. **Birds and mammals** have **four chambers** and **double circulation**."
+          ],
+          "keyPoints": [
+            "Fish 2, amphibians 3, most reptiles 3, crocodiles 4, birds 4, mammals 4.",
+            "Double circulation: pulmonary and systemic circuits."
+          ],
+          "exercises": [
+            {
+              "prompt": "The heart of a fish has ________ chambers.",
+              "options": [
+                "3",
+                "4",
+                "2",
+                "5"
+              ],
+              "correctIndex": 2,
+              "explanation": "One atrium and one ventricle."
+            },
+            {
+              "prompt": "Among reptiles, the four-chambered heart is found in ________.",
+              "options": [
+                "lizards",
+                "snakes",
+                "turtles",
+                "crocodiles"
+              ],
+              "correctIndex": 3,
+              "explanation": "Crocodilians have a complete ventricular septum."
+            },
+            {
+              "prompt": "The foramen of Panizza connects the ________.",
+              "options": [
+                "two aortic roots in crocodilians",
+                "two atria in birds",
+                "lungs and skin",
+                "kidney and bladder"
+              ],
+              "correctIndex": 0,
+              "explanation": "It lets blood pass between the left and right aortic roots."
+            }
+          ],
+          "figure": {
+            "file": "bio102-hearts.png",
+            "alt": "Four heart diagrams: fish with 2 chambers, amphibian and most reptiles with 3, and bird, mammal and crocodile with 4.",
+            "caption": "Heart chambers in vertebrates"
+          }
+        },
+        {
+          "id": "modes",
+          "title": "Ways of giving birth",
+          "body": [
+            "**Oviparity:** eggs are laid and the embryo feeds on **yolk** (most birds, many reptiles and fish). **Ovoviviparity:** eggs are kept inside the mother until they hatch, and the young are nourished by yolk. **Viviparity:** the embryo develops inside the mother and is **nourished by her**, with live birth (most mammals)."
+          ],
+          "keyPoints": [
+            "Oviparity: eggs laid.",
+            "Ovoviviparity: eggs hatch inside, yolk-fed.",
+            "Viviparity: live birth, maternal nourishment."
+          ],
+          "exercises": [
+            {
+              "prompt": "Eggs that develop and hatch inside the mother, fed by yolk, show ________.",
+              "options": [
+                "oviparity",
+                "ovoviviparity",
+                "viviparity",
+                "parthenogenesis"
+              ],
+              "correctIndex": 1,
+              "explanation": "No placental feeding is involved."
+            },
+            {
+              "prompt": "Most mammals are ________.",
+              "options": [
+                "oviparous",
+                "ovoviviparous",
+                "viviparous",
+                "budding"
+              ],
+              "correctIndex": 2,
+              "explanation": "Embryos are nourished by the mother."
+            }
+          ]
+        },
+        {
+          "id": "asexual-fertilisation",
+          "title": "Asexual reproduction and fertilisation",
+          "body": [
+            "**Asexual methods:** **binary fission**, **budding** (*Hydra*), **fragmentation** (sea star) and **parthenogenesis** (bees, ants). **Fertilisation** is **external** in most fish and frogs, and **internal** in salamanders, caecilians, reptiles, birds and mammals. The **cloaca** is the common opening in non-mammalian vertebrates."
+          ],
+          "keyPoints": [
+            "Budding: Hydra. Fragmentation: sea star. Parthenogenesis: bees and ants.",
+            "Frogs fertilise externally."
+          ],
+          "exercises": [
+            {
+              "prompt": "Hydra reproduces asexually by ________.",
+              "options": [
+                "fragmentation",
+                "parthenogenesis",
+                "binary fission",
+                "budding"
+              ],
+              "correctIndex": 3,
+              "explanation": "A bud grows on the body wall and separates."
+            },
+            {
+              "prompt": "Fertilisation in frogs is ________.",
+              "options": [
+                "external",
+                "internal in the oviduct",
+                "by hemipenes",
+                "through a placenta"
+              ],
+              "correctIndex": 0,
+              "explanation": "Eggs and sperm are released into water."
+            },
+            {
+              "prompt": "Development of an egg without fertilisation is called ________.",
+              "options": [
+                "budding",
+                "parthenogenesis",
+                "fragmentation",
+                "regeneration"
+              ],
+              "correctIndex": 1,
+              "explanation": "Male bees develop this way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fertilisation-and-early-development",
+      "keyFormula": "Fertilisation: acrosome reaction → cortical reaction → fertilisation membrane",
+      "intro": "This lesson defines growth and development, then follows what happens when a sperm meets an egg.",
+      "sections": [
+        {
+          "id": "growth-dev",
+          "title": "Growth, development and metamorphosis",
+          "body": [
+            "**Growth** is an increase in size, mass or volume, by more cells (**hyperplasia**) or bigger cells (**hypertrophy**). **Development** is the progressive change in structure and function. **Metamorphosis** is a change of form: **complete** (egg, larva, pupa, adult; beetles) or **incomplete** (egg, nymph, adult; grasshoppers). Life stages are **embryonic, juvenile and adult**."
+          ],
+          "keyPoints": [
+            "Growth: hyperplasia or hypertrophy.",
+            "Complete metamorphosis has a pupa; incomplete has a nymph."
+          ],
+          "exercises": [
+            {
+              "prompt": "An increase in cell number is called ________.",
+              "options": [
+                "hypertrophy",
+                "metamorphosis",
+                "hyperplasia",
+                "differentiation"
+              ],
+              "correctIndex": 2,
+              "explanation": "Hypertrophy is an increase in cell size."
+            },
+            {
+              "prompt": "A grasshopper develops through egg, ________, adult.",
+              "options": [
+                "larva",
+                "pupa",
+                "tadpole",
+                "nymph"
+              ],
+              "correctIndex": 3,
+              "explanation": "It has incomplete metamorphosis with no pupal stage."
+            }
+          ]
+        },
+        {
+          "id": "fertilisation",
+          "title": "What happens at fertilisation",
+          "body": [
+            "Fertilisation restores the **diploid number** and **activates the egg**. In the sea urchin the sperm head touches the **vitelline membrane** and the **acrosome bursts**, releasing **sperm lysin** that softens the membrane. After the sperm enters, the **cortical reaction** raises the vitelline membrane into the **fertilisation membrane**, which blocks extra sperm (**block to polyspermy**). The sperm tail is shed and the two nuclei fuse to give the **zygote**."
+          ],
+          "keyPoints": [
+            "Acrosome reaction first, then entry, then cortical reaction.",
+            "Fertilisation membrane blocks polyspermy."
+          ],
+          "exercises": [
+            {
+              "prompt": "The enzyme released by the acrosome to penetrate the egg coat is ________.",
+              "options": [
+                "sperm lysin",
+                "amylase",
+                "pepsin",
+                "acrosin only in plants"
+              ],
+              "correctIndex": 0,
+              "explanation": "It dissolves a path through the vitelline membrane."
+            },
+            {
+              "prompt": "The fertilisation membrane prevents ________.",
+              "options": [
+                "parthenogenesis",
+                "polyspermy",
+                "cleavage",
+                "metamorphosis"
+              ],
+              "correctIndex": 1,
+              "explanation": "It stops more than one sperm entering."
+            },
+            {
+              "prompt": "Fertilisation restores the ________ number of chromosomes.",
+              "options": [
+                "haploid",
+                "triploid",
+                "diploid",
+                "monoploid"
+              ],
+              "correctIndex": 2,
+              "explanation": "Two haploid gametes make a diploid zygote."
+            }
+          ],
+          "figure": {
+            "file": "bio102-fertilisation.png",
+            "alt": "Five boxes in order: sperm reaches egg coat, acrosome reaction, sperm head enters, cortical reaction forms fertilisation membrane, nuclei fuse.",
+            "caption": "Sequence of fertilisation"
+          }
+        },
+        {
+          "id": "capacitation",
+          "title": "Capacitation in mammals",
+          "body": [
+            "Human sperm must spend about **7 hours** in the female tract before they can fertilise an egg. This is **capacitation**: **glycoproteins and plasma proteins are removed** from the sperm surface and the membrane becomes more permeable to **Ca²⁺**. This boosts tail beating and makes the **acrosome reaction** possible."
+          ],
+          "keyPoints": [
+            "Capacitation takes about 7 hours in humans.",
+            "Ca²⁺ permeability rises."
+          ],
+          "exercises": [
+            {
+              "prompt": "Capacitation of human sperm occurs in the ________.",
+              "options": [
+                "testis",
+                "epididymis only",
+                "seminal vesicle",
+                "female reproductive tract"
+              ],
+              "correctIndex": 3,
+              "explanation": "Sperm are made ready for fertilisation there."
+            },
+            {
+              "prompt": "During capacitation, membrane permeability increases to ________.",
+              "options": [
+                "calcium ions",
+                "sodium chloride",
+                "glucose",
+                "haemoglobin"
+              ],
+              "correctIndex": 0,
+              "explanation": "Ca²⁺ entry boosts tail beating."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cleavage-and-organogenesis",
+      "keyFormula": "Cleavage → morula → blastula → gastrula → organs; 3 germ layers",
+      "intro": "This lesson follows the zygote through cleavage and gastrulation to the three germ layers and what each becomes, then looks at growth after birth.",
+      "sections": [
+        {
+          "id": "cleavage",
+          "title": "Cleavage and the effect of yolk",
+          "body": [
+            "**Cleavage** is rapid mitosis of the zygote **without growth**. It produces **blastomeres**, then a solid **morula**, then a hollow **blastula** with a cavity, the **blastocoel**. **Gastrulation** forms the **gastrula** with the germ layers, and **organogenesis** follows.",
+            "**Yolk** controls cleavage. **Isolecithal** eggs (little, even yolk; mammals, sea stars, amphioxus) cleave **completely and equally** (holoblastic). **Telolecithal** eggs (yolk at one pole) cleave unequally into **micromeres and macromeres**. **Centrolecithal** eggs (arthropods) have central yolk. Heavy yolk gives **meroblastic** cleavage, confined to the animal pole."
+          ],
+          "keyPoints": [
+            "Cleavage: mitosis with no growth.",
+            "Isolecithal: equal holoblastic.",
+            "Heavy yolk: meroblastic."
+          ],
+          "exercises": [
+            {
+              "prompt": "A solid ball of cells formed by cleavage is the ________.",
+              "options": [
+                "blastula",
+                "morula",
+                "gastrula",
+                "zygote"
+              ],
+              "correctIndex": 1,
+              "explanation": "The blastula is the hollow stage that follows."
+            },
+            {
+              "prompt": "Eggs with little, evenly spread yolk are ________.",
+              "options": [
+                "telolecithal",
+                "centrolecithal",
+                "isolecithal",
+                "megalecithal"
+              ],
+              "correctIndex": 2,
+              "explanation": "They undergo equal holoblastic cleavage."
+            },
+            {
+              "prompt": "The fluid-filled cavity of the blastula is the ________.",
+              "options": [
+                "archenteron",
+                "coelom",
+                "lumen of the gut",
+                "blastocoel"
+              ],
+              "correctIndex": 3,
+              "explanation": "It is inside the ring of blastoderm cells."
+            }
+          ]
+        },
+        {
+          "id": "germ-layers",
+          "title": "The three germ layers",
+          "body": [
+            "**Diploblastic** animals have two germ layers; **triploblastic** animals have three. **Ectoderm** forms the epidermis, hair, nails, glands and the **nervous system** (from the neural tube). **Endoderm** forms the lining of the digestive tract and associated organs. **Mesoderm** forms muscle, bone, the heart, kidneys and gonads. Mesoderm is divided into **epimere** (somites: sclerotome → vertebrae, dermatome → dermis, myotome → muscle), **mesomere** (kidneys and gonads) and **hypomere** (the coelom lining)."
+          ],
+          "keyPoints": [
+            "Ectoderm: skin and nervous system.",
+            "Mesoderm: muscle, bone, kidneys, heart.",
+            "Endoderm: gut lining."
+          ],
+          "exercises": [
+            {
+              "prompt": "The nervous system arises from the ________.",
+              "options": [
+                "ectoderm",
+                "endoderm",
+                "mesoderm",
+                "blastocoel"
+              ],
+              "correctIndex": 0,
+              "explanation": "The neural tube is an ectoderm derivative."
+            },
+            {
+              "prompt": "The lining of the gut comes from the ________.",
+              "options": [
+                "ectoderm",
+                "endoderm",
+                "mesoderm",
+                "epidermis"
+              ],
+              "correctIndex": 1,
+              "explanation": "Endoderm also forms the liver and lungs' lining."
+            },
+            {
+              "prompt": "Somite myotomes form ________.",
+              "options": [
+                "vertebrae",
+                "dermis",
+                "skeletal muscle",
+                "kidney tubules"
+              ],
+              "correctIndex": 2,
+              "explanation": "Sclerotome gives vertebrae and dermatome gives dermis."
+            }
+          ],
+          "figure": {
+            "file": "bio102-germ-layers.png",
+            "alt": "Four stages from zygote to gastrula, and three boxes listing what ectoderm, mesoderm and endoderm become.",
+            "caption": "Zygote to germ layers"
+          }
+        },
+        {
+          "id": "postnatal",
+          "title": "Growth after birth",
+          "body": [
+            "**Postnatal stages:** **neonatal** (first 4 weeks), **infancy** (to 12 months), **juvenile** and **adult**. **Determinate growth** stops at maturity (mammals, birds, insects). **Indeterminate growth** continues for life (fish, reptiles, amphibians, and plants)."
+          ],
+          "keyPoints": [
+            "Neonatal: first 4 weeks.",
+            "Determinate: mammals, birds, insects."
+          ],
+          "exercises": [
+            {
+              "prompt": "The neonatal period lasts for the first ________ of life.",
+              "options": [
+                "12 months",
+                "1 week",
+                "6 months",
+                "4 weeks"
+              ],
+              "correctIndex": 3,
+              "explanation": "Infancy runs to 12 months."
+            },
+            {
+              "prompt": "An animal with determinate growth is a ________.",
+              "options": [
+                "mammal",
+                "fish",
+                "reptile",
+                "plant"
+              ],
+              "correctIndex": 0,
+              "explanation": "Mammals stop growing at maturity."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

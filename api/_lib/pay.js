@@ -6,7 +6,7 @@
 //  - The webhook is only a nudge ("go and check this reference"); nothing in it is trusted.
 //  - Each reference can unlock a student only once (checked inside a database transaction).
 
-import { AdminError } from './logic.js'
+import { AdminError, creditFirstPayment } from './logic.js'
 
 export const DEFAULT_DAYS = 150 // one semester, about five months
 const REFERENCE = /^[A-Za-z0-9_.-]{8,100}$/
@@ -105,6 +105,13 @@ export async function fulfil({ db, paystack, clock = () => new Date() }, referen
     } catch {
       /* the unlock already happened; a missing log line must not undo it */
     }
+  }
+  // The student's promoter (if any) earns their commission on this first real payment. Idempotent, and retried on
+  // every later call for the same reference, so one failed attempt can never lose it.
+  try {
+    await creditFirstPayment(db, md.uid, reference, clock().toISOString())
+  } catch {
+    /* the unlock already happened; the commission is retried the next time this reference is checked */
   }
   return { status: result.status, planUntil: result.planUntil }
 }

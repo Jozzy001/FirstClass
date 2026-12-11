@@ -1,0 +1,2250 @@
+{
+ "courseCode": "CHM102",
+ "topics": [
+  {
+   "id": "carbon-separation",
+   "intro": "This lesson explains why carbon forms so many compounds, how organic compounds are grouped, and how chemists separate and purify them.",
+   "keyFormula": "Catenation + tetravalency; simple, fractional, vacuum and steam distillation; recrystallisation; chromatography (stationary and mobile phase)",
+   "sections": [
+    {
+     "id": "why-carbon",
+     "title": "Why carbon forms so many compounds",
+     "body": [
+      "Carbon makes millions of compounds because of two properties working together.",
+      "**Catenation** is the ability of carbon atoms to join one another by strong covalent bonds, forming long **chains** or **rings**.",
+      "**Tetravalency** means carbon forms **4 bonds**. These can be single, double or triple bonds, so the same atoms can be arranged in many ways."
+     ],
+     "keyPoints": [
+      "Catenation: carbon joins carbon in chains or rings.",
+      "Tetravalency: carbon forms 4 bonds (single, double or triple).",
+      "These two properties explain the huge number of organic compounds."
+     ],
+     "exercises": [
+      {
+       "prompt": "Carbon forms millions of compounds mainly because of tetravalency and ________.",
+       "options": [
+        "radioactivity",
+        "ionic bonding",
+        "catenation",
+        "metallic bonding"
+       ],
+       "correctIndex": 2,
+       "explanation": "Catenation, joining carbon to carbon, plus tetravalency, 4 bonds per carbon."
+      },
+      {
+       "prompt": "Which statement about carbon is correct?",
+       "options": [
+        "It forms 4 bonds, which may be single, double or triple",
+        "It forms only 2 bonds",
+        "It forms only single bonds",
+        "It forms mainly ionic bonds"
+       ],
+       "correctIndex": 0,
+       "explanation": "Tetravalency means 4 bonds, and they can be single, double or triple."
+      }
+     ]
+    },
+    {
+     "id": "classes-of-compounds",
+     "title": "Classes of organic compounds",
+     "body": [
+      "Organic compounds can be grouped in three pairs: **aliphatic or aromatic**, **hydrocarbon or non-hydrocarbon**, and **oxygenated or non-oxygenated**.",
+      "**Aromatic compounds** are cyclic, conjugated, unsaturated compounds made stable by **delocalised π-electrons** (resonance). Their ring bonds are **not** true separate C=C bonds.",
+      "Cyclohexane is a ring but it is **aliphatic**: it has only single bonds and no delocalised π-system. Benzene is the standard aromatic compound."
+     ],
+     "keyPoints": [
+      "Aliphatic or aromatic is the main grouping.",
+      "Aromatic: cyclic, conjugated, unsaturated, stabilised by delocalised π-electrons.",
+      "Benzene's ring bonds are not three separate C=C bonds.",
+      "Cyclohexane is aliphatic, not aromatic."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which of these is aromatic?",
+       "options": [
+        "Cyclohexane",
+        "Hexane",
+        "Propene",
+        "Benzene"
+       ],
+       "correctIndex": 3,
+       "explanation": "Benzene has a ring of delocalised π-electrons. The others do not."
+      },
+      {
+       "prompt": "Aromatic compounds are stable mainly because of",
+       "options": [
+        "hydrogen bonding",
+        "delocalised π-electrons (resonance)",
+        "free radicals",
+        "ionic attraction"
+       ],
+       "correctIndex": 1,
+       "explanation": "Resonance of the delocalised π-electrons stabilises the ring."
+      }
+     ],
+     "figure": {
+      "file": "chm102-aliphatic-aromatic.png",
+      "alt": "Cyclohexane drawn as a ring of six CH2 groups beside benzene drawn as a hexagon with a circle for its delocalised pi electrons.",
+      "caption": "Aliphatic ring versus aromatic ring"
+     }
+    },
+    {
+     "id": "distillation-types",
+     "title": "Four kinds of distillation",
+     "body": [
+      "Separation depends on differences in properties such as **boiling point**, **solubility** and **reactivity**. Extraction is a technique, not a property.",
+      "Pick the distillation by asking two questions: how far apart are the boiling points, and does the liquid survive heat?",
+      "**Simple distillation**: miscible liquids whose boiling points are far apart.",
+      "**Fractional distillation**: miscible liquids whose boiling points are close together. It cannot separate an **azeotrope**, a constant-boiling mixture whose vapour has the same composition as the liquid.",
+      "**Vacuum distillation**: liquids that would decompose if heated to their normal boiling point. Lower pressure gives a lower boiling point.",
+      "**Steam distillation**: volatile, heat-sensitive compounds that do not mix with water, such as essential oils. The compound needs high vapour pressure near 100 °C."
+     ],
+     "keyPoints": [
+      "Simple: boiling points far apart.",
+      "Fractional: boiling points close; cannot separate an azeotrope.",
+      "Vacuum: liquids that decompose when very hot; lower pressure, lower boiling point.",
+      "Steam: volatile, heat-sensitive, water-immiscible compounds such as essential oils."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which method separates two miscible liquids with boiling points close together?",
+       "options": [
+        "Simple distillation",
+        "Steam distillation",
+        "Fractional distillation",
+        "Recrystallisation"
+       ],
+       "correctIndex": 2,
+       "explanation": "Fractional distillation gives repeated separation, so it works when boiling points are close."
+      },
+      {
+       "prompt": "Why can fractional distillation not separate an azeotrope?",
+       "options": [
+        "Vapour and liquid have the same composition",
+        "The liquids are immiscible",
+        "The boiling points are far apart",
+        "The mixture is a solid"
+       ],
+       "correctIndex": 0,
+       "explanation": "In an azeotrope the vapour has the same composition as the liquid, so boiling never changes the mixture."
+      },
+      {
+       "prompt": "Essential oils are usually obtained by",
+       "options": [
+        "vacuum filtration",
+        "recrystallisation",
+        "Kjeldahl's method",
+        "steam distillation"
+       ],
+       "correctIndex": 3,
+       "explanation": "They are volatile, heat-sensitive and do not mix with water."
+      }
+     ],
+     "figure": {
+      "file": "chm102-distillation.png",
+      "alt": "A distillation set-up with a heated round-bottom flask, thermometer, condenser with water in and out, and a receiver, beside a separating funnel with ether above water.",
+      "caption": "Two key set-ups: distillation and the separating funnel"
+     }
+    },
+    {
+     "id": "purifying-solids",
+     "title": "Purifying solids and moving a solute between liquids",
+     "body": [
+      "**Recrystallisation** purifies a solid: dissolve it in hot solvent, then let the hot solution cool. Crystals form as it cools.",
+      "A good recrystallisation solvent dissolves the solid **hot but not cold**, does **not react** with it, and either keeps the impurities dissolved or does not dissolve them at all.",
+      "**Fractional crystallisation** separates a mixture of solids. The **least soluble** one crystallises first.",
+      "**Solvent extraction** moves a solute between two **immiscible liquids**. It follows the **partition law** and uses a **separating funnel**. A **Soxhlet extractor** is also for extraction, not for distillation."
+     ],
+     "keyPoints": [
+      "Recrystallisation: dissolve hot, crystals form on cooling.",
+      "Good solvent: dissolves solid hot not cold, does not react.",
+      "Fractional crystallisation: least soluble crystallises first.",
+      "Solvent extraction: partition law, separating funnel."
+     ],
+     "exercises": [
+      {
+       "prompt": "A good recrystallisation solvent",
+       "options": [
+        "dissolves the solid when cold but not hot",
+        "dissolves the solid when hot but not when cold",
+        "reacts with the solid",
+        "dissolves nothing at all"
+       ],
+       "correctIndex": 1,
+       "explanation": "The solid must dissolve when hot and crystallise out as it cools."
+      },
+      {
+       "prompt": "In fractional crystallisation, which solid crystallises first?",
+       "options": [
+        "The most soluble",
+        "The one with the lowest boiling point",
+        "The least soluble",
+        "The lightest"
+       ],
+       "correctIndex": 2,
+       "explanation": "The least soluble solid reaches saturation first."
+      },
+      {
+       "prompt": "Solvent extraction relies on which law?",
+       "options": [
+        "The partition law",
+        "Boyle's law",
+        "Charles's law",
+        "Raoult's law"
+       ],
+       "correctIndex": 0,
+       "explanation": "A solute distributes itself between two immiscible liquids in a fixed ratio, using a separating funnel."
+      }
+     ]
+    },
+    {
+     "id": "chromatography",
+     "title": "Chromatography",
+     "body": [
+      "Chromatography separates a mixture between a **stationary phase** (stays put) and a **mobile phase** (moves). Different substances travel at different speeds.",
+      "**Paper chromatography**: the stationary phase is **water held on cellulose fibres**. The paper is only the support.",
+      "**Column chromatography**: the stationary phase is usually **silica gel or alumina**. The glass tube is not the stationary phase. Polar compounds stick to polar silica and come out **last**, so non-polar CH₄ comes out before polar CH₃OH.",
+      "**Gas chromatography (GC)** separates mainly by **volatility**. The carrier gas must be **inert** (He, N₂, Ar), never reactive like Br₂. **FID** means Flame Ionisation Detector. Activated charcoal is non-polar, so it is not grouped with silica and alumina."
+     ],
+     "keyPoints": [
+      "Stationary phase stays; mobile phase moves.",
+      "Paper: water on cellulose is the stationary phase.",
+      "Column: silica gel or alumina; non-polar comes out first.",
+      "GC: separates by volatility; inert carrier gas; FID = Flame Ionisation Detector."
+     ],
+     "exercises": [
+      {
+       "prompt": "In column chromatography on silica, which comes out first?",
+       "options": [
+        "CH₃OH (polar)",
+        "Both together",
+        "Neither",
+        "CH₄ (non-polar)"
+       ],
+       "correctIndex": 3,
+       "explanation": "Polar compounds are held longer on polar silica, so the non-polar one moves faster."
+      },
+      {
+       "prompt": "Which gas cannot be used as a GC carrier gas?",
+       "options": [
+        "He",
+        "Br₂",
+        "N₂",
+        "Ar"
+       ],
+       "correctIndex": 1,
+       "explanation": "The carrier gas must be inert. Bromine is reactive."
+      },
+      {
+       "prompt": "In paper chromatography, the stationary phase is",
+       "options": [
+        "the paper itself",
+        "the solvent",
+        "water held on cellulose fibres",
+        "silica gel"
+       ],
+       "correctIndex": 2,
+       "explanation": "The paper is only the support. The water held on it is the stationary phase."
+      }
+     ],
+     "figure": {
+      "file": "chm102-chromatography.png",
+      "alt": "Left: a paper chromatography tank with a baseline, a spot, the solvent front and Rf equal to x divided by y. Right: a column of silica or alumina where a polar compound sticks and comes out last while a non-polar compound moves fast and comes out first.",
+      "caption": "Paper and column chromatography"
+     }
+    },
+    {
+     "id": "purity-tests",
+     "title": "Is it pure?",
+     "body": [
+      "Some tests confirm purity and some do not prove it on their own.",
+      "**Confirmatory tests**: a **sharp melting point** (solid), a **sharp boiling point** (liquid) and a fixed **refractive index**, measured with a **refractometer**.",
+      "**Not enough alone**: **GC** and **UV-Vis spectroscopy**."
+     ],
+     "keyPoints": [
+      "Sharp melting point, sharp boiling point and refractive index confirm purity.",
+      "Refractive index is measured with a refractometer.",
+      "GC and UV-Vis alone are not enough."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which is NOT enough alone to prove purity?",
+       "options": [
+        "UV-Vis spectroscopy",
+        "A sharp melting point",
+        "A sharp boiling point",
+        "Refractive index"
+       ],
+       "correctIndex": 0,
+       "explanation": "UV-Vis and GC do not prove purity on their own."
+      },
+      {
+       "prompt": "Refractive index is measured with a",
+       "options": [
+        "polarimeter",
+        "calorimeter",
+        "manometer",
+        "refractometer"
+       ],
+       "correctIndex": 3,
+       "explanation": "A refractometer measures how much light bends in the sample."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "analysis-spectroscopy-isomerism",
+   "intro": "This lesson shows how chemists find which elements are present, work out a formula, identify a structure with spectroscopy, and classify isomers.",
+   "keyFormula": "Empirical formula: % ÷ atomic mass, ÷ smallest, n = molar mass ÷ empirical mass; molar mass = 2 × V.D.; n + 1 rule; isomers = same formula, different arrangement",
+   "sections": [
+    {
+     "id": "testing-elements",
+     "title": "Testing for elements (Lassaigne's test)",
+     "body": [
+      "**Lassaigne's (sodium fusion) test** fuses the compound with sodium. This turns covalently bonded N, S and halogens into water-soluble ions that can be tested: **NaCN**, **Na₂S** and **NaX**.",
+      "Carbon is tested differently: burn the compound and pass the gas into **lime water**, Ca(OH)₂. It turns milky because of **CaCO₃**.",
+      "Sulphide gives **black PbS** with lead acetate, and a **violet** colour with sodium nitroprusside, Na₂[Fe(CN)₅NO].",
+      "For halogens, boil the extract with **dilute HNO₃** first, then add **AgNO₃**: AgCl is **white**, AgBr is **cream**, AgI is **yellow**. The boiling removes CN⁻ (as HCN) and S²⁻ (as H₂S), which would also react with AgNO₃.",
+      "Bromide can also be tested with chlorine water and CCl₄, which gives a **brown** layer of Br₂. **Kjeldahl's method** measures nitrogen, so it estimates protein."
+     ],
+     "keyPoints": [
+      "Sodium fusion gives NaCN, Na₂S and NaX.",
+      "Carbon: lime water turns milky (CaCO₃).",
+      "Sulphur: black PbS; violet with nitroprusside.",
+      "Halogens: boil with HNO₃ first; AgCl white, AgBr cream, AgI yellow.",
+      "Kjeldahl: nitrogen, so protein."
+     ],
+     "exercises": [
+      {
+       "prompt": "In Lassaigne's test, nitrogen ends up as",
+       "options": [
+        "NaNO₃",
+        "NaCN",
+        "NaOH",
+        "Na₂O"
+       ],
+       "correctIndex": 1,
+       "explanation": "Sodium fusion converts nitrogen to sodium cyanide."
+      },
+      {
+       "prompt": "Why is the extract boiled with dilute HNO₃ before adding AgNO₃?",
+       "options": [
+        "To add halide ions",
+        "To reduce the halide",
+        "To remove CN⁻ and S²⁻",
+        "To neutralise the sodium"
+       ],
+       "correctIndex": 2,
+       "explanation": "CN⁻ and S²⁻ would also react with AgNO₃, so they are driven off as HCN and H₂S."
+      },
+      {
+       "prompt": "AgI is",
+       "options": [
+        "yellow",
+        "white",
+        "cream",
+        "black"
+       ],
+       "correctIndex": 0,
+       "explanation": "AgCl is white, AgBr cream and AgI yellow."
+      }
+     ]
+    },
+    {
+     "id": "empirical-molecular",
+     "title": "Empirical and molecular formulae",
+     "body": [
+      "The **empirical formula** is the simplest whole-number ratio of atoms. The **molecular formula** is the actual number of atoms in one molecule.",
+      "Follow these steps: (1) divide each percentage by the atomic mass (C = 12, H = 1, O = 16). (2) Divide all answers by the smallest one. This gives the empirical formula. (3) Find **n = molar mass ÷ empirical formula mass**. (4) Multiply the empirical formula by n.",
+      "If you are given vapour density, use **molar mass = 2 × vapour density**."
+     ],
+     "keyPoints": [
+      "Empirical: simplest whole-number ratio.",
+      "Molecular: actual numbers of atoms.",
+      "n = molar mass ÷ empirical formula mass.",
+      "Molar mass = 2 × vapour density."
+     ],
+     "exercises": [
+      {
+       "prompt": "The value n equals",
+       "options": [
+        "empirical formula mass ÷ molar mass",
+        "percentage ÷ 100",
+        "molar mass × empirical formula mass",
+        "molar mass ÷ empirical formula mass"
+       ],
+       "correctIndex": 3,
+       "explanation": "n shows how many times the empirical formula is repeated."
+      },
+      {
+       "prompt": "A compound has vapour density 30. Its molar mass is",
+       "options": [
+        "15",
+        "60",
+        "30",
+        "120"
+       ],
+       "correctIndex": 1,
+       "explanation": "Molar mass = 2 × 30 = 60."
+      }
+     ],
+     "example": {
+      "problem": "A compound is C 40.0%, H 6.7%, O 53.3% with vapour density 30. Find its molecular formula.",
+      "steps": [
+       "Moles: C = 40.0 ÷ 12 = 3.33, H = 6.7 ÷ 1 = 6.7, O = 53.3 ÷ 16 = 3.33.",
+       "Divide by the smallest (3.33): C : H : O = 1 : 2 : 1, so the empirical formula is CH₂O (mass 30).",
+       "Molar mass = 2 × 30 = 60, so n = 60 ÷ 30 = 2.",
+       "Multiply: (CH₂O) × 2."
+      ],
+      "answer": "C₂H₄O₂"
+     }
+    },
+    {
+     "id": "gas-volume",
+     "title": "Gas volume (eudiometry) questions",
+     "body": [
+      "One mole of any gas occupies **22.4 dm³ at s.t.p.** Use this to turn gas volumes into moles.",
+      "**KOH absorbs CO₂**, so the gas left after KOH is the unused O₂.",
+      "For a hydrocarbon CₓHᵧ burning completely: it needs **x + y/4** moles of O₂ and gives **x** moles of CO₂ and **y/2** moles of H₂O."
+     ],
+     "keyPoints": [
+      "1 mole of gas = 22.4 dm³ at s.t.p.",
+      "KOH absorbs CO₂; what is left is unused O₂.",
+      "CₓHᵧ needs x + y/4 O₂, gives x CO₂ and y/2 H₂O."
+     ],
+     "exercises": [
+      {
+       "prompt": "In eudiometry, KOH absorbs",
+       "options": [
+        "O₂",
+        "N₂",
+        "CO₂",
+        "water vapour only"
+       ],
+       "correctIndex": 2,
+       "explanation": "KOH is a base and absorbs the acidic gas CO₂."
+      },
+      {
+       "prompt": "Complete combustion of CₓHᵧ gives how many moles of H₂O?",
+       "options": [
+        "y/2",
+        "y",
+        "x",
+        "y/4"
+       ],
+       "correctIndex": 0,
+       "explanation": "Two hydrogen atoms make one H₂O, so y atoms give y/2."
+      }
+     ],
+     "figure": {
+      "file": "chm102-combustion.png",
+      "alt": "The equation CxHy plus (x plus y over 4) O2 gives x CO2 plus (y over 2) H2O.",
+      "caption": "Combustion of a hydrocarbon"
+     }
+    },
+    {
+     "id": "spectroscopy",
+     "title": "Spectroscopy",
+     "body": [
+      "Spectroscopy tells you about structure without breaking the compound apart.",
+      "**IR** shows **functional groups** through bond vibrations. IR cells are made of **NaCl or KBr**, because glass and quartz absorb IR. Ethanol shows an O–H band near **3400 cm⁻¹**; dimethyl ether does not.",
+      "**UV-Vis** detects **conjugated π-systems**. The wavelength is in nm, about 200 to 800.",
+      "**¹H NMR** shows the types of hydrogen and their neighbours. The number of signals equals the number of **different H environments**. **¹³C NMR** shows the carbon skeleton and does not need large samples on modern instruments.",
+      "The **n + 1 rule**: a group with n equivalent neighbouring H atoms splits into **n + 1** peaks. In 1-nitropropane the CH₃ is a triplet, the middle CH₂ a sextet and the CH₂ next to NO₂ a triplet."
+     ],
+     "keyPoints": [
+      "IR: functional groups; NaCl or KBr cells; O–H near 3400 cm⁻¹.",
+      "UV-Vis: conjugated π-systems; 200 to 800 nm.",
+      "¹H NMR: signals = different H environments.",
+      "¹³C NMR: carbon skeleton.",
+      "n + 1 rule: n neighbours give n + 1 peaks."
+     ],
+     "exercises": [
+      {
+       "prompt": "Propanal gives how many ¹H NMR signals?",
+       "options": [
+        "1",
+        "2",
+        "4",
+        "3"
+       ],
+       "correctIndex": 3,
+       "explanation": "CH₃, CH₂ and CHO are three different H environments."
+      },
+      {
+       "prompt": "A CH₂ group next to a CH₃ group appears as a",
+       "options": [
+        "triplet",
+        "quartet",
+        "doublet",
+        "sextet"
+       ],
+       "correctIndex": 1,
+       "explanation": "Three neighbouring H gives 3 + 1 = 4 peaks."
+      },
+      {
+       "prompt": "Which method shows functional groups from bond vibrations?",
+       "options": [
+        "UV-Vis",
+        "¹³C NMR",
+        "IR",
+        "¹H NMR"
+       ],
+       "correctIndex": 2,
+       "explanation": "IR detects bond vibrations, so it identifies functional groups."
+      }
+     ],
+     "figure": {
+      "file": "chm102-nmr.png",
+      "alt": "The n plus 1 rule applied to 1-nitropropane: CH3 with 2 neighbours gives a triplet, the middle CH2 with 5 neighbours gives a sextet, the CH2 next to NO2 with 2 neighbours gives a triplet. Propanal has 3 H environments and p-dibromobenzene has 1.",
+      "caption": "Counting 1H NMR signals with the n + 1 rule"
+     }
+    },
+    {
+     "id": "isomerism",
+     "title": "Isomerism",
+     "body": [
+      "**Isomers** are compounds with the **same molecular formula** but **different arrangements of atoms**.",
+      "**Chain**: branching differs (pentane and neopentane). **Positional**: the position of a group differs (1-chlorobutane and 2-chlorobutane). **Functional group**: the functional group differs (ethanol and methoxymethane). **Tautomers**: a proton moves and the two forms interchange rapidly (ethanal and ethenol).",
+      "**Geometrical (cis-trans)**: groups lie on different sides of a C=C that cannot rotate (cis- and trans-but-2-ene). The cis isomer has the higher boiling point.",
+      "**Enantiomers** are non-superimposable mirror images. Among physical properties they differ only in the direction they rotate plane-polarised light. **Diastereomers** are stereoisomers that are not mirror images, and they have different m.p., b.p. and solubility."
+     ],
+     "keyPoints": [
+      "Chain, positional, functional group, tautomers.",
+      "Geometrical isomers come from restricted rotation about C=C.",
+      "Enantiomers: mirror images; differ only in optical rotation.",
+      "Diastereomers: not mirror images; different m.p., b.p. and solubility."
+     ],
+     "exercises": [
+      {
+       "prompt": "Ethanol and methoxymethane are",
+       "options": [
+        "functional group isomers",
+        "chain isomers",
+        "positional isomers",
+        "tautomers"
+       ],
+       "correctIndex": 0,
+       "explanation": "Same formula C₂H₆O, but one is an alcohol and the other an ether."
+      },
+      {
+       "prompt": "Ethanal and ethenol are",
+       "options": [
+        "enantiomers",
+        "chain isomers",
+        "geometrical isomers",
+        "tautomers"
+       ],
+       "correctIndex": 3,
+       "explanation": "A proton moves between them and they interchange rapidly."
+      },
+      {
+       "prompt": "Enantiomers differ, among physical properties, only in",
+       "options": [
+        "boiling point",
+        "the direction they rotate plane-polarised light",
+        "melting point",
+        "solubility"
+       ],
+       "correctIndex": 1,
+       "explanation": "All their other physical properties are the same."
+      }
+     ],
+     "figure": {
+      "file": "chm102-isomers.png",
+      "alt": "Top: cis-but-2-ene with both CH3 groups on the same side and trans-but-2-ene with CH3 groups on opposite sides. Below: ethanal and ethenol drawn as keto and enol tautomers with a double arrow between them.",
+      "caption": "Geometrical isomers and keto-enol tautomers"
+     }
+    }
+   ]
+  },
+  {
+   "id": "orbitals-bonding-hybridisation",
+   "intro": "This lesson explains how carbon's orbitals form sigma and pi bonds, how hybridisation sets the shape of a carbon, and how polarity and electron effects work.",
+   "keyFormula": "sp³ (25% s, 109.5°), sp² (33.3% s, 120°), sp (50% s, 180°); more s-character = more acidic C–H; +I: 3° > 2° > 1° > methyl",
+   "sections": [
+    {
+     "id": "orbitals-carbon",
+     "title": "Carbon's orbitals",
+     "body": [
+      "Carbon has atomic number **6**, so its configuration is **1s² 2s² 2p²**.",
+      "The **azimuthal quantum number (l)** gives the orbital shape and sub-energy level: l = 0 is s, 1 is p, 2 is d and 3 is f.",
+      "Each sub-level holds a fixed maximum: **s = 2, p = 6, d = 10, f = 14** electrons."
+     ],
+     "keyPoints": [
+      "Carbon: 1s² 2s² 2p².",
+      "l gives orbital shape: s, p, d, f.",
+      "Maximum electrons: s = 2, p = 6, d = 10, f = 14."
+     ],
+     "exercises": [
+      {
+       "prompt": "The electronic configuration of carbon is",
+       "options": [
+        "1s² 2s² 2p⁴",
+        "1s² 2s²",
+        "1s² 2s² 2p²",
+        "1s² 2p⁴"
+       ],
+       "correctIndex": 2,
+       "explanation": "Carbon has 6 electrons."
+      },
+      {
+       "prompt": "The maximum number of electrons in a d sub-level is",
+       "options": [
+        "10",
+        "6",
+        "14",
+        "2"
+       ],
+       "correctIndex": 0,
+       "explanation": "s = 2, p = 6, d = 10, f = 14."
+      }
+     ]
+    },
+    {
+     "id": "sigma-pi",
+     "title": "Sigma and pi bonds",
+     "body": [
+      "A **σ bond** forms when orbitals overlap **head-on**, along the line joining the nuclei. A **π bond** forms when parallel p-orbitals overlap **sideways**, above and below.",
+      "A **single bond** is 1σ. A **double bond** is 1σ + 1π. A **triple bond** is 1σ + 2π.",
+      "**Benzene, C₆H₆**: 12σ (6 C–C and 6 C–H) and 3π, so 6 π-electrons. **Benzaldehyde and acetophenone** have 4π each, which is 8 π-electrons: 6 in the ring and 2 in C=O."
+     ],
+     "keyPoints": [
+      "σ is head-on overlap; π is sideways overlap.",
+      "Single = 1σ; double = 1σ + 1π; triple = 1σ + 2π.",
+      "Benzene: 12σ and 3π (6 π-electrons).",
+      "Benzaldehyde and acetophenone: 4π (8 π-electrons)."
+     ],
+     "exercises": [
+      {
+       "prompt": "A triple bond consists of",
+       "options": [
+        "3π",
+        "2σ + 1π",
+        "3σ",
+        "1σ + 2π"
+       ],
+       "correctIndex": 3,
+       "explanation": "One head-on σ bond and two sideways π bonds."
+      },
+      {
+       "prompt": "How many σ bonds are in benzene, C₆H₆?",
+       "options": [
+        "6",
+        "12",
+        "9",
+        "3"
+       ],
+       "correctIndex": 1,
+       "explanation": "There are 6 C–C σ bonds and 6 C–H σ bonds."
+      },
+      {
+       "prompt": "How many π-electrons does acetophenone have?",
+       "options": [
+        "6",
+        "4",
+        "8",
+        "10"
+       ],
+       "correctIndex": 2,
+       "explanation": "Six in the ring and two in the C=O π bond."
+      }
+     ],
+     "figure": {
+      "file": "chm102-sigma-pi.png",
+      "alt": "A sigma bond drawn as two overlapping orbitals on the line between the nuclei, and a pi bond drawn as two parallel p-orbitals above and below the bond between two carbons.",
+      "caption": "Sigma overlaps head-on; pi overlaps sideways"
+     }
+    },
+    {
+     "id": "hybridisation",
+     "title": "Hybridisation and shape",
+     "body": [
+      "**Hybridisation** is the mixing of atomic orbitals to form new, equal orbitals used in bonding. The type of hybridisation on a carbon tells you its **shape, bonds and acidity**.",
+      "**sp³** (alkanes): s : p = 1 : 3, 25% s-character, tetrahedral, **109.5°**.",
+      "**sp²** (alkenes): s : p = 1 : 2, 33.3% s-character, trigonal planar, **120°**.",
+      "**sp** (alkynes): s : p = 1 : 1, 50% s-character, linear, **180°**.",
+      "**More s-character holds electrons closer to the nucleus**, so the H⁺ leaves more easily. So C–H acidity runs **sp > sp² > sp³**."
+     ],
+     "keyPoints": [
+      "sp³: 25% s, tetrahedral, 109.5°, alkanes.",
+      "sp²: 33.3% s, trigonal planar, 120°, alkenes.",
+      "sp: 50% s, linear, 180°, alkynes.",
+      "C–H acidity: sp > sp² > sp³."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which C–H bond is the most acidic?",
+       "options": [
+        "sp (alkyne)",
+        "sp² (alkene)",
+        "sp³ (alkane)",
+        "They are all equal"
+       ],
+       "correctIndex": 0,
+       "explanation": "sp has the most s-character, 50%."
+      },
+      {
+       "prompt": "The shape around an sp² carbon is",
+       "options": [
+        "tetrahedral",
+        "linear",
+        "octahedral",
+        "trigonal planar"
+       ],
+       "correctIndex": 3,
+       "explanation": "sp² carbons have 3 groups at 120°."
+      },
+      {
+       "prompt": "The s-character of an sp³ orbital is",
+       "options": [
+        "33.3%",
+        "25%",
+        "50%",
+        "75%"
+       ],
+       "correctIndex": 1,
+       "explanation": "One s orbital mixed with three p orbitals: 1 part in 4."
+      }
+     ],
+     "figure": {
+      "file": "chm102-hybridisation.png",
+      "alt": "Methane drawn tetrahedral labelled sp3 with 109.5 degrees and 25 percent s character, ethene drawn flat labelled sp2 with 120 degrees and 33.3 percent, and ethyne drawn straight labelled sp with 180 degrees and 50 percent, with an arrow showing more s character means a more acidic C–H bond.",
+      "caption": "Hybridisation and shape at carbon"
+     }
+    },
+    {
+     "id": "polarity-effects",
+     "title": "Polarity and electron effects",
+     "body": [
+      "**Electronegativity**: F (3.98) > O (3.44) > Cl (3.16) > N (3.04) > H (2.20). So **C–F is the most polar** of these carbon bonds.",
+      "**Dipole moment**: zero in symmetrical **CH₄ and CCl₄**, because the bond dipoles cancel. It is present in CHCl₃, CH₂Cl₂ and CH₃Cl.",
+      "**Hydrogen bonding**: the single bond is strongest in **HF**. Water can form up to **4** hydrogen bonds per molecule.",
+      "**+I (inductive) effect**: alkyl groups push electrons. The order is **3° > 2° > 1° > methyl**."
+     ],
+     "keyPoints": [
+      "F > O > Cl > N > H for electronegativity.",
+      "CH₄ and CCl₄ have zero dipole moment.",
+      "HF has the strongest single hydrogen bond; water forms up to 4.",
+      "+I order: 3° > 2° > 1° > methyl."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which molecule has zero dipole moment?",
+       "options": [
+        "CH₃Cl",
+        "CHCl₃",
+        "CCl₄",
+        "CH₂Cl₂"
+       ],
+       "correctIndex": 2,
+       "explanation": "CCl₄ is symmetrical, so the four bond dipoles cancel."
+      },
+      {
+       "prompt": "Which is the most polar bond?",
+       "options": [
+        "C–F",
+        "C–O",
+        "C–N",
+        "C–Cl"
+       ],
+       "correctIndex": 0,
+       "explanation": "Fluorine has the highest electronegativity."
+      },
+      {
+       "prompt": "The order of the +I effect is",
+       "options": [
+        "methyl > 1° > 2° > 3°",
+        "1° > 2° > 3° > methyl",
+        "2° > 3° > 1° > methyl",
+        "3° > 2° > 1° > methyl"
+       ],
+       "correctIndex": 3,
+       "explanation": "More alkyl groups push more electrons."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iupac-naming",
+   "intro": "This lesson teaches the four steps of IUPAC naming, the priority order of groups, and the common names you must know.",
+   "keyFormula": "Chain, number, substituents, assemble; priority: –COOH > –CHO > ketone > –OH > C=C/C≡C > other substituents; alphabetical order ignores di-, tri-",
+   "sections": [
+    {
+     "id": "naming-steps",
+     "title": "The four steps of IUPAC naming",
+     "body": [
+      "Name any compound in four steps: **chain, number, substituents, assemble**.",
+      "**Step 1, chain**: pick the longest chain that contains the main functional group and the multiple bonds.",
+      "**Step 2, number**: number the chain so the main group gets the **lowest number**. Priority: **–COOH > –CHO > C=O (ketone) > –OH > double or triple bonds > other substituents**.",
+      "**Step 3, substituents**: list them in **alphabetical order**, ignoring di-, tri- when ordering.",
+      "**Step 4, assemble** the name: substituents, then the chain name, then the group suffix. A chain with both C=C and C≡C is named **alk-x-en-y-yne**, so HC≡C–CH=CH₂ is **but-1-en-3-yne**."
+     ],
+     "keyPoints": [
+      "Chain, number, substituents, assemble.",
+      "Priority: –COOH > –CHO > ketone > –OH > C=C or C≡C > other substituents.",
+      "Alphabetical order ignores di-, tri-.",
+      "Both C=C and C≡C: alk-x-en-y-yne."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which group has the highest priority in numbering?",
+       "options": [
+        "–CHO",
+        "–COOH",
+        "–OH",
+        "Ketone C=O"
+       ],
+       "correctIndex": 1,
+       "explanation": "The order starts –COOH, –CHO, ketone, –OH."
+      },
+      {
+       "prompt": "HC≡C–CH=CH₂ is named",
+       "options": [
+        "but-3-en-1-yne",
+        "butadiyne",
+        "but-1-en-3-yne",
+        "but-1-yne-3-ene"
+       ],
+       "correctIndex": 2,
+       "explanation": "The form is alk-x-en-y-yne, so 'en' comes before 'yne'."
+      },
+      {
+       "prompt": "When listing substituents alphabetically, we ignore",
+       "options": [
+        "di- and tri-",
+        "methyl",
+        "nitro",
+        "chloro"
+       ],
+       "correctIndex": 0,
+       "explanation": "Alphabetise by the substituent name itself, not the multiplying prefix."
+      }
+     ],
+     "figure": {
+      "file": "chm102-naming.png",
+      "alt": "Hexa-1,5-diyne drawn with triple bonds at carbons 1 and 5. 2,5-Dimethyl-3-nitroheptane drawn with a seven-carbon chain, methyl groups on carbons 2 and 5 and a nitro group on carbon 3. 3-Chloro-2,4-dimethylheptane with chlorine on carbon 3 and methyl groups on carbons 2 and 4.",
+      "caption": "Numbering the main chain"
+     }
+    },
+    {
+     "id": "naming-worked",
+     "title": "Working through examples",
+     "body": [
+      "Take **2,5-dimethyl-3-nitroheptane**. The main chain has 7 carbons (**heptane**). The substituents are two **methyl** groups on C2 and C5 and one **nitro** group on C3. Methyl (m) comes before nitro (n), so the name is 2,5-dimethyl-3-nitroheptane, **not** 3-nitro-2,5-dimethylheptane.",
+      "Take **3-chloro-2,4-dimethylheptane**. The chain is 7 carbons, chlorine is on C3 and methyls are on C2 and C4. Chloro (c) comes before methyl (m).",
+      "Take **HC≡C–CH₂–CH₂–C≡CH**. Six carbons with triple bonds at C1 and C5, so it is **hexa-1,5-diyne**."
+     ],
+     "keyPoints": [
+      "Alphabetical: chloro before methyl before nitro.",
+      "Count chain carbons, then place groups by number.",
+      "Diyne = two triple bonds."
+     ],
+     "exercises": [
+      {
+       "prompt": "The correct name is",
+       "options": [
+        "3-nitro-2,5-dimethylheptane",
+        "2,5-dimethyl-3-nitrooctane",
+        "3-nitro-2,5-methylheptane",
+        "2,5-dimethyl-3-nitroheptane"
+       ],
+       "correctIndex": 3,
+       "explanation": "Methyl comes before nitro alphabetically, and the chain has 7 carbons."
+      },
+      {
+       "prompt": "HC≡C–CH₂–CH₂–C≡CH is named",
+       "options": [
+        "hexa-1,5-diene",
+        "hexa-1,5-diyne",
+        "hexa-2,4-diyne",
+        "hex-1,5-yne"
+       ],
+       "correctIndex": 1,
+       "explanation": "Two triple bonds, at C1 and C5 of a six-carbon chain."
+      }
+     ],
+     "example": {
+      "problem": "Name CH₃–CH(CH₃)–CH(Cl)–CH(CH₃)–CH₂–CH₂–CH₃.",
+      "steps": [
+       "Longest chain = 7 carbons, so heptane.",
+       "Number from the end that gives lowest numbers to the substituents: methyl on C2, chloro on C3, methyl on C4.",
+       "Alphabetical order: chloro before methyl (ignore 'di')."
+      ],
+      "answer": "3-chloro-2,4-dimethylheptane"
+     }
+    },
+    {
+     "id": "common-names",
+     "title": "Common names you must know",
+     "body": [
+      "**HCHO** is formaldehyde (IUPAC **methanal**). **CH₃CHO** is acetaldehyde (**ethanal**). **CH₃COCH₃** is acetone (**propanone**).",
+      "**C₆H₅CH₃** is toluene (**methylbenzene**). **C₆H₅COCH₃** is acetophenone (**1-phenylethanone**).",
+      "**CH₂=CHOH** is vinyl alcohol (**ethenol**), which changes to ethanal. **CH₂=CHCl** is vinyl chloride (**chloroethene**), the monomer of **PVC**.",
+      "**(C₆H₅)₃COH** is triphenyl carbinol (**triphenylmethanol**). **CH₃(CH₂)₇OH** is **heptyl carbinol**, IUPAC **octan-1-ol**. **R–O–R′** is an ether, named **alkoxyalkane**.",
+      "**Exam trap**: carbinol means CH₂OH or the COH carbon itself. Count that carbon **separately** from the attached group. Octyl carbinol would have 9 carbons."
+     ],
+     "keyPoints": [
+      "Formaldehyde = methanal; acetaldehyde = ethanal; acetone = propanone.",
+      "Toluene = methylbenzene; acetophenone = 1-phenylethanone.",
+      "Vinyl chloride = chloroethene (PVC monomer); vinyl alcohol = ethenol.",
+      "Carbinol: count that carbon separately."
+     ],
+     "exercises": [
+      {
+       "prompt": "The IUPAC name of acetone is",
+       "options": [
+        "propanal",
+        "ethanone",
+        "propanone",
+        "butanone"
+       ],
+       "correctIndex": 2,
+       "explanation": "Acetone is CH₃COCH₃: three carbons with the C=O in the middle."
+      },
+      {
+       "prompt": "Vinyl chloride is the monomer of",
+       "options": [
+        "PVC",
+        "nylon",
+        "polythene",
+        "PTFE"
+       ],
+       "correctIndex": 0,
+       "explanation": "Poly(vinyl chloride) is made from chloroethene."
+      },
+      {
+       "prompt": "CH₃(CH₂)₇OH has the common name",
+       "options": [
+        "octyl carbinol",
+        "nonyl carbinol",
+        "hexyl carbinol",
+        "heptyl carbinol"
+       ],
+       "correctIndex": 3,
+       "explanation": "The chain is 7 carbons plus the carbinol carbon, 8 in all."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alkanes-alkenes",
+   "intro": "This lesson covers how alkanes are made and react, and how alkenes add reagents, including Markovnikov's rule, the peroxide effect, hydroxylation and ozonolysis.",
+   "keyFormula": "Alkanes CₙH₂ₙ₊₂ (substitution); alkenes CₙH₂ₙ (addition); Markovnikov; Lindlar = cis, Na/NH₃ = trans; ozonolysis: break C=C, put =O on each end",
+   "sections": [
+    {
+     "id": "alkane-prep",
+     "title": "Alkanes and how to make them",
+     "body": [
+      "**Alkanes**, general formula **CₙH₂ₙ₊₂**, are saturated hydrocarbons with only single bonds. Methane is called **marsh gas**. Alkanes mostly undergo **substitution**.",
+      "**Wurtz reaction**: 2R–X + 2Na (dry ether) gives R–R + 2NaX. It joins two R groups, so it **cannot make ethene**.",
+      "**Kolbe electrolysis**: a carboxylate salt loses CO₂ and the R groups join.",
+      "**Wolff–Kishner**: an aldehyde or ketone with N₂H₄ and KOH (basic) gives CH₂. **Clemmensen**: the same change with Zn(Hg) and conc. HCl (acidic).",
+      "**Grignard hydrolysis**: R–X + Mg gives R–MgX, and water then gives **R–H**."
+     ],
+     "keyPoints": [
+      "Alkanes: CₙH₂ₙ₊₂, saturated, substitution.",
+      "Wurtz: R–X + Na in dry ether gives R–R.",
+      "Kolbe: electrolysis of carboxylate salts.",
+      "Wolff–Kishner is basic; Clemmensen is acidic; both turn C=O into CH₂.",
+      "R–MgX + water gives R–H."
+     ],
+     "exercises": [
+      {
+       "prompt": "The Wurtz reaction uses",
+       "options": [
+        "R–X and zinc",
+        "R–X and sodium in dry ether",
+        "R–OH and sodium",
+        "R–X and magnesium"
+       ],
+       "correctIndex": 1,
+       "explanation": "Two alkyl halide molecules join with sodium in dry ether."
+      },
+      {
+       "prompt": "Clemmensen reduction uses",
+       "options": [
+        "N₂H₄ and KOH",
+        "LiAlH₄",
+        "Zn(Hg) and concentrated HCl",
+        "H₂/Pd"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is acidic. Wolff–Kishner (N₂H₄ and KOH) is basic."
+      },
+      {
+       "prompt": "Water added to R–MgX gives",
+       "options": [
+        "R–H",
+        "R–OH",
+        "R–X",
+        "R–R"
+       ],
+       "correctIndex": 0,
+       "explanation": "Hydrolysis of a Grignard reagent gives the alkane."
+      }
+     ]
+    },
+    {
+     "id": "radical-substitution",
+     "title": "Free radical substitution",
+     "body": [
+      "**CH₄ + Cl₂ (sunlight)** gives **CH₃Cl + HCl**. It needs sunlight and it starts with **homolytic fission**.",
+      "In **homolytic fission** the bonding pair splits equally and gives two **free radicals**, for example Cl–Cl gives 2 Cl•.",
+      "In **heterolytic fission** the pair goes to one atom, giving a cation and an anion, for example R–X gives R⁺ and X⁻.",
+      "**Carbocation stability**: 3° > 2° > 1°, because alkyl groups push electrons (+I) towards the positive carbon."
+     ],
+     "keyPoints": [
+      "Chlorination of methane needs sunlight.",
+      "Homolytic fission gives free radicals; heterolytic fission gives ions.",
+      "Carbocation stability: 3° > 2° > 1°."
+     ],
+     "exercises": [
+      {
+       "prompt": "Homolytic fission gives",
+       "options": [
+        "ions",
+        "stable molecules",
+        "water",
+        "free radicals"
+       ],
+       "correctIndex": 3,
+       "explanation": "The bond pair splits equally, one electron to each atom."
+      },
+      {
+       "prompt": "The order of carbocation stability is",
+       "options": [
+        "1° > 2° > 3°",
+        "3° > 2° > 1°",
+        "all equal",
+        "2° > 3° > 1°"
+       ],
+       "correctIndex": 1,
+       "explanation": "More alkyl groups stabilise the positive carbon by the +I effect."
+      }
+     ],
+     "figure": {
+      "file": "chm102-bond-fission.png",
+      "alt": "Homolytic fission of Cl-Cl into two chlorine free radicals with half-arrows, and heterolytic fission of R-X into R plus and X minus with a full arrow.",
+      "caption": "Two ways a covalent bond can break"
+     }
+    },
+    {
+     "id": "alkene-addition",
+     "title": "Alkenes and addition reactions",
+     "body": [
+      "**Alkenes**, general formula **CₙH₂ₙ**, are unsaturated hydrocarbons with a C=C bond. The exposed **π-bond** makes them reactive, so they mostly undergo **addition**. A **conjugated diene** has alternating bonds, C=C–C=C.",
+      "**Markovnikov's rule**: in adding HX, H goes to the double-bond carbon that already has **more H atoms**. Propene + HBr gives **2-bromopropane**.",
+      "**Peroxide effect**: with **HBr and peroxide** the addition is reversed (anti-Markovnikov). Propene gives **1-bromopropane**. It works for HBr only.",
+      "**Hydration** with an acid catalyst also follows Markovnikov: isobutene gives **2-methylpropan-2-ol**."
+     ],
+     "keyPoints": [
+      "Alkenes: CₙH₂ₙ, π-bond, addition.",
+      "Markovnikov: H goes to the carbon with more H.",
+      "HBr + peroxide: anti-Markovnikov.",
+      "Hydration of alkenes follows Markovnikov."
+     ],
+     "exercises": [
+      {
+       "prompt": "Propene with HBr (no peroxide) gives",
+       "options": [
+        "1-bromopropane",
+        "propane",
+        "2-bromopropane",
+        "propan-1-ol"
+       ],
+       "correctIndex": 2,
+       "explanation": "H goes to the carbon with more H (CH₂), so Br ends up on the middle carbon."
+      },
+      {
+       "prompt": "Propene with HBr and peroxide gives",
+       "options": [
+        "1-bromopropane",
+        "2-bromopropane",
+        "propane",
+        "propan-2-ol"
+       ],
+       "correctIndex": 0,
+       "explanation": "The peroxide effect reverses the addition (anti-Markovnikov)."
+      },
+      {
+       "prompt": "Alkenes are reactive because of the",
+       "options": [
+        "C–H bond",
+        "ring strain",
+        "σ-bond",
+        "exposed π-bond"
+       ],
+       "correctIndex": 3,
+       "explanation": "The π-bond is weaker and more exposed than the σ-bond."
+      }
+     ],
+     "figure": {
+      "file": "chm102-addition-routes.png",
+      "alt": "Propene with HBr only gives 2-bromopropane as the Markovnikov major product, while propene with HBr and peroxide gives 1-bromopropane as the anti-Markovnikov product. An internal alkyne with H2 and Lindlar catalyst gives a cis-alkene, while sodium in liquid ammonia gives a trans-alkene.",
+      "caption": "Same starting material, different reagent, different product"
+     }
+    },
+    {
+     "id": "alkene-reductions",
+     "title": "Reducing alkynes and oxidising alkenes",
+     "body": [
+      "**Lindlar catalyst** is poisoned Pd (on CaCO₃ or BaSO₄, with quinoline). With H₂ it turns an alkyne into a **cis-alkene**. **Na in liquid NH₃** is a dissolving-metal (Birch-type) reduction and gives a **trans-alkene**.",
+      "**Hydroxylation** makes a diol: use **cold dilute KMnO₄ or OsO₄**, not H₂SO₄.",
+      "**Ozonolysis**: O₃, then Zn/H₂O, cuts the C=C into two C=O compounds. Using NaBH₄ instead of Zn gives alcohols.",
+      "**Shortcut**: break the double bond and put =O on each end."
+     ],
+     "keyPoints": [
+      "Lindlar: cis-alkene. Na/liquid NH₃: trans-alkene.",
+      "Cold dilute KMnO₄ or OsO₄ gives a diol.",
+      "Ozonolysis: O₃ then Zn/H₂O gives two C=O compounds.",
+      "Shortcut: break C=C, put =O on each end."
+     ],
+     "exercises": [
+      {
+       "prompt": "Lindlar catalyst reduces an alkyne to a",
+       "options": [
+        "trans-alkene",
+        "cis-alkene",
+        "diol",
+        "alkane"
+       ],
+       "correctIndex": 1,
+       "explanation": "The poisoned catalyst stops at the alkene and adds both H to the same side."
+      },
+      {
+       "prompt": "Ozonolysis of but-2-ene gives",
+       "options": [
+        "propanal",
+        "butanal",
+        "two molecules of ethanal",
+        "ethanol"
+       ],
+       "correctIndex": 2,
+       "explanation": "Break the C=C in the middle and put =O on each end: 2 CH₃CHO."
+      },
+      {
+       "prompt": "Hydroxylation of an alkene to a diol uses",
+       "options": [
+        "cold dilute KMnO₄ or OsO₄",
+        "hot concentrated KMnO₄",
+        "H₂SO₄",
+        "NaOH"
+       ],
+       "correctIndex": 0,
+       "explanation": "Cold dilute KMnO₄ or OsO₄ adds two OH groups across the double bond."
+      }
+     ],
+     "figure": {
+      "file": "chm102-ozonolysis.png",
+      "alt": "An alkene R1R2C=CHR3 treated with ozone then zinc and water breaks at the double bond to give a ketone R1R2C=O and an aldehyde R3CHO.",
+      "caption": "Ozonolysis: break the C=C and put =O on each end"
+     },
+     "example": {
+      "problem": "What does propene, CH₃CH=CH₂, give on ozonolysis (O₃, then Zn/H₂O)?",
+      "steps": [
+       "Break the C=C.",
+       "Put =O on each end: CH₃CH=O and O=CH₂."
+      ],
+      "answer": "Ethanal (CH₃CHO) and methanal (HCHO)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alkynes-benzene",
+   "intro": "This lesson covers how alkynes are made and tested, why terminal alkynes are acidic, and how benzene reacts by substitution.",
+   "keyFormula": "Alkynes CₙH₂ₙ₋₂; CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂; terminal alkyne gives a precipitate with ammoniacal AgNO₃; benzene prefers substitution",
+   "sections": [
+    {
+     "id": "alkyne-prep",
+     "title": "Alkynes: making and reacting",
+     "body": [
+      "**Alkynes** have the general formula **CₙH₂ₙ₋₂**. They add reagents like alkenes do.",
+      "**Making ethyne**, a colourless gas: **CaC₂ + 2H₂O gives C₂H₂ + Ca(OH)₂**.",
+      "**Trimerisation**: 3C₂H₂ through a red-hot tube gives **C₆H₆ (benzene)**.",
+      "**Adding 2HX**: Markovnikov twice gives a **geminal dihalide** (both halogens on one carbon). Propyne + 2HBr gives **2,2-dibromopropane**."
+     ],
+     "keyPoints": [
+      "Alkynes: CₙH₂ₙ₋₂.",
+      "Ethyne: CaC₂ + 2H₂O gives C₂H₂ + Ca(OH)₂.",
+      "3C₂H₂ in a red-hot tube gives benzene.",
+      "Adding 2HX gives a geminal dihalide."
+     ],
+     "exercises": [
+      {
+       "prompt": "CaC₂ + 2H₂O gives",
+       "options": [
+        "C₂H₄ + CaO",
+        "C₂H₆ + CaO",
+        "CO₂ + H₂",
+        "C₂H₂ + Ca(OH)₂"
+       ],
+       "correctIndex": 3,
+       "explanation": "Calcium carbide and water make ethyne and calcium hydroxide."
+      },
+      {
+       "prompt": "Propyne + 2HBr gives",
+       "options": [
+        "1,2-dibromopropane",
+        "2,2-dibromopropane",
+        "1,1-dibromopropane",
+        "1,3-dibromopropane"
+       ],
+       "correctIndex": 1,
+       "explanation": "Markovnikov twice puts both Br on the middle carbon."
+      },
+      {
+       "prompt": "A geminal dihalide has",
+       "options": [
+        "halogens on adjacent carbons",
+        "halogens on the end carbons",
+        "both halogens on one carbon",
+        "no halogens"
+       ],
+       "correctIndex": 2,
+       "explanation": "'Geminal' means on the same carbon."
+      }
+     ]
+    },
+    {
+     "id": "alkyne-tests",
+     "title": "Telling alkanes, alkenes and alkynes apart",
+     "body": [
+      "**Bromine** (water or in CCl₄): alkanes show **no change**; alkenes and **all** alkynes **decolourise** it.",
+      "**Ammoniacal AgNO₃ or CuCl**: only a **terminal alkyne** gives a **precipitate**. Alkanes, alkenes and internal alkynes do not.",
+      "A **terminal alkyne** has the triple bond at the end (R–C≡CH), so it has an **acidic H** on an sp carbon. That is why 1-butyne gives a precipitate and 2-butyne does not."
+     ],
+     "keyPoints": [
+      "Bromine: alkanes no change; alkenes and alkynes decolourise.",
+      "Ammoniacal AgNO₃ or CuCl precipitate means terminal alkyne.",
+      "Terminal alkyne: acidic H on an sp carbon."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which test distinguishes 1-butyne from 2-butyne?",
+       "options": [
+        "Ammoniacal AgNO₃",
+        "Bromine in CCl₄",
+        "Bromine water",
+        "Cold dilute KMnO₄"
+       ],
+       "correctIndex": 0,
+       "explanation": "Only 1-butyne (terminal) has the acidic ≡C–H and gives a precipitate."
+      },
+      {
+       "prompt": "An alkene with ammoniacal AgNO₃ gives",
+       "options": [
+        "a precipitate",
+        "a gas",
+        "a violet colour",
+        "no precipitate"
+       ],
+       "correctIndex": 3,
+       "explanation": "Alkenes have no acidic C–H on the double bond."
+      }
+     ]
+    },
+    {
+     "id": "benzene-substitution",
+     "title": "Benzene prefers substitution",
+     "body": [
+      "**Benzene, C₆H₆**, prefers **substitution** to addition, in order to keep its stable aromatic ring.",
+      "**Electrophilic aromatic substitution**: an electron-seeking species (an **electrophile**) replaces an H on the ring.",
+      "**Nitration**: the attacking species is **NO₂⁺**. **Sulphonation**: concentrated H₂SO₄ gives **C₆H₅SO₃H** (benzenesulphonic acid)."
+     ],
+     "keyPoints": [
+      "Benzene is C₆H₆ and prefers substitution.",
+      "Electrophilic substitution: an electrophile replaces an H.",
+      "Nitration: NO₂⁺ attacks. Sulphonation: conc. H₂SO₄ gives C₆H₅SO₃H."
+     ],
+     "exercises": [
+      {
+       "prompt": "In nitration, the attacking species is",
+       "options": [
+        "NO₂⁻",
+        "NO₂⁺",
+        "NO₃⁻",
+        "NH₂⁺"
+       ],
+       "correctIndex": 1,
+       "explanation": "The nitronium ion is the electrophile."
+      },
+      {
+       "prompt": "Benzene prefers substitution in order to keep its",
+       "options": [
+        "C=C bonds",
+        "free radicals",
+        "stable ring",
+        "single bonds"
+       ],
+       "correctIndex": 2,
+       "explanation": "Addition would destroy the delocalised ring."
+      }
+     ]
+    },
+    {
+     "id": "directing-effects",
+     "title": "Directing effects",
+     "body": [
+      "The group already on the ring decides where the next one goes.",
+      "**Activators** such as –OH and –CH₃ direct to **ortho and para**. **Deactivators** such as –NO₂, –COOH, –CHO and –SO₃H direct to **meta**.",
+      "**Exam trap**: the halogens (–Cl, –Br) are the odd ones. They **deactivate** the ring but still direct **ortho and para**."
+     ],
+     "keyPoints": [
+      "Activators (–OH, –CH₃): ortho and para.",
+      "Deactivators (–NO₂, –COOH, –CHO, –SO₃H): meta.",
+      "Halogens: deactivating but ortho/para directing."
+     ],
+     "exercises": [
+      {
+       "prompt": "–NO₂ on a benzene ring directs the next group to",
+       "options": [
+        "meta",
+        "ortho and para",
+        "only ortho",
+        "only para"
+       ],
+       "correctIndex": 0,
+       "explanation": "–NO₂ is a deactivator and directs meta."
+      },
+      {
+       "prompt": "The –Cl group on a ring is",
+       "options": [
+        "activating and meta directing",
+        "deactivating and meta directing",
+        "activating and ortho/para directing",
+        "deactivating but ortho/para directing"
+       ],
+       "correctIndex": 3,
+       "explanation": "Halogens are the odd ones out."
+      }
+     ],
+     "figure": {
+      "file": "chm102-directing.png",
+      "alt": "Two benzene rings. Left: a ring with group G such as OH or CH3, an activator, showing ortho and para positions. Right: a ring with group W such as NO2, COOH, CHO or SO3H, a deactivator, showing meta positions.",
+      "caption": "The group on the ring decides where the next one goes"
+     }
+    }
+   ]
+  },
+  {
+   "id": "alcohols-phenols",
+   "intro": "This lesson covers how alcohols are made, why phenol is acidic, how to classify alcohols with the Lucas test, and what oxidation gives.",
+   "keyFormula": "Alcohol class = number of carbon groups on the C–OH carbon; acidity phenol > water > methanol > ethanol; Lucas: 3° immediate, 2° minutes, 1° heat",
+   "sections": [
+    {
+     "id": "alcohol-prep",
+     "title": "Making alcohols",
+     "body": [
+      "An **alcohol** has –OH on a saturated carbon. A **phenol** has –OH directly on a benzene ring. The **class** of an alcohol is the number of carbon groups on the carbon that holds –OH (1°, 2° or 3°).",
+      "**Grignard reagent + carbonyl, then H₃O⁺**: methanal (HCHO) gives a **1° alcohol**, any other aldehyde gives a **2° alcohol**, and a ketone gives a **3° alcohol**.",
+      "**Hydration of alkenes** (acid catalyst) follows Markovnikov. Isobutene gives **2-methylpropan-2-ol**.",
+      "**Industrial methanol**: CO + 2H₂ gives CH₃OH over a metal oxide catalyst. Your course note gives CuO/ZnO or Cu/ZnO/Al₂O₃ at 350–400 °C.",
+      "**Reduction**: **LiAlH₄** reduces aldehydes, ketones and acids to alcohols."
+     ],
+     "keyPoints": [
+      "Class = number of carbon groups on the C–OH carbon.",
+      "Grignard + HCHO gives 1°; + aldehyde gives 2°; + ketone gives 3°.",
+      "Alkene hydration follows Markovnikov.",
+      "CO + 2H₂ gives CH₃OH over a metal oxide catalyst.",
+      "LiAlH₄ reduces aldehydes, ketones and acids to alcohols."
+     ],
+     "exercises": [
+      {
+       "prompt": "A Grignard reagent reacting with a ketone, then H₃O⁺, gives a",
+       "options": [
+        "1° alcohol",
+        "3° alcohol",
+        "2° alcohol",
+        "phenol"
+       ],
+       "correctIndex": 1,
+       "explanation": "The carbon that holds –OH ends up with three carbon groups."
+      },
+      {
+       "prompt": "A Grignard reagent reacting with methanal, then H₃O⁺, gives a",
+       "options": [
+        "2° alcohol",
+        "3° alcohol",
+        "1° alcohol",
+        "ketone"
+       ],
+       "correctIndex": 2,
+       "explanation": "The carbon that holds –OH carries two H and one R group."
+      },
+      {
+       "prompt": "Acid-catalysed hydration of isobutene gives",
+       "options": [
+        "2-methylpropan-2-ol",
+        "2-methylpropan-1-ol",
+        "butan-1-ol",
+        "butan-2-ol"
+       ],
+       "correctIndex": 0,
+       "explanation": "Markovnikov: OH goes to the carbon with fewer H, giving a 3° alcohol."
+      }
+     ],
+     "figure": {
+      "file": "chm102-grignard.png",
+      "alt": "A Grignard reagent R-MgX reacts with methanal to give a primary alcohol, with another aldehyde to give a secondary alcohol, and with a ketone to give a tertiary alcohol, after H3O+.",
+      "caption": "Grignard reagent + carbonyl compound, then H₃O⁺"
+     }
+    },
+    {
+     "id": "alcohol-properties",
+     "title": "Boiling point and acidity",
+     "body": [
+      "**Boiling point**: more hydrogen bonding means a higher boiling point. In general **diols > alcohols > amines > aldehydes and ketones > ethers**.",
+      "**Acidity**: **phenol > water > methanol > ethanol**. Phenol wins because **resonance stabilises the phenoxide ion**.",
+      "Remember: a **lower pKa** means a **stronger acid**."
+     ],
+     "keyPoints": [
+      "Boiling point: diols > alcohols > amines > aldehydes/ketones > ethers.",
+      "Acidity: phenol > water > methanol > ethanol.",
+      "Phenoxide is stabilised by resonance.",
+      "Lower pKa = stronger acid."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which is the most acidic?",
+       "options": [
+        "Ethanol",
+        "Methanol",
+        "Water",
+        "Phenol"
+       ],
+       "correctIndex": 3,
+       "explanation": "Resonance stabilises the phenoxide ion, so phenol gives up H⁺ most easily."
+      },
+      {
+       "prompt": "Which has the highest boiling point?",
+       "options": [
+        "An ether",
+        "A diol",
+        "An aldehyde",
+        "A ketone"
+       ],
+       "correctIndex": 1,
+       "explanation": "A diol can form the most hydrogen bonds."
+      },
+      {
+       "prompt": "A smaller pKa means a",
+       "options": [
+        "weaker acid",
+        "stronger base only",
+        "stronger acid",
+        "neutral compound"
+       ],
+       "correctIndex": 2,
+       "explanation": "pKa = –log Ka, so a bigger Ka gives a smaller pKa."
+      }
+     ]
+    },
+    {
+     "id": "alcohol-tests",
+     "title": "Lucas test and oxidation",
+     "body": [
+      "**Lucas test** (anhydrous ZnCl₂ + conc. HCl): watch how fast the mixture turns cloudy. **3°: immediately. 2°: within minutes. 1°: only on heating.**",
+      "Common oxidising agents are **KMnO₄, Na₂Cr₂O₇ and H₂CrO₄**.",
+      "**1° alcohol** gives an aldehyde, then a carboxylic acid. **2° alcohol** gives a ketone. **3° alcohol** resists oxidation because the carbon holding –OH **has no H**.",
+      "**Phenol or ethanol?** FeCl₃ gives **violet** with phenol. Bromine water gives a **white precipitate** (2,4,6-tribromophenol) with phenol. Tollens' reagent cannot tell them apart."
+     ],
+     "keyPoints": [
+      "Lucas: 3° immediate, 2° minutes, 1° only on heating.",
+      "1° gives aldehyde then acid; 2° gives ketone; 3° resists.",
+      "3° has no H on the C–OH carbon.",
+      "FeCl₃ violet = phenol."
+     ],
+     "exercises": [
+      {
+       "prompt": "In the Lucas test, which alcohol turns cloudy immediately?",
+       "options": [
+        "A 3° alcohol",
+        "A 1° alcohol",
+        "A 2° alcohol",
+        "Methanol"
+       ],
+       "correctIndex": 0,
+       "explanation": "The 3° carbocation forms fastest."
+      },
+      {
+       "prompt": "A 3° alcohol resists oxidation because",
+       "options": [
+        "it has no oxygen",
+        "it is too acidic",
+        "it has too few carbons",
+        "the C–OH carbon has no H"
+       ],
+       "correctIndex": 3,
+       "explanation": "Oxidation removes an H from the carbon that holds –OH."
+      },
+      {
+       "prompt": "A violet colour with FeCl₃ shows",
+       "options": [
+        "ethanol",
+        "phenol",
+        "an aldehyde",
+        "an ester"
+       ],
+       "correctIndex": 1,
+       "explanation": "Phenols form a coloured complex with Fe³⁺."
+      },
+      {
+       "prompt": "Oxidation of a 2° alcohol gives a",
+       "options": [
+        "aldehyde",
+        "carboxylic acid",
+        "ketone",
+        "alkane"
+       ],
+       "correctIndex": 2,
+       "explanation": "It loses one H from the carbon and one from –OH to give C=O."
+      }
+     ],
+     "figure": {
+      "file": "chm102-alcohol-oxidation.png",
+      "alt": "Flow chart: a primary alcohol is oxidised to an aldehyde and then to a carboxylic acid, a secondary alcohol is oxidised to a ketone, and a tertiary alcohol gives no reaction.",
+      "caption": "What oxidation gives for each class of alcohol"
+     }
+    }
+   ]
+  },
+  {
+   "id": "aldehydes-ketones",
+   "intro": "This lesson covers the C=O group, what tests separate aldehydes from ketones, and how to decide between the aldol and Cannizzaro reactions.",
+   "keyFormula": "Fehling's: aldehydes only; iodoform: CH₃CO– or CH₃CH(OH)–; has α-H → aldol; no α-H → Cannizzaro",
+   "sections": [
+    {
+     "id": "carbonyl-group",
+     "title": "The carbonyl group",
+     "body": [
+      "Both aldehydes and ketones contain **C=O**. **Aldehydes** (R–CHO) are **easily oxidised**; **ketones** (R–CO–R′) are not.",
+      "Carboxylic acids are treated separately because an electronegative atom (O, Cl or N in their family) sits on the C=O and changes its reactivity.",
+      "**Hydration**: **formaldehyde** adds water most readily. It has no electron-donating alkyl groups, so its carbon is the **most electrophilic**.",
+      "**Rosenmund reduction**: acyl chloride + H₂ over **poisoned Pd/BaSO₄** gives an **aldehyde**."
+     ],
+     "keyPoints": [
+      "Aldehydes are easily oxidised; ketones are not.",
+      "Formaldehyde hydrates most readily (no alkyl groups).",
+      "Rosenmund: RCOCl + H₂ over poisoned Pd/BaSO₄ gives an aldehyde."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which carbonyl compound adds water most readily?",
+       "options": [
+        "Formaldehyde",
+        "Propanone",
+        "Butanone",
+        "Benzaldehyde"
+       ],
+       "correctIndex": 0,
+       "explanation": "It has no electron-donating alkyl groups, so its carbon is the most electrophilic."
+      },
+      {
+       "prompt": "The Rosenmund reduction turns an acyl chloride into an",
+       "options": [
+        "alcohol",
+        "carboxylic acid",
+        "ketone",
+        "aldehyde"
+       ],
+       "correctIndex": 3,
+       "explanation": "The poisoned catalyst stops the reduction at the aldehyde."
+      },
+      {
+       "prompt": "Which is easily oxidised?",
+       "options": [
+        "A ketone",
+        "An aldehyde",
+        "An ether",
+        "An alkane"
+       ],
+       "correctIndex": 1,
+       "explanation": "The aldehyde carbon carries an H that can be replaced by –OH."
+      }
+     ],
+     "figure": {
+      "file": "chm102-carbonyl.png",
+      "alt": "An aldehyde R-CHO and a ketone R-CO-R prime, each with a double bond between carbon and oxygen; oxygen carries a partial negative charge and carbon a partial positive charge.",
+      "caption": "The carbonyl group C=O"
+     }
+    },
+    {
+     "id": "carbonyl-tests",
+     "title": "Tests and reactions",
+     "body": [
+      "**Fehling's solution**: aliphatic aldehydes give **brick-red Cu₂O**; ketones do not.",
+      "**Chromic acid (H₂CrO₄)**: aldehydes become acids; ketones do not react.",
+      "**Iodoform test** (I₂ + NaOH or Na₂CO₃): **yellow CHI₃** with CH₃CO– compounds, ethanal, ethanol and CH₃CH(OH)– alcohols.",
+      "**Oxime**: with NH₂OH gives R₂C=N–OH. **Schiff base (imine)**: with a primary amine R′NH₂ gives R₂C=N–R′.",
+      "**Acetal**: excess alcohol + acid puts **two –OR groups on one carbon**."
+     ],
+     "keyPoints": [
+      "Fehling's: brick-red Cu₂O with aliphatic aldehydes only.",
+      "Iodoform: yellow CHI₃ with CH₃CO–, ethanal, ethanol, CH₃CH(OH)–.",
+      "NH₂OH gives an oxime; R′NH₂ gives an imine.",
+      "Acetal: two –OR groups on one carbon."
+     ],
+     "exercises": [
+      {
+       "prompt": "A brick-red precipitate with Fehling's solution shows an",
+       "options": [
+        "ketone",
+        "alcohol",
+        "aliphatic aldehyde",
+        "ether"
+       ],
+       "correctIndex": 2,
+       "explanation": "The aldehyde reduces Cu²⁺ to red Cu₂O."
+      },
+      {
+       "prompt": "A yellow precipitate with I₂/NaOH points to the",
+       "options": [
+        "iodoform reaction",
+        "Cannizzaro reaction",
+        "aldol reaction",
+        "Wurtz reaction"
+       ],
+       "correctIndex": 0,
+       "explanation": "The yellow solid is CHI₃."
+      },
+      {
+       "prompt": "A ketone with NH₂OH gives an",
+       "options": [
+        "acetal",
+        "imine",
+        "acid chloride",
+        "oxime"
+       ],
+       "correctIndex": 3,
+       "explanation": "R₂C=N–OH is an oxime."
+      },
+      {
+       "prompt": "Which compound gives the iodoform test?",
+       "options": [
+        "Methanol",
+        "Ethanol",
+        "Propan-1-ol",
+        "Methanal"
+       ],
+       "correctIndex": 1,
+       "explanation": "CH₃CH(OH)– alcohols such as ethanol are oxidised to a CH₃CO– compound first."
+      }
+     ],
+     "figure": {
+      "file": "chm102-acetal.png",
+      "alt": "An acetal: one carbon bonded to R, to H and to two OR prime groups.",
+      "caption": "Acetal: two –OR′ groups on one carbon"
+     }
+    },
+    {
+     "id": "aldol-cannizzaro",
+     "title": "Aldol or Cannizzaro?",
+     "body": [
+      "An **α-hydrogen** is an H on the carbon next to the C=O.",
+      "**Aldol** (dilute base) needs **at least one α-H**. **Cannizzaro** (concentrated NaOH) works when there is **no α-H**: one molecule is oxidised and another reduced, giving an alcohol and a carboxylate salt.",
+      "**Exam trap**: *has α-H* (butanal) means **aldol**. *No α-H* (formaldehyde, benzaldehyde) means **Cannizzaro**."
+     ],
+     "keyPoints": [
+      "α-H: an H on the carbon next to C=O.",
+      "Has α-H: aldol (dilute base).",
+      "No α-H: Cannizzaro (conc. NaOH) gives alcohol + carboxylate."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which compound undergoes the Cannizzaro reaction?",
+       "options": [
+        "Butanal",
+        "Propanal",
+        "Benzaldehyde",
+        "Ethanal"
+       ],
+       "correctIndex": 2,
+       "explanation": "Benzaldehyde has no α-H."
+      },
+      {
+       "prompt": "Which compound undergoes the aldol reaction?",
+       "options": [
+        "Butanal",
+        "Methanal",
+        "Benzaldehyde",
+        "2,2-Dimethylpropanal"
+       ],
+       "correctIndex": 0,
+       "explanation": "Butanal has α-H atoms."
+      },
+      {
+       "prompt": "The Cannizzaro reaction of methanal in conc. NaOH gives",
+       "options": [
+        "ethanol only",
+        "methane",
+        "propanone",
+        "methanol and sodium methanoate"
+       ],
+       "correctIndex": 3,
+       "explanation": "One molecule is oxidised to the acid salt and another is reduced to the alcohol."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "carboxylic-acids-derivatives",
+   "intro": "This lesson covers common acid names, what makes one acid stronger than another, and the esters, amides and acid chlorides made from acids.",
+   "keyFormula": "Anything that stabilises –COO⁻ makes the acid stronger; ester name = alkyl + alkanoate; NaHCO₃ fizzing = acid",
+   "sections": [
+    {
+     "id": "acid-names",
+     "title": "Naming common acids",
+     "body": [
+      "A **carboxylic acid** contains **–COOH**. A **derivative** is made by replacing its –OH with another group.",
+      "**Methanoic acid** (HCOOH) is **formic acid**, from ant venom. **Ethanoic acid** (CH₃COOH) is **acetic acid**, in vinegar. **Butanoic acid** is **butyric acid**. **Pentanoic acid** is **valeric acid**, named after the **valerian plant**. **Pentanedioic acid**, HOOC(CH₂)₃COOH, is **glutaric acid**. **Benzoic acid**, C₆H₅COOH, is a food and drink preservative."
+     ],
+     "keyPoints": [
+      "–COOH is the carboxylic acid group.",
+      "Methanoic = formic (ants); ethanoic = acetic (vinegar).",
+      "Pentanoic = valeric (valerian plant).",
+      "Pentanedioic = glutaric."
+     ],
+     "exercises": [
+      {
+       "prompt": "The common name of ethanoic acid is",
+       "options": [
+        "formic acid",
+        "acetic acid",
+        "butyric acid",
+        "valeric acid"
+       ],
+       "correctIndex": 1,
+       "explanation": "Acetic acid is the acid in vinegar."
+      },
+      {
+       "prompt": "Formic acid is the common name of",
+       "options": [
+        "ethanoic acid",
+        "propanoic acid",
+        "methanoic acid",
+        "benzoic acid"
+       ],
+       "correctIndex": 2,
+       "explanation": "It was first found in ant venom."
+      },
+      {
+       "prompt": "Valeric acid is named after",
+       "options": [
+        "the valerian plant",
+        "goat fat",
+        "vinegar",
+        "ant venom"
+       ],
+       "correctIndex": 0,
+       "explanation": "The goat-named acids are caproic, caprylic and capric."
+      }
+     ]
+    },
+    {
+     "id": "acid-strength",
+     "title": "Acid strength",
+     "body": [
+      "**Anything that stabilises the carboxylate ion (–COO⁻) makes the acid stronger.**",
+      "**Electron-withdrawing groups increase acidity**: p-nitrobenzoic > benzoic > p-hydroxybenzoic acid.",
+      "**More halogens, stronger acid**: CBr₃COOH > CHBr₂COOH > CH₂BrCOOH > CH₃COOH.",
+      "**Electron-donating groups decrease acidity**: HCOOH > CH₃COOH.",
+      "**Weakest to strongest**: aniline (a base) < ethanol < 2-nitrophenol < ethanoic acid < methanoic acid."
+     ],
+     "keyPoints": [
+      "Stabilising –COO⁻ makes the acid stronger.",
+      "Electron-withdrawing groups raise acidity; donating groups lower it.",
+      "CBr₃COOH > CHBr₂COOH > CH₂BrCOOH > CH₃COOH.",
+      "HCOOH > CH₃COOH."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which is the strongest acid?",
+       "options": [
+        "CH₃COOH",
+        "CH₂BrCOOH",
+        "CHBr₂COOH",
+        "CBr₃COOH"
+       ],
+       "correctIndex": 3,
+       "explanation": "Three electron-withdrawing Br atoms stabilise the carboxylate most."
+      },
+      {
+       "prompt": "Which is stronger, HCOOH or CH₃COOH?",
+       "options": [
+        "CH₃COOH",
+        "HCOOH",
+        "They are equal",
+        "Neither is an acid"
+       ],
+       "correctIndex": 1,
+       "explanation": "The CH₃ group donates electrons and weakens the acid."
+      },
+      {
+       "prompt": "Which is the most acidic?",
+       "options": [
+        "Benzoic acid",
+        "p-Hydroxybenzoic acid",
+        "p-Nitrobenzoic acid",
+        "Phenol"
+       ],
+       "correctIndex": 2,
+       "explanation": "The –NO₂ group withdraws electrons and stabilises the carboxylate."
+      }
+     ]
+    },
+    {
+     "id": "acid-reactions",
+     "title": "Reactions of acids",
+     "body": [
+      "**Test**: **NaHCO₃ gives fizzing (CO₂)**. Esters do not.",
+      "**Acid chloride**: RCOOH + PCl₅ or SOCl₂ gives RCOCl.",
+      "**Reduction**: **LiAlH₄** gives a 1° alcohol. **NaBH₄ does not work**."
+     ],
+     "keyPoints": [
+      "NaHCO₃ fizzing means a carboxylic acid.",
+      "PCl₅ or SOCl₂ turns RCOOH into RCOCl.",
+      "LiAlH₄ reduces RCOOH to a 1° alcohol; NaBH₄ does not."
+     ],
+     "exercises": [
+      {
+       "prompt": "Fizzing with NaHCO₃ shows a",
+       "options": [
+        "carboxylic acid",
+        "ester",
+        "ketone",
+        "alcohol"
+       ],
+       "correctIndex": 0,
+       "explanation": "The acid releases CO₂ from the hydrogencarbonate."
+      },
+      {
+       "prompt": "Which reagent reduces a carboxylic acid to a 1° alcohol?",
+       "options": [
+        "NaBH₄",
+        "H₂/Lindlar",
+        "Zn(Hg)/HCl",
+        "LiAlH₄"
+       ],
+       "correctIndex": 3,
+       "explanation": "NaBH₄ is too weak for acids."
+      },
+      {
+       "prompt": "Which reagent turns RCOOH into RCOCl?",
+       "options": [
+        "NaOH",
+        "SOCl₂",
+        "NaBH₄",
+        "KMnO₄"
+       ],
+       "correctIndex": 1,
+       "explanation": "SOCl₂ and PCl₅ replace –OH with –Cl."
+      }
+     ]
+    },
+    {
+     "id": "acid-derivatives",
+     "title": "Esters, amides and other derivatives",
+     "body": [
+      "**Acid chlorides, anhydrides, esters and amides** are derivatives of carboxylic acids. **Aldehydes are not.**",
+      "**Naming esters**: alkyl (from the alcohol) + alkanoate (from the acid). CH₃CH₂COOCH₂CH₂CH₂CH₂CH₃ is **pentyl propanoate**.",
+      "**Ester from acid chloride**: RCOCl + R′OH gives RCOOR′ + HCl. It is **fast and irreversible**, because HCl gas escapes.",
+      "**Ammonolysis**: RCOCl + NH₃ gives **RCONH₂ (an amide)**.",
+      "**Saponification**: ester + NaOH gives a carboxylate salt + alcohol. Ethyl propanoate gives **sodium propanoate + ethanol**.",
+      "**Bouveault–Blanc**: ester + Na in ethanol gives **two alcohols**, RCH₂OH + R′OH."
+     ],
+     "keyPoints": [
+      "Derivatives: acid chloride, anhydride, ester, amide. Aldehydes are not.",
+      "Ester name: alkyl (alcohol) + alkanoate (acid).",
+      "RCOCl + R′OH gives ester + HCl (fast, irreversible).",
+      "RCOCl + NH₃ gives an amide.",
+      "Saponification gives carboxylate salt + alcohol.",
+      "Bouveault–Blanc gives two alcohols."
+     ],
+     "exercises": [
+      {
+       "prompt": "The ester CH₃CH₂COOCH₂CH₂CH₂CH₂CH₃ is called",
+       "options": [
+        "propyl pentanoate",
+        "pentyl butanoate",
+        "pentyl propanoate",
+        "ethyl hexanoate"
+       ],
+       "correctIndex": 2,
+       "explanation": "The alkyl part (pentyl) comes from the alcohol, the –oate part (propanoate, 3 carbons) from the acid."
+      },
+      {
+       "prompt": "Saponification of ethyl propanoate gives",
+       "options": [
+        "sodium propanoate and ethanol",
+        "propanoic acid and ethanol",
+        "propan-1-ol and sodium ethanoate",
+        "ethene"
+       ],
+       "correctIndex": 0,
+       "explanation": "NaOH splits the ester into the carboxylate salt and the alcohol."
+      },
+      {
+       "prompt": "RCOCl + NH₃ gives a(n)",
+       "options": [
+        "ester",
+        "anhydride",
+        "acid",
+        "amide"
+       ],
+       "correctIndex": 3,
+       "explanation": "Ammonia replaces Cl to give RCONH₂."
+      },
+      {
+       "prompt": "Which is NOT a derivative of a carboxylic acid?",
+       "options": [
+        "An ester",
+        "An aldehyde",
+        "An amide",
+        "An acid chloride"
+       ],
+       "correctIndex": 1,
+       "explanation": "Aldehydes have no –OH group to replace."
+      }
+     ],
+     "figure": {
+      "file": "chm102-derivatives.png",
+      "alt": "Four derivatives of carboxylic acids drawn with the group that replaces the OH highlighted: acid chloride RCOCl, acid anhydride (RCO)2O, ester RCOOR prime, and N-substituted amide RCONHR prime.",
+      "caption": "Carboxylic acid derivatives (–OH replaced by another group)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "biochemistry",
+   "intro": "This lesson covers sugars, amino acids and fats, including reducing sugars, zwitterions, the ninhydrin test and why triglycerides contain no glucose.",
+   "keyFormula": "Reducing sugar = free anomeric carbon; zwitterion = –NH₃⁺ and –COO⁻; triglyceride = glycerol + 3 fatty acids",
+   "sections": [
+    {
+     "id": "carbohydrates",
+     "title": "Carbohydrates",
+     "body": [
+      "A **monosaccharide** is a single sugar unit. **Ribose** (C₅H₁₀O₅) is an **aldopentose**: 5 carbons with an aldehyde group. **D-Arabinose** is an aldopentose with **3 chiral centres** (C2, C3, C4).",
+      "A **reducing sugar** has a **free anomeric carbon**: glucose, galactose, ribose and arabinose. **Sucrose is non-reducing** because both anomeric carbons are locked in the glycosidic bond.",
+      "**Polysaccharides (glycans)**: starch, glycogen, inulin, cellulose. **Cellobiose is only a disaccharide.**",
+      "**Cellulose nitrate** is made by nitrating cellulose. It is **guncotton** or smokeless powder, used in explosives and propellants. Gunpowder is a different mixture.",
+      "**Fermentation**: diastase turns starch into maltose. Yeast enzymes finish the job, with **zymase** turning glucose into **ethanol + CO₂**."
+     ],
+     "keyPoints": [
+      "Ribose is an aldopentose (C₅H₁₀O₅).",
+      "Reducing sugar: free anomeric carbon.",
+      "Sucrose is non-reducing.",
+      "Polysaccharides: starch, glycogen, inulin, cellulose.",
+      "Zymase: glucose to ethanol + CO₂."
+     ],
+     "exercises": [
+      {
+       "prompt": "Sucrose is a non-reducing sugar because",
+       "options": [
+        "it has no oxygen",
+        "it is a polysaccharide",
+        "both anomeric carbons are in the glycosidic bond",
+        "it has no carbons"
+       ],
+       "correctIndex": 2,
+       "explanation": "No free anomeric carbon is left to open and reduce."
+      },
+      {
+       "prompt": "Which is a polysaccharide?",
+       "options": [
+        "Glycogen",
+        "Cellobiose",
+        "Sucrose",
+        "Ribose"
+       ],
+       "correctIndex": 0,
+       "explanation": "Cellobiose is a disaccharide, sucrose is a disaccharide and ribose is a monosaccharide."
+      },
+      {
+       "prompt": "Zymase converts glucose into",
+       "options": [
+        "maltose",
+        "starch",
+        "glycerol",
+        "ethanol and CO₂"
+       ],
+       "correctIndex": 3,
+       "explanation": "This is the final step of fermentation by yeast."
+      },
+      {
+       "prompt": "Ribose is a(n)",
+       "options": [
+        "ketohexose",
+        "aldopentose",
+        "disaccharide",
+        "aldohexose"
+       ],
+       "correctIndex": 1,
+       "explanation": "It has 5 carbons and an aldehyde group."
+      }
+     ],
+     "figure": {
+      "file": "chm102-sugars.png",
+      "alt": "Left: the Fischer projection of D-arabinose with an aldehyde at carbon 1, chiral centres at carbons 2, 3 and 4, and CH2OH at carbon 5. Right: oxidation of D-glucose by bromine water, which turns the CHO group into COOH to give gluconic acid.",
+      "caption": "D-Arabinose and the oxidation of glucose by bromine water"
+     }
+    },
+    {
+     "id": "amino-acids",
+     "title": "Amino acids",
+     "body": [
+      "A **zwitterion** is an ion with both a positive (–NH₃⁺) and a negative (–COO⁻) charge, so it has **no net charge**. It dominates at the **isoelectric point (pI)**.",
+      "**Contain sulphur**: methionine, cysteine. **Aromatic**: phenylalanine, tyrosine, tryptophan (not glutamine). **Imino acid**: proline (no free –NH₂). **Basic, high pI**: lysine, histidine.",
+      "**Essential** amino acids must come from food, for example valine, tryptophan, lysine and methionine.",
+      "**Ninhydrin test**: free amino acids give a **deep purple** colour (Ruhemann's purple). **Proline is an exception and gives yellow.**"
+     ],
+     "keyPoints": [
+      "Zwitterion: –NH₃⁺ and –COO⁻, no net charge.",
+      "Sulphur: methionine, cysteine. Aromatic: Phe, Tyr, Trp.",
+      "Proline is an imino acid.",
+      "Lysine and histidine are basic.",
+      "Ninhydrin: purple (proline: yellow)."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which amino acid contains sulphur?",
+       "options": [
+        "Lysine",
+        "Proline",
+        "Cysteine",
+        "Tyrosine"
+       ],
+       "correctIndex": 2,
+       "explanation": "Methionine and cysteine are the sulphur-containing ones."
+      },
+      {
+       "prompt": "Which is an imino acid?",
+       "options": [
+        "Proline",
+        "Lysine",
+        "Cysteine",
+        "Valine"
+       ],
+       "correctIndex": 0,
+       "explanation": "Its nitrogen is a secondary amine in a ring, so there is no free –NH₂."
+      },
+      {
+       "prompt": "Ninhydrin gives a deep purple colour with",
+       "options": [
+        "proline",
+        "glycerol",
+        "fatty acids",
+        "most free amino acids"
+       ],
+       "correctIndex": 3,
+       "explanation": "Proline is the exception and gives yellow."
+      },
+      {
+       "prompt": "Which is NOT aromatic?",
+       "options": [
+        "Phenylalanine",
+        "Glutamine",
+        "Tyrosine",
+        "Tryptophan"
+       ],
+       "correctIndex": 1,
+       "explanation": "Glutamine has no benzene ring."
+      }
+     ],
+     "figure": {
+      "file": "chm102-amino-acids.png",
+      "alt": "Left: an amino acid zwitterion with NH3 plus and COO minus on the same alpha carbon. Right: proline, a five-membered ring where the nitrogen is a secondary amine.",
+      "caption": "A zwitterion and proline"
+     }
+    },
+    {
+     "id": "lipids",
+     "title": "Lipids",
+     "body": [
+      "A **triglyceride** is an **ester of glycerol with 3 fatty acids**. It contains **no glucose**.",
+      "**Linolenic acid** is omega-3, 18 carbons, 3 double bonds (9,12,15-octadecatrienoic acid).",
+      "**Saturated fatty acids** have no C=C, and fats rich in them are usually **solid at room temperature**.",
+      "**Protective films** come from **drying oils**, which are highly **unsaturated**. They harden into films that keep out moisture."
+     ],
+     "keyPoints": [
+      "Triglyceride: glycerol + 3 fatty acids (an ester).",
+      "Linolenic acid: omega-3, 18 C, 3 C=C.",
+      "Saturated fats: no C=C, usually solid.",
+      "Drying oils (unsaturated) form protective films."
+     ],
+     "exercises": [
+      {
+       "prompt": "A triglyceride is an ester of",
+       "options": [
+        "glucose and 3 fatty acids",
+        "glycerol and 3 amino acids",
+        "glycerol and 3 fatty acids",
+        "glucose and glycerol"
+       ],
+       "correctIndex": 2,
+       "explanation": "It contains glycerol only, no glucose."
+      },
+      {
+       "prompt": "Protective films come from",
+       "options": [
+        "highly unsaturated drying oils",
+        "saturated fats",
+        "glucose",
+        "amino acids"
+       ],
+       "correctIndex": 0,
+       "explanation": "They harden in air to form a film."
+      },
+      {
+       "prompt": "Linolenic acid has",
+       "options": [
+        "16 carbons and no double bonds",
+        "18 carbons and 1 double bond",
+        "20 carbons and 4 double bonds",
+        "18 carbons and 3 double bonds"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is 9,12,15-octadecatrienoic acid."
+      }
+     ],
+     "figure": {
+      "file": "chm102-triglyceride.png",
+      "alt": "A triglyceride: a glycerol backbone of CH2, CH and CH2 joined through three ester links to three fatty acid chains R1, R2 and R3.",
+      "caption": "A triglyceride: glycerol + 3 fatty acids"
+     }
+    }
+   ]
+  },
+  {
+   "id": "exam-revision-sheet",
+   "intro": "This last lesson is a quick-fire sheet: ten 'if you see X, think Y' pairs that come up again and again, plus five self-test questions.",
+   "keyFormula": "Lindlar = cis; Na/NH₃ = trans; HBr + peroxide = anti-Markovnikov; AgNO₃ precipitate = terminal alkyne; Lucas immediate = 3°; FeCl₃ violet = phenol",
+   "sections": [
+    {
+     "id": "pairs",
+     "title": "If you see this, think that",
+     "body": [
+      "Ten pairs appear easily in objective questions:",
+      "**Lindlar** → **cis-alkene**. **Na in liquid NH₃** → **trans-alkene**. **HBr + peroxide** → **anti-Markovnikov**.",
+      "**Ammoniacal AgNO₃ precipitate** → **terminal alkyne**. **Immediate cloudiness in the Lucas test** → **3° alcohol**. **Violet with FeCl₃** → **phenol**.",
+      "**Brick-red precipitate** → **aldehyde**. **Yellow precipitate with I₂/NaOH** → **iodoform reaction**. **Fizzing with NaHCO₃** → **carboxylic acid**. **Purple with ninhydrin** → **amino acid**."
+     ],
+     "keyPoints": [
+      "Lindlar: cis. Na/liquid NH₃: trans.",
+      "HBr + peroxide: anti-Markovnikov.",
+      "AgNO₃ precipitate: terminal alkyne.",
+      "Lucas immediate: 3° alcohol.",
+      "FeCl₃ violet: phenol.",
+      "Brick-red: aldehyde. Yellow with I₂/NaOH: iodoform.",
+      "NaHCO₃ fizz: carboxylic acid. Ninhydrin purple: amino acid."
+     ],
+     "exercises": [
+      {
+       "prompt": "A precipitate with ammoniacal AgNO₃ suggests a",
+       "options": [
+        "alkene",
+        "terminal alkyne",
+        "alkane",
+        "ketone"
+       ],
+       "correctIndex": 1,
+       "explanation": "Only a terminal alkyne has the acidic ≡C–H."
+      },
+      {
+       "prompt": "Na in liquid NH₃ reduces an alkyne to a",
+       "options": [
+        "cis-alkene",
+        "alkane",
+        "trans-alkene",
+        "diol"
+       ],
+       "correctIndex": 2,
+       "explanation": "Dissolving-metal reduction gives the trans isomer."
+      },
+      {
+       "prompt": "Immediate cloudiness in the Lucas test shows a",
+       "options": [
+        "3° alcohol",
+        "1° alcohol",
+        "2° alcohol",
+        "phenol"
+       ],
+       "correctIndex": 0,
+       "explanation": "3° alcohols react fastest."
+      },
+      {
+       "prompt": "A brick-red precipitate with Fehling's solution shows an",
+       "options": [
+        "ketone",
+        "phenol",
+        "amino acid",
+        "aldehyde"
+       ],
+       "correctIndex": 3,
+       "explanation": "Aldehydes reduce Cu²⁺ to Cu₂O."
+      },
+      {
+       "prompt": "Purple colour with ninhydrin shows an",
+       "options": [
+        "alcohol",
+        "amino acid",
+        "carboxylic acid only",
+        "terminal alkyne"
+       ],
+       "correctIndex": 1,
+       "explanation": "Ruhemann's purple forms with free amino acids (proline gives yellow)."
+      }
+     ]
+    },
+    {
+     "id": "test-yourself",
+     "title": "Test yourself",
+     "body": [
+      "Cover the answers below and try these first.",
+      "**1. Why can fractional distillation not separate an azeotrope?** Vapour and liquid have the same composition.",
+      "**2. How many ¹H NMR signals does propanal give?** Three.",
+      "**3. What does propene give with HBr and peroxide?** 1-Bromopropane.",
+      "**4. Why do 3° alcohols resist oxidation?** No H on the carbon holding –OH.",
+      "**5. Why is sucrose non-reducing?** Both anomeric carbons are used in the glycosidic bond."
+     ],
+     "keyPoints": [
+      "Azeotrope: vapour and liquid have the same composition.",
+      "Propanal: three ¹H NMR signals.",
+      "Propene + HBr + peroxide: 1-bromopropane.",
+      "3° alcohols: no H on the C–OH carbon.",
+      "Sucrose: both anomeric carbons in the glycosidic bond."
+     ],
+     "exercises": [
+      {
+       "prompt": "How many ¹H NMR signals does propanal give?",
+       "options": [
+        "Two",
+        "Four",
+        "Three",
+        "One"
+       ],
+       "correctIndex": 2,
+       "explanation": "CH₃, CH₂ and CHO hydrogens are all in different environments."
+      },
+      {
+       "prompt": "Fractional distillation cannot separate an azeotrope because",
+       "options": [
+        "vapour and liquid have the same composition",
+        "the boiling points are too far apart",
+        "it has no boiling point",
+        "the liquid is a solid"
+       ],
+       "correctIndex": 0,
+       "explanation": "Boiling the mixture does not change its composition."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

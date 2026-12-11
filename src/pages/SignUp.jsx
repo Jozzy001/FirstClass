@@ -1,11 +1,19 @@
 import React, { useState } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { friendlyAuthError } from '../lib/authErrors.js'
 import { useAuth } from '../context/AuthContext.jsx'
+import ReferralBox from '../components/ReferralBox.jsx'
+import { forgetLinkCode, leaveNote, linkCode, rememberLinkCode, setPendingReferral, tidyCode, tryPendingReferral } from '../lib/referral.js'
 
 export default function SignUp() {
   const { signUp } = useAuth()
   const navigate = useNavigate()
+  const [params] = useSearchParams()
+  // A shared link (…/signup?ref=ADA7K2) fills the code in by itself.
+  const fromLink = params.get('ref')
+  if (fromLink) rememberLinkCode(fromLink)
+  const [refCode, setRefCode] = useState(() => tidyCode(fromLink) || linkCode())
+  const [refState, setRefState] = useState('empty')
   const [form, setForm] = useState({ username: '', phoneNumber: '', email: '', password: '' })
   const [error, setError] = useState(null)
   const [loading, setLoading] = useState(false)
@@ -17,9 +25,18 @@ export default function SignUp() {
   async function handleSubmit(e) {
     e.preventDefault()
     setError(null)
+    if (refState === 'invalid') return setError('That referral code is not valid. Fix it, or clear the box to sign up without one.')
+    if (refState === 'checking' || refState === 'typing') return setError('Finish typing the referral code, or clear the box to sign up without one.')
     setLoading(true)
     try {
       await signUp(form)
+      if (refCode) {
+        setPendingReferral(refCode)
+        const r = await tryPendingReferral()
+        if (r && r.ok) leaveNote({ ok: true, text: `You joined through ${r.name}. Welcome!` })
+        else if (r && !r.temporary) leaveNote({ ok: false, text: `Your referral code could not be added: ${r.message} You can try again from your Account page within 24 hours.` })
+      }
+      forgetLinkCode()
       navigate('/pick-faculty')
     } catch (err) {
       setError(friendlyAuthError(err))
@@ -37,6 +54,7 @@ export default function SignUp() {
         <h1 className="font-display text-2xl font-semibold mb-6">Start free with FirstClass</h1>
 
         <form onSubmit={handleSubmit} className="space-y-4">
+          <ReferralBox value={refCode} onChange={setRefCode} onStatus={setRefState} compact />
           <Field label="Username" value={form.username} onChange={update('username')} required />
           <Field
             label="Phone number"

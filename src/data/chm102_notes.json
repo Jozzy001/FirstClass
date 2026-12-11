@@ -1,0 +1,71 @@
+{
+ "courseCode": "CHM102",
+ "topics": [
+  {
+   "id": "carbon-separation",
+   "title": "Carbon Compounds and Separation Techniques",
+   "notes": "Carbon forms millions of compounds because of catenation (joining in chains or rings) and tetravalency (4 bonds, single, double or triple). Compounds are aliphatic or aromatic; aromatic compounds are cyclic, conjugated, unsaturated and stabilised by delocalised π-electrons. Cyclohexane is aliphatic.\n\nSeparation depends on differences in boiling point, solubility and reactivity. Simple distillation: miscible liquids with boiling points far apart. Fractional: boiling points close; cannot separate azeotropes (constant-boiling mixtures). Vacuum: liquids that decompose when hot. Steam: volatile, heat-sensitive compounds that do not mix with water (essential oils). Recrystallisation purifies solids; fractional crystallisation: least soluble first. Solvent extraction: partition law, separating funnel; a Soxhlet extractor is for extraction.\n\nChromatography uses a stationary and a mobile phase. Paper: water on cellulose. Column: silica gel or alumina; non-polar comes out before polar. GC separates by volatility with an inert carrier gas (He, N₂, Ar) and an FID. Purity: sharp melting or boiling point, refractive index (refractometer). GC and UV-Vis alone are not enough.",
+   "keyFormula": "Catenation + tetravalency; simple, fractional, vacuum and steam distillation; recrystallisation; chromatography (stationary and mobile phase)"
+  },
+  {
+   "id": "analysis-spectroscopy-isomerism",
+   "title": "Analysis, Formulas, Spectroscopy and Isomerism",
+   "notes": "Lassaigne's (sodium fusion) test turns covalent N, S and halogens into NaCN, Na₂S and NaX. Carbon: burn, pass gas into lime water Ca(OH)₂, milky CaCO₃. Sulphur: black PbS with lead acetate; violet with sodium nitroprusside. Halogens: boil with dilute HNO₃ (removes CN⁻ and S²⁻), add AgNO₃: AgCl white, AgBr cream, AgI yellow. Bromide: chlorine water and CCl₄ gives a brown layer. Kjeldahl's method measures nitrogen (protein).\n\nEmpirical formula: divide each % by atomic mass, divide by the smallest; n = molar mass ÷ empirical mass; molar mass = 2 × vapour density. Worked example: C 40.0%, H 6.7%, O 53.3%, V.D. 30 gives CH₂O then C₂H₄O₂. 1 mole of gas = 22.4 dm³ at s.t.p.; KOH absorbs CO₂, leaving unused O₂; CₓHᵧ needs x + y/4 O₂, gives x CO₂ and y/2 H₂O.\n\nIR: functional groups (NaCl or KBr cells; ethanol O–H near 3400 cm⁻¹). UV-Vis: conjugated π-systems, about 200 to 800 nm. ¹H NMR: signals = different H environments; n + 1 rule. ¹³C NMR: carbon skeleton.\n\nIsomers: same molecular formula, different arrangement: chain, positional, functional group, tautomers (proton moves), geometrical (cis-trans about C=C), enantiomers (non-superimposable mirror images; differ only in optical rotation), diastereomers (not mirror images; different m.p., b.p., solubility).",
+   "keyFormula": "Empirical formula: % ÷ atomic mass, ÷ smallest, n = molar mass ÷ empirical mass; molar mass = 2 × V.D.; n + 1 rule; isomers = same formula, different arrangement"
+  },
+  {
+   "id": "orbitals-bonding-hybridisation",
+   "title": "Orbitals, Bonding and Hybridisation",
+   "notes": "Carbon: 1s² 2s² 2p². Azimuthal quantum number l gives orbital shape and sub-level (s, p, d, f). Maximum electrons: s = 2, p = 6, d = 10, f = 14.\n\nσ bond: head-on overlap; π bond: sideways overlap of parallel p-orbitals. Single bond = 1σ; double = 1σ + 1π; triple = 1σ + 2π. Benzene C₆H₆: 12σ and 3π (6 π-electrons). Benzaldehyde and acetophenone: 4π each (8 π-electrons: 6 in the ring, 2 in C=O).\n\nHybridisation is mixing of atomic orbitals into new equal ones. sp³ (alkanes): s:p 1:3, 25% s, tetrahedral, 109.5°. sp² (alkenes): 1:2, 33.3% s, trigonal planar, 120°. sp (alkynes): 1:1, 50% s, linear, 180°. More s-character holds electrons closer to the nucleus, so C–H acidity: sp > sp² > sp³.\n\nElectronegativity: F 3.98 > O 3.44 > Cl 3.16 > N 3.04 > H 2.20; C–F is the most polar of these. CH₄ and CCl₄ have zero dipole moment; CHCl₃ and CH₂Cl₂ do not. Hydrogen bond strongest in HF; water forms up to 4. +I effect of alkyl groups: 3° > 2° > 1° > methyl.",
+   "keyFormula": "sp³ (25% s, 109.5°), sp² (33.3% s, 120°), sp (50% s, 180°); more s-character = more acidic C–H; +I: 3° > 2° > 1° > methyl"
+  },
+  {
+   "id": "iupac-naming",
+   "title": "IUPAC Naming and Common Names",
+   "notes": "IUPAC naming in four steps: chain, number, substituents, assemble. Pick the longest chain that contains the main functional group and the multiple bonds. Number so the main group gets the lowest number. Priority: –COOH > –CHO > C=O (ketone) > –OH > double or triple bonds > other substituents. List substituents alphabetically (ignore di-, tri-). A chain with both C=C and C≡C is alk-x-en-y-yne: HC≡C–CH=CH₂ is but-1-en-3-yne. HC≡C–CH₂–CH₂–C≡CH is hexa-1,5-diyne. 2,5-Dimethyl-3-nitroheptane (methyl before nitro); 3-chloro-2,4-dimethylheptane.\n\nCommon names: HCHO formaldehyde/methanal; CH₃CHO acetaldehyde/ethanal; CH₃COCH₃ acetone/propanone; C₆H₅CH₃ toluene/methylbenzene; C₆H₅COCH₃ acetophenone/1-phenylethanone; CH₂=CHOH vinyl alcohol/ethenol (changes to ethanal); CH₂=CHCl vinyl chloride/chloroethene (PVC monomer); (C₆H₅)₃COH triphenyl carbinol/triphenylmethanol; CH₃(CH₂)₇OH heptyl carbinol/octan-1-ol; R–O–R′ ether/alkoxyalkane. Carbinol: count that carbon separately.",
+   "keyFormula": "Chain, number, substituents, assemble; priority: –COOH > –CHO > ketone > –OH > C=C/C≡C > other substituents; alphabetical order ignores di-, tri-"
+  },
+  {
+   "id": "alkanes-alkenes",
+   "title": "Alkanes and Alkenes",
+   "notes": "Alkanes CₙH₂ₙ₊₂: saturated, only single bonds, mostly substitution; methane is marsh gas. Preparations: Wurtz (2R–X + 2Na in dry ether gives R–R; cannot make ethene); Kolbe electrolysis (carboxylate loses CO₂, R groups join); Wolff–Kishner (N₂H₄ and KOH, basic) and Clemmensen (Zn(Hg) and conc. HCl, acidic), both C=O to CH₂; Grignard hydrolysis (R–MgX + water gives R–H). CH₄ + Cl₂ (sunlight) gives CH₃Cl + HCl by free radical substitution starting with homolytic fission. Homolytic fission gives radicals; heterolytic gives ions. Carbocation stability 3° > 2° > 1°.\n\nAlkenes CₙH₂ₙ: unsaturated, reactive exposed π-bond, mostly addition. Conjugated diene: C=C–C=C. Markovnikov: H goes to the carbon with more H. Peroxide effect: HBr + peroxide is anti-Markovnikov (propene gives 1-bromopropane). Lindlar catalyst (poisoned Pd with quinoline) gives cis-alkene; Na in liquid NH₃ gives trans-alkene. Hydroxylation (diol): cold dilute KMnO₄ or OsO₄. Ozonolysis: O₃ then Zn/H₂O cuts C=C into two C=O compounds; NaBH₄ gives alcohols. Shortcut: break the double bond and put =O on each end.",
+   "keyFormula": "Alkanes CₙH₂ₙ₊₂ (substitution); alkenes CₙH₂ₙ (addition); Markovnikov; Lindlar = cis, Na/NH₃ = trans; ozonolysis: break C=C, put =O on each end"
+  },
+  {
+   "id": "alkynes-benzene",
+   "title": "Alkynes and Benzene",
+   "notes": "Alkynes CₙH₂ₙ₋₂ add like alkenes. Ethyne (colourless gas): CaC₂ + 2H₂O gives C₂H₂ + Ca(OH)₂. Trimerisation: 3C₂H₂ through a red-hot tube gives C₆H₆. Adding 2HX by Markovnikov twice gives a geminal dihalide; propyne + 2HBr gives 2,2-dibromopropane.\n\nTests: bromine is decolourised by alkenes and all alkynes, not alkanes. Ammoniacal AgNO₃ or CuCl gives a precipitate only with a terminal alkyne (R–C≡CH, acidic H); alkanes, alkenes and internal alkynes give none.\n\nBenzene prefers substitution to keep its stable ring. Electrophilic aromatic substitution: an electron-seeking species replaces an H. Nitration: NO₂⁺. Sulphonation: conc. H₂SO₄ gives C₆H₅SO₃H. Directing: activators (–OH, –CH₃) ortho/para; deactivators (–NO₂, –COOH, –CHO, –SO₃H) meta; halogens deactivate but direct ortho/para.",
+   "keyFormula": "Alkynes CₙH₂ₙ₋₂; CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂; terminal alkyne gives a precipitate with ammoniacal AgNO₃; benzene prefers substitution"
+  },
+  {
+   "id": "alcohols-phenols",
+   "title": "Alcohols and Phenols",
+   "notes": "An alcohol has –OH on a saturated carbon; a phenol has –OH directly on a benzene ring. Class = number of carbon groups on the C–OH carbon (1°, 2° or 3°).\n\nPreparation: Grignard + carbonyl then H₃O⁺ (HCHO gives 1°, aldehyde gives 2°, ketone gives 3°); hydration of alkenes follows Markovnikov (isobutene gives 2-methylpropan-2-ol); industrial methanol CO + 2H₂ over a metal oxide catalyst (CuO/ZnO or Cu/ZnO/Al₂O₃, 350–400 °C per the course note); LiAlH₄ reduces aldehydes, ketones and acids.\n\nBoiling point: diols > alcohols > amines > aldehydes and ketones > ethers. Acidity: phenol > water > methanol > ethanol (phenoxide stabilised by resonance). Lower pKa = stronger acid.\n\nLucas test (anhydrous ZnCl₂ + conc. HCl): 3° immediately cloudy, 2° within minutes, 1° only on heating. Oxidising agents: KMnO₄, Na₂Cr₂O₇, H₂CrO₄. 1° gives aldehyde then acid; 2° gives ketone; 3° resists (no H on the C–OH carbon). Phenol vs ethanol: FeCl₃ violet with phenol; bromine water gives white 2,4,6-tribromophenol; Tollens' cannot tell them apart.",
+   "keyFormula": "Alcohol class = number of carbon groups on the C–OH carbon; acidity phenol > water > methanol > ethanol; Lucas: 3° immediate, 2° minutes, 1° heat"
+  },
+  {
+   "id": "aldehydes-ketones",
+   "title": "Aldehydes and Ketones",
+   "notes": "Aldehydes (R–CHO) are easily oxidised; ketones (R–CO–R′) are not. Both contain C=O. Hydration: formaldehyde adds water most readily (no donating alkyl groups, most electrophilic carbon). Rosenmund: acyl chloride + H₂ over poisoned Pd/BaSO₄ gives an aldehyde.\n\nFehling's: aliphatic aldehydes give brick-red Cu₂O; ketones do not. Chromic acid: aldehydes become acids; ketones do not react. Iodoform (I₂ + NaOH): yellow CHI₃ with CH₃CO– compounds, ethanal, ethanol and CH₃CH(OH)– alcohols. Aldol: dilute base, needs at least one α-H. Cannizzaro: conc. NaOH, no α-H, gives alcohol + carboxylate salt. Oxime: NH₂OH gives R₂C=N–OH. Schiff base: R′NH₂ gives R₂C=N–R′. Acetal: excess alcohol + acid gives two –OR on one carbon.\n\nα-Hydrogen: an H on the carbon next to the C=O. Has α-H (butanal) means aldol. No α-H (formaldehyde, benzaldehyde) means Cannizzaro.",
+   "keyFormula": "Fehling's: aldehydes only; iodoform: CH₃CO– or CH₃CH(OH)–; has α-H → aldol; no α-H → Cannizzaro"
+  },
+  {
+   "id": "carboxylic-acids-derivatives",
+   "title": "Carboxylic Acids and Derivatives",
+   "notes": "A carboxylic acid contains –COOH; a derivative replaces its –OH with another group. Common names: methanoic = formic (ant venom); ethanoic = acetic (vinegar); butanoic = butyric; pentanoic = valeric (valerian plant); pentanedioic HOOC(CH₂)₃COOH = glutaric; benzoic acid = food and drink preservative.\n\nAcidity: anything that stabilises –COO⁻ strengthens the acid. Electron-withdrawing groups increase acidity: p-nitrobenzoic > benzoic > p-hydroxybenzoic. More halogens, stronger: CBr₃COOH > CHBr₂COOH > CH₂BrCOOH > CH₃COOH. Donating groups decrease acidity: HCOOH > CH₃COOH. Weakest to strongest: aniline < ethanol < 2-nitrophenol < ethanoic acid < methanoic acid.\n\nReactions: NaHCO₃ fizzing (CO₂) shows an acid, not an ester. RCOOH + PCl₅ or SOCl₂ gives RCOCl. LiAlH₄ gives a 1° alcohol; NaBH₄ does not work.\n\nDerivatives: acid chloride, anhydride, ester, amide; aldehydes are not derivatives. Esters: alkyl (alcohol) + alkanoate (acid); CH₃CH₂COOC₅H₁₁ is pentyl propanoate. RCOCl + R′OH gives RCOOR′ + HCl (fast, irreversible). RCOCl + NH₃ gives RCONH₂. Saponification: ester + NaOH gives carboxylate + alcohol (ethyl propanoate gives sodium propanoate + ethanol). Bouveault–Blanc: ester + Na in ethanol gives two alcohols.",
+   "keyFormula": "Anything that stabilises –COO⁻ makes the acid stronger; ester name = alkyl + alkanoate; NaHCO₃ fizzing = acid"
+  },
+  {
+   "id": "biochemistry",
+   "title": "Biochemistry: Carbohydrates, Amino Acids and Lipids",
+   "notes": "Carbohydrates: monosaccharide is a single sugar unit. Ribose (C₅H₁₀O₅) is an aldopentose. D-Arabinose is an aldopentose with 3 chiral centres (C2, C3, C4). Reducing sugar: free anomeric carbon (glucose, galactose, ribose, arabinose). Sucrose is non-reducing (both anomeric carbons used in the glycosidic bond). Polysaccharides (glycans): starch, glycogen, inulin, cellulose; cellobiose is only a disaccharide. Cellulose nitrate is guncotton or smokeless powder, not gunpowder. Fermentation: diastase turns starch into maltose; zymase turns glucose into ethanol + CO₂.\n\nAmino acids: zwitterion has –NH₃⁺ and –COO⁻, no net charge, dominant at pI. Sulphur: methionine, cysteine. Aromatic: phenylalanine, tyrosine, tryptophan (not glutamine). Imino acid: proline. Basic, high pI: lysine, histidine. Essential examples: valine, tryptophan, lysine, methionine. Ninhydrin: deep purple (Ruhemann's purple); proline gives yellow.\n\nLipids: triglyceride = ester of glycerol with 3 fatty acids, no glucose. Linolenic acid: omega-3, 18 C, 3 C=C (9,12,15-octadecatrienoic acid). Saturated fatty acids: no C=C, usually solid. Protective films come from unsaturated drying oils.",
+   "keyFormula": "Reducing sugar = free anomeric carbon; zwitterion = –NH₃⁺ and –COO⁻; triglyceride = glycerol + 3 fatty acids"
+  },
+  {
+   "id": "exam-revision-sheet",
+   "title": "Exam Revision Sheet",
+   "notes": "Last-minute revision pairs: Lindlar gives cis-alkene. Na in liquid NH₃ gives trans-alkene. HBr + peroxide is anti-Markovnikov. Ammoniacal AgNO₃ precipitate means terminal alkyne. Immediate cloudiness in the Lucas test means 3° alcohol. Violet with FeCl₃ means phenol. Brick-red precipitate means aldehyde. Yellow precipitate with I₂/NaOH is the iodoform reaction. Fizzing with NaHCO₃ means carboxylic acid. Purple with ninhydrin means amino acid.\n\nTest yourself: (1) Vapour and liquid have the same composition. (2) Three. (3) 1-Bromopropane. (4) No H on the carbon holding –OH. (5) Both anomeric carbons are used in the glycosidic bond.",
+   "keyFormula": "Lindlar = cis; Na/NH₃ = trans; HBr + peroxide = anti-Markovnikov; AgNO₃ precipitate = terminal alkyne; Lucas immediate = 3°; FeCl₃ violet = phenol"
+  }
+ ]
+}
