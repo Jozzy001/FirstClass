@@ -1,5 +1,6 @@
 import ExamCountdown from '../components/ExamCountdown.jsx'
 import { CgpaReminder, StudyPlanCard, PromotionCard, ToolsCard } from '../components/CampusCards.jsx'
+import InstallCard from '../components/InstallCard.jsx'
 import { effectiveLevel } from '../lib/campus.js'
 import PromoterInvite from '../components/PromoterInvite.jsx'
 import ReferralNote from '../components/ReferralNote.jsx'
@@ -199,6 +200,7 @@ export default function Dashboard() {
       <StudyPlanCard />
       <PromotionCard />
       <ToolsCard />
+      <InstallCard />
       <ExamCountdown />
       <PromoterInvite />
 

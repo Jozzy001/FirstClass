@@ -33,12 +33,12 @@ export default defineConfig({
     courseCatalog(),
     react(),
     VitePWA({
-      registerType: 'autoUpdate',
+      registerType: 'prompt',
       includeAssets: ['icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-512-maskable.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png'],
       manifest: {
         name: 'Alma Online',
         short_name: 'Alma Online',
-        description: 'Study online at your own pace, level by level.',
+        description: 'Learn at your own pace, pass your exams and move up a level.',
         theme_color: '#14171C',
         background_color: '#FAFAF8',
         display: 'standalone',
@@ -50,13 +50,24 @@ export default defineConfig({
         ]
       },
       workbox: {
-        // Course lessons, questions and notes are separate lazy files (one per course). They are all
-        // precached (js is in the default globPatterns) so a course opened once works offline.
-        // The largest is well under the 2 MiB default; the higher limit is headroom for bigger courses.
+        // Headroom for the biggest single file; the per-course data files are handled separately below.
         maximumFileSizeToCacheInBytes: 10 * 1024 * 1024,
+        // The app itself is saved on first visit. The per-course data files (about 8 MB for all courses)
+        // are NOT downloaded up front: each is saved the first time a student opens that course, so
+        // nobody pays data for courses they never study, and an opened course still works offline.
+        globIgnores: ['**/*_questions-*.js', '**/*_lessons-*.js', '**/*_notes-*.js'],
         // Cache course notes/questions data so students can keep reading
         // material they've already opened even when their data runs out.
         runtimeCaching: [
+          {
+            urlPattern: /\/assets\/[a-z0-9~_-]+_(questions|lessons|notes)-[\w-]+\.js$/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'course-data',
+              expiration: { maxEntries: 250, maxAgeSeconds: 60 * 60 * 24 * 120 },
+              cacheableResponse: { statuses: [200] }
+            }
+          },
           {
             urlPattern: /^https:\/\/firestore\.googleapis\.com\/.*/i,
             handler: 'NetworkFirst',

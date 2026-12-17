@@ -41,6 +41,7 @@ import Promoter from './pages/Promoter.jsx'
 import { previewingAsStudent } from './data/plans.js'
 import { TopicGate, TestGate, ExamGate } from './components/Gates.jsx'
 import AppHeader from './components/AppHeader.jsx'
+import UpdatePrompt from './components/UpdatePrompt.jsx'
 
 // Admin code is only downloaded when an admin opens the page, so students never carry it.
 const Admin = lazy(() => import('./pages/Admin.jsx'))
@@ -121,6 +122,7 @@ export default function App() {
   return (
     <>
     <AppHeader />
+    <UpdatePrompt />
     <PasswordBanner />
     <PreviewBanner />
     <div key={location.pathname} className="page-in">
