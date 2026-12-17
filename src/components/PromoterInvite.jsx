@@ -55,7 +55,7 @@ export default function PromoterInvite() {
     'Your own referral code and sign-up link to share on WhatsApp',
     'See everyone you bring in, and when they pay, on your own page',
     'We pay you straight into your bank account',
-    'Be the first to try new FirstClass features'
+    'Be the first to try new Alma Online features'
   ]
 
   return (
@@ -63,8 +63,8 @@ export default function PromoterInvite() {
       <div className="w-full max-w-[440px] bg-white rounded-2xl p-6 shadow-xl">
         {state.phase !== 'sent' ? (
           <>
-            <div className="font-mono text-xs tracking-wider text-flame uppercase mb-2 font-medium">Earn with FirstClass</div>
-            <h2 id="promo-title" className="font-display text-xl font-semibold mb-3">Become a FirstClass promoter</h2>
+            <div className="font-mono text-xs tracking-wider text-flame uppercase mb-2 font-medium">Earn with Alma Online</div>
+            <h2 id="promo-title" className="font-display text-xl font-semibold mb-3">Become a Alma Online promoter</h2>
             <ul className="space-y-2.5 text-sm mb-4">
               {perks.map((p) => (
                 <li key={p} className="flex gap-2.5"><span className="text-mint mt-0.5" aria-hidden="true">✓</span><span>{p}</span></li>

@@ -1,10 +1,11 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
-import { getCourse, loadCourseQuestions } from '../data/courseData.js'
+import { getCourse, loadCourseQuestions, displayCode } from '../data/courseData.js'
 import { useLoaded } from '../lib/useLoaded.js'
 import LoadingBlock from '../components/LoadingBlock.jsx'
 import { buildTest, scoreTest, TEST_MINUTES, TEST_SIZE } from '../lib/testEngine.js'
 import { scoreToGrade } from '../lib/grading.js'
+import { EXAM_PASS_SCORE } from '../lib/campus.js'
 import { useCountUp } from '../lib/useMotion.js'
 import { recordTest, saveDraft, loadDraft, clearDraft } from '../lib/store.js'
 import { QuestionImage, OptionBody } from '../components/QuestionMedia.jsx'
@@ -95,9 +96,9 @@ export default function Test() {
     return (
       <div className="max-w-[640px] mx-auto px-5 sm:px-7 py-16 text-center">
         <p className="text-graphite/60 mb-4">
-          {course.code} doesn't have enough verified questions for a test yet.
+          {displayCode(course.code)} doesn't have enough verified questions for a test yet.
         </p>
-        <Link to={`/course/${course.code}`} className="text-cobalt font-medium">← Back to {course.code}</Link>
+        <Link to={`/course/${course.code}`} className="text-cobalt font-medium">← Back to {displayCode(course.code)}</Link>
       </div>
     )
   }
@@ -153,7 +154,7 @@ export default function Test() {
     return (
       <div className="max-w-[600px] mx-auto px-5 sm:px-7 py-12 sm:py-16">
         <div className="font-mono text-xs tracking-wider text-flame uppercase mb-3 font-medium">
-          {course.code} · Course test
+          {displayCode(course.code)} · Course test
         </div>
         <h1 className="font-display text-2xl sm:text-3xl font-semibold mb-2">{course.title}</h1>
         <p className="text-graphite/60 mb-8">
@@ -178,7 +179,7 @@ export default function Test() {
           <li>No answers are shown until you submit, like a real exam.</li>
           <li>You can move between questions and flag the ones you want to revisit.</li>
           <li>The timer keeps running if you leave. Your progress is saved on this device.</li>
-          <li>Each attempt uses a fresh mix of questions. Your latest score is the one that counts.</li>
+          <li>Each attempt uses a fresh mix of questions. Your best score is the one that counts.</li>
         </ul>
 
         {resumable && (
@@ -207,7 +208,7 @@ export default function Test() {
           Start test
         </button>
         <Link to={`/course/${course.code}`} className="block text-center text-sm text-graphite/50 mt-2 py-3">
-          ← Back to {course.code}
+          ← Back to {displayCode(course.code)}
         </Link>
       </div>
     )
@@ -221,7 +222,7 @@ export default function Test() {
       <div className="max-w-[760px] mx-auto px-5 sm:px-7 py-12 sm:py-16">
         <div className="text-center mb-10">
           <div className="font-mono text-xs tracking-wider text-flame uppercase mb-4">
-            {course.code} · Test complete
+            {displayCode(course.code)} · Test complete
           </div>
           <div className="font-display text-7xl font-bold leading-none num">
             {scoreShown}
@@ -235,6 +236,9 @@ export default function Test() {
             {result.wrong.some((w) => w.chosen === null) &&
               ` · ${result.wrong.filter((w) => w.chosen === null).length} left unanswered`}
           </p>
+          <p className="text-sm mt-3 font-medium" data-testid="retake-note">
+            {result.score >= EXAM_PASS_SCORE ? 'You passed this exam.' : `You need ${EXAM_PASS_SCORE} to pass.`} You can retake it as many times as you like, and your best score is the one that counts.
+          </p>
           <div className="flex flex-wrap gap-3 justify-center mt-7">
             <Link to="/results" className="bg-cobalt text-white px-5 py-2.5 rounded font-medium text-sm">
               View result slip
@@ -243,7 +247,7 @@ export default function Test() {
               Retake
             </button>
             <Link to={`/course/${course.code}`} className="border border-line bg-white px-5 py-2.5 rounded font-medium text-sm">
-              Back to {course.code}
+              Back to {displayCode(course.code)}
             </Link>
           </div>
         </div>
@@ -337,7 +341,7 @@ export default function Test() {
     <div className="max-w-[760px] mx-auto px-5 sm:px-7 py-6 sm:py-10">
       <div className="sticky top-14 z-10 bg-paper/95 backdrop-blur py-3 -mx-5 px-5 sm:mx-0 sm:px-0 mb-4 flex items-center justify-between border-b border-line">
         <div className="font-mono text-xs text-graphite/60">
-          {course.code} · {current + 1}/{questions.length} · {answeredCount} answered
+          {displayCode(course.code)} · {current + 1}/{questions.length} · {answeredCount} answered
         </div>
         <div className={`font-mono text-sm font-medium px-3 py-1 rounded ${low ? 'bg-rose-pale text-rose urgent' : 'bg-paper-2 text-graphite'}`}>
           {formatClock(remaining)}

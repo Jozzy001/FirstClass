@@ -1,3 +1,4 @@
+import BrandMark from './BrandMark.jsx'
 import React, { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext.jsx'
@@ -41,7 +42,7 @@ export default function AppHeader() {
     <header className="no-print sticky top-0 z-30 bg-paper/95 backdrop-blur border-b border-line" style={{ paddingTop: 'env(safe-area-inset-top)' }}>
       <div className="max-w-[1120px] mx-auto px-4 sm:px-7 h-14 flex items-center justify-between">
         <Link to="/" className="font-display text-[17px] font-semibold -tracking-wide py-2.5 pr-3">
-          First<span className="text-flame">Class</span>
+          <BrandMark />
         </Link>
 
         {user ? (
@@ -49,6 +50,7 @@ export default function AppHeader() {
             {/* Wide screens: links across the top */}
             <nav className="hidden sm:flex items-center gap-1" aria-label="Main">
               <NavLink to="/" end className={link}>Dashboard</NavLink>
+              <NavLink to="/tools" className={link} data-testid="nav-tools">Tools</NavLink>
               <NavLink to="/results" className={link}>Results</NavLink>
               {promoter && <NavLink to="/promoter" className={link} data-testid="nav-promoter">Promoter</NavLink>}
               {!isAdmin && (
@@ -83,6 +85,7 @@ export default function AppHeader() {
               {open && (
                 <nav id="mobile-menu" aria-label="Main" className="absolute right-0 top-full mt-1 w-56 bg-white border border-line rounded-xl shadow-lg overflow-hidden py-1" data-testid="mobile-menu">
                   <NavLink to="/" end className={row}>Dashboard</NavLink>
+                  <NavLink to="/tools" className={row} data-testid="menu-tools">Study tools</NavLink>
                   <NavLink to="/results" className={row}>Results</NavLink>
                   <NavLink to="/achievements" className={row}>Badges and rank</NavLink>
                   {promoter && <NavLink to="/promoter" className={row} data-testid="menu-promoter">Promoter</NavLink>}

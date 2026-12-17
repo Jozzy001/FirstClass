@@ -1,11 +1,13 @@
 import ExamCountdown from '../components/ExamCountdown.jsx'
+import { CgpaReminder, StudyPlanCard, PromotionCard, ToolsCard } from '../components/CampusCards.jsx'
+import { effectiveLevel } from '../lib/campus.js'
 import PromoterInvite from '../components/PromoterInvite.jsx'
 import ReferralNote from '../components/ReferralNote.jsx'
 import React, { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext.jsx'
 import { hasFullAccess, topicLocked } from '../data/plans.js'
-import { getCourse } from '../data/courseData.js'
+import { getCourse, displayCode } from '../data/courseData.js'
 import { programmeEntry } from '../data/programmes.js'
 import { getCourseProgress } from '../lib/progress.js'
 import { topicHasLesson } from '../lib/lessons.js'
@@ -92,7 +94,7 @@ export default function Dashboard() {
         unit: 'topics',
         next,
         accuracy: overallAccuracy(stats),
-        last: scores[code]?.latest || null,
+        last: scores[code]?.best || null, // best attempt counts
         best: scores[code]?.best || null,
         draft: !!loadDraft(code)
       }
@@ -164,7 +166,7 @@ export default function Dashboard() {
     focus = {
       label: 'Pick up where you left off',
       title: resume.topicTitle,
-      sub: resume.courseCode,
+      sub: displayCode(resume.courseCode),
       to: `/course/${resume.courseCode}/${resume.kind === 'read' && !resume.hasLesson ? 'practice' : 'read'}/${resume.topicId}`,
       cta: resume.hasLesson ? 'Continue lesson' : resume.kind === 'read' ? 'Practise it' : 'Read the notes'
     }
@@ -187,12 +189,16 @@ export default function Dashboard() {
         <h1 className="font-display text-2xl sm:text-3xl font-semibold -tracking-wide">
           {greeting()}, {name}
         </h1>
-        {profile?.faculty && <p className="text-graphite/60 text-sm mt-1.5">Faculty of {profile.faculty}</p>}
+        {profile?.faculty && <p className="text-graphite/60 text-sm mt-1.5" data-testid="level-line">{effectiveLevel(profile)} level · Faculty of {profile.faculty}</p>}
       </div>
 
       <MotionNotice />
       <ReferralNote />
+      <CgpaReminder />
       <DepartmentPrompt profile={profile} />
+      <StudyPlanCard />
+      <PromotionCard />
+      <ToolsCard />
       <ExamCountdown />
       <PromoterInvite />
 
@@ -353,7 +359,7 @@ export default function Dashboard() {
                   <div className="min-w-0">
                     <div className="text-sm font-medium truncate">{w.topicName}</div>
                     <div className="text-xs text-graphite/50 font-mono">
-                      {w.courseCode} · {Math.round(w.accuracy * 100)}% correct
+                      {displayCode(w.courseCode)} · {Math.round(w.accuracy * 100)}% correct
                     </div>
                   </div>
                   <Link
@@ -425,7 +431,7 @@ function CourseProgressCard({ c, index = 0 }) {
     <div className="bg-white border border-line rounded-xl p-5 flex flex-col lift rise" style={{ '--i': index + 6 }} data-testid={`course-${c.code}`}>
       <Link to={`/course/${c.code}`} className="block mb-4">
         <div className="flex justify-between items-start mb-2 min-h-[26px]">
-          <span className="font-mono text-xs text-cobalt-deep font-medium">{c.code}</span>
+          <span className="font-mono text-xs text-cobalt-deep font-medium">{displayCode(c.code)}</span>
           {grade && (
             <span className="text-[11px] font-medium px-2 py-0.5 rounded bg-cobalt-pale text-cobalt-deep">
               {c.last.score}/100 · {grade.letter}
@@ -543,7 +549,7 @@ function MotionNotice() {
       <span className="text-graphite/75">
         {forced
           ? 'Animations are on, even though your phone has them switched off.'
-          : 'Your phone has animations switched off, so FirstClass is showing the still version.'}
+          : 'Your phone has animations switched off, so Alma Online is showing the still version.'}
       </span>
       <button onClick={change} className="press font-medium text-flame py-2">
         {forced ? 'Follow my phone setting' : 'Turn animations on'}

@@ -1,8 +1,9 @@
+import BrandMark from '../components/BrandMark.jsx'
 import { useCountUp } from '../lib/useMotion.js'
 import { programmeEntry } from '../data/programmes.js'
 import React, { useMemo } from 'react'
 import { Link } from 'react-router-dom'
-import { getAllCourses } from '../data/courseData.js'
+import { getAllCourses, displayCode } from '../data/courseData.js'
 import { calculateGPA, classify, findWeakTopics, scoreToGrade } from '../lib/grading.js'
 import { getCourseScores, getTopicStats } from '../lib/store.js'
 import { useAuth } from '../context/AuthContext.jsx'
@@ -23,8 +24,8 @@ export default function Results() {
         courseCode: c.code,
         title: programmeEntry(profile?.programme, c.code)?.title || c.title,
         creditUnits: programmeEntry(profile?.programme, c.code)?.units ?? c.creditUnits,
-        score: scores[c.code].latest.score,
-        best: scores[c.code].best.score,
+        score: scores[c.code].best.score, // the best attempt is the one that counts
+        latest: scores[c.code].latest.score,
         attempts: scores[c.code].attempts
       }))
     const untested = courses.filter((c) => !scores[c.code])
@@ -60,7 +61,7 @@ export default function Results() {
               to={`/course/${c.code}/test`}
               className="bg-white border border-line rounded-lg p-4 hover:border-cobalt"
             >
-              <div className="font-mono text-xs text-cobalt-deep">{c.code}</div>
+              <div className="font-mono text-xs text-cobalt-deep">{displayCode(c.code)}</div>
               <div className="font-display text-[15px] font-semibold">{c.title}</div>
               <div className="text-xs text-cobalt font-medium mt-2">Take test →</div>
             </Link>
@@ -95,7 +96,7 @@ export default function Results() {
             </>
           )}
           <div className="text-xs text-white/50 mt-3">
-            Based on your latest score in {gpa.breakdown.length} course{gpa.breakdown.length === 1 ? '' : 's'} ·{' '}
+            Based on your best score in {gpa.breakdown.length} course{gpa.breakdown.length === 1 ? '' : 's'} ·{' '}
             {totalUnits} credit units
             {untested.length > 0 && ` · ${untested.length} course${untested.length === 1 ? '' : 's'} not tested yet`}
           </div>
@@ -107,7 +108,7 @@ export default function Results() {
         <div className="px-5 sm:px-8 py-5 border-b border-line flex flex-wrap justify-between gap-3">
           <div>
             <div className="font-display text-lg font-semibold">
-              First<span className="text-flame">Class</span> · Result Slip
+              <BrandMark /> · Result Slip
             </div>
             <div className="text-sm text-graphite/60">{student}</div>
           </div>
@@ -164,7 +165,7 @@ export default function Results() {
         </div>
         <div className="px-5 sm:px-8 py-3 text-[11.5px] text-graphite/50 border-t border-line">
           GP = grade point (A 5 · B 4 · C 3 · D 2 · E 1 · F 0). QP = grade point × credit units.
-          GPA = total QP ÷ total credit units. The score counted for each course is your latest attempt.
+          GPA = total QP ÷ total credit units. The score counted for each course is your best attempt.
           {gpa.assumed.length > 0 && ' * Credit units not confirmed yet, so this course counts as 1 unit. Your CGPA is an estimate until the real units are added.'}
         </div>
       </section>
@@ -189,7 +190,7 @@ export default function Results() {
                 <div>
                   <div className="font-mono text-xs text-cobalt-deep">{r.courseCode}</div>
                   <div className="text-sm">
-                    Latest <strong>{r.score}</strong> ({g.letter}) · best {r.best} · {r.attempts} attempt
+                    Best <strong>{r.score}</strong> ({g.letter}) · latest {r.latest} · {r.attempts} attempt
                     {r.attempts === 1 ? '' : 's'}
                   </div>
                 </div>
@@ -202,7 +203,7 @@ export default function Results() {
           {untested.map((c) => (
             <div key={c.code} className="bg-paper-2 border border-line rounded-lg p-4 flex items-center justify-between gap-3">
               <div>
-                <div className="font-mono text-xs text-cobalt-deep">{c.code}</div>
+                <div className="font-mono text-xs text-cobalt-deep">{displayCode(c.code)}</div>
                 <div className="text-sm text-graphite/60">Not tested yet, so not in your CGPA</div>
               </div>
               <Link to={`/course/${c.code}/test`} className="text-cobalt text-sm font-medium flex-shrink-0 py-2.5 pl-2">
@@ -232,7 +233,7 @@ export default function Results() {
               >
                 <div className="min-w-0">
                   <div className="font-mono text-xs text-cobalt-deep">
-                    {w.courseCode} · {titleByCode[w.courseCode] || ''}
+                    {displayCode(w.courseCode)} · {titleByCode[w.courseCode] || ''}
                   </div>
                   <div className="font-medium text-[15px]">{w.topicName}</div>
                   <div className="text-xs text-rose font-mono mt-0.5">

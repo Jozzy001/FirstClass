@@ -59,7 +59,7 @@ export default function Promoter() {
   const [editBank, setEditBank] = useState(false)
   const [savedNote, setSavedNote] = useState(false)
 
-  useEffect(() => { document.title = 'Promoter · FirstClass' }, [])
+  useEffect(() => { document.title = 'Promoter · Alma Online' }, [])
   useEffect(() => {
     if (!user || !promoter) return
     loadMyPromoterData(user.uid).then(setData).catch(() => setFailed(true))
@@ -71,14 +71,14 @@ export default function Promoter() {
     return (
       <div className="max-w-[520px] mx-auto px-5 py-16 text-center">
         <h1 className="font-display text-xl font-semibold mb-2">This page is for promoters</h1>
-        <p className="text-sm text-graphite/65 mb-5">Want to earn by sharing FirstClass? Ask us from the Messages page.</p>
+        <p className="text-sm text-graphite/65 mb-5">Want to earn by sharing Alma Online? Ask us from the Messages page.</p>
         <Link to="/messages" className="text-cobalt font-medium">Go to Messages</Link>
       </div>
     )
   }
 
   const link = PROMOTER_LINK(promoter.code)
-  const share = `Join me on FirstClass, the study app for 100L students. Learn, practise and test yourself, and the first topic of every course is free. Use my code ${promoter.code} or sign up with this link: ${link}`
+  const share = `Join me on Alma Online, the study app for 100L students. Learn, practise and test yourself, and the first topic of every course is free. Use my code ${promoter.code} or sign up with this link: ${link}`
   const bank = promoter.bank
   const referrals = data ? [...data.referrals].sort((a, b) => String(b.joinedAt).localeCompare(String(a.joinedAt))) : []
   const payouts = data ? [...data.payouts].sort((a, b) => String(b.at).localeCompare(String(a.at))) : []
@@ -92,7 +92,7 @@ export default function Promoter() {
       {(!bank || editBank) && (
         <section className={`rounded-2xl border-2 p-5 mb-6 ${bank ? 'border-line bg-white' : 'border-flame bg-flame-pale'}`} data-testid="bank-card">
           <h2 className="font-display text-base font-semibold mb-1">{bank ? 'Change your bank details' : 'Add your bank details so we can pay you'}</h2>
-          <p className="text-sm text-graphite/70 mb-4">{bank ? 'Only you and the FirstClass team can see these.' : 'We cannot send your earnings until we have these. Only you and the FirstClass team can see them.'}</p>
+          <p className="text-sm text-graphite/70 mb-4">{bank ? 'Only you and the Alma Online team can see these.' : 'We cannot send your earnings until we have these. Only you and the Alma Online team can see them.'}</p>
           <BankForm initial={bank} onSaved={() => { setEditBank(false); setSavedNote(true) }} />
           {bank && <button onClick={() => setEditBank(false)} className="text-sm text-graphite/60 mt-3 py-2">Cancel</button>}
         </section>

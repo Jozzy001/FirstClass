@@ -34,6 +34,11 @@ function buildCourseTopics(code) {
   }))
 }
 
+/** The code a student sees: ids such as STA112~ENG or MTH104~ENG show as plain STA112 or MTH104. */
+export function displayCode(code) {
+  return String(code).split('~')[0]
+}
+
 /** The course whose content files this course uses (itself unless META says contentFrom). */
 export function contentCodeOf(code) {
   return META[code]?.contentFrom || code
@@ -110,7 +115,7 @@ const META = {
     code: 'CHM108',
     title: 'General Chemistry Practical II',
     faculty: 'Sciences',
-    creditUnits: 2, // UNIBEN programme outlines list CHM108 at 2 units; confirm against the handbook
+    creditUnits: 1 // 1 unit, confirmed by the founder (the Engineering outline lists CHM108 at 1 unit)
   },
   MTH101: {
     code: 'MTH101',
@@ -183,6 +188,14 @@ const META = {
     title: 'Introduction to Statistics and Probability',
     faculty: 'Sciences',
     creditUnits: 3 // UNIBEN Industrial Mathematics 100L outline. The practice papers were headed "Probability I"
+  },
+  // Engineering's name for the same syllabus (Industrial Mathematics calls it Introduction to Statistics and Probability).
+  'STA112~ENG': {
+    code: 'STA112~ENG',
+    title: 'Probability I',
+    faculty: 'Engineering',
+    creditUnits: 3, // same load as STA112; confirm against the Engineering outline
+    contentFrom: 'STA112'
   },
   GST101: {
     code: 'GST101',

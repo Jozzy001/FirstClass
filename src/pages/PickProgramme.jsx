@@ -29,7 +29,7 @@ export default function PickProgramme() {
   return (
     <div className="min-h-[100dvh] flex items-center justify-center bg-paper px-6 py-16">
       <div className="w-full max-w-[480px]">
-        <div className="font-mono text-xs tracking-wider text-flame uppercase mb-3 font-medium">Step 2 of 3</div>
+        <div className="font-mono text-xs tracking-wider text-flame uppercase mb-3 font-medium">Step 3 of 5</div>
         <h1 className="font-display text-2xl font-semibold mb-2">What's your department?</h1>
         <p className="text-graphite/60 text-sm mb-7">
           Departments use their own course codes, titles and credit units. Pick yours to see your exact list.

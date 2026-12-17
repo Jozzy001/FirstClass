@@ -36,9 +36,9 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-512-maskable.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png'],
       manifest: {
-        name: 'FirstClass',
-        short_name: 'FirstClass',
-        description: 'Step-by-step lessons, past-question practice, timed tests and a CGPA tracker.',
+        name: 'Alma Online',
+        short_name: 'Alma Online',
+        description: 'Study online at your own pace, level by level.',
         theme_color: '#14171C',
         background_color: '#FAFAF8',
         display: 'standalone',

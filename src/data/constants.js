@@ -1,0 +1,25 @@
+// Physical constants to 7 significant figures (exact ones are marked). Values are the internationally agreed (CODATA / SI) ones.
+export const CONSTANTS = [
+  { name: 'Speed of light in a vacuum', symbol: 'c', value: '2.99792458e8', unit: 'm/s', exact: true },
+  { name: 'Planck constant', symbol: 'h', value: '6.62607015e-34', unit: 'J·s', exact: true },
+  { name: 'Reduced Planck constant', symbol: 'ħ', value: '1.054572e-34', unit: 'J·s' },
+  { name: 'Elementary charge', symbol: 'e', value: '1.602176634e-19', unit: 'C', exact: true },
+  { name: 'Boltzmann constant', symbol: 'k', value: '1.380649e-23', unit: 'J/K', exact: true },
+  { name: 'Avogadro constant', symbol: 'Nₐ', value: '6.02214076e23', unit: 'mol⁻¹', exact: true },
+  { name: 'Molar gas constant', symbol: 'R', value: '8.314463', unit: 'J/(mol·K)' },
+  { name: 'Faraday constant', symbol: 'F', value: '96485.33', unit: 'C/mol' },
+  { name: 'Gravitational constant', symbol: 'G', value: '6.67430e-11', unit: 'N·m²/kg²' },
+  { name: 'Standard gravity', symbol: 'g', value: '9.80665', unit: 'm/s²', exact: true },
+  { name: 'Vacuum permittivity', symbol: 'ε₀', value: '8.854188e-12', unit: 'F/m' },
+  { name: 'Vacuum permeability', symbol: 'μ₀', value: '1.256637e-6', unit: 'N/A²' },
+  { name: 'Coulomb constant', symbol: 'kₑ', value: '8.987552e9', unit: 'N·m²/C²' },
+  { name: 'Electron mass', symbol: 'mₑ', value: '9.109384e-31', unit: 'kg' },
+  { name: 'Proton mass', symbol: 'mₚ', value: '1.672622e-27', unit: 'kg' },
+  { name: 'Neutron mass', symbol: 'mₙ', value: '1.674927e-27', unit: 'kg' },
+  { name: 'Atomic mass unit', symbol: 'u', value: '1.660539e-27', unit: 'kg' },
+  { name: 'Stefan–Boltzmann constant', symbol: 'σ', value: '5.670374e-8', unit: 'W/(m²·K⁴)' },
+  { name: 'Rydberg constant', symbol: 'R∞', value: '1.097373e7', unit: 'm⁻¹' },
+  { name: 'Bohr radius', symbol: 'a₀', value: '5.291772e-11', unit: 'm' },
+  { name: 'Standard atmosphere', symbol: 'atm', value: '101325', unit: 'Pa', exact: true },
+  { name: 'Molar volume of an ideal gas at STP (273.15 K, 101.325 kPa)', symbol: 'Vₘ', value: '22.414', unit: 'L/mol' }
+]

@@ -45,7 +45,7 @@ export default function ReferralBox({ value, onChange, onStatus, compact = false
     <div className={`rounded-2xl border-2 p-4 ${compact ? '' : 'mb-6'} ${ring}`} data-testid="referral-box">
       <label className="block">
         <span className="flex items-center gap-2 font-display text-[15px] font-semibold">
-          <span aria-hidden="true">🎁</span> Did a FirstClass promoter send you?
+          <span aria-hidden="true">🎁</span> Did a Alma Online promoter send you?
           <span className="text-[11px] font-mono font-medium bg-white/80 border border-line rounded px-1.5 py-0.5 text-graphite/70">OPTIONAL</span>
         </span>
         <span className="block text-[12.5px] text-graphite/70 mt-1 mb-2.5">Enter their referral code so they get credit for bringing you. No code? Leave it empty and continue.</span>

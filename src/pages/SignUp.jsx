@@ -37,7 +37,7 @@ export default function SignUp() {
         else if (r && !r.temporary) leaveNote({ ok: false, text: `Your referral code could not be added: ${r.message} You can try again from your Account page within 24 hours.` })
       }
       forgetLinkCode()
-      navigate('/pick-faculty')
+      navigate('/pick-level')
     } catch (err) {
       setError(friendlyAuthError(err))
     } finally {
@@ -51,7 +51,7 @@ export default function SignUp() {
         <div className="font-mono text-xs tracking-wider text-flame uppercase mb-3 font-medium">
           Create account
         </div>
-        <h1 className="font-display text-2xl font-semibold mb-6">Start free with FirstClass</h1>
+        <h1 className="font-display text-2xl font-semibold mb-6">Start free with Alma Online</h1>
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <ReferralBox value={refCode} onChange={setRefCode} onStatus={setRefState} compact />
@@ -91,7 +91,7 @@ export default function SignUp() {
             {loading ? 'Creating account…' : 'Create account'}
           </button>
           <p className="text-[12px] text-graphite/50 leading-relaxed">
-            Your progress and test results are saved to your account. FirstClass staff can see them so we can support you. We never show your password to anyone.
+            Your progress and test results are saved to your account. Alma Online staff can see them so we can support you. We never show your password to anyone.
           </p>
         </form>
         <p className="text-sm text-graphite/60 mt-6 text-center">

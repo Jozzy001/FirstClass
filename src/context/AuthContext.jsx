@@ -5,6 +5,7 @@ import {
   onAuthStateChanged,
   signOut
 } from 'firebase/auth'
+import { migrateCourses } from '../data/legacyCodes.js'
 import { collection, doc, setDoc, getDoc, onSnapshot, query, where } from 'firebase/firestore'
 import { auth, db } from '../lib/firebase.js'
 import { setStoreUser } from '../lib/store.js'
@@ -25,10 +26,25 @@ const AuthContext = createContext(null)
 async function fetchProfile(uid) {
   if (import.meta.env.VITE_E2E && window.__FC_TEST__) {
     if (window.__FC_TEST__.fetchProfile) return window.__FC_TEST__.fetchProfile(uid)
-    if ('profile' in window.__FC_TEST__) return window.__FC_TEST__.profile
+    if ('profile' in window.__FC_TEST__) {
+      const p = window.__FC_TEST__.profile
+      return p && Array.isArray(p.courses) ? { ...p, courses: migrateCourses(p.courses) } : p
+    }
   }
   const snap = await getDoc(doc(db, 'users', uid))
-  return snap.exists() ? snap.data() : null
+  if (!snap.exists()) return null
+  const data = snap.data()
+  // A course renamed after the student added it (ENS211 is now GET101): fix their saved list once.
+  const courses = migrateCourses(data.courses)
+  if (courses !== data.courses) {
+    try {
+      await setDoc(doc(db, 'users', uid), { courses }, { merge: true })
+    } catch {
+      /* best effort: the corrected list is still used below, and is saved on the next successful load */
+    }
+    return { ...data, courses }
+  }
+  return data
 }
 
 export function AuthProvider({ children }) {

@@ -91,7 +91,7 @@ export default function Login() {
               Message us with the phone number you signed up with and we will help you get back in.
               <div className="flex flex-wrap gap-x-4 gap-y-1 mt-2">
                 <a
-                  href={whatsappLink('Hello FirstClass support, I forgot my password. My sign-up phone number is: ')}
+                  href={whatsappLink('Hello Alma Online support, I forgot my password. My sign-up phone number is: ')}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-cobalt font-medium py-1.5 inline-block"
@@ -99,7 +99,7 @@ export default function Login() {
                   WhatsApp {SUPPORT_PHONE_DISPLAY}
                 </a>
                 <a
-                  href={emailLink('FirstClass: password help', 'Hello, I forgot my FirstClass password. My sign-up phone number is: ')}
+                  href={emailLink('Alma Online: password help', 'Hello, I forgot my Alma Online password. My sign-up phone number is: ')}
                   className="text-cobalt font-medium py-1.5 inline-block break-all"
                 >
                   {SUPPORT_EMAIL}

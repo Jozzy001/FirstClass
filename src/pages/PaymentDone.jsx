@@ -43,7 +43,7 @@ export default function PaymentDone() {
     check(true)
   }, [])
 
-  const stuck = whatsappLink(`Hello, I paid for FirstClass but it is not unlocked. My name is ${profile?.username || ''}, my number is ${profile?.phoneNumber || ''}, payment reference ${reference}.`)
+  const stuck = whatsappLink(`Hello, I paid for Alma Online but it is not unlocked. My name is ${profile?.username || ''}, my number is ${profile?.phoneNumber || ''}, payment reference ${reference}.`)
 
   return (
     <div className="max-w-[480px] mx-auto px-5 sm:px-7 py-14 text-center" data-testid="payment-done">
@@ -58,7 +58,7 @@ export default function PaymentDone() {
           <div className="text-4xl mb-3" aria-hidden="true">🎉</div>
           <h1 className="font-display text-2xl font-semibold mb-2" data-testid="pay-paid">You're unlocked</h1>
           <p className="text-sm text-graphite/65 mb-6">
-            Every topic and test is open{state.planUntil ? ` until ${fmtDate(state.planUntil)}` : ''}. Thank you for supporting FirstClass.
+            Every topic and test is open{state.planUntil ? ` until ${fmtDate(state.planUntil)}` : ''}. Thank you for supporting Alma Online.
           </p>
           <Link to="/" className="press inline-block bg-cobalt text-white px-6 py-3 rounded font-medium text-sm">Go to my dashboard</Link>
         </>

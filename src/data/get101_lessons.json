@@ -206,7 +206,12 @@
               "correctIndex": 3,
               "explanation": "The list also includes report writing, industrial relations, health and safety, financial control and project management."
             }
-          ]
+          ],
+          "figure": {
+            "file": "get101-membership-route.png",
+            "alt": "Five-step route from a university degree to corporate membership of an engineering body",
+            "caption": "From degree to corporate membership: training, log books and a professional examination."
+          }
         },
         {
           "id": "communication",
@@ -215,7 +220,7 @@
             "Communication is **far more than the message**. It is a **process** that always involves people, even when machines carry it, because people design and run the machines. It means imparting or exchanging information between a **sender and a recipient**, and some response is always intended. It happens within a context of earlier and future communications. Words are only one form: behaviour, tone of voice, writing style and the surroundings also communicate.",
             "The main elements are: **Objective** (the desired result, which cannot always be seen from the message alone); **Sender** (who the sender is and his role affect the response); **Content** (clarity matters, and so does **style**, whose test is whether it achieves the objective); **Recipient** (one who cannot hear, or will not respond, blocks the communication); and **Result** (the test is whether the result matches the objective). When the relationship between sender and recipient is secure, style can be more flexible. When it is new or insecure, take more care. There is **no single best style**.",
             "In technical writing, engineers often think the impersonal passive style is the only correct one. Research shows a **fluent, direct style** is often more effective. Rules of thumb: keep sentences short and simple but **vary** their length; use short, ordinary words; use **jargon** only where it is precise and the reader is a specialist, because outside the field it distorts meaning; avoid the loose fillers of speech such as “you know”.",
-            "Engineering information grows fast, so systems are needed to **store, condense, retrieve and process** it. **Abstracting journals** list and classify abstracts of articles. The *Engineering Index*, first produced in 1892, began with a volume covering 1884 to 1891 from about 100 journals and now covers two to three thousand. Computer searches use a user's **interest profile**: key words joined by logical operators such as ‘and’, ‘or’, ‘ignore’, ‘omit’, which acts as a search instruction. The user is the final filter."
+            "Engineering information grows fast, so systems are needed to **store, condense, retrieve and process** it. **Abstracting journals** list and classify abstracts of articles. The *Engineering Index*, first produced in 1892, began with a volume covering **1884** to **1891** from about 100 journals and now covers two to three thousand. Computer searches use a user's **interest profile**: key words joined by logical operators such as ‘and’, ‘or’, ‘ignore’, ‘omit’, which acts as a search instruction. The user is the final filter."
           ],
           "keyPoints": [
             "Communication is a process involving people, not just a message.",
@@ -629,7 +634,7 @@
           "title": "From the Greek miracle to the Renaissance",
           "body": [
             "The lecture names two great jumps in the history of science. The first was the **Greek miracle** of the third to fifth centuries BC, the time of **Plato** (c. 427 to 348 BC), **Aristotle** (384 to 322 BC) and **Archimedes** (c. 287 to 212 BC). Greek civilisation valued intuition and thinking, but not drawing out nature's secrets by experiment and mechanical devices. That came almost two thousand years later.",
-            "In the **Dark Ages** (c. 500 to 1200) and **Middle Ages** (c. 1200 to 1500) Western European life was dominated by religious concern and people expected truth from dogma. Because seven was a sacred number, they believed only seven bodies existed in the heavens (Earth, Sun, Moon, Venus, Mars, Jupiter, Saturn).",
+            "In the **Dark Ages** (c. 500 to **1200**) and **Middle Ages** (c. **1200** to **1500**) Western European life was dominated by religious concern and people expected truth from dogma. Because seven was a sacred number, they believed only seven bodies existed in the heavens (Earth, Sun, Moon, Venus, Mars, Jupiter, Saturn).",
             "The second jump was the **Renaissance**, a shift from religious dogma to concern with nature and the experimental method. The lecture lists **five events** behind the changed attitude: (1) **gunpowder** in warfare (15th century), which weakened the feudal system; (2) the **printing press**, which made mass production of books possible; (3) the **fall of Constantinople to the Turks in 1453**, which sent Greek scholars westward; (4) the **discovery of America in 1492**, part of exploration and the search for trade routes; (5) the **Copernican theory of 1543**, which placed the Sun at the centre and demoted man from the centre of the universe.",
             "The **Reformation** is a further example: Luther nailed his 95 theses to the church door in **1517**. The lecture stresses that these things were both **causes and effects** of the new spirit: change made more change easier, but progress was slow.",
             "Engineering in the Middle Ages was **alive and well, though moving cautiously**: many surviving structures testify to this. Things changed with **Gutenberg's printing press (about 1440)** and the Age of Books, which spread knowledge widely."
@@ -637,9 +642,9 @@
           "keyPoints": [
             "First jump: the Greek miracle (Plato, Aristotle, Archimedes). Second: the Renaissance.",
             "The Middle Ages were dominated by religious dogma. Seven was a sacred number.",
-            "Five Renaissance causes: gunpowder, printing press, fall of Constantinople (1453), America (1492), Copernican theory (1543).",
-            "Luther's 95 theses, 1517. Causes and effects fed each other.",
-            "Middle Ages engineering: alive and well, but cautious. Gutenberg's press: about 1440."
+            "Five Renaissance causes: gunpowder, printing press, fall of Constantinople (**1453**), America (**1492**), Copernican theory (**1543**).",
+            "Luther's 95 theses, **1517**. Causes and effects fed each other.",
+            "Middle Ages engineering: alive and well, but cautious. Gutenberg's press: about **1440**."
           ],
           "example": {
             "problem": "Put these in order: Copernican theory published, fall of Constantinople, discovery of America, Luther's 95 theses.",
@@ -702,15 +707,15 @@
           "id": "seventeenth-century",
           "title": "Copernicus, Kepler, Galileo and Newton",
           "body": [
-            "Modern science is generally said to have emerged in the **17th century**. **Copernicus** (1473 to 1543) prepared the way by putting forward the Sun-centred theory in 1543 as an hypothesis without proof.",
-            "**Kepler** (1571 to 1630) gave three laws of planetary motion (1609 to 1619): (1) planets move in **ellipses** with the Sun at one focus; (2) the line from the Sun to a planet sweeps out **equal areas in equal times**, so the planet moves faster when nearer the Sun; (3) the **square of the time of revolution is proportional to the cube of the average distance** from the Sun (T² ∝ a³).",
-            "**Galileo** (1564 to 1642) discovered principles of dynamics (falling bodies, the pendulum, inertia, projectile motion). He made a telescope in 1609 after hearing of the Dutch invention in 1608, and found four moons of Jupiter, raising the known bodies from seven to **11**. He was forced to recant in **1633**, and his discoveries were published in 1638.",
-            "**Newton** (1642 to 1727), born the year Galileo died, produced in 1665 and 1666 the principle of **calculus** (also reached independently by Leibniz), **universal gravitation** with the inverse-square law, the laws of motion (the third, ‘action and reaction are equal’, was new) and the discovery that **white light is a mixture of colours** using a prism. He built the first **reflecting telescope** in 1668 and published the **Principia in 1687**. His pattern of insight, mathematical deduction and experimental check is the scientific ideal."
+            "Modern science is generally said to have emerged in the **17th century**. **Copernicus** (**1473** to **1543**) prepared the way by putting forward the Sun-centred theory in **1543** as an hypothesis without proof.",
+            "**Kepler** (**1571** to **1630**) gave three laws of planetary motion (**1609** to **1619**): (1) planets move in **ellipses** with the Sun at one focus; (2) the line from the Sun to a planet sweeps out **equal areas in equal times**, so the planet moves faster when nearer the Sun; (3) the **square of the time of revolution is proportional to the cube of the average distance** from the Sun (T² ∝ a³).",
+            "**Galileo** (**1564** to **1642**) discovered principles of dynamics (falling bodies, the pendulum, inertia, projectile motion). He made a telescope in **1609** after hearing of the Dutch invention in 1608, and found four moons of Jupiter, raising the known bodies from seven to **11**. He was forced to recant in **1633**, and his discoveries were published in **1638**.",
+            "**Newton** (**1642** to **1727**), born the year Galileo died, produced in **1665** and **1666** the principle of **calculus** (also reached independently by Leibniz), **universal gravitation** with the inverse-square law, the laws of motion (the third, ‘action and reaction are equal’, was new) and the discovery that **white light is a mixture of colours** using a prism. He built the first **reflecting telescope** in **1668** and published the **Principia in 1687**. His pattern of insight, mathematical deduction and experimental check is the scientific ideal."
           ],
           "keyPoints": [
-            "Copernicus (1543): Sun-centred hypothesis. Kepler: ellipses, equal areas, T² ∝ a³.",
-            "Galileo: dynamics, telescope 1609, four moons of Jupiter (11 bodies), recanted 1633.",
-            "Newton (1642 to 1727): calculus, gravitation, laws of motion, light and colour, reflecting telescope 1668, Principia 1687.",
+            "Copernicus (**1543**): Sun-centred hypothesis. Kepler: ellipses, equal areas, T² ∝ a³.",
+            "Galileo: dynamics, telescope 1609, four moons of Jupiter (11 bodies), recanted **1633**.",
+            "Newton (**1642** to **1727**): calculus, gravitation, laws of motion, light and colour, reflecting telescope 1668, Principia **1687**.",
             "Insight, then mathematical deduction, then experimental verification."
           ],
           "example": {
@@ -773,19 +778,19 @@
           "id": "scientific-societies",
           "title": "Discoveries and the first scientific societies",
           "body": [
-            "The lecture lists events that show how fast science moved: Galileo's **thermometer (1593)**; Gilbert's treatise on **magnetism (1600)**; Harvey's discovery of the **circulation of the blood (1628)**; Torricelli's **barometer** (1642 in the text), which replaced the dogma ‘nature abhors a vacuum’ with a mechanical explanation (the mercury column is held up by the weight of the air); von Guericke's **air pump (1654)** and the Magdeburg hemispheres; **Boyle's law (1660)**; Leeuwenhoek's use of the **microscope (1672)** to find micro-organisms.",
-            "New science was **cooperative**, which needs communication. At first scientists wrote letters. Father **Mersenne** in Paris corresponded with many of them. In London, Samuel **Hartlib** gathered scientists for weekly discussion from about 1645, and the group grew to include Boyle and Wren. The **Royal Society** was founded in **1660** (chartered 1662). The French **Académie des Sciences** followed, and the **Prussian Academy** in Berlin came in **1700**.",
+            "The lecture lists events that show how fast science moved: Galileo's **thermometer (1593)**; Gilbert's treatise on **magnetism (1600)**; Harvey's discovery of the **circulation of the blood (1628)**; Torricelli's **barometer** (**1642** in the text), which replaced the dogma ‘nature abhors a vacuum’ with a mechanical explanation (the mercury column is held up by the weight of the air); von Guericke's **air pump (1654)** and the Magdeburg hemispheres; **Boyle's law (1660)**; Leeuwenhoek's use of the **microscope (1672)** to find micro-organisms.",
+            "New science was **cooperative**, which needs communication. At first scientists wrote letters. Father **Mersenne** in Paris corresponded with many of them. In London, Samuel **Hartlib** gathered scientists for weekly discussion from about 1645, and the group grew to include Boyle and Wren. The **Royal Society** was founded in **1660** (chartered **1662**). The French **Académie des Sciences** followed, and the **Prussian Academy** in Berlin came in **1700**.",
             "These academies did the job that learned societies and universities do today: they brought scientists together and printed the first scientific journals. The Royal Society began **Philosophical Transactions in 1665**. Independent scientific journals, not tied to societies, appeared only at the **end of the 18th century**. The lecture concludes that the **idea of modern science was fixed by the physics of the 17th century.**",
-            "Boyle's law is usually dated **1662** (the lecture gives 1660 for Boyle's work on air and the Royal Society's founding; Boyle's law itself appeared in print in 1662).",
-            "The **Royal Society** was founded in **London** in 1660. The French **Académie des Sciences** was founded in **1666** and began its journal, the *Memoires*, in the same year."
+            "Boyle's law is usually dated **1662** (the lecture gives **1660** for Boyle's work on air and the Royal Society's founding; Boyle's law itself appeared in print in **1662**).",
+            "The **Royal Society** was founded in **London** in **1660**. The French **Académie des Sciences** was founded in **1666** and began its journal, the *Memoires*, in the same year."
           ],
           "keyPoints": [
-            "Key dates: thermometer 1593, magnetism 1600, blood circulation 1628, air pump 1654, Boyle's law 1660, microscope 1672.",
+            "Key dates: thermometer 1593, magnetism 1600, blood circulation 1628, air pump 1654, Boyle's law 1660, microscope **1672**.",
             "Torricelli's barometer replaced the dogma that nature abhors a vacuum.",
-            "Royal Society 1660. Philosophical Transactions 1665. Prussian Academy 1700.",
+            "Royal Society **1660**. Philosophical Transactions **1665**. Prussian Academy **1700**.",
             "The idea of modern science was fixed by 17th-century physics.",
-            "Boyle's law: 1662 (the lecture text says 1660).",
-            "Royal Society: London, 1660. Académie des Sciences (France): 1666."
+            "Boyle's law: **1662** (the lecture text says **1660**).",
+            "Royal Society: London, 1660. Académie des Sciences (France): **1666**."
           ],
           "example": {
             "problem": "How many years separate the founding of the Royal Society (1660) from the Prussian Academy (1700), and from the Principia (1687)?",
@@ -849,15 +854,15 @@
             "Until the 17th century the main tools of the engineer were experience and apprenticeship, with only simple geometry for land measuring. The **rebirth of science and mathematics in the 17th century** later gave the engineer his modern tools.",
             "The **19th century** changed the profession radically. **Carnot** gave the first real understanding of the theory of the steam engine. The text lists the **dynamo and electric generator (1824)**, the **telegraph (1836)** and **electric lamp (1880)**, the **Gold Rush (1849)**, which funded mining engineering, **Bessemer's steel-making improvement (1856)** and **reinforced concrete (1868)**. These new materials and machines were no longer ‘plentiful’ wood, stone and muscle, so efficiency and design rules mattered and engineers leaned more on mathematics and science.",
             "In the American West, growth was too fast for experienced engineers to train enough apprentices, so **collegiate training** began. Early graduates were laughed at by practical engineers, but science could no longer be kept out. At the end of the American Civil War there were **4 engineering schools** in the United States; within 30 years there were **89**.",
-            "Organisation of the profession is recent too. Vauban's idea led to the army engineers' **Corps du Génie (1672)**; the civil **Corps des Ponts et Chaussées** followed in **1716**. The parent body of civil engineers is the **Institution of Civil Engineers** (England, **1818**), later joined by the Institution of Mechanical Engineers. The first of the American ‘Founder Societies’ was the American Society of Civil Engineers (1852).",
+            "Organisation of the profession is recent too. Vauban's idea led to the army engineers' **Corps du Génie (1672)**; the civil **Corps des Ponts et Chaussées** followed in **1716**. The parent body of civil engineers is the **Institution of Civil Engineers** (England, **1818**), later joined by the Institution of Mechanical Engineers. The first of the American ‘Founder Societies’ was the American Society of Civil Engineers (**1852**).",
             "**Michael Faraday** discovered **electromagnetic induction in 1831**, the principle behind the electric generator and transformer."
           ],
           "keyPoints": [
             "Science and mathematics became the engineer's main tools from the 17th century.",
-            "19th-century advances: dynamo 1824, telegraph 1836, Gold Rush 1849, Bessemer 1856, reinforced concrete 1868.",
+            "19th-century advances: dynamo 1824, telegraph 1836, Gold Rush 1849, Bessemer 1856, reinforced concrete **1868**.",
             "US engineering schools grew from 4 to 89 in 30 years after the Civil War.",
-            "Corps du Génie 1672; Ponts et Chaussées 1716; ICE 1818; ASCE 1852.",
-            "Faraday: electromagnetic induction, 1831."
+            "Corps du Génie **1672**; Ponts et Chaussées **1716**; ICE **1818**; ASCE **1852**.",
+            "Faraday: electromagnetic induction, **1831**."
           ],
           "example": {
             "problem": "US engineering schools grew from 4 to 89 in 30 years. How many were added, and about how many times bigger is the number?",
@@ -912,7 +917,12 @@
               "correctIndex": 1,
               "explanation": "1672 is the Corps du Génie, 1716 the Corps des Ponts et Chaussées, 1852 the ASCE."
             }
-          ]
+          ],
+          "figure": {
+            "file": "get101-history-timeline.png",
+            "alt": "Timeline of engineering and science from the pyramid age to reinforced concrete in 1868",
+            "caption": "Key dates from the pyramid age to reinforced concrete."
+          }
         }
       ],
       "keyFormula": "Kepler: T² ∝ a³;  Newton: Principia 1687;  Royal Society 1660;  ICE 1818;  ASCE 1852"
@@ -1060,7 +1070,12 @@
               "correctIndex": 3,
               "explanation": "It works through money values in buying, hiring and selling."
             }
-          ]
+          ],
+          "figure": {
+            "file": "get101-three-decisions.png",
+            "alt": "Scarcity leads to three decisions: what to produce, how to produce and how to distribute",
+            "caption": "Limited resources force three linked decisions."
+          }
         },
         {
           "id": "economic-systems",
@@ -1077,7 +1092,7 @@
             "Public sector is at least about 15% of output even in capitalist countries.",
             "Utilities (gas, water, electricity) and national-interest services (post, broadcasting) tend to be monopolies.",
             "Nationalisation = acquisition by the state. Denationalisation reverses it.",
-            "Bank of England nationalised 1946."
+            "Bank of England nationalised **1946**."
           ],
           "example": {
             "problem": "A government takes over the electricity company and later a new government sells it back to private owners. Name both steps.",
@@ -1593,7 +1608,12 @@
               "correctIndex": 1,
               "explanation": "The fourth reason is better understanding of objectives."
             }
-          ]
+          ],
+          "figure": {
+            "file": "get101-management-functions.png",
+            "alt": "The five functions of management: planning, organising, staffing, controlling and directing",
+            "caption": "The five functions of management."
+          }
         },
         {
           "id": "controlling-and-directing",
@@ -1735,7 +1755,12 @@
               "correctIndex": 2,
               "explanation": "The lecture warns against promises the manager knows cannot be met."
             }
-          ]
+          ],
+          "figure": {
+            "file": "get101-maslow-needs.png",
+            "alt": "Pyramid of Maslow's five levels of need with project-team examples",
+            "caption": "Maslow's five levels of need, with project examples."
+          }
         },
         {
           "id": "project-authority",
@@ -1885,13 +1910,13 @@
             "The Nigerian government linked economic well-being to technology and in **1966** issued the decree creating the **Nigerian Council for Scientific and Industrial Research (NCSIR)**. It began the government's many efforts to build technology awareness. The council was to **encourage, support and coordinate** scientific and industrial research; **advise** the federal government on science and technology policy; encourage the study of science and technology; coordinate research programmes in institutes and universities; record problem-solving projects; and spread information and recommend new research institutes.",
             "In agriculture, the **International Institute of Tropical Agriculture (IITA), Ibadan** was set up in **1967** to raise output and improve food crops. **Kaduna Polytechnic** followed in **1968** and the **Aba College of Technology** in **1969**, offering instruction, training and research in applied science, technology, commerce and management.",
             "In **1970** the federal government widened the mandate by creating the **Nigerian Council for Science and Technology (NCST)** to make sure research was applied to agriculture and industry, to ensure coordination among all the bodies in the science and technology machinery, to advise the government on formulating, planning, implementing, evaluating and reviewing science and technology policy, and to consider advice on applying research, technology transfer, technological manpower, education and the organisation of new research councils.",
-            "The early work of the NCSIR was held back by the **civil war (1967 to 1970)**. The NCST of 1970 **replaced the NCSIR** with a wider mandate, and the NCST was in turn replaced by the **National Science and Technology Development Agency (NSTDA) in 1977**, according to the course."
+            "The early work of the NCSIR was held back by the **civil war (1967 to 1970)**. The NCST of **1970** **replaced the NCSIR** with a wider mandate, and the NCST was in turn replaced by the **National Science and Technology Development Agency (NSTDA) in 1977**, according to the course."
           ],
           "keyPoints": [
-            "NCSIR decree, 1966: encourage, coordinate and advise on scientific and industrial research.",
-            "IITA Ibadan 1967. Kaduna Polytechnic 1968. Aba College of Technology 1969.",
-            "NCST created 1970 with a wider mandate: apply research, coordinate and advise on policy.",
-            "Civil war (1967-70) disrupted the NCSIR. NCST (1970) replaced NCSIR. NSTDA (1977) replaced NCST."
+            "NCSIR decree, **1966**: encourage, coordinate and advise on scientific and industrial research.",
+            "IITA Ibadan **1967**. Kaduna Polytechnic **1968**. Aba College of Technology **1969**.",
+            "NCST created **1970** with a wider mandate: apply research, coordinate and advise on policy.",
+            "Civil war (**1967-70**) disrupted the NCSIR. NCST (**1970**) replaced NCSIR. NSTDA (**1977**) replaced NCST."
           ],
           "example": {
             "problem": "Put in order: Kaduna Polytechnic, NCST, IITA, NCSIR.",
@@ -1954,15 +1979,15 @@
           "id": "institutions-timeline",
           "title": "Key institutions from 1971 to 1988",
           "body": [
-            "The text lists many institutions. In **1971** the **Nigerian Steel Development Authority (NSDA)** recognised the special role of iron and steel and was to develop their use and research their manufacture. The **Industrial Training Fund (ITF)** decree (1971) aimed to build a pool of **indigenous trained manpower** in industry and commerce.",
+            "The text lists many institutions. In **1971** the **Nigerian Steel Development Authority (NSDA)** recognised the special role of iron and steel and was to develop their use and research their manufacture. The **Industrial Training Fund (ITF)** decree (**1971**) aimed to build a pool of **indigenous trained manpower** in industry and commerce.",
             "The **Petroleum Technology Development Fund (PTDF, 1973)** trained Nigerians in engineering, geology, science and management for the petroleum industry. In **1977** came the **Agricultural Research Council of Nigeria (ARCN)**, which advised the NCST on agricultural technology and set up institutes such as the one at **Umudike**; the **National Science and Technology Development Agency (NSTDA)**, with sole responsibility for promoting science and technology; and the **National Board for Technical Education (NBTE)**, which coordinates technical and vocational education outside universities.",
-            "Industrial research councils, such as the Industrial Research Council of Nigeria, produced the **Federal Institute of Industrial Research, Oshodi (FIRO)**. **Federal Universities of Technology** were established in **1980** to carry forward the Vienna Programme of Action, with practical engineering skills as the focus. In 1987 the **National Science and Technology Fund (NSTF)** was designed to provide capital for commercialising R&D, and in **1988** the **Raw Materials Research and Development Council (RMRDC)** came to support industrial self-sufficiency.",
+            "Industrial research councils, such as the Industrial Research Council of Nigeria, produced the **Federal Institute of Industrial Research, Oshodi (FIRO)**. **Federal Universities of Technology** were established in **1980** to carry forward the Vienna Programme of Action, with practical engineering skills as the focus. In **1987** the **National Science and Technology Fund (NSTF)** was designed to provide capital for commercialising R&D, and in **1988** the **Raw Materials Research and Development Council (RMRDC)** came to support industrial self-sufficiency.",
             "The **RMRDC** exists to support and promote the development and use of **local raw materials**, which feeds industrial self-sufficiency."
           ],
           "keyPoints": [
-            "1971: NSDA (iron and steel) and ITF (training for industry and commerce).",
-            "1973: PTDF (petroleum training). 1977: ARCN, NSTDA, NBTE.",
-            "1980: Federal Universities of Technology. 1987: NSTF. 1988: RMRDC. FIRO in Oshodi.",
+            "**1971**: NSDA (iron and steel) and ITF (training for industry and commerce).",
+            "**1973**: PTDF (petroleum training). **1977**: ARCN, NSTDA, NBTE.",
+            "**1980**: Federal Universities of Technology. **1987**: NSTF. **1988**: RMRDC. FIRO in Oshodi.",
             "RMRDC: develops and promotes local raw materials."
           ],
           "example": {
@@ -2018,13 +2043,18 @@
               "correctIndex": 3,
               "explanation": "NSTF in 1987 provided capital for R&D commercialisation."
             }
-          ]
+          ],
+          "figure": {
+            "file": "get101-nigeria-institutions.png",
+            "alt": "Timeline of Nigerian science and technology bodies from 1966 to 1988",
+            "caption": "Nigeria's science and technology bodies in the order they were set up."
+          }
         },
         {
           "id": "challenges-extension",
           "title": "Why technology is underused, and engineering extension",
           "body": [
-            "Despite all these institutions, Nigeria has **not yet fully achieved** its aim of becoming a technologically developing country. The text gives four reasons why developed engineering technology is **underused**: **(1) Inefficient technology transfer**: tools like agricultural extension leave gaps between research institutions and the public (small-scale industries, roadside mechanics, craftsmen). **(2) Poor feedback**: end users' views do not reach research centres and financiers. **(3) Attitudes**: many media ‘inventors’ claiming local creations overshadow institutional achievements, and the public sometimes prefers foreign goods thought to be better. **(4) Capital and raw-material constraints**: heavy reliance on imported machinery (steel imports rose to ₦1.2 billion in 1987) despite local alternatives.",
+            "Despite all these institutions, Nigeria has **not yet fully achieved** its aim of becoming a technologically developing country. The text gives four reasons why developed engineering technology is **underused**: **(1) Inefficient technology transfer**: tools like agricultural extension leave gaps between research institutions and the public (small-scale industries, roadside mechanics, craftsmen). **(2) Poor feedback**: end users' views do not reach research centres and financiers. **(3) Attitudes**: many media ‘inventors’ claiming local creations overshadow institutional achievements, and the public sometimes prefers foreign goods thought to be better. **(4) Capital and raw-material constraints**: heavy reliance on imported machinery (steel imports rose to ₦1.2 billion in **1987**) despite local alternatives.",
             "To bridge the gap between technology development and the masses, the text proposes an **Engineering Extension Program**. **Extension** is an ongoing process of getting useful information to people and helping them gain the knowledge, skills and attitudes to use technology effectively. It would operate through **Subject Matter Specialists (SMS)** and **workshop units** (for example at universities or polytechnics) that train engineers, technologists and craftsmen and allow grassroots spread and testing of new machinery."
           ],
           "keyPoints": [
@@ -2442,7 +2472,12 @@
               "correctIndex": 3,
               "explanation": "It was developed to remedy the lack of incentive in CPFF."
             }
-          ]
+          ],
+          "figure": {
+            "file": "get101-contract-risk.png",
+            "alt": "Spectrum of contract types from fixed price, where the contractor takes most risk, to cost-plus-fixed-fee",
+            "caption": "From fixed price to cost-plus-fixed-fee: how much risk the contractor carries."
+          }
         },
         {
           "id": "fpif-contract",
@@ -2832,7 +2867,12 @@
               "correctIndex": 0,
               "explanation": "P = F/(1 + i)ⁿ."
             }
-          ]
+          ],
+          "figure": {
+            "file": "get101-time-value.png",
+            "alt": "Present value grows to future value by compounding and returns by discounting",
+            "caption": "Compounding takes P to F; discounting takes F back to P."
+          }
         },
         {
           "id": "interest-factors",
@@ -3225,7 +3265,12 @@
               "correctIndex": 3,
               "explanation": "₦4,800 compared with ₦3,333 and ₦2,000."
             }
-          ]
+          ],
+          "figure": {
+            "file": "get101-depreciation-methods.png",
+            "alt": "Line chart comparing book value under straight line, sum of the years digits and double declining balance",
+            "caption": "Book value of a ₦12,000 machine under three methods."
+          }
         },
         {
           "id": "accounting-entity",
@@ -3300,7 +3345,12 @@
               "correctIndex": 1,
               "explanation": "Net worth in the books is not the price the company would fetch."
             }
-          ]
+          ],
+          "figure": {
+            "file": "get101-balance-sheet.png",
+            "alt": "Assets on one side equal external liabilities plus capital on the other",
+            "caption": "Assets always equal external liabilities plus capital."
+          }
         },
         {
           "id": "double-entry",
@@ -3389,7 +3439,7 @@
           "id": "capital-matching-usage",
           "title": "Capital and revenue, matching and the usage principle",
           "body": [
-            "The text argues the common split of transactions into ‘capital’ and ‘revenue’ is misleading, because **all transactions affect capital**: they add to it or take from it. The real distinction is between **capital accounts**, which record acquisitions of assets and liabilities, and **revenue accounts**, which measure the **increase or decrease in capital**, summarised in the **profit and loss account**. In everyday use ‘capital account’ means buying a **fixed asset** (a machine or building), not held for resale but to help earn profit. The cost of fixed assets passes into costs through **depreciation**. The difference between a fixed and a current asset is just **how long** until it is consumed.",
+            "The text argues the common split of transactions into ‘capital’ and ‘revenue’ is misleading, because **all transactions affect capital**: they add to it or take from it. The real distinction is between **capital accounts**, which record acquisitions of assets and liabilities, and **revenue accounts**, which measure the **increase or decrease in capital**, summarised in the **profit and loss account**. In everyday use **‘capital account’** means buying a **fixed asset** (a machine or building), not held for resale but to help earn profit. The cost of fixed assets passes into costs through **depreciation**. The difference between a fixed and a current asset is just **how long** until it is consumed.",
             "**Matching:** an accountant records profit only when goods have been **dispatched** to the customer, and may wait until the cash is received if payment is doubtful. This **prudence** means profit appears long after the effort. Expenditure is matched against the income it produces, so the full value of manufactured stock is not recorded until sold. Selling, advertising and administration costs are usually **written off in the period** they are incurred, which is also prudent.",
             "**Usage principle:** expenses are assigned to the **period in which the goods or services are used up**, not simply when paid. The raw material cost shown is the cost of material **used**, depreciation estimates plant used up, and adjustments are made for prepayments, provisions and accruals. Example: advertising may cost ₦150,000 in the period, but if only **₦50,000** relates to it, only ₦50,000 is charged. Some items, such as idle machinery cost, are charged though they never earned income."
           ],
@@ -3546,7 +3596,12 @@
               "correctIndex": 1,
               "explanation": "900,000 + 380,000 − 980,000 = 300,000."
             }
-          ]
+          ],
+          "figure": {
+            "file": "get101-profit-ladder.png",
+            "alt": "Bar chart from sales of 500,000 down to net profit of 33,000",
+            "caption": "From sales to net profit in the worked example."
+          }
         }
       ],
       "keyFormula": "Straight line D = (P−F)/n;  SOYD rate = (n−m+1)/SOYD;  double declining rate = 2/n;  assets = liabilities + capital"
@@ -3706,7 +3761,12 @@
               "correctIndex": 2,
               "explanation": "He must nonetheless have unfettered judgement."
             }
-          ]
+          ],
+          "figure": {
+            "file": "get101-engineer-roles.png",
+            "alt": "Roles of the Engineer, Resident Engineer and Contractor, and what the Engineer cannot delegate",
+            "caption": "Who does what on site, and what cannot be delegated."
+          }
         },
         {
           "id": "resident-engineer",
@@ -3805,7 +3865,7 @@
             "Tort action needs a duty of care, breach and damage. Negligence is the key professional tort.",
             "Engineers owe tort duties to the client, later owners and site operatives. The courts, not the parties, define reasonable care.",
             "Arbitrator role is protected. Valuations are not.",
-            "Sutcliffe v Thackrah (1974): a certifier is not immune merely because certifying needs judgement."
+            "Sutcliffe v Thackrah (**1974**): a certifier is not immune merely because certifying needs judgement."
           ],
           "example": {
             "problem": "A designer's faulty foundation causes cracks that appear after the building has been sold to a second owner. Can the second owner sue the designer?",
@@ -3881,7 +3941,7 @@
             "**Agency** is the legal relation, by express or implied agreement, in which one person is authorised to **represent and act for another** in business with third parties. The one represented is the **principal**; the representative is the **agent**. If A hires B to manage his office, A is principal and B agent. Anyone **legally competent to make a contract** may appoint an agent, and an infant's appointment is voidable at the infant's option.",
             "An **offer** must show real **contractual intent**, state terms **definitely and clearly** (otherwise it is only an invitation to negotiate), be **communicated** to the offeree before acceptance, and may be **revoked** before acceptance if the revocation is communicated. It can stay open for a reasonable time and ends by **expiry, revocation or rejection**. Acceptance must be communicated to the offeror. A proposal fails to be a contract if there was no signed agreement, no fixed price, no mutual assent or no communication.",
             "**Consideration** is the price paid for a promise: some **benefit to the promisor or detriment to the promisee**. Without it a contract is not formed. Payment of a **lesser sum** can discharge a larger debt where there is some added benefit or detriment, part payment before maturity, payment at a different place or in a different form, payment by a third party, or where the debt is in bona fide dispute.",
-            "The **Statute of Limitations** sets time limits for suing for breach: **six years for simple contracts and 20 years for formal contracts (under seal)**. When time runs out, the **right to sue is outlawed, not the debt itself**. Example from the text: A owes B ₦500 on a two-month note dated 1 April 1990. Maturity is **1 June 1990**, so the six years run from then and expire on **1 June 1996**. For a demand note, time runs from the date of the note. The right to sue is revived if the debtor makes a **part payment, pays interest, or promises in writing to pay**, and the period then restarts.",
+            "The **Statute of Limitations** sets time limits for suing for breach: **six years for simple contracts and 20 years for formal contracts (under seal)**. When time runs out, the **right to sue is outlawed, not the debt itself**. Example from the text: A owes B ₦500 on a two-month note dated 1 April **1990**. Maturity is **1 June 1990**, so the six years run from then and expire on **1 June 1996**. For a demand note, time runs from the date of the note. The right to sue is revived if the debtor makes a **part payment, pays interest, or promises in writing to pay**, and the period then restarts.",
             "As a general rule, **moral obligation alone is not sufficient consideration**. A smaller payment can discharge a larger debt if something extra is given, for example **payment earlier than due, made at the creditor's request**. On performance: **partial performance does not automatically entitle a party to the full price**; the contract price is earned when the work is completed as agreed.",
             "**Pinnel's Case:** part payment of an undisputed fixed debt, **without more** (no extra benefit), **does not discharge the whole debt**."
           ],
@@ -3988,7 +4048,7 @@
             "Bankruptcy: petition, receiving order, official receiver, trustee. Voluntary or involuntary. Surety responsible.",
             "Employer is liable for the employee's negligence in duty and for wilful torts in duty. Employment ends by performance, breach or discharge.",
             "Employer liable for deliberate wrong only with sufficient connection to the employment.",
-            "Taft-Hartley Act 1947 = US labour law."
+            "Taft-Hartley Act **1947** = US labour law."
           ],
           "example": {
             "problem": "A roof collapses because the designer ignored the load it would carry. Which concepts apply?",
@@ -4067,7 +4127,7 @@
             "**Bankruptcy and labour law.** A bankruptcy petition presented by a **creditor** leads to **involuntary bankruptcy**; one presented by the debtor is **voluntary**. In modern practice the failure of a **company** is handled under **corporate insolvency rules**. In the US, the **Taft-Hartley Act (1947)** forbids employers to **dominate or financially support a trade union**, and the **National Labor Relations Board** administers US labour relations law."
           ],
           "keyPoints": [
-            "Murphy v Brentwood (1991): pure economic loss from a defective building. Check the Nigerian position before using English cases.",
+            "Murphy v Brentwood (**1991**): pure economic loss from a defective building. Check the Nigerian position before using English cases.",
             "A contract need not be signed. Promisee = person to whom the promise is made. Condition precedent = event before a duty arises. Express condition = stated in the contract. Substantial performance = essential respects done.",
             "Vicarious liability = liable for another's wrongs, such as an employee's.",
             "Creditor's petition = involuntary bankruptcy. Company failure = corporate insolvency. Taft-Hartley: employers may not dominate or fund a union. NLRB administers US labour law."
@@ -4366,7 +4426,7 @@
           "title": "Inflation and constant prices",
           "body": [
             "**General inflation** exists when prices rise at about the same rate at home and abroad, or when domestic and foreign rates differ but the difference is **fully offset by exchange-rate changes**. The text's example: domestic and foreign prices both rise 10% a year, or domestic prices rise 10% and foreign prices 14% while the domestic currency appreciates 4% a year. (Check: 1.14 ÷ 1.04 = 1.096, about 10%.) In both cases **real project prices stay the same**.",
-            "**Constant prices** relate the value of one good or service to others using a fixed unit, a **numeraire**, such as the naira at its 1980 purchasing power. **Cost-benefit analysis should be done in constant, not current, prices.** No further adjustment is needed for general inflation. **Adjustments are needed only if the price of one or more project items does not follow the general trend**, so general inflation does not affect appraisals made in constant prices."
+            "**Constant prices** relate the value of one good or service to others using a fixed unit, a **numeraire**, such as the naira at its **1980** purchasing power. **Cost-benefit analysis should be done in constant, not current, prices.** No further adjustment is needed for general inflation. **Adjustments are needed only if the price of one or more project items does not follow the general trend**, so general inflation does not affect appraisals made in constant prices."
           ],
           "keyPoints": [
             "General inflation: similar rates at home and abroad, or differences offset by exchange-rate changes.",
@@ -4508,7 +4568,12 @@
               "correctIndex": 1,
               "explanation": "The IRR is preferred only in special situations."
             }
-          ]
+          ],
+          "figure": {
+            "file": "get101-appraisal-indices.png",
+            "alt": "Cards explaining B/C, net B/C, NPV, IRR, EAV and the with-and-without test",
+            "caption": "The cost-benefit indices used to select projects."
+          }
         },
         {
           "id": "cost-terms-and-index-formulas",
@@ -4719,7 +4784,12 @@
               "correctIndex": 3,
               "explanation": "The plan identifies what should occur."
             }
-          ]
+          ],
+          "figure": {
+            "file": "get101-problem-steps.png",
+            "alt": "Seven-step flow from recognising a problem to deciding on a solution",
+            "caption": "The seven steps of the systems approach to problems."
+          }
         },
         {
           "id": "decision-making",
@@ -5152,7 +5222,7 @@
           "id": "abc-analysis",
           "title": "Stock control and ABC (Pareto) analysis",
           "body": [
-            "Holding stock costs money: **space, equipment and people**, with risk of **deterioration, theft, loss, damage and obsolescence**, and a large part of **working capital** is tied up. In tight-money periods the aim is to reduce what is tied up in stock and work in progress. Inventory management is defined as **the science-based art of controlling the amount of stock held so as to meet demand economically**.",
+            "Holding stock costs money: **space, equipment and people**, with risk of **deterioration, theft, loss, damage and obsolescence**, and a large part of **working capital** is tied up. In tight-money periods the aim is to reduce what is tied up in stock and work in progress. **Inventory management** is defined as **the science-based art of controlling the amount of stock held so as to meet demand economically**.",
             "**ABC or Pareto analysis** sorts items by **annual usage value = unit cost × quantity used in a year**. In the typical case: **Class A** is about **10% of the items but 70% of the cost**; **Class B** is **20% of items and 20% of usage value**; **Class C** is **70% of items but only 10% of the cost**. Check: 10 + 20 + 70 = 100% of items and 70 + 20 + 10 = 100% of value.",
             "One rule for all items would be wrong. For **A items** order frequently, control tightly, calculate requirements exactly, and prevent shortages by close checking rather than big buffers. For **C items** order infrequently, control loosely, estimate roughly from past use and protect with **ample buffer stocks**. The aim is to save time on C items and money on A items, reducing both administration and total investment. One firm orders **A monthly, B every three months and C every twelve months**, which gives less work and lower stocks than ordering three months' supply of everything.",
             "Class C items are the **slow movers and low-value odds and ends**: very numerous, but they account for little of the cost."
@@ -5230,7 +5300,12 @@
               "correctIndex": 1,
               "explanation": "The text says the term is a misnomer but well established."
             }
-          ]
+          ],
+          "figure": {
+            "file": "get101-abc-analysis.png",
+            "alt": "Bars showing A items are 10% of items but 70% of value, and C items 70% of items but 10% of value",
+            "caption": "ABC analysis: a few items carry most of the value."
+          }
         },
         {
           "id": "eoq",
@@ -5314,7 +5389,12 @@
               "correctIndex": 0,
               "explanation": "The acquisition cost curve has a fairly flat bottom."
             }
-          ]
+          ],
+          "figure": {
+            "file": "get101-eoq-curves.png",
+            "alt": "Procurement cost falls and holding cost rises with order quantity; total cost is lowest where they meet",
+            "caption": "Total cost is lowest where procurement cost equals holding cost."
+          }
         },
         {
           "id": "discounts-limits",

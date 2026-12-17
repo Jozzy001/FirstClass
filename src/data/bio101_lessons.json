@@ -85,7 +85,12 @@
               "correctIndex": 3,
               "explanation": "It absorbs light and re-emits it at a longer wavelength."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-microscope.png",
+            "alt": "Magnification, parts of the light microscope and the electron microscope",
+            "caption": "The compound light microscope."
+          }
         },
         {
           "id": "organelles",
@@ -164,7 +169,12 @@
               "correctIndex": 0,
               "explanation": "Ribosomes make proteins."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-organelles.png",
+            "alt": "Seven organelles and their jobs",
+            "caption": "Organelles and their jobs."
+          }
         },
         {
           "id": "cell-types",
@@ -244,7 +254,12 @@
               "correctIndex": 3,
               "explanation": "Plasma membrane, cytoplasm and ribosomes are in all cells."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-cell-types.png",
+            "alt": "What every cell has, plant cells, prokaryotic cells and cell walls",
+            "caption": "Plant, animal and prokaryotic cells."
+          }
         }
       ],
       "keyFormula": "Magnification = eyepiece × objective;  1 mm = 1,000 µm;  prokaryotes: nucleoid, no nucleus"
@@ -333,7 +348,12 @@
               "explanation": "2 hours = 6 divisions, and 2⁶ = 64.",
               "hint": "Doubling each time, not adding."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-gram-stain.png",
+            "alt": "Gram-positive and Gram-negative bacteria and the effect of penicillin",
+            "caption": "The Gram stain."
+          }
         },
         {
           "id": "prokaryote-groups",
@@ -414,7 +434,12 @@
               "correctIndex": 1,
               "explanation": "They began oxygenic photosynthesis."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-domains.png",
+            "alt": "Archaea, Bacteria and Eukarya",
+            "caption": "The three domains."
+          }
         },
         {
           "id": "viruses",
@@ -483,7 +508,12 @@
               "correctIndex": 2,
               "explanation": "Retroviruses copy RNA into DNA."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-virus.png",
+            "alt": "Capsid, virion, no ribosomes and retroviruses",
+            "caption": "Viruses."
+          }
         },
         {
           "id": "fungi-body",
@@ -654,7 +684,12 @@
               "correctIndex": 3,
               "explanation": "Perithecium is flask-shaped with an ostiole."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-fungal-divisions.png",
+            "alt": "The four fungal divisions",
+            "caption": "The four fungal divisions."
+          }
         },
         {
           "id": "algae",
@@ -734,7 +769,12 @@
               "correctIndex": 3,
               "explanation": "Green algae and land plants share chlorophylls a and b, carotenoids and starch."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-algae.png",
+            "alt": "Green, brown and red algae and Euglena",
+            "caption": "Divisions of algae."
+          }
         }
       ],
       "keyFormula": "Virus = capsid + DNA or RNA;  fungi: chitin wall, glycogen store;  algae storage: green = starch, brown = laminarin, red = floridean starch"
@@ -822,7 +862,12 @@
               "correctIndex": 0,
               "explanation": "Holozoic = ingestion and internal digestion."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-nutrition.png",
+            "alt": "Autotrophs and heterotrophs and their sub-types",
+            "caption": "Modes of nutrition."
+          }
         },
         {
           "id": "interactions",
@@ -903,7 +948,12 @@
               "correctIndex": 2,
               "explanation": "Inquilinism is a type of commensalism."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-interactions.png",
+            "alt": "Mutualism, commensalism, parasitism and predation",
+            "caption": "Symbiotic and predatory interactions."
+          }
         },
         {
           "id": "commensalism-parasites",
@@ -982,7 +1032,12 @@
               "correctIndex": 3,
               "explanation": "Parasites live in or on a host and trigger its immune response."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-parasites.png",
+            "alt": "Kinds of commensalism, endoparasites and ectoparasites",
+            "caption": "Kinds of commensalism and parasites."
+          }
         },
         {
           "id": "parasite-diseases",
@@ -1098,7 +1153,12 @@
               "correctIndex": 0,
               "explanation": "Different species means interspecific."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-competition.png",
+            "alt": "Intraspecific, interspecific, exploitative and interference competition",
+            "caption": "Competition between organisms."
+          }
         }
       ],
       "keyFormula": "Mutualism +/+;  commensalism +/0;  parasitism +/−;  predation kills and eats"
@@ -1172,7 +1232,12 @@
               "correctIndex": 3,
               "explanation": "Habitat means place."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-habitat-niche.png",
+            "alt": "Habitat, niche and population",
+            "caption": "Habitat, niche and population."
+          }
         },
         {
           "id": "land-biomes",
@@ -1239,7 +1304,12 @@
               "correctIndex": 3,
               "explanation": "Tropical rainforests hold the most species on land."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-biomes.png",
+            "alt": "Rainforest, tundra and taiga",
+            "caption": "Land biomes."
+          }
         },
         {
           "id": "marine-and-everywhere",
@@ -1383,7 +1453,12 @@
               "correctIndex": 2,
               "explanation": "For example Musaceae and Convolvulaceae."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-ranks.png",
+            "alt": "The eight ranks from domain to species",
+            "caption": "The ranks of classification."
+          }
         },
         {
           "id": "systems",
@@ -1451,7 +1526,12 @@
               "correctIndex": 2,
               "explanation": "It gives unique names, aids memory and shows relationships."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-class-systems.png",
+            "alt": "Artificial, natural and phylogenetic classification",
+            "caption": "Systems of classification."
+          }
         },
         {
           "id": "kingdoms",
@@ -1544,7 +1624,12 @@
               "correctIndex": 1,
               "explanation": "Biennial means two growing seasons."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-kingdoms.png",
+            "alt": "The five kingdoms",
+            "caption": "The five kingdoms."
+          }
         }
       ],
       "keyFormula": "Domain → Kingdom → Phylum → Class → Order → Family → Genus → Species"
@@ -1618,7 +1703,12 @@
               "correctIndex": 3,
               "explanation": "That is excretion."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-life-characteristics.png",
+            "alt": "Nine characteristics of living things",
+            "caption": "Characteristics of living things."
+          }
         },
         {
           "id": "metabolism",
@@ -1673,7 +1763,12 @@
               "correctIndex": 1,
               "explanation": "Breaking a large molecule into smaller ones is catabolism."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-metabolism.png",
+            "alt": "Metabolism, anabolism and catabolism",
+            "caption": "Metabolism."
+          }
         },
         {
           "id": "asexual",
@@ -1728,7 +1823,12 @@
               "correctIndex": 2,
               "explanation": "They are genetically identical."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-reproduction.png",
+            "alt": "Asexual and sexual reproduction compared",
+            "caption": "Asexual and sexual reproduction."
+          }
         },
         {
           "id": "sexual",
@@ -1894,7 +1994,12 @@
               "correctIndex": 1,
               "explanation": "56 ÷ 2 = 28."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-dna-genes.png",
+            "alt": "Base pairs, genes, alleles and human chromosome number",
+            "caption": "DNA, genes and chromosomes."
+          }
         },
         {
           "id": "mendel",
@@ -1974,7 +2079,12 @@
               "correctIndex": 0,
               "explanation": "They rediscovered Mendel's work in 1900."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-mendel.png",
+            "alt": "Mendel's three laws",
+            "caption": "Mendel's laws."
+          }
         },
         {
           "id": "crosses",
@@ -2041,7 +2151,12 @@
               "correctIndex": 1,
               "explanation": "Tt × tt gives half Tt and half tt."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-punnett.png",
+            "alt": "Punnett square for Tt crossed with Tt giving 1 TT, 2 Tt, 1 tt",
+            "caption": "Monohybrid cross."
+          }
         },
         {
           "id": "sex-linkage",
@@ -2122,7 +2237,12 @@
               "correctIndex": 2,
               "explanation": "Half of her sons receive Xʰ, so the chance for a son is 1/2."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-sex-determination.png",
+            "alt": "Sex determination in humans, birds and grasshoppers and sex-linked traits",
+            "caption": "Sex determination and sex-linked traits."
+          }
         },
         {
           "id": "expression",
@@ -2189,7 +2309,12 @@
               "correctIndex": 0,
               "explanation": "The base sequence of DNA carries the code."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-gene-expression.png",
+            "alt": "DNA to RNA to protein",
+            "caption": "Gene expression."
+          }
         }
       ],
       "keyFormula": "A–T and C–G;  humans 2n = 46;  haploid n = ½ of 2n"
@@ -2263,7 +2388,12 @@
               "correctIndex": 3,
               "explanation": "Charles Darwin proposed it."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-adaptations.png",
+            "alt": "Structural, physiological and behavioural adaptations",
+            "caption": "Three kinds of adaptation."
+          }
         },
         {
           "id": "lamarck",
@@ -2329,7 +2459,12 @@
               "correctIndex": 2,
               "explanation": "Darwin proposed natural selection."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-lamarck-darwin.png",
+            "alt": "Lamarck compared with Darwin",
+            "caption": "Lamarck and Darwin."
+          }
         },
         {
           "id": "speciation-extinction",
@@ -2397,7 +2532,12 @@
               "correctIndex": 1,
               "explanation": "Allopatric means in different places."
             }
-          ]
+          ],
+          "figure": {
+            "file": "bio101-speciation.png",
+            "alt": "Sympatric and allopatric speciation and causes of extinction",
+            "caption": "Speciation and extinction."
+          }
         }
       ],
       "keyFormula": "Natural selection: advantageous features → more survival and reproduction"

@@ -22,7 +22,7 @@ export async function isAdmin(db, uid) {
 
 async function requireAdmin(db, callerUid) {
   if (!callerUid) throw new AdminError('unauthenticated', 'Please log in first.')
-  if (!(await isAdmin(db, callerUid))) throw new AdminError('permission-denied', 'This action is for FirstClass admins only.')
+  if (!(await isAdmin(db, callerUid))) throw new AdminError('permission-denied', 'This action is for Alma Online admins only.')
 }
 
 function requireTarget(data) {
@@ -310,7 +310,7 @@ export async function makePromoter({ db, now }, callerUid, data) {
   }
   await addMessage(db, now, uid, name, {
     from: 'admin',
-    text: `You are now a FirstClass promoter! Your code is ${code}. Open "Promoter" in the menu to see your link, add your bank details, and track everyone you bring in. You earn on each friend's first payment.`
+    text: `You are now a Alma Online promoter! Your code is ${code}. Open "Promoter" in the menu to see your link, add your bank details, and track everyone you bring in. You earn on each friend's first payment.`
   })
   await db.doc(`threads/${uid}`).set({ promoterRequest: false }, { merge: true })
   await log(db, { action: 'make-promoter', target: uid, by: callerUid }, now)
@@ -470,7 +470,7 @@ export async function requestPromoter({ db, now }, callerUid) {
   await addMessage(db, now, callerUid, name, {
     from: 'student',
     kind: 'promoter-request',
-    text: 'Hello! I would like to become a FirstClass promoter. Please tell me how it works.'
+    text: 'Hello! I would like to become a Alma Online promoter. Please tell me how it works.'
   })
   return { ok: true }
 }

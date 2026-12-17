@@ -44,7 +44,7 @@ export default function AdminInbox() {
   const [note, setNote] = useState(null)
   const [busy, setBusy] = useState(false)
 
-  useEffect(() => { document.title = 'Inbox · FirstClass' }, [])
+  useEffect(() => { document.title = 'Inbox · Alma Online' }, [])
 
   // Opening /admin/inbox?to=<student> works even when you have never written to them before.
   useEffect(() => {

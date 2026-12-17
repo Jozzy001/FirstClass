@@ -5,6 +5,7 @@ import { useLoaded } from '../lib/useLoaded.js'
 import LoadingBlock from '../components/LoadingBlock.jsx'
 import { recordTopicPractice } from '../lib/store.js'
 import { useCountUp } from '../lib/useMotion.js'
+import { TOPIC_PASS_PCT } from '../lib/campus.js'
 import { QuestionImage, OptionBody } from '../components/QuestionMedia.jsx'
 
 export default function Practice() {
@@ -68,16 +69,32 @@ export default function Practice() {
 
   if (finished) {
     const percent = Math.round((correctCount / topic.questions.length) * 100)
+    const passed = percent >= TOPIC_PASS_PCT
+    const topicIndex = meta.topics.findIndex((t) => t.id === topic.id)
+    const nextTopic = topicIndex >= 0 && topicIndex < meta.topics.length - 1 ? meta.topics[topicIndex + 1] : null
     return (
       <div className="max-w-[560px] mx-auto px-7 py-20 text-center">
         <div className="font-mono text-xs tracking-wider text-flame uppercase mb-4">
-          {topic.title} · Complete
+          {topic.title} · Topic test
         </div>
         <div className="font-display text-6xl font-bold mb-2 num">{percentShown}%</div>
-        <p className="text-graphite/60 mb-8">
+        <p className="text-graphite/60 mb-3">
           {correctCount} of {topic.questions.length} correct
         </p>
-        <div className="flex gap-3 justify-center">
+        <p className={`font-medium mb-8 ${passed ? 'text-mint' : 'text-flame'}`} data-testid="topic-test-result">
+          {passed ? 'Topic passed.' : `Not yet. You need ${TOPIC_PASS_PCT}% to pass this topic. Read the lesson again, then retake.`}
+        </p>
+        <div className="flex flex-wrap gap-3 justify-center">
+          {passed && nextTopic && (
+            <Link to={`/course/${course.code}/read/${nextTopic.id}`} className="bg-cobalt text-white px-5 py-2.5 rounded font-medium text-sm" data-testid="next-topic">
+              Next: {nextTopic.title} →
+            </Link>
+          )}
+          {!passed && (
+            <Link to={`/course/${course.code}/read/${topic.id}`} className="border border-line px-5 py-2.5 rounded font-medium text-sm">
+              Read the lesson
+            </Link>
+          )}
           <Link
             to={`/course/${course.code}`}
             className="border border-line px-5 py-2.5 rounded font-medium text-sm"
@@ -86,7 +103,7 @@ export default function Practice() {
           </Link>
           <button
             onClick={() => { setQIndex(0); setSelected(null); setCorrectCount(0); setFinished(false) }}
-            className="bg-cobalt text-white px-5 py-2.5 rounded font-medium text-sm"
+            className={`${passed ? 'border border-line' : 'bg-cobalt text-white'} px-5 py-2.5 rounded font-medium text-sm`}
           >
             Retake
           </button>

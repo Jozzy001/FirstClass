@@ -1,7 +1,9 @@
+import { BRAND } from '../config/brand.js'
 import { SUPPORT_EMAIL, SUPPORT_PHONE_DISPLAY, emailLink, whatsappLink } from '../lib/support.js'
 import React, { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import Reveal from '../components/Reveal.jsx'
+import { LevelJourney, LessonGallery, FacultiesBand, ToolsShowcase, StudentPictures } from '../components/LandingPictures.jsx'
 import { getAllCourses } from '../data/courseData.js'
 import { reducedMotion, useCountUp } from '../lib/useMotion.js'
 
@@ -9,15 +11,15 @@ import { reducedMotion, useCountUp } from '../lib/useMotion.js'
 // Courses, tests and results are only opened once a student is signed in.
 
 const STEPS = [
-  { n: '01', title: 'Create your account', body: 'Sign up with your phone number, pick your faculty and add the courses you are offering this session.' },
-  { n: '02', title: 'Read, then practise', body: 'Short topic notes end with the key formula or fact. Then answer past-question style practice, with the reason behind every answer.' },
-  { n: '03', title: 'Test yourself, see your CGPA', body: 'Take a timed test for each course. Get a score out of 100, a grade, and a result slip with your CGPA on the 5.0 scale.' }
+  { n: '01', title: 'Create your account', body: 'Sign up with your phone number, pick your level, faculty and courses, then choose how fast you want to study.' },
+  { n: '02', title: 'Learn, then pass the topic test', body: 'Guided lessons, then a test on the topic. Pass it with 50% and move on.' },
+  { n: '03', title: 'Write the exam and move up', body: 'Finish a course and its exam opens, scored out of 100 with a grade and your CGPA. Retake it if you need to. Pass every course to be promoted.' }
 ]
 
 const FEATURES = [
   { icon: '📖', title: 'Lessons that start from scratch', body: 'Every course is broken into short topics. Lessons explain each idea in plain language, show worked examples, and give you exercises before you move on.' },
   { icon: '🎯', title: 'Practice by topic', body: 'Answer questions one topic at a time and see the explanation straight away, so you learn from every mistake.' },
-  { icon: '⏱️', title: 'Timed course tests', body: '30 questions in 45 minutes, scored out of 100. If your device locks or the page reloads, you pick up where you stopped.' },
+  { icon: '⏱️', title: 'Timed course exams', body: '30 questions in 45 minutes, scored out of 100. Retake as often as you need. If your device locks or the page reloads, you pick up where you stopped.' },
   { icon: '🎓', title: 'Result slip and CGPA', body: 'Letter grade, grade points and a credit-unit weighted CGPA on the 5.0 scale, just like your school result.' },
   { icon: '🔍', title: 'Weak topics found for you', body: 'The topics you keep getting wrong are surfaced on your dashboard, so you spend time where it counts.' },
   { icon: '🔥', title: 'Habits that stick', body: 'A daily question goal, a study streak and a focus timer help you build a steady revision routine.' }
@@ -29,9 +31,9 @@ const FEATURED = ['PHY101', 'CHM101', 'MTH101', 'BIO101', 'COS101', 'STA112', 'G
 const FAQ = [
   { q: 'Is it free?', a: 'Yes. Everything is free. If we add paid features later, you will be told clearly before anything changes.' },
   { q: 'Do I need an email address?', a: 'No. You sign up and log in with your phone number and a password. Email is optional.' },
-  { q: 'Which devices does it work on?', a: 'Phones, tablets and computers. Open FirstClass in your browser, or add it to your home screen or desktop to use it like an app.' },
+  { q: 'Which devices does it work on?', a: 'Phones, tablets and computers. Open Alma Online in your browser, or add it to your home screen or desktop to use it like an app.' },
   { q: 'I forgot my password. What do I do?', a: `Message us on WhatsApp (${SUPPORT_PHONE_DISPLAY}) or email ${SUPPORT_EMAIL} with the phone number you signed up with, and we will help you get back in.` },
-  { q: 'Where do the questions come from?', a: 'They are built from past exam questions. Where a question was unclear or incomplete, we hold it back rather than guess.' }
+  { q: 'Where do the questions come from?', a: 'Most are built from past exam questions, and some courses use questions written from the lecture notes. Where a question was unclear or incomplete, we hold it back rather than guess.' }
 ]
 
 export default function Home() {
@@ -56,14 +58,14 @@ export default function Home() {
         <div className="max-w-[1120px] mx-auto grid md:grid-cols-[1.1fr_0.9fr] gap-12 md:gap-14 items-center">
           <div>
             <div className="font-mono text-xs tracking-wider text-cobalt uppercase mb-4 font-medium">
-              The study app for university students
+              Alma Online · your academic edge
             </div>
             <h1 className="font-display text-[32px] md:text-[44px] font-semibold leading-[1.12] mb-5 -tracking-wide">
-              Study smarter. Score higher. Aim for your <span className="text-flame">first class</span>.
+              Learn easier. Study smarter. <span className="text-flame">Pass with confidence</span>.
             </h1>
             <p className="text-[16.5px] text-graphite/65 max-w-[480px] mb-8 leading-relaxed">
-              Step-by-step lessons, past-question practice, timed tests and a CGPA tracker, all in one place
-              and ready to use on any device.
+              A complete learning experience built around you: guided lessons, focused practice and a clear
+              academic path from your first course to your last level. All on your phone.
             </p>
             <div className="flex gap-3 flex-wrap">
               <Link to="/signup" className="press bg-cobalt text-white px-6 py-3.5 rounded font-medium text-sm">
@@ -92,10 +94,12 @@ export default function Home() {
         </div>
       </section>
 
+      <LevelJourney />
+
       {/* How it works */}
       <section className="px-5 sm:px-7 py-16 sm:py-20">
         <div className="max-w-[1120px] mx-auto">
-          <SectionHead kicker="How it works" title="From sign-up to your CGPA in three steps" />
+          <SectionHead kicker="How it works" title="From sign-up to the next level in three steps" />
           <div className="grid md:grid-cols-3 gap-4">
             {STEPS.map((s, i) => (
               <Reveal key={s.n} delay={i * 120} className="bg-white border border-line rounded-xl p-6">
@@ -107,6 +111,10 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <StudentPictures />
+      <LessonGallery />
+      <FacultiesBand />
 
       {/* Features */}
       <section className="bg-paper-2 px-5 sm:px-7 py-16 sm:py-20 border-y border-line">
@@ -123,6 +131,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <ToolsShowcase />
 
       {/* Pricing: free only for now */}
       <section className="px-5 sm:px-7 py-16 sm:py-20 overflow-x-clip" data-testid="pricing">
@@ -200,15 +210,16 @@ export default function Home() {
       <footer className="bg-graphite border-t border-white/10 py-6 text-center text-xs text-white/50">
         <div>
           Need help?{' '}
-          <a href={whatsappLink('Hello FirstClass support, ')} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 inline-block py-1.5">
+          <a href={whatsappLink('Hello Alma Online support, ')} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 inline-block py-1.5">
             WhatsApp {SUPPORT_PHONE_DISPLAY}
           </a>
           {' · '}
-          <a href={emailLink('FirstClass: help', '')} className="underline underline-offset-2 inline-block py-1.5">
+          <a href={emailLink('Alma Online: help', '')} className="underline underline-offset-2 inline-block py-1.5">
             {SUPPORT_EMAIL}
           </a>
         </div>
-        <div className="mt-1">© FirstClass · Built for university students</div>
+        <div className="mt-1">© Alma Online · Built for university students</div>
+        <div className="mt-1 text-white/55" data-testid="powered-by">{BRAND.POWERED_BY}</div>
       </footer>
     </div>
   )

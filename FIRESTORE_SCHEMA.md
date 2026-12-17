@@ -135,3 +135,17 @@ App-wide settings, readable by any signed-in student, written only by the admin 
 - `users/{uid}`: `referredBy`, `referralCode`, `referredAt` (set by the server only).
 - `threads/{studentUid}` (`studentName`, `lastText`, `lastFrom`, `lastAt`, `unreadForAdmin`, `unreadForStudent`, `promoterRequest`) with `messages/{id}` (`from`, `text`, `kind`, `at`).
 - `config/app` also holds `promoterRate`.
+
+## Level, pace and promotion fields on `users/{uid}`
+
+Written by the student's own app session (the existing rules already allow this; none of these are protected fields).
+
+| Field | Type | Meaning |
+|---|---|---|
+| `level` | number (100-500) | The student's level. Missing means 100 (everyone who joined before levels existed). |
+| `cgpa` | number 0-5 or null | Optional. Only asked above 100 level. Students above 100 with no CGPA get a dashboard reminder every 3 days. |
+| `pace` | `'intensive'` / `'steady'` / `'relaxed'` | Study pace: finish in about 8 / 14 / 24 weeks. |
+| `paceStartedAt` | ISO string | When the pace was chosen. The plan is measured from here. |
+| `levelHistory` | array | One entry per promotion: `{ level, gpa, promotedAt, courses:[{code, score}] }`. |
+
+Rules in `src/lib/campus.js`: a topic is passed at 50% on its topic test; a course exam is passed at 40/100; promotion needs every course that has notes passed.

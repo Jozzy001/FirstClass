@@ -112,6 +112,17 @@ export function recordTest(attempt) {
   write(data)
 }
 
+/** Best percentage (0-100) the student has scored on a topic's questions, or null if never attempted. */
+export function getTopicBest(courseCode, topicId) {
+  let best = null
+  for (const r of read().topics) {
+    if (r.courseCode !== courseCode || r.topicId !== topicId || !r.total) continue
+    const pct = Math.round((r.correct / r.total) * 100)
+    if (best === null || pct > best) best = pct
+  }
+  return best
+}
+
 export function getTests(courseCode) {
   const all = read().tests
   return courseCode ? all.filter((t) => t.courseCode === courseCode) : all

@@ -4,28 +4,11 @@ import { doc, setDoc } from 'firebase/firestore'
 import { db } from '../lib/firebase.js'
 import { useAuth } from '../context/AuthContext.jsx'
 import { PROGRAMMES_ENABLED, programmesFor } from '../data/programmes.js'
+import { FACULTIES } from '../data/faculties.js'
+import { effectiveLevel } from '../lib/campus.js'
+import { hasDepartmentPicker } from '../data/engineeringDepartments.js'
 import { cleanDepartment, DEPARTMENT_SUGGESTIONS, MAX_DEPARTMENT_LENGTH } from '../data/departments.js'
 
-// University of Benin faculties and schools (source: waeup.uniben.edu/faculties).
-const FACULTIES = [
-  'Agriculture',
-  'Arts',
-  'Basic Clinical Sciences',
-  'Basic Medical Sciences',
-  'Dentistry',
-  'Education',
-  'Engineering',
-  'Environmental Sciences',
-  'Law',
-  'Life Sciences',
-  'Management Sciences',
-  'Medicine',
-  'Pharmacy',
-  'Physical Sciences',
-  'Social Sciences',
-  'Veterinary Medicine',
-  'Vocational and Technical Education'
-]
 
 export default function PickFaculty() {
   const { user, profile, refreshProfile } = useAuth()
@@ -42,14 +25,17 @@ export default function PickFaculty() {
     const patch = { faculty: selected, department: dept || (selected === profile?.faculty ? profile?.department || null : null), programme: null }
     await setDoc(doc(db, 'users', user.uid), patch, { merge: true })
     await refreshProfile()
-    navigate(programmesFor(selected).length ? '/pick-programme' : '/add-courses')
+    // Only 100 level has courses and department lists so far.
+    if (hasDepartmentPicker(selected)) navigate('/pick-department')
+    else if (effectiveLevel(profile) > 100) navigate('/level-soon')
+    else navigate(programmesFor(selected).length ? '/pick-programme' : '/add-courses')
   }
 
   return (
     <div className="min-h-[100dvh] flex items-center justify-center bg-paper px-6 py-16">
       <div className="w-full max-w-[480px]">
         <div className="font-mono text-xs tracking-wider text-flame uppercase mb-3 font-medium">
-          Step 1 of {PROGRAMMES_ENABLED ? 3 : 2}
+          Step 2 of {PROGRAMMES_ENABLED || hasDepartmentPicker(selected) ? 5 : 4}
         </div>
         <h1 className="font-display text-2xl font-semibold mb-2">What's your faculty?</h1>
         <p className="text-graphite/60 text-sm mb-7">
@@ -73,7 +59,7 @@ export default function PickFaculty() {
           ))}
         </div>
 
-        {selected && (
+        {selected && !hasDepartmentPicker(selected) && (
           <label className="block mb-8" data-testid="department-field">
             <span className="text-sm font-medium block mb-1.5">Your department <span className="text-graphite/50 font-normal">(optional)</span></span>
             <input

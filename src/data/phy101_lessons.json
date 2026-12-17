@@ -4686,7 +4686,12 @@
               "correctIndex": 0,
               "explanation": "I = mr² = 2 × 0.25 = 0.5."
             }
-          ]
+          ],
+          "figure": {
+            "file": "phy101-moment-of-inertia.png",
+            "alt": "Moment of inertia of a sphere, cylinder, hoop and rod",
+            "caption": "Moment of inertia of common shapes."
+          }
         },
         {
           "id": "rke",
@@ -5053,7 +5058,12 @@
               "correctIndex": 1,
               "explanation": "a = −ω²x."
             }
-          ]
+          ],
+          "figure": {
+            "file": "phy101-shm.png",
+            "alt": "Key equations of simple harmonic motion for a spring and a pendulum",
+            "caption": "Simple harmonic motion."
+          }
         }
       ],
       "keyFormula": "a = −ω²x; v = ω√(A² − x²); T = 2π√(m/k)"
@@ -5141,7 +5151,12 @@
               "correctIndex": 1,
               "explanation": "Lighter molecules move faster: v_rms ∝ 1/√m."
             }
-          ]
+          ],
+          "figure": {
+            "file": "phy101-kinetic-theory.png",
+            "alt": "Root-mean-square speed, average kinetic energy and the ideal gas equation",
+            "caption": "Kinetic theory of gases."
+          }
         },
         {
           "id": "elast",

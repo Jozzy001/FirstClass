@@ -31,7 +31,7 @@ export const PROGRAMMES = [
     courses: [
       ['BIO101', 1, C], ['BIO107', 1, C], ['CHM101', 1, C], ['CHM107', 1, C], ['COS101', 1, C], ['GST111', 1, C],
       ['GST112', 1, C, { title: 'Nigeria People and Culture' }], ['MTH101', 1, C], ['PHY101', 1, C], ['PHY107', 1, C], ['ZOO101', 1, C],
-      ['BIO102', 2, C], ['BIO108', 2, C], ['CHM102', 2, C], ['CHM108', 2, C], ['MTH102', 2, C], ['PHY102', 2, C],
+      ['BIO102', 2, C], ['BIO108', 2, C], ['CHM102', 2, C], ['CHM108', 2, C, { units: 1 }], ['MTH102', 2, C], ['PHY102', 2, C],
       ['PHY108', 2, C], ['ZOO102', 2, C], ['BOT102', 2, E]
     ]
   },
@@ -61,7 +61,7 @@ export const PROGRAMMES = [
       ['PHY103', 1, C, { title: 'General Physics III (Behavior of Matter)' }],
       ['PHY104', 1, C, { title: 'General Physics IV (Vibration, Waves and Optics)' }], ['PHY107', 1, C], ['CHM101', 1, C], ['CHM107', 1, C],
       ['COS102', 1, C],
-      ['PHY102', 2, C, { title: 'General Physics II (Electricity and Magnetism)' }], ['CHM108', 2, C], ['STA121', 2, E], ['STA122', 2, E],
+      ['PHY102', 2, C, { title: 'General Physics II (Electricity and Magnetism)' }], ['CHM108', 2, C, { units: 1 }], ['STA121', 2, E], ['STA122', 2, E],
       ['CHM102', 2, C], ['PHY108', 2, C], ['PHY106', 2, C], ['MTH103', 2, C]
     ]
   },
@@ -94,7 +94,7 @@ export const PROGRAMMES = [
       ['GST111', 1, C], ['GST112', 1, C], ['CHM101', 1, C], ['PHY101', 1, C, { title: 'General Physics I (Mechanics)' }],
       ['PHY103', 1, C, { title: 'General Physics III (Behaviour of Matter)' }],
       ['PHY104', 1, C, { title: 'General Physics IV (Waves, Vibration and Optics)' }],
-      ['MTH101', 1, C], ['MTH102', 1, C], ['GET101', 1, C], ['STA112', 1, C, { title: 'Probability I' }],
+      ['MTH101', 1, C], ['MTH102', 1, C], ['GET101', 1, C], ['STA112', 1, C, { id: 'STA112~ENG', title: 'Probability I', units: 3 }],
       ['CHM102', 2, C], ['PHY102', 2, C, { title: 'General Physics II (Electricity and Magnetism)' }], ['MTH103', 2, C],
       // Engineering's own MTH104 (Elementary Mathematics IV); Industrial Mathematics has a different MTH104.
       ['MTH104', 2, C, { id: 'MTH104~ENG', title: 'Elementary Mathematics IV', units: 2 }]

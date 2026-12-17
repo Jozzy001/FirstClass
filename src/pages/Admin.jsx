@@ -658,7 +658,7 @@ function StudentPanel({ s, promoter, referrer, onPromoChange, onChange, onLog, o
   }
 
   const waText = done
-    ? `Hello ${s.username || ''}, your FirstClass temporary password is: ${done.password}\nLog in with your phone number and this password. You will then be asked to choose your own password.`
+    ? `Hello ${s.username || ''}, your Alma Online temporary password is: ${done.password}\nLog in with your phone number and this password. You will then be asked to choose your own password.`
     : ''
 
   return (

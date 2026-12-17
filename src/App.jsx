@@ -1,3 +1,4 @@
+import BrandMark from './components/BrandMark.jsx'
 import React, { Suspense, lazy } from 'react'
 import { Routes, Route, Navigate, Link, useLocation } from 'react-router-dom'
 import Home from './pages/Home.jsx'
@@ -8,6 +9,22 @@ import SignUp from './pages/SignUp.jsx'
 import PickFaculty from './pages/PickFaculty.jsx'
 import AddCourses from './pages/AddCourses.jsx'
 import PickProgramme from './pages/PickProgramme.jsx'
+import PickDepartment from './pages/PickDepartment.jsx'
+import PickLevel from './pages/PickLevel.jsx'
+import PickPace from './pages/PickPace.jsx'
+import LevelSoon from './pages/LevelSoon.jsx'
+import Promotion from './pages/Promotion.jsx'
+import Tools from './pages/Tools.jsx'
+import Calculator from './pages/Calculator.jsx'
+import Converter from './pages/Converter.jsx'
+import Solver from './pages/Solver.jsx'
+import PeriodicTable from './pages/PeriodicTable.jsx'
+import Constants from './pages/Constants.jsx'
+import Flashcards from './pages/Flashcards.jsx'
+import GpaPlanner from './pages/GpaPlanner.jsx'
+import Timetable from './pages/Timetable.jsx'
+import Challenge from './pages/Challenge.jsx'
+import { effectiveLevel } from './lib/campus.js'
 import { programmesFor } from './data/programmes.js'
 import CourseTopics from './pages/CourseTopics.jsx'
 import Reader from './pages/Reader.jsx'
@@ -22,7 +39,7 @@ import PaymentDone from './pages/PaymentDone.jsx'
 import Messages from './pages/Messages.jsx'
 import Promoter from './pages/Promoter.jsx'
 import { previewingAsStudent } from './data/plans.js'
-import { TopicGate, TestGate } from './components/Gates.jsx'
+import { TopicGate, TestGate, ExamGate } from './components/Gates.jsx'
 import AppHeader from './components/AppHeader.jsx'
 
 // Admin code is only downloaded when an admin opens the page, so students never carry it.
@@ -56,7 +73,7 @@ function PreviewBanner() {
   if (!isAdmin || !previewingAsStudent()) return null
   return (
     <div className="bg-cobalt-pale border-b border-cobalt/20 px-4 py-2.5 text-center text-[13.5px]" data-testid="preview-banner">
-      You are viewing FirstClass as a student.{' '}
+      You are viewing Alma Online as a student.{' '}
       <Link to="/account" className="font-medium text-cobalt underline underline-offset-2 inline-block py-1">Go back to admin view</Link>
     </div>
   )
@@ -66,7 +83,7 @@ function Splash() {
   return (
     <div className="min-h-[100dvh] flex items-center justify-center bg-paper">
       <div className="font-display text-xl font-semibold logo-pulse">
-        First<span className="text-flame">Class</span>
+        <BrandMark />
       </div>
     </div>
   )
@@ -86,8 +103,10 @@ function Root() {
     )
   }
   if (profile === undefined) return <Splash />
-  if (!profile?.faculty) return <Navigate to="/pick-faculty" replace />
+  if (!profile?.faculty) return <Navigate to={profile?.level ? '/pick-faculty' : '/pick-level'} replace />
   if (!profile.courses?.length) {
+    // Only 100 level has courses so far; higher levels wait on a short notice page.
+    if (effectiveLevel(profile) > 100) return <Navigate to="/level-soon" replace />
     // New students pick a department first when we have department lists for their faculty.
     if (!profile.programme && programmesFor(profile.faculty).length) return <Navigate to="/pick-programme" replace />
     return <Navigate to="/add-courses" replace />
@@ -109,13 +128,30 @@ export default function App() {
       <Route path="/" element={<Root />} />
       <Route path="/login" element={<Login />} />
       <Route path="/signup" element={<SignUp />} />
+      <Route path="/pick-level" element={<RequireAuth><PickLevel /></RequireAuth>} />
+      <Route path="/pick-pace" element={<RequireAuth><PickPace /></RequireAuth>} />
+      <Route path="/level-soon" element={<RequireAuth><LevelSoon /></RequireAuth>} />
+      <Route path="/tools" element={<RequireAuth><Tools /></RequireAuth>} />
+      <Route path="/tools/calculator" element={<RequireAuth><Calculator /></RequireAuth>} />
+      <Route path="/tools/converter" element={<RequireAuth><Converter /></RequireAuth>} />
+      <Route path="/tools/solver" element={<RequireAuth><Solver /></RequireAuth>} />
+      <Route path="/tools/periodic-table" element={<RequireAuth><PeriodicTable /></RequireAuth>} />
+      <Route path="/tools/constants" element={<RequireAuth><Constants /></RequireAuth>} />
+      <Route path="/tools/flashcards" element={<RequireAuth><Flashcards /></RequireAuth>} />
+      <Route path="/tools/gpa" element={<RequireAuth><GpaPlanner /></RequireAuth>} />
+      <Route path="/tools/timetable" element={<RequireAuth><Timetable /></RequireAuth>} />
+      {/* open to everyone, so a friend can play straight from a link before signing up */}
+      <Route path="/challenge" element={<Challenge />} />
+      <Route path="/challenge/:code/:seed?" element={<Challenge />} />
+      <Route path="/promotion" element={<RequireAuth><Promotion /></RequireAuth>} />
       <Route path="/pick-faculty" element={<RequireAuth><PickFaculty /></RequireAuth>} />
+      <Route path="/pick-department" element={<RequireAuth><PickDepartment /></RequireAuth>} />
       <Route path="/pick-programme" element={<RequireAuth><PickProgramme /></RequireAuth>} />
       <Route path="/add-courses" element={<RequireAuth><AddCourses /></RequireAuth>} />
       <Route path="/course/:code" element={<RequireAuth><CourseTopics /></RequireAuth>} />
       <Route path="/course/:code/read/:topicId" element={<RequireAuth><TopicGate><Reader /></TopicGate></RequireAuth>} />
       <Route path="/course/:code/practice/:topicId" element={<RequireAuth><TopicGate><Practice /></TopicGate></RequireAuth>} />
-      <Route path="/course/:code/test" element={<RequireAuth><TestGate><Test /></TestGate></RequireAuth>} />
+      <Route path="/course/:code/test" element={<RequireAuth><ExamGate><TestGate><Test /></TestGate></ExamGate></RequireAuth>} />
       <Route path="/unlock" element={<RequireAuth><Unlock /></RequireAuth>} />
       <Route path="/payment/done" element={<RequireAuth><PaymentDone /></RequireAuth>} />
       <Route path="/results" element={<RequireAuth><Results /></RequireAuth>} />

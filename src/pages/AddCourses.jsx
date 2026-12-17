@@ -4,6 +4,7 @@ import { doc, setDoc } from 'firebase/firestore'
 import { db } from '../lib/firebase.js'
 import { useAuth } from '../context/AuthContext.jsx'
 import { getCourse } from '../data/courseData.js'
+import { hasDepartmentPicker } from '../data/engineeringDepartments.js'
 import { GET101 } from '../data/get101_meta.js'
 import { entryOf, getProgramme, programmesFor } from '../data/programmes.js'
 
@@ -21,7 +22,8 @@ const COURSE_CATALOG = [
   { code: 'ZOO101', title: 'The Mammalian Body', faculty: 'Sciences', dept: 'Life Sciences · 1st semester' },
   { code: 'COS101', title: 'Introduction to Computing Sciences', faculty: 'Sciences', dept: 'Life Sciences, Industrial Mathematics, Industrial Physics · 1st semester' },
   { code: 'COS102', title: 'Problem Solving', faculty: 'Sciences', dept: 'Industrial Physics · 1st semester' },
-  { code: 'STA112', title: 'Introduction to Statistics and Probability', faculty: 'Sciences', dept: 'Engineering, Industrial Mathematics · 1st semester' },
+  { code: 'STA112', title: 'Introduction to Statistics and Probability', faculty: 'Sciences', dept: 'Industrial Mathematics · 1st semester' },
+  { code: 'STA112', id: 'STA112~ENG', title: 'Probability I', faculty: 'Engineering', dept: 'Engineering · 1st semester', units: 3 },
   { code: 'BOT102', title: 'Introductory Botany', faculty: 'Sciences', dept: 'Life Sciences · 2nd semester', units: 2 },
   // Industrial Mathematics' own COS102: same code as "Problem Solving" but a different course, so it has its own id.
   { code: 'COS102', id: 'COS102~IMT', title: 'Introduction to Software Packages', faculty: 'Sciences', dept: 'Industrial Mathematics · 2nd semester · Elective', units: 3 },
@@ -55,7 +57,7 @@ const COURSE_CATALOG = [
   { code: 'BIO102', title: 'General Biology II', faculty: 'Sciences', dept: 'Life Sciences · 2nd semester', units: 2 },
   { code: 'BIO108', title: 'General Biology Practical II', faculty: 'Sciences', dept: 'Life Sciences · 2nd semester', units: 1 },
   { code: 'CHM102', title: 'Organic Chemistry', faculty: 'Sciences', dept: 'Life Sciences, Engineering, Industrial Physics · 2nd semester', units: 2 },
-  { code: 'CHM108', title: 'General Chemistry Practical II', faculty: 'Sciences', dept: 'Life Sciences, Industrial Physics · 2nd semester', units: 2 },
+  { code: 'CHM108', title: 'General Chemistry Practical II', faculty: 'Sciences', dept: 'Life Sciences, Industrial Physics · 2nd semester', units: 1 },
   { code: 'ZOO102', title: 'Animal Diversity', faculty: 'Sciences', dept: 'Life Sciences · 2nd semester', units: 2 },
   { code: 'PHY107', title: 'General Physics Practical I', faculty: 'Sciences', dept: 'Life Sciences, Industrial Physics · 1st semester', units: 1 },
   { code: 'PHY108', title: 'General Physics Practical II', faculty: 'Sciences', dept: 'Life Sciences, Industrial Physics · 2nd semester', units: 1 },
@@ -137,14 +139,14 @@ export default function AddCourses() {
     setSaving(true)
     await setDoc(doc(db, 'users', user.uid), { courses: Array.from(selected) }, { merge: true })
     await refreshProfile()
-    navigate('/')
+    navigate(profile?.pace ? '/' : '/pick-pace')
   }
 
   return (
     <div className="min-h-[100dvh] bg-paper px-6 py-16">
       <div className="max-w-[640px] mx-auto">
         <div className="font-mono text-xs tracking-wider text-flame uppercase mb-3 font-medium">
-          {programmesFor(profile?.faculty).length ? 'Step 3 of 3' : 'Step 2 of 2'}
+          {programmesFor(profile?.faculty).length || hasDepartmentPicker(profile?.faculty) ? 'Step 4 of 5' : 'Step 3 of 4'}
         </div>
         <h1 className="font-display text-2xl font-semibold mb-2">Add your courses</h1>
         <p className="text-graphite/60 text-sm mb-6">

@@ -40,13 +40,13 @@ export default function Unlock() {
     }
   }
 
-  const help = whatsappLink(`Hello, I want to unlock FirstClass. My name is ${profile?.username || ''} and my number is ${profile?.phoneNumber || ''}.`)
-  const stuck = whatsappLink(`Hello, I paid for FirstClass but it is still locked. My name is ${profile?.username || ''} and my number is ${profile?.phoneNumber || ''}.`)
+  const help = whatsappLink(`Hello, I want to unlock Alma Online. My name is ${profile?.username || ''} and my number is ${profile?.phoneNumber || ''}.`)
+  const stuck = whatsappLink(`Hello, I paid for Alma Online but it is still locked. My name is ${profile?.username || ''} and my number is ${profile?.phoneNumber || ''}.`)
 
   if (appConfig.freeMode && PAYWALL_ON) {
     return (
       <div className="max-w-[520px] mx-auto px-5 sm:px-7 py-12 text-center" data-testid="unlock-freemode">
-        <h1 className="font-display text-2xl font-semibold mb-2">FirstClass is free right now</h1>
+        <h1 className="font-display text-2xl font-semibold mb-2">Alma Online is free right now</h1>
         <p className="text-sm text-graphite/65 mb-6">Every topic and every course test is open to you. Enjoy, and keep going. We will tell you before anything changes.</p>
         <Link to={course ? `/course/${course}` : '/'} className="text-cobalt font-medium">{course ? `Back to ${course}` : 'Back to dashboard'}</Link>
       </div>
@@ -57,7 +57,7 @@ export default function Unlock() {
     return (
       <div className="max-w-[520px] mx-auto px-5 sm:px-7 py-12 text-center" data-testid="unlock-free">
         <h1 className="font-display text-2xl font-semibold mb-2">Everything is open right now</h1>
-        <p className="text-sm text-graphite/65 mb-6">FirstClass is free while it's new. We'll tell you before anything changes.</p>
+        <p className="text-sm text-graphite/65 mb-6">Alma Online is free while it's new. We'll tell you before anything changes.</p>
         <Link to="/" className="text-cobalt font-medium">Back to dashboard</Link>
       </div>
     )
@@ -117,7 +117,7 @@ export default function Unlock() {
               <li>Send your receipt to <span className="font-medium">{SUPPORT_PHONE_DISPLAY}</span> on WhatsApp. The green button below does it for you.</li>
               <li>Your account usually unlocks within a few minutes.</li>
             </ol>
-            <a href={whatsappLink(`Hello, I have paid ${formatNaira(BANK.PRICE_NGN)} for FirstClass. My username is ${profile?.username || ''} and my phone number is ${profile?.phoneNumber || ''}. Here is my payment screenshot.`)} target="_blank" rel="noopener noreferrer" className="press block text-center bg-mint text-white py-3.5 rounded font-medium text-sm" data-testid="unlock-paid-whatsapp">
+            <a href={whatsappLink(`Hello, I have paid ${formatNaira(BANK.PRICE_NGN)} for Alma Online. My username is ${profile?.username || ''} and my phone number is ${profile?.phoneNumber || ''}. Here is my payment screenshot.`)} target="_blank" rel="noopener noreferrer" className="press block text-center bg-mint text-white py-3.5 rounded font-medium text-sm" data-testid="unlock-paid-whatsapp">
               I have paid: send screenshot on WhatsApp
             </a>
           </div>

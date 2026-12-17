@@ -219,9 +219,9 @@ export default function LessonReader({ course, topic, lesson, prevTopic, nextTop
               <div className="font-mono text-base">{topic.keyFormula}</div>
             </div>
           )}
-          <p className="text-sm text-white/70 mb-5">Now try real past questions on this topic to lock it in.</p>
+          <p className="text-sm text-white/70 mb-5">{topic.questionCount > 0 ? 'Now take the topic test. Pass it with 50% or more to finish this topic.' : 'This topic is finished.'}</p>
           <div className="flex gap-3 flex-wrap">
-            <Link to={`/course/${course.code}/practice/${topic.id}`} className="press bg-flame text-white px-5 py-3 rounded font-medium text-sm">Practise past questions</Link>
+            {topic.questionCount > 0 && <Link to={`/course/${course.code}/practice/${topic.id}`} className="press bg-flame text-white px-5 py-3 rounded font-medium text-sm" data-testid="take-topic-test">Take the topic test</Link>}
             {nextTopic && (
               <Link to={`/course/${course.code}/read/${nextTopic.id}`} className="press border border-white/25 px-5 py-3 rounded font-medium text-sm">Next: {nextTopic.title} →</Link>
             )}

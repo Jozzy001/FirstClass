@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react'
 import { useParams, Link } from 'react-router-dom'
-import { getCourse, loadCourseNotes } from '../data/courseData.js'
+import { getCourse, loadCourseNotes, displayCode } from '../data/courseData.js'
 import { markStudied } from '../lib/store.js'
 import { topicHasLesson, loadLesson } from '../lib/lessons.js'
 import { useLoaded } from '../lib/useLoaded.js'
@@ -52,14 +52,14 @@ export default function Reader() {
     <div className="max-w-[820px] mx-auto px-7 py-10">
       <div className="flex justify-between items-center text-xs text-graphite/50 mb-6">
         <Link to={`/course/${course.code}`} className="font-mono text-cobalt-deep inline-block py-2.5 pr-3">
-          ← {course.code}
+          ← {displayCode(course.code)}
         </Link>
         <span>Topic {topicIndex + 1} of {course.topics.length}</span>
       </div>
 
       <div className="bg-white border border-line rounded-2xl overflow-hidden">
         <div className="bg-graphite text-white px-8 py-4 text-[13px] flex justify-between">
-          <span className="font-mono">{course.code}</span>
+          <span className="font-mono">{displayCode(course.code)}</span>
           <span className="text-white/60">{topic.title}</span>
         </div>
 

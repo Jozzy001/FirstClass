@@ -1,3 +1,7 @@
+import DepartmentNote from '../components/DepartmentNote.jsx'
+import { matchEngineeringDepartment } from '../data/engineeringDepartments.js'
+import { CgpaCard } from '../components/CampusCards.jsx'
+import { effectiveLevel } from '../lib/campus.js'
 import ReferralBox from '../components/ReferralBox.jsx'
 import { applyReferralCode, friendlyAdminError } from '../lib/admin.js'
 import { tidyCode } from '../lib/referral.js'
@@ -170,7 +174,26 @@ export default function Account() {
         </section>
       )}
 
+      <section className="bg-white border border-line rounded-2xl p-6 mb-5" data-testid="level-card">
+        <h2 className="font-display text-lg font-semibold mb-1">Your level and pace</h2>
+        <p className="text-sm text-graphite/70">
+          {effectiveLevel(profile)} level. You move up when you pass your course exams (your best score in each course counts). Picked the wrong level? <Link to="/messages" className="text-cobalt font-medium">Message us</Link> and we will fix it.
+        </p>
+        <p className="text-sm text-graphite/70 mt-2">
+          Study pace: <span className="font-medium">{profile?.pace ? ({ intensive: 'Fast', steady: 'Steady', relaxed: 'Relaxed' }[profile.pace] || profile.pace) : 'not chosen yet'}</span>
+          {' · '}<Link to="/pick-pace" className="text-cobalt font-medium">{profile?.pace ? 'Change' : 'Choose'}</Link>
+        </p>
+      </section>
+
+      <CgpaCard />
+
       <DepartmentCard profile={profile} user={user} refreshProfile={refreshProfile} />
+      {matchEngineeringDepartment(profile?.department) && (
+        <section className="mb-5" data-testid="account-dept-note">
+          <h2 className="font-display text-base font-semibold">About your department</h2>
+          <DepartmentNote dept={matchEngineeringDepartment(profile.department)} />
+        </section>
+      )}
 
       <section className="bg-white border border-line rounded-2xl p-6">
         <h2 className="font-display text-lg font-semibold mb-1">Change password</h2>
