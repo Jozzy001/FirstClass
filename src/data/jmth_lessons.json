@@ -1,0 +1,4141 @@
+{
+ "courseCode": "JMTH",
+ "topics": [
+  {
+   "id": "mth-fractions",
+   "intro": "Fractions, decimals and approximation appear in almost every JAMB Mathematics paper, often hidden inside word problems. These are the easiest marks on the paper, so you cannot afford to lose them. Learn the steps below and you will get most of them right in seconds.",
+   "keyFormula": "a/b + c/d = (ad + bc) / bd   |   a/b ÷ c/d = a/b × d/c",
+   "sections": [
+    {
+     "id": "operations",
+     "title": "Working with fractions",
+     "body": [
+      "**Add or subtract:** make the bottoms (denominators) the same, then add the tops. Use the **LCM** of the denominators. For 2/3 + 3/4 the LCM of 3 and 4 is 12, so 8/12 + 9/12 = 17/12.",
+      "**Multiply:** multiply tops together and bottoms together. Cancel first to keep the numbers small. **Divide:** flip the second fraction and multiply (“keep, change, flip”).",
+      "**Mixed numbers:** turn them into improper fractions before you multiply or divide. 2 1/2 = 5/2. “Of” means multiply: 3/5 of 40 = 3/5 × 40 = 24.",
+      "A fraction is also a division. 3/8 = 3 ÷ 8 = 0.375. To change a decimal to a fraction, write it over 10, 100 or 1000, then simplify: 0.35 = 35/100 = 7/20."
+     ],
+     "keyPoints": [
+      "Add and subtract: common denominator. Multiply: straight across. Divide: flip and multiply.",
+      "Change mixed numbers to improper fractions first."
+     ],
+     "example": {
+      "problem": "Simplify 3 1/2 − 1 3/4.",
+      "steps": [
+       "Change to improper fractions: 3 1/2 = 7/2 and 1 3/4 = 7/4.",
+       "Make the denominators equal: 7/2 = 14/4.",
+       "Subtract: 14/4 − 7/4 = 7/4."
+      ],
+      "answer": "7/4, which is 1 3/4"
+     },
+     "exercises": [
+      {
+       "prompt": "Evaluate 2/3 + 3/4.",
+       "options": [
+        "17/12",
+        "5/7",
+        "5/12",
+        "6/12"
+       ],
+       "correctIndex": 0,
+       "explanation": "The LCM of 3 and 4 is 12. 2/3 = 8/12 and 3/4 = 9/12. Add: 17/12, which is 1 5/12."
+      },
+      {
+       "prompt": "Evaluate 1/2 ÷ 1/4.",
+       "options": [
+        "1/8",
+        "1/2",
+        "2",
+        "8"
+       ],
+       "correctIndex": 2,
+       "explanation": "Keep 1/2, change ÷ to ×, flip 1/4 to 4/1. So 1/2 × 4 = 2."
+      },
+      {
+       "prompt": "What is 3/5 of 40?",
+       "options": [
+        "8",
+        "16",
+        "200/3",
+        "24"
+       ],
+       "correctIndex": 3,
+       "explanation": "“Of” means multiply: 3/5 × 40 = 120/5 = 24."
+      },
+      {
+       "prompt": "Express 0.35 as a fraction in its lowest terms.",
+       "options": [
+        "35/10",
+        "7/20",
+        "3/5",
+        "35/1000"
+       ],
+       "correctIndex": 1,
+       "explanation": "0.35 = 35/100. Divide top and bottom by 5 to get 7/20."
+      }
+     ]
+    },
+    {
+     "id": "decimals",
+     "title": "Decimals and recurring decimals",
+     "body": [
+      "To **divide by a decimal**, move the point in both numbers the same number of places until the divisor is whole. 2.4 ÷ 0.06 becomes 240 ÷ 6 = 40.",
+      "A **recurring decimal** repeats forever, for example 0.272727… To turn one into a fraction, put the repeating digits over 9s: two repeating digits go over 99. So 0.2727… = 27/99 = 3/11. One repeating digit goes over 9: 0.333… = 3/9 = 1/3.",
+      "A fraction has a terminating decimal only if its denominator (in lowest terms) has no prime factors except 2 and 5. 3/8 terminates (0.375) but 1/3 does not.",
+      "**Place value:** in 0.0305 the digits after the point are tenths, hundredths, thousandths, ten-thousandths. Count carefully in the exam."
+     ],
+     "keyPoints": [
+      "Move the decimal point to make the divisor a whole number.",
+      "Repeating digits over 9s (one digit: 9, two digits: 99)."
+     ],
+     "example": {
+      "problem": "Evaluate 0.0036 ÷ 0.012.",
+      "steps": [
+       "Move the point three places in both numbers to make the divisor whole: 3.6 ÷ 12.",
+       "Divide: 3.6 ÷ 12 = 0.3."
+      ],
+      "answer": "0.3"
+     },
+     "exercises": [
+      {
+       "prompt": "Express 0.272727… as a fraction in its lowest terms.",
+       "options": [
+        "27/100",
+        "27/1000",
+        "3/11",
+        "9/33"
+       ],
+       "correctIndex": 2,
+       "explanation": "Two digits repeat, so use 99: 27/99. Divide by 9 to get 3/11. (9/33 is not in lowest terms.)"
+      },
+      {
+       "prompt": "Evaluate 2.4 ÷ 0.06.",
+       "options": [
+        "40",
+        "4",
+        "0.4",
+        "400"
+       ],
+       "correctIndex": 0,
+       "explanation": "Move the point two places in both numbers: 240 ÷ 6 = 40."
+      },
+      {
+       "prompt": "Which of these fractions gives a terminating decimal?",
+       "options": [
+        "2/3",
+        "3/8",
+        "5/6",
+        "4/7"
+       ],
+       "correctIndex": 1,
+       "explanation": "8 = 2×2×2 has only the prime factor 2, so 3/8 = 0.375 terminates. The denominators 3, 6 and 7 bring in other primes."
+      }
+     ]
+    },
+    {
+     "id": "approx",
+     "title": "Approximation and standard form",
+     "body": [
+      "**Decimal places (d.p.):** count digits after the point. Look at the next digit: 5 or more rounds up, 4 or less leaves it. 3.4567 to 2 d.p. is 3.46.",
+      "**Significant figures (s.f.):** start counting at the first non-zero digit. 0.0305 to 2 s.f.: the digits are 3 and 0, and the next digit is 5, so round up to 0.031. Zeros at the start never count.",
+      "**Standard form:** write a number as A × 10ⁿ with 1 ≤ A < 10. Large numbers have positive n: 45 000 = 4.5 × 10⁴. Small numbers have negative n: 0.00072 = 7.2 × 10⁻⁴.",
+      "**Multiplying in standard form:** multiply the A parts, add the powers. (3 × 10⁴) × (2 × 10³) = 6 × 10⁷. If A reaches 10 or more, adjust: (5 × 10⁴) × (4 × 10³) = 20 × 10⁷ = 2 × 10⁸."
+     ],
+     "keyPoints": [
+      "Zeros at the start never count as significant figures.",
+      "Standard form: 1 ≤ A < 10."
+     ],
+     "exercises": [
+      {
+       "prompt": "Express 0.0305 correct to 2 significant figures.",
+       "options": [
+        "0.030",
+        "0.03",
+        "0.0305",
+        "0.031"
+       ],
+       "correctIndex": 3,
+       "explanation": "The first significant figure is 3. The second is 0. The next digit is 5, so round up to 0.031."
+      },
+      {
+       "prompt": "Write 0.00072 in standard form.",
+       "options": [
+        "7.2 × 10⁻⁴",
+        "7.2 × 10⁻³",
+        "72 × 10⁻⁵",
+        "7.2 × 10⁴"
+       ],
+       "correctIndex": 0,
+       "explanation": "Move the point four places to the right to get 7.2, so the power is −4."
+      },
+      {
+       "prompt": "Evaluate (5 × 10⁴) × (4 × 10³) in standard form.",
+       "options": [
+        "20 × 10⁷",
+        "9 × 10⁷",
+        "2 × 10⁸",
+        "2 × 10¹²"
+       ],
+       "correctIndex": 2,
+       "explanation": "5 × 4 = 20 and 10⁴ × 10³ = 10⁷, which gives 20 × 10⁷. Standard form needs A below 10, so write 2 × 10⁸."
+      },
+      {
+       "prompt": "Round 3.4567 to 2 decimal places.",
+       "options": [
+        "3.45",
+        "3.50",
+        "3.457",
+        "3.46"
+       ],
+       "correctIndex": 3,
+       "explanation": "The digit after the second decimal place is 6, so round the 5 up to 6."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-indices",
+   "intro": "An index (power) tells you how many times a number is multiplied by itself. Indices are tested directly in every paper and they are also hidden inside logarithms, surds, equations and sequences. Master the laws once and use them everywhere.",
+   "keyFormula": "aᵐ × aⁿ = aᵐ⁺ⁿ   |   aᵐ ÷ aⁿ = aᵐ⁻ⁿ   |   (aᵐ)ⁿ = aᵐⁿ   |   a⁰ = 1   |   a⁻ⁿ = 1/aⁿ   |   a^(1/n) = ⁿ√a",
+   "sections": [
+    {
+     "id": "laws",
+     "title": "The laws of indices",
+     "body": [
+      "Same base **multiply: add the powers.** Same base **divide: subtract the powers.** Power of a power: **multiply the powers.**",
+      "| Law | Example |",
+      "| aᵐ × aⁿ = aᵐ⁺ⁿ | 2³ × 2⁴ = 2⁷ = 128 |",
+      "| aᵐ ÷ aⁿ = aᵐ⁻ⁿ | 5⁶ ÷ 5⁴ = 5² = 25 |",
+      "| (aᵐ)ⁿ = aᵐⁿ | (2³)² = 2⁶ = 64 |",
+      "| (ab)ⁿ = aⁿbⁿ | (2x)³ = 8x³ |",
+      "| a⁰ = 1 | 7⁰ = 1 |",
+      "The laws only work when the **bases are the same**. To combine 4² × 2³, first write 4 as 2²: (2²)² × 2³ = 2⁴ × 2³ = 2⁷.",
+      "A common mistake: 2³ × 2⁴ is **not** 4⁷. When you multiply, the base stays and the powers add."
+     ],
+     "keyPoints": [
+      "Multiply: add. Divide: subtract. Power of power: multiply.",
+      "Make the bases the same before using the laws."
+     ],
+     "example": {
+      "problem": "Simplify (2³)² ÷ 2⁴.",
+      "steps": [
+       "(2³)² = 2⁶.",
+       "2⁶ ÷ 2⁴ = 2⁶⁻⁴ = 2²."
+      ],
+      "answer": "4"
+     },
+     "exercises": [
+      {
+       "prompt": "Simplify (a²b³)² ÷ (ab)³.",
+       "options": [
+        "a⁷b⁶",
+        "ab³",
+        "ab⁶",
+        "a³b³"
+       ],
+       "correctIndex": 1,
+       "explanation": "Top: (a²b³)² = a⁴b⁶. Bottom: a³b³. Divide: a⁴⁻³ b⁶⁻³ = ab³."
+      },
+      {
+       "prompt": "Evaluate 4² × 2³.",
+       "options": [
+        "64",
+        "256",
+        "128",
+        "2⁶"
+       ],
+       "correctIndex": 2,
+       "explanation": "4² = 16 and 2³ = 8, so 16 × 8 = 128. In index form: 2⁴ × 2³ = 2⁷ = 128."
+      },
+      {
+       "prompt": "Evaluate 5⁰ + 3⁰.",
+       "options": [
+        "2",
+        "0",
+        "1",
+        "8"
+       ],
+       "correctIndex": 0,
+       "explanation": "Any non-zero number to the power 0 is 1, so 1 + 1 = 2."
+      }
+     ]
+    },
+    {
+     "id": "neg-frac",
+     "title": "Negative and fractional indices",
+     "body": [
+      "A **negative index** means “flip”: a⁻ⁿ = 1/aⁿ. So 2⁻³ = 1/8, and (2/3)⁻² = (3/2)² = 9/4.",
+      "A **fractional index** means a root: a^(1/2) = √a, a^(1/3) = ∛a. The denominator is the root and the numerator is the power: a^(m/n) = (ⁿ√a)ᵐ.",
+      "Take the root first, because it makes the numbers small. 8^(2/3): the cube root of 8 is 2, then 2² = 4. And 16^(−1/2): the square root of 16 is 4, then flip: 1/4.",
+      "Useful values to memorise: 2⁵ = 32, 2⁶ = 64, 3⁴ = 81, 3⁵ = 243, 5³ = 125, 4³ = 64, 27 = 3³, 125 = 5³."
+     ],
+     "keyPoints": [
+      "Negative index: flip. Fractional index: denominator is the root, numerator is the power.",
+      "Root first, then power."
+     ],
+     "exercises": [
+      {
+       "prompt": "Evaluate 8^(2/3).",
+       "options": [
+        "16/3",
+        "4",
+        "2",
+        "64"
+       ],
+       "correctIndex": 1,
+       "explanation": "The cube root of 8 is 2, then square it: 2² = 4."
+      },
+      {
+       "prompt": "Evaluate 16^(−1/2).",
+       "options": [
+        "−4",
+        "4",
+        "−1/4",
+        "1/4"
+       ],
+       "correctIndex": 3,
+       "explanation": "The square root of 16 is 4. The negative sign flips it: 1/4."
+      },
+      {
+       "prompt": "Evaluate (2/3)⁻².",
+       "options": [
+        "9/4",
+        "4/9",
+        "−4/9",
+        "−9/4"
+       ],
+       "correctIndex": 0,
+       "explanation": "Flip the fraction and make the power positive: (3/2)² = 9/4."
+      },
+      {
+       "prompt": "Evaluate 27^(2/3).",
+       "options": [
+        "18",
+        "3",
+        "9",
+        "729"
+       ],
+       "correctIndex": 2,
+       "explanation": "The cube root of 27 is 3, then 3² = 9."
+      }
+     ]
+    },
+    {
+     "id": "equations",
+     "title": "Solving index equations",
+     "body": [
+      "**Method:** write both sides with the same base, then equate the powers. If aˣ = aʸ then x = y.",
+      "Solve 2ˣ = 32. Since 32 = 2⁵, we get 2ˣ = 2⁵ and so x = 5.",
+      "Solve 9ˣ = 27. Write both as powers of 3: (3²)ˣ = 3³, so 3²ˣ = 3³, which gives 2x = 3 and x = 3/2.",
+      "If the unknown is in the power on both sides with different bases, use logarithms (see the next topic). Questions with a base like 2ˣ⁺¹ = 16 are solved the same way: 2ˣ⁺¹ = 2⁴, so x + 1 = 4 and x = 3."
+     ],
+     "keyPoints": [
+      "Same base on both sides, then equate the powers."
+     ],
+     "example": {
+      "problem": "Solve 4ˣ = 1/8.",
+      "steps": [
+       "Write both sides as powers of 2: 4ˣ = 2²ˣ and 1/8 = 2⁻³.",
+       "So 2x = −3.",
+       "Divide by 2: x = −3/2."
+      ],
+      "answer": "x = −3/2"
+     },
+     "exercises": [
+      {
+       "prompt": "Solve 3ˣ⁺¹ = 81.",
+       "options": [
+        "x = 4",
+        "x = 2",
+        "x = 27",
+        "x = 3"
+       ],
+       "correctIndex": 3,
+       "explanation": "81 = 3⁴. So x + 1 = 4 and x = 3."
+      },
+      {
+       "prompt": "Solve 9ˣ = 27.",
+       "options": [
+        "x = 3",
+        "x = 3/2",
+        "x = 2/3",
+        "x = 1/3"
+       ],
+       "correctIndex": 1,
+       "explanation": "9ˣ = 3²ˣ and 27 = 3³. So 2x = 3, which gives x = 3/2."
+      },
+      {
+       "prompt": "Solve 2ˣ × 4 = 64.",
+       "options": [
+        "x = 3",
+        "x = 16",
+        "x = 4",
+        "x = 5"
+       ],
+       "correctIndex": 2,
+       "explanation": "Divide by 4: 2ˣ = 16 = 2⁴. So x = 4."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-logarithms",
+   "intro": "A logarithm answers the question “what power?”. If 2³ = 8 then log₂ 8 = 3. Logarithm questions in JAMB are short and rule-based, so once you know the laws they are quick marks. They also link directly to indices.",
+   "keyFormula": "log(ab) = log a + log b   |   log(a/b) = log a − log b   |   log aⁿ = n log a   |   logₐ b = c ⇔ aᶜ = b",
+   "sections": [
+    {
+     "id": "meaning",
+     "title": "What a logarithm means",
+     "body": [
+      "**logₐ b = c** means **aᶜ = b**. Read it as “a to the power c gives b”. The base a must be positive and not 1.",
+      "| Index form | Log form |",
+      "| 2³ = 8 | log₂ 8 = 3 |",
+      "| 10² = 100 | log₁₀ 100 = 2 |",
+      "| 3⁻² = 1/9 | log₃ (1/9) = −2 |",
+      "| 5¹ = 5 | log₅ 5 = 1 |",
+      "Two facts to remember: **log of 1 is 0** (a⁰ = 1) and **log of the base is 1** (a¹ = a). When no base is written, it is base 10.",
+      "To solve log₂ x = 5, change to index form: x = 2⁵ = 32. To solve log₅ x = −1: x = 5⁻¹ = 1/5."
+     ],
+     "keyPoints": [
+      "Log form and index form say the same thing.",
+      "log 1 = 0 and logₐ a = 1."
+     ],
+     "exercises": [
+      {
+       "prompt": "Evaluate log₃ (1/9).",
+       "options": [
+        "−2",
+        "2",
+        "−3",
+        "1/2"
+       ],
+       "correctIndex": 0,
+       "explanation": "3⁻² = 1/9, so the power is −2."
+      },
+      {
+       "prompt": "Solve log₂ x = 5.",
+       "options": [
+        "x = 10",
+        "x = 32",
+        "x = 25",
+        "x = 7"
+       ],
+       "correctIndex": 1,
+       "explanation": "Change to index form: x = 2⁵ = 32."
+      },
+      {
+       "prompt": "Evaluate log₁₀ 1000.",
+       "options": [
+        "10",
+        "100",
+        "1000",
+        "3"
+       ],
+       "correctIndex": 3,
+       "explanation": "10³ = 1000, so the logarithm is 3."
+      }
+     ]
+    },
+    {
+     "id": "laws",
+     "title": "The three laws and how to use them",
+     "body": [
+      "**Product:** log(ab) = log a + log b. **Quotient:** log(a/b) = log a − log b. **Power:** log aⁿ = n log a. The base must be the same throughout.",
+      "Combine: log 4 + log 25 = log (4 × 25) = log 100 = 2. And 2 log 3 − log 9 = log 3² − log 9 = log 9 − log 9 = log 1 = 0.",
+      "**Warning:** log(a + b) is **not** log a + log b. There is no rule for adding inside a logarithm.",
+      "**Given log 2 = 0.3010:** log 8 = log 2³ = 3 × 0.3010 = 0.9030. log 20 = log (2 × 10) = 0.3010 + 1 = 1.3010. log 5 = log (10/2) = 1 − 0.3010 = 0.6990.",
+      "**Change of base:** logₐ b = (log b) / (log a) in any base. So log₄ 8 = (log₂ 8) / (log₂ 4) = 3/2."
+     ],
+     "keyPoints": [
+      "Same base: add for multiply, subtract for divide, bring the power down.",
+      "log(a + b) has no rule."
+     ],
+     "example": {
+      "problem": "Solve log x + log (x − 3) = 1.",
+      "steps": [
+       "Combine: log [x(x − 3)] = 1, so x(x − 3) = 10¹ = 10.",
+       "x² − 3x − 10 = 0, so (x − 5)(x + 2) = 0.",
+       "x = 5 or x = −2. A logarithm of a negative number does not exist, so reject −2."
+      ],
+      "answer": "x = 5"
+     },
+     "exercises": [
+      {
+       "prompt": "Evaluate log 4 + log 25.",
+       "options": [
+        "2",
+        "29",
+        "log 29",
+        "100"
+       ],
+       "correctIndex": 0,
+       "explanation": "log 4 + log 25 = log (4 × 25) = log 100 = 2."
+      },
+      {
+       "prompt": "Given log 2 = 0.3010, find log 8.",
+       "options": [
+        "2.4080",
+        "0.6020",
+        "0.9030",
+        "1.3010"
+       ],
+       "correctIndex": 2,
+       "explanation": "log 8 = log 2³ = 3 log 2 = 3 × 0.3010 = 0.9030."
+      },
+      {
+       "prompt": "Evaluate 2 log 3 − log 9.",
+       "options": [
+        "1",
+        "log 3",
+        "2",
+        "0"
+       ],
+       "correctIndex": 3,
+       "explanation": "2 log 3 = log 9. So log 9 − log 9 = log 1 = 0."
+      },
+      {
+       "prompt": "Evaluate log₄ 8.",
+       "options": [
+        "2",
+        "3/2",
+        "1/2",
+        "2/3"
+       ],
+       "correctIndex": 1,
+       "explanation": "Use base 2: log₂ 8 = 3 and log₂ 4 = 2, so log₄ 8 = 3/2."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-surds",
+   "intro": "A surd is a root that cannot be written as a whole number or exact fraction, such as √2 or √3. JAMB asks you to simplify surds, rationalise denominators and expand brackets that contain them. The skill is a short list of steps you repeat.",
+   "keyFormula": "√(ab) = √a × √b   |   (a + √b)(a − √b) = a² − b",
+   "sections": [
+    {
+     "id": "simplify",
+     "title": "Simplifying and combining surds",
+     "body": [
+      "**Simplify:** pull out the biggest perfect square. √72 = √(36 × 2) = 6√2. √50 = √(25 × 2) = 5√2. √12 = √(4 × 3) = 2√3.",
+      "**Add and subtract** only like surds (same number under the root). 5√2 + 2√2 = 7√2. But √2 + √3 cannot be combined. Always simplify first to reveal like surds: √50 + √8 = 5√2 + 2√2 = 7√2.",
+      "**Multiply and divide:** √a × √b = √(ab) and √a ÷ √b = √(a/b). √12 × √3 = √36 = 6. √18 ÷ √2 = √9 = 3.",
+      "Squares of surds are easy: (√5)² = 5 and (3√2)² = 9 × 2 = 18."
+     ],
+     "keyPoints": [
+      "Pull out the biggest perfect square: 4, 9, 16, 25, 36, 49.",
+      "Add only like surds."
+     ],
+     "exercises": [
+      {
+       "prompt": "Simplify √72.",
+       "options": [
+        "36√2",
+        "2√6",
+        "6√2",
+        "8√3"
+       ],
+       "correctIndex": 2,
+       "explanation": "72 = 36 × 2 and √36 = 6, so √72 = 6√2."
+      },
+      {
+       "prompt": "Simplify √50 + √8.",
+       "options": [
+        "7√2",
+        "√58",
+        "13√2",
+        "5√2"
+       ],
+       "correctIndex": 0,
+       "explanation": "√50 = 5√2 and √8 = 2√2. Add the like surds: 7√2."
+      },
+      {
+       "prompt": "Evaluate √12 × √3.",
+       "options": [
+        "√15",
+        "6",
+        "36",
+        "3√6"
+       ],
+       "correctIndex": 1,
+       "explanation": "√12 × √3 = √36 = 6."
+      }
+     ]
+    },
+    {
+     "id": "rationalise",
+     "title": "Rationalising the denominator",
+     "body": [
+      "**Rationalise** means remove the surd from the bottom of a fraction. For a single surd, multiply top and bottom by that surd: 1/√3 = (1 × √3)/(√3 × √3) = √3/3.",
+      "For a denominator like **a + √b**, multiply top and bottom by its **conjugate a − √b**. The bottom becomes a² − b, which is rational.",
+      "6/(3 − √2): multiply by (3 + √2)/(3 + √2). Bottom: (3 − √2)(3 + √2) = 9 − 2 = 7. Top: 6(3 + √2) = 18 + 6√2. Answer: (18 + 6√2)/7.",
+      "**Expanding brackets:** (2 + √3)² = 4 + 4√3 + 3 = 7 + 4√3. And (3 + √2)(3 − √2) = 9 − 2 = 7. These difference-of-two-squares results appear often."
+     ],
+     "keyPoints": [
+      "Single surd: multiply by the surd. a + √b: multiply by the conjugate a − √b.",
+      "(a + √b)(a − √b) = a² − b."
+     ],
+     "example": {
+      "problem": "Rationalise (√5 + 1)/(√5 − 1).",
+      "steps": [
+       "Multiply top and bottom by the conjugate (√5 + 1).",
+       "Top: (√5 + 1)² = 5 + 2√5 + 1 = 6 + 2√5. Bottom: 5 − 1 = 4.",
+       "(6 + 2√5)/4 = (3 + √5)/2."
+      ],
+      "answer": "(3 + √5)/2"
+     },
+     "exercises": [
+      {
+       "prompt": "Rationalise 1/√3.",
+       "options": [
+        "3√3",
+        "1/3",
+        "√3",
+        "√3/3"
+       ],
+       "correctIndex": 3,
+       "explanation": "Multiply top and bottom by √3: √3/3."
+      },
+      {
+       "prompt": "Simplify (3 + √2)(3 − √2).",
+       "options": [
+        "7",
+        "9",
+        "11",
+        "7 − 6√2"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is a difference of two squares: 3² − (√2)² = 9 − 2 = 7."
+      },
+      {
+       "prompt": "Expand (2 + √3)².",
+       "options": [
+        "4 + 3",
+        "7",
+        "7 + 4√3",
+        "7 + 2√3"
+       ],
+       "correctIndex": 2,
+       "explanation": "(2 + √3)² = 4 + 2(2)(√3) + 3 = 7 + 4√3."
+      },
+      {
+       "prompt": "Rationalise 6/(3 − √2).",
+       "options": [
+        "(18 − 6√2)/7",
+        "(3 + √2)/7",
+        "6(3 + √2)",
+        "(18 + 6√2)/7"
+       ],
+       "correctIndex": 3,
+       "explanation": "Multiply by (3 + √2)/(3 + √2). The bottom is 9 − 2 = 7 and the top is 18 + 6√2."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-quadratic",
+   "intro": "A quadratic equation has the form ax² + bx + c = 0. It is the biggest algebra topic in JAMB Mathematics: solving, forming equations from roots, and using the sum and product of roots. You need three solving methods and two short formulas.",
+   "keyFormula": "x = [−b ± √(b² − 4ac)] / 2a   |   sum of roots = −b/a   |   product of roots = c/a",
+   "sections": [
+    {
+     "id": "solve",
+     "title": "Three ways to solve",
+     "body": [
+      "**1. Factorise.** x² − 5x + 6 = 0. Find two numbers that multiply to +6 and add to −5: they are −2 and −3. So (x − 2)(x − 3) = 0 and x = 2 or x = 3.",
+      "When a is not 1, use the cross method. 2x² + x − 6 = 0 factorises as (2x − 3)(x + 2) = 0, so x = 3/2 or x = −2. Check by expanding: 2x² + 4x − 3x − 6 = 2x² + x − 6.",
+      "**2. The formula.** Use it when factorising fails. For x² − 4x − 1 = 0: a = 1, b = −4, c = −1. x = [4 ± √(16 + 4)]/2 = [4 ± √20]/2 = 2 ± √5.",
+      "**3. Completing the square.** x² + 6x + 1 = (x + 3)² − 8. Halve the coefficient of x, square it, and subtract the extra.",
+      "Always move everything to one side so the equation equals zero **before** you factorise."
+     ],
+     "keyPoints": [
+      "Make the equation equal zero first.",
+      "Factorise if you can. Otherwise use the formula."
+     ],
+     "example": {
+      "problem": "Solve x² − 4x − 1 = 0, leaving surds in your answer.",
+      "steps": [
+       "a = 1, b = −4, c = −1.",
+       "b² − 4ac = 16 + 4 = 20.",
+       "x = (4 ± √20)/2 = (4 ± 2√5)/2 = 2 ± √5."
+      ],
+      "answer": "x = 2 + √5 or x = 2 − √5"
+     },
+     "exercises": [
+      {
+       "prompt": "Solve x² − 5x + 6 = 0.",
+       "options": [
+        "x = −2 or x = −3",
+        "x = 2 or x = 3",
+        "x = 1 or x = 6",
+        "x = −2 or x = 3"
+       ],
+       "correctIndex": 1,
+       "explanation": "The numbers −2 and −3 multiply to 6 and add to −5. So (x − 2)(x − 3) = 0."
+      },
+      {
+       "prompt": "Solve 2x² + x − 6 = 0.",
+       "options": [
+        "x = 2 or x = −3/2",
+        "x = 3 or x = −1",
+        "x = 3/2 or x = −2",
+        "x = −3/2 or x = 2"
+       ],
+       "correctIndex": 2,
+       "explanation": "(2x − 3)(x + 2) = 0 gives x = 3/2 or x = −2."
+      },
+      {
+       "prompt": "Write x² + 6x + 1 in the form (x + p)² + q.",
+       "options": [
+        "(x + 3)² − 8",
+        "(x + 3)² + 1",
+        "(x + 6)² − 35",
+        "(x + 3)² − 9"
+       ],
+       "correctIndex": 0,
+       "explanation": "(x + 3)² = x² + 6x + 9, so subtract 8 to get back to x² + 6x + 1."
+      }
+     ]
+    },
+    {
+     "id": "roots",
+     "title": "Sum and product of roots",
+     "body": [
+      "For ax² + bx + c = 0 with roots α and β: **α + β = −b/a** and **αβ = c/a**. You do not need to solve the equation to use these.",
+      "For 2x² − 3x + 1 = 0: α + β = 3/2 and αβ = 1/2. Then α² + β² = (α + β)² − 2αβ = 9/4 − 1 = 5/4. And 1/α + 1/β = (α + β)/αβ = (3/2)/(1/2) = 3.",
+      "**Forming an equation from its roots:** x² − (sum)x + (product) = 0. Roots 2 and −3: sum = −1, product = −6, so x² + x − 6 = 0.",
+      "**Nature of roots** (the discriminant b² − 4ac): positive means two different real roots; zero means equal roots; negative means no real roots. For x² + kx + 9 to have equal roots, k² − 36 = 0, so k = ±6."
+     ],
+     "keyPoints": [
+      "Sum = −b/a. Product = c/a.",
+      "x² − (sum)x + (product) = 0.",
+      "b² − 4ac > 0 two roots, = 0 equal, < 0 none."
+     ],
+     "exercises": [
+      {
+       "prompt": "Form the equation whose roots are 2 and −3.",
+       "options": [
+        "x² − x − 6 = 0",
+        "x² + x − 6 = 0",
+        "x² + x + 6 = 0",
+        "x² − 5x − 6 = 0"
+       ],
+       "correctIndex": 1,
+       "explanation": "Sum = −1 and product = −6. The equation is x² − (−1)x + (−6) = x² + x − 6 = 0."
+      },
+      {
+       "prompt": "If α and β are the roots of 2x² − 3x + 1 = 0, find α + β.",
+       "options": [
+        "−3/2",
+        "1/2",
+        "3",
+        "3/2"
+       ],
+       "correctIndex": 3,
+       "explanation": "The sum of roots is −b/a = −(−3)/2 = 3/2."
+      },
+      {
+       "prompt": "For which values of k does x² + kx + 9 = 0 have equal roots?",
+       "options": [
+        "k = 6 or k = −6",
+        "k = 3",
+        "k = 9",
+        "k = 0"
+       ],
+       "correctIndex": 0,
+       "explanation": "Equal roots need b² − 4ac = 0. k² − 36 = 0, so k = ±6."
+      },
+      {
+       "prompt": "If α and β are the roots of x² − 5x + 4 = 0, find α² + β².",
+       "options": [
+        "25",
+        "9",
+        "17",
+        "21"
+       ],
+       "correctIndex": 2,
+       "explanation": "α + β = 5 and αβ = 4. α² + β² = 25 − 2(4) = 17."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-sequence",
+   "intro": "A sequence is a list of numbers that follow a rule. JAMB tests two kinds: Arithmetic Progression (AP, add the same amount each time) and Geometric Progression (GP, multiply by the same amount each time). Know the formulas and which one to choose.",
+   "keyFormula": "AP: Tₙ = a + (n − 1)d, Sₙ = n/2 [2a + (n − 1)d]   |   GP: Tₙ = arⁿ⁻¹, Sₙ = a(rⁿ − 1)/(r − 1), S∞ = a/(1 − r)",
+   "sections": [
+    {
+     "id": "ap",
+     "title": "Arithmetic Progression (AP)",
+     "body": [
+      "In an AP the **difference d** between terms is constant. 3, 7, 11, 15 has a = 3 (first term) and d = 4.",
+      "**nth term:** Tₙ = a + (n − 1)d. The 20th term of 3, 7, 11, … is 3 + 19 × 4 = 79.",
+      "**Sum of n terms:** Sₙ = n/2 [2a + (n − 1)d], or Sₙ = n/2 (first + last). The sum of the first 20 terms is 10 × (6 + 76) = 820.",
+      "**Which term is 62?** In 2, 5, 8, …: 2 + (n − 1)3 = 62, so n − 1 = 20 and n = 21.",
+      "If you are given the sum formula, say Sₙ = n² + 2n, then the first term is S₁ = 3, and Tₙ = Sₙ − Sₙ₋₁. Here T₂ = S₂ − S₁ = 8 − 3 = 5, so d = 2."
+     ],
+     "keyPoints": [
+      "AP: add d each time. Tₙ = a + (n − 1)d.",
+      "Sₙ = n/2 (first + last)."
+     ],
+     "example": {
+      "problem": "The sum of the first n terms of a sequence is Sₙ = n² + 2n. Find the 5th term.",
+      "steps": [
+       "S₅ = 25 + 10 = 35.",
+       "S₄ = 16 + 8 = 24.",
+       "T₅ = S₅ − S₄ = 35 − 24 = 11."
+      ],
+      "answer": "11"
+     },
+     "exercises": [
+      {
+       "prompt": "Find the 20th term of the AP 3, 7, 11, …",
+       "options": [
+        "76",
+        "83",
+        "80",
+        "79"
+       ],
+       "correctIndex": 3,
+       "explanation": "a = 3 and d = 4. T₂₀ = 3 + 19 × 4 = 79."
+      },
+      {
+       "prompt": "Find the sum of the first 20 terms of 3, 7, 11, …",
+       "options": [
+        "790",
+        "820",
+        "1580",
+        "410"
+       ],
+       "correctIndex": 1,
+       "explanation": "S₂₀ = 20/2 × [2(3) + 19 × 4] = 10 × 82 = 820."
+      },
+      {
+       "prompt": "Which term of the AP 2, 5, 8, … is 62?",
+       "options": [
+        "20th",
+        "22nd",
+        "21st",
+        "31st"
+       ],
+       "correctIndex": 2,
+       "explanation": "2 + (n − 1) × 3 = 62 gives n − 1 = 20, so n = 21."
+      },
+      {
+       "prompt": "Find the sum of the integers from 1 to 100.",
+       "options": [
+        "5050",
+        "5000",
+        "10100",
+        "5100"
+       ],
+       "correctIndex": 0,
+       "explanation": "S = 100/2 × (1 + 100) = 50 × 101 = 5050."
+      }
+     ]
+    },
+    {
+     "id": "gp",
+     "title": "Geometric Progression (GP)",
+     "body": [
+      "In a GP the **ratio r** between terms is constant. 2, 6, 18, 54 has a = 2 and r = 3. To find r, divide any term by the one before it.",
+      "**nth term:** Tₙ = arⁿ⁻¹. The 6th term of 2, 6, 18, … is 2 × 3⁵ = 486.",
+      "**Sum of n terms:** Sₙ = a(rⁿ − 1)/(r − 1) when r > 1, or a(1 − rⁿ)/(1 − r) when r < 1. The sum of 1 + 2 + 4 + … (10 terms) = (2¹⁰ − 1)/(2 − 1) = 1023.",
+      "**Sum to infinity** exists only when −1 < r < 1: S∞ = a/(1 − r). For 8, 4, 2, 1, … a = 8 and r = 1/2, so S∞ = 8/(1/2) = 16.",
+      "A recurring decimal is a GP: 0.333… = 0.3 + 0.03 + 0.003 + … = 0.3/(1 − 0.1) = 1/3."
+     ],
+     "keyPoints": [
+      "GP: multiply by r each time. Tₙ = arⁿ⁻¹.",
+      "S∞ = a/(1 − r), only if −1 < r < 1."
+     ],
+     "exercises": [
+      {
+       "prompt": "Find the 6th term of the GP 2, 6, 18, …",
+       "options": [
+        "162",
+        "486",
+        "1458",
+        "36"
+       ],
+       "correctIndex": 1,
+       "explanation": "a = 2 and r = 3. T₆ = 2 × 3⁵ = 2 × 243 = 486."
+      },
+      {
+       "prompt": "Find the sum to infinity of 8, 4, 2, 1, …",
+       "options": [
+        "15",
+        "32",
+        "8",
+        "16"
+       ],
+       "correctIndex": 3,
+       "explanation": "a = 8 and r = 1/2. S∞ = 8 ÷ (1 − 1/2) = 16."
+      },
+      {
+       "prompt": "Find the sum of the first 10 terms of 1, 2, 4, 8, …",
+       "options": [
+        "1023",
+        "1024",
+        "2047",
+        "512"
+       ],
+       "correctIndex": 0,
+       "explanation": "S₁₀ = (2¹⁰ − 1)/(2 − 1) = 1023."
+      },
+      {
+       "prompt": "The 2nd term of a GP is 6 and the 4th term is 54. If r is positive, find r.",
+       "options": [
+        "9",
+        "2",
+        "3",
+        "6"
+       ],
+       "correctIndex": 2,
+       "explanation": "T₄ ÷ T₂ = r² = 54 ÷ 6 = 9, so r = 3."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-number-base",
+   "intro": "We count in base ten because we have ten fingers. Computers use base two, and JAMB asks you to change between bases and add, subtract and multiply in other bases. It is a short topic with predictable question types.",
+   "keyFormula": "To convert to base 10: add digit × (base)^position   |   To convert from base 10: divide repeatedly by the new base and read the remainders upwards",
+   "sections": [
+    {
+     "id": "convert",
+     "title": "Converting between bases",
+     "body": [
+      "**Other base to base 10:** multiply each digit by its place value (powers of the base, from the right) and add. 1011₂ = 1×8 + 0×4 + 1×2 + 1×1 = 11. 123₄ = 1×16 + 2×4 + 3 = 27.",
+      "**Base 10 to another base:** divide repeatedly by the new base and write the remainders. Read the remainders **from the bottom up**. 25 ÷ 2 = 12 r 1; 12 ÷ 2 = 6 r 0; 6 ÷ 2 = 3 r 0; 3 ÷ 2 = 1 r 1; 1 ÷ 2 = 0 r 1. Reading upwards: 11001₂.",
+      "**Between two other bases:** go through base 10. 43₅ = 4×5 + 3 = 23. Now 23 ÷ 8 = 2 r 7, so 27₈.",
+      "**Finding an unknown base:** if 24ₓ = 14, then 2x + 4 = 14 and x = 5. The digits must be smaller than the base, so the base must be larger than the biggest digit.",
+      "**Fractions in base 2:** 0.1₂ = 1/2 = 0.5 and 0.11₂ = 1/2 + 1/4 = 0.75."
+     ],
+     "keyPoints": [
+      "To base 10: digit × place value. From base 10: divide and read remainders upwards.",
+      "Digits must be smaller than the base."
+     ],
+     "exercises": [
+      {
+       "prompt": "Convert 1011₂ to base 10.",
+       "options": [
+        "13",
+        "10",
+        "9",
+        "11"
+       ],
+       "correctIndex": 3,
+       "explanation": "1×8 + 0×4 + 1×2 + 1×1 = 11."
+      },
+      {
+       "prompt": "Convert 25 to base 2.",
+       "options": [
+        "10011₂",
+        "11001₂",
+        "11010₂",
+        "10101₂"
+       ],
+       "correctIndex": 1,
+       "explanation": "Divide by 2 repeatedly: remainders from the bottom up are 1, 1, 0, 0, 1."
+      },
+      {
+       "prompt": "Convert 43₅ to base 8.",
+       "options": [
+        "23₈",
+        "72₈",
+        "27₈",
+        "33₈"
+       ],
+       "correctIndex": 2,
+       "explanation": "43₅ = 4×5 + 3 = 23. 23 = 2×8 + 7, so 27₈."
+      },
+      {
+       "prompt": "If 24ₓ = 14 (in base ten), find x.",
+       "options": [
+        "5",
+        "4",
+        "10",
+        "6"
+       ],
+       "correctIndex": 0,
+       "explanation": "2x + 4 = 14, so x = 5."
+      }
+     ]
+    },
+    {
+     "id": "arith",
+     "title": "Arithmetic in other bases",
+     "body": [
+      "**Add and subtract** exactly like normal, but carry or borrow in groups of the base. In base 2: 1 + 1 = 10, so write 0 and carry 1. 101₂ + 11₂ = 1000₂.",
+      "**Safest method for exams:** convert to base 10, do the arithmetic, and convert back. For 111₂ × 11₂: 7 × 3 = 21, and 21 = 10101₂.",
+      "**Subtraction example:** 52₇ − 34₇. 52₇ = 37 and 34₇ = 25. The difference is 12, and 12 = 1×7 + 5, so 15₇.",
+      "Always write the base as a subscript in your answer, and check that no digit is as large as the base."
+     ],
+     "keyPoints": [
+      "Convert to base 10, calculate, convert back.",
+      "In base 2, 1 + 1 = 10."
+     ],
+     "example": {
+      "problem": "Evaluate 1000₂ − 1₂.",
+      "steps": [
+       "1000₂ = 8 and 1₂ = 1.",
+       "8 − 1 = 7 = 111₂."
+      ],
+      "answer": "111₂"
+     },
+     "exercises": [
+      {
+       "prompt": "Evaluate 101₂ + 11₂.",
+       "options": [
+        "1100₂",
+        "1000₂",
+        "1010₂",
+        "111₂"
+       ],
+       "correctIndex": 1,
+       "explanation": "5 + 3 = 8, and 8 = 1000₂."
+      },
+      {
+       "prompt": "Evaluate 111₂ × 11₂.",
+       "options": [
+        "1111₂",
+        "11011₂",
+        "10011₂",
+        "10101₂"
+       ],
+       "correctIndex": 3,
+       "explanation": "7 × 3 = 21 = 16 + 4 + 1 = 10101₂."
+      },
+      {
+       "prompt": "Evaluate 52₇ − 34₇.",
+       "options": [
+        "15₇",
+        "18₇",
+        "22₇",
+        "12₇"
+       ],
+       "correctIndex": 0,
+       "explanation": "52₇ = 37 and 34₇ = 25. 37 − 25 = 12 = 1×7 + 5, so 15₇."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-variation",
+   "intro": "Variation describes how one quantity changes when another changes. JAMB asks a variation question almost every year. The method never changes: write the relationship with k, use the given values to find k, then use k to answer.",
+   "keyFormula": "Direct: y = kx   |   Inverse: y = k/x   |   Joint: z = kxy   |   Partial: y = a + bx",
+   "sections": [
+    {
+     "id": "direct-inverse",
+     "title": "Direct and inverse variation",
+     "body": [
+      "**Direct variation:** y varies directly as x means y = kx. When x doubles, y doubles. **Inverse variation:** y varies inversely as x means y = k/x. When x doubles, y halves.",
+      "Powers work the same way. y ∝ x² means y = kx². y ∝ 1/√x means y = k/√x.",
+      "**Four steps:** (1) Write the equation with k. (2) Put in the first pair of values and find k. (3) Rewrite the equation with that k. (4) Put in the new value and find the answer.",
+      "Example: y ∝ x² and y = 18 when x = 3. Then 18 = k × 9, so k = 2 and y = 2x². When x = 5, y = 2 × 25 = 50.",
+      "Example: y varies inversely as x, y = 4 when x = 6. Then k = xy = 24. When x = 8, y = 24 ÷ 8 = 3."
+     ],
+     "keyPoints": [
+      "Write the equation with k, find k, then answer.",
+      "Direct: y = kx. Inverse: y = k/x."
+     ],
+     "example": {
+      "problem": "p varies inversely as the square of q. If p = 2 when q = 3, find q when p = 8.",
+      "steps": [
+       "p = k/q². 2 = k/9, so k = 18.",
+       "8 = 18/q², so q² = 18/8 = 9/4.",
+       "q = 3/2 (taking the positive value)."
+      ],
+      "answer": "q = 3/2"
+     },
+     "exercises": [
+      {
+       "prompt": "y varies directly as x². If y = 18 when x = 3, find y when x = 5.",
+       "options": [
+        "50",
+        "30",
+        "45",
+        "90"
+       ],
+       "correctIndex": 0,
+       "explanation": "y = kx². 18 = 9k so k = 2. Then y = 2 × 25 = 50."
+      },
+      {
+       "prompt": "y varies inversely as x. If y = 4 when x = 6, find y when x = 8.",
+       "options": [
+        "6",
+        "5.3",
+        "3",
+        "32/3"
+       ],
+       "correctIndex": 2,
+       "explanation": "k = xy = 24. y = 24 ÷ 8 = 3."
+      },
+      {
+       "prompt": "If y ∝ x², what happens to y when x is doubled?",
+       "options": [
+        "y doubles",
+        "y becomes 2 times as large",
+        "y is halved",
+        "y becomes 4 times as large"
+       ],
+       "correctIndex": 3,
+       "explanation": "(2x)² = 4x², so y is multiplied by 4."
+      }
+     ]
+    },
+    {
+     "id": "joint-partial",
+     "title": "Joint and partial variation",
+     "body": [
+      "**Joint variation:** z varies directly as x and y means z = kxy. If z also varies inversely as w, then z = kxy/w.",
+      "Example: z varies directly as x and inversely as y². z = 6 when x = 4 and y = 2. Then 6 = k × 4/4 = k, so k = 6. When x = 3 and y = 3: z = 6 × 3/9 = 2.",
+      "**Partial variation:** y is partly constant and partly varies with x: y = a + bx (or a + bx²). You have two unknowns, so you need two pairs of values.",
+      "Example: y = a + bx², y = 5 when x = 1 and y = 14 when x = 2. Then a + b = 5 and a + 4b = 14. Subtract: 3b = 9, so b = 3 and a = 2. When x = 3, y = 2 + 27 = 29.",
+      "**Percentage change:** if y ∝ x² and x increases by 10%, x becomes 1.1x, so y becomes 1.21y. y increases by 21%."
+     ],
+     "keyPoints": [
+      "Joint: z = kxy. Partial: y = a + bx needs two pairs of values.",
+      "For percentage change, replace x by 1.1x (or 0.9x) and see what y does."
+     ],
+     "exercises": [
+      {
+       "prompt": "z varies directly as x and inversely as y², with k found from z = 6 when x = 4, y = 2. Find z when x = 3 and y = 3.",
+       "options": [
+        "6",
+        "2",
+        "18",
+        "1/2"
+       ],
+       "correctIndex": 1,
+       "explanation": "6 = k × 4/4, so k = 6. z = 6 × 3/9 = 2."
+      },
+      {
+       "prompt": "y = a + bx². If y = 5 when x = 1 and y = 14 when x = 2, find y when x = 3.",
+       "options": [
+        "23",
+        "32",
+        "29",
+        "19"
+       ],
+       "correctIndex": 2,
+       "explanation": "a + b = 5 and a + 4b = 14, so b = 3 and a = 2. y = 2 + 3 × 9 = 29."
+      },
+      {
+       "prompt": "y varies as x². If x increases by 10%, y increases by",
+       "options": [
+        "21%",
+        "10%",
+        "20%",
+        "11%"
+       ],
+       "correctIndex": 0,
+       "explanation": "1.1² = 1.21, so y increases by 21%."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-sets",
+   "intro": "A set is a collection of objects. JAMB sets questions are about Venn diagrams, counting elements and set notation. Draw the Venn diagram every time and fill it from the middle outwards.",
+   "keyFormula": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)   |   number of subsets = 2ⁿ",
+   "sections": [
+    {
+     "id": "notation",
+     "title": "Set notation and operations",
+     "body": [
+      "| Symbol | Meaning |",
+      "| A ∪ B | union: in A or B or both |",
+      "| A ∩ B | intersection: in both A and B |",
+      "| A′ | complement: in the universal set but not in A |",
+      "| A \\ B | in A but not in B |",
+      "| n(A) | number of elements in A |",
+      "| ∅ | the empty set |",
+      "Example: universal set 𝓔 = {1, 2, …, 10}, A = {2, 4, 6, 8, 10} and B = {2, 3, 5, 7}. A ∩ B = {2}. A ∪ B = {2, 3, 4, 5, 6, 7, 8, 10}, which has 8 elements. (A ∪ B)′ = {1, 9}.",
+      "**Subsets:** a set with n elements has 2ⁿ subsets. A set with 3 elements has 8 subsets, and 7 of them are **proper** subsets (all except the set itself).",
+      "**De Morgan:** (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′."
+     ],
+     "keyPoints": [
+      "∪ means “or”, ∩ means “and”, ′ means “not”.",
+      "n elements give 2ⁿ subsets."
+     ],
+     "exercises": [
+      {
+       "prompt": "How many subsets does {a, b, c} have?",
+       "options": [
+        "6",
+        "8",
+        "7",
+        "9"
+       ],
+       "correctIndex": 1,
+       "explanation": "2³ = 8, including the empty set and the set itself."
+      },
+      {
+       "prompt": "If A = {2, 4, 6, 8, 10} and B = {2, 3, 5, 7}, find A ∩ B.",
+       "options": [
+        "{2, 3, 4, 5, 6, 7, 8, 10}",
+        "∅",
+        "{3, 5, 7}",
+        "{2}"
+       ],
+       "correctIndex": 3,
+       "explanation": "Only 2 is in both sets."
+      },
+      {
+       "prompt": "How many proper subsets does a set with 4 elements have?",
+       "options": [
+        "15",
+        "16",
+        "14",
+        "8"
+       ],
+       "correctIndex": 0,
+       "explanation": "2⁴ = 16 subsets, and the set itself is not proper, so 15."
+      }
+     ]
+    },
+    {
+     "id": "venn",
+     "title": "Venn diagram word problems",
+     "body": [
+      "**Method:** draw two overlapping circles inside a rectangle. Fill in the overlap (both) first. Then subtract it from each circle to get “only” regions. Finally fill the outside (neither). The total of all regions must equal the universal set.",
+      "In a class of 40 students, 25 take English, 20 take Mathematics and 5 take neither. Students taking at least one: 40 − 5 = 35. Both = 25 + 20 − 35 = 10. Only English = 25 − 10 = 15. Only Mathematics = 20 − 10 = 10. Check: 15 + 10 + 10 + 5 = 40.",
+      "**The formula** n(A ∪ B) = n(A) + n(B) − n(A ∩ B) is the same idea. We subtract the overlap because it was counted twice.",
+      "For three sets the method is the same: start with the middle region where all three overlap, then the pairs, then the “only” regions."
+     ],
+     "keyPoints": [
+      "Fill the overlap first, then “only” regions, then “neither”.",
+      "Check that all regions add up to the total."
+     ],
+     "example": {
+      "problem": "In a group of 50 people, 30 speak Yoruba, 25 speak Hausa and 10 speak neither. How many speak Yoruba only?",
+      "steps": [
+       "At least one: 50 − 10 = 40.",
+       "Both = 30 + 25 − 40 = 15.",
+       "Yoruba only = 30 − 15 = 15."
+      ],
+      "answer": "15"
+     },
+     "exercises": [
+      {
+       "prompt": "In a class of 40, 25 take English, 20 take Mathematics and 5 take neither. How many take both?",
+       "options": [
+        "15",
+        "5",
+        "10",
+        "20"
+       ],
+       "correctIndex": 2,
+       "explanation": "At least one: 40 − 5 = 35. Both = 25 + 20 − 35 = 10."
+      },
+      {
+       "prompt": "In the same class, how many take English only?",
+       "options": [
+        "10",
+        "25",
+        "20",
+        "15"
+       ],
+       "correctIndex": 3,
+       "explanation": "English only = 25 − 10 = 15."
+      },
+      {
+       "prompt": "If n(A) = 12, n(B) = 9 and n(A ∪ B) = 17, find n(A ∩ B).",
+       "options": [
+        "21",
+        "4",
+        "3",
+        "5"
+       ],
+       "correctIndex": 1,
+       "explanation": "n(A ∩ B) = 12 + 9 − 17 = 4."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-algebra",
+   "intro": "Algebra is the language of the whole paper. JAMB tests factorisation, expansion, algebraic fractions, substitution and simple equations. A few identities, learnt properly, solve most of these questions.",
+   "keyFormula": "a² − b² = (a − b)(a + b)   |   (a + b)² = a² + 2ab + b²   |   a³ − b³ = (a − b)(a² + ab + b²)",
+   "sections": [
+    {
+     "id": "factorise",
+     "title": "Expanding and factorising",
+     "body": [
+      "**Expand** by multiplying every term in the first bracket by every term in the second. (x + 3)(x − 2) = x² − 2x + 3x − 6 = x² + x − 6. (x + 3)² = x² + 6x + 9. Never write (x + 3)² = x² + 9.",
+      "**Factorise** in this order: (1) take out the highest common factor, (2) look for a difference of two squares, (3) try a quadratic with two brackets, (4) try grouping.",
+      "4x² − 9 = (2x)² − 3² = (2x − 3)(2x + 3). 3x² − 12 = 3(x² − 4) = 3(x − 2)(x + 2). ax + ay + bx + by = a(x + y) + b(x + y) = (a + b)(x + y).",
+      "**Cubes:** a³ − b³ = (a − b)(a² + ab + b²) and a³ + b³ = (a + b)(a² − ab + b²). Example: 8x³ − 27 = (2x − 3)(4x² + 6x + 9)."
+     ],
+     "keyPoints": [
+      "HCF first, then difference of squares, then two brackets.",
+      "(x + 3)² is not x² + 9."
+     ],
+     "exercises": [
+      {
+       "prompt": "Factorise 4x² − 9.",
+       "options": [
+        "(4x − 9)(x + 1)",
+        "(2x − 3)²",
+        "(2x − 3)(2x + 3)",
+        "(2x − 9)(2x + 1)"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is a difference of two squares: (2x)² − 3²."
+      },
+      {
+       "prompt": "Expand (x + 3)².",
+       "options": [
+        "x² + 6x + 9",
+        "x² + 9",
+        "x² + 3x + 9",
+        "x² + 6x + 6"
+       ],
+       "correctIndex": 0,
+       "explanation": "(x + 3)(x + 3) = x² + 3x + 3x + 9."
+      },
+      {
+       "prompt": "Factorise 3x² − 12 completely.",
+       "options": [
+        "3(x² − 4)",
+        "3(x − 2)(x + 2)",
+        "(3x − 6)(x + 2)",
+        "3(x − 4)(x + 1)"
+       ],
+       "correctIndex": 1,
+       "explanation": "Take out 3 first, then x² − 4 is a difference of two squares."
+      },
+      {
+       "prompt": "Factorise ax + ay + bx + by.",
+       "options": [
+        "(a + x)(b + y)",
+        "a(x + y) + b",
+        "ab(x + y)",
+        "(a + b)(x + y)"
+       ],
+       "correctIndex": 3,
+       "explanation": "Group: a(x + y) + b(x + y) = (a + b)(x + y)."
+      }
+     ]
+    },
+    {
+     "id": "fractions-eq",
+     "title": "Algebraic fractions and simple equations",
+     "body": [
+      "**Simplify an algebraic fraction** by factorising top and bottom, then cancelling common factors. (x² − 9)/(x² + x − 6) = (x − 3)(x + 3)/[(x + 3)(x − 2)] = (x − 3)/(x − 2). You can only cancel factors, never single terms.",
+      "**Add fractions** with a common denominator: 1/x + 1/2 = (2 + x)/(2x).",
+      "**Linear equations:** expand brackets, collect x terms on one side and numbers on the other. 3(x − 2) = 2x + 5 becomes 3x − 6 = 2x + 5, so x = 11.",
+      "**Equations with fractions:** multiply every term by the LCM of the denominators. x/2 + x/3 = 5: multiply by 6 to get 3x + 2x = 30, so x = 6.",
+      "**Substitution:** put the numbers in brackets first. If x = 2 and y = −1, then x² − 3xy = 4 − 3(2)(−1) = 4 + 6 = 10."
+     ],
+     "keyPoints": [
+      "Cancel factors, never terms.",
+      "Fractions in an equation: multiply by the LCM."
+     ],
+     "exercises": [
+      {
+       "prompt": "Simplify (x² − 9)/(x² + x − 6).",
+       "options": [
+        "(x − 3)/(x − 2)",
+        "(x + 3)/(x − 2)",
+        "x − 3",
+        "−9/(x − 6)"
+       ],
+       "correctIndex": 0,
+       "explanation": "Factorise: (x − 3)(x + 3) over (x + 3)(x − 2). Cancel (x + 3)."
+      },
+      {
+       "prompt": "Solve 3(x − 2) = 2x + 5.",
+       "options": [
+        "x = 1",
+        "x = 7",
+        "x = 11",
+        "x = −1"
+       ],
+       "correctIndex": 2,
+       "explanation": "3x − 6 = 2x + 5, so x = 11."
+      },
+      {
+       "prompt": "Solve x/2 + x/3 = 5.",
+       "options": [
+        "x = 5/6",
+        "x = 10",
+        "x = 30",
+        "x = 6"
+       ],
+       "correctIndex": 3,
+       "explanation": "Multiply by 6: 3x + 2x = 30, so 5x = 30 and x = 6."
+      },
+      {
+       "prompt": "If x = 2 and y = −1, evaluate x² − 3xy.",
+       "options": [
+        "−2",
+        "10",
+        "2",
+        "−10"
+       ],
+       "correctIndex": 1,
+       "explanation": "4 − 3(2)(−1) = 4 + 6 = 10."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-binary-op",
+   "intro": "A binary operation is a rule that combines two numbers to give one, using a symbol such as ∗. JAMB defines a new rule and asks you to evaluate it, find an identity or inverse, or test properties. There is no new method to learn, only careful substitution.",
+   "keyFormula": "a ∗ b = rule   |   identity e: a ∗ e = a   |   inverse: a ∗ a⁻¹ = e",
+   "sections": [
+    {
+     "id": "evaluate",
+     "title": "Evaluating a rule and testing properties",
+     "body": [
+      "The rule tells you what to do with the two numbers on either side of ∗. If a ∗ b = a + b − ab, then 3 ∗ 4 = 3 + 4 − (3)(4) = −5. Put the first number in place of a and the second in place of b, in brackets.",
+      "**Commutative** means a ∗ b = b ∗ a for all a and b. If a ∗ b = 2a + b, then 3 ∗ 4 = 10 but 4 ∗ 3 = 11. So it is **not** commutative. One counter-example is enough to disprove it.",
+      "**Associative** means (a ∗ b) ∗ c = a ∗ (b ∗ c). Ordinary addition and multiplication are both commutative and associative. Subtraction and division are not.",
+      "**Solving:** if x ∗ y = 2x + y and x ∗ 3 = 11, then 2x + 3 = 11 and x = 4. If a ∗ b = a² + b and 2 ∗ x = 10, then 4 + x = 10 and x = 6."
+     ],
+     "keyPoints": [
+      "Substitute carefully, first number for a, second for b.",
+      "One counter-example disproves a property."
+     ],
+     "exercises": [
+      {
+       "prompt": "If a ∗ b = a + b − ab, find 3 ∗ 4.",
+       "options": [
+        "7",
+        "−12",
+        "−5",
+        "5"
+       ],
+       "correctIndex": 2,
+       "explanation": "3 + 4 − (3)(4) = 7 − 12 = −5."
+      },
+      {
+       "prompt": "Which of these operations is commutative?",
+       "options": [
+        "a ∗ b = a + b + 2ab",
+        "a ∗ b = 2a + b",
+        "a ∗ b = a − b",
+        "a ∗ b = a ÷ b"
+       ],
+       "correctIndex": 0,
+       "explanation": "a + b + 2ab is unchanged when a and b swap places. The others change."
+      },
+      {
+       "prompt": "If x ∗ y = 2x + y and x ∗ 3 = 11, find x.",
+       "options": [
+        "5",
+        "4",
+        "8",
+        "3"
+       ],
+       "correctIndex": 1,
+       "explanation": "2x + 3 = 11, so x = 4."
+      }
+     ]
+    },
+    {
+     "id": "identity",
+     "title": "Identity and inverse",
+     "body": [
+      "The **identity element** e is the number that changes nothing: a ∗ e = a for every a. To find it, write a ∗ e = a, substitute the rule, and solve for e.",
+      "If a ∗ b = a + b + 2: a + e + 2 = a, so e = −2.",
+      "The **inverse** of a is the number b with a ∗ b = e. For the same rule, a + b + 2 = −2, so b = −4 − a. The inverse of 3 is −7. Check: 3 ∗ (−7) = 3 − 7 + 2 = −2. ✓",
+      "If a ∗ b = a + b − ab, then a + e − ae = a gives e(1 − a) = 0, so e = 0. The inverse of a is the b with a + b − ab = 0, so b = a/(a − 1)."
+     ],
+     "keyPoints": [
+      "Identity: solve a ∗ e = a for e.",
+      "Inverse: solve a ∗ b = e for b."
+     ],
+     "example": {
+      "problem": "A binary operation is defined by m ∗ n = m² + n for real numbers. Find 3 ∗ (2 ∗ 1).",
+      "steps": [
+       "Work in the bracket first: 2 ∗ 1 = 4 + 1 = 5.",
+       "Then 3 ∗ 5 = 9 + 5 = 14."
+      ],
+      "answer": "14"
+     },
+     "exercises": [
+      {
+       "prompt": "If a ∗ b = a + b + 2, find the identity element.",
+       "options": [
+        "0",
+        "2",
+        "1",
+        "−2"
+       ],
+       "correctIndex": 3,
+       "explanation": "a + e + 2 = a gives e = −2."
+      },
+      {
+       "prompt": "With the same rule a ∗ b = a + b + 2, find the inverse of 3.",
+       "options": [
+        "−7",
+        "−5",
+        "7",
+        "−3"
+       ],
+       "correctIndex": 0,
+       "explanation": "3 + b + 2 = −2, so b = −7."
+      },
+      {
+       "prompt": "If a ∗ b = a + b − ab, find the identity element.",
+       "options": [
+        "1",
+        "−1",
+        "0",
+        "a"
+       ],
+       "correctIndex": 2,
+       "explanation": "a + e − ae = a gives e(1 − a) = 0, so e = 0."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-inequality",
+   "intro": "An inequality compares two expressions using <, >, ≤ or ≥. You solve it almost like an equation, with one special rule about negatives. JAMB also asks quadratic inequalities, which need a sketch of the curve or a number line.",
+   "keyFormula": "Multiply or divide by a negative number: reverse the sign",
+   "sections": [
+    {
+     "id": "linear",
+     "title": "Linear inequalities",
+     "body": [
+      "Solve by the same steps as an equation: expand, collect terms, divide. The **only** new rule is: when you multiply or divide both sides by a **negative** number, the inequality sign **flips**.",
+      "3x − 2 < 7 gives 3x < 9, so x < 3. And −2x > 6 gives x < −3 (the sign flipped when dividing by −2).",
+      "**Double inequality:** 1 < 2x − 1 ≤ 5. Add 1 to all three parts: 2 < 2x ≤ 6. Divide by 2: 1 < x ≤ 3. The solution is every x greater than 1 and up to and including 3.",
+      "An open circle (○) means the end is not included (< or >). A closed circle (●) means it is included (≤ or ≥)."
+     ],
+     "keyPoints": [
+      "Divide or multiply by a negative: flip the sign.",
+      "Do the same thing to all parts of a double inequality."
+     ],
+     "exercises": [
+      {
+       "prompt": "Solve −2x > 6.",
+       "options": [
+        "x > −3",
+        "x > 3",
+        "x < 3",
+        "x < −3"
+       ],
+       "correctIndex": 3,
+       "explanation": "Divide by −2 and flip the sign: x < −3."
+      },
+      {
+       "prompt": "Solve 1 < 2x − 1 ≤ 5.",
+       "options": [
+        "2 < x ≤ 6",
+        "1 < x ≤ 3",
+        "0 < x ≤ 2",
+        "1 ≤ x < 3"
+       ],
+       "correctIndex": 1,
+       "explanation": "Add 1 to every part: 2 < 2x ≤ 6. Divide by 2: 1 < x ≤ 3."
+      },
+      {
+       "prompt": "Solve 3x − 2 < 7.",
+       "options": [
+        "x < 5/3",
+        "x > 3",
+        "x < 3",
+        "x < 9"
+       ],
+       "correctIndex": 2,
+       "explanation": "3x < 9, so x < 3."
+      }
+     ]
+    },
+    {
+     "id": "quadratic",
+     "title": "Quadratic inequalities",
+     "body": [
+      "**Method:** (1) move everything to one side, (2) factorise, (3) find the roots, (4) sketch the curve and read off where it is above or below the axis.",
+      "x² − 5x + 6 < 0 gives (x − 2)(x − 3) < 0. The curve opens upward, so it is below the axis **between** the roots: 2 < x < 3.",
+      "x² − 4 ≥ 0 gives (x − 2)(x + 2) ≥ 0. The curve is above or on the axis **outside** the roots: x ≤ −2 or x ≥ 2.",
+      "**Rule of thumb for an upward curve:** “less than” gives a single range between the roots; “greater than” gives two ranges outside the roots.",
+      "Test a point to be safe. For 2 < x < 3, try x = 2.5: (0.5)(−0.5) = −0.25, which is less than 0 ✓."
+     ],
+     "keyPoints": [
+      "Upward curve: < 0 between the roots, > 0 outside the roots.",
+      "Test a point to check."
+     ],
+     "example": {
+      "problem": "Find the range of values of x for which x² + 2x − 3 ≤ 0.",
+      "steps": [
+       "Factorise: (x + 3)(x − 1) ≤ 0. The roots are −3 and 1.",
+       "The curve opens upward, so it is below or on the axis between the roots."
+      ],
+      "answer": "−3 ≤ x ≤ 1"
+     },
+     "exercises": [
+      {
+       "prompt": "Solve x² − 5x + 6 < 0.",
+       "options": [
+        "2 < x < 3",
+        "x < 2 or x > 3",
+        "−3 < x < −2",
+        "x < 3"
+       ],
+       "correctIndex": 0,
+       "explanation": "The roots are 2 and 3. The expression is negative between them."
+      },
+      {
+       "prompt": "Solve x² − 4 ≥ 0.",
+       "options": [
+        "−2 ≤ x ≤ 2",
+        "x ≤ −2 or x ≥ 2",
+        "x ≥ 2",
+        "x ≥ −2"
+       ],
+       "correctIndex": 1,
+       "explanation": "The roots are ±2. The curve is on or above the axis outside the roots."
+      },
+      {
+       "prompt": "Solve x² − x − 6 > 0.",
+       "options": [
+        "−2 < x < 3",
+        "x > 3",
+        "x < 3",
+        "x < −2 or x > 3"
+       ],
+       "correctIndex": 3,
+       "explanation": "(x − 3)(x + 2) > 0 with roots −2 and 3. It is positive outside the roots."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-polynomials",
+   "intro": "A polynomial is an expression like x³ − 2x² − 5x + 6. JAMB uses the remainder theorem and the factor theorem, which turn long division into simple substitution.",
+   "keyFormula": "Remainder theorem: remainder of f(x) ÷ (x − a) is f(a)   |   Factor theorem: (x − a) is a factor if f(a) = 0",
+   "sections": [
+    {
+     "id": "theorems",
+     "title": "The remainder and factor theorems",
+     "body": [
+      "The **degree** is the highest power of x. x³ − 2x² − 5x + 6 has degree 3 and leading coefficient 1.",
+      "**Remainder theorem:** when f(x) is divided by (x − a), the remainder is f(a). To find the remainder of x³ + 2x − 5 divided by (x − 2), calculate f(2) = 8 + 4 − 5 = 7.",
+      "For a divisor like (2x − 1), use a = 1/2. For (x + 3), use a = −3.",
+      "**Factor theorem:** if f(a) = 0, then (x − a) is a factor. For f(x) = x³ − 2x² − 5x + 6, f(1) = 1 − 2 − 5 + 6 = 0, so (x − 1) is a factor.",
+      "**Finding an unknown:** if (x − 2) is a factor of x³ − kx + 6, then f(2) = 0: 8 − 2k + 6 = 0, so k = 7."
+     ],
+     "keyPoints": [
+      "Divide by (x − a): remainder is f(a).",
+      "If f(a) = 0, (x − a) is a factor."
+     ],
+     "exercises": [
+      {
+       "prompt": "Find the remainder when x³ + 2x − 5 is divided by (x − 2).",
+       "options": [
+        "7",
+        "−5",
+        "3",
+        "11"
+       ],
+       "correctIndex": 0,
+       "explanation": "f(2) = 8 + 4 − 5 = 7."
+      },
+      {
+       "prompt": "If (x − 2) is a factor of x³ − kx + 6, find k.",
+       "options": [
+        "−7",
+        "2",
+        "7",
+        "6"
+       ],
+       "correctIndex": 2,
+       "explanation": "f(2) = 8 − 2k + 6 = 0, so k = 7."
+      },
+      {
+       "prompt": "Which of these is a factor of x³ − 2x² − 5x + 6?",
+       "options": [
+        "x + 1",
+        "x − 2",
+        "x + 3",
+        "x − 1"
+       ],
+       "correctIndex": 3,
+       "explanation": "f(1) = 1 − 2 − 5 + 6 = 0, so (x − 1) is a factor. The others do not give zero."
+      }
+     ]
+    },
+    {
+     "id": "factorise",
+     "title": "Factorising a cubic",
+     "body": [
+      "**Method:** find one root by trying small factors of the constant term (±1, ±2, ±3, ±6 for a constant of 6). Divide by that factor. Factorise the remaining quadratic.",
+      "f(x) = x³ − 2x² − 5x + 6. Since f(1) = 0, divide by (x − 1) to get x² − x − 6. Then x² − x − 6 = (x − 3)(x + 2). So f(x) = (x − 1)(x − 3)(x + 2) and the roots are 1, 3 and −2.",
+      "**Quick division check:** (x² + 5x + 6) ÷ (x + 2) = x + 3, because (x + 2)(x + 3) = x² + 5x + 6.",
+      "To check a factorisation, expand it. (x − 1)(x² − x − 6) = x³ − x² − 6x − x² + x + 6 = x³ − 2x² − 5x + 6 ✓."
+     ],
+     "keyPoints": [
+      "Try factors of the constant term to find the first root.",
+      "Always check by expanding."
+     ],
+     "exercises": [
+      {
+       "prompt": "Solve x³ − 2x² − 5x + 6 = 0.",
+       "options": [
+        "x = −1, −3 or 2",
+        "x = 1, 3 or −2",
+        "x = 1, 2 or 3",
+        "x = 1, −3 or 2"
+       ],
+       "correctIndex": 1,
+       "explanation": "(x − 1)(x − 3)(x + 2) = 0."
+      },
+      {
+       "prompt": "Divide x² + 5x + 6 by x + 2.",
+       "options": [
+        "x + 2",
+        "x − 3",
+        "x + 3",
+        "x² + 3"
+       ],
+       "correctIndex": 2,
+       "explanation": "(x + 2)(x + 3) = x² + 5x + 6."
+      },
+      {
+       "prompt": "What is the degree of 5x⁴ − 3x² + 2?",
+       "options": [
+        "4",
+        "5",
+        "2",
+        "3"
+       ],
+       "correctIndex": 0,
+       "explanation": "The degree is the highest power of x, which is 4."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-perm-comb",
+   "intro": "Counting questions: how many ways can things be arranged or chosen? The big idea is to decide whether order matters. Arranging (order matters) is a permutation. Choosing (order does not matter) is a combination.",
+   "keyFormula": "ⁿPᵣ = n!/(n − r)!   |   ⁿCᵣ = n!/[r!(n − r)!]",
+   "sections": [
+    {
+     "id": "formulas",
+     "title": "Factorials, permutations and combinations",
+     "body": [
+      "**Factorial:** n! = n × (n − 1) × … × 1. So 5! = 120, 3! = 6, and 0! = 1.",
+      "**Permutation (order matters):** ⁿPᵣ = n!/(n − r)!. The number of ways to arrange 2 of 5 people in a line is ⁵P₂ = 5 × 4 = 20. The 5 letters of MATHS can be arranged in 5! = 120 ways.",
+      "**Combination (order does not matter):** ⁿCᵣ = n!/[r!(n − r)!]. A committee of 3 from 8 people: ⁸C₃ = (8 × 7 × 6)/(3 × 2 × 1) = 56. ⁶C₂ = 15.",
+      "**Symmetry:** ⁿCᵣ = ⁿCₙ₋ᵣ. So ⁸C₅ = ⁸C₃ = 56, which saves work.",
+      "**Ask yourself:** a president, secretary and treasurer (different jobs, order matters) is a permutation. A group of 3 members (same role) is a combination."
+     ],
+     "keyPoints": [
+      "Order matters: permutation. Order does not matter: combination.",
+      "ⁿCᵣ = ⁿCₙ₋ᵣ."
+     ],
+     "exercises": [
+      {
+       "prompt": "Find ⁵P₂.",
+       "options": [
+        "10",
+        "20",
+        "25",
+        "120"
+       ],
+       "correctIndex": 1,
+       "explanation": "5 × 4 = 20."
+      },
+      {
+       "prompt": "In how many ways can a committee of 3 be chosen from 8 people?",
+       "options": [
+        "336",
+        "24",
+        "112",
+        "56"
+       ],
+       "correctIndex": 3,
+       "explanation": "⁸C₃ = (8 × 7 × 6)/(3 × 2 × 1) = 56. (336 would be the ordered version, ⁸P₃.)"
+      },
+      {
+       "prompt": "In how many ways can the letters of the word MATHS be arranged?",
+       "options": [
+        "120",
+        "25",
+        "60",
+        "24"
+       ],
+       "correctIndex": 0,
+       "explanation": "5 different letters give 5! = 120 arrangements."
+      }
+     ]
+    },
+    {
+     "id": "applications",
+     "title": "Repeated letters and combined choices",
+     "body": [
+      "**Repeated letters:** divide by the factorial of each repeat. LETTER has 6 letters with E twice and T twice: 6!/(2! × 2!) = 720/4 = 180. BANANA: 6!/(3! × 2!) = 720/12 = 60 (three A’s and two N’s).",
+      "**Choosing from two groups:** multiply. Choose 2 boys from 5 and 3 girls from 4: ⁵C₂ × ⁴C₃ = 10 × 4 = 40.",
+      "**Circular arrangements:** n people around a table can be arranged in (n − 1)! ways. Four people: 3! = 6.",
+      "**Words that must keep letters together:** treat the group as one letter. If two particular people must sit together, join them into one block, arrange, then multiply by the 2 ways to order them inside the block."
+     ],
+     "keyPoints": [
+      "Repeated letters: divide by factorials of the repeats.",
+      "Choose from two groups: multiply the combinations."
+     ],
+     "example": {
+      "problem": "How many different arrangements are there of the letters of BANANA?",
+      "steps": [
+       "There are 6 letters: B once, A three times, N twice.",
+       "6!/(3! × 2!) = 720/12.",
+       "= 60."
+      ],
+      "answer": "60"
+     },
+     "exercises": [
+      {
+       "prompt": "How many different arrangements of the letters of LETTER are there?",
+       "options": [
+        "720",
+        "360",
+        "180",
+        "90"
+       ],
+       "correctIndex": 2,
+       "explanation": "6!/(2! × 2!) = 720/4 = 180."
+      },
+      {
+       "prompt": "From 5 boys and 4 girls, in how many ways can 2 boys and 3 girls be selected?",
+       "options": [
+        "90",
+        "19",
+        "720",
+        "40"
+       ],
+       "correctIndex": 3,
+       "explanation": "⁵C₂ × ⁴C₃ = 10 × 4 = 40."
+      },
+      {
+       "prompt": "In how many ways can 4 people sit around a circular table?",
+       "options": [
+        "24",
+        "6",
+        "12",
+        "8"
+       ],
+       "correctIndex": 1,
+       "explanation": "(4 − 1)! = 3! = 6."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-probability",
+   "intro": "Probability measures how likely an event is, on a scale from 0 (impossible) to 1 (certain). JAMB uses dice, coins, cards and bags of coloured balls. The key skill is deciding whether events are independent or whether the first draw changes the second.",
+   "keyFormula": "P(E) = favourable ÷ total   |   P(A or B) = P(A) + P(B) − P(A and B)   |   P(A and B) = P(A) × P(B) if independent",
+   "sections": [
+    {
+     "id": "basics",
+     "title": "Basic probability and the rules",
+     "body": [
+      "**Probability** = number of favourable outcomes ÷ total number of outcomes. A fair die has 6 outcomes. P(even) = 3/6 = 1/2.",
+      "**Complement:** P(not E) = 1 − P(E). P(at least one head in 3 coin tosses) = 1 − P(no heads) = 1 − 1/8 = 7/8. This trick is quicker whenever the question says “at least one”.",
+      "**“Or”** (mutually exclusive events): add. P(2 or 5 on a die) = 1/6 + 1/6 = 1/3. If the events overlap, subtract the overlap. P(even or greater than 4): the outcomes are {2, 4, 5, 6}, so 4/6 = 2/3.",
+      "**“And”** (independent events): multiply. P(head, then a 6) = 1/2 × 1/6 = 1/12.",
+      "**Two dice:** there are 36 outcomes. A total of 7 can happen in 6 ways: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). So P(sum 7) = 6/36 = 1/6. **Cards:** 52 in a pack, so P(king) = 4/52 = 1/13."
+     ],
+     "keyPoints": [
+      "Or: add. And: multiply. “At least one”: 1 − P(none).",
+      "Two dice have 36 outcomes."
+     ],
+     "exercises": [
+      {
+       "prompt": "A fair die is thrown. Find the probability of getting an even number or a number greater than 4.",
+       "options": [
+        "1/2",
+        "5/6",
+        "2/3",
+        "1/3"
+       ],
+       "correctIndex": 2,
+       "explanation": "The favourable outcomes are 2, 4, 5 and 6. That is 4 out of 6, which is 2/3."
+      },
+      {
+       "prompt": "Three fair coins are tossed. Find the probability of at least one head.",
+       "options": [
+        "7/8",
+        "1/8",
+        "3/8",
+        "1/2"
+       ],
+       "correctIndex": 0,
+       "explanation": "P(no head) = 1/8, so P(at least one head) = 1 − 1/8 = 7/8."
+      },
+      {
+       "prompt": "Two fair dice are thrown. Find the probability that the sum is 7.",
+       "options": [
+        "1/12",
+        "1/6",
+        "7/36",
+        "1/7"
+       ],
+       "correctIndex": 1,
+       "explanation": "There are 6 ways to make 7 out of 36 outcomes, so 6/36 = 1/6."
+      },
+      {
+       "prompt": "A card is drawn from a well-shuffled pack of 52. Find the probability that it is a king.",
+       "options": [
+        "1/52",
+        "1/4",
+        "4/13",
+        "1/13"
+       ],
+       "correctIndex": 3,
+       "explanation": "There are 4 kings in 52 cards: 4/52 = 1/13."
+      }
+     ]
+    },
+    {
+     "id": "draws",
+     "title": "With and without replacement",
+     "body": [
+      "A bag has 3 red and 2 blue balls. Two balls are drawn one after the other.",
+      "**With replacement** (the first ball is put back): the draws are independent. P(both red) = 3/5 × 3/5 = 9/25.",
+      "**Without replacement:** the second draw has fewer balls. P(both red) = 3/5 × 2/4 = 6/20 = 3/10.",
+      "**One of each colour** (without replacement): P(red then blue) + P(blue then red) = 3/5 × 2/4 + 2/5 × 3/4 = 3/10 + 3/10 = 3/5. The two orders are different outcomes, so we add them.",
+      "Check: all possible outcomes must add to 1. P(RR) + P(RB or BR) + P(BB) = 3/10 + 6/10 + 1/10 = 1 ✓."
+     ],
+     "keyPoints": [
+      "Without replacement: reduce the total (and the colour) for the second draw.",
+      "Different orders are different outcomes: add them."
+     ],
+     "example": {
+      "problem": "A box has 4 black and 6 white balls. Two balls are taken at random without replacement. Find the probability that both are white.",
+      "steps": [
+       "First white: 6/10. Second white: 5/9.",
+       "Multiply: 6/10 × 5/9 = 30/90.",
+       "= 1/3."
+      ],
+      "answer": "1/3"
+     },
+     "exercises": [
+      {
+       "prompt": "A bag has 3 red and 2 blue balls. Two are drawn without replacement. Find P(both red).",
+       "options": [
+        "3/10",
+        "9/25",
+        "3/5",
+        "6/25"
+       ],
+       "correctIndex": 0,
+       "explanation": "3/5 × 2/4 = 6/20 = 3/10."
+      },
+      {
+       "prompt": "The same bag, but each ball is replaced after it is drawn. Find P(both red).",
+       "options": [
+        "3/10",
+        "6/25",
+        "9/25",
+        "3/5"
+       ],
+       "correctIndex": 2,
+       "explanation": "The draws are independent: 3/5 × 3/5 = 9/25."
+      },
+      {
+       "prompt": "A bag has 3 red and 2 blue balls. Two are drawn without replacement. Find P(one of each colour).",
+       "options": [
+        "6/25",
+        "3/10",
+        "2/5",
+        "3/5"
+       ],
+       "correctIndex": 3,
+       "explanation": "P(RB) + P(BR) = 3/10 + 3/10 = 3/5."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-trigonometry",
+   "intro": "Trigonometry connects the angles and sides of triangles. JAMB asks right-angled triangle ratios, exact values of special angles, the sine and cosine rules, and angles beyond 90°. Learn the table of special angles and the three rules.",
+   "keyFormula": "sin θ = O/H, cos θ = A/H, tan θ = O/A   |   a/sin A = b/sin B   |   a² = b² + c² − 2bc cos A   |   Area = ½ab sin C",
+   "sections": [
+    {
+     "id": "ratios",
+     "title": "Right-angled triangles and special angles",
+     "body": [
+      "In a right-angled triangle, label the sides from the angle θ you are using: **hypotenuse** (opposite the right angle, longest), **opposite** (facing θ), **adjacent** (next to θ). Then use **SOH CAH TOA**.",
+      "Example: a right-angled triangle with sides 3 and 4 has hypotenuse √(9 + 16) = 5. For the angle facing the side 3: sin θ = 3/5, cos θ = 4/5, tan θ = 3/4.",
+      "**Special angles** (memorise these):",
+      "| Angle | sin | cos | tan |",
+      "| 30° | 1/2 | √3/2 | 1/√3 |",
+      "| 45° | 1/√2 | 1/√2 | 1 |",
+      "| 60° | √3/2 | 1/2 | √3 |",
+      "**Identities:** sin²θ + cos²θ = 1 and tan θ = sin θ ÷ cos θ. If sin θ = 3/5 and θ is acute, then cos θ = √(1 − 9/25) = 4/5."
+     ],
+     "keyPoints": [
+      "SOH CAH TOA: label O, A and H from the angle you are using.",
+      "sin²θ + cos²θ = 1."
+     ],
+     "figure": {
+      "file": "jmth-sohcahtoa.svg",
+      "alt": "A right-angled triangle with the angle theta marked and the sides labelled opposite, adjacent and hypotenuse, with SOH CAH TOA.",
+      "caption": "Label the sides from the angle you are using."
+     },
+     "exercises": [
+      {
+       "prompt": "In a right-angled triangle, the sides next to the right angle are 3 and 4. Find sin θ for the angle opposite the side of length 3.",
+       "options": [
+        "3/5",
+        "3/4",
+        "4/5",
+        "5/3"
+       ],
+       "correctIndex": 0,
+       "explanation": "The hypotenuse is 5. sin θ = opposite ÷ hypotenuse = 3/5."
+      },
+      {
+       "prompt": "Find the value of cos 60°.",
+       "options": [
+        "√3/2",
+        "1/√2",
+        "1/2",
+        "√3"
+       ],
+       "correctIndex": 2,
+       "explanation": "cos 60° = 1/2 (and sin 30° = 1/2)."
+      },
+      {
+       "prompt": "If sin θ = 3/5 and θ is acute, find tan θ.",
+       "options": [
+        "4/3",
+        "4/5",
+        "3/5",
+        "3/4"
+       ],
+       "correctIndex": 3,
+       "explanation": "cos θ = 4/5, so tan θ = sin θ ÷ cos θ = 3/4."
+      },
+      {
+       "prompt": "Evaluate sin 30° + cos 60°.",
+       "options": [
+        "1/2",
+        "1",
+        "√3",
+        "2"
+       ],
+       "correctIndex": 1,
+       "explanation": "1/2 + 1/2 = 1."
+      }
+     ]
+    },
+    {
+     "id": "rules",
+     "title": "Sine rule, cosine rule and area",
+     "body": [
+      "Use these for triangles **without** a right angle. Label side a opposite angle A, side b opposite angle B, and side c opposite angle C.",
+      "**Sine rule:** a/sin A = b/sin B. Use it when you know a side and its opposite angle (a “matching pair”). Example: A = 30°, a = 5, B = 45°. Then b = 5 × sin 45° ÷ sin 30° = 5 × (√2/2) ÷ (1/2) = 5√2.",
+      "**Cosine rule:** a² = b² + c² − 2bc cos A. Use it when you know two sides and the angle **between** them, or all three sides. Example: b = 5, c = 7, A = 60°. a² = 25 + 49 − 70 × (1/2) = 39, so a = √39.",
+      "**Area** = ½ ab sin C, using two sides and the angle between them. With sides 6 and 8 and an included angle of 30°: ½ × 6 × 8 × 1/2 = 12.",
+      "**Choosing:** a matching pair of side and opposite angle: sine rule. Two sides and the included angle, or three sides: cosine rule."
+     ],
+     "keyPoints": [
+      "Matching pair: sine rule. Two sides and the angle between them: cosine rule.",
+      "Area = ½ ab sin C."
+     ],
+     "example": {
+      "problem": "In triangle PQR, p = 7, q = 8 and r = 9. Find cos P.",
+      "steps": [
+       "Cosine rule: p² = q² + r² − 2qr cos P.",
+       "49 = 64 + 81 − 144 cos P, so 144 cos P = 96.",
+       "cos P = 96/144 = 2/3."
+      ],
+      "answer": "2/3"
+     },
+     "exercises": [
+      {
+       "prompt": "In triangle ABC, A = 30°, B = 45° and a = 5 cm. Find b.",
+       "options": [
+        "5/√2 cm",
+        "5√3 cm",
+        "5√2 cm",
+        "10 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "b = a sin B ÷ sin A = 5 × (√2/2) ÷ (1/2) = 5√2."
+      },
+      {
+       "prompt": "Two sides of a triangle are 5 cm and 7 cm and the angle between them is 60°. Find the square of the third side.",
+       "options": [
+        "39",
+        "74",
+        "109",
+        "12"
+       ],
+       "correctIndex": 0,
+       "explanation": "a² = 25 + 49 − 2(5)(7)cos 60° = 74 − 35 = 39."
+      },
+      {
+       "prompt": "Find the area of a triangle with sides 6 cm and 8 cm and an included angle of 30°.",
+       "options": [
+        "24 cm²",
+        "12 cm²",
+        "48 cm²",
+        "6 cm²"
+       ],
+       "correctIndex": 1,
+       "explanation": "½ × 6 × 8 × sin 30° = 24 × 1/2 = 12."
+      }
+     ]
+    },
+    {
+     "id": "quadrants",
+     "title": "Angles beyond 90°",
+     "body": [
+      "For angles from 90° to 360°, find the **acute reference angle** and then decide the sign. **ASTC** (“All Students Take Cake”) tells you which ratio is positive in each quadrant: 1st all, 2nd sin, 3rd tan, 4th cos.",
+      "sin 150°: in the 2nd quadrant sin is positive, reference angle 180° − 150° = 30°. So sin 150° = sin 30° = 1/2. cos 120°: in the 2nd quadrant cos is negative, reference angle 60°, so cos 120° = −1/2. tan 135° = −tan 45° = −1.",
+      "**Solving sin θ = 1/2 for 0° ≤ θ ≤ 360°:** the reference angle is 30°. Sine is positive in the 1st and 2nd quadrants, so θ = 30° or 150°.",
+      "**Quick formulas:** sin(180° − θ) = sin θ, cos(180° − θ) = −cos θ, tan(180° − θ) = −tan θ."
+     ],
+     "keyPoints": [
+      "Find the reference angle, then use ASTC for the sign.",
+      "sin(180° − θ) = sin θ and cos(180° − θ) = −cos θ."
+     ],
+     "figure": {
+      "file": "jmth-astc.svg",
+      "alt": "A coordinate cross divided into four quadrants showing that all ratios are positive in the first, sine in the second, tangent in the third and cosine in the fourth.",
+      "caption": "All Students Take Cake: A, S, T, C."
+     },
+     "exercises": [
+      {
+       "prompt": "Find sin 150°.",
+       "options": [
+        "−1/2",
+        "√3/2",
+        "−√3/2",
+        "1/2"
+       ],
+       "correctIndex": 3,
+       "explanation": "Reference angle 30°, and sine is positive in the 2nd quadrant."
+      },
+      {
+       "prompt": "Find cos 120°.",
+       "options": [
+        "−1/2",
+        "1/2",
+        "−√3/2",
+        "√3/2"
+       ],
+       "correctIndex": 0,
+       "explanation": "Reference angle 60°, and cosine is negative in the 2nd quadrant."
+      },
+      {
+       "prompt": "Solve sin θ = 1/2 for 0° ≤ θ ≤ 360°.",
+       "options": [
+        "30° or 330°",
+        "60° or 120°",
+        "30° or 150°",
+        "150° or 210°"
+       ],
+       "correctIndex": 2,
+       "explanation": "The reference angle is 30°. Sine is positive in the 1st and 2nd quadrants."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-interest",
+   "intro": "Money questions: simple interest, profit and loss, discount and compound interest. The formulas are short. The marks are lost when students mix up the base of the percentage.",
+   "keyFormula": "I = PRT/100   |   Profit % = profit/cost price × 100   |   A = P(1 + R/100)ⁿ",
+   "sections": [
+    {
+     "id": "simple",
+     "title": "Simple interest",
+     "body": [
+      "**I = PRT/100**, where P is the money borrowed or saved (principal), R is the rate per year in %, and T is the time in years. The **amount** is A = P + I.",
+      "P = ₦5 000, R = 8%, T = 3 years: I = 5000 × 8 × 3/100 = ₦1 200. The amount is ₦6 200.",
+      "Rearrange to find the missing quantity. If I = ₦360 on P = ₦1 500 over 3 years, R = 100I/PT = 36000/4500 = 8%.",
+      "Check the time unit. If T is given in months, divide by 12. 6 months is 0.5 years."
+     ],
+     "keyPoints": [
+      "I = PRT/100. Amount = P + I.",
+      "Time must be in years."
+     ],
+     "exercises": [
+      {
+       "prompt": "Find the simple interest on ₦5 000 for 3 years at 8% per annum.",
+       "options": [
+        "₦400",
+        "₦1 500",
+        "₦6 200",
+        "₦1 200"
+       ],
+       "correctIndex": 3,
+       "explanation": "I = 5000 × 8 × 3/100 = 1200. (₦6 200 is the amount, not the interest.)"
+      },
+      {
+       "prompt": "Simple interest of ₦360 is earned on ₦1 500 in 3 years. Find the rate per annum.",
+       "options": [
+        "12%",
+        "8%",
+        "6%",
+        "24%"
+       ],
+       "correctIndex": 1,
+       "explanation": "R = 100 × 360 ÷ (1500 × 3) = 8."
+      },
+      {
+       "prompt": "At what time will ₦2 000 amount to ₦2 600 at 5% simple interest per annum?",
+       "options": [
+        "3 years",
+        "5 years",
+        "6 years",
+        "12 years"
+       ],
+       "correctIndex": 2,
+       "explanation": "I = 600. T = 100 × 600 ÷ (2000 × 5) = 6."
+      }
+     ]
+    },
+    {
+     "id": "profit",
+     "title": "Profit, loss and discount",
+     "body": [
+      "**Profit** = selling price − cost price. **Loss** = cost price − selling price. The percentage is almost always on the **cost price**: Profit % = (profit ÷ cost price) × 100.",
+      "Bought for ₦400, sold for ₦500: profit ₦100, so profit % = 100/400 × 100 = 25%.",
+      "**Finding the selling price:** SP = cost price × (100 + profit %)/100. A 20% profit on ₦250 gives SP = 250 × 1.2 = ₦300. For a loss of 20%, multiply by 0.8.",
+      "**Discount** is a reduction on the marked (list) price. A 15% discount on ₦800 gives 800 × 0.85 = ₦680.",
+      "**Finding the cost price:** if an item sold at a 25% profit for ₦500, then 125% of CP = 500, so CP = 500/1.25 = ₦400. Do not take 25% off ₦500."
+     ],
+     "keyPoints": [
+      "Profit % and loss % are on the cost price.",
+      "Given SP and the %: divide by 1.25, 1.2, 0.8, and so on to find CP."
+     ],
+     "exercises": [
+      {
+       "prompt": "A trader buys a radio for ₦400 and sells it for ₦500. Find his percentage profit.",
+       "options": [
+        "25%",
+        "20%",
+        "100%",
+        "125%"
+       ],
+       "correctIndex": 0,
+       "explanation": "Profit = 100, and 100/400 × 100 = 25%."
+      },
+      {
+       "prompt": "A shirt costing ₦250 is sold at a 20% profit. Find the selling price.",
+       "options": [
+        "₦270",
+        "₦300",
+        "₦200",
+        "₦350"
+       ],
+       "correctIndex": 1,
+       "explanation": "250 × 1.2 = 300."
+      },
+      {
+       "prompt": "An item sold at a 25% profit for ₦500. What was its cost price?",
+       "options": [
+        "₦375",
+        "₦450",
+        "₦625",
+        "₦400"
+       ],
+       "correctIndex": 3,
+       "explanation": "125% of CP = 500, so CP = 500 ÷ 1.25 = 400."
+      },
+      {
+       "prompt": "A 15% discount is given on a ₦800 bag. Find the price paid.",
+       "options": [
+        "₦680",
+        "₦120",
+        "₦785",
+        "₦920"
+       ],
+       "correctIndex": 0,
+       "explanation": "800 × 0.85 = 680."
+      }
+     ]
+    },
+    {
+     "id": "compound",
+     "title": "Compound interest",
+     "body": [
+      "In compound interest, the interest earns interest. **A = P(1 + R/100)ⁿ**, where n is the number of years.",
+      "₦10 000 at 10% for 2 years: A = 10000 × 1.1² = 10000 × 1.21 = ₦12 100. The compound interest is A − P = ₦2 100. Simple interest would have given only ₦2 000.",
+      "Year by year, the same answer: after year 1, 11 000; after year 2, 11 000 × 1.1 = 12 100.",
+      "**Difference between compound and simple interest** over 2 years = P(R/100)². For ₦10 000 at 10%: 10000 × 0.01 = ₦100. ✓"
+     ],
+     "keyPoints": [
+      "A = P(1 + R/100)ⁿ. Compound interest = A − P."
+     ],
+     "exercises": [
+      {
+       "prompt": "Find the compound interest on ₦10 000 for 2 years at 10% per annum.",
+       "options": [
+        "₦2 000",
+        "₦12 100",
+        "₦2 100",
+        "₦1 100"
+       ],
+       "correctIndex": 2,
+       "explanation": "A = 10000 × 1.1² = 12100. Interest = 12100 − 10000 = 2100."
+      },
+      {
+       "prompt": "₦20 000 is invested at 5% compound interest. Find the amount after 2 years.",
+       "options": [
+        "₦22 000",
+        "₦22 100",
+        "₦2 050",
+        "₦22 050"
+       ],
+       "correctIndex": 3,
+       "explanation": "20000 × 1.05² = 20000 × 1.1025 = 22050."
+      },
+      {
+       "prompt": "Find the difference between compound and simple interest on ₦10 000 for 2 years at 10%.",
+       "options": [
+        "₦200",
+        "₦100",
+        "₦0",
+        "₦1 000"
+       ],
+       "correctIndex": 1,
+       "explanation": "Compound 2 100 − simple 2 000 = 100."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-partial-fractions",
+   "intro": "Partial fractions split one fraction into simpler ones. JAMB asks a few questions on it each year. The method with substitution is quick and almost never fails.",
+   "keyFormula": "(px + q)/[(x − a)(x − b)] = A/(x − a) + B/(x − b)",
+   "sections": [
+    {
+     "id": "method",
+     "title": "The substitution method",
+     "body": [
+      "Split (3x + 5)/[(x + 1)(x + 2)] into A/(x + 1) + B/(x + 2).",
+      "**Step 1:** write the identity and clear the denominators: 3x + 5 = A(x + 2) + B(x + 1).",
+      "**Step 2:** substitute the value that makes one bracket zero. x = −1: 2 = A(1) + 0, so A = 2. x = −2: −1 = 0 + B(−1), so B = 1.",
+      "**Step 3:** write the answer: 2/(x + 1) + 1/(x + 2). Check with x = 0: the original gives 5/2; the new form gives 2 + 1/2 = 5/2 ✓.",
+      "The top must be one degree lower than the bottom. If it is not (an “improper” fraction), divide first."
+     ],
+     "keyPoints": [
+      "Clear denominators, then substitute the roots of the brackets.",
+      "Check with an easy value like x = 0."
+     ],
+     "example": {
+      "problem": "Find A and B if (x + 7)/[(x − 1)(x + 3)] = A/(x − 1) + B/(x + 3).",
+      "steps": [
+       "x + 7 = A(x + 3) + B(x − 1).",
+       "x = 1: 8 = 4A, so A = 2. x = −3: 4 = −4B, so B = −1."
+      ],
+      "answer": "A = 2 and B = −1"
+     },
+     "exercises": [
+      {
+       "prompt": "Express 5/[(x − 1)(x + 4)] in partial fractions.",
+       "options": [
+        "1/(x − 1) + 1/(x + 4)",
+        "5/(x − 1) − 5/(x + 4)",
+        "1/(x − 1) − 1/(x + 4)",
+        "1/(x + 4) − 1/(x − 1)"
+       ],
+       "correctIndex": 2,
+       "explanation": "5 = A(x + 4) + B(x − 1). x = 1: 5 = 5A, so A = 1. x = −4: 5 = −5B, so B = −1."
+      },
+      {
+       "prompt": "In (3x + 5)/[(x + 1)(x + 2)] = A/(x + 1) + B/(x + 2), find A.",
+       "options": [
+        "2",
+        "1",
+        "−1",
+        "5"
+       ],
+       "correctIndex": 0,
+       "explanation": "x = −1: 3(−1) + 5 = 2 = A(−1 + 2), so A = 2."
+      },
+      {
+       "prompt": "Express 1/[x(x − 1)] in partial fractions.",
+       "options": [
+        "1/x − 1/(x − 1)",
+        "1/(x − 1) − 1/x",
+        "1/x + 1/(x − 1)",
+        "x/(x − 1) − 1"
+       ],
+       "correctIndex": 1,
+       "explanation": "1 = A(x − 1) + Bx. x = 0: A = −1. x = 1: B = 1."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-subject-formula",
+   "intro": "Changing the subject means rearranging a formula so a different letter stands alone. It is the same as solving an equation, with letters instead of numbers. Undo operations in the reverse order.",
+   "keyFormula": "Do the same to both sides. Undo + and − first, then × and ÷, then powers and roots.",
+   "sections": [
+    {
+     "id": "steps",
+     "title": "Making a letter the subject",
+     "body": [
+      "**Plan:** get every term with the wanted letter on one side, everything else on the other. If the wanted letter appears more than once, **factorise** it out.",
+      "v² = u² + 2as, make s the subject: 2as = v² − u², so s = (v² − u²)/(2a).",
+      "A = πr², make r the subject: r² = A/π, so r = √(A/π).",
+      "**Fractions:** y = (2x + 1)/(x − 3). Multiply: y(x − 3) = 2x + 1. Expand: xy − 3y = 2x + 1. Collect x terms: xy − 2x = 1 + 3y. Factorise: x(y − 2) = 1 + 3y. So x = (1 + 3y)/(y − 2).",
+      "**Roots and powers:** T = 2π√(l/g). Divide by 2π: T/2π = √(l/g). Square both sides: T²/4π² = l/g. So l = gT²/(4π²)."
+     ],
+     "keyPoints": [
+      "Undo operations in reverse order.",
+      "Letter appears twice: collect and factorise."
+     ],
+     "exercises": [
+      {
+       "prompt": "Make s the subject of v² = u² + 2as.",
+       "options": [
+        "s = v² − u² − 2a",
+        "s = (v − u)²/2a",
+        "s = (v² + u²)/2a",
+        "s = (v² − u²)/(2a)"
+       ],
+       "correctIndex": 3,
+       "explanation": "Subtract u²: 2as = v² − u². Divide by 2a."
+      },
+      {
+       "prompt": "Make x the subject of y = (2x + 1)/(x − 3).",
+       "options": [
+        "x = (1 + 3y)/(y − 2)",
+        "x = (1 − 3y)/(y − 2)",
+        "x = (y − 1)/3",
+        "x = (1 + 3y)/(y + 2)"
+       ],
+       "correctIndex": 0,
+       "explanation": "y(x − 3) = 2x + 1, xy − 3y = 2x + 1, xy − 2x = 1 + 3y, x(y − 2) = 1 + 3y."
+      },
+      {
+       "prompt": "Make r the subject of A = πr².",
+       "options": [
+        "r = A/(2π)",
+        "r = A/π²",
+        "r = √(A/π)",
+        "r = √A/π"
+       ],
+       "correctIndex": 2,
+       "explanation": "Divide by π, then take the square root."
+      },
+      {
+       "prompt": "Make l the subject of T = 2π√(l/g).",
+       "options": [
+        "l = gT²/(2π)",
+        "l = T²/(4π²g)",
+        "l = 4π²g/T²",
+        "l = gT²/(4π²)"
+       ],
+       "correctIndex": 3,
+       "explanation": "Divide by 2π and square: T²/(4π²) = l/g. Multiply by g."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-ratio",
+   "intro": "Ratio, proportion and percentages appear in everyday word problems: sharing money, mixing, scaling, discounts and changes. Slow, careful setting-out earns these marks.",
+   "keyFormula": "Share in ratio: total ÷ sum of parts × each part   |   % change = change ÷ original × 100",
+   "sections": [
+    {
+     "id": "ratio",
+     "title": "Ratio and sharing",
+     "body": [
+      "A ratio compares quantities in the same units. Simplify like a fraction: 12 : 18 = 2 : 3.",
+      "**Sharing in a ratio:** add the parts, divide the total by that sum to get the value of one part, then multiply. Share ₦120 in the ratio 2 : 3 : 7. The parts total 12 and one part is 10, so the shares are ₦20, ₦30 and ₦70.",
+      "**Combining ratios:** if a : b = 2 : 3 and b : c = 4 : 5, make the b’s equal. Multiply the first by 4 and the second by 3: a : b = 8 : 12 and b : c = 12 : 15. So a : b : c = 8 : 12 : 15.",
+      "**Proportion:** more workers means less time (inverse). 5 workers finish a job in 12 days, so 60 worker-days are needed. 10 workers take 6 days. More items cost more money (direct). 4 books for ₦600 means 7 books cost 7 × 150 = ₦1 050."
+     ],
+     "keyPoints": [
+      "Add the parts first when sharing.",
+      "Make the common term equal to combine ratios."
+     ],
+     "exercises": [
+      {
+       "prompt": "Share ₦120 in the ratio 2 : 3 : 7. What is the largest share?",
+       "options": [
+        "₦30",
+        "₦70",
+        "₦20",
+        "₦84"
+       ],
+       "correctIndex": 1,
+       "explanation": "The parts total 12 and each part is ₦10. The largest share is 7 × 10 = 70."
+      },
+      {
+       "prompt": "If a : b = 2 : 3 and b : c = 4 : 5, find a : b : c.",
+       "options": [
+        "2 : 3 : 5",
+        "6 : 12 : 15",
+        "8 : 12 : 15",
+        "8 : 12 : 5"
+       ],
+       "correctIndex": 2,
+       "explanation": "Make b equal to 12 in both: 8 : 12 and 12 : 15."
+      },
+      {
+       "prompt": "5 workers can do a job in 12 days. How long will 10 workers take?",
+       "options": [
+        "6 days",
+        "24 days",
+        "12 days",
+        "60 days"
+       ],
+       "correctIndex": 0,
+       "explanation": "More workers means fewer days: 5 × 12 ÷ 10 = 6."
+      }
+     ]
+    },
+    {
+     "id": "percent",
+     "title": "Percentages",
+     "body": [
+      "**Percentage of a quantity:** 20% of 250 = 0.2 × 250 = 50. **One quantity as a percentage of another:** 30 out of 120 = 30/120 × 100 = 25%.",
+      "**Percentage change** = (change ÷ original) × 100. From ₦400 to ₦500 is a 25% increase. From ₦500 down to ₦400 is a 20% decrease. The base is always the **original** value.",
+      "**Finding the original:** if a price after a 20% increase is ₦360, then 120% of the original = 360, so the original = 360 ÷ 1.2 = ₦300.",
+      "**Repeated change:** an increase of 10% followed by a decrease of 10% is not a return to the start. 100 × 1.1 × 0.9 = 99, so it is a 1% decrease overall."
+     ],
+     "keyPoints": [
+      "Percentage change uses the original value as the base.",
+      "Find the original by dividing by 1.2, 0.8, and so on."
+     ],
+     "exercises": [
+      {
+       "prompt": "A price rises from ₦400 to ₦500. Find the percentage increase.",
+       "options": [
+        "20%",
+        "25%",
+        "100%",
+        "10%"
+       ],
+       "correctIndex": 1,
+       "explanation": "Change = 100. 100/400 × 100 = 25%."
+      },
+      {
+       "prompt": "A price after a 20% increase is ₦360. What was the original price?",
+       "options": [
+        "₦288",
+        "₦432",
+        "₦320",
+        "₦300"
+       ],
+       "correctIndex": 3,
+       "explanation": "360 ÷ 1.2 = 300."
+      },
+      {
+       "prompt": "A price is increased by 10% and then decreased by 10%. The overall change is",
+       "options": [
+        "a 1% decrease",
+        "no change",
+        "a 1% increase",
+        "a 10% decrease"
+       ],
+       "correctIndex": 0,
+       "explanation": "1.1 × 0.9 = 0.99, which is a 1% decrease."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-linear-eq",
+   "intro": "Simultaneous equations have two unknowns and two equations. JAMB tests the elimination method for two linear equations, and the substitution method when one equation is a curve, as well as word problems.",
+   "keyFormula": "Eliminate one unknown by adding or subtracting, or substitute one equation into the other",
+   "sections": [
+    {
+     "id": "linear",
+     "title": "Two linear equations",
+     "body": [
+      "**Elimination:** make the coefficients of one letter match, then add or subtract. 2x + y = 7 and x − y = 2. Add the equations: 3x = 9, so x = 3. Substitute: 3 − y = 2, so y = 1.",
+      "If the coefficients do not match, multiply an equation first. 3x + 2y = 12 and x + y = 5: multiply the second by 2 to get 2x + 2y = 10. Subtract: x = 2. Then y = 3.",
+      "**Substitution:** make one letter the subject of one equation, and put that in the other. From y = 2x − 1 and 3x + y = 9: 3x + 2x − 1 = 9, so x = 2 and y = 3.",
+      "**Always check** in the other equation. For x = 3, y = 1: 3 − 1 = 2 ✓."
+     ],
+     "keyPoints": [
+      "Match coefficients, then add or subtract.",
+      "Check your answer in the other equation."
+     ],
+     "exercises": [
+      {
+       "prompt": "Solve 2x + y = 7 and x − y = 2.",
+       "options": [
+        "x = 2, y = 3",
+        "x = 1, y = 3",
+        "x = 3, y = 1",
+        "x = 3, y = −1"
+       ],
+       "correctIndex": 2,
+       "explanation": "Add: 3x = 9, so x = 3. Then y = 7 − 6 = 1."
+      },
+      {
+       "prompt": "Solve 3x + 2y = 12 and x + y = 5.",
+       "options": [
+        "x = 3, y = 2",
+        "x = 4, y = 1",
+        "x = 1, y = 4",
+        "x = 2, y = 3"
+       ],
+       "correctIndex": 3,
+       "explanation": "Double the second equation: 2x + 2y = 10. Subtract from the first: x = 2, and then y = 3."
+      },
+      {
+       "prompt": "The sum of two numbers is 20 and their difference is 4. Find the larger number.",
+       "options": [
+        "16",
+        "12",
+        "10",
+        "8"
+       ],
+       "correctIndex": 1,
+       "explanation": "x + y = 20 and x − y = 4. Add: 2x = 24, so x = 12."
+      }
+     ]
+    },
+    {
+     "id": "nonlinear",
+     "title": "One linear and one non-linear equation",
+     "body": [
+      "**Method:** substitute the linear equation into the other one. Solve the resulting quadratic. Each solution has a matching value for the other letter, so you will usually get two pairs.",
+      "Solve y = x + 1 and x² + y² = 25. Substitute: x² + (x + 1)² = 25, so 2x² + 2x + 1 = 25, so x² + x − 12 = 0 and (x − 3)(x + 4) = 0. So x = 3 or x = −4.",
+      "Now find y from y = x + 1: x = 3 gives y = 4, and x = −4 gives y = −3. The solutions are (3, 4) and (−4, −3).",
+      "Geometrically, a line cuts a circle in at most two points, and those are the two solutions."
+     ],
+     "keyPoints": [
+      "Substitute the linear equation into the other one.",
+      "Match each x with its y."
+     ],
+     "exercises": [
+      {
+       "prompt": "Solve y = x + 1 and x² + y² = 25. Which pair is a solution?",
+       "options": [
+        "(4, 5)",
+        "(3, −4)",
+        "(3, 4)",
+        "(5, 6)"
+       ],
+       "correctIndex": 2,
+       "explanation": "x = 3 gives y = 4 and 9 + 16 = 25 ✓. The other solution is (−4, −3)."
+      },
+      {
+       "prompt": "Solve y = 2x and x² + y = 8. How many pairs of solutions are there?",
+       "options": [
+        "2",
+        "1",
+        "0",
+        "4"
+       ],
+       "correctIndex": 0,
+       "explanation": "x² + 2x − 8 = 0 gives (x + 4)(x − 2) = 0. So x = 2 or x = −4, with y = 4 or y = −8."
+      },
+      {
+       "prompt": "Solve x + y = 5 and xy = 6. What is the sum of the two possible values of x?",
+       "options": [
+        "6",
+        "5",
+        "1",
+        "−5"
+       ],
+       "correctIndex": 1,
+       "explanation": "x(5 − x) = 6 gives x² − 5x + 6 = 0. The roots are 2 and 3, and 2 + 3 = 5."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-matrices",
+   "intro": "A matrix is a rectangle of numbers. JAMB uses 2 × 2 matrices: addition, multiplication, the determinant, the inverse, and solving simultaneous equations. In this lesson a matrix is written as [a b; c d], with the semicolon separating the rows, so the first row is a b and the second row is c d.",
+   "keyFormula": "det [a b; c d] = ad − bc   |   inverse = 1/(ad − bc) × [d −b; −c a]",
+   "sections": [
+    {
+     "id": "ops",
+     "title": "Adding and multiplying matrices",
+     "body": [
+      "**Add or subtract** matrices of the same size by adding the matching entries. [1 2; 3 4] + [0 1; 1 0] = [1 3; 4 4]. A number multiplies every entry: 2[1 2; 3 4] = [2 4; 6 8].",
+      "**Multiply** by going **across a row** of the first matrix and **down a column** of the second, multiplying pairs and adding. For [1 2; 3 4] × [0 1; 1 0]:",
+      "| Entry | Working | Result |",
+      "| top left | 1×0 + 2×1 | 2 |",
+      "| top right | 1×1 + 2×0 | 1 |",
+      "| bottom left | 3×0 + 4×1 | 4 |",
+      "| bottom right | 3×1 + 4×0 | 3 |",
+      "So the product is [2 1; 4 3]. **Order matters:** in general AB is not the same as BA. A product exists only if the number of columns of the first equals the number of rows of the second."
+     ],
+     "keyPoints": [
+      "Multiply row by column, then add.",
+      "AB is not the same as BA in general."
+     ],
+     "exercises": [
+      {
+       "prompt": "Find [1 2; 3 4] + [0 1; 1 0].",
+       "options": [
+        "[1 3; 4 4]",
+        "[0 2; 3 0]",
+        "[1 2; 4 4]",
+        "[1 3; 3 4]"
+       ],
+       "correctIndex": 0,
+       "explanation": "Add matching entries: 1 + 0, 2 + 1, 3 + 1, 4 + 0."
+      },
+      {
+       "prompt": "Find [1 2; 3 4] × [0 1; 1 0].",
+       "options": [
+        "[0 2; 3 0]",
+        "[1 3; 4 4]",
+        "[2 1; 4 3]",
+        "[4 3; 2 1]"
+       ],
+       "correctIndex": 2,
+       "explanation": "Row 1 × column 1: 1×0 + 2×1 = 2. Row 1 × column 2: 1×1 + 2×0 = 1. Row 2 gives 4 and 3."
+      },
+      {
+       "prompt": "Find 3[2 0; 1 4].",
+       "options": [
+        "[5 3; 4 7]",
+        "[6 0; 1 4]",
+        "[6 3; 0 12]",
+        "[6 0; 3 12]"
+       ],
+       "correctIndex": 3,
+       "explanation": "Multiply every entry by 3."
+      }
+     ]
+    },
+    {
+     "id": "inverse",
+     "title": "Determinant, inverse and equations",
+     "body": [
+      "**Determinant** of [a b; c d] is ad − bc. For [2 1; 3 4]: 2×4 − 1×3 = 5. If the determinant is 0 the matrix is **singular**: it has no inverse.",
+      "**Inverse:** swap a and d, change the signs of b and c, and divide by the determinant. The inverse of [2 1; 3 4] is 1/5 × [4 −1; −3 2]. Check: the matrix times its inverse is the identity [1 0; 0 1].",
+      "**Singular matrix:** [2 4; 1 k] has determinant 2k − 4. It is singular when 2k − 4 = 0, so k = 2.",
+      "**Solving equations:** 2x + y = 5 and x + y = 3 is [2 1; 1 1] × [x; y] = [5; 3]. The determinant is 2 − 1 = 1, and the inverse is [1 −1; −1 2]. Then [x; y] = [1 −1; −1 2] × [5; 3] = [2; 1]. So x = 2 and y = 1."
+     ],
+     "keyPoints": [
+      "det = ad − bc. Inverse: swap a and d, change signs of b and c, divide by det.",
+      "Singular means det = 0."
+     ],
+     "example": {
+      "problem": "Find the inverse of [3 1; 5 2].",
+      "steps": [
+       "det = 3×2 − 1×5 = 1.",
+       "Swap the 3 and 2, change the signs of 1 and 5: [2 −1; −5 3].",
+       "Divide by 1."
+      ],
+      "answer": "[2 −1; −5 3]"
+     },
+     "exercises": [
+      {
+       "prompt": "Find the determinant of [2 1; 3 4].",
+       "options": [
+        "11",
+        "5",
+        "−5",
+        "8"
+       ],
+       "correctIndex": 1,
+       "explanation": "2 × 4 − 1 × 3 = 8 − 3 = 5."
+      },
+      {
+       "prompt": "For what value of k is [2 4; 1 k] singular?",
+       "options": [
+        "k = 4",
+        "k = 0",
+        "k = 2",
+        "k = 1/2"
+       ],
+       "correctIndex": 2,
+       "explanation": "The determinant is 2k − 4. Set it to 0, so k = 2."
+      },
+      {
+       "prompt": "The inverse of [2 1; 1 1] is",
+       "options": [
+        "[1 −1; −1 2]",
+        "[1 1; 1 2]",
+        "[−1 1; 1 −2]",
+        "[2 −1; −1 1]"
+       ],
+       "correctIndex": 0,
+       "explanation": "The determinant is 1. Swap 2 and 1, and change the signs of the other two entries."
+      },
+      {
+       "prompt": "Use matrices to solve 2x + y = 5 and x + y = 3. Find x.",
+       "options": [
+        "1",
+        "2",
+        "3",
+        "−1"
+       ],
+       "correctIndex": 1,
+       "explanation": "[x; y] = [1 −1; −1 2] × [5; 3] = [5 − 3; −5 + 6] = [2; 1]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-limits",
+   "intro": "A limit asks what value an expression approaches as x gets close to a number. JAMB asks only a few of these, but the method is short: substitute, and if you get 0/0, factorise and cancel.",
+   "keyFormula": "lim (x → a) f(x): substitute a. If 0/0, factorise and cancel.",
+   "sections": [
+    {
+     "id": "finite",
+     "title": "Limits at a number",
+     "body": [
+      "**Step 1:** substitute x = a. If you get a number, that is the limit. lim (x → 3) (x² + 1) = 10.",
+      "**Step 2:** if you get **0/0**, the expression is hiding a common factor. Factorise and cancel. lim (x → 2) (x² − 4)/(x − 2): substituting gives 0/0. Factorise: (x − 2)(x + 2)/(x − 2) = x + 2. Now substitute: 4.",
+      "The limit asks what happens **near** x = 2, not at x = 2, which is why cancelling is allowed.",
+      "**Standard limit:** lim (x → 0) sin x / x = 1 (with x in radians)."
+     ],
+     "keyPoints": [
+      "0/0 is not an answer: factorise and cancel, then substitute again."
+     ],
+     "exercises": [
+      {
+       "prompt": "Evaluate lim (x → 2) (x² − 4)/(x − 2).",
+       "options": [
+        "0",
+        "2",
+        "undefined",
+        "4"
+       ],
+       "correctIndex": 3,
+       "explanation": "Factorise the top: (x − 2)(x + 2). Cancel (x − 2), leaving x + 2 = 4."
+      },
+      {
+       "prompt": "Evaluate lim (x → 1) (x² + 2x − 3)/(x − 1).",
+       "options": [
+        "4",
+        "0",
+        "1",
+        "3"
+       ],
+       "correctIndex": 0,
+       "explanation": "(x + 3)(x − 1)/(x − 1) = x + 3, which gives 4."
+      },
+      {
+       "prompt": "Evaluate lim (x → 3) (2x + 1).",
+       "options": [
+        "6",
+        "9",
+        "7",
+        "3"
+       ],
+       "correctIndex": 2,
+       "explanation": "Substitute x = 3: 6 + 1 = 7."
+      }
+     ]
+    },
+    {
+     "id": "infinity",
+     "title": "Limits at infinity and undefined expressions",
+     "body": [
+      "**As x → ∞**, divide every term by the highest power of x. lim (3x + 1)/x = lim (3 + 1/x) = 3, because 1/x → 0. And lim (2x² + 1)/(x² − 3) = lim (2 + 1/x²)/(1 − 3/x²) = 2.",
+      "**Undefined expressions:** a fraction is undefined when its denominator is 0, a square root when the number under it is negative, and a log when its input is 0 or negative.",
+      "1/(x − 3) is undefined at x = 3. (x + 2)/(x² − 4) is undefined at x = 2 and x = −2, because x² − 4 = (x − 2)(x + 2). The expression √(x − 1) is defined only when x ≥ 1."
+     ],
+     "keyPoints": [
+      "At infinity: divide by the highest power of x.",
+      "Undefined: denominator zero, negative under a root, log of zero or less."
+     ],
+     "exercises": [
+      {
+       "prompt": "Evaluate lim (x → ∞) (3x + 1)/x.",
+       "options": [
+        "∞",
+        "1",
+        "0",
+        "3"
+       ],
+       "correctIndex": 3,
+       "explanation": "Divide by x: 3 + 1/x, which approaches 3."
+      },
+      {
+       "prompt": "For which values of x is (x + 2)/(x² − 4) undefined?",
+       "options": [
+        "x = 2 only",
+        "x = 2 and x = −2",
+        "x = −2 only",
+        "x = 4"
+       ],
+       "correctIndex": 1,
+       "explanation": "The denominator x² − 4 = (x − 2)(x + 2) is zero at 2 and −2."
+      },
+      {
+       "prompt": "Evaluate lim (x → ∞) (2x² + 1)/(x² − 3).",
+       "options": [
+        "0",
+        "1",
+        "2",
+        "∞"
+       ],
+       "correctIndex": 2,
+       "explanation": "Divide by x²: (2 + 1/x²)/(1 − 3/x²), which approaches 2."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-differentiation",
+   "intro": "Differentiation finds the gradient (slope) of a curve at any point and how fast one quantity changes with another. JAMB asks for derivatives, gradients, tangents and turning points. There is one rule to learn and a few applications of it.",
+   "keyFormula": "d/dx (xⁿ) = n xⁿ⁻¹   |   d/dx (sin x) = cos x   |   d/dx (cos x) = −sin x",
+   "sections": [
+    {
+     "id": "rules",
+     "title": "The rules of differentiation",
+     "body": [
+      "**Power rule:** bring the power down in front and reduce the power by 1. d/dx (x⁵) = 5x⁴. A constant disappears: d/dx (7) = 0. d/dx (3x) = 3.",
+      "Differentiate **term by term**. y = 3x² − 5x + 2 gives dy/dx = 6x − 5.",
+      "Rewrite roots and fractions as powers first. y = √x = x^(1/2) gives dy/dx = (1/2)x^(−1/2). And y = 1/x² = x⁻² gives dy/dx = −2x⁻³ = −2/x³.",
+      "**Chain rule** (for a bracket raised to a power): d/dx (2x + 1)³ = 3(2x + 1)² × 2 = 6(2x + 1)². Differentiate the outside, then multiply by the derivative of the inside.",
+      "**Product:** multiply out first if you can. y = x²(x + 1) = x³ + x² gives dy/dx = 3x² + 2x.",
+      "**Trigonometric:** d/dx (sin x) = cos x, d/dx (cos x) = −sin x. And d/dx (sin 2x) = 2 cos 2x."
+     ],
+     "keyPoints": [
+      "Bring the power down, reduce the power by 1.",
+      "Chain rule: outside, then multiply by the derivative of the inside."
+     ],
+     "exercises": [
+      {
+       "prompt": "Differentiate y = 3x² − 5x + 2.",
+       "options": [
+        "6x − 5",
+        "6x² − 5x",
+        "3x − 5",
+        "6x − 5x + 2"
+       ],
+       "correctIndex": 0,
+       "explanation": "Differentiate each term: 6x, −5 and 0."
+      },
+      {
+       "prompt": "Differentiate y = (2x + 1)³.",
+       "options": [
+        "3(2x + 1)²",
+        "6(2x + 1)²",
+        "(2x + 1)²",
+        "6(2x + 1)"
+       ],
+       "correctIndex": 1,
+       "explanation": "Chain rule: 3(2x + 1)² × 2."
+      },
+      {
+       "prompt": "Differentiate y = x²(x + 1).",
+       "options": [
+        "2x",
+        "x³ + x²",
+        "3x + 2",
+        "3x² + 2x"
+       ],
+       "correctIndex": 3,
+       "explanation": "Expand to x³ + x², then differentiate each term."
+      },
+      {
+       "prompt": "Differentiate y = 1/x².",
+       "options": [
+        "−2/x³",
+        "2/x³",
+        "−1/x",
+        "1/(2x)"
+       ],
+       "correctIndex": 0,
+       "explanation": "y = x⁻², so dy/dx = −2x⁻³ = −2/x³."
+      }
+     ]
+    },
+    {
+     "id": "apps",
+     "title": "Gradient, tangents and turning points",
+     "body": [
+      "**Gradient at a point:** differentiate, then substitute x. For y = 3x² − 5x + 2, the gradient at x = 2 is 6(2) − 5 = 7.",
+      "**Tangent:** find the point on the curve, find the gradient there, and use y − y₁ = m(x − x₁). For y = x² at x = 1: the point is (1, 1) and the gradient is 2. So y − 1 = 2(x − 1), which gives y = 2x − 1.",
+      "**Turning (stationary) points:** set dy/dx = 0. Then test with the **second derivative**: positive means a minimum, negative means a maximum. For y = x³ − 3x: dy/dx = 3x² − 3 = 0 gives x = ±1. The second derivative is 6x. At x = 1 it is 6 (minimum). At x = −1 it is −6 (maximum).",
+      "**Rates of change:** if the area of a circle is A = πr², then dA/dr = 2πr. This says the area grows by about 2πr for each small increase in the radius."
+     ],
+     "keyPoints": [
+      "Stationary point: dy/dx = 0.",
+      "Second derivative positive: minimum. Negative: maximum."
+     ],
+     "example": {
+      "problem": "A curve has equation y = x³ − 3x² + 2. Find the coordinates of its turning points.",
+      "steps": [
+       "dy/dx = 3x² − 6x = 3x(x − 2) = 0, so x = 0 or x = 2.",
+       "At x = 0: y = 2. At x = 2: y = 8 − 12 + 2 = −2."
+      ],
+      "answer": "(0, 2) and (2, −2)"
+     },
+     "exercises": [
+      {
+       "prompt": "Find the gradient of y = 3x² − 5x + 2 at x = 2.",
+       "options": [
+        "5",
+        "12",
+        "7",
+        "2"
+       ],
+       "correctIndex": 2,
+       "explanation": "dy/dx = 6x − 5. At x = 2 this is 7."
+      },
+      {
+       "prompt": "Find the equation of the tangent to y = x² at the point (1, 1).",
+       "options": [
+        "y = x",
+        "y = 2x + 1",
+        "y = x² − 1",
+        "y = 2x − 1"
+       ],
+       "correctIndex": 3,
+       "explanation": "The gradient is 2x = 2 at x = 1. y − 1 = 2(x − 1) gives y = 2x − 1."
+      },
+      {
+       "prompt": "Find the x-values of the stationary points of y = x³ − 3x.",
+       "options": [
+        "x = 3 and x = 0",
+        "x = 1 and x = −1",
+        "x = 0 only",
+        "x = 3 and x = −3"
+       ],
+       "correctIndex": 1,
+       "explanation": "dy/dx = 3x² − 3 = 0 gives x² = 1."
+      },
+      {
+       "prompt": "Find the minimum value of y = x² − 4x + 7.",
+       "options": [
+        "7",
+        "2",
+        "3",
+        "−4"
+       ],
+       "correctIndex": 2,
+       "explanation": "dy/dx = 2x − 4 = 0 gives x = 2. Then y = 4 − 8 + 7 = 3, and the second derivative is 2 > 0 so it is a minimum."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-integration",
+   "intro": "Integration is the reverse of differentiation. JAMB asks for simple integrals, definite integrals and the area under a curve. Remember to add the constant for an indefinite integral.",
+   "keyFormula": "∫ xⁿ dx = xⁿ⁺¹/(n + 1) + c   |   ∫ from a to b of f(x) dx = F(b) − F(a)",
+   "sections": [
+    {
+     "id": "basic",
+     "title": "Integrating powers",
+     "body": [
+      "**Power rule:** add 1 to the power, then divide by the new power. ∫ x³ dx = x⁴/4 + c. ∫ 2x dx = x² + c. ∫ 5 dx = 5x + c. The rule works for every n except −1.",
+      "**Constant c:** since the derivative of any constant is 0, every indefinite integral has + c.",
+      "∫ (2x + 1) dx = x² + x + c. ∫ 1/x² dx = ∫ x⁻² dx = x⁻¹/(−1) + c = −1/x + c.",
+      "**Trigonometric:** ∫ cos x dx = sin x + c and ∫ sin x dx = −cos x + c.",
+      "**Finding a curve:** if dy/dx = 2x and the curve passes through (1, 3), then y = x² + c. Substitute: 3 = 1 + c, so c = 2 and y = x² + 2."
+     ],
+     "keyPoints": [
+      "Add 1 to the power, divide by the new power, add c.",
+      "Check by differentiating your answer."
+     ],
+     "exercises": [
+      {
+       "prompt": "Find ∫ (2x + 1) dx.",
+       "options": [
+        "x² + x + c",
+        "2x² + x + c",
+        "x² + c",
+        "2 + c"
+       ],
+       "correctIndex": 0,
+       "explanation": "∫ 2x dx = x² and ∫ 1 dx = x."
+      },
+      {
+       "prompt": "Find ∫ x³ dx.",
+       "options": [
+        "3x² + c",
+        "x⁴/4 + c",
+        "x⁴ + c",
+        "x⁴/3 + c"
+       ],
+       "correctIndex": 1,
+       "explanation": "Add 1 to the power to get 4, then divide by 4."
+      },
+      {
+       "prompt": "The gradient of a curve is dy/dx = 2x and it passes through (1, 3). Find its equation.",
+       "options": [
+        "y = x² + 3",
+        "y = 2x + 1",
+        "y = x² + 1",
+        "y = x² + 2"
+       ],
+       "correctIndex": 3,
+       "explanation": "y = x² + c. 3 = 1 + c gives c = 2."
+      }
+     ]
+    },
+    {
+     "id": "definite",
+     "title": "Definite integrals and area",
+     "body": [
+      "A **definite integral** has limits. Integrate, put in the top limit, put in the bottom limit, and subtract. No constant is needed because it cancels.",
+      "∫ from 0 to 2 of 3x² dx = [x³] from 0 to 2 = 8 − 0 = 8. ∫ from 1 to 2 of 2x dx = [x²] from 1 to 2 = 4 − 1 = 3.",
+      "**Area under a curve** between x = a and x = b is the definite integral of y. The area under y = x² from x = 0 to x = 3 is [x³/3] from 0 to 3 = 9.",
+      "Area is always positive. If the curve is below the x-axis the integral is negative, so take its size."
+     ],
+     "keyPoints": [
+      "Definite integral: F(top) − F(bottom).",
+      "Area under y = f(x) from a to b is the integral of f."
+     ],
+     "example": {
+      "problem": "Find the area under y = 4 − x² from x = 0 to x = 2.",
+      "steps": [
+       "Integrate: 4x − x³/3.",
+       "At x = 2: 8 − 8/3 = 16/3. At x = 0: 0.",
+       "Area = 16/3 square units."
+      ],
+      "answer": "16/3 square units"
+     },
+     "exercises": [
+      {
+       "prompt": "Evaluate the integral of 3x² from 0 to 2.",
+       "options": [
+        "8",
+        "12",
+        "6",
+        "4"
+       ],
+       "correctIndex": 0,
+       "explanation": "[x³] from 0 to 2 = 8 − 0 = 8."
+      },
+      {
+       "prompt": "Find the area under y = x² from x = 0 to x = 3.",
+       "options": [
+        "27",
+        "3",
+        "9",
+        "18"
+       ],
+       "correctIndex": 2,
+       "explanation": "[x³/3] from 0 to 3 = 27/3 = 9."
+      },
+      {
+       "prompt": "Evaluate the integral of 2x from 1 to 2.",
+       "options": [
+        "4",
+        "1",
+        "2",
+        "3"
+       ],
+       "correctIndex": 3,
+       "explanation": "[x²] from 1 to 2 = 4 − 1 = 3."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-statistics",
+   "intro": "Statistics summarises data. JAMB asks for averages, grouped data, cumulative frequency, pie charts and the spread (range and standard deviation). Many marks come from reading a frequency table carefully.",
+   "keyFormula": "Mean = Σfx ÷ Σf   |   Variance = Σf(x − mean)² ÷ Σf   |   Standard deviation = √variance",
+   "sections": [
+    {
+     "id": "averages",
+     "title": "Mean, median, mode and range",
+     "body": [
+      "**Mean** = total ÷ number of values. **Median** = the middle value when the data is in order (for an even number of values, the mean of the two middle ones). **Mode** = the most frequent value. **Range** = largest − smallest.",
+      "Data 2, 3, 3, 4, 8: mean = 20/5 = 4, median = 3, mode = 3, range = 6. For 3, 5, 7, 9 the median is (5 + 7)/2 = 6.",
+      "**Frequency table:** x = 1, 2, 3, 4 with f = 2, 3, 3, 2. Σf = 10. Σfx = 2 + 6 + 9 + 8 = 25. Mean = 25/10 = 2.5.",
+      "**Combined mean:** 5 students with mean 60 and 15 students with mean 80 have totals 300 and 1 200. Combined mean = 1 500/20 = 75. You cannot just average 60 and 80.",
+      "**Effect of changing data:** adding 3 to every value adds 3 to the mean and median but does not change the range or the standard deviation. Multiplying every value by 2 doubles all of them."
+     ],
+     "keyPoints": [
+      "Always put the data in order before finding the median.",
+      "Mean from a table = Σfx ÷ Σf."
+     ],
+     "exercises": [
+      {
+       "prompt": "Find the median of 3, 5, 7, 9.",
+       "options": [
+        "5",
+        "6",
+        "7",
+        "6.5"
+       ],
+       "correctIndex": 1,
+       "explanation": "The middle two values are 5 and 7. Their mean is 6."
+      },
+      {
+       "prompt": "Find the mean of the data x = 1, 2, 3, 4 with frequencies 2, 3, 3, 2.",
+       "options": [
+        "2",
+        "2.8",
+        "2.5",
+        "10"
+       ],
+       "correctIndex": 2,
+       "explanation": "Σfx = 25 and Σf = 10, so the mean is 2.5."
+      },
+      {
+       "prompt": "Five students have a mean mark of 60 and fifteen students have a mean mark of 80. Find the mean mark of all twenty.",
+       "options": [
+        "75",
+        "70",
+        "72",
+        "80"
+       ],
+       "correctIndex": 0,
+       "explanation": "Total = 300 + 1200 = 1500. 1500/20 = 75."
+      },
+      {
+       "prompt": "The mean of a set of numbers is 12. Each number is increased by 3. The new mean is",
+       "options": [
+        "12",
+        "15",
+        "36",
+        "4"
+       ],
+       "correctIndex": 1,
+       "explanation": "Adding 3 to every value adds 3 to the mean."
+      }
+     ]
+    },
+    {
+     "id": "grouped",
+     "title": "Grouped data, charts and spread",
+     "body": [
+      "**Class mark** (midpoint) = (lower boundary + upper boundary) ÷ 2. For the class 10 – 19 (continuous boundaries 9.5 – 19.5) the class mark is 14.5. Use class marks as x in Σfx ÷ Σf.",
+      "**Cumulative frequency:** a running total of frequencies. Plot it against the upper class boundary. For the median, read across from half of the total; for the lower and upper quartiles, from a quarter and three quarters.",
+      "**Pie chart:** angle = (frequency ÷ total) × 360°. A group of 25 out of 100 gets 90°.",
+      "**Standard deviation** measures spread: variance = Σ(x − mean)² ÷ n, and SD = √variance. For 2, 4, 4, 4, 5, 5, 7, 9 the mean is 5. The squared differences are 9, 1, 1, 1, 0, 0, 4, 16, which total 32. The variance is 32/8 = 4 and the SD is 2.",
+      "**Histogram:** with unequal class widths, the **area** of each bar represents the frequency, so the height is frequency density = frequency ÷ class width."
+     ],
+     "keyPoints": [
+      "Class mark = midpoint of the class.",
+      "Variance first, then the square root."
+     ],
+     "exercises": [
+      {
+       "prompt": "In a pie chart of 100 students, 25 chose Biology. What angle represents Biology?",
+       "options": [
+        "25°",
+        "75°",
+        "45°",
+        "90°"
+       ],
+       "correctIndex": 3,
+       "explanation": "25/100 × 360° = 90°."
+      },
+      {
+       "prompt": "Find the standard deviation of 2, 4, 4, 4, 5, 5, 7, 9.",
+       "options": [
+        "2",
+        "4",
+        "5",
+        "√5"
+       ],
+       "correctIndex": 0,
+       "explanation": "The mean is 5. The variance is 32/8 = 4 and the SD is √4 = 2."
+      },
+      {
+       "prompt": "Find the class mark of the class 10 – 19.",
+       "options": [
+        "15",
+        "14",
+        "14.5",
+        "9.5"
+       ],
+       "correctIndex": 2,
+       "explanation": "(9.5 + 19.5)/2 = 14.5 (or (10 + 19)/2 = 14.5)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-plane-geometry",
+   "intro": "Plane geometry covers angles, triangles, polygons, parallel lines and similar shapes. The questions are short. Each one uses a fact you can quote. Write the fact next to your working and the answer follows.",
+   "keyFormula": "Angles in a triangle add up to 180°   |   Interior angles of an n-sided polygon add up to (n − 2) × 180°   |   Exterior angles add up to 360°",
+   "sections": [
+    {
+     "id": "angles",
+     "title": "Angles, triangles and parallel lines",
+     "body": [
+      "**Basic facts:** angles on a straight line add up to 180°. Angles round a point add up to 360°. Vertically opposite angles are equal. The three angles of a triangle add up to 180°.",
+      "**Exterior angle of a triangle** = the sum of the two opposite interior angles. If the interior angles are 50° and 60°, the exterior angle at the third vertex is 110°.",
+      "**Isosceles triangle:** two equal sides, and the angles opposite them (the base angles) are equal. If the apex angle is 40°, each base angle is (180° − 40°)/2 = 70°.",
+      "**Parallel lines cut by a transversal:** corresponding angles are equal (F shape), alternate angles are equal (Z shape), and co-interior angles add up to 180° (C shape).",
+      "**Pythagoras:** in a right-angled triangle, hypotenuse² = sum of the squares of the other two sides. 5, 12, 13 and 3, 4, 5 and 8, 15, 17 are common triples."
+     ],
+     "keyPoints": [
+      "F: corresponding equal. Z: alternate equal. C: co-interior add to 180°.",
+      "Exterior angle = sum of the two opposite interior angles."
+     ],
+     "exercises": [
+      {
+       "prompt": "The angles of a triangle are x, 2x and 3x. Find the largest angle.",
+       "options": [
+        "90°",
+        "60°",
+        "30°",
+        "120°"
+       ],
+       "correctIndex": 0,
+       "explanation": "6x = 180°, so x = 30°. The largest angle is 3x = 90°."
+      },
+      {
+       "prompt": "In an isosceles triangle the apex angle is 40°. Find one base angle.",
+       "options": [
+        "140°",
+        "40°",
+        "70°",
+        "50°"
+       ],
+       "correctIndex": 2,
+       "explanation": "(180° − 40°)/2 = 70°."
+      },
+      {
+       "prompt": "Two interior angles of a triangle are 50° and 60°. Find the exterior angle at the third vertex.",
+       "options": [
+        "70°",
+        "120°",
+        "130°",
+        "110°"
+       ],
+       "correctIndex": 3,
+       "explanation": "The exterior angle equals the sum of the two opposite interior angles: 50° + 60° = 110°."
+      },
+      {
+       "prompt": "Two parallel lines are cut by a transversal. Two co-interior angles are x and 2x. Find x.",
+       "options": [
+        "90°",
+        "60°",
+        "30°",
+        "45°"
+       ],
+       "correctIndex": 1,
+       "explanation": "Co-interior angles add up to 180°. 3x = 180°, so x = 60°."
+      }
+     ]
+    },
+    {
+     "id": "polygons",
+     "title": "Polygons and similar figures",
+     "body": [
+      "**Interior angles of an n-sided polygon** add up to (n − 2) × 180°. A hexagon: 4 × 180° = 720°. **Exterior angles** of any polygon add up to 360°.",
+      "**Regular polygon** (all sides and angles equal): each exterior angle = 360°/n and each interior angle = 180° − exterior. A regular octagon has an exterior angle of 45° and an interior angle of 135°. If an exterior angle is 30°, the polygon has 360/30 = 12 sides.",
+      "**Similar figures** have equal angles and sides in the same ratio k. Lengths scale by k, **areas by k²**, and volumes by k³. If two similar triangles have corresponding sides 3 cm and 6 cm, k = 2, so the area of the larger one is 4 times the smaller one.",
+      "**Congruent** triangles are identical. The tests are SSS, SAS, ASA (or AAS), and RHS for right-angled triangles."
+     ],
+     "keyPoints": [
+      "Interior sum: (n − 2) × 180°. Exterior angle of a regular polygon: 360°/n.",
+      "Lengths scale by k, areas by k², volumes by k³."
+     ],
+     "example": {
+      "problem": "In a right-angled triangle the hypotenuse is 13 cm and one side is 5 cm. Find the other side.",
+      "steps": [
+       "x² + 5² = 13², so x² = 169 − 25 = 144.",
+       "x = 12."
+      ],
+      "answer": "12 cm"
+     },
+     "exercises": [
+      {
+       "prompt": "Find the sum of the interior angles of a hexagon.",
+       "options": [
+        "540°",
+        "360°",
+        "720°",
+        "1080°"
+       ],
+       "correctIndex": 2,
+       "explanation": "(6 − 2) × 180° = 720°."
+      },
+      {
+       "prompt": "Each exterior angle of a regular polygon is 30°. How many sides has it?",
+       "options": [
+        "12",
+        "6",
+        "10",
+        "8"
+       ],
+       "correctIndex": 0,
+       "explanation": "360° ÷ 30° = 12."
+      },
+      {
+       "prompt": "Two similar triangles have corresponding sides of 3 cm and 6 cm. The area of the smaller is 10 cm². Find the area of the larger.",
+       "options": [
+        "20 cm²",
+        "40 cm²",
+        "80 cm²",
+        "30 cm²"
+       ],
+       "correctIndex": 1,
+       "explanation": "k = 2, so the area ratio is 4. 10 × 4 = 40."
+      },
+      {
+       "prompt": "Find each interior angle of a regular octagon.",
+       "options": [
+        "45°",
+        "120°",
+        "150°",
+        "135°"
+       ],
+       "correctIndex": 3,
+       "explanation": "The exterior angle is 360°/8 = 45°, so the interior angle is 180° − 45° = 135°."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-mensuration",
+   "intro": "Mensuration is the measurement of lengths, areas and volumes. JAMB gives π as 22/7 or 3.14 in the question, so use the value it gives you. Learn the formulas for the circle, sector, cylinder, cone and sphere. Many questions need Pythagoras as well.",
+   "keyFormula": "Circle: C = 2πr, A = πr²   |   Cylinder: V = πr²h   |   Cone: V = ⅓πr²h   |   Sphere: V = 4/3 πr³, A = 4πr²",
+   "sections": [
+    {
+     "id": "plane",
+     "title": "Perimeters, areas, arcs and sectors",
+     "body": [
+      "| Shape | Area | Perimeter |",
+      "| Rectangle | l × w | 2(l + w) |",
+      "| Triangle | ½ × base × height | sum of the sides |",
+      "| Parallelogram | base × height | 2(a + b) |",
+      "| Trapezium | ½(a + b)h | sum of the sides |",
+      "| Circle | πr² | 2πr |",
+      "Circle with radius 7 cm (π = 22/7): circumference = 2 × 22/7 × 7 = 44 cm and area = 22/7 × 49 = 154 cm².",
+      "**Arc and sector** use the fraction θ/360 of the circle. Arc length = θ/360 × 2πr. Sector area = θ/360 × πr². For θ = 90° and r = 14: arc = 1/4 × 2 × 22/7 × 14 = 22 cm and sector area = 1/4 × 22/7 × 196 = 154 cm².",
+      "**Perimeter of a sector** = arc length + 2r. Do not forget the two radii.",
+      "To go from area back to radius: A = πr² so r = √(A/π)."
+     ],
+     "keyPoints": [
+      "Arc and sector: take the fraction θ/360 of the circle.",
+      "Perimeter of a sector includes the two radii."
+     ],
+     "exercises": [
+      {
+       "prompt": "Find the area of a circle of radius 7 cm. (π = 22/7)",
+       "options": [
+        "154 cm²",
+        "44 cm²",
+        "22 cm²",
+        "308 cm²"
+       ],
+       "correctIndex": 0,
+       "explanation": "22/7 × 7 × 7 = 154."
+      },
+      {
+       "prompt": "Find the length of an arc of a circle with radius 14 cm and angle 90°. (π = 22/7)",
+       "options": [
+        "44 cm",
+        "11 cm",
+        "22 cm",
+        "88 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "90/360 × 2 × 22/7 × 14 = 1/4 × 88 = 22."
+      },
+      {
+       "prompt": "Find the area of a trapezium with parallel sides 8 cm and 12 cm and height 5 cm.",
+       "options": [
+        "100 cm²",
+        "60 cm²",
+        "40 cm²",
+        "50 cm²"
+       ],
+       "correctIndex": 3,
+       "explanation": "½ × (8 + 12) × 5 = 50."
+      },
+      {
+       "prompt": "Find the perimeter of a sector of angle 90° and radius 14 cm. (π = 22/7)",
+       "options": [
+        "22 cm",
+        "50 cm",
+        "28 cm",
+        "72 cm"
+       ],
+       "correctIndex": 1,
+       "explanation": "Arc = 22 and the two radii give 28. Total = 50."
+      }
+     ]
+    },
+    {
+     "id": "solids",
+     "title": "Surface areas and volumes of solids",
+     "body": [
+      "| Solid | Volume | Surface area |",
+      "| Cuboid | l × w × h | 2(lw + lh + wh) |",
+      "| Cylinder | πr²h | 2πr² + 2πrh |",
+      "| Cone | ⅓πr²h | πr² + πrl |",
+      "| Sphere | 4/3 πr³ | 4πr² |",
+      "| Pyramid | ⅓ × base area × h | base + triangle faces |",
+      "For a cone, **l** is the slanted height and l² = r² + h². For r = 3 and h = 4, l = 5. Curved area = π × 3 × 5 = 15π and volume = ⅓ × π × 9 × 4 = 12π.",
+      "Cylinder with r = 7 cm and h = 10 cm (π = 22/7): V = 22/7 × 49 × 10 = 1 540 cm³. Sphere with r = 3: V = 4/3 × π × 27 = 36π.",
+      "**Melting and recasting:** the volume stays the same. A solid sphere of radius 3 is melted into small spheres of radius 1. The number of small spheres is 27/1 = 27.",
+      "**Units:** 1 m³ = 1 000 000 cm³ and 1 litre = 1 000 cm³."
+     ],
+     "keyPoints": [
+      "Cone: l² = r² + h². Use h for the volume and l for the curved area.",
+      "Recasting keeps the volume the same."
+     ],
+     "exercises": [
+      {
+       "prompt": "Find the volume of a cylinder with radius 7 cm and height 10 cm. (π = 22/7)",
+       "options": [
+        "440 cm³",
+        "154 cm³",
+        "1 540 cm³",
+        "3 080 cm³"
+       ],
+       "correctIndex": 2,
+       "explanation": "22/7 × 49 × 10 = 1 540."
+      },
+      {
+       "prompt": "A cone has radius 3 cm and vertical height 4 cm. Find its curved surface area in terms of π.",
+       "options": [
+        "15π cm²",
+        "12π cm²",
+        "9π cm²",
+        "20π cm²"
+       ],
+       "correctIndex": 0,
+       "explanation": "The slant height is 5, so the curved area is π × 3 × 5 = 15π."
+      },
+      {
+       "prompt": "Find the volume of a sphere of radius 3 cm in terms of π.",
+       "options": [
+        "12π cm³",
+        "36π cm³",
+        "108π cm³",
+        "27π cm³"
+       ],
+       "correctIndex": 1,
+       "explanation": "4/3 × π × 27 = 36π."
+      },
+      {
+       "prompt": "A solid sphere of radius 3 cm is melted and cast into small spheres of radius 1 cm. How many small spheres are made?",
+       "options": [
+        "3",
+        "9",
+        "81",
+        "27"
+       ],
+       "correctIndex": 3,
+       "explanation": "The volume ratio is (3/1)³ = 27."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-bearing",
+   "intro": "A bearing is a direction given as an angle measured clockwise from North, written with three figures. JAMB bearing questions combine this with Pythagoras and trigonometry. Always draw the north line at each point first.",
+   "keyFormula": "Bearings are measured clockwise from North and written with three figures. Back bearing = bearing ± 180°.",
+   "sections": [
+    {
+     "id": "basics",
+     "title": "Reading and writing bearings",
+     "body": [
+      "Stand at the point you are going **from**, face North, and turn **clockwise** to face the other point. That angle is the bearing, written with three figures: 065°, 005°, 230°.",
+      "| Direction | Bearing |",
+      "| North | 000° |",
+      "| East | 090° |",
+      "| South | 180° |",
+      "| West | 270° |",
+      "**Back bearing:** if the bearing of B from A is 065°, the bearing of A from B is 065° + 180° = 245°. If the first bearing is more than 180°, subtract 180°. The bearing of A from B = 230° means B from A is 050°.",
+      "**Compass form:** a bearing such as S40°W means from South turn 40° towards West, which is 180° + 40° = 220°."
+     ],
+     "keyPoints": [
+      "Clockwise from North, three figures.",
+      "Back bearing: add 180° if the bearing is below 180°, subtract 180° if it is above."
+     ],
+     "figure": {
+      "file": "jmth-bearing.svg",
+      "alt": "A compass cross with point A at the centre and point B up and to the right, with the angle of 065 degrees marked clockwise from North.",
+      "caption": "The bearing of B from A is 065°."
+     },
+     "exercises": [
+      {
+       "prompt": "The bearing of B from A is 065°. Find the bearing of A from B.",
+       "options": [
+        "245°",
+        "115°",
+        "295°",
+        "065°"
+       ],
+       "correctIndex": 0,
+       "explanation": "065° + 180° = 245°."
+      },
+      {
+       "prompt": "The bearing of Q from P is 230°. Find the bearing of P from Q.",
+       "options": [
+        "130°",
+        "410°",
+        "050°",
+        "310°"
+       ],
+       "correctIndex": 2,
+       "explanation": "230° − 180° = 050°."
+      },
+      {
+       "prompt": "Write the direction S40°W as a three-figure bearing.",
+       "options": [
+        "140°",
+        "320°",
+        "040°",
+        "220°"
+       ],
+       "correctIndex": 3,
+       "explanation": "South is 180°, and going 40° towards West gives 180° + 40° = 220°."
+      }
+     ]
+    },
+    {
+     "id": "problems",
+     "title": "Distance and bearing problems",
+     "body": [
+      "Draw a sketch. Put a north line at every point. Mark the given distances and angles. Then use Pythagoras for distances and tan for angles.",
+      "A ship sails 6 km due East and then 8 km due North. Distance from the start: √(6² + 8²) = 10 km. The bearing of the finishing point from the start is found from tan θ = east ÷ north = 6/8 = 0.75, so θ = 36.9° from North, which is **037°**.",
+      "If the ship went 8 km East and then 6 km North, tan θ = 8/6 and θ = 53.1°, so the bearing is 053°.",
+      "**Parallel north lines:** all the north lines are parallel. Angles between the north line at A and the line AB, and between the north line at B and BA, are co-interior and add up to 180°. This is why the back bearing differs by 180°."
+     ],
+     "keyPoints": [
+      "Sketch with a north line at each point.",
+      "For two right-angle legs: bearing = tan⁻¹(east ÷ north)."
+     ],
+     "example": {
+      "problem": "A is 10 km from B on a bearing of 030°. Find how far north of A the point B lies.",
+      "steps": [
+       "The north distance is 10 cos 30°.",
+       "= 10 × 0.866 = 8.66 km."
+      ],
+      "answer": "about 8.66 km"
+     },
+     "exercises": [
+      {
+       "prompt": "A ship sails 6 km East and then 8 km North. How far is it from the start?",
+       "options": [
+        "14 km",
+        "10 km",
+        "2 km",
+        "48 km"
+       ],
+       "correctIndex": 1,
+       "explanation": "√(36 + 64) = √100 = 10."
+      },
+      {
+       "prompt": "After sailing 6 km East and then 8 km North, the bearing of the ship from its start is closest to",
+       "options": [
+        "053°",
+        "143°",
+        "037°",
+        "323°"
+       ],
+       "correctIndex": 2,
+       "explanation": "tan θ = 6/8 = 0.75, so θ ≈ 37° from North."
+      },
+      {
+       "prompt": "A man walks 5 km on a bearing of 090° and then 12 km on a bearing of 000°. Find his distance from the start.",
+       "options": [
+        "13 km",
+        "17 km",
+        "7 km",
+        "60 km"
+       ],
+       "correctIndex": 0,
+       "explanation": "The two legs are at a right angle: √(25 + 144) = 13."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-elevation",
+   "intro": "These questions use right-angled triangles with an upward or downward line of sight. The angle is always measured from the horizontal. They are among the easiest trigonometry marks once you draw the picture.",
+   "keyFormula": "tan θ = height ÷ distance   |   Angle of depression = angle of elevation (alternate angles)",
+   "sections": [
+    {
+     "id": "method",
+     "title": "Angles of elevation and depression",
+     "body": [
+      "The **angle of elevation** is the angle **above** the horizontal when you look up at something. The **angle of depression** is the angle **below** the horizontal when you look down at something.",
+      "The angle of depression from the top of a tower to an object on the ground equals the angle of elevation from the object up to the top of the tower. They are alternate angles between parallel lines.",
+      "**Method:** (1) draw a right-angled triangle, (2) mark the horizontal, the vertical, and the angle from the horizontal, (3) use tan θ = height ÷ distance (or sin or cos if the sloping line is given).",
+      "The angle of elevation of the top of a tower from a point 20 m away is 45°. Height = 20 × tan 45° = 20 m.",
+      "**Observer’s height:** if the observer’s eye is 1.5 m above the ground, add 1.5 m to the height you find. A girl with eye level 1.5 m sees the top of a tree at an elevation of 45° from 10 m away. The tree is 10 + 1.5 = 11.5 m high."
+     ],
+     "keyPoints": [
+      "Angles are from the horizontal.",
+      "Add the observer’s eye height if it is given."
+     ],
+     "example": {
+      "problem": "A girl whose eye level is 1.5 m above the ground sees the top of a tree at an angle of elevation of 45° from a point 10 m from the tree. Find the height of the tree.",
+      "steps": [
+       "Height above her eye = 10 tan 45° = 10 m.",
+       "Add her eye height: 10 + 1.5 = 11.5 m."
+      ],
+      "answer": "11.5 m"
+     },
+     "figure": {
+      "file": "jmth-elevation.svg",
+      "alt": "An observer on the ground looks up at the top of a tower; the angle of elevation is marked at the observer and the angle of depression at the top, with a horizontal dashed line at each.",
+      "caption": "Elevation and depression are both measured from the horizontal."
+     },
+     "exercises": [
+      {
+       "prompt": "The angle of elevation of the top of a tower from a point 20 m from its foot is 45°. Find the height of the tower.",
+       "options": [
+        "40 m",
+        "20 m",
+        "10 m",
+        "20√2 m"
+       ],
+       "correctIndex": 1,
+       "explanation": "tan 45° = 1, so height = 20 × 1 = 20 m."
+      },
+      {
+       "prompt": "From the top of a cliff the angle of depression of a boat is 30°. The angle of elevation of the top of the cliff from the boat is",
+       "options": [
+        "60°",
+        "90°",
+        "45°",
+        "30°"
+       ],
+       "correctIndex": 3,
+       "explanation": "They are alternate angles, so they are equal."
+      },
+      {
+       "prompt": "A pole is 30 m from an observer. The angle of elevation of its top is 30°. Find its height. (tan 30° = 1/√3)",
+       "options": [
+        "10√3 m",
+        "30√3 m",
+        "15 m",
+        "30/√3 + 1 m"
+       ],
+       "correctIndex": 0,
+       "explanation": "Height = 30 × 1/√3 = 30/√3 = 10√3 m."
+      }
+     ]
+    },
+    {
+     "id": "two-points",
+     "title": "Two observations",
+     "body": [
+      "Sometimes the angle is measured from two positions. Use the unknown height h and write two equations with tan.",
+      "From a point A the angle of elevation of the top of a tower is 45°. From a point B, 20 m nearer, it is 60°. Let the foot of the tower be T and AT = x. From A: h = x (since tan 45° = 1). From B: h = (x − 20) tan 60° = (x − 20)√3.",
+      "So x = √3 (x − 20), and x(√3 − 1) = 20√3, so x = 20√3/(√3 − 1) ≈ 47.3 m, which is also the height h.",
+      "Questions with simple values often give a 30°–60° pair or a 45° angle so that the working stays exact."
+     ],
+     "keyPoints": [
+      "Two positions: two tan equations, one unknown height."
+     ],
+     "exercises": [
+      {
+       "prompt": "The angle of elevation of the top of a pole is 45° from point A and 60° from point B. If h is the pole’s height and A is x metres from the pole, which equation is correct for A?",
+       "options": [
+        "h = x√3",
+        "h = x/2",
+        "h = x",
+        "h = 2x"
+       ],
+       "correctIndex": 2,
+       "explanation": "tan 45° = 1, so h = x."
+      },
+      {
+       "prompt": "The angle of depression of a boat from the top of a 50 m cliff is 45°. How far is the boat from the foot of the cliff?",
+       "options": [
+        "25 m",
+        "50√2 m",
+        "100 m",
+        "50 m"
+       ],
+       "correctIndex": 3,
+       "explanation": "tan 45° = 50/d = 1, so d = 50 m."
+      },
+      {
+       "prompt": "A ladder 10 m long leans against a wall and makes an angle of 60° with the ground. How high up the wall does it reach? (sin 60° = √3/2)",
+       "options": [
+        "5 m",
+        "5√3 m",
+        "10√3 m",
+        "20/√3 m"
+       ],
+       "correctIndex": 1,
+       "explanation": "The height is 10 sin 60° = 10 × √3/2 = 5√3 m."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-coordinate",
+   "intro": "Coordinate geometry puts algebra on a graph. JAMB asks for distance, midpoint, gradient, the equation of a line, parallel and perpendicular lines, and the equation of a circle.",
+   "keyFormula": "Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]   |   Gradient m = (y₂ − y₁)/(x₂ − x₁)   |   y − y₁ = m(x − x₁)",
+   "sections": [
+    {
+     "id": "lines",
+     "title": "Distance, midpoint, gradient and the line",
+     "body": [
+      "For A(1, 2) and B(5, 5): **Distance** AB = √[(5 − 1)² + (5 − 2)²] = √25 = 5. **Midpoint** = ((1 + 5)/2, (2 + 5)/2) = (3, 3.5). **Gradient** = (5 − 2)/(5 − 1) = 3/4.",
+      "**Equation of a line:** y = mx + c, where m is the gradient and c is where the line crosses the y-axis. Through a point (x₁, y₁) with gradient m: y − y₁ = m(x − x₁). Through (1, 2) with m = 3/4: y − 2 = 3/4(x − 1), which gives 4y = 3x + 5.",
+      "**Intercepts:** put y = 0 for the x-intercept and x = 0 for the y-intercept. The line 2x + 3y = 6 cuts the axes at (3, 0) and (0, 2). Its gradient is −2/3 (write it as y = −2x/3 + 2).",
+      "**Parallel lines** have equal gradients. **Perpendicular lines** have gradients with product −1, so m₂ = −1/m₁. A line perpendicular to gradient 3/4 has gradient −4/3."
+     ],
+     "keyPoints": [
+      "Gradient = rise ÷ run. Parallel: equal m. Perpendicular: m₁ × m₂ = −1.",
+      "Use y − y₁ = m(x − x₁)."
+     ],
+     "example": {
+      "problem": "Find the equation of the line through (2, 3) and (4, 7).",
+      "steps": [
+       "Gradient = (7 − 3)/(4 − 2) = 2.",
+       "y − 3 = 2(x − 2), so y = 2x − 1."
+      ],
+      "answer": "y = 2x − 1"
+     },
+     "exercises": [
+      {
+       "prompt": "Find the distance between A(1, 2) and B(5, 5).",
+       "options": [
+        "7",
+        "√7",
+        "5",
+        "25"
+       ],
+       "correctIndex": 2,
+       "explanation": "√(4² + 3²) = √25 = 5."
+      },
+      {
+       "prompt": "Find the midpoint of A(1, 2) and B(5, 5).",
+       "options": [
+        "(3, 3.5)",
+        "(6, 7)",
+        "(2, 1.5)",
+        "(4, 3)"
+       ],
+       "correctIndex": 0,
+       "explanation": "Add the coordinates and halve them: (6/2, 7/2)."
+      },
+      {
+       "prompt": "Find the gradient of the line 2x + 3y = 6.",
+       "options": [
+        "2/3",
+        "−2/3",
+        "−3/2",
+        "2"
+       ],
+       "correctIndex": 1,
+       "explanation": "3y = −2x + 6, so y = −2x/3 + 2 and the gradient is −2/3."
+      },
+      {
+       "prompt": "A line is perpendicular to y = 3x + 1. Find its gradient.",
+       "options": [
+        "3",
+        "1/3",
+        "−3",
+        "−1/3"
+       ],
+       "correctIndex": 3,
+       "explanation": "The product of the gradients is −1, so m = −1/3."
+      }
+     ]
+    },
+    {
+     "id": "circle",
+     "title": "The equation of a circle",
+     "body": [
+      "A circle with centre (a, b) and radius r has equation **(x − a)² + (y − b)² = r²**. With centre (2, −1) and radius 3: (x − 2)² + (y + 1)² = 9.",
+      "**Centre at the origin:** x² + y² = r². The circle x² + y² = 25 has radius 5.",
+      "**Finding the centre and radius** of x² + y² − 4x + 6y − 12 = 0: complete the square. (x − 2)² − 4 + (y + 3)² − 9 − 12 = 0, so (x − 2)² + (y + 3)² = 25. The centre is (2, −3) and the radius is 5.",
+      "A point is **on** the circle if it satisfies the equation, **inside** if the left side is smaller than r², and **outside** if it is larger. (3, 4) is on x² + y² = 25 because 9 + 16 = 25."
+     ],
+     "keyPoints": [
+      "(x − a)² + (y − b)² = r²: note the signs flip for the centre.",
+      "Complete the square to find centre and radius."
+     ],
+     "exercises": [
+      {
+       "prompt": "Find the equation of the circle with centre (2, −1) and radius 3.",
+       "options": [
+        "(x − 2)² + (y + 1)² = 9",
+        "(x + 2)² + (y − 1)² = 9",
+        "(x − 2)² + (y + 1)² = 3",
+        "(x − 2)² + (y − 1)² = 9"
+       ],
+       "correctIndex": 0,
+       "explanation": "Subtract the centre coordinates from x and y: (x − 2) and (y − (−1))."
+      },
+      {
+       "prompt": "Find the radius of the circle x² + y² = 25.",
+       "options": [
+        "25",
+        "√5",
+        "5",
+        "12.5"
+       ],
+       "correctIndex": 2,
+       "explanation": "r² = 25, so r = 5."
+      },
+      {
+       "prompt": "The circle x² + y² − 4x + 6y − 12 = 0 has centre",
+       "options": [
+        "(−2, 3)",
+        "(4, −6)",
+        "(2, 3)",
+        "(2, −3)"
+       ],
+       "correctIndex": 3,
+       "explanation": "Complete the square: (x − 2)² + (y + 3)² = 25."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-circle-geometry",
+   "intro": "Circle geometry is a list of theorems. Each question uses one. Memorise the theorems below, name the one you use, and the answer is a single calculation.",
+   "keyFormula": "Angle at the centre = 2 × angle at the circumference   |   Angle in a semicircle = 90°   |   Opposite angles of a cyclic quadrilateral = 180°",
+   "sections": [
+    {
+     "id": "theorems",
+     "title": "The circle theorems",
+     "body": [
+      "**1.** The angle at the centre is **twice** the angle at the circumference on the same arc. A centre angle of 80° gives 40° at the circumference.",
+      "**2.** The angle in a **semicircle** is 90°. If AB is a diameter and C is on the circle, then angle ACB = 90°.",
+      "**3.** Angles in the **same segment** are equal.",
+      "**4.** **Opposite angles of a cyclic quadrilateral** add up to 180°. If one angle is 100°, the opposite angle is 80°. An exterior angle of a cyclic quadrilateral equals the opposite interior angle.",
+      "**5.** A **tangent** is perpendicular to the radius at the point of contact (angle 90°).",
+      "**6.** Two tangents from an outside point are **equal in length**. If OP = 13 and the radius is 5, the tangent length PT = √(13² − 5²) = 12.",
+      "**7. Alternate segment theorem:** the angle between a tangent and a chord equals the angle in the alternate segment."
+     ],
+     "keyPoints": [
+      "Name the theorem next to your working.",
+      "A radius and a tangent always meet at 90°."
+     ],
+     "figure": {
+      "file": "jmth-circle.svg",
+      "alt": "Three circles: the angle at the centre is twice the angle at the circumference; the angle in a semicircle is 90 degrees; opposite angles of a cyclic quadrilateral add up to 180 degrees.",
+      "caption": "Three theorems you will use most."
+     },
+     "exercises": [
+      {
+       "prompt": "The angle at the centre of a circle is 80°. Find the angle at the circumference on the same arc.",
+       "options": [
+        "160°",
+        "40°",
+        "80°",
+        "100°"
+       ],
+       "correctIndex": 1,
+       "explanation": "The angle at the circumference is half of the angle at the centre."
+      },
+      {
+       "prompt": "One angle of a cyclic quadrilateral is 100°. Find the opposite angle.",
+       "options": [
+        "100°",
+        "260°",
+        "80°",
+        "90°"
+       ],
+       "correctIndex": 2,
+       "explanation": "Opposite angles add up to 180°."
+      },
+      {
+       "prompt": "A tangent PT is drawn from a point P that is 13 cm from the centre of a circle of radius 5 cm. Find PT.",
+       "options": [
+        "12 cm",
+        "8 cm",
+        "18 cm",
+        "√194 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "The tangent meets the radius at 90°. PT² = 13² − 5² = 144."
+      },
+      {
+       "prompt": "AB is a diameter of a circle and C is a point on the circle. Find angle ACB.",
+       "options": [
+        "45°",
+        "90°",
+        "180°",
+        "60°"
+       ],
+       "correctIndex": 1,
+       "explanation": "The angle in a semicircle is a right angle."
+      }
+     ]
+    },
+    {
+     "id": "applying",
+     "title": "Working through a problem",
+     "body": [
+      "**Step 1:** find the key facts: is there a diameter, a tangent, a cyclic quadrilateral? **Step 2:** write the angle you know. **Step 3:** use a theorem to get the next angle. Write the reason beside each step.",
+      "Example: AB is a diameter and angle ABC = 35°. Then angle ACB = 90° (semicircle) and angle BAC = 180° − 90° − 35° = 55°.",
+      "Example: a cyclic quadrilateral PQRS has angle P = 70° and angle Q = 105°. Then angle R = 180° − 70° = 110° and angle S = 180° − 105° = 75°.",
+      "Example: a tangent touches a circle at T. The angle between the tangent and the chord TA is 50°. By the alternate segment theorem, the angle in the alternate segment is 50°.",
+      "**Common trap:** do not use “angle at the centre = 2 × circumference” unless both angles stand on the **same arc**."
+     ],
+     "keyPoints": [
+      "Write the reason for each step.",
+      "The theorem about doubling needs the same arc."
+     ],
+     "exercises": [
+      {
+       "prompt": "AB is a diameter of a circle and C lies on the circle. If angle ABC = 35°, find angle BAC.",
+       "options": [
+        "35°",
+        "90°",
+        "125°",
+        "55°"
+       ],
+       "correctIndex": 3,
+       "explanation": "Angle ACB = 90°, so angle BAC = 180° − 90° − 35° = 55°."
+      },
+      {
+       "prompt": "PQRS is a cyclic quadrilateral. Angle P = 70° and angle Q = 105°. Find angle S.",
+       "options": [
+        "75°",
+        "110°",
+        "70°",
+        "105°"
+       ],
+       "correctIndex": 0,
+       "explanation": "Angle S is opposite Q, so S = 180° − 105° = 75°."
+      },
+      {
+       "prompt": "A tangent touches a circle at T. The angle between the tangent and the chord TA is 50°. What is the angle in the alternate segment?",
+       "options": [
+        "40°",
+        "100°",
+        "50°",
+        "130°"
+       ],
+       "correctIndex": 2,
+       "explanation": "The alternate segment theorem says these two angles are equal."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mth-loci",
+   "intro": "A locus (plural loci) is the set of all points that obey a rule. There are only a few standard loci in JAMB. Learn the shape for each rule and the answer follows.",
+   "keyFormula": "Fixed distance from a point: circle   |   Equal distance from two points: perpendicular bisector   |   Equal distance from two lines: angle bisector",
+   "sections": [
+    {
+     "id": "standard",
+     "title": "The standard loci",
+     "body": [
+      "| Rule | The locus is |",
+      "| a fixed distance from a point | a circle with that point as centre |",
+      "| equidistant from two fixed points A and B | the perpendicular bisector of AB |",
+      "| a fixed distance from a straight line | two lines parallel to it, one on each side |",
+      "| equidistant from two intersecting lines | the bisectors of the angles between them |",
+      "| equidistant from two parallel lines | a parallel line half-way between them |",
+      "**Compass constructions:** to bisect an angle, draw an arc across both arms, then arcs of equal radius from those two points; the line through the vertex and their crossing point is the bisector. To bisect a line, draw arcs from both ends with a radius over half the length; the line through the two crossings is the perpendicular bisector.",
+      "**Inside or outside:** a region such as “less than 3 cm from A” is the inside of the circle. “More than 3 cm” is the outside.",
+      "**Intersection of loci:** a point that is 3 cm from A and equidistant from A and B lies where the circle meets the perpendicular bisector."
+     ],
+     "keyPoints": [
+      "Fixed distance from a point is a circle.",
+      "Equal distance from two points is the perpendicular bisector."
+     ],
+     "exercises": [
+      {
+       "prompt": "The locus of points equidistant from two fixed points A and B is",
+       "options": [
+        "a circle with AB as diameter",
+        "a line through A parallel to B",
+        "the line AB",
+        "the perpendicular bisector of AB"
+       ],
+       "correctIndex": 3,
+       "explanation": "Every point on the perpendicular bisector is the same distance from A and B."
+      },
+      {
+       "prompt": "The locus of points 4 cm from a fixed point O is",
+       "options": [
+        "a straight line 4 cm from O",
+        "a circle of radius 4 cm centred at O",
+        "a circle of diameter 4 cm",
+        "two parallel lines"
+       ],
+       "correctIndex": 1,
+       "explanation": "A fixed distance from one point gives a circle."
+      },
+      {
+       "prompt": "The locus of points equidistant from two intersecting lines is",
+       "options": [
+        "one line through the intersection that is parallel to them",
+        "a circle",
+        "the bisectors of the angles between the lines",
+        "the perpendicular to one of the lines"
+       ],
+       "correctIndex": 2,
+       "explanation": "Points the same distance from both lines lie on the angle bisectors."
+      }
+     ]
+    },
+    {
+     "id": "problems",
+     "title": "Locus problems",
+     "body": [
+      "**Points a fixed distance from a line segment** (such as a path of length AB): the locus is a “stadium” shape, made of two parallel lines and two semicircles at the ends.",
+      "**A moving point on a ladder:** the midpoint of a ladder sliding down a wall stays at a fixed distance (half the length) from the corner, so its locus is a quarter circle.",
+      "**Locus of the centre of a circle that touches two lines:** the angle bisector of the lines, because the centre is equidistant from both lines (the radius).",
+      "**In coordinates:** the locus of points equidistant from (0, 0) and (4, 0) is the line x = 2. The locus of points 5 units from the origin is x² + y² = 25."
+     ],
+     "keyPoints": [
+      "Describe the locus in words and draw it.",
+      "In coordinates: write the rule as an equation."
+     ],
+     "exercises": [
+      {
+       "prompt": "The locus of points equidistant from (0, 0) and (4, 0) is the line",
+       "options": [
+        "x = 2",
+        "y = 2",
+        "x = 4",
+        "y = x"
+       ],
+       "correctIndex": 0,
+       "explanation": "The perpendicular bisector of the line joining them is x = 2."
+      },
+      {
+       "prompt": "The locus of the centre of a circle that touches two intersecting lines is",
+       "options": [
+        "a perpendicular bisector",
+        "an angle bisector",
+        "a circle",
+        "a parallel line"
+       ],
+       "correctIndex": 1,
+       "explanation": "The radius to each line is the same, so the centre is equidistant from both lines."
+      },
+      {
+       "prompt": "The midpoint of a ladder of length 6 m slides down a wall. Its locus is part of a circle of radius",
+       "options": [
+        "6 m",
+        "12 m",
+        "1.5 m",
+        "3 m"
+       ],
+       "correctIndex": 3,
+       "explanation": "The midpoint is always half the length (3 m) from the corner of the wall and floor."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

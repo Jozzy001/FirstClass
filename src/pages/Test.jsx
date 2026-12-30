@@ -8,7 +8,7 @@ import { scoreToGrade } from '../lib/grading.js'
 import { EXAM_PASS_SCORE } from '../lib/campus.js'
 import { useCountUp } from '../lib/useMotion.js'
 import { recordTest, saveDraft, loadDraft, clearDraft } from '../lib/store.js'
-import { QuestionImage, OptionBody } from '../components/QuestionMedia.jsx'
+import { QuestionImage, QuestionPassage, OptionBody } from '../components/QuestionMedia.jsx'
 
 const LIMIT_MS = TEST_MINUTES * 60 * 1000
 
@@ -294,6 +294,7 @@ export default function Test() {
               {result.wrong.map(({ question, chosen }) => (
                 <div key={question.id} className="bg-white border border-line rounded-lg p-5">
                   <div className="font-mono text-[11px] text-cobalt-deep mb-2">{question.topicTitle}</div>
+                  <QuestionPassage question={question} />
                   <div className="text-[15px] font-medium mb-3 whitespace-pre-wrap">{question.prompt}</div>
                   <QuestionImage question={question} />
                   <div className="text-sm space-y-1.5">
@@ -349,6 +350,7 @@ export default function Test() {
       </div>
 
       <div className="bg-white border border-line rounded-2xl p-5 sm:p-8">
+        <QuestionPassage question={q} />
         <div className="flex justify-between items-start gap-3 mb-5">
           <div className="font-display text-base sm:text-lg font-semibold leading-relaxed whitespace-pre-wrap">{q.prompt}</div>
           <button

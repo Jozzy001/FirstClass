@@ -1,0 +1,2408 @@
+{
+ "courseCode": "JECO",
+ "topics": [
+  {
+   "id": "eco-science",
+   "intro": "Economics is the study of how people use limited resources to satisfy unlimited wants. This topic gives you the core vocabulary: scarcity, choice, opportunity cost and the factors of production. Every other topic builds on it.",
+   "keyFormula": "Scarcity → Choice → Scale of preference → Opportunity cost",
+   "sections": [
+    {
+     "id": "scarcity",
+     "title": "Scarcity, choice and opportunity cost",
+     "body": [
+      "**Economics** is the science that studies human behaviour as a relationship between ends (unlimited wants) and scarce means that have alternative uses (Lionel Robbins). Human wants are **unlimited**, but the resources to satisfy them are **limited**. This is the **problem of scarcity**.",
+      "**Scarcity makes choice necessary.** Because we cannot have everything, we arrange our wants in a **scale of preference** (a ranked list, with the most urgent first). The **opportunity cost** (real cost) of a choice is the **next best alternative given up**. If a farmer uses land to plant yam instead of maize, the maize he gives up is the opportunity cost.",
+      "**Basic economic problems of every society:** **what to produce, how to produce, for whom to produce**, and how to make the best use of resources over time.",
+      "**Production possibility curve (PPC):** shows the maximum combinations of two goods that an economy can produce with all its resources fully used. A point **on** the curve means full employment; **inside** the curve means unused resources (unemployment); **outside** is not yet attainable. The curve bows outward because of increasing opportunity cost. It **shifts outward** when resources grow or technology improves (economic growth).",
+      "**Types of goods:** **free goods** (no opportunity cost: air, sunlight); **economic goods** (scarce, with a price); **consumer goods** (used to satisfy wants directly) and **capital (producer) goods** (used to produce other goods); **durable goods** (a car, a fridge) and **perishable goods** (fresh fish, tomato); **public goods** (street lights, roads, defence: no one can be excluded) and **private goods**; **services** (teaching, banking, transport) are intangible.",
+      "**Branches:** **microeconomics** studies the behaviour of individuals, firms and single markets; **macroeconomics** studies the whole economy (national income, inflation, unemployment). **Positive statements** can be tested by facts (“the price of garri rose by 10%”). **Normative statements** are opinions about what ought to be (“the minimum wage should be higher”)."
+     ],
+     "keyPoints": [
+      "Scarcity forces choice. Opportunity cost = the next best alternative forgone.",
+      "PPC: on the curve is efficient, inside is waste."
+     ],
+     "exercises": [
+      {
+       "prompt": "The basic cause of the economic problem is",
+       "options": [
+        "scarcity of resources relative to wants",
+        "high prices",
+        "unemployment",
+        "inflation"
+       ],
+       "correctIndex": 0,
+       "explanation": "Resources are limited while wants are unlimited, so choices must be made."
+      },
+      {
+       "prompt": "The opportunity cost of a decision is",
+       "options": [
+        "the money price paid",
+        "the total cost of production",
+        "the next best alternative given up",
+        "the cost of all the alternatives"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is the value of the single best option forgone."
+      },
+      {
+       "prompt": "A point inside the production possibility curve shows that",
+       "options": [
+        "resources are fully employed",
+        "the economy has grown",
+        "the economy is on the frontier",
+        "resources are not fully used"
+       ],
+       "correctIndex": 3,
+       "explanation": "Output could be raised without giving up anything."
+      },
+      {
+       "prompt": "Which of the following is an example of a public good?",
+       "options": [
+        "A private car",
+        "Street lighting",
+        "A restaurant meal",
+        "A mobile phone"
+       ],
+       "correctIndex": 1,
+       "explanation": "No one can be prevented from using it, and one person’s use does not stop another’s."
+      }
+     ],
+     "figure": {
+      "file": "jeco-ppc.svg",
+      "alt": "A curve showing the most yam and maize an economy can produce. Point A is on the curve, point B is inside it (unused resources) and point C is outside it (not attainable).",
+      "caption": "On the curve: resources fully used. Inside: wasted. Outside: not possible yet."
+     }
+    },
+    {
+     "id": "factors",
+     "title": "Factors of production",
+     "body": [
+      "**Factors of production** are the resources used to produce goods and services.",
+      "| Factor | Meaning | Reward |",
+      "| Land | all natural resources: soil, forests, minerals, oil, water | rent |",
+      "| Labour | human effort, physical and mental | wages and salaries |",
+      "| Capital | man-made goods used to produce others: machines, tools, factories, roads | interest |",
+      "| Entrepreneur | organises the other factors and takes the risk | profit |",
+      "**Land** is fixed in supply, **immobile** (geographically) and its quality varies. **Labour** is **perishable** (an hour not worked is lost) and cannot be separated from the worker. **Capital** is made by saving and investing (**capital formation**), and it **depreciates** (wears out). The **entrepreneur** innovates and bears the **risk of uncertainty**.",
+      "**Division of labour and specialisation:** splitting production into many tasks, each done by a different worker. **Advantages:** higher output, skill, time saved and cheaper goods. **Disadvantages:** boredom, loss of the sense of workmanship, unemployment if a skill becomes useless, dependence on others, and workers are hard to replace. It is limited by the **size of the market**.",
+      "**Mobility of labour:** **geographical** (moving from place to place) and **occupational** (changing the type of job). It is limited by family ties, cost and lack of skill."
+     ],
+     "keyPoints": [
+      "Land: rent. Labour: wages. Capital: interest. Entrepreneur: profit.",
+      "Division of labour is limited by the size of the market."
+     ],
+     "exercises": [
+      {
+       "prompt": "The reward for the factor of production called capital is",
+       "options": [
+        "rent",
+        "wages",
+        "interest",
+        "profit"
+       ],
+       "correctIndex": 2,
+       "explanation": "Rent is for land, wages for labour and profit for the entrepreneur."
+      },
+      {
+       "prompt": "Which factor of production bears the risk of business?",
+       "options": [
+        "The entrepreneur",
+        "Land",
+        "Labour",
+        "Capital"
+       ],
+       "correctIndex": 0,
+       "explanation": "The entrepreneur organises production and takes the risk of loss."
+      },
+      {
+       "prompt": "The extent to which division of labour can be carried out is limited by",
+       "options": [
+        "the quality of labour",
+        "the size of the market",
+        "the number of factories",
+        "government policy"
+       ],
+       "correctIndex": 1,
+       "explanation": "Adam Smith’s principle: the larger the market, the greater the specialisation."
+      },
+      {
+       "prompt": "A machine used for production is an example of",
+       "options": [
+        "land",
+        "labour",
+        "a free good",
+        "capital"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is a man-made good used to produce other goods."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-systems",
+   "intro": "An economic system is the way a society organises production and distribution. JAMB asks you to compare capitalism, socialism and the mixed economy, with Nigeria as the example of a mixed economy.",
+   "keyFormula": "Capitalism: market forces. Socialism: state planning. Mixed economy: both",
+   "sections": [
+    {
+     "id": "systems",
+     "title": "Types of economic system",
+     "body": [
+      "| System | Who owns resources? | Who decides? | Examples |",
+      "| Capitalism (free-market economy) | private individuals and firms | the **price mechanism** (market forces of demand and supply) | USA (largely) |",
+      "| Socialism (command or planned economy) | the state | a **central planning authority** | the former Soviet Union, Cuba, North Korea |",
+      "| Mixed economy | both private and state | prices plus government control | Nigeria, Ghana, India, the UK |",
+      "**Capitalism: advantages:** efficiency from competition, consumer sovereignty (consumers decide what is made), freedom of choice, incentive to work and innovate. **Disadvantages:** unequal incomes, unemployment, waste (advertising, duplication), neglect of public goods, and monopoly.",
+      "**Socialism: advantages:** more equal income distribution, public goods provided, full employment, and no wasteful competition. **Disadvantages:** lack of incentive, **inefficiency, shortages and queues**, bureaucracy, little consumer choice, and the planners’ lack of information.",
+      "**The mixed economy:** the private sector produces most consumer goods; the government provides public goods (roads, schools, defence), controls strategic industries and regulates the market. **Nigeria** is a mixed economy: it has private businesses (the Nigerian Stock Exchange firms, traders and farmers) and government enterprises (the power sector, refineries, public universities).",
+      "**Privatisation** is the transfer of government-owned businesses to private owners. **Commercialisation** keeps the ownership but makes the enterprise run on business principles. **Nationalisation** is the opposite of privatisation. **Indigenisation** is the transfer of ownership of foreign businesses to citizens.",
+      "**Economic planning:** setting national goals and how to reach them (the “Vision 2020” plans and past National Development Plans). The **traditional economy** (subsistence farming and barter, with customs deciding) still exists in rural areas."
+     ],
+     "keyPoints": [
+      "Capitalism: market. Socialism: state. Nigeria: mixed.",
+      "Privatisation: from state to private owners."
+     ],
+     "exercises": [
+      {
+       "prompt": "An economic system in which resources are owned by private individuals and prices decide what is produced is",
+       "options": [
+        "capitalism",
+        "socialism",
+        "communism",
+        "a traditional economy"
+       ],
+       "correctIndex": 0,
+       "explanation": "This is also called the free-market or price-mechanism system."
+      },
+      {
+       "prompt": "Nigeria is described as a",
+       "options": [
+        "pure capitalist economy",
+        "socialist economy",
+        "mixed economy",
+        "command economy"
+       ],
+       "correctIndex": 2,
+       "explanation": "Both the private sector and the government play important roles."
+      },
+      {
+       "prompt": "The sale of government-owned enterprises to private individuals is",
+       "options": [
+        "nationalisation",
+        "indigenisation",
+        "commercialisation",
+        "privatisation"
+       ],
+       "correctIndex": 3,
+       "explanation": "Nationalisation is the opposite."
+      },
+      {
+       "prompt": "A major disadvantage of a planned economy is",
+       "options": [
+        "unemployment",
+        "lack of incentive and shortages",
+        "consumer sovereignty",
+        "price competition"
+       ],
+       "correctIndex": 1,
+       "explanation": "Planners cannot easily match output to what people want."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-tools",
+   "intro": "Economists use tables, graphs and statistics to describe and analyse. JAMB asks about the mean, median and mode, index numbers, charts and the use of graphs.",
+   "keyFormula": "Mean = sum ÷ number.  Median = middle value.  Mode = most frequent value",
+   "sections": [
+    {
+     "id": "stats",
+     "title": "Measures of central tendency and presenting data",
+     "body": [
+      "**Mean** (average) = sum of the values ÷ the number of values. **Median** = the middle value when the data is arranged in order. **Mode** = the most frequent value.",
+      "**Example:** the data 2, 3, 3, 5, 7, 8, 9. Mean = 37 ÷ 7 = 5.3. Median = **5** (the 4th value). Mode = **3**.",
+      "**For an even number of values,** the median is the average of the two middle values. For 2, 4, 6, 8: median = (4 + 6) ÷ 2 = 5.",
+      "**Presenting data:** a **table** (a list of values); a **bar chart** (the heights of separate bars show quantities; used for comparing items); a **pie chart** (a circle divided into sectors; the angle = (value ÷ total) × 360°); a **histogram** (for continuous data, with no gaps between the bars); a **line graph** (to show trends over time); and a **frequency polygon**.",
+      "**Pie chart example:** if ₦20 000 of a ₦80 000 budget goes to food, the angle = 20 000 ÷ 80 000 × 360° = **90°**.",
+      "**Index numbers** show the change in a quantity over time compared with a base year (= 100). **Index number = (current value ÷ base year value) × 100.** The **Consumer Price Index (CPI)** measures changes in the cost of living.",
+      "**Example:** if a basket of goods cost ₦5 000 in the base year and ₦6 500 now, the index = 6 500 ÷ 5 000 × 100 = **130**, so prices have risen by 30%.",
+      "**Sources of data:** **primary** (collected by the researcher himself: questionnaires, interviews, observation) and **secondary** (already collected: the Central Bank’s reports and the National Bureau of Statistics). **Sampling** studies part of a population. **Census** studies the whole population."
+     ],
+     "keyPoints": [
+      "Mean ÷ median ÷ mode. Pie angle = share × 360°.",
+      "Index = current ÷ base × 100."
+     ],
+     "exercises": [
+      {
+       "prompt": "The median of 4, 8, 6, 10 and 2 is",
+       "options": [
+        "10",
+        "8",
+        "6",
+        "4"
+       ],
+       "correctIndex": 2,
+       "explanation": "In order, the numbers are 2, 4, 6, 8, 10 and the middle value is 6."
+      },
+      {
+       "prompt": "In the data 1, 2, 2, 3, 2, 5 the mode is",
+       "options": [
+        "2",
+        "3",
+        "1",
+        "5"
+       ],
+       "correctIndex": 0,
+       "explanation": "It appears three times."
+      },
+      {
+       "prompt": "A price index of 125 means that prices have",
+       "options": [
+        "increased by 125%",
+        "increased by 25% over the base year",
+        "increased by 12.5%",
+        "fallen by 25%"
+       ],
+       "correctIndex": 1,
+       "explanation": "The base year is 100."
+      },
+      {
+       "prompt": "The angle in a pie chart for an item that is 25% of the total is",
+       "options": [
+        "25°",
+        "45°",
+        "180°",
+        "90°"
+       ],
+       "correctIndex": 3,
+       "explanation": "0.25 × 360°."
+      }
+     ]
+    },
+    {
+     "id": "graphs",
+     "title": "Graphs and equations in economics",
+     "body": [
+      "**Graphs** show the relationship between two variables. The **independent variable** is placed on the x-axis (for price and quantity graphs, **price is placed on the vertical (y) axis and quantity on the horizontal (x) axis**). The **slope (gradient)** = change in y ÷ change in x. A line sloping down shows a **negative** relationship (demand). A line sloping up shows a **positive** relationship (supply).",
+      "**Percentage change** = (change ÷ original value) × 100. **Example:** if the price rises from ₦50 to ₦60, the change = 10 ÷ 50 × 100 = **20%**.",
+      "**Ratios and proportions:** if 5 workers produce 100 units, then 10 workers (with the same productivity) produce 200 units.",
+      "**Simple equations:** the demand function **Qd = 100 − 2P** and the supply function **Qs = 20 + 3P**. Equilibrium: Qd = Qs, so 100 − 2P = 20 + 3P and **P = 16**, giving **Q = 68**."
+     ],
+     "keyPoints": [
+      "Price on the y-axis, quantity on the x-axis.",
+      "Equilibrium: set Qd = Qs."
+     ],
+     "exercises": [
+      {
+       "prompt": "If Qd = 60 − 2P and Qs = 3P − 10, the equilibrium price is",
+       "options": [
+        "14",
+        "10",
+        "12",
+        "70"
+       ],
+       "correctIndex": 0,
+       "explanation": "60 − 2P = 3P − 10, so 70 = 5P and P = 14."
+      },
+      {
+       "prompt": "The price of a good rises from ₦200 to ₦250. The percentage increase is",
+       "options": [
+        "20%",
+        "50%",
+        "25%",
+        "2.5%"
+       ],
+       "correctIndex": 2,
+       "explanation": "50 ÷ 200 × 100."
+      },
+      {
+       "prompt": "Which variable is normally placed on the vertical axis of a demand curve?",
+       "options": [
+        "Quantity",
+        "Income",
+        "Time",
+        "Price"
+       ],
+       "correctIndex": 3,
+       "explanation": "This is the convention in economics."
+      },
+      {
+       "prompt": "The type of graph best for showing the share of each item in a budget is a",
+       "options": [
+        "histogram",
+        "pie chart",
+        "line graph",
+        "scatter diagram"
+       ],
+       "correctIndex": 1,
+       "explanation": "The sectors show the proportions."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-demand",
+   "intro": "Demand is the quantity of a good that consumers are willing and able to buy at each price. JAMB asks for the law of demand, the shifts of the curve, and the elasticity of demand. Keep the difference between a movement along the curve and a shift of the curve clear.",
+   "keyFormula": "Law of demand: price up, quantity demanded down",
+   "sections": [
+    {
+     "id": "demand",
+     "title": "The law of demand and what shifts it",
+     "body": [
+      "**Demand** is the quantity of a good that a consumer is **willing and able** to buy at a given price in a given period. **The law of demand:** other things equal (ceteris paribus), **the higher the price, the lower the quantity demanded, and the lower the price, the higher the quantity demanded.** The demand curve **slopes downward from left to right**. A **demand schedule** is a table of prices and quantities; a **market demand** is the sum of all the individual demands.",
+      "**Reasons for the downward slope:** the **income effect** (a lower price raises real income, so the consumer can buy more); the **substitution effect** (a cheaper good replaces dearer ones); and the **law of diminishing marginal utility**.",
+      "**A change in price** causes a **movement along** the same demand curve: an **extension** (the price falls) or a **contraction** (the price rises) of demand. **A change in any other factor** causes a **shift** of the whole curve: **an increase in demand shifts it to the right; a decrease shifts it to the left.**",
+      "**Determinants of demand (causes of a shift):** (1) **income** (for normal goods, more income increases demand); (2) **price of related goods**; (3) **tastes and fashion**; (4) **population size**; (5) **expectations** about future prices; (6) **advertising**; (7) **the weather and season**; (8) **government policy**, such as taxes.",
+      "| Type of good | Example | Relationship |",
+      "| Normal good | rice, clothes | demand rises when income rises |",
+      "| Inferior good | garri, second-hand clothes | demand **falls** when income rises |",
+      "| Substitutes | tea and coffee, Pepsi and Coke | the price of one rises, and demand for the other **rises** |",
+      "| Complements | car and petrol, bread and butter | the price of one rises, and demand for the other **falls** |",
+      "| Giffen good | a very cheap staple food | a rise in its price raises its demand (an exception to the law) |",
+      "| Joint demand | a pen and ink | demanded together |",
+      "| Derived demand | demand for labour, flour (for bread) | arises from demand for another good |"
+     ],
+     "keyPoints": [
+      "Price change: move along. Other factors: shift.",
+      "Inferior goods: demand falls when income rises. Complements: opposite direction."
+     ],
+     "exercises": [
+      {
+       "prompt": "A fall in the price of a good will lead to",
+       "options": [
+        "an increase in demand",
+        "a decrease in demand",
+        "an extension of demand",
+        "a contraction of demand"
+       ],
+       "correctIndex": 2,
+       "explanation": "The movement is along the same demand curve."
+      },
+      {
+       "prompt": "Which of the following will shift the demand curve for a normal good to the right?",
+       "options": [
+        "An increase in consumers’ income",
+        "A fall in its price",
+        "A fall in the price of its complement",
+        "A rise in its price"
+       ],
+       "correctIndex": 0,
+       "explanation": "A price change causes only a movement along the curve."
+      },
+      {
+       "prompt": "Two goods that are used together are called",
+       "options": [
+        "substitutes",
+        "complements",
+        "inferior goods",
+        "Giffen goods"
+       ],
+       "correctIndex": 1,
+       "explanation": "A rise in the price of one reduces the demand for the other."
+      },
+      {
+       "prompt": "The demand for an inferior good falls when",
+       "options": [
+        "its price falls",
+        "consumers’ income falls",
+        "population falls",
+        "consumers’ income rises"
+       ],
+       "correctIndex": 3,
+       "explanation": "Consumers switch to better goods."
+      }
+     ]
+    },
+    {
+     "id": "elasticity",
+     "title": "Elasticity of demand",
+     "body": [
+      "**Price elasticity of demand (PED)** measures how much the quantity demanded responds to a change in price: **PED = % change in quantity demanded ÷ % change in price** (ignore the negative sign).",
+      "| PED | Description | Meaning |",
+      "| greater than 1 | elastic | quantity changes by a bigger percentage than price (luxuries) |",
+      "| less than 1 | inelastic | quantity changes by a smaller percentage (salt, medicine, petrol) |",
+      "| equal to 1 | unitary | the same percentage |",
+      "| 0 | perfectly inelastic | no change in quantity (a vertical curve) |",
+      "| infinity | perfectly elastic | any change gives zero demand (a horizontal curve) |",
+      "**Example:** the price of a good rises from ₦100 to ₦120 (20%), and the quantity falls from 500 to 400 (20%). PED = 20 ÷ 20 = **1** (unitary). If the quantity fell from 500 to 450 (10%), PED = 10 ÷ 20 = **0.5** (inelastic).",
+      "**Determinants:** the **availability of substitutes** (more substitutes, more elastic); **necessity or luxury**; the **proportion of income spent** on the good; **time** (more elastic in the long run); and the **number of uses**.",
+      "**Total revenue and PED:** for an **elastic** demand, a price **fall increases** total revenue. For an **inelastic** demand, a price **rise increases** total revenue (so the government taxes inelastic goods such as tobacco and petrol).",
+      "**Income elasticity of demand** = % change in quantity ÷ % change in income (positive for normal goods, negative for inferior goods). **Cross elasticity of demand** = % change in the quantity of A ÷ % change in the price of B (positive for substitutes, negative for complements)."
+     ],
+     "keyPoints": [
+      "PED = %ΔQ ÷ %ΔP. Over 1: elastic. Under 1: inelastic.",
+      "Inelastic: a price rise raises revenue."
+     ],
+     "exercises": [
+      {
+       "prompt": "A price rise of 10% causes the quantity demanded to fall by 20%. The price elasticity of demand is",
+       "options": [
+        "2",
+        "0.5",
+        "10",
+        "200"
+       ],
+       "correctIndex": 0,
+       "explanation": "20 ÷ 10 = 2, so demand is elastic."
+      },
+      {
+       "prompt": "The demand for salt is",
+       "options": [
+        "price elastic",
+        "unitary elastic",
+        "price inelastic",
+        "perfectly elastic"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is a cheap necessity with few substitutes."
+      },
+      {
+       "prompt": "When demand is inelastic, an increase in price will",
+       "options": [
+        "reduce total revenue",
+        "leave total revenue unchanged",
+        "make demand elastic",
+        "increase total revenue"
+       ],
+       "correctIndex": 3,
+       "explanation": "Quantity falls by a smaller percentage than price rises."
+      },
+      {
+       "prompt": "A positive cross elasticity of demand indicates that the goods are",
+       "options": [
+        "complements",
+        "substitutes",
+        "inferior goods",
+        "unrelated"
+       ],
+       "correctIndex": 1,
+       "explanation": "A rise in the price of A raises the demand for B."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-consumer",
+   "intro": "Consumer behaviour is about how a person gets the most satisfaction from limited income. JAMB asks about utility, marginal utility, the law of diminishing marginal utility and consumer equilibrium.",
+   "keyFormula": "Marginal utility falls as more units are consumed",
+   "sections": [
+    {
+     "id": "utility",
+     "title": "Utility and consumer equilibrium",
+     "body": [
+      "**Utility** is the satisfaction a consumer gets from consuming a good. **Total utility (TU)** is the total satisfaction from all the units consumed. **Marginal utility (MU)** is the **extra satisfaction from the last unit**: MU = change in TU ÷ change in quantity.",
+      "**Law of diminishing marginal utility:** as a consumer takes more units of a good, **the marginal utility of each additional unit falls**. Total utility **rises at a decreasing rate**, reaches a maximum when MU = 0, and then **falls** when MU is negative.",
+      "| Units of oranges | Total utility | Marginal utility |",
+      "| 1 | 20 | 20 |",
+      "| 2 | 36 | 16 |",
+      "| 3 | 48 | 12 |",
+      "| 4 | 56 | 8 |",
+      "| 5 | 60 | 4 |",
+      "| 6 | 60 | 0 |",
+      "| 7 | 56 | −4 |",
+      "Total utility is at its **maximum (60) when marginal utility is zero**. The assumptions of the law are that the units are identical, the consumption is continuous (in a given period), the consumer is rational, and tastes stay the same.",
+      "**Consumer’s equilibrium (one good):** the consumer maximises satisfaction by buying units until **MU = price**. **For two or more goods**, the equal marginal principle: **MUₐ ÷ Pₐ = MU_b ÷ P_b = MU_c ÷ P_c**. The consumer shifts spending from the good with the lower MU per naira to the one with the higher MU per naira.",
+      "**Indifference curves** show combinations of two goods giving the same satisfaction. They slope downward and are convex to the origin; those farther from the origin show higher satisfaction; and two curves cannot cross. The **budget line** shows the combinations that the income can buy. The consumer is in equilibrium where the **budget line is tangent to the highest possible indifference curve**.",
+      "**Consumer surplus** is the difference between what a consumer is willing to pay and what he actually pays. **Consumer sovereignty** means that consumers decide what is produced by spending their money."
+     ],
+     "keyPoints": [
+      "MU falls as consumption rises. TU is a maximum when MU = 0.",
+      "Equilibrium: MU ÷ P equal across goods."
+     ],
+     "exercises": [
+      {
+       "prompt": "The additional satisfaction from consuming one more unit of a good is",
+       "options": [
+        "total utility",
+        "consumer surplus",
+        "marginal utility",
+        "average utility"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is the change in total utility."
+      },
+      {
+       "prompt": "Total utility is at its maximum when marginal utility is",
+       "options": [
+        "zero",
+        "maximum",
+        "negative",
+        "equal to price"
+       ],
+       "correctIndex": 0,
+       "explanation": "Further units would reduce total utility."
+      },
+      {
+       "prompt": "The law of diminishing marginal utility states that as a person consumes more units of a good, the",
+       "options": [
+        "total satisfaction falls at once",
+        "satisfaction from each extra unit falls",
+        "price falls",
+        "income rises"
+       ],
+       "correctIndex": 1,
+       "explanation": "The extra unit gives less additional satisfaction."
+      },
+      {
+       "prompt": "The difference between what a consumer is willing to pay and what he actually pays is",
+       "options": [
+        "producer surplus",
+        "marginal utility",
+        "total utility",
+        "consumer surplus"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is the gain from buying at the market price."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-supply",
+   "intro": "Supply is the quantity of a good that producers are willing and able to sell at each price. JAMB asks for the law of supply, what shifts it, and the elasticity of supply.",
+   "keyFormula": "Law of supply: price up, quantity supplied up",
+   "sections": [
+    {
+     "id": "supply",
+     "title": "The law of supply and its determinants",
+     "body": [
+      "**Supply** is the quantity of a good that a producer is **willing and able** to offer for sale at a given price in a given period. **The law of supply:** other things equal, **the higher the price, the greater the quantity supplied**. The supply curve **slopes upward from left to right**. A higher price brings higher profit, so existing firms produce more and new firms enter.",
+      "**A change in price** causes a **movement along** the supply curve (an **extension** when the price rises; a **contraction** when it falls). **Other factors** cause a **shift**: an increase in supply shifts it to the right; a decrease shifts it to the left.",
+      "**Determinants of supply:** (1) the **cost of production** (wages, raw materials, rent); (2) **technology** (better technology increases supply); (3) **taxes** (a tax reduces supply) and **subsidies** (a subsidy increases supply); (4) the **prices of other goods** (a farmer may switch from maize to cassava); (5) the **number of firms**; (6) **weather and natural disasters** (important for agriculture); (7) **expectations** of future prices; (8) **government policy and political stability**.",
+      "**Joint supply:** goods produced together (beef and hides). **Competitive supply:** goods produced from the same resource (maize and yam on the same land).",
+      "**Short-run and long-run supply:** supply of agricultural goods is **inelastic** in the short run, because crops take time to grow. The supply of a **perishable** good is inelastic (it must be sold quickly).",
+      "**Market supply** is the sum of the supplies of all firms."
+     ],
+     "keyPoints": [
+      "Price rises: extension. Other factors: shift.",
+      "A tax reduces supply; a subsidy raises it."
+     ],
+     "exercises": [
+      {
+       "prompt": "An improvement in technology will cause the supply curve to",
+       "options": [
+        "shift to the right",
+        "shift to the left",
+        "become vertical",
+        "remain unchanged"
+       ],
+       "correctIndex": 0,
+       "explanation": "Costs fall, so more is supplied at each price."
+      },
+      {
+       "prompt": "A rise in the price of a good causes",
+       "options": [
+        "an increase in supply",
+        "a decrease in supply",
+        "an extension of supply",
+        "a contraction of supply"
+       ],
+       "correctIndex": 2,
+       "explanation": "This is a movement along the supply curve."
+      },
+      {
+       "prompt": "The imposition of a tax on a producer will",
+       "options": [
+        "increase supply",
+        "have no effect",
+        "increase demand",
+        "reduce supply"
+       ],
+       "correctIndex": 3,
+       "explanation": "The tax raises costs."
+      },
+      {
+       "prompt": "Which of these is a determinant of the supply of agricultural products?",
+       "options": [
+        "Consumers’ tastes",
+        "The weather",
+        "The size of the population",
+        "Consumers’ income"
+       ],
+       "correctIndex": 1,
+       "explanation": "Rainfall and drought change the harvest."
+      }
+     ]
+    },
+    {
+     "id": "pes",
+     "title": "Elasticity of supply",
+     "body": [
+      "**Price elasticity of supply (PES)** = % change in quantity supplied ÷ % change in price. **Elastic** if PES is more than 1; **inelastic** if less than 1; **unitary** if equal to 1.",
+      "**Example:** the price rises 10% and the quantity supplied rises 5%. PES = 5 ÷ 10 = **0.5** (inelastic).",
+      "**Determinants:** the **time period** (supply is more elastic in the long run); **the availability of spare capacity and stocks**; the **mobility of factors of production**; the **perishability of the good** (perishable goods are inelastic); and the **ease of storage**.",
+      "**Special cases:** the supply curve of an item with a fixed quantity, such as an original painting or land, is **vertical** (perfectly inelastic). A straight line supply curve that starts at the origin has a **PES of exactly 1**."
+     ],
+     "keyPoints": [
+      "PES = %ΔQs ÷ %ΔP.",
+      "Perishable goods and short periods: inelastic supply."
+     ],
+     "exercises": [
+      {
+       "prompt": "A price rise of 20% leads to a 40% rise in the quantity supplied. The elasticity of supply is",
+       "options": [
+        "0.5",
+        "8",
+        "2",
+        "20"
+       ],
+       "correctIndex": 2,
+       "explanation": "40 ÷ 20 = 2, which is elastic."
+      },
+      {
+       "prompt": "The supply of fresh tomatoes in the short run is",
+       "options": [
+        "inelastic",
+        "elastic",
+        "perfectly elastic",
+        "unitary elastic"
+       ],
+       "correctIndex": 0,
+       "explanation": "They are perishable and cannot be quickly increased."
+      },
+      {
+       "prompt": "Which will make supply more elastic?",
+       "options": [
+        "A shorter time period",
+        "A longer time period",
+        "No spare capacity",
+        "Perishable goods"
+       ],
+       "correctIndex": 1,
+       "explanation": "Producers can adjust output fully."
+      },
+      {
+       "prompt": "The supply curve of a fixed quantity such as land is",
+       "options": [
+        "horizontal",
+        "upward sloping",
+        "downward sloping",
+        "vertical"
+       ],
+       "correctIndex": 3,
+       "explanation": "The quantity cannot change with price."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-price",
+   "intro": "Price is determined where demand equals supply. This is one of the most tested topics. JAMB asks for equilibrium, what happens when demand or supply shifts, and the effects of price controls and taxes. Practise the diagram and reasoning.",
+   "keyFormula": "Equilibrium price: Qd = Qs",
+   "sections": [
+    {
+     "id": "equilibrium",
+     "title": "Equilibrium price and shifts",
+     "body": [
+      "**Equilibrium** is the price at which **the quantity demanded equals the quantity supplied**. At a price above it, there is a **surplus (excess supply)**, so sellers lower the price. At a price below it, there is a **shortage (excess demand)**, so buyers bid the price up. So the market moves to the equilibrium: this is the **price mechanism**.",
+      "**Example:** Qd = 100 − 2P, Qs = 4P − 20. At equilibrium 100 − 2P = 4P − 20, so 6P = 120, **P = 20** and **Q = 60**. At P = 30, Qd = 40 and Qs = 100, a surplus of 60.",
+      "| Change | Effect on equilibrium price | Effect on quantity |",
+      "| Demand rises (supply constant) | rises | rises |",
+      "| Demand falls | falls | falls |",
+      "| Supply rises (demand constant) | falls | rises |",
+      "| Supply falls | rises | falls |",
+      "| Both rise | uncertain | rises |",
+      "**Functions of the price mechanism:** it **rations** scarce goods, **signals** to producers what to make, and **allocates** resources. It is the way a market economy answers “what, how and for whom”.",
+      "**Example of a shift:** if there is a rise in consumers’ income, demand for a normal good shifts right; the price and the quantity both rise. If a drought hits maize farmers, supply shifts left; the price rises but the quantity falls."
+     ],
+     "keyPoints": [
+      "Surplus lowers the price; shortage raises it.",
+      "Demand up: price and quantity up. Supply up: price down, quantity up."
+     ],
+     "exercises": [
+      {
+       "prompt": "At the equilibrium price",
+       "options": [
+        "the quantity demanded equals the quantity supplied",
+        "there is a surplus",
+        "there is a shortage",
+        "the price is zero"
+       ],
+       "correctIndex": 0,
+       "explanation": "The market clears."
+      },
+      {
+       "prompt": "If the price is above the equilibrium price, there will be",
+       "options": [
+        "a shortage",
+        "no change",
+        "a surplus",
+        "an increase in demand"
+       ],
+       "correctIndex": 2,
+       "explanation": "Sellers cannot sell all their goods and lower prices."
+      },
+      {
+       "prompt": "An increase in the demand for a good, with supply unchanged, will cause",
+       "options": [
+        "a fall in price and quantity",
+        "a rise in price and a fall in quantity",
+        "no change in price",
+        "an increase in price and quantity"
+       ],
+       "correctIndex": 3,
+       "explanation": "The demand curve shifts to the right."
+      },
+      {
+       "prompt": "Given Qd = 80 − 4P and Qs = 6P − 20, the equilibrium quantity is",
+       "options": [
+        "10",
+        "40",
+        "20",
+        "60"
+       ],
+       "correctIndex": 1,
+       "explanation": "80 − 4P = 6P − 20 gives P = 10, so Q = 80 − 40 = 40."
+      }
+     ],
+     "figure": {
+      "file": "jeco-equilibrium.svg",
+      "alt": "A downward-sloping demand curve and an upward-sloping supply curve crossing at the equilibrium price P-star and quantity Q-star.",
+      "caption": "The market settles where demand equals supply."
+     }
+    },
+    {
+     "id": "controls",
+     "title": "Price controls, taxes and subsidies",
+     "body": [
+      "**Price ceiling (maximum price):** a legal limit **below** the equilibrium price, to protect consumers (for example, on food or fuel or rent). Effect: **shortages**, queues, a **black market** and **rationing**. **Price floor (minimum price):** a legal limit **above** the equilibrium price, to protect producers (for farm products, and the minimum wage). Effect: **surplus**, which the government may buy up and store (a **buffer stock**).",
+      "**Indirect tax (for example VAT or excise duty):** raises costs, **shifts the supply curve to the left**, raising the price and lowering the quantity. The **burden of the tax** is shared between buyers and sellers: the more **inelastic** the demand, the more of the tax falls on the **consumer**. **Subsidy:** shifts the supply curve to the right, lowering the price and raising the quantity.",
+      "**Rent control** keeps rents below the market level: the quantity of housing demanded exceeds the supply, so a shortage of houses follows, and landlords may let property decay.",
+      "**Producer surplus** is the difference between the price producers receive and the minimum they would accept.",
+      "**Buffer stock scheme:** the government buys the surplus in good years, stores it, and sells in bad years to keep prices stable."
+     ],
+     "keyPoints": [
+      "Price ceiling: shortage. Price floor: surplus.",
+      "A tax shifts supply to the left."
+     ],
+     "exercises": [
+      {
+       "prompt": "A maximum price fixed below the equilibrium price will result in",
+       "options": [
+        "a surplus",
+        "no change",
+        "a shortage",
+        "a fall in demand"
+       ],
+       "correctIndex": 2,
+       "explanation": "Demand exceeds supply at the lower price."
+      },
+      {
+       "prompt": "A minimum price fixed above the equilibrium price will result in",
+       "options": [
+        "a surplus",
+        "a shortage",
+        "a lower price",
+        "increased demand"
+       ],
+       "correctIndex": 0,
+       "explanation": "Producers supply more than consumers want."
+      },
+      {
+       "prompt": "The effect of a subsidy on a good is to",
+       "options": [
+        "shift the demand curve to the left",
+        "shift the supply curve to the right",
+        "shift the supply curve to the left",
+        "raise the price"
+       ],
+       "correctIndex": 1,
+       "explanation": "It reduces costs of production."
+      },
+      {
+       "prompt": "A black market usually develops when",
+       "options": [
+        "a minimum price is enforced",
+        "there is a surplus",
+        "taxes are reduced",
+        "a maximum price is set below the equilibrium price"
+       ],
+       "correctIndex": 3,
+       "explanation": "Buyers pay more than the legal price to get the scarce good."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-production",
+   "intro": "Production is the creation of goods and services that satisfy wants. JAMB asks for the types of production, the law of variable proportions, returns to scale and the productivity of labour. Use the table to practise.",
+   "keyFormula": "Total product, average product and marginal product",
+   "sections": [
+    {
+     "id": "production",
+     "title": "Types and measures of production",
+     "body": [
+      "**Production** is the creation of **utility**. **Primary production** extracts natural resources (farming, fishing, mining, forestry). **Secondary production** (manufacturing) changes raw materials into goods (a factory making bread). **Tertiary production** provides **services** (banking, teaching, transport, trade). **Direct production** is for personal use (subsistence farming). **Indirect production** is for exchange.",
+      "**Constituents of production:** the factors of production. **Productivity** is the output per unit of input. **Labour productivity** = total output ÷ number of workers.",
+      "**Total product (TP)** is the total output. **Average product (AP) = TP ÷ number of workers.** **Marginal product (MP)** is the extra output from one more worker: **MP = change in TP ÷ change in the number of workers.**",
+      "| Workers | TP | AP | MP |",
+      "| 1 | 10 | 10 | 10 |",
+      "| 2 | 24 | 12 | 14 |",
+      "| 3 | 36 | 12 | 12 |",
+      "| 4 | 44 | 11 | 8 |",
+      "| 5 | 48 | 9.6 | 4 |",
+      "| 6 | 48 | 8 | 0 |",
+      "**Relationships:** MP rises, then falls. **MP cuts AP at the maximum of AP.** When MP is above AP, AP rises; when MP is below AP, AP falls. TP is at a maximum when MP = 0.",
+      "**Stages of production:** Stage 1: TP rises quickly (increasing returns). Stage 2: TP rises more slowly (diminishing returns), the rational stage. Stage 3: TP falls (negative returns)."
+     ],
+     "keyPoints": [
+      "Primary: extraction. Secondary: manufacturing. Tertiary: services.",
+      "AP = TP ÷ workers. MP = ΔTP ÷ Δworkers."
+     ],
+     "exercises": [
+      {
+       "prompt": "Banking and teaching belong to",
+       "options": [
+        "tertiary production",
+        "primary production",
+        "secondary production",
+        "direct production"
+       ],
+       "correctIndex": 0,
+       "explanation": "They produce services."
+      },
+      {
+       "prompt": "The extra output from employing one more worker is the",
+       "options": [
+        "average product",
+        "total product",
+        "marginal product",
+        "productivity"
+       ],
+       "correctIndex": 2,
+       "explanation": "MP = change in TP ÷ change in workers."
+      },
+      {
+       "prompt": "If 5 workers produce 60 units, the average product is",
+       "options": [
+        "300",
+        "65",
+        "5",
+        "12"
+       ],
+       "correctIndex": 3,
+       "explanation": "60 ÷ 5."
+      },
+      {
+       "prompt": "Total product is at a maximum when marginal product is",
+       "options": [
+        "at a maximum",
+        "zero",
+        "equal to the average product",
+        "negative"
+       ],
+       "correctIndex": 1,
+       "explanation": "After that point TP falls."
+      }
+     ]
+    },
+    {
+     "id": "returns",
+     "title": "The law of diminishing returns and returns to scale",
+     "body": [
+      "**Law of variable proportions (diminishing returns):** if more and more of a **variable factor** (labour) is added to a **fixed factor** (land or machines) in the **short run**, the marginal product of the variable factor will **eventually fall**. In the table above, the marginal product falls from the 3rd worker.",
+      "**Returns to scale (the long run, when all factors can change):** if all inputs are doubled, output may **more than double** (**increasing returns**, because of specialisation and economies of scale), **exactly double** (**constant returns**), or **less than double** (**decreasing returns**, because management becomes hard).",
+      "**Short run and long run:** in the **short run**, at least one factor is fixed. In the **long run**, all factors are variable.",
+      "**Economies of scale** (the fall in average cost as output rises): **internal** (technical, managerial, financial, marketing and risk-bearing economies) and **external** (the benefit to all firms in an industry from a better infrastructure, a skilled labour pool, and supporting industries in one area). **Diseconomies of scale** appear when a firm is too large: poor communication, delays and loss of control.",
+      "**Optimum firm size:** the size at which average cost is the lowest.",
+      "**Ways to raise productivity:** training, better tools, good health, incentives and good management."
+     ],
+     "keyPoints": [
+      "Diminishing returns: in the short run, with a fixed factor.",
+      "Returns to scale: all factors change (the long run)."
+     ],
+     "exercises": [
+      {
+       "prompt": "The law of diminishing returns operates when",
+       "options": [
+        "all factors are variable",
+        "output is constant",
+        "at least one factor of production is fixed",
+        "there is no labour"
+       ],
+       "correctIndex": 2,
+       "explanation": "It applies in the short run."
+      },
+      {
+       "prompt": "If doubling all inputs more than doubles output, there are",
+       "options": [
+        "increasing returns to scale",
+        "decreasing returns to scale",
+        "constant returns to scale",
+        "diminishing marginal returns"
+       ],
+       "correctIndex": 0,
+       "explanation": "Specialisation and large-scale methods increase efficiency."
+      },
+      {
+       "prompt": "Which of the following is an internal economy of scale?",
+       "options": [
+        "A skilled labour pool in the area",
+        "Bulk purchasing of raw materials",
+        "Better roads built by the government",
+        "A nearby supplier"
+       ],
+       "correctIndex": 1,
+       "explanation": "It benefits only the individual firm."
+      },
+      {
+       "prompt": "Diseconomies of scale arise when a firm",
+       "options": [
+        "uses new technology",
+        "trains its workers",
+        "lowers its price",
+        "grows too large to manage well"
+       ],
+       "correctIndex": 3,
+       "explanation": "Communication problems raise average cost."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-costs",
+   "intro": "Costs are the expenses of production. JAMB asks you to calculate fixed, variable, total, average and marginal costs from a table, and to know their shapes. The formulae are short; the arithmetic must be exact.",
+   "keyFormula": "TC = FC + VC.   AC = TC ÷ Q.   MC = ΔTC ÷ ΔQ",
+   "sections": [
+    {
+     "id": "costs",
+     "title": "Types of cost and calculations",
+     "body": [
+      "**Fixed costs (FC)** do not change with output (rent, insurance, a manager’s salary, interest). **Variable costs (VC)** change with output (raw materials, wages of casual workers, fuel). **Total cost TC = FC + VC.**",
+      "**Average fixed cost AFC = FC ÷ Q** (it always falls as output rises). **Average variable cost AVC = VC ÷ Q.** **Average (total) cost AC = TC ÷ Q = AFC + AVC.** **Marginal cost MC = the change in TC from producing one more unit = ΔTC ÷ ΔQ.**",
+      "| Output Q | FC | VC | TC | AFC | AVC | AC | MC |",
+      "| 0 | 100 | 0 | 100 | | | | |",
+      "| 1 | 100 | 60 | 160 | 100 | 60 | 160 | 60 |",
+      "| 2 | 100 | 100 | 200 | 50 | 50 | 100 | 40 |",
+      "| 3 | 100 | 120 | 220 | 33.3 | 40 | 73.3 | 20 |",
+      "| 4 | 100 | 160 | 260 | 25 | 40 | 65 | 40 |",
+      "| 5 | 100 | 250 | 350 | 20 | 50 | 70 | 90 |",
+      "**Shapes of the curves:** AFC slopes downward all the way. AVC, AC and MC are **U-shaped**. **MC cuts both AVC and AC at their lowest points.** When MC is below AC, AC falls; when MC is above AC, AC rises. In the table above, MC is below AC up to Q = 4, so AC keeps falling (to 65). At Q = 5, MC (90) is above AC, so AC rises (to 70). MC therefore cuts AC at its lowest point, between Q = 4 and Q = 5.",
+      "**Explicit costs** are actual payments. **Implicit costs** are the value of resources owned by the firm (an owner’s own time). **Opportunity cost** includes both. **Short run and long run:** all costs are variable in the long run. **Sunk cost:** money already spent that cannot be recovered."
+     ],
+     "keyPoints": [
+      "TC = FC + VC. AC = TC ÷ Q. MC = ΔTC ÷ ΔQ.",
+      "MC cuts AC at the lowest point of AC."
+     ],
+     "exercises": [
+      {
+       "prompt": "If total fixed cost is ₦500 and output is 50 units, the average fixed cost is",
+       "options": [
+        "₦10",
+        "₦25 000",
+        "₦450",
+        "₦550"
+       ],
+       "correctIndex": 0,
+       "explanation": "500 ÷ 50."
+      },
+      {
+       "prompt": "The total cost of producing 10 units is ₦800 and of 11 units is ₦870. The marginal cost of the 11th unit is",
+       "options": [
+        "₦79",
+        "₦870",
+        "₦70",
+        "₦800"
+       ],
+       "correctIndex": 2,
+       "explanation": "870 − 800."
+      },
+      {
+       "prompt": "Which of these is a fixed cost?",
+       "options": [
+        "Raw materials",
+        "Electricity used by machines",
+        "Fuel for delivery",
+        "Rent of the factory"
+       ],
+       "correctIndex": 3,
+       "explanation": "It has to be paid whatever the output."
+      },
+      {
+       "prompt": "The marginal cost curve cuts the average cost curve at",
+       "options": [
+        "the maximum point of AC",
+        "the minimum point of the average cost curve",
+        "the point where AC is falling",
+        "the origin"
+       ],
+       "correctIndex": 1,
+       "explanation": "Where MC = AC, the AC curve stops falling and starts to rise."
+      }
+     ],
+     "figure": {
+      "file": "jeco-costs.svg",
+      "alt": "Three cost curves against output: a U-shaped marginal cost curve that crosses the U-shaped average variable cost and average cost curves at their lowest points.",
+      "caption": "MC cuts AVC and AC at their minimum points."
+     }
+    }
+   ]
+  },
+  {
+   "id": "eco-revenue",
+   "intro": "Revenue is the money a firm receives from sales. JAMB asks you to calculate total, average and marginal revenue, to find the profit-maximising output, and to compare perfect competition and monopoly.",
+   "keyFormula": "TR = P × Q.   AR = TR ÷ Q = P.   MR = ΔTR ÷ ΔQ.   Profit is maximised where MC = MR",
+   "sections": [
+    {
+     "id": "revenue",
+     "title": "Revenue and profit maximisation",
+     "body": [
+      "**Total revenue TR = price × quantity.** **Average revenue AR = TR ÷ Q = price** (the AR curve is the demand curve). **Marginal revenue MR = change in TR from selling one more unit.**",
+      "**Perfect competition:** the firm is a **price taker**, so the price is constant. **AR = MR = price** (a horizontal line). **Monopoly or imperfect competition:** the demand curve slopes downward, so to sell more the price must fall: **MR is below AR** and falls faster.",
+      "| Q | Price (AR) | TR | MR |",
+      "| 1 | 10 | 10 | 10 |",
+      "| 2 | 9 | 18 | 8 |",
+      "| 3 | 8 | 24 | 6 |",
+      "| 4 | 7 | 28 | 4 |",
+      "| 5 | 6 | 30 | 2 |",
+      "| 6 | 5 | 30 | 0 |",
+      "**Profit = total revenue − total cost.** **Normal profit** is the minimum reward to keep the entrepreneur in business (included in the costs). **Supernormal (abnormal) profit** is the profit above normal. A firm makes a **loss** when TC exceeds TR.",
+      "**Profit-maximising rule:** produce the output where **marginal cost (MC) = marginal revenue (MR)**, with MC rising. Producing a unit that adds more to cost than to revenue reduces profit.",
+      "**Break-even point:** where TR = TC (the profit is zero). **The shutdown rule:** a firm shuts down in the short run if the price falls below the average variable cost.",
+      "**Example:** if MR = ₦20 and MC = ₦15, the firm should produce more. If MC = ₦25, it should reduce output."
+     ],
+     "keyPoints": [
+      "MR = MC maximises profit.",
+      "Perfect competition: AR = MR = price."
+     ],
+     "exercises": [
+      {
+       "prompt": "A firm sells 50 units at ₦20 each. Its total revenue is",
+       "options": [
+        "₦70",
+        "₦2.5",
+        "₦1 000",
+        "₦400"
+       ],
+       "correctIndex": 2,
+       "explanation": "TR = price × quantity."
+      },
+      {
+       "prompt": "A firm maximises profit by producing the output at which",
+       "options": [
+        "marginal cost equals marginal revenue",
+        "total cost is lowest",
+        "average cost is lowest",
+        "average revenue is highest"
+       ],
+       "correctIndex": 0,
+       "explanation": "This is the profit-maximising rule."
+      },
+      {
+       "prompt": "Total revenue of ₦400 is obtained from 20 units. The average revenue is",
+       "options": [
+        "₦8 000",
+        "₦20",
+        "₦380",
+        "₦420"
+       ],
+       "correctIndex": 1,
+       "explanation": "AR = TR ÷ Q."
+      },
+      {
+       "prompt": "Under perfect competition, the marginal revenue of a firm is",
+       "options": [
+        "less than the price",
+        "greater than the price",
+        "zero",
+        "equal to the price"
+       ],
+       "correctIndex": 3,
+       "explanation": "The firm can sell any amount at the market price."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-markets",
+   "intro": "A market structure describes how competitive an industry is. JAMB compares perfect competition, monopoly, monopolistic competition and oligopoly. The table of features is the key.",
+   "keyFormula": "Perfect competition → monopolistic competition → oligopoly → monopoly",
+   "sections": [
+    {
+     "id": "structures",
+     "title": "The four market structures",
+     "body": [
+      "| Feature | Perfect competition | Monopoly | Monopolistic competition | Oligopoly |",
+      "| Number of sellers | very many | one | many | a few |",
+      "| Product | identical (homogeneous) | no close substitute | differentiated (branding) | identical or differentiated |",
+      "| Entry | free | blocked | free | difficult |",
+      "| Price | price taker | price maker | some control | price leadership, rigid |",
+      "| Examples | farm produce, a stock market | NEPA (formerly), a utility | restaurants, hair salons, soap | telecoms, cement, banks |",
+      "**Perfect competition** requires: many buyers and sellers, identical products, free entry and exit, perfect knowledge, and perfect mobility of factors. In the long run, firms earn only **normal profit**.",
+      "**Monopoly:** a single seller. **Sources:** control of raw materials, a patent or copyright, a government licence, large economies of scale (**natural monopoly**) or a merger. **Effects:** higher prices and lower output, possible exploitation, but it may allow economies of scale and finance for research. **Price discrimination:** charging different prices to different buyers for the same product (student discounts, peak and off-peak rates). It needs separate markets that cannot be resold between.",
+      "**Monopolistic competition:** firms use **branding, advertising and product differentiation**, so there is **non-price competition**.",
+      "**Oligopoly:** firms are **interdependent** (each watches the others). They may form a **cartel** (an agreement to fix prices and output, such as **OPEC**). **Price rigidity** is explained by the **kinked demand curve**. Non-price competition (advertising, quality, free gifts) is common.",
+      "**Government control of monopolies:** laws against restrictive practices, price controls, nationalisation, taxes on supernormal profit, and encouraging competition.",
+      "**Monopsony** is a market with **one buyer**. **Duopoly** has two sellers."
+     ],
+     "keyPoints": [
+      "Perfect competition: price taker, identical goods, free entry.",
+      "Monopoly: one seller. Oligopoly: few sellers, interdependence."
+     ],
+     "exercises": [
+      {
+       "prompt": "A market with only one seller is",
+       "options": [
+        "a monopoly",
+        "an oligopoly",
+        "perfect competition",
+        "monopolistic competition"
+       ],
+       "correctIndex": 0,
+       "explanation": "He has control over the price."
+      },
+      {
+       "prompt": "Which of the following is a feature of perfect competition?",
+       "options": [
+        "A single seller",
+        "Barriers to entry",
+        "Homogeneous products",
+        "Product differentiation"
+       ],
+       "correctIndex": 2,
+       "explanation": "The goods of all firms are identical."
+      },
+      {
+       "prompt": "OPEC is an example of",
+       "options": [
+        "a monopoly",
+        "a trade union",
+        "a monopsony",
+        "a cartel"
+       ],
+       "correctIndex": 3,
+       "explanation": "Member countries agree on oil output and prices."
+      },
+      {
+       "prompt": "Brand names and advertising are most important in",
+       "options": [
+        "perfect competition",
+        "monopolistic competition and oligopoly",
+        "pure monopoly",
+        "a command economy"
+       ],
+       "correctIndex": 1,
+       "explanation": "These firms use non-price competition."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-national-income",
+   "intro": "National income measures the total output of an economy. JAMB asks for GDP, GNP, NNP, per capita income, the three methods of measurement and the multiplier. Learn the chain GDP → GNP → NNP.",
+   "keyFormula": "GNP = GDP + net income from abroad.   NNP = GNP − depreciation.   Per capita income = national income ÷ population",
+   "sections": [
+    {
+     "id": "measures",
+     "title": "Measuring national income",
+     "body": [
+      "**Gross Domestic Product (GDP)** is the total value of all final goods and services produced **within a country** in a year, by both citizens and foreigners. **Gross National Product (GNP)** = GDP + **net income from abroad** (income earned by citizens abroad − income earned by foreigners in the country). **Net National Product (NNP) = GNP − depreciation (capital consumption).** **National income = NNP** (at factor cost).",
+      "**Example:** GDP = ₦900 billion; net income from abroad = −₦50 billion; depreciation = ₦70 billion. GNP = 900 − 50 = **₦850 billion**. NNP = 850 − 70 = **₦780 billion**.",
+      "**Per capita income** = national income ÷ population. If the national income is ₦780 billion and the population is 200 million, the per capita income is ₦3 900.",
+      "**Three methods of measuring:** (1) **Output (product) method:** add the **value added** at each stage of production (to avoid double counting, count only final goods). (2) **Income method:** add all incomes earned: **wages, rent, interest and profit**. (3) **Expenditure method:** **C + I + G + (X − M)** (consumption, investment, government spending and net exports). All three should give the same figure.",
+      "**Nominal and real GDP:** nominal GDP is at current prices. **Real GDP** is adjusted for inflation (so it shows the true change in output). **Real GDP = nominal GDP ÷ price index × 100.**",
+      "**Difficulties in measuring:** the **non-market sector** (subsistence farming and housework are hard to value), the **informal economy** (unrecorded trade), **double counting**, **illegal activities**, **lack of accurate data** (poor record keeping and illiteracy), **different price levels** between countries, and the **exclusion of the quality of life**.",
+      "**Uses:** to measure growth, compare countries, plan, and judge standards of living (but GDP per capita does not show how income is shared)."
+     ],
+     "keyPoints": [
+      "GNP = GDP + net income from abroad. NNP = GNP − depreciation.",
+      "Three methods: output, income and expenditure."
+     ],
+     "exercises": [
+      {
+       "prompt": "Net National Product (NNP) is obtained by",
+       "options": [
+        "subtracting depreciation from GNP",
+        "adding depreciation to GNP",
+        "subtracting imports from GNP",
+        "adding exports to GDP"
+       ],
+       "correctIndex": 0,
+       "explanation": "NNP = GNP − capital consumption."
+      },
+      {
+       "prompt": "The method of measuring national income that adds up wages, rent, interest and profit is the",
+       "options": [
+        "output method",
+        "expenditure method",
+        "income method",
+        "value method"
+       ],
+       "correctIndex": 2,
+       "explanation": "It adds the earnings of the factors of production."
+      },
+      {
+       "prompt": "The GDP of a country is ₦500 billion and its population is 100 million. The GDP per capita is",
+       "options": [
+        "₦50 000",
+        "₦500",
+        "₦5 000 000",
+        "₦5 000"
+       ],
+       "correctIndex": 3,
+       "explanation": "500 billion ÷ 100 million."
+      },
+      {
+       "prompt": "Double counting is avoided in the output method by counting only",
+       "options": [
+        "intermediate goods",
+        "final goods or the value added",
+        "imports",
+        "exports only"
+       ],
+       "correctIndex": 1,
+       "explanation": "Otherwise the same value would be counted several times."
+      }
+     ]
+    },
+    {
+     "id": "multiplier",
+     "title": "Circular flow and the multiplier",
+     "body": [
+      "**Circular flow:** households supply factors of production to firms and receive income; firms supply goods and services and receive spending. **Injections** (investment, government spending, exports) **raise** the flow; **leakages (withdrawals)** (saving, taxes, imports) **reduce** it. National income is in equilibrium when **injections = leakages**.",
+      "**Consumption and saving:** **Y = C + S.** The **marginal propensity to consume (MPC)** = change in consumption ÷ change in income. The **marginal propensity to save (MPS)** = change in saving ÷ change in income. **MPC + MPS = 1.** The **average propensity to consume (APC)** = C ÷ Y.",
+      "**The multiplier:** a change in investment (or other injection) causes a **larger change in national income**. **Multiplier k = 1 ÷ (1 − MPC) = 1 ÷ MPS.** Change in income = k × change in investment.",
+      "**Example:** MPC = 0.8, so MPS = 0.2 and k = 1 ÷ 0.2 = **5**. An increase in investment of ₦10 million raises national income by 5 × 10 = **₦50 million**.",
+      "**With taxes and imports:** the multiplier is smaller, k = 1 ÷ (MPS + MPT + MPM).",
+      "**Keynes** argued that an economy can settle at a level below full employment, and that the government should raise spending to restore demand."
+     ],
+     "keyPoints": [
+      "k = 1 ÷ (1 − MPC) = 1 ÷ MPS. MPC + MPS = 1.",
+      "Equilibrium: injections = leakages."
+     ],
+     "exercises": [
+      {
+       "prompt": "If the marginal propensity to consume is 0.75, the multiplier is",
+       "options": [
+        "0.25",
+        "1.33",
+        "4",
+        "3"
+       ],
+       "correctIndex": 2,
+       "explanation": "k = 1 ÷ (1 − 0.75) = 4."
+      },
+      {
+       "prompt": "Which of the following is a leakage from the circular flow of income?",
+       "options": [
+        "Saving",
+        "Investment",
+        "Government spending",
+        "Exports"
+       ],
+       "correctIndex": 0,
+       "explanation": "Saving takes money out of the flow of spending."
+      },
+      {
+       "prompt": "If MPC = 0.6, then MPS is",
+       "options": [
+        "0.6",
+        "0.4",
+        "1.6",
+        "0.04"
+       ],
+       "correctIndex": 1,
+       "explanation": "MPC + MPS = 1."
+      },
+      {
+       "prompt": "An increase in investment of ₦20 million with MPS = 0.25 raises national income by",
+       "options": [
+        "₦5 million",
+        "₦20 million",
+        "₦100 million",
+        "₦80 million"
+       ],
+       "correctIndex": 3,
+       "explanation": "k = 1 ÷ 0.25 = 4, and 4 × 20 = 80."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-money",
+   "intro": "Money is anything generally accepted as a means of payment. JAMB asks for the functions and characteristics of money, the types of money, the value of money, the quantity theory and how banks create credit.",
+   "keyFormula": "Medium of exchange, unit of account, store of value, standard of deferred payment",
+   "sections": [
+    {
+     "id": "money",
+     "title": "Functions, characteristics and types of money",
+     "body": [
+      "**Barter** is the direct exchange of goods for goods. **Problems of barter:** the **double coincidence of wants**, no common measure of value, no way of storing value, and goods that cannot be divided (a cow cannot be split). Money solves these.",
+      "**Functions of money:** (1) **medium of exchange**; (2) **unit of account** (a measure of value); (3) **store of value**; (4) **standard of deferred payment** (a debt can be paid later); (5) a means of transferring value from place to place.",
+      "**Characteristics of good money:** acceptability, **durability**, **portability**, **divisibility**, **homogeneity** (uniform), **scarcity** (limited supply) and **stability of value**.",
+      "**Types of money:** **commodity money** (cowries, salt, gold); **metallic money** (coins); **paper money (notes)**; **bank money** (cheques, debit cards, transfers); and **electronic money** (mobile money, POS payments, bank apps). **Legal tender** is money that must be accepted by law in payment of debts (naira notes and coins). **Cheques are not legal tender.** **Fiduciary money** is accepted because people trust it (notes).",
+      "**Demand for money:** for **transactions**, **precaution** and **speculation** (Keynes). **Supply of money:** notes and coins plus bank deposits, controlled by the Central Bank.",
+      "**Value of money** is its purchasing power: when prices rise, the value of money falls. **The quantity theory (Fisher):** **MV = PT**, where M is the money supply, V the velocity of circulation, P the price level and T the volume of transactions. If V and T are constant, **a rise in M raises P in proportion.**"
+     ],
+     "keyPoints": [
+      "Functions: exchange, account, store, deferred payment.",
+      "MV = PT. Legal tender: notes and coins."
+     ],
+     "exercises": [
+      {
+       "prompt": "The problem of barter that money solves is the",
+       "options": [
+        "double coincidence of wants",
+        "scarcity of goods",
+        "high price of goods",
+        "inflation"
+       ],
+       "correctIndex": 0,
+       "explanation": "Both parties must want what the other has."
+      },
+      {
+       "prompt": "Which of the following is a function of money?",
+       "options": [
+        "A source of income",
+        "A factor of production",
+        "A store of value",
+        "A means of production"
+       ],
+       "correctIndex": 2,
+       "explanation": "Money can be kept to buy goods later."
+      },
+      {
+       "prompt": "In the equation MV = PT, the letter V stands for",
+       "options": [
+        "value of money",
+        "volume of trade",
+        "variable cost",
+        "velocity of circulation"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is the number of times money changes hands."
+      },
+      {
+       "prompt": "The money which must be accepted by law in settling debt is",
+       "options": [
+        "a cheque",
+        "legal tender",
+        "a bill of exchange",
+        "a promissory note"
+       ],
+       "correctIndex": 1,
+       "explanation": "It cannot lawfully be refused."
+      }
+     ]
+    },
+    {
+     "id": "credit",
+     "title": "Credit creation and the money multiplier",
+     "body": [
+      "**Commercial banks** accept deposits and make loans. They keep only a fraction of deposits as cash (the **cash ratio**) because not all depositors withdraw at once. They lend the rest, and the loans are re-deposited: this **creates credit (bank money)**.",
+      "**Credit multiplier = 1 ÷ cash ratio** (reserve ratio). **Maximum total deposits = the initial deposit × 1 ÷ cash ratio.**",
+      "**Example:** a bank receives a ₦1 000 deposit and keeps a cash ratio of 20% (0.2). The multiplier = 1 ÷ 0.2 = 5. The total deposits can rise to ₦5 000, so banks can create ₦4 000 of new money.",
+      "**Limits to credit creation:** the cash ratio, the amount of cash in the economy, the demand for loans, the Central Bank’s controls, and the willingness of people to use banks (the “banking habit”).",
+      "**Central Bank controls on credit:** raising the **cash ratio** or the **liquidity ratio** reduces lending. See the lesson on Financial Institutions."
+     ],
+     "keyPoints": [
+      "Credit multiplier = 1 ÷ cash ratio.",
+      "Banks lend more than they keep as cash."
+     ],
+     "exercises": [
+      {
+       "prompt": "If the cash ratio is 10%, the credit multiplier is",
+       "options": [
+        "0.1",
+        "100",
+        "10",
+        "1"
+       ],
+       "correctIndex": 2,
+       "explanation": "1 ÷ 0.1 = 10."
+      },
+      {
+       "prompt": "A bank receives a deposit of ₦2 000 with a cash ratio of 25%. The maximum total deposits it can support are",
+       "options": [
+        "₦8 000",
+        "₦500",
+        "₦2 500",
+        "₦10 000"
+       ],
+       "correctIndex": 0,
+       "explanation": "2 000 ÷ 0.25."
+      },
+      {
+       "prompt": "Commercial banks can create credit because",
+       "options": [
+        "they print money",
+        "only a part of deposits is demanded in cash at any time",
+        "the government allows it",
+        "they own the Central Bank"
+       ],
+       "correctIndex": 1,
+       "explanation": "They lend out the rest."
+      },
+      {
+       "prompt": "A rise in the cash ratio required of banks will",
+       "options": [
+        "increase credit creation",
+        "have no effect",
+        "increase their profits",
+        "reduce their ability to create credit"
+       ],
+       "correctIndex": 3,
+       "explanation": "They must keep more cash and lend less."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-inflation",
+   "intro": "Inflation is a general and persistent rise in prices. JAMB asks about causes, effects, measurement and control. Know the difference between demand-pull and cost-push.",
+   "keyFormula": "Inflation: too much money chasing too few goods (demand-pull), or rising costs (cost-push)",
+   "sections": [
+    {
+     "id": "inflation",
+     "title": "Causes, effects and control",
+     "body": [
+      "**Inflation** is a **general and persistent rise in the price level**, so that the value of money falls. **Deflation** is a persistent fall in prices. **Disinflation** is a fall in the rate of inflation. **Stagflation** is inflation together with unemployment and low growth. **Hyperinflation** is a very rapid rise in prices.",
+      "**Measuring:** the **Consumer Price Index (CPI)** compares the cost of a typical basket of goods with a base year. **Rate of inflation = (CPI now − CPI last year) ÷ CPI last year × 100.** **Example:** the CPI rises from 120 to 132: inflation = 12 ÷ 120 × 100 = **10%**.",
+      "| Type | Cause |",
+      "| Demand-pull | total demand exceeds the supply of goods: too much money chasing too few goods (a larger money supply, government spending, cheap credit, a rise in exports) |",
+      "| Cost-push | rising costs of production: higher wages, raw materials, fuel prices, taxes, and rising prices of imported inputs |",
+      "| Imported inflation | a rise in the prices of imported goods or a fall in the value of the currency |",
+      "| Structural inflation | the economy cannot shift quickly (poor transport, weak agriculture, shortages) |",
+      "**Effects of inflation:** it **reduces the purchasing power of money**; **hurts people on fixed incomes** (pensioners, salary earners), **savers and lenders**; **helps borrowers and debtors** (they repay with cheaper money); discourages saving; raises the cost of exports; causes **menu costs**; distorts investment; and leads to wage demands and strikes. It can help those with real assets (land, property).",
+      "**Control of inflation:** **monetary policy** (raise the interest rate, raise the cash ratio, sell government securities in open market operations, control credit); **fiscal policy** (cut government spending and raise taxes); **increase output** (a supply-side policy: support agriculture and industry); **price controls**; **wage restraint**; and import liberalisation. **A rise in the exchange rate** also helps.",
+      "**Real and nominal values:** **real wage = nominal wage ÷ price index × 100.** If the nominal wage rises by less than the rate of inflation, the real wage falls."
+     ],
+     "keyPoints": [
+      "Demand-pull: demand exceeds supply. Cost-push: costs rise.",
+      "Inflation hurts fixed-income earners and savers, and helps debtors."
+     ],
+     "exercises": [
+      {
+       "prompt": "A persistent rise in the general price level is",
+       "options": [
+        "inflation",
+        "deflation",
+        "stagflation",
+        "devaluation"
+       ],
+       "correctIndex": 0,
+       "explanation": "The value of money falls."
+      },
+      {
+       "prompt": "Inflation caused by too much money chasing too few goods is",
+       "options": [
+        "cost-push inflation",
+        "imported inflation",
+        "demand-pull inflation",
+        "structural inflation"
+       ],
+       "correctIndex": 2,
+       "explanation": "Demand is greater than supply."
+      },
+      {
+       "prompt": "Which group benefits from inflation?",
+       "options": [
+        "Pensioners",
+        "Savers",
+        "Fixed-income earners",
+        "Debtors"
+       ],
+       "correctIndex": 3,
+       "explanation": "They repay loans with money that is worth less."
+      },
+      {
+       "prompt": "A measure to control demand-pull inflation is",
+       "options": [
+        "reducing taxes",
+        "raising the interest rate",
+        "increasing the money supply",
+        "increasing government spending"
+       ],
+       "correctIndex": 1,
+       "explanation": "It reduces borrowing and spending."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-financial",
+   "intro": "Financial institutions mobilise savings and provide credit. JAMB asks about the Central Bank, commercial banks, other institutions and the capital market. Learn what each one does, using Nigerian examples.",
+   "keyFormula": "Central Bank: the banker to the government and to the banks.  Capital market: long-term funds.",
+   "sections": [
+    {
+     "id": "banks",
+     "title": "The Central Bank and commercial banks",
+     "body": [
+      "**The Central Bank of Nigeria (CBN)** was set up in 1958 and began operations in 1959. **Functions:** it is the **sole issuer of notes and coins**; **banker to the government**; **banker to commercial banks** (the “**lender of last resort**”); it **manages the exchange rate and the country’s foreign reserves**; it **regulates and supervises banks**; and it **controls the money supply and credit** (monetary policy).",
+      "**Instruments of monetary policy:** the **Monetary Policy Rate (MPR)** (the rate that influences all other interest rates); the **cash reserve ratio** and the **liquidity ratio**; **open market operations** (buying or selling government securities: selling them takes money out of the economy); **moral suasion** (appeals to banks); **direct controls** (credit ceilings, selective credit); and **special deposits**.",
+      "**Commercial banks:** accept deposits (**current, savings and fixed or time deposits**), give loans, overdrafts and discount bills, offer transfers and cheques, keep valuables safe, provide foreign exchange, advise customers and act as agents (paying bills). **Cheque:** a written order to a bank to pay a sum of money. **A current account** allows cheques but pays no interest; a **savings account** pays interest.",
+      "**Sources of funds for banks:** deposits, shareholders’ capital and borrowing. **Banks make money** from the difference between lending and deposit interest rates, and from fees.",
+      "**Problems of commercial banks:** bad debts, shortage of trained staff, fraud, poor infrastructure and the lack of the “banking habit” among many people. **The Nigeria Deposit Insurance Corporation (NDIC)** protects depositors if a bank fails."
+     ],
+     "keyPoints": [
+      "CBN: note issue, banker to government and banks, lender of last resort.",
+      "Selling securities (open market) reduces the money supply."
+     ],
+     "exercises": [
+      {
+       "prompt": "The only institution in Nigeria that issues legal tender notes and coins is the",
+       "options": [
+        "commercial banks",
+        "Bank of Industry",
+        "Central Bank",
+        "Nigerian Stock Exchange"
+       ],
+       "correctIndex": 2,
+       "explanation": "It has a monopoly of the note issue."
+      },
+      {
+       "prompt": "The Central Bank acts as the “lender of last resort” to",
+       "options": [
+        "commercial banks",
+        "the public",
+        "foreign governments",
+        "the stock exchange"
+       ],
+       "correctIndex": 0,
+       "explanation": "It lends to banks that are short of cash."
+      },
+      {
+       "prompt": "An open market operation in which the Central Bank sells securities will",
+       "options": [
+        "increase the money supply",
+        "reduce the money supply",
+        "have no effect",
+        "increase credit"
+       ],
+       "correctIndex": 1,
+       "explanation": "Buyers pay with money from banks, so cash leaves the system."
+      },
+      {
+       "prompt": "Which account allows the holder to draw cheques but usually pays no interest?",
+       "options": [
+        "Savings account",
+        "Fixed deposit account",
+        "Domiciliary account",
+        "Current account"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is for frequent transactions."
+      }
+     ]
+    },
+    {
+     "id": "others",
+     "title": "Other financial institutions and the capital market",
+     "body": [
+      "| Institution | Role |",
+      "| Merchant banks | advise companies, underwrite shares, arrange large loans (for business) |",
+      "| Development banks (Bank of Industry, Bank of Agriculture) | give long-term, low-interest loans for industry and agriculture |",
+      "| Mortgage banks | give loans to buy or build houses |",
+      "| Insurance companies | compensate for loss in return for a premium (life, fire, motor, marine) |",
+      "| Microfinance banks | small loans to small traders and farmers |",
+      "| Cooperative societies | members save and borrow among themselves |",
+      "| Bureau de change | trade in foreign currency |",
+      "| Pension funds | invest the savings of workers for retirement |",
+      "**Money market:** deals in **short-term** funds (less than one year): treasury bills, commercial bills, certificates of deposit. **Capital market:** deals in **long-term** funds: **shares (equities)**, **debentures and bonds**. The **Stock Exchange** is the market where existing shares and bonds are bought and sold, so it makes shares **liquid** and helps firms raise capital. The **primary market** deals in new issues; the **secondary market** deals in existing securities.",
+      "**Shares and debentures:** a **share** gives part ownership and a **dividend** (a share of profit, which may vary). A **debenture** is a loan to the company and earns a **fixed interest**, paid whether or not the company makes a profit. **Ordinary shareholders** carry the most risk and vote; **preference shareholders** are paid first.",
+      "**Insurance principles:** insurable interest, **utmost good faith** and **indemnity** (the payment cannot exceed the actual loss)."
+     ],
+     "keyPoints": [
+      "Money market: short term. Capital market: long term.",
+      "Debenture: loan with fixed interest. Share: ownership and dividends."
+     ],
+     "exercises": [
+      {
+       "prompt": "Long-term funds in an economy are raised in the",
+       "options": [
+        "capital market",
+        "money market",
+        "foreign exchange market",
+        "black market"
+       ],
+       "correctIndex": 0,
+       "explanation": "It deals in shares and bonds."
+      },
+      {
+       "prompt": "The payment made to a holder of ordinary shares in a company is called a",
+       "options": [
+        "premium",
+        "interest",
+        "dividend",
+        "royalty"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is a share of the profit."
+      },
+      {
+       "prompt": "An institution that gives long-term loans for building houses is a",
+       "options": [
+        "merchant bank",
+        "commercial bank",
+        "insurance company",
+        "mortgage bank"
+       ],
+       "correctIndex": 3,
+       "explanation": "The loan is secured on the house."
+      },
+      {
+       "prompt": "The money paid regularly to an insurance company for cover is called",
+       "options": [
+        "the dividend",
+        "the premium",
+        "the interest",
+        "the indemnity"
+       ],
+       "correctIndex": 1,
+       "explanation": "The insured pays the premium to be compensated for a loss."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-public-finance",
+   "intro": "Public finance is about how governments raise and spend money. JAMB asks about taxes, the budget, canons of taxation, the national debt and fiscal policy.",
+   "keyFormula": "Direct tax: on income. Indirect tax: on spending",
+   "sections": [
+    {
+     "id": "tax",
+     "title": "Taxation",
+     "body": [
+      "**Public revenue** comes from **taxes** (the largest source), **oil revenue**, fees and fines, **borrowing**, grants and the profits of public enterprises. **Public expenditure:** **recurrent** (salaries, pensions, debt service, running costs) and **capital** (roads, bridges, schools, hospitals, power plants).",
+      "| Direct taxes | Indirect taxes |",
+      "| levied on income and wealth, paid directly by the person | levied on goods and services, paid when buying |",
+      "| personal income tax (PAYE), company income tax, capital gains tax, inheritance tax | **VAT (7.5%)**, customs and excise duties, import duties |",
+      "| cannot be shifted to someone else | can be passed on to the consumer |",
+      "**Types by rate:** **progressive** (the rate **rises** as income rises, so the rich pay a higher percentage); **regressive** (the rate **falls** as income rises, or it takes a higher proportion of the poor’s income); **proportional** (a flat percentage). **Specific tax** is a fixed amount per unit; **ad valorem tax** is a percentage of the value.",
+      "**Canons (principles) of a good tax (Adam Smith):** **equity** (fairness; according to ability to pay), **certainty** (clear amount and time), **convenience** (easy to pay), and **economy** (cheap to collect). Others: productivity and flexibility.",
+      "**Incidence of tax:** who finally pays it. **Tax burden** can be shifted forward to consumers if demand is inelastic. **Tax evasion** is illegal; **tax avoidance** uses legal means.",
+      "**Effects and uses of taxes:** raising revenue, redistributing income, protecting local industries (tariffs), **discouraging harmful goods** (tobacco, alcohol), and controlling inflation. **Problems of tax collection in Nigeria:** evasion, a large informal sector, poor records and corruption."
+     ],
+     "keyPoints": [
+      "Direct tax: income. Indirect tax: goods, can be shifted.",
+      "Progressive tax: the rate rises with income."
+     ],
+     "exercises": [
+      {
+       "prompt": "Value Added Tax (VAT) is an example of",
+       "options": [
+        "a direct tax",
+        "a progressive tax",
+        "an indirect tax",
+        "a capital tax"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is paid when buying goods and services."
+      },
+      {
+       "prompt": "A tax whose rate rises as the income of the taxpayer rises is",
+       "options": [
+        "progressive",
+        "regressive",
+        "proportional",
+        "indirect"
+       ],
+       "correctIndex": 0,
+       "explanation": "The rich pay a higher percentage."
+      },
+      {
+       "prompt": "Which of the following is NOT a canon of taxation?",
+       "options": [
+        "Equity",
+        "Inflation",
+        "Certainty",
+        "Convenience"
+       ],
+       "correctIndex": 1,
+       "explanation": "The canons are equity, certainty, convenience and economy."
+      },
+      {
+       "prompt": "The expenditure on roads and bridges is",
+       "options": [
+        "recurrent expenditure",
+        "a transfer payment",
+        "a subsidy",
+        "capital expenditure"
+       ],
+       "correctIndex": 3,
+       "explanation": "It creates assets that last."
+      }
+     ]
+    },
+    {
+     "id": "budget",
+     "title": "The budget, public debt and fiscal policy",
+     "body": [
+      "**A budget** is a statement of the government’s expected revenue and expenditure for a year. A **balanced budget** has revenue = expenditure. A **surplus budget** has revenue above expenditure (it reduces demand, so it is used to control inflation). A **deficit budget** has expenditure above revenue (it raises demand, so it is used to reduce unemployment, but it needs **borrowing**).",
+      "**Fiscal policy** is the use of government taxes and spending to influence the economy. **Expansionary:** more spending or lower taxes (against unemployment and recession). **Contractionary:** less spending or higher taxes (against inflation). **Monetary policy** is controlled by the Central Bank; fiscal policy is controlled by the government.",
+      "**National (public) debt** is the total amount owed by the government. **Internal (domestic) debt** is owed to citizens and local banks (by treasury bills and bonds); **external debt** is owed to foreign lenders such as the **IMF, the World Bank, the Paris and London Clubs** and foreign banks. **Debt servicing** is paying interest and repaying the principal. **A high debt burden** reduces money for development, causes a loss of independence, and may need a **debt relief or rescheduling** (for example, Nigeria received major debt relief from the Paris Club in 2005).",
+      "**Ways of reducing the burden:** use loans for productive projects, **export promotion**, increasing revenue from non-oil sources, and strict spending control.",
+      "**Revenue allocation** is how revenue is shared among the federal, state and local governments."
+     ],
+     "keyPoints": [
+      "Deficit budget: spend more than revenue. Surplus fights inflation.",
+      "External debt: owed abroad (IMF, World Bank, Paris Club)."
+     ],
+     "exercises": [
+      {
+       "prompt": "A budget in which government expenditure exceeds revenue is",
+       "options": [
+        "a deficit budget",
+        "a surplus budget",
+        "a balanced budget",
+        "a capital budget"
+       ],
+       "correctIndex": 0,
+       "explanation": "The gap is financed by borrowing."
+      },
+      {
+       "prompt": "The government can reduce inflation by",
+       "options": [
+        "a deficit budget",
+        "cutting taxes",
+        "a surplus budget",
+        "increasing spending"
+       ],
+       "correctIndex": 2,
+       "explanation": "It takes money out of circulation."
+      },
+      {
+       "prompt": "Debt owed by the government to foreign lenders is",
+       "options": [
+        "internal debt",
+        "a budget deficit",
+        "a subsidy",
+        "external debt"
+       ],
+       "correctIndex": 3,
+       "explanation": "The IMF and World Bank are examples of creditors."
+      },
+      {
+       "prompt": "The use of government spending and taxation to influence the economy is",
+       "options": [
+        "monetary policy",
+        "fiscal policy",
+        "exchange control",
+        "incomes policy"
+       ],
+       "correctIndex": 1,
+       "explanation": "Monetary policy is the work of the Central Bank."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-growth",
+   "intro": "Economic growth is a sustained rise in real output; economic development is a wider improvement in living standards. JAMB asks for indicators, the obstacles in developing countries, and the strategies used to overcome them.",
+   "keyFormula": "Growth: more output. Development: better lives (health, education, income)",
+   "sections": [
+    {
+     "id": "growth",
+     "title": "Growth and development",
+     "body": [
+      "**Economic growth** is a sustained increase in a country’s **real GDP** (output). **Economic development** is growth together with improvements in **living standards**: income, health, education, and reduced poverty and inequality. A country can have growth without development.",
+      "**Indicators:** **GDP and GDP per capita**; the **Human Development Index (HDI)** (life expectancy, years of education and income); the **literacy rate**; the **infant mortality rate** and **life expectancy**; the **share of agriculture in output** (a high share shows underdevelopment); calories per head; and access to electricity and clean water.",
+      "**Developed vs developing countries:** developed countries have high income, mostly industry and services, advanced technology, low population growth and good health. Developing countries (most of Africa) have low incomes, heavy dependence on **primary products and exports of raw materials**, high population growth, **a high dependency ratio**, low savings and investment, poor infrastructure, unemployment and underemployment, and heavy debts.",
+      "**Obstacles to growth in Nigeria and similar countries:** **shortage of capital**, **poor infrastructure** (electricity, roads), **lack of skilled labour**, **political instability and corruption**, **over-reliance on oil** and on a few exports, **low technology**, **a large informal sector**, **poor policy implementation**, **insecurity**, and **external debt**.",
+      "**Strategies:** invest in education and health (**human capital**); improve infrastructure; **diversify the economy** (agriculture, manufacturing and services); **import substitution** and export promotion; attract foreign investment; improve governance; regional integration (ECOWAS, AfCFTA); and ensure macroeconomic stability.",
+      "**Sources of capital for development:** domestic savings, taxes, foreign aid, loans, and foreign direct investment (FDI). **Multinationals** bring capital and technology but may send profits abroad."
+     ],
+     "keyPoints": [
+      "Growth = real GDP. Development = living standards.",
+      "HDI: life expectancy, education, income."
+     ],
+     "exercises": [
+      {
+       "prompt": "A sustained increase in the real output of a country is called",
+       "options": [
+        "inflation",
+        "economic planning",
+        "economic growth",
+        "devaluation"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is measured by the rise in real GDP."
+      },
+      {
+       "prompt": "Which of the following is an indicator of economic development?",
+       "options": [
+        "Life expectancy",
+        "The number of banks",
+        "The price level",
+        "The exchange rate"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is part of the Human Development Index."
+      },
+      {
+       "prompt": "A common feature of an underdeveloped economy is",
+       "options": [
+        "a high savings rate",
+        "heavy dependence on agriculture and primary products",
+        "advanced technology",
+        "a high level of industrialisation"
+       ],
+       "correctIndex": 1,
+       "explanation": "The economy exports raw materials."
+      },
+      {
+       "prompt": "Diversification of the economy means",
+       "options": [
+        "relying on a single product",
+        "reducing exports",
+        "borrowing abroad",
+        "spreading production over many sectors"
+       ],
+       "correctIndex": 3,
+       "explanation": "It reduces the risk of reliance on oil or a single crop."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-industry",
+   "intro": "Industry is the part of the economy that manufactures goods. JAMB asks about the types of industry, the location of industries, the problems of industrialisation in Nigeria and the use of import substitution.",
+   "keyFormula": "Extractive, manufacturing, construction, commerce",
+   "sections": [
+    {
+     "id": "industry",
+     "title": "Types, location and industrialisation",
+     "body": [
+      "**Types of industry:** **extractive** (farming, fishing, mining and forestry), **manufacturing** (turning raw materials into finished goods) and **construction** (roads and buildings). **Commerce** helps to distribute goods (trade and services that support trade: banking, insurance, transport, warehousing and advertising). **Trade** has **wholesale** (selling in large quantities to retailers) and **retail** (selling to the final consumer). The **chain of distribution:** producer → wholesaler → retailer → consumer. **Removing the middleman** lowers prices for the consumer, but the middleman gives services (credit, storage, bulk-breaking).",
+      "**Factors influencing the location of industries:** **nearness to raw materials** (cement near limestone, and sugar near cane fields), **nearness to the market** (bakeries and soft drinks), **power supply**, **transport** (roads, railways and ports), **labour**, **capital**, **government policy** (incentives, industrial estates), **climate**, **water**, **cheap land** and **external economies**.",
+      "**Localisation of industry** is the concentration of firms in a particular area (Lagos and Kano), giving external economies, but also congestion and unbalanced development.",
+      "**Industrialisation** means increasing the share of manufacturing in the economy. **Importance:** creates jobs, adds value to raw materials, reduces dependence on imports, earns foreign exchange, spreads technology and raises incomes.",
+      "**Problems of industrialisation in Nigeria:** an **unreliable power supply**, poor transport, **shortage of capital**, **lack of skilled labour and technology**, **dumping and smuggling**, **high interest rates**, **foreign exchange difficulties** (for imported inputs), multiple taxes, insecurity, and a small market caused by low incomes.",
+      "**Import substitution industrialisation:** producing at home goods that were formerly imported (cement, textiles, soap), protected by tariffs, so that foreign exchange is saved. **Export promotion** produces goods to sell abroad. **Government help:** industrial estates, tax holidays, loans from the Bank of Industry, and **protection** against dumping."
+     ],
+     "keyPoints": [
+      "Extractive, manufacturing, construction.",
+      "Import substitution: make at home what we used to import."
+     ],
+     "exercises": [
+      {
+       "prompt": "Fishing and mining are examples of",
+       "options": [
+        "extractive industries",
+        "manufacturing industries",
+        "construction industries",
+        "commercial activities"
+       ],
+       "correctIndex": 0,
+       "explanation": "They take natural resources from the earth or water."
+      },
+      {
+       "prompt": "A cement factory is located near limestone deposits because",
+       "options": [
+        "the market is near",
+        "labour is cheap there",
+        "limestone is a bulky raw material",
+        "power is abundant"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is cheaper to move the finished product."
+      },
+      {
+       "prompt": "Production of goods locally to replace imported ones is",
+       "options": [
+        "export promotion",
+        "nationalisation",
+        "dumping",
+        "import substitution"
+       ],
+       "correctIndex": 3,
+       "explanation": "It saves foreign exchange."
+      },
+      {
+       "prompt": "Which of these is a problem of industrialisation in Nigeria?",
+       "options": [
+        "A shortage of consumers",
+        "Unreliable power supply",
+        "Too many skilled workers",
+        "Low taxes"
+       ],
+       "correctIndex": 1,
+       "explanation": "Many firms rely on their own generators, which raises costs."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-business",
+   "intro": "A business organisation is the form in which a business is owned and run. JAMB asks about the sole proprietorship, partnership, limited liability companies, cooperatives and public enterprises. The key points are ownership, liability and finance.",
+   "keyFormula": "Sole trader: one owner. Partnership: 2–20. Company: shareholders with limited liability",
+   "sections": [
+    {
+     "id": "private",
+     "title": "Private business organisations",
+     "body": [
+      "| Form | Owners | Liability | Features |",
+      "| Sole proprietorship | one person | unlimited | simplest, easy to start, owner takes all profit and all risk, limited capital, ends with the owner |",
+      "| Partnership | 2 to 20 persons | unlimited (except for a limited partner) | shared capital and skill; a **partnership deed** states the terms; disputes may arise |",
+      "| Private limited company | 2 to 50 shareholders | **limited** | shares cannot be sold to the public; names end with “Ltd” |",
+      "| Public limited company | at least 2 (no maximum) | limited | shares sold to the public on the stock exchange; names end with “Plc” |",
+      "| Cooperative society | members | usually limited | run by members for **mutual benefit**, one member one vote |",
+      "**Limited liability** means that shareholders lose only the money they put in, not their personal property. A company is a **separate legal person**: it can sue and be sued, and it has **perpetual succession** (it continues even if a shareholder dies). **Formation:** a **Memorandum of Association** (the company’s objects, name and capital), the **Articles of Association** (the internal rules) and a **Certificate of Incorporation** from the **Corporate Affairs Commission (CAC)**. A **prospectus** invites the public to buy shares in a public company.",
+      "**Capital of a company:** **authorised** (the maximum), **issued** (the part offered) and **paid-up** (the part actually paid for). A **dividend** is shared among shareholders. The **board of directors** manages the company for the shareholders at the **Annual General Meeting (AGM)**.",
+      "**Cooperative societies:** **consumer** (buy goods in bulk for members), **producer** (members produce together and sell), **thrift and credit** (saving and loans), **marketing** (sell members’ farm produce). **Principles:** open membership, democratic control, a limited return on capital, and surplus shared according to patronage.",
+      "**Merger** (two firms join to form one), **takeover** (one firm buys another), **horizontal integration** (firms at the same stage of production), **vertical integration** (firms at different stages), and **conglomerates** (firms in unrelated businesses)."
+     ],
+     "keyPoints": [
+      "Sole trader: unlimited liability. Company: limited liability.",
+      "Private company: no public share sale. Public: shares on the stock exchange."
+     ],
+     "exercises": [
+      {
+       "prompt": "The type of business in which the owner has unlimited liability and takes all the profit is the",
+       "options": [
+        "public limited company",
+        "cooperative society",
+        "sole proprietorship",
+        "public corporation"
+       ],
+       "correctIndex": 2,
+       "explanation": "He is personally liable for all the debts."
+      },
+      {
+       "prompt": "Shareholders of a limited liability company risk only",
+       "options": [
+        "the amount they invested",
+        "all their personal property",
+        "nothing",
+        "twice their investment"
+       ],
+       "correctIndex": 0,
+       "explanation": "That is what limited liability means."
+      },
+      {
+       "prompt": "The document that states the rules for the internal management of a company is the",
+       "options": [
+        "Memorandum of Association",
+        "Articles of Association",
+        "Prospectus",
+        "Certificate of Incorporation"
+       ],
+       "correctIndex": 1,
+       "explanation": "The Memorandum states its objects and capital."
+      },
+      {
+       "prompt": "A business owned and run by its members for their mutual benefit is a",
+       "options": [
+        "partnership",
+        "joint stock company",
+        "sole trader",
+        "cooperative society"
+       ],
+       "correctIndex": 3,
+       "explanation": "Each member has one vote."
+      }
+     ]
+    },
+    {
+     "id": "public",
+     "title": "Public enterprises",
+     "body": [
+      "A **public enterprise (public corporation)** is owned and controlled by the government and set up by an Act or a decree. Examples in Nigeria: **the Nigerian National Petroleum Company (NNPC), the Nigerian Ports Authority and the Nigerian Railway Corporation**, and the public universities and hospitals.",
+      "**Reasons for setting up public enterprises:** to provide **essential services** at an affordable price (water, power); to control **strategic industries** (oil, defence); to prevent **private monopoly**; to provide a **service that private firms would not provide** because it is unprofitable (a rural road); to create jobs; and to develop backward regions.",
+      "**Problems of public enterprises:** **poor management**, **political interference**, corruption, inefficiency and losses, over-staffing, lack of incentive, and dependence on government **subsidies**.",
+      "**Solutions:** **privatisation or commercialisation**, appointing professionals, giving autonomy and setting performance targets. **Privatisation** transfers ownership to private persons by selling shares. **Commercialisation** means the enterprise has to run like a business, covering its costs with revenue, though the government still owns it.",
+      "**Sources of finance for a business:** **internal** (the owner’s savings, ploughed-back profit); **external** (bank loans and overdrafts, shares and debentures, trade credit, hire purchase, leasing, and a cooperative loan)."
+     ],
+     "keyPoints": [
+      "Public enterprise: owned by the government.",
+      "Privatisation: government sells to private owners."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which of the following is a reason for setting up a public enterprise?",
+       "options": [
+        "To provide essential services at affordable prices",
+        "To make the maximum profit",
+        "To reduce government revenue",
+        "To increase private monopoly"
+       ],
+       "correctIndex": 0,
+       "explanation": "Many essential services are not profitable."
+      },
+      {
+       "prompt": "A major problem of public enterprises in Nigeria is",
+       "options": [
+        "too much profit",
+        "too little government control",
+        "poor management and political interference",
+        "excess competition"
+       ],
+       "correctIndex": 2,
+       "explanation": "This leads to inefficiency and losses."
+      },
+      {
+       "prompt": "The sale of shares of a government enterprise to private persons is",
+       "options": [
+        "nationalisation",
+        "indigenisation",
+        "commercialisation",
+        "privatisation"
+       ],
+       "correctIndex": 3,
+       "explanation": "Ownership passes from the government to the private sector."
+      },
+      {
+       "prompt": "Profit that is kept in the business to finance expansion is called",
+       "options": [
+        "a dividend",
+        "ploughed-back profit",
+        "a debenture",
+        "a premium"
+       ],
+       "correctIndex": 1,
+       "explanation": "It is a cheap source of internal finance."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-population",
+   "intro": "Population affects every part of an economy. JAMB asks about the factors that determine population size, the age structure, the optimum population and the effects of rapid population growth. Learn the key formulae.",
+   "keyFormula": "Natural increase = birth rate − death rate (per 1 000)",
+   "sections": [
+    {
+     "id": "pop",
+     "title": "Population, growth and structure",
+     "body": [
+      "**Population size** is determined by **births, deaths and migration**. **Birth rate** = (births ÷ total population) × 1 000. **Death rate** = (deaths ÷ population) × 1 000. **Natural increase = birth rate − death rate.** **Net migration = immigrants − emigrants.**",
+      "**Example:** a country has a population of 20 million, with 800 000 births and 300 000 deaths in a year. Birth rate = 40 per 1 000. Death rate = 15 per 1 000. Natural rate of increase = 25 per 1 000 = **2.5%**.",
+      "**Factors affecting the birth rate:** early marriage, religion, the desire for large families (children as labour and old-age security), lack of family planning, the level of education, the status of women, and income. **Factors affecting the death rate:** health services, nutrition, sanitation, war and disease, and clean water. **Life expectancy** is the average number of years a person is expected to live.",
+      "**Census:** a count of the people of a country; Nigeria’s last official census was in **2006**, when about 140 million people were counted. **Population density** = population ÷ land area. A population is **sparse or dense** depending on the land and resources.",
+      "**Age distribution:** the population is divided into the **young (0–14), the working age (15–64) and the aged (65 and over)**. The young and the aged are the **dependants**. **Dependency ratio** = (young + aged) ÷ working-age population × 100. A high ratio means a heavy burden on the workers. In a developing country the **population pyramid** has a **wide base** (many children) that narrows quickly. **Sex ratio** = males per 100 females.",
+      "**Occupational distribution:** the share of the labour force in agriculture, industry and services. **Labour force** = those working and those seeking work. **Unemployment** includes those seeking work but not finding it."
+     ],
+     "keyPoints": [
+      "Natural increase = births − deaths. Dependency ratio = dependants ÷ workers.",
+      "Developing countries: a wide pyramid base, a high dependency ratio."
+     ],
+     "exercises": [
+      {
+       "prompt": "The population of a country grows by",
+       "options": [
+        "deaths and emigration",
+        "births and emigration",
+        "births and immigration",
+        "deaths and immigration"
+       ],
+       "correctIndex": 2,
+       "explanation": "These add to the population."
+      },
+      {
+       "prompt": "A town has a population of 50 000 and 1 500 births in a year. The birth rate is",
+       "options": [
+        "30 per 1 000",
+        "3 per 1 000",
+        "300 per 1 000",
+        "1.5 per 1 000"
+       ],
+       "correctIndex": 0,
+       "explanation": "1 500 ÷ 50 000 × 1 000."
+      },
+      {
+       "prompt": "The dependants in a population are",
+       "options": [
+        "the working-age group",
+        "the young and the aged",
+        "women only",
+        "students only"
+       ],
+       "correctIndex": 1,
+       "explanation": "They rely on the working population."
+      },
+      {
+       "prompt": "Which of these will reduce the death rate?",
+       "options": [
+        "Famine",
+        "War",
+        "Poor sanitation",
+        "Improved health care"
+       ],
+       "correctIndex": 3,
+       "explanation": "More people survive."
+      }
+     ]
+    },
+    {
+     "id": "optimum",
+     "title": "Optimum population and effects of rapid growth",
+     "body": [
+      "**Optimum population** is the population that, with the available resources and technology, gives the **highest output per head (the highest standard of living)**. **Over-population** is when the number is more than the optimum (output per head falls); **under-population** is when it is below the optimum (resources are not fully used). It is not about numbers alone: a country with a high population can be under-populated if it has abundant resources.",
+      "**Effects of rapid population growth (developing countries):** **pressure on resources**, land and food; **unemployment and underemployment**; **poor housing and slums** and **urban congestion**; **lower savings and investment** (more consumption); **a high dependency ratio**; strain on **education and health services**; environmental damage; and **pressure on infrastructure**. **Benefits:** a larger market, more labour, and the possibility of economies of scale.",
+      "**Rural–urban migration:** the movement of people from villages to cities, caused by the lack of jobs, social amenities and the “bright lights” of the city. **Effects:** over-crowded cities, urban unemployment, crime, and a shortage of farm labour in rural areas.",
+      "**Population policy:** family planning and education (especially for girls), a minimum age for marriage, rural development (to slow migration), better health, and tax incentives or disincentives. **Malthus** warned that population grows faster than food supply, so that checks (famine, disease, war) occur.",
+      "**Brain drain** is the emigration of highly skilled people to other countries (doctors and engineers)."
+     ],
+     "keyPoints": [
+      "Optimum population: the highest output per head.",
+      "Rural–urban migration: jobs and amenities in the city."
+     ],
+     "exercises": [
+      {
+       "prompt": "The population that gives the highest output per head is the",
+       "options": [
+        "optimum population",
+        "over-population",
+        "under-population",
+        "working population"
+       ],
+       "correctIndex": 0,
+       "explanation": "At this size, resources are best used."
+      },
+      {
+       "prompt": "A major cause of rural–urban migration is",
+       "options": [
+        "a high level of employment in rural areas",
+        "good roads in rural areas",
+        "lack of jobs and amenities in rural areas",
+        "high farm incomes"
+       ],
+       "correctIndex": 2,
+       "explanation": "People move for work and services."
+      },
+      {
+       "prompt": "Malthus said that population increases faster than",
+       "options": [
+        "income",
+        "savings",
+        "exports",
+        "food supply"
+       ],
+       "correctIndex": 3,
+       "explanation": "So that population is checked by famine, disease and war."
+      },
+      {
+       "prompt": "A large population can benefit an economy by providing",
+       "options": [
+        "a lower dependency ratio",
+        "a larger market and labour force",
+        "a lower savings rate",
+        "more housing"
+       ],
+       "correctIndex": 1,
+       "explanation": "This is the main advantage."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-trade",
+   "intro": "International trade is trade between countries. JAMB asks for comparative advantage, the balance of payments, exchange rates, trade barriers and international organisations such as ECOWAS, OPEC, the IMF and the WTO.",
+   "keyFormula": "Comparative advantage: specialise in what you produce at the lowest opportunity cost",
+   "sections": [
+    {
+     "id": "comparative",
+     "title": "Why countries trade",
+     "body": [
+      "**Reasons for trade:** countries have **different resources, climates and skills**, so none can produce everything economically. Trade gives access to goods that a country cannot produce, a **larger market**, more choice and lower prices, foreign exchange, and spreads technology.",
+      "**Absolute advantage:** a country can produce a good with fewer resources than another. **Comparative advantage (David Ricardo):** a country should specialise in the good for which its **opportunity cost is lower**, and trade, even if it is more efficient in both.",
+      "**Example:** in one day, Nigeria can produce either 10 tonnes of cocoa or 20 tonnes of yam. Ghana can produce either 8 tonnes of cocoa or 8 tonnes of yam. The opportunity cost of one tonne of cocoa is 2 tonnes of yam in Nigeria, and 1 tonne of yam in Ghana. Ghana has the comparative advantage in cocoa and Nigeria in yam, so each should specialise and trade.",
+      "**Assumptions:** no transport costs, free trade, and mobile factors of production. **Limits:** transport costs, trade barriers, and the need to protect new industries.",
+      "**Terms of trade** = (index of export prices ÷ index of import prices) × 100. If it rises, the country is better off. Developing countries exporting primary goods often suffer a **fall** in the terms of trade.",
+      "**Visible trade** (goods) and **invisible trade** (services: tourism, banking, shipping, insurance).",
+      "**Free trade** is trade without restrictions. **Protection** is a policy to limit imports."
+     ],
+     "keyPoints": [
+      "Comparative advantage: lower opportunity cost.",
+      "Terms of trade = export prices index ÷ import prices index × 100."
+     ],
+     "exercises": [
+      {
+       "prompt": "The principle that a country should specialise in producing the good it makes at the lowest opportunity cost is",
+       "options": [
+        "absolute advantage",
+        "import substitution",
+        "comparative advantage",
+        "division of labour"
+       ],
+       "correctIndex": 2,
+       "explanation": "This was set out by David Ricardo."
+      },
+      {
+       "prompt": "Services such as shipping and tourism are called",
+       "options": [
+        "invisible trade",
+        "visible trade",
+        "re-exports",
+        "barter trade"
+       ],
+       "correctIndex": 0,
+       "explanation": "They are not physical goods."
+      },
+      {
+       "prompt": "The terms of trade improve when",
+       "options": [
+        "import prices rise faster than export prices",
+        "export prices rise faster than import prices",
+        "exports fall",
+        "imports rise in quantity"
+       ],
+       "correctIndex": 1,
+       "explanation": "The country gets more imports for the same exports."
+      },
+      {
+       "prompt": "The main reason why countries trade is that",
+       "options": [
+        "all countries are equal",
+        "money is plentiful",
+        "taxes are high",
+        "resources are unevenly distributed"
+       ],
+       "correctIndex": 3,
+       "explanation": "No country can produce everything efficiently."
+      }
+     ]
+    },
+    {
+     "id": "payments",
+     "title": "Balance of payments, exchange rates and trade policy",
+     "body": [
+      "**Balance of trade** = the value of visible exports − the value of visible imports. A **surplus (favourable)** means exports exceed imports; a **deficit (unfavourable)** means imports exceed exports. **Balance of payments** is a record of all payments between a country and the rest of the world. It has the **current account** (visible and invisible trade and transfers), the **capital account** (loans, investments and aid) and the **financial account**. The balance of payments always balances, once the changes in reserves are counted.",
+      "**Causes of a deficit:** high imports, low exports, a decline in export prices, a high price level, and capital outflows. **Remedies:** **import control (tariffs and quotas)**, **export promotion**, **devaluation** (reducing the official value of the currency), reducing demand (higher interest rates), and import substitution.",
+      "**Exchange rate** is the price of one currency in terms of another (for example, ₦ per US dollar). **Devaluation** (a deliberate fall in the official value) makes exports cheaper and imports dearer. **Depreciation** is a fall caused by market forces. **Appreciation** is a rise. In a **floating exchange rate** system, the rate is set by demand and supply; in a **fixed rate**, the government sets it.",
+      "**Trade barriers:** a **tariff (import duty)** is a tax on imports; a **quota** limits the quantity of imports; an **embargo** is a total ban; **exchange control**; subsidies for local firms; and **dumping** (selling abroad at a price lower than at home) is penalised by **anti-dumping duties**. **Arguments for protection:** to protect infant industries, to prevent dumping, to save foreign exchange, to protect jobs and national security, and to correct a balance of payments deficit. **Arguments against:** higher prices, less choice, inefficiency, and retaliation.",
+      "**International organisations:** **ECOWAS** (the Economic Community of West African States, set up in 1975 to promote trade and cooperation); **OPEC** (the Organization of the Petroleum Exporting Countries, set up in 1960, which coordinates oil policy); the **IMF** (International Monetary Fund: loans for balance of payments problems and exchange stability); the **World Bank** (long-term loans for development); the **WTO** (World Trade Organization: rules for trade among members); the **AfDB** (African Development Bank); the **African Continental Free Trade Area (AfCFTA)**; and **UNCTAD**.",
+      "**Economic integration:** a **free trade area** (no tariffs between members), a **customs union** (a free trade area with a common external tariff), a **common market** (free movement of labour and capital), and an **economic union**."
+     ],
+     "keyPoints": [
+      "Balance of trade: visible exports − imports.",
+      "Devaluation: exports cheaper, imports dearer."
+     ],
+     "exercises": [
+      {
+       "prompt": "If a country’s visible imports exceed its visible exports, it has",
+       "options": [
+        "a deficit in its balance of trade",
+        "a surplus in its balance of trade",
+        "a balanced budget",
+        "a surplus in invisible trade"
+       ],
+       "correctIndex": 0,
+       "explanation": "It buys more than it sells."
+      },
+      {
+       "prompt": "A deliberate reduction in the official value of a currency is",
+       "options": [
+        "depreciation",
+        "appreciation",
+        "devaluation",
+        "revaluation"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is a decision of the government."
+      },
+      {
+       "prompt": "A tax placed on imported goods is",
+       "options": [
+        "a quota",
+        "an embargo",
+        "a subsidy",
+        "a tariff"
+       ],
+       "correctIndex": 3,
+       "explanation": "It raises the price of imports."
+      },
+      {
+       "prompt": "The organisation set up to promote economic cooperation among West African countries is",
+       "options": [
+        "OPEC",
+        "ECOWAS",
+        "the IMF",
+        "the WTO"
+       ],
+       "correctIndex": 1,
+       "explanation": "It was founded in 1975."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco-agriculture",
+   "intro": "Agriculture is still a major sector in Nigeria. JAMB asks about its role, the types of farming, land tenure, the problems of farmers and what policies can help. These are descriptive questions, so learn each list.",
+   "keyFormula": "Roles: food, raw materials, employment, foreign exchange, market for industry",
+   "sections": [
+    {
+     "id": "agri",
+     "title": "The role and problems of agriculture",
+     "body": [
+      "**Importance of agriculture in Nigeria:** it provides **food** for the people; **raw materials** for industry (cotton for textiles, rubber, palm oil, cocoa); **employment** for a large share of the population; **foreign exchange** from exports (cocoa, rubber, groundnuts, palm products); a **market** for industrial goods (fertiliser, tools); a **source of income** for rural people; and a **contribution to GDP**.",
+      "**Types of farming:** **subsistence** (food for the family, with small farms, simple tools and low output); **commercial** (large-scale farming for sale); **mixed farming** (crops and livestock together); **plantation farming** (large estates of one tree crop, such as oil palm and rubber); **shifting cultivation** (a farmer moves to new land when the soil is exhausted), **bush fallowing** (land is left to recover), and **crop rotation**. **Cash crops** (cocoa, cotton, groundnut) are grown for sale; **food crops** (yam, cassava, maize, rice) are for eating.",
+      "**Land tenure systems in Nigeria:** **inheritance** and **communal ownership** (land belongs to the family or community, which leads to **fragmentation** of land into small plots); **purchase**, **leasing** and **pledging**; the **Land Use Act (1978)** vests land in the state governor. **Problems of land tenure:** fragmentation, difficulty in getting land for large farms, and the lack of a title for use as security for a loan.",
+      "**Problems of agriculture in Nigeria:** **traditional methods and tools**, **lack of capital and credit**, **land tenure problems**, **poor storage, processing and transport** (post-harvest losses), **price fluctuation**, **pests and diseases**, **dependence on rainfall**, **lack of extension services**, **rural–urban migration** (an ageing farm labour force), **insecurity and herders–farmers clashes**, the **neglect of agriculture after the oil boom**, and **competition from cheap imports**.",
+      "**Solutions and government policies:** **mechanisation and irrigation**, **credit** from the Bank of Agriculture and **cooperatives**, **improved seeds and fertilisers**, **research** (the Institute for Agricultural Research and others), **extension services**, **storage and marketing boards** to stabilise prices (guaranteed minimum prices), **agro-processing industries**, **land reform**, and rural roads. Past programmes: **Operation Feed the Nation**, the **Green Revolution** and the **River Basin Development Authorities**.",
+      "**Agricultural marketing boards** used to buy farm products at fixed prices and export them. They have since been scrapped."
+     ],
+     "keyPoints": [
+      "Roles: food, raw materials, jobs, foreign exchange, market.",
+      "Problems: capital, tenure, storage, tools, pests."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which of the following is NOT a reason why agriculture is important to Nigeria?",
+       "options": [
+        "It provides food",
+        "It provides raw materials for industry",
+        "It is the main source of electricity",
+        "It provides employment"
+       ],
+       "correctIndex": 2,
+       "explanation": "Agriculture does not supply electricity."
+      },
+      {
+       "prompt": "Farming in which the produce is mainly consumed by the farmer’s family is",
+       "options": [
+        "subsistence farming",
+        "commercial farming",
+        "plantation farming",
+        "mixed farming"
+       ],
+       "correctIndex": 0,
+       "explanation": "The output is small and is not for sale."
+      },
+      {
+       "prompt": "The splitting of farm land into small, scattered plots is",
+       "options": [
+        "consolidation",
+        "fragmentation",
+        "mechanisation",
+        "crop rotation"
+       ],
+       "correctIndex": 1,
+       "explanation": "It results from inheritance and makes machines hard to use."
+      },
+      {
+       "prompt": "Which of the following is a cash crop in Nigeria?",
+       "options": [
+        "Cassava",
+        "Yam",
+        "Maize (grown for eating)",
+        "Cocoa"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is grown mainly for sale and export."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

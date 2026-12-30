@@ -38,6 +38,10 @@ import Unlock from './pages/Unlock.jsx'
 import PaymentDone from './pages/PaymentDone.jsx'
 import Messages from './pages/Messages.jsx'
 import Promoter from './pages/Promoter.jsx'
+import PickTrack from './pages/PickTrack.jsx'
+import JambMock from './pages/JambMock.jsx'
+import JambSubject from './pages/JambSubject.jsx'
+import Jamb from './pages/Jamb.jsx'
 import { previewingAsStudent } from './data/plans.js'
 import { TopicGate, TestGate, ExamGate } from './components/Gates.jsx'
 import AppHeader from './components/AppHeader.jsx'
@@ -104,6 +108,7 @@ function Root() {
     )
   }
   if (profile === undefined) return <Splash />
+  if (profile?.track === 'jamb' && !profile?.faculty) return <Navigate to="/jamb" replace />
   if (!profile?.faculty) return <Navigate to={profile?.level ? '/pick-faculty' : '/pick-level'} replace />
   if (!profile.courses?.length) {
     // Only 100 level has courses so far; higher levels wait on a short notice page.
@@ -130,6 +135,7 @@ export default function App() {
       <Route path="/" element={<Root />} />
       <Route path="/login" element={<Login />} />
       <Route path="/signup" element={<SignUp />} />
+      <Route path="/pick-track" element={<RequireAuth><PickTrack /></RequireAuth>} />
       <Route path="/pick-level" element={<RequireAuth><PickLevel /></RequireAuth>} />
       <Route path="/pick-pace" element={<RequireAuth><PickPace /></RequireAuth>} />
       <Route path="/level-soon" element={<RequireAuth><LevelSoon /></RequireAuth>} />
@@ -150,6 +156,9 @@ export default function App() {
       <Route path="/pick-department" element={<RequireAuth><PickDepartment /></RequireAuth>} />
       <Route path="/pick-programme" element={<RequireAuth><PickProgramme /></RequireAuth>} />
       <Route path="/add-courses" element={<RequireAuth><AddCourses /></RequireAuth>} />
+      <Route path="/jamb" element={<RequireAuth><Jamb /></RequireAuth>} />
+      <Route path="/jamb/subject/:code" element={<RequireAuth><JambSubject /></RequireAuth>} />
+      <Route path="/jamb/mock" element={<RequireAuth><JambMock /></RequireAuth>} />
       <Route path="/course/:code" element={<RequireAuth><CourseTopics /></RequireAuth>} />
       <Route path="/course/:code/read/:topicId" element={<RequireAuth><TopicGate><Reader /></TopicGate></RequireAuth>} />
       <Route path="/course/:code/practice/:topicId" element={<RequireAuth><TopicGate><Practice /></TopicGate></RequireAuth>} />

@@ -9,6 +9,20 @@ function Rich({ text }) {
   return parts.map((p, i) => (i % 2 ? <strong key={i} className="font-semibold">{p}</strong> : <React.Fragment key={i}>{p}</React.Fragment>))
 }
 
+/** Body lines that start with "| " are table rows (first row = header); consecutive rows form one table. */
+function groupBody(body) {
+  const out = []
+  for (const line of body) {
+    if (/^\|\s.*\|$/.test(line)) {
+      const cells = line.slice(1, -1).split('|').map((c) => c.trim())
+      const last = out[out.length - 1]
+      if (last?.table) last.table.push(cells)
+      else out.push({ table: [cells] })
+    } else out.push({ text: line })
+  }
+  return out
+}
+
 const LETTERS = 'ABCDE'
 
 export default function LessonReader({ course, topic, lesson, prevTopic, nextTopic }) {
@@ -88,9 +102,28 @@ export default function LessonReader({ course, topic, lesson, prevTopic, nextTop
           )}
           <h1 className="font-display text-xl sm:text-2xl font-semibold mb-5 -tracking-wide">{section.title}</h1>
 
-          {section.body.map((p, i) => (
-            <p key={i} className="text-[15.5px] leading-[1.75] text-graphite mb-4"><Rich text={p} /></p>
-          ))}
+          {groupBody(section.body).map((b, i) =>
+            b.table ? (
+              <div key={i} className="overflow-x-auto mb-5 rounded-lg border border-line" data-testid="lesson-table">
+                <table className="w-full text-[12px] sm:text-[13.5px] leading-snug">
+                  <thead>
+                    <tr className="bg-paper-2 text-left">
+                      {b.table[0].map((c, j) => <th key={j} className="px-2 sm:px-2.5 py-2 font-bold text-left"><Rich text={c} /></th>)}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {b.table.slice(1).map((row, r) => (
+                      <tr key={r} className="border-t border-line align-top">
+                        {row.map((c, j) => <td key={j} className={`px-2 sm:px-2.5 py-2 break-words ${j === 0 ? 'font-medium' : ''}`}><Rich text={c} /></td>)}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            ) : (
+              <p key={i} className="text-[15.5px] leading-[1.75] text-graphite mb-4"><Rich text={b.text} /></p>
+            )
+          )}
 
           {section.figure && (
             <figure className="my-6" data-testid="lesson-figure">

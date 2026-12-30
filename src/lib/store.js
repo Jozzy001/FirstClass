@@ -14,6 +14,7 @@ const BASE_KEY = 'fc_attempts_v1'
 const STUDIED_KEY = 'fc_studied_v1'
 const LESSON_KEY = 'fc_lessons_v1'
 const DAILY_KEY = 'fc_daily_v1'
+const MOCK_KEY = 'fc_jamb_mock_v1'
 const BASE_DRAFT_PREFIX = 'fc_test_draft_v1_'
 const RECENT_PER_TOPIC = 5 // weak-topic accuracy looks at the latest N runs per topic
 
@@ -468,4 +469,25 @@ export function mergeProgress(remote) {
     }
   }
   return changed
+}
+
+// ---- JAMB mock exam history (kept on the device, newest first, last 30 papers) ----
+export function getMockHistory() {
+  try {
+    const raw = window.localStorage.getItem(MOCK_KEY + suffix())
+    const list = raw ? JSON.parse(raw) : []
+    return Array.isArray(list) ? list : []
+  } catch {
+    return []
+  }
+}
+
+export function recordMock(entry) {
+  const list = [{ ...entry, at: Date.now() }, ...getMockHistory()].slice(0, 30)
+  try {
+    window.localStorage.setItem(MOCK_KEY + suffix(), JSON.stringify(list))
+  } catch {
+    /* non-fatal: the result still shows on screen */
+  }
+  return list
 }

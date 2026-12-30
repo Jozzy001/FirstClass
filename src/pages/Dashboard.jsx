@@ -186,9 +186,9 @@ export default function Dashboard() {
     <div className="max-w-[1120px] mx-auto px-4 sm:px-7 py-8 sm:py-12">
       {/* Greeting */}
       <div className="mb-7 rise" style={{ '--i': 0 }}>
-        <div className="font-mono text-xs tracking-wider text-flame uppercase mb-2 font-medium">{dateLabel}</div>
-        <h1 className="font-display text-2xl sm:text-3xl font-semibold -tracking-wide">
-          {greeting()}, {name}
+        <div className="font-mono text-xs tracking-wider text-flame uppercase mb-2">{dateLabel}</div>
+        <h1 className="font-display text-[30px] sm:text-4xl font-extrabold">
+          {greeting()}, {name} <span className="inline-block float" aria-hidden="true">👋</span>
         </h1>
         {profile?.faculty && <p className="text-graphite/60 text-sm mt-1.5" data-testid="level-line">{effectiveLevel(profile)} level · Faculty of {profile.faculty}</p>}
       </div>
@@ -200,13 +200,18 @@ export default function Dashboard() {
       <StudyPlanCard />
       <PromotionCard />
       <ToolsCard />
+      <Link to="/jamb" className="press lift mb-5 flex items-center gap-4 hero-glow text-white rounded-2xl p-4 sm:p-5 shadow-pop relative overflow-hidden" data-testid="jamb-entry">
+        <span className="w-12 h-12 rounded-2xl bg-zest text-night flex items-center justify-center text-[24px] flex-shrink-0" aria-hidden="true">🎯</span>
+        <span className="flex-1 text-[14px] leading-snug"><span className="block font-display font-extrabold text-[17px]">JAMB and Post-UTME</span>Lessons, past questions and timed mocks in all 11 subjects.</span>
+        <span className="chip bg-white text-night font-extrabold">Open</span>
+      </Link>
       <InstallCard />
       <ExamCountdown />
       <PromoterInvite />
 
       {/* Headline stats */}
       <section className="grid gap-4 md:grid-cols-[1.3fr_1fr_1fr] mb-4">
-        <div className="bg-graphite text-white rounded-2xl p-6 sm:p-7 rise sheen" style={{ '--i': 1 }} data-testid="cgpa-card">
+        <div className="hero-glow text-white rounded-3xl p-6 sm:p-7 rise sheen shadow-pop" style={{ '--i': 1 }} data-testid="cgpa-card">
           <div className="font-mono text-[11px] text-white/60 uppercase tracking-wide mb-2">Your CGPA</div>
           <div className="font-display text-5xl sm:text-6xl font-bold leading-none">
             {gpa.gpa === null ? '—' : gpaShown}

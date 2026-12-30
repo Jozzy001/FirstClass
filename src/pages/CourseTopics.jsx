@@ -1,8 +1,8 @@
 import React from 'react'
-import { useParams, Link } from 'react-router-dom'
+import { useParams, Link, Navigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext.jsx'
 import { hasFullAccess, topicLocked } from '../data/plans.js'
-import { getCourse, displayCode } from '../data/courseData.js'
+import { getCourse, displayCode, isJambCourse } from '../data/courseData.js'
 import { getCourseScores } from '../lib/store.js'
 import { scoreToGrade } from '../lib/grading.js'
 import { getCourseProgress } from '../lib/progress.js'
@@ -12,6 +12,7 @@ import { TOPIC_PASS_PCT } from '../lib/campus.js'
 export default function CourseTopics() {
   const { code } = useParams()
   const { profile, isAdmin, appConfig } = useAuth()
+  if (isJambCourse(code)) return <Navigate to={`/jamb/subject/${code}`} replace />
   const full = hasFullAccess(profile, isAdmin)
   const course = getCourse(code)
   const last = getCourseScores()[code]?.best

@@ -37,7 +37,7 @@ export default function SignUp() {
         else if (r && !r.temporary) leaveNote({ ok: false, text: `Your referral code could not be added: ${r.message} You can try again from your Account page within 24 hours.` })
       }
       forgetLinkCode()
-      navigate('/pick-level')
+      navigate('/pick-track')
     } catch (err) {
       setError(friendlyAuthError(err))
     } finally {

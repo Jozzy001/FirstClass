@@ -29,13 +29,20 @@ function buildCourseTopics(code) {
   return chosen.map((t, index) => ({
     id: t.id,
     title: t.title,
-    isFree: index === 0, // first topic free, matches the freemium model
+    isFree: index === 0 || META[code]?.track === 'jamb', // first topic free (freemium); JAMB subjects are open until pricing is decided
     questionCount: t.questionCount // verified questions only (needsReview ones are held back)
   }))
 }
 
+/** JAMB / Post-UTME subjects (see META). */
+export function isJambCourse(code) {
+  return META[code]?.track === 'jamb'
+}
+
 /** The code a student sees: ids such as STA112~ENG or MTH104~ENG show as plain STA112 or MTH104. */
 export function displayCode(code) {
+  // JAMB subjects show their name (Mathematics), not the internal code (JMTH)
+  if (META[code]?.track === 'jamb') return META[code].title
   return String(code).split('~')[0]
 }
 
@@ -45,6 +52,24 @@ export function contentCodeOf(code) {
 }
 
 const META = {
+  // JAMB / Post-UTME subjects. track:'jamb' keeps them out of the university flow: they are never in a
+  // student's course list, so they cannot touch CGPA, levels or promotion. The /jamb page is their home.
+  JENG: {
+    code: 'JENG',
+    title: 'Use of English',
+    faculty: 'JAMB / Post-UTME',
+    track: 'jamb'
+  },
+  JMTH: { code: 'JMTH', title: 'Mathematics', faculty: 'JAMB / Post-UTME', track: 'jamb' },
+  JBIO: { code: 'JBIO', title: 'Biology', faculty: 'JAMB / Post-UTME', track: 'jamb' },
+  JCHM: { code: 'JCHM', title: 'Chemistry', faculty: 'JAMB / Post-UTME', track: 'jamb' },
+  JPHY: { code: 'JPHY', title: 'Physics', faculty: 'JAMB / Post-UTME', track: 'jamb' },
+  JECO: { code: 'JECO', title: 'Economics', faculty: 'JAMB / Post-UTME', track: 'jamb' },
+  JGOV: { code: 'JGOV', title: 'Government', faculty: 'JAMB / Post-UTME', track: 'jamb' },
+  JLIT: { code: 'JLIT', title: 'Literature in English', faculty: 'JAMB / Post-UTME', track: 'jamb' },
+  JCRS: { code: 'JCRS', title: 'Christian Religious Studies', faculty: 'JAMB / Post-UTME', track: 'jamb' },
+  JACC: { code: 'JACC', title: 'Principles of Accounts', faculty: 'JAMB / Post-UTME', track: 'jamb' },
+  JCOM: { code: 'JCOM', title: 'Commerce', faculty: 'JAMB / Post-UTME', track: 'jamb' },
   PHY101: {
     code: 'PHY101',
     title: 'General Physics I',
@@ -300,7 +325,7 @@ function loadKind(kind, files, code, merge) {
     const p = load().then((mod) => {
       const data = mod.default || mod
       const byId = Object.fromEntries(data.topics.map((t) => [t.id, t]))
-      return { ...course, topics: course.topics.map((t) => ({ ...t, ...merge(byId[t.id]) })) }
+      return { ...course, topics: course.topics.map((t) => ({ ...t, ...merge(byId[t.id], data) })) }
     })
     // a failed download is not remembered, so "Try again" really retries
     p.catch(() => cache[kind].delete(code))
@@ -311,8 +336,13 @@ function loadKind(kind, files, code, merge) {
 
 /** Resolves to the course with `questions` on every topic (needsReview ones removed). */
 export function loadCourseQuestions(code) {
-  return loadKind('questions', questionFiles, code, (qt) => ({
-    questions: qt ? qt.questions.filter((q) => !q.needsReview) : []
+  return loadKind('questions', questionFiles, code, (qt, data) => ({
+    // comprehension questions share one reading passage, stored once in the file and attached here
+    questions: qt
+      ? qt.questions
+          .filter((q) => !q.needsReview)
+          .map((q) => (q.passageKey && data.passages?.[q.passageKey] ? { ...q, passage: data.passages[q.passageKey] } : q))
+      : []
   }))
 }
 

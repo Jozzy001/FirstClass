@@ -5,7 +5,7 @@ import { getCourse, loadCourseQuestions } from '../data/courseData.js'
 import { useLoaded } from '../lib/useLoaded.js'
 import LoadingBlock from '../components/LoadingBlock.jsx'
 import Confetti from '../components/Confetti.jsx'
-import { QuestionImage, OptionBody } from '../components/QuestionMedia.jsx'
+import { QuestionImage, QuestionPassage, OptionBody } from '../components/QuestionMedia.jsx'
 import { dayKey, getDaily, recordDaily } from '../lib/store.js'
 import { DAILY_SIZE, XP_RULES, seededRandom, seededShuffle } from '../lib/gamify.js'
 import { useCountUp } from '../lib/useMotion.js'
@@ -125,6 +125,7 @@ export default function DailyChallenge() {
       </div>
 
       <div className="bg-white border border-line rounded-2xl p-6 sm:p-8">
+        <QuestionPassage question={q} />
         <div className="font-display text-lg font-semibold mb-6 leading-relaxed whitespace-pre-wrap">{q.prompt}</div>
         <QuestionImage question={q} />
         <div className="space-y-2.5">
@@ -138,9 +139,9 @@ export default function DailyChallenge() {
               <button
                 key={oi}
                 onClick={() => pick(oi)}
-                className={`press w-full flex items-center gap-3.5 border rounded-lg px-4 py-3.5 text-left text-sm transition-colors min-h-[48px] ${cls} ${selected !== null && isSel && !isCorrect ? 'shake' : ''}`}
+                className={`press w-full flex items-center gap-3.5 border-2 rounded-xl px-4 py-3.5 text-left text-sm transition-colors min-h-[48px] ${cls} ${selected !== null && isSel && !isCorrect ? 'shake' : ''}`}
               >
-                <span className="w-6 h-6 rounded flex items-center justify-center font-mono text-xs border border-line flex-shrink-0">{String.fromCharCode(65 + oi)}</span>
+                <span className="w-7 h-7 rounded-full flex items-center justify-center font-bold text-xs bg-cobalt-pale text-cobalt-deep flex-shrink-0">{String.fromCharCode(65 + oi)}</span>
                 <OptionBody opt={opt} letter={String.fromCharCode(65 + oi)} />
                 {selected !== null && isCorrect && <span className="text-mint font-bold pop-now" aria-hidden="true">✓</span>}
                 {selected !== null && isSel && !isCorrect && <span className="text-rose font-bold" aria-hidden="true">✗</span>}

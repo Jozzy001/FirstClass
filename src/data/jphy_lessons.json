@@ -1,0 +1,3756 @@
+{
+ "courseCode": "JPHY",
+ "topics": [
+  {
+   "id": "phy-measurement",
+   "intro": "Physics is built on measurement. JAMB asks about the SI units, derived units, dimensions and errors. Learn the base units and how to build the others from them.",
+   "keyFormula": "Base SI units: metre (m), kilogram (kg), second (s), ampere (A), kelvin (K), mole (mol), candela (cd)",
+   "sections": [
+    {
+     "id": "units",
+     "title": "Units, dimensions and accuracy",
+     "body": [
+      "A **fundamental (base) quantity** cannot be defined from others: **length (m), mass (kg), time (s), electric current (A), temperature (K), amount of substance (mol), luminous intensity (cd)**. **Derived quantities** are built from them.",
+      "| Quantity | Formula | Unit | In base units |",
+      "| Area | length × length | m² | m² |",
+      "| Volume | | m³ | m³ |",
+      "| Density | mass ÷ volume | kg m⁻³ | kg m⁻³ |",
+      "| Speed, velocity | distance ÷ time | m s⁻¹ | m s⁻¹ |",
+      "| Acceleration | velocity ÷ time | m s⁻² | m s⁻² |",
+      "| Force | mass × acceleration | newton (N) | kg m s⁻² |",
+      "| Pressure | force ÷ area | pascal (Pa) | kg m⁻¹ s⁻² |",
+      "| Work, energy | force × distance | joule (J) | kg m² s⁻² |",
+      "| Power | work ÷ time | watt (W) | kg m² s⁻³ |",
+      "| Frequency | 1 ÷ period | hertz (Hz) | s⁻¹ |",
+      "**Dimensions:** the dimension of length is L, mass M and time T. Velocity is LT⁻¹, acceleration LT⁻², force MLT⁻², and energy ML²T⁻². An equation is **homogeneous** only if both sides have the same dimensions: you can use this to check a formula. In s = ut + ½at², each term has dimension L.",
+      "**Prefixes:** kilo (k) 10³, mega (M) 10⁶, giga (G) 10⁹, milli (m) 10⁻³, micro (µ) 10⁻⁶, nano (n) 10⁻⁹, centi (c) 10⁻².",
+      "**Instruments:** metre rule (1 mm), **vernier callipers** (0.1 mm or 0.01 cm), **micrometer screw gauge** (0.01 mm), stopwatch, measuring cylinder, beam balance. **Accuracy** is closeness to the true value; **precision** is the closeness of repeated readings to one another. **Zero error** must be corrected. **Parallax error** is avoided by reading with the eye level with the scale.",
+      "**Percentage error** = (error ÷ measured value) × 100. When quantities are multiplied or divided, their percentage errors add."
+     ],
+     "keyPoints": [
+      "Newton = kg m s⁻². Joule = N m. Watt = J s⁻¹. Pascal = N m⁻².",
+      "An equation must have the same dimensions on both sides."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which of these is NOT a fundamental quantity?",
+       "options": [
+        "Force",
+        "Mass",
+        "Time",
+        "Length"
+       ],
+       "correctIndex": 0,
+       "explanation": "Force is derived: mass × acceleration."
+      },
+      {
+       "prompt": "The unit of pressure in base SI units is",
+       "options": [
+        "kg m s⁻²",
+        "kg m² s⁻²",
+        "kg m⁻¹ s⁻²",
+        "kg m⁻³"
+       ],
+       "correctIndex": 2,
+       "explanation": "Pressure = force ÷ area = (kg m s⁻²) ÷ m²."
+      },
+      {
+       "prompt": "The dimension of velocity is",
+       "options": [
+        "LT⁻²",
+        "L²T⁻¹",
+        "MLT⁻¹",
+        "LT⁻¹"
+       ],
+       "correctIndex": 3,
+       "explanation": "Length divided by time."
+      },
+      {
+       "prompt": "Which instrument is the most precise for measuring the diameter of a wire?",
+       "options": [
+        "Metre rule",
+        "Micrometer screw gauge",
+        "Vernier callipers",
+        "Measuring tape"
+       ],
+       "correctIndex": 1,
+       "explanation": "It reads to 0.01 mm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-vectors",
+   "intro": "Scalars have only size; vectors have size and direction. JAMB asks you to add vectors, resolve a vector into components, and find a resultant.",
+   "keyFormula": "Resultant of two perpendicular vectors: R = √(a² + b²).  Components: F cos θ and F sin θ",
+   "sections": [
+    {
+     "id": "vec",
+     "title": "Scalars, vectors and resolution",
+     "body": [
+      "A **scalar** has magnitude only: mass, time, distance, speed, energy, temperature, work, power. A **vector** has magnitude and direction: displacement, velocity, acceleration, force, momentum, weight.",
+      "**Adding vectors:** use the **triangle or parallelogram law**. For two perpendicular vectors a and b, the resultant is **R = √(a² + b²)** at an angle θ to a where **tan θ = b/a**. For two vectors P and Q at an angle θ: R² = P² + Q² + 2PQ cos θ.",
+      "**Special cases:** in the same direction the resultant is P + Q. In opposite directions it is P − Q. At 90° it is √(P² + Q²).",
+      "**Resolution:** a force F at angle θ to the horizontal has a **horizontal component F cos θ** and a **vertical component F sin θ**.",
+      "**Example:** a 10 N force acts at 30° above the horizontal. Horizontal component = 10 cos 30° = 8.66 N; vertical = 10 sin 30° = **5 N**.",
+      "**Worked example:** a man walks 3 km east and then 4 km north. The distance walked is 7 km, but the displacement is √(3² + 4²) = **5 km**, at tan θ = 4/3, so θ = 53° north of east.",
+      "**Distance and displacement:** distance is a scalar (the length of the path); displacement is a vector (the straight line from start to finish). **Speed and velocity** are the same idea: speed is a scalar."
+     ],
+     "keyPoints": [
+      "Scalar: size only. Vector: size and direction.",
+      "F cos θ along the angle; F sin θ perpendicular to it."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which of these is a vector quantity?",
+       "options": [
+        "Energy",
+        "Work",
+        "Momentum",
+        "Speed"
+       ],
+       "correctIndex": 2,
+       "explanation": "Momentum has direction (the direction of the velocity)."
+      },
+      {
+       "prompt": "Two forces of 6 N and 8 N act at right angles. Their resultant is",
+       "options": [
+        "10 N",
+        "14 N",
+        "2 N",
+        "48 N"
+       ],
+       "correctIndex": 0,
+       "explanation": "√(36 + 64) = √100 = 10 N."
+      },
+      {
+       "prompt": "The vertical component of a 20 N force acting at 30° to the horizontal is",
+       "options": [
+        "17.3 N",
+        "10 N",
+        "20 N",
+        "40 N"
+       ],
+       "correctIndex": 1,
+       "explanation": "20 sin 30° = 20 × 0.5 = 10 N."
+      },
+      {
+       "prompt": "A boy walks 6 m east and 8 m north. His displacement is",
+       "options": [
+        "14 m",
+        "2 m",
+        "48 m",
+        "10 m"
+       ],
+       "correctIndex": 3,
+       "explanation": "√(6² + 8²) = 10 m."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-motion",
+   "intro": "Motion is the biggest topic in the Physics paper. You need the equations of uniform acceleration, the graphs, free fall and Newton’s laws. Take g = 10 m s⁻² unless told otherwise.",
+   "keyFormula": "v = u + at   s = ut + ½at²   v² = u² + 2as",
+   "sections": [
+    {
+     "id": "suvat",
+     "title": "Equations of motion and graphs",
+     "body": [
+      "**Speed** = distance ÷ time. **Velocity** = displacement ÷ time. **Acceleration** = change in velocity ÷ time (m s⁻²). **Deceleration** (retardation) is negative acceleration.",
+      "**Equations for uniform acceleration** (u = initial velocity, v = final velocity, a = acceleration, t = time, s = distance): **v = u + at**, **s = ut + ½at²**, **v² = u² + 2as**, and **s = ½(u + v)t**.",
+      "**Example:** a car starts from rest and accelerates at 2 m s⁻² for 10 s. v = 0 + 2 × 10 = **20 m s⁻¹**. s = ½ × 2 × 10² = **100 m**.",
+      "**Graphs:** on a **distance–time** graph, the **gradient is the speed** (a horizontal line is at rest). On a **velocity–time** graph, the **gradient is the acceleration** and the **area under the graph is the distance travelled**. A horizontal line is constant velocity; a straight sloping line is uniform acceleration.",
+      "**Free fall:** an object falling freely has acceleration g = 10 m s⁻² (9.8 m s⁻² more exactly), whatever its mass, if air resistance is ignored. For an object dropped from rest: v = gt, h = ½gt². For an object thrown up, the velocity is zero at the highest point: time to reach it t = u/g and the height H = u²/2g.",
+      "**Example:** a stone is thrown up at 20 m s⁻¹. Time to the top = 20 ÷ 10 = 2 s. Maximum height = 20² ÷ 20 = **20 m**. The total time in the air is 4 s.",
+      "**Relative velocity:** two cars travelling in the same direction at 30 and 20 m s⁻¹ have a relative speed of 10 m s⁻¹. In opposite directions, it is 50 m s⁻¹."
+     ],
+     "keyPoints": [
+      "v–t graph: gradient = acceleration, area = distance.",
+      "At the top of a throw, v = 0. t up = u ÷ g, H = u² ÷ 2g."
+     ],
+     "example": {
+      "problem": "A car moving at 10 m s⁻¹ accelerates uniformly at 2 m s⁻² for 5 s. Find the distance covered.",
+      "steps": [
+       "u = 10, a = 2, t = 5.",
+       "s = ut + ½at² = 10 × 5 + ½ × 2 × 25.",
+       "s = 50 + 25."
+      ],
+      "answer": "75 m"
+     },
+     "exercises": [
+      {
+       "prompt": "A car accelerates uniformly from rest to 30 m s⁻¹ in 6 s. Its acceleration is",
+       "options": [
+        "5 m s⁻²",
+        "180 m s⁻²",
+        "0.2 m s⁻²",
+        "24 m s⁻²"
+       ],
+       "correctIndex": 0,
+       "explanation": "a = (30 − 0) ÷ 6."
+      },
+      {
+       "prompt": "The area under a velocity–time graph represents",
+       "options": [
+        "acceleration",
+        "speed",
+        "distance travelled",
+        "force"
+       ],
+       "correctIndex": 2,
+       "explanation": "Area = velocity × time."
+      },
+      {
+       "prompt": "An object is dropped from rest. The distance it falls in 3 s is (g = 10 m s⁻²)",
+       "options": [
+        "30 m",
+        "90 m",
+        "15 m",
+        "45 m"
+       ],
+       "correctIndex": 3,
+       "explanation": "h = ½gt² = ½ × 10 × 9 = 45 m."
+      },
+      {
+       "prompt": "A body is thrown vertically upward at 30 m s⁻¹. The time to reach the highest point is (g = 10 m s⁻²)",
+       "options": [
+        "6 s",
+        "3 s",
+        "30 s",
+        "0.3 s"
+       ],
+       "correctIndex": 1,
+       "explanation": "t = u ÷ g = 30 ÷ 10."
+      }
+     ],
+     "figure": {
+      "file": "jphy-graphs.svg",
+      "alt": "Five small graphs: velocity against time for uniform acceleration (a sloping line, with the area underneath shaded as distance) and constant velocity (a horizontal line), and distance against time for an object at rest, at constant speed, and speeding up.",
+      "caption": "Velocity–time: gradient is acceleration, area is distance. Distance–time: gradient is speed."
+     }
+    },
+    {
+     "id": "newton",
+     "title": "Newton’s laws",
+     "body": [
+      "**First law:** a body stays at rest, or moves in a straight line at constant speed, unless an external force acts on it. This is the property of **inertia**: a heavier body has more inertia. (A passenger lurches forward when a bus brakes.)",
+      "**Second law:** the rate of change of momentum is proportional to the applied force: **F = ma**. One newton gives a mass of 1 kg an acceleration of 1 m s⁻².",
+      "**Third law:** for every action there is an equal and opposite reaction. The two forces act on **different** bodies (a rocket pushes gas down, and the gas pushes the rocket up).",
+      "**Weight** W = mg is the force of gravity on a body (in newtons). A mass of 5 kg has a weight of 50 N (with g = 10). Mass does not change; weight changes with g.",
+      "**Example:** a force of 20 N acts on a 4 kg block on a smooth surface: a = 20 ÷ 4 = 5 m s⁻².",
+      "**The lift:** in a lift accelerating upward, the apparent weight is **m(g + a)**; accelerating downward, **m(g − a)**; and at constant speed, **mg**. In free fall (a = g) the apparent weight is zero.",
+      "**Terminal velocity:** a falling body in air (or a fluid) reaches a constant speed when the drag force equals its weight, so the net force is zero."
+     ],
+     "keyPoints": [
+      "F = ma. Weight = mg.",
+      "Lift going up: m(g + a). Going down: m(g − a)."
+     ],
+     "exercises": [
+      {
+       "prompt": "A force of 12 N acts on a mass of 3 kg. The acceleration is",
+       "options": [
+        "36 m s⁻²",
+        "0.25 m s⁻²",
+        "4 m s⁻²",
+        "15 m s⁻²"
+       ],
+       "correctIndex": 2,
+       "explanation": "a = F ÷ m = 12 ÷ 3."
+      },
+      {
+       "prompt": "A man of mass 60 kg stands in a lift accelerating upward at 2 m s⁻². The reaction of the floor on him is (g = 10 m s⁻²)",
+       "options": [
+        "720 N",
+        "480 N",
+        "600 N",
+        "120 N"
+       ],
+       "correctIndex": 0,
+       "explanation": "R = m(g + a) = 60 × 12."
+      },
+      {
+       "prompt": "The tendency of a body to stay at rest or in uniform motion is",
+       "options": [
+        "momentum",
+        "inertia",
+        "friction",
+        "weight"
+       ],
+       "correctIndex": 1,
+       "explanation": "Newton’s first law is also called the law of inertia."
+      },
+      {
+       "prompt": "The weight of a 5 kg mass on the earth, where g = 10 m s⁻², is",
+       "options": [
+        "5 N",
+        "0.5 N",
+        "15 N",
+        "50 N"
+       ],
+       "correctIndex": 3,
+       "explanation": "W = mg = 5 × 10."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-momentum",
+   "intro": "Momentum is mass times velocity. JAMB asks about its conservation in collisions and explosions, and about impulse. Remember the direction: momentum is a vector.",
+   "keyFormula": "Momentum p = mv.  Impulse = Ft = change in momentum.  Total momentum is conserved.",
+   "sections": [
+    {
+     "id": "conserve",
+     "title": "Momentum, impulse and collisions",
+     "body": [
+      "**Momentum = mass × velocity**, in kg m s⁻¹ (or N s). It is a vector.",
+      "**Principle of conservation of momentum:** in a closed system, the total momentum before a collision equals the total momentum after it, provided no external force acts. **m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂**.",
+      "**Example (collision):** a 2 kg trolley moving at 3 m s⁻¹ hits a stationary 1 kg trolley and they stick together. Momentum before = 2 × 3 = 6. After: (2 + 1)v = 6, so **v = 2 m s⁻¹**.",
+      "**Example (recoil):** a gun of mass 2 kg fires a 20 g bullet at 300 m s⁻¹. The total momentum before is 0. 0.02 × 300 = 6 kg m s⁻¹ forward, so the gun recoils with 6 ÷ 2 = **3 m s⁻¹** backward.",
+      "**Impulse = force × time = change in momentum:** Ft = mv − mu. A longer contact time means a smaller force for the same change in momentum. That is why cars have crumple zones and air bags, and a cricketer draws his hands back when catching the ball.",
+      "| Type of collision | Momentum | Kinetic energy |",
+      "| Elastic | conserved | conserved |",
+      "| Inelastic | conserved | not conserved (some is lost as heat or sound) |",
+      "**Jet and rocket propulsion** work by the principle of conservation of momentum."
+     ],
+     "keyPoints": [
+      "m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂.",
+      "Impulse Ft = change in momentum. A longer time gives a smaller force."
+     ],
+     "exercises": [
+      {
+       "prompt": "The momentum of a 5 kg mass moving at 4 m s⁻¹ is",
+       "options": [
+        "20 kg m s⁻¹",
+        "9 kg m s⁻¹",
+        "1.25 kg m s⁻¹",
+        "80 kg m s⁻¹"
+       ],
+       "correctIndex": 0,
+       "explanation": "p = mv = 5 × 4."
+      },
+      {
+       "prompt": "A 3 kg body moving at 4 m s⁻¹ collides with a stationary 1 kg body and they move together. Their common velocity is",
+       "options": [
+        "4 m s⁻¹",
+        "12 m s⁻¹",
+        "3 m s⁻¹",
+        "1 m s⁻¹"
+       ],
+       "correctIndex": 2,
+       "explanation": "12 = (3 + 1)v, so v = 3."
+      },
+      {
+       "prompt": "The impulse on a body is equal to its change in",
+       "options": [
+        "kinetic energy",
+        "velocity",
+        "acceleration",
+        "momentum"
+       ],
+       "correctIndex": 3,
+       "explanation": "Ft = mv − mu."
+      },
+      {
+       "prompt": "An air bag in a car reduces the force on a passenger because it",
+       "options": [
+        "reduces the momentum",
+        "increases the time of impact",
+        "increases the passenger’s mass",
+        "reduces the car’s speed"
+       ],
+       "correctIndex": 1,
+       "explanation": "The change in momentum happens over a longer time."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-projectile",
+   "intro": "A projectile moves under gravity only. Its horizontal and vertical motions are independent. JAMB asks for the time of flight, maximum height and range. Use g = 10 m s⁻².",
+   "keyFormula": "Time of flight T = 2u sin θ ÷ g.  Range R = u² sin 2θ ÷ g.  Max height H = u² sin² θ ÷ 2g",
+   "sections": [
+    {
+     "id": "proj",
+     "title": "Projectile motion",
+     "body": [
+      "A projectile is launched with speed **u** at angle **θ** to the horizontal. The motions are separate: **horizontally** the velocity is constant, u cos θ (no acceleration); **vertically** it accelerates at g downward from u sin θ.",
+      "| Quantity | Formula |",
+      "| Time of flight | T = 2u sin θ ÷ g |",
+      "| Maximum height | H = u² sin² θ ÷ 2g |",
+      "| Range | R = u² sin 2θ ÷ g |",
+      "| Time to maximum height | t = u sin θ ÷ g (half of T) |",
+      "**The range is greatest at θ = 45°** (since sin 90° = 1), and equals u² ÷ g. Two angles that add up to 90° (for example 30° and 60°) give the same range.",
+      "**Example:** a ball is thrown at 20 m s⁻¹ at 30°. T = 2 × 20 × 0.5 ÷ 10 = **2 s**. H = 400 × 0.25 ÷ 20 = **5 m**. R = 400 × sin 60° ÷ 10 = 40 × 0.866 = **34.6 m**.",
+      "**Horizontal projection:** an object thrown horizontally from a height h with speed u takes the time t = √(2h ÷ g) to land, the same as if it were dropped. The horizontal distance is u × t.",
+      "**Example:** a stone is thrown horizontally at 5 m s⁻¹ from a cliff of 20 m. t = √(2 × 20 ÷ 10) = 2 s, and the horizontal distance = 5 × 2 = **10 m**.",
+      "At the **top** of the path the vertical velocity is zero, but the horizontal velocity u cos θ is unchanged. The speed there is u cos θ, the least on the path."
+     ],
+     "keyPoints": [
+      "Horizontal: constant velocity. Vertical: acceleration g.",
+      "Maximum range at 45°."
+     ],
+     "exercises": [
+      {
+       "prompt": "At what angle of projection is the range of a projectile greatest?",
+       "options": [
+        "30°",
+        "60°",
+        "45°",
+        "90°"
+       ],
+       "correctIndex": 2,
+       "explanation": "R = u² sin 2θ ÷ g is maximum when 2θ = 90°."
+      },
+      {
+       "prompt": "A ball is thrown at 30 m s⁻¹ at 30° to the horizontal. Its time of flight is (g = 10 m s⁻²)",
+       "options": [
+        "3 s",
+        "6 s",
+        "1.5 s",
+        "4 s"
+       ],
+       "correctIndex": 0,
+       "explanation": "T = 2 × 30 × 0.5 ÷ 10 = 3 s."
+      },
+      {
+       "prompt": "A stone is thrown horizontally from a 45 m cliff. The time to reach the ground is (g = 10 m s⁻²)",
+       "options": [
+        "4.5 s",
+        "3 s",
+        "9 s",
+        "2 s"
+       ],
+       "correctIndex": 1,
+       "explanation": "t = √(2 × 45 ÷ 10) = √9."
+      },
+      {
+       "prompt": "At the highest point of a projectile’s path, the",
+       "options": [
+        "horizontal velocity is zero",
+        "acceleration is zero",
+        "speed is zero",
+        "vertical component of velocity is zero"
+       ],
+       "correctIndex": 3,
+       "explanation": "Gravity still acts, but the vertical velocity changes sign there."
+      }
+     ],
+     "figure": {
+      "file": "jphy-projectile.svg",
+      "alt": "A curved dashed path of a projectile launched at angle theta with speed u, showing the maximum height H at the middle and the range R along the ground.",
+      "caption": "The horizontal velocity is constant. The vertical velocity is zero at the top."
+     }
+    }
+   ]
+  },
+  {
+   "id": "phy-circular",
+   "intro": "Circular motion needs a force directed towards the centre. JAMB asks for angular velocity, the centripetal force and acceleration, and examples such as banking and satellites.",
+   "keyFormula": "v = ωr   a = v²/r = ω²r   F = mv²/r = mω²r   ω = 2π/T = 2πf",
+   "sections": [
+    {
+     "id": "circ",
+     "title": "Uniform circular motion",
+     "body": [
+      "In **uniform circular motion**, the speed is constant but the **velocity is changing** (its direction changes), so there is an acceleration directed to the **centre**: the **centripetal acceleration**.",
+      "| Quantity | Formula |",
+      "| Angular velocity | ω = θ ÷ t = 2π ÷ T = 2πf (rad s⁻¹) |",
+      "| Linear speed | v = ωr |",
+      "| Period | T = 1 ÷ f |",
+      "| Centripetal acceleration | a = v² ÷ r = ω²r |",
+      "| Centripetal force | F = mv² ÷ r = mω²r |",
+      "One complete revolution is 2π radians. 360° = 2π rad.",
+      "**Centripetal force is not a new force:** it is provided by other forces: **tension** (a stone on a string), **friction** (a car on a curve), **gravity** (the moon and satellites), and the **electric or magnetic force** (electrons in a circle).",
+      "**Example:** a 0.5 kg stone is whirled in a circle of radius 2 m at 4 m s⁻¹. F = mv² ÷ r = 0.5 × 16 ÷ 2 = **4 N**. The angular velocity is 4 ÷ 2 = 2 rad s⁻¹.",
+      "**Example:** a wheel makes 5 revolutions per second. ω = 2π × 5 = **31.4 rad s⁻¹**.",
+      "**Banking** of roads and racing tracks lets part of the normal reaction supply the centripetal force, so that cars can turn faster without relying on friction. **Satellites** stay in orbit because gravity provides the centripetal force.",
+      "**Centrifugal force** is an apparent outward force in the rotating frame (mud flies off a wheel; a washing machine drains water)."
+     ],
+     "keyPoints": [
+      "ω = 2πf. v = ωr. F = mv² ÷ r.",
+      "Centripetal force points to the centre and does no work."
+     ],
+     "exercises": [
+      {
+       "prompt": "The force that keeps a body moving in a circle acts",
+       "options": [
+        "towards the centre of the circle",
+        "away from the centre",
+        "along the tangent",
+        "in the direction of motion"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is the centripetal force."
+      },
+      {
+       "prompt": "A body moves in a circle of radius 5 m at 10 m s⁻¹. Its centripetal acceleration is",
+       "options": [
+        "2 m s⁻²",
+        "50 m s⁻²",
+        "20 m s⁻²",
+        "0.5 m s⁻²"
+       ],
+       "correctIndex": 2,
+       "explanation": "a = v² ÷ r = 100 ÷ 5."
+      },
+      {
+       "prompt": "The angular velocity of a body making 2 revolutions per second is",
+       "options": [
+        "2π rad s⁻¹",
+        "π rad s⁻¹",
+        "8π rad s⁻¹",
+        "4π rad s⁻¹"
+       ],
+       "correctIndex": 3,
+       "explanation": "ω = 2πf = 2π × 2."
+      },
+      {
+       "prompt": "The centripetal force on a car going round a bend is provided by",
+       "options": [
+        "the weight of the car",
+        "friction between the tyres and the road",
+        "the engine",
+        "air resistance"
+       ],
+       "correctIndex": 1,
+       "explanation": "On a flat road friction supplies it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-shm",
+   "intro": "Simple harmonic motion is the back-and-forth motion in which the acceleration is proportional to the displacement and directed to the centre. JAMB asks for the period of a pendulum and a spring, and the energy changes.",
+   "keyFormula": "Simple pendulum: T = 2π√(l/g).  Spring: T = 2π√(m/k).  Acceleration a = −ω²x",
+   "sections": [
+    {
+     "id": "shm",
+     "title": "SHM, the pendulum and the spring",
+     "body": [
+      "In **simple harmonic motion (SHM)** the acceleration is **proportional to the displacement from the centre and is directed towards it**: **a = −ω²x**, where ω = 2π ÷ T = 2πf.",
+      "**Terms:** the **amplitude (A)** is the maximum displacement. The **period (T)** is the time for one complete oscillation. The **frequency (f)** is the number of oscillations per second, f = 1 ÷ T (hertz).",
+      "**Simple pendulum:** **T = 2π√(l ÷ g)**. The period depends on the length and on g, but **not on the mass or the amplitude** (for small angles). Quadrupling the length doubles the period. A pendulum clock runs slow on a mountain top, where g is smaller.",
+      "**Spring-mass system:** **T = 2π√(m ÷ k)**, where k is the force constant (N m⁻¹). A heavier mass gives a longer period.",
+      "**Example:** a pendulum of length 1 m (g = 9.8 m s⁻²): T = 2π√(1 ÷ 9.8) = 2 s approximately. A pendulum of length 0.25 m has half that period: **1 s**.",
+      "**Maximum speed** v = ωA, at the centre. At the extreme positions the speed is zero and the acceleration is maximum (ω²A).",
+      "**Energy:** the total energy stays constant. At the centre it is all **kinetic**; at the ends it is all **potential**; the total E = ½mω²A².",
+      "**Damping:** friction and air resistance reduce the amplitude over time. **Resonance** happens when a system is driven at its natural frequency, and the amplitude becomes large (a swing pushed at the right time, a bridge in wind, a radio tuned to a station)."
+     ],
+     "keyPoints": [
+      "Pendulum: T = 2π√(l/g), independent of mass.",
+      "At the centre: max speed. At the ends: max acceleration."
+     ],
+     "exercises": [
+      {
+       "prompt": "The period of a simple pendulum depends on its",
+       "options": [
+        "mass and length",
+        "mass only",
+        "length and the acceleration due to gravity",
+        "amplitude only"
+       ],
+       "correctIndex": 2,
+       "explanation": "T = 2π√(l ÷ g)."
+      },
+      {
+       "prompt": "If the length of a simple pendulum is increased four times, its period",
+       "options": [
+        "doubles",
+        "is halved",
+        "quadruples",
+        "is unchanged"
+       ],
+       "correctIndex": 0,
+       "explanation": "T is proportional to √l, and √4 = 2."
+      },
+      {
+       "prompt": "In SHM, the velocity of the oscillating body is maximum at the",
+       "options": [
+        "extreme positions",
+        "centre of the oscillation",
+        "half-way to the end",
+        "point of maximum acceleration"
+       ],
+       "correctIndex": 1,
+       "explanation": "All the energy is kinetic there."
+      },
+      {
+       "prompt": "The frequency of an oscillation with a period of 0.2 s is",
+       "options": [
+        "0.2 Hz",
+        "2 Hz",
+        "20 Hz",
+        "5 Hz"
+       ],
+       "correctIndex": 3,
+       "explanation": "f = 1 ÷ T = 1 ÷ 0.2."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-equilibrium",
+   "intro": "A body is in equilibrium when the forces on it balance and it does not accelerate or turn. JAMB asks for the conditions for equilibrium, moments, the principle of moments, and centre of gravity.",
+   "keyFormula": "Equilibrium: ΣF = 0 and Σ clockwise moments = Σ anticlockwise moments",
+   "sections": [
+    {
+     "id": "moments",
+     "title": "Equilibrium and moments",
+     "body": [
+      "A body is in **equilibrium** if the **resultant force is zero** and the **resultant moment is zero**. There are three kinds: **stable** (it returns when slightly displaced: a ball in a bowl), **unstable** (it moves further away: a ball on top of a hill) and **neutral** (it stays where it is: a ball on a flat table).",
+      "**Moment of a force = force × perpendicular distance from the pivot** (N m). **Couple:** two equal and opposite parallel forces; moment = force × the distance between the forces (the steering wheel, a tap).",
+      "**Principle of moments:** for a body in equilibrium, the sum of the clockwise moments about any point equals the sum of the anticlockwise moments.",
+      "**Example:** a uniform metre rule is pivoted at its centre (the 50 cm mark). A 4 N weight is hung at 20 cm. At what mark must a 3 N weight hang to balance it? The 4 N weight is 30 cm from the pivot on the left: moment = 4 × 30 = 120 N cm. The 3 N weight must be 120 ÷ 3 = 40 cm to the right, so at the **90 cm mark**.",
+      "**Centre of gravity** is the point through which the whole weight acts. For a uniform rod it is at the middle. A body is more **stable** with a **low centre of gravity and a wide base** (a racing car).",
+      "**Three coplanar forces in equilibrium** must be concurrent, and form a closed triangle. **Lami’s theorem** can be used. **Tension in a rope:** a body of weight W hung from two equal ropes at angle θ to the horizontal has tension T = W ÷ (2 sin θ).",
+      "**Example (load on supports):** a uniform plank of 100 N rests on two supports at its ends. Each support carries 50 N."
+     ],
+     "keyPoints": [
+      "Moment = force × perpendicular distance.",
+      "Clockwise = anticlockwise moments."
+     ],
+     "exercises": [
+      {
+       "prompt": "The moment of a force of 20 N acting at a perpendicular distance of 0.5 m from a pivot is",
+       "options": [
+        "10 N m",
+        "40 N m",
+        "100 N m",
+        "0.025 N m"
+       ],
+       "correctIndex": 0,
+       "explanation": "Moment = 20 × 0.5."
+      },
+      {
+       "prompt": "A body is in stable equilibrium if, when it is slightly displaced, it",
+       "options": [
+        "moves further away",
+        "stays in the new position",
+        "returns to its original position",
+        "turns over"
+       ],
+       "correctIndex": 2,
+       "explanation": "Its centre of gravity rises when displaced."
+      },
+      {
+       "prompt": "A uniform rod of 1 m is balanced at its centre. A 6 N weight hangs 20 cm from the pivot on one side. A 4 N weight on the other side balances it at a distance of",
+       "options": [
+        "13.3 cm",
+        "20 cm",
+        "24 cm",
+        "30 cm"
+       ],
+       "correctIndex": 3,
+       "explanation": "6 × 20 = 4 × d, so d = 30 cm."
+      },
+      {
+       "prompt": "The centre of gravity of a body is the point at which",
+       "options": [
+        "the mass is zero",
+        "the whole weight appears to act",
+        "the force is zero",
+        "the body is hottest"
+       ],
+       "correctIndex": 1,
+       "explanation": "It is the point of application of the weight."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-work-energy",
+   "intro": "Work, energy and power are linked by simple formulae. JAMB asks for kinetic and potential energy, conservation of energy and power calculations. Take g = 10 m s⁻².",
+   "keyFormula": "Work = F × d.  KE = ½mv².  PE = mgh.  Power = work ÷ time = F × v",
+   "sections": [
+    {
+     "id": "we",
+     "title": "Work, energy and power",
+     "body": [
+      "**Work** = force × distance moved in the direction of the force (joules). **W = F d cos θ** if the force is at an angle θ. No work is done if there is no movement or if the force is perpendicular to the motion (carrying a bag horizontally).",
+      "**Energy** is the capacity to do work (joules). **Kinetic energy** = **½mv²**. **Gravitational potential energy** = **mgh**. **Elastic potential energy** in a spring = **½kx²** = ½Fx.",
+      "**Conservation of energy:** energy cannot be created or destroyed, only changed from one form to another. In free fall, PE changes to KE: mgh = ½mv², so v = √(2gh).",
+      "**Example:** a 2 kg stone falls from rest through 20 m. PE lost = 2 × 10 × 20 = 400 J. Speed = √(2 × 10 × 20) = **20 m s⁻¹**. KE = ½ × 2 × 400 = 400 J (the same).",
+      "**Work–energy theorem:** the work done on a body equals its change in kinetic energy.",
+      "**Power** = work done ÷ time (watts) = force × velocity. One horsepower is about 746 W.",
+      "**Example:** a motor lifts a 50 kg load through 10 m in 20 s. Work = 50 × 10 × 10 = 5 000 J. Power = 5 000 ÷ 20 = **250 W**.",
+      "**Efficiency** = (useful energy output ÷ energy input) × 100%. No machine is 100% efficient because some energy is wasted as heat. **Kilowatt-hour (kWh)** is a unit of energy: 1 kWh = 3.6 × 10⁶ J.",
+      "**Sources of energy:** **renewable** (solar, wind, hydroelectric, tidal, biomass) and **non-renewable** (coal, oil, natural gas, nuclear fuel)."
+     ],
+     "keyPoints": [
+      "KE = ½mv². PE = mgh. Power = work ÷ time.",
+      "Efficiency = useful output ÷ input × 100%."
+     ],
+     "exercises": [
+      {
+       "prompt": "The kinetic energy of a 4 kg body moving at 5 m s⁻¹ is",
+       "options": [
+        "20 J",
+        "100 J",
+        "50 J",
+        "10 J"
+       ],
+       "correctIndex": 2,
+       "explanation": "KE = ½ × 4 × 25 = 50 J."
+      },
+      {
+       "prompt": "The work done in lifting a 10 kg mass through 3 m (g = 10 m s⁻²) is",
+       "options": [
+        "300 J",
+        "30 J",
+        "3 J",
+        "13 J"
+       ],
+       "correctIndex": 0,
+       "explanation": "W = mgh = 10 × 10 × 3."
+      },
+      {
+       "prompt": "A machine does 600 J of work in 30 s. Its power is",
+       "options": [
+        "18 000 W",
+        "20 W",
+        "630 W",
+        "0.05 W"
+       ],
+       "correctIndex": 1,
+       "explanation": "P = 600 ÷ 30."
+      },
+      {
+       "prompt": "Which of these is a renewable source of energy?",
+       "options": [
+        "Coal",
+        "Petroleum",
+        "Natural gas",
+        "Solar energy"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is continuously available."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-friction",
+   "intro": "Friction is the force that opposes relative motion between surfaces in contact. JAMB asks for the types, the coefficient of friction, and the advantages and disadvantages.",
+   "keyFormula": "Limiting friction F = μR.   On a slope: R = mg cos θ",
+   "sections": [
+    {
+     "id": "fric",
+     "title": "Friction",
+     "body": [
+      "**Friction** acts along the surface, **opposite to the motion (or its tendency)**. It exists because surfaces are rough at a microscopic level.",
+      "| Type | Meaning |",
+      "| Static friction | the force that stops a body from starting to move; it grows with the applied force up to a maximum |",
+      "| Limiting friction | the maximum static friction, just before motion starts |",
+      "| Dynamic (kinetic) friction | the friction while sliding; it is **less** than limiting friction |",
+      "| Rolling friction | for a rolling body; much smaller than sliding friction |",
+      "**Coefficient of friction μ** = F ÷ R, where F is the limiting friction and R is the normal reaction. It has **no unit**. **F = μR**.",
+      "**Laws of friction:** friction is proportional to the normal reaction; it is **independent of the area of contact**; and it depends on the nature of the surfaces.",
+      "**Example:** a box of mass 20 kg rests on a rough floor with μ = 0.4. R = 200 N, so the limiting friction F = 0.4 × 200 = **80 N**. A push of 60 N will not move the box; a push of 90 N will.",
+      "**On a slope** with angle θ, the normal reaction is **R = mg cos θ**. The body begins to slide when **tan θ = μ** (the angle of friction).",
+      "**Advantages:** it lets us walk, grip, stop vehicles (brakes) and hold nails and screws. **Disadvantages:** it causes wear and wastes energy as heat. **Reducing it:** lubricants (oil, grease), ball bearings, streamlining, polishing. **Increasing it:** rough treads on tyres, sand on slippery roads."
+     ],
+     "keyPoints": [
+      "F = μR. μ has no unit.",
+      "Friction does not depend on the area of contact."
+     ],
+     "exercises": [
+      {
+       "prompt": "The coefficient of friction between two surfaces is",
+       "options": [
+        "the ratio of the limiting friction to the normal reaction",
+        "the product of friction and reaction",
+        "the ratio of mass to weight",
+        "the friction multiplied by the area"
+       ],
+       "correctIndex": 0,
+       "explanation": "μ = F ÷ R."
+      },
+      {
+       "prompt": "A body of mass 10 kg rests on a horizontal surface with μ = 0.3. The limiting friction is (g = 10 m s⁻²)",
+       "options": [
+        "3 N",
+        "33 N",
+        "30 N",
+        "100 N"
+       ],
+       "correctIndex": 2,
+       "explanation": "F = μR = 0.3 × 100."
+      },
+      {
+       "prompt": "Which of these will reduce friction between two surfaces?",
+       "options": [
+        "Making them rougher",
+        "Increasing the load",
+        "Using sand",
+        "Lubricating them with oil"
+       ],
+       "correctIndex": 3,
+       "explanation": "Oil keeps the surfaces apart."
+      },
+      {
+       "prompt": "Dynamic friction is generally",
+       "options": [
+        "greater than limiting friction",
+        "less than limiting friction",
+        "equal to weight",
+        "independent of surfaces"
+       ],
+       "correctIndex": 1,
+       "explanation": "It is easier to keep a body moving than to start it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-gravitation",
+   "intro": "Every mass attracts every other mass. JAMB asks about Newton’s law of gravitation, g on the surface and at height, Kepler’s laws, satellites and escape velocity.",
+   "keyFormula": "F = GMm/r²   g = GM/R²   G = 6.67 × 10⁻¹¹ N m² kg⁻²",
+   "sections": [
+    {
+     "id": "grav",
+     "title": "Newton’s law and the gravitational field",
+     "body": [
+      "**Newton’s law of gravitation:** two masses attract each other with a force proportional to the product of the masses and inversely proportional to the square of the distance between their centres: **F = G m₁m₂ ÷ r²**. **G = 6.67 × 10⁻¹¹ N m² kg⁻²** is the universal gravitational constant.",
+      "**Effect of distance:** if the distance is doubled, the force becomes one quarter. If both masses are doubled, the force becomes four times.",
+      "**Gravitational field strength** at a point is the force per unit mass: **g = GM ÷ R²**. On the earth’s surface g is about 10 m s⁻² (9.8). It is the same as the acceleration of free fall. **g decreases with height** (inverse square) and **with depth** below the surface. It is slightly higher at the poles than at the equator, because the earth is flattened and rotating. **g on the moon is about one sixth** of that on the earth.",
+      "**Mass and weight:** mass is the amount of matter (kg) and does not change; weight = mg (N) changes with g. An astronaut has the same mass on the moon but a smaller weight.",
+      "**Example:** at a height equal to the earth’s radius above the surface (distance 2R from the centre), g = 10 ÷ 4 = **2.5 m s⁻²**.",
+      "**Kepler’s laws of planetary motion:** (1) planets move in **ellipses** with the sun at one focus; (2) the line from the sun to a planet sweeps out **equal areas in equal times** (a planet moves faster when nearer the sun); (3) the **square of the period is proportional to the cube of the mean distance** from the sun: **T² ∝ r³**.",
+      "**Satellites:** a satellite stays in orbit because gravity provides the centripetal force: GMm ÷ r² = mv² ÷ r, so **v = √(GM ÷ r)**. A **geostationary satellite** orbits above the equator with a period of **24 hours**, so it stays above one point (used for communication and TV). In orbit, a body is **weightless** (in free fall, no reaction force).",
+      "**Escape velocity** is the minimum speed needed to leave the earth’s gravity: **v = √(2gR) = √(2GM ÷ R)** = about **11.2 km s⁻¹** for the earth."
+     ],
+     "keyPoints": [
+      "F = GMm ÷ r²: double the distance, force ÷ 4.",
+      "Kepler III: T² ∝ r³. Escape velocity √(2gR) ≈ 11.2 km/s."
+     ],
+     "exercises": [
+      {
+       "prompt": "If the distance between two masses is doubled, the gravitational force between them becomes",
+       "options": [
+        "one quarter",
+        "half",
+        "twice",
+        "four times"
+       ],
+       "correctIndex": 0,
+       "explanation": "F is inversely proportional to r²."
+      },
+      {
+       "prompt": "The orbital period of a geostationary satellite is",
+       "options": [
+        "12 hours",
+        "1 hour",
+        "24 hours",
+        "one year"
+       ],
+       "correctIndex": 2,
+       "explanation": "It must match the rotation of the earth."
+      },
+      {
+       "prompt": "Kepler’s third law states that T² is proportional to",
+       "options": [
+        "r",
+        "r²",
+        "1 ÷ r",
+        "r³"
+       ],
+       "correctIndex": 3,
+       "explanation": "The cube of the mean orbital radius."
+      },
+      {
+       "prompt": "An astronaut in a satellite orbiting the earth feels weightless because",
+       "options": [
+        "there is no gravity there",
+        "both are in free fall",
+        "the earth’s pull is zero",
+        "the satellite is very light"
+       ],
+       "correctIndex": 1,
+       "explanation": "Gravity is still acting; it supplies the centripetal force."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-machines",
+   "intro": "A machine makes work easier by changing the size or direction of a force. JAMB asks for mechanical advantage, velocity ratio and efficiency of levers, pulleys, inclined planes, screws and wheel and axle.",
+   "keyFormula": "MA = Load ÷ Effort.  VR = distance moved by effort ÷ distance moved by load.  Efficiency = MA ÷ VR × 100%",
+   "sections": [
+    {
+     "id": "machines",
+     "title": "Mechanical advantage, velocity ratio and efficiency",
+     "body": [
+      "**Mechanical advantage (MA)** = load ÷ effort. **Velocity ratio (VR)** = distance moved by the effort ÷ distance moved by the load. **Efficiency** = (MA ÷ VR) × 100% = (work output ÷ work input) × 100%. MA and VR have no units. Because of friction, **MA is always less than VR**, so efficiency is always below 100%.",
+      "| Machine | VR |",
+      "| Lever | effort arm ÷ load arm |",
+      "| Pulley system | the number of rope sections supporting the load (the number of pulleys, for the usual arrangement) |",
+      "| Inclined plane | length of the slope ÷ height = 1 ÷ sin θ |",
+      "| Wheel and axle | radius of wheel ÷ radius of axle |",
+      "| Screw jack | 2πr ÷ pitch (r = length of the handle, pitch = distance between threads) |",
+      "| Gears | number of teeth on the driven gear ÷ teeth on the driver |",
+      "**Levers:** **first class** (fulcrum between load and effort: a seesaw, scissors, crowbar), **second class** (load between the fulcrum and effort: a wheelbarrow, nutcracker, bottle opener) and **third class** (effort between the fulcrum and load: a fishing rod, tweezers, the forearm).",
+      "**Example:** a pulley system with VR = 4 raises a load of 200 N with an effort of 80 N. MA = 200 ÷ 80 = 2.5. Efficiency = 2.5 ÷ 4 × 100 = **62.5%**.",
+      "**Example (inclined plane):** a ramp 5 m long rises 1 m. VR = 5 ÷ 1 = 5. A load of 500 N is pushed up by an effort of 125 N: MA = 4, efficiency = 4 ÷ 5 × 100 = **80%**.",
+      "**Work:** a machine cannot give out more work than is put in. A small effort moves a long distance to lift a big load a short distance.",
+      "A **block and tackle** with 4 pulleys has VR = 4. A **single fixed pulley** has VR = 1 (it only changes the direction of the force)."
+     ],
+     "keyPoints": [
+      "Efficiency = MA ÷ VR × 100%. MA < VR always.",
+      "Inclined plane VR = length ÷ height."
+     ],
+     "exercises": [
+      {
+       "prompt": "A machine has MA = 3 and VR = 4. Its efficiency is",
+       "options": [
+        "133%",
+        "12%",
+        "75%",
+        "25%"
+       ],
+       "correctIndex": 2,
+       "explanation": "3 ÷ 4 × 100 = 75%."
+      },
+      {
+       "prompt": "An effort of 50 N raises a load of 150 N. The mechanical advantage is",
+       "options": [
+        "3",
+        "0.33",
+        "200",
+        "100"
+       ],
+       "correctIndex": 0,
+       "explanation": "MA = load ÷ effort = 150 ÷ 50."
+      },
+      {
+       "prompt": "A wheelbarrow is an example of a",
+       "options": [
+        "first-class lever",
+        "second-class lever",
+        "third-class lever",
+        "pulley"
+       ],
+       "correctIndex": 1,
+       "explanation": "The load lies between the wheel (fulcrum) and the handles (effort)."
+      },
+      {
+       "prompt": "The velocity ratio of an inclined plane 4 m long and 1 m high is",
+       "options": [
+        "0.25",
+        "5",
+        "3",
+        "4"
+       ],
+       "correctIndex": 3,
+       "explanation": "VR = length ÷ height."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-fluids-equilibrium",
+   "intro": "This topic covers density, pressure in a liquid, Pascal’s principle, Archimedes’ principle and floating. JAMB likes calculations on upthrust and floating. Take g = 10 m s⁻² and the density of water as 1 000 kg m⁻³.",
+   "keyFormula": "Pressure = hρg.  Upthrust = weight of fluid displaced.  A floating body: weight = upthrust",
+   "sections": [
+    {
+     "id": "pressure",
+     "title": "Density and pressure in liquids",
+     "body": [
+      "**Density** = mass ÷ volume (kg m⁻³). **Relative density** = density of a substance ÷ density of water (no unit) = mass of a substance ÷ mass of an equal volume of water. The density of water is 1 000 kg m⁻³ (1 g cm⁻³). Mercury is 13 600 kg m⁻³.",
+      "**Pressure** = force ÷ area (pascal, N m⁻²). A sharp knife has a high pressure because of its small area.",
+      "**Pressure in a liquid** at depth h: **P = hρg**. It increases with depth and density, and it acts equally in all directions at the same depth. It does **not** depend on the shape or the area of the container. **Total pressure** = atmospheric pressure + hρg.",
+      "**Example:** the pressure at a depth of 5 m in water = 5 × 1 000 × 10 = **50 000 Pa**.",
+      "**Atmospheric pressure** is about 1.0 × 10⁵ Pa = **760 mm of mercury** = 10 m of water. It is measured with a **barometer** (mercury or aneroid). It falls with altitude. A **manometer** measures the pressure of a gas supply.",
+      "**Pascal’s principle:** pressure applied to an enclosed fluid is transmitted equally throughout the fluid. The **hydraulic press** and **brakes** use it: P = F₁ ÷ A₁ = F₂ ÷ A₂. A force of 100 N on a piston of area 2 cm² produces a force of 5 000 N on a piston of area 100 cm².",
+      "**Uses of Pascal’s principle:** hydraulic jacks, brakes, lifts and the barber’s chair."
+     ],
+     "keyPoints": [
+      "P = hρg. Pressure acts equally in all directions at a depth.",
+      "Hydraulic press: F₁ ÷ A₁ = F₂ ÷ A₂."
+     ],
+     "exercises": [
+      {
+       "prompt": "The pressure at the bottom of a 2 m deep tank of water (ρ = 1 000 kg m⁻³, g = 10 m s⁻²) is",
+       "options": [
+        "20 000 Pa",
+        "2 000 Pa",
+        "200 Pa",
+        "100 000 Pa"
+       ],
+       "correctIndex": 0,
+       "explanation": "P = hρg = 2 × 1 000 × 10."
+      },
+      {
+       "prompt": "The relative density of a liquid is 0.8. Its density is",
+       "options": [
+        "0.8 kg m⁻³",
+        "8 000 kg m⁻³",
+        "800 kg m⁻³",
+        "80 kg m⁻³"
+       ],
+       "correctIndex": 2,
+       "explanation": "0.8 × 1 000."
+      },
+      {
+       "prompt": "The pressure of a liquid at a point depends on",
+       "options": [
+        "the shape of the container",
+        "the area of the container",
+        "the volume of the liquid",
+        "the depth and density of the liquid"
+       ],
+       "correctIndex": 3,
+       "explanation": "P = hρg."
+      },
+      {
+       "prompt": "The principle that a pressure applied to an enclosed fluid is transmitted equally is",
+       "options": [
+        "Archimedes’ principle",
+        "Pascal’s principle",
+        "Bernoulli’s principle",
+        "Hooke’s law"
+       ],
+       "correctIndex": 1,
+       "explanation": "It is the basis of the hydraulic press."
+      }
+     ]
+    },
+    {
+     "id": "archimedes",
+     "title": "Archimedes’ principle and floating",
+     "body": [
+      "**Archimedes’ principle:** when a body is wholly or partly immersed in a fluid, it experiences an **upthrust equal to the weight of the fluid displaced**.",
+      "**Apparent weight** (in a liquid) = real weight − upthrust. **Upthrust** = real weight in air − apparent weight in the liquid. **Relative density** of a solid = weight in air ÷ (weight in air − weight in water) = weight in air ÷ upthrust in water.",
+      "**Example:** a stone weighs 6 N in air and 4 N in water. Upthrust = 2 N. Relative density = 6 ÷ 2 = **3**. The volume = upthrust ÷ (ρg) = 2 ÷ 10 000 = 2 × 10⁻⁴ m³.",
+      "**Law of flotation:** a floating body displaces its own weight of fluid. So **weight = upthrust**. A body floats if its density is less than that of the fluid, and sinks if greater. A ship floats because its average density (with the air inside) is less than water. It sinks lower in fresh water than in salt water, because salt water is denser.",
+      "**Example:** a block of wood of density 600 kg m⁻³ floats in water. The fraction submerged = 600 ÷ 1 000 = **0.6**.",
+      "**Hydrometer:** floats higher in a denser liquid and measures the relative density of liquids (used to test the acid in a car battery and the quality of milk). A **submarine** dives by taking water into its ballast tanks. A **balloon** or airship rises because the upthrust of the air exceeds its weight."
+     ],
+     "keyPoints": [
+      "Upthrust = weight of fluid displaced.",
+      "Floating: weight = upthrust. Fraction submerged = body density ÷ liquid density."
+     ],
+     "exercises": [
+      {
+       "prompt": "A body weighs 10 N in air and 6 N when fully immersed in water. The upthrust is",
+       "options": [
+        "16 N",
+        "6 N",
+        "4 N",
+        "10 N"
+       ],
+       "correctIndex": 2,
+       "explanation": "10 − 6."
+      },
+      {
+       "prompt": "A cork of density 250 kg m⁻³ floats in water. The fraction of its volume that is submerged is",
+       "options": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "4"
+       ],
+       "correctIndex": 0,
+       "explanation": "250 ÷ 1 000."
+      },
+      {
+       "prompt": "The relative density of a solid that weighs 8 N in air and 6 N in water is",
+       "options": [
+        "2",
+        "4",
+        "1.33",
+        "0.25"
+       ],
+       "correctIndex": 1,
+       "explanation": "8 ÷ (8 − 6) = 4."
+      },
+      {
+       "prompt": "A ship floats lower in fresh water than in sea water because",
+       "options": [
+        "fresh water is denser",
+        "sea water is warmer",
+        "the ship is heavier in fresh water",
+        "fresh water is less dense"
+       ],
+       "correctIndex": 3,
+       "explanation": "More fresh water must be displaced to give the same upthrust."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-fluids-pressure",
+   "intro": "This topic looks at surface tension, capillarity, viscosity and the flow of fluids. JAMB asks for their causes, effects and examples.",
+   "keyFormula": "Surface tension acts along the surface. Capillary rise depends on the tube’s width. Viscosity opposes flow.",
+   "sections": [
+    {
+     "id": "st",
+     "title": "Surface tension and capillarity",
+     "body": [
+      "**Surface tension** is the force per unit length acting along the surface of a liquid that makes it behave like a stretched elastic skin (N m⁻¹). It exists because molecules inside the liquid pull the surface molecules inward (cohesion).",
+      "**Effects of surface tension:** drops and bubbles are **spherical** (the smallest surface for a given volume); a needle, a small insect or a razor blade can **float** on water; **soap bubbles** form; a small drop of mercury stays round; **paint brush bristles** cling together when wet.",
+      "**Reducing surface tension:** add **detergent or soap** (so that it spreads and cleans better), or **raise the temperature**. **Impurities** such as oil also reduce it. Adding salt slightly raises it.",
+      "**Adhesion and cohesion:** cohesion is attraction between molecules of the **same** substance; adhesion is attraction between molecules of **different** substances. **Water wets glass** because adhesion is greater than cohesion, so the meniscus is concave and curves upward. **Mercury does not wet glass** (cohesion is greater than adhesion), so the meniscus is convex.",
+      "**Capillarity:** a liquid rises (water in glass) or falls (mercury in glass) in a narrow tube. The **narrower the tube, the greater the rise**. Examples: a wick drawing oil up, blotting paper soaking up ink, water rising in the soil and plants, and a towel soaking up water.",
+      "**Wetting:** a waterproofing agent (wax) makes water form beads on cloth, because of high contact angle. **Detergents** lower the contact angle."
+     ],
+     "keyPoints": [
+      "Surface tension makes drops round. Detergent lowers it.",
+      "Narrower tube: higher capillary rise. Mercury is depressed."
+     ],
+     "exercises": [
+      {
+       "prompt": "Water rises in a narrow glass tube because",
+       "options": [
+        "adhesion between water and glass is greater than cohesion",
+        "cohesion is greater than adhesion",
+        "gravity pulls it up",
+        "mercury pushes it up"
+       ],
+       "correctIndex": 0,
+       "explanation": "This gives a concave meniscus and capillary rise."
+      },
+      {
+       "prompt": "A liquid drop takes a spherical shape because of",
+       "options": [
+        "viscosity",
+        "density",
+        "surface tension",
+        "pressure"
+       ],
+       "correctIndex": 2,
+       "explanation": "A sphere has the minimum surface area for a given volume."
+      },
+      {
+       "prompt": "Adding detergent to water",
+       "options": [
+        "raises its surface tension",
+        "has no effect",
+        "makes it denser",
+        "lowers its surface tension"
+       ],
+       "correctIndex": 3,
+       "explanation": "This helps it to wet and clean."
+      },
+      {
+       "prompt": "Mercury in a glass capillary tube is",
+       "options": [
+        "raised above the outside level",
+        "depressed below the outside level",
+        "at the same level",
+        "boiling"
+       ],
+       "correctIndex": 1,
+       "explanation": "Cohesion is greater than adhesion for mercury and glass."
+      }
+     ]
+    },
+    {
+     "id": "visc",
+     "title": "Viscosity and the flow of fluids",
+     "body": [
+      "**Viscosity** is the internal friction of a fluid, which opposes the relative motion between layers. A thick liquid such as honey or engine oil has a high viscosity; water and petrol have a low one. **The viscosity of a liquid decreases when it is heated** (honey flows faster when warm); that of a gas increases with temperature.",
+      "**Terminal velocity:** a ball dropped in a viscous liquid speeds up until the viscous drag plus the upthrust equal its weight. After this, it falls at a constant speed. **Stokes’ law:** the viscous force on a small sphere is F = 6πηrv.",
+      "**Streamline flow** is smooth: each particle follows the same path. **Turbulent flow** is irregular and eddies form at high speeds.",
+      "**Equation of continuity:** for a fluid that cannot be compressed, A₁v₁ = A₂v₂. The fluid moves faster in a narrow pipe.",
+      "**Bernoulli’s principle:** where the speed of a fluid is high, its pressure is low. Examples: an **aeroplane wing** (air flows faster over the curved top, giving a lower pressure there, so there is lift); a **spray gun** or carburettor; two ships side by side are drawn together; a roof can be lifted by a strong wind (the pressure outside is lower than inside).",
+      "**Lubricants** reduce friction by forming a layer between the surfaces. Engines need an oil of suitable viscosity."
+     ],
+     "keyPoints": [
+      "Heating lowers the viscosity of a liquid.",
+      "Fast flow: low pressure (Bernoulli)."
+     ],
+     "exercises": [
+      {
+       "prompt": "When a liquid is heated, its viscosity usually",
+       "options": [
+        "increases",
+        "stays constant",
+        "decreases",
+        "doubles"
+       ],
+       "correctIndex": 2,
+       "explanation": "Honey flows more easily when warm."
+      },
+      {
+       "prompt": "The lift on an aeroplane wing is explained by",
+       "options": [
+        "Bernoulli’s principle",
+        "Pascal’s principle",
+        "Archimedes’ principle",
+        "Hooke’s law"
+       ],
+       "correctIndex": 0,
+       "explanation": "Faster air over the top gives lower pressure above the wing."
+      },
+      {
+       "prompt": "A ball falling through a viscous liquid reaches a constant velocity called the",
+       "options": [
+        "escape velocity",
+        "terminal velocity",
+        "angular velocity",
+        "relative velocity"
+       ],
+       "correctIndex": 1,
+       "explanation": "The net force on it is then zero."
+      },
+      {
+       "prompt": "The speed of water increases when it flows from a wide pipe into a narrow pipe because",
+       "options": [
+        "the pressure increases",
+        "the water is heated",
+        "the water is compressed",
+        "the volume flow rate stays the same"
+       ],
+       "correctIndex": 3,
+       "explanation": "A₁v₁ = A₂v₂."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-elasticity",
+   "intro": "An elastic body returns to its shape when the force is removed. JAMB asks about Hooke’s law, the spring constant, stress, strain, Young’s modulus and the energy stored.",
+   "keyFormula": "F = ke.  Stress = F ÷ A.  Strain = e ÷ L.  Young’s modulus E = stress ÷ strain",
+   "sections": [
+    {
+     "id": "hooke",
+     "title": "Hooke’s law and Young’s modulus",
+     "body": [
+      "**Hooke’s law:** within the **elastic limit**, the extension of a spring or wire is proportional to the applied force: **F = ke**, where k is the **force constant** (N m⁻¹). The graph of force against extension is a straight line through the origin, up to the **limit of proportionality**. Beyond the **elastic limit** the material does not return to its original length (permanent or plastic deformation) and finally it breaks at the **breaking point**.",
+      "**Example:** a spring is extended by 4 cm by a force of 8 N. k = 8 ÷ 0.04 = **200 N m⁻¹**. A force of 12 N gives an extension of 12 ÷ 200 = 6 cm.",
+      "**Springs in combination:** in **series** (end to end), the extensions add, so the combined constant is smaller, 1/k = 1/k₁ + 1/k₂. In **parallel**, the combined constant is the sum k = k₁ + k₂.",
+      "**Stress** = force ÷ cross-sectional area (N m⁻² or Pa). **Strain** = extension ÷ original length (no unit). **Young’s modulus E = stress ÷ strain = FL ÷ Ae** (Pa).",
+      "**Example:** a wire of length 2 m and cross-section 1 × 10⁻⁶ m² stretches by 1 mm under a force of 100 N. Stress = 100 ÷ 10⁻⁶ = 10⁸ Pa. Strain = 0.001 ÷ 2 = 5 × 10⁻⁴. E = 10⁸ ÷ 5 × 10⁻⁴ = **2 × 10¹¹ Pa**.",
+      "**Energy stored** in a stretched spring or wire = **½Fe = ½ke²** = the area under the force–extension graph.",
+      "**Uses of elastic materials:** springs in clocks and car suspension, spring balances, ropes and steel cables, and rubber bands. **Ductile** materials (copper) can be drawn into wires; **brittle** materials (glass) break without much stretching; **malleable** materials (gold) can be hammered into sheets."
+     ],
+     "keyPoints": [
+      "F = ke. Stress = F ÷ A. Strain = e ÷ L.",
+      "Energy stored = ½Fe."
+     ],
+     "exercises": [
+      {
+       "prompt": "A spring extends by 5 cm when a load of 10 N is hung on it. The force constant is",
+       "options": [
+        "200 N m⁻¹",
+        "2 N m⁻¹",
+        "50 N m⁻¹",
+        "0.5 N m⁻¹"
+       ],
+       "correctIndex": 0,
+       "explanation": "k = 10 ÷ 0.05."
+      },
+      {
+       "prompt": "The unit of Young’s modulus is",
+       "options": [
+        "N m",
+        "N",
+        "N m⁻²",
+        "m"
+       ],
+       "correctIndex": 2,
+       "explanation": "Stress has units of pressure; strain has no unit."
+      },
+      {
+       "prompt": "The energy stored in a spring of constant 100 N m⁻¹ stretched by 0.2 m is",
+       "options": [
+        "20 J",
+        "4 J",
+        "10 J",
+        "2 J"
+       ],
+       "correctIndex": 3,
+       "explanation": "½ke² = ½ × 100 × 0.04."
+      },
+      {
+       "prompt": "Hooke’s law is obeyed up to the",
+       "options": [
+        "breaking point",
+        "limit of proportionality",
+        "yield point only",
+        "melting point"
+       ],
+       "correctIndex": 1,
+       "explanation": "Beyond this the extension is no longer proportional to the force."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-temperature",
+   "intro": "Temperature is the degree of hotness of a body. JAMB asks for the scales, the fixed points, how to convert between them, and the types of thermometers.",
+   "keyFormula": "K = °C + 273.   °F = (9/5)°C + 32",
+   "sections": [
+    {
+     "id": "temp",
+     "title": "Temperature scales and thermometers",
+     "body": [
+      "**Temperature** shows which way heat will flow: from the hotter body to the colder. Heat is energy; temperature is not.",
+      "| Scale | Ice point | Steam point |",
+      "| Celsius (°C) | 0 | 100 |",
+      "| Fahrenheit (°F) | 32 | 212 |",
+      "| Kelvin (K) | 273 | 373 |",
+      "**Conversions:** **K = °C + 273**; **°F = 9/5 × °C + 32**. 27 °C = 300 K. 100 °C = 212 °F. 50 °C = 122 °F. **Absolute zero** is 0 K = −273 °C, where particles have the least possible energy.",
+      "**Fixed points** of a thermometer: the **lower fixed point** (ice point, the temperature of pure melting ice) and the **upper fixed point** (steam point, the temperature of steam above boiling water at standard pressure, 760 mm of Hg).",
+      "| Thermometer | Property used | Notes |",
+      "| Liquid-in-glass (mercury) | expansion of mercury | −39 to 357 °C; mercury does not wet glass, is opaque and conducts well |",
+      "| Alcohol | expansion of alcohol | low freezing point (−115 °C), used for very low temperatures; coloured |",
+      "| Clinical | mercury with a constriction | measures body temperature 35–42 °C; the thread stays until shaken |",
+      "| Maximum and minimum | | records the highest and lowest temperature in a day |",
+      "| Thermocouple | e.m.f. between two metals | measures very high or rapidly changing temperatures |",
+      "| Resistance | resistance of a platinum wire | accurate over a wide range |",
+      "**Sensitivity** of a thermometer is increased by a **narrow bore** and a **large bulb** with thin walls (but a thin-walled bulb is fragile)."
+     ],
+     "keyPoints": [
+      "K = °C + 273. Ice 0 °C, steam 100 °C.",
+      "Narrow bore and large bulb: more sensitive."
+     ],
+     "exercises": [
+      {
+       "prompt": "The temperature 27 °C expressed in kelvin is",
+       "options": [
+        "246 K",
+        "27 K",
+        "300 K",
+        "373 K"
+       ],
+       "correctIndex": 2,
+       "explanation": "27 + 273."
+      },
+      {
+       "prompt": "Absolute zero is",
+       "options": [
+        "−273 °C",
+        "0 °C",
+        "−100 °C",
+        "273 °C"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is the lowest possible temperature."
+      },
+      {
+       "prompt": "A temperature of 100 °C is equal to",
+       "options": [
+        "180 °F",
+        "212 °F",
+        "100 °F",
+        "373 °F"
+       ],
+       "correctIndex": 1,
+       "explanation": "9/5 × 100 + 32 = 212."
+      },
+      {
+       "prompt": "The property of mercury used in a thermometer is its",
+       "options": [
+        "colour",
+        "mass",
+        "density only",
+        "expansion with temperature"
+       ],
+       "correctIndex": 3,
+       "explanation": "It expands uniformly along the narrow bore."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-expansion",
+   "intro": "Most materials expand when heated. JAMB asks for the coefficients of expansion, the uses and problems of expansion, and the unusual behaviour of water.",
+   "keyFormula": "ΔL = αL₀Δθ.  Area: β = 2α.  Volume: γ = 3α",
+   "sections": [
+    {
+     "id": "exp",
+     "title": "Thermal expansion",
+     "body": [
+      "**Linear expansion:** the **coefficient of linear expansion α** = increase in length ÷ (original length × temperature rise), in K⁻¹. **ΔL = α L₀ Δθ**. **Area:** β ≈ 2α. **Volume:** γ ≈ 3α.",
+      "**Example:** a steel rail 20 m long, α = 1.2 × 10⁻⁵ K⁻¹, is heated by 30 K. ΔL = 1.2 × 10⁻⁵ × 20 × 30 = **7.2 × 10⁻³ m (7.2 mm)**.",
+      "**Liquids** expand more than solids, and **gases** expand the most. **Real and apparent expansion of a liquid:** the container also expands, so the apparent expansion is less than the real expansion: real = apparent + expansion of the container.",
+      "**Uses of expansion:** the **bimetallic strip** (two metals, brass and iron, joined; brass expands more so the strip bends with the brass on the outside) is used in thermostats, fire alarms and flashers. **Riveting** of steel plates; fitting a metal tyre on a wheel by heating it; the thermometer.",
+      "**Problems of expansion and their solution:** railway lines are laid with gaps; bridges rest on rollers; overhead cables sag in hot weather; concrete roads have gaps filled with tar; a thick glass breaks when hot water is poured in (use Pyrex, which has a low α).",
+      "**Anomalous expansion of water:** water contracts when heated from 0 °C to 4 °C and **expands above 4 °C**. So **water has its maximum density at 4 °C**. This is why ponds freeze from the top, and aquatic life survives below the ice. Water expands on freezing, so pipes burst in cold countries."
+     ],
+     "keyPoints": [
+      "ΔL = αL₀Δθ. Gases expand most, solids least.",
+      "Water has maximum density at 4 °C."
+     ],
+     "exercises": [
+      {
+       "prompt": "A metal rod of length 2 m has α = 2 × 10⁻⁵ K⁻¹. When heated through 50 K, its length increases by",
+       "options": [
+        "2 mm",
+        "2 cm",
+        "0.2 mm",
+        "20 mm"
+       ],
+       "correctIndex": 0,
+       "explanation": "ΔL = 2 × 10⁻⁵ × 2 × 50 = 2 × 10⁻³ m."
+      },
+      {
+       "prompt": "Water has its maximum density at",
+       "options": [
+        "0 °C",
+        "100 °C",
+        "4 °C",
+        "−4 °C"
+       ],
+       "correctIndex": 2,
+       "explanation": "It expands both above and below 4 °C."
+      },
+      {
+       "prompt": "A bimetallic strip is used in",
+       "options": [
+        "a voltmeter",
+        "a barometer",
+        "a hydrometer",
+        "a thermostat"
+       ],
+       "correctIndex": 3,
+       "explanation": "It bends to open or close a circuit as the temperature changes."
+      },
+      {
+       "prompt": "Railway lines are laid with small gaps to allow for",
+       "options": [
+        "contraction in rain",
+        "expansion in hot weather",
+        "friction",
+        "weight of the train"
+       ],
+       "correctIndex": 1,
+       "explanation": "The rails expand and would buckle without the gaps."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-heat",
+   "intro": "Heat is energy transferred because of a temperature difference. JAMB asks about heat capacity, specific heat capacity, mixtures and the electrical method.",
+   "keyFormula": "Q = mcΔθ.   Heat capacity C = mc.   Heat gained = heat lost",
+   "sections": [
+    {
+     "id": "shc",
+     "title": "Heat capacity and specific heat capacity",
+     "body": [
+      "**Heat capacity (C)** is the heat needed to raise the temperature of a whole body by 1 K (J K⁻¹). **Specific heat capacity (c)** is the heat needed to raise the temperature of **1 kg** of a substance by 1 K (J kg⁻¹ K⁻¹). **C = mc**. **Q = mcΔθ**.",
+      "| Substance | c (J kg⁻¹ K⁻¹) |",
+      "| Water | 4 200 |",
+      "| Ice | 2 100 |",
+      "| Aluminium | 900 |",
+      "| Iron | 450 |",
+      "| Copper | 390 |",
+      "| Mercury | 140 |",
+      "Water has a **high** specific heat capacity, so it warms and cools slowly. This is why it is used in cooling systems and hot-water bottles, and why coastal areas have milder climates than inland areas.",
+      "**Example:** the heat needed to raise 2 kg of water from 20 °C to 50 °C = 2 × 4 200 × 30 = **252 000 J**.",
+      "**Method of mixtures:** **heat lost by the hot body = heat gained by the cold body** (if no heat is lost to the surroundings). **Example:** 200 g of water at 80 °C is mixed with 300 g of water at 20 °C. Let the final temperature be θ: 0.2 × (80 − θ) = 0.3 × (θ − 20). 16 − 0.2θ = 0.3θ − 6, so 0.5θ = 22 and **θ = 44 °C**.",
+      "**Electrical method:** a heater of power P supplies heat in time t: **Pt = mcΔθ** (or Pt = (mc + C_calorimeter)Δθ). **Example:** a 100 W heater warms 0.5 kg of water by 10 K in time t: 100t = 0.5 × 4 200 × 10 = 21 000, so t = **210 s**.",
+      "**Joule’s equivalent:** 1 calorie ≈ 4.2 J."
+     ],
+     "keyPoints": [
+      "Q = mcΔθ. Heat lost = heat gained.",
+      "Pt = mcΔθ for an electric heater."
+     ],
+     "exercises": [
+      {
+       "prompt": "The heat required to raise the temperature of 3 kg of water by 5 K is (c = 4 200 J kg⁻¹ K⁻¹)",
+       "options": [
+        "21 000 J",
+        "12 600 J",
+        "63 000 J",
+        "4 200 J"
+       ],
+       "correctIndex": 2,
+       "explanation": "Q = 3 × 4 200 × 5."
+      },
+      {
+       "prompt": "The specific heat capacity of a substance is the heat required to raise the temperature of",
+       "options": [
+        "1 kg of it by 1 K",
+        "1 g of it by 10 K",
+        "any mass by 1 K",
+        "1 kg of it from 0 °C to 100 °C"
+       ],
+       "correctIndex": 0,
+       "explanation": "This is the definition."
+      },
+      {
+       "prompt": "200 g of water at 100 °C is mixed with 200 g of water at 20 °C. The final temperature is",
+       "options": [
+        "120 °C",
+        "60 °C",
+        "80 °C",
+        "40 °C"
+       ],
+       "correctIndex": 1,
+       "explanation": "Equal masses of water give the average."
+      },
+      {
+       "prompt": "Water is used as a coolant in engines because it has a",
+       "options": [
+        "low density",
+        "low boiling point",
+        "high viscosity",
+        "high specific heat capacity"
+       ],
+       "correctIndex": 3,
+       "explanation": "It can absorb a lot of heat for a small rise in temperature."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-kinetic-theory",
+   "intro": "The kinetic theory explains the properties of matter by the motion of particles. JAMB asks about Brownian motion, states of matter and the gas laws, with the Kelvin scale.",
+   "keyFormula": "PV/T = constant for a fixed mass of gas (T in kelvin)",
+   "sections": [
+    {
+     "id": "ktheory",
+     "title": "Kinetic theory and the gas laws",
+     "body": [
+      "**Structure of matter:** all matter is made of tiny particles. **Brownian motion** (the random jiggling of smoke or pollen grains in air or water, seen under a microscope) is evidence that the particles of a fluid are in constant, random motion. **Diffusion** is another (a smell spreading through a room; faster in a gas than a liquid, and faster when hot).",
+      "| State | Particles | Shape and volume |",
+      "| Solid | close, vibrate about fixed positions, strong forces | fixed shape and volume |",
+      "| Liquid | close, slide past each other | fixed volume, no fixed shape |",
+      "| Gas | far apart, move freely, negligible forces | fills the container |",
+      "**Pressure of a gas** is caused by the particles colliding with the walls of the container. **Temperature** is a measure of the **average kinetic energy** of the particles.",
+      "**Boyle’s law** (constant temperature): **PV = constant**. **Charles’s law** (constant pressure): **V ∝ T (in kelvin)**. **Pressure law** (constant volume): **P ∝ T**. Combined: **P₁V₁ ÷ T₁ = P₂V₂ ÷ T₂**.",
+      "**Example:** a gas has a volume of 500 cm³ at 300 K and 1 atm. At 600 K and 2 atm, V₂ = (1 × 500 × 600) ÷ (300 × 2) = **500 cm³**.",
+      "**Explanation of the gas laws:** when a gas is compressed at constant temperature, the same particles hit the walls more often, so the pressure rises (Boyle’s law). When heated at constant volume, the particles move faster and hit the walls harder and more often (pressure law).",
+      "**Absolute zero** (0 K, −273 °C) is the temperature at which the volume (and pressure) of an ideal gas would shrink to zero, and the particles have the least energy.",
+      "**Ideal gas:** obeys the gas laws at all temperatures and pressures: **PV = nRT**. Real gases come closest to this at low pressure and high temperature."
+     ],
+     "keyPoints": [
+      "Brownian motion shows that particles move randomly.",
+      "Use kelvin in gas law calculations."
+     ],
+     "exercises": [
+      {
+       "prompt": "Brownian motion provides evidence that",
+       "options": [
+        "the particles of a fluid are in random motion",
+        "atoms are indivisible",
+        "liquids are incompressible",
+        "gases are heavy"
+       ],
+       "correctIndex": 0,
+       "explanation": "The visible grains are bumped by invisible, fast-moving particles."
+      },
+      {
+       "prompt": "The volume of a fixed mass of gas at constant temperature is halved. Its pressure",
+       "options": [
+        "halves",
+        "is unchanged",
+        "doubles",
+        "quadruples"
+       ],
+       "correctIndex": 2,
+       "explanation": "PV is constant (Boyle’s law)."
+      },
+      {
+       "prompt": "The pressure of a gas in a closed container increases when it is heated because the molecules",
+       "options": [
+        "become larger",
+        "become heavier",
+        "attract each other more",
+        "hit the walls harder and more often"
+       ],
+       "correctIndex": 3,
+       "explanation": "Their average speed increases."
+      },
+      {
+       "prompt": "A gas has a volume of 200 cm³ at 27 °C. At constant pressure, its volume at 127 °C is",
+       "options": [
+        "800 cm³",
+        "266.7 cm³",
+        "150 cm³",
+        "253 cm³"
+       ],
+       "correctIndex": 1,
+       "explanation": "V₂ = 200 × 400 ÷ 300 = 266.7 cm³."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-latent-heat",
+   "intro": "A substance can absorb heat without changing temperature when it changes state. JAMB asks for specific latent heat and calculations with several stages.",
+   "keyFormula": "Q = mL.   Specific latent heat of fusion of ice = 336 kJ/kg;  of vaporisation of water = 2 260 kJ/kg",
+   "sections": [
+    {
+     "id": "latent",
+     "title": "Latent heat",
+     "body": [
+      "**Latent heat** is the heat absorbed or released during a change of state **without a change in temperature**. The **specific latent heat (L)** is the heat required to change **1 kg** of a substance from one state to another at constant temperature: **Q = mL** (J kg⁻¹).",
+      "**Specific latent heat of fusion** (solid ↔ liquid): for ice, **3.36 × 10⁵ J kg⁻¹**. **Specific latent heat of vaporisation** (liquid ↔ gas): for water, **2.26 × 10⁶ J kg⁻¹**. Vaporisation needs much more energy because the particles must be completely separated.",
+      "**Example:** the heat needed to melt 0.5 kg of ice at 0 °C = 0.5 × 336 000 = **168 000 J**.",
+      "**Multi-stage example:** heat 2 kg of ice at −10 °C to water at 20 °C (c of ice 2 100, c of water 4 200). (a) Ice to 0 °C: 2 × 2 100 × 10 = 42 000 J. (b) Melt: 2 × 336 000 = 672 000 J. (c) Water to 20 °C: 2 × 4 200 × 20 = 168 000 J. **Total = 882 000 J.**",
+      "**Melting and boiling points:** the melting point is raised by pressure for most substances, but **lowered for ice** (it melts under pressure, so ice skating is possible). **Impurities lower the melting point** (salt on icy roads) and **raise the boiling point**. **Increased pressure raises the boiling point** (a pressure cooker); reduced pressure at high altitudes lowers it.",
+      "**Cooling by evaporation:** a liquid takes latent heat from its surroundings when it evaporates, which cools them (sweating, a refrigerator, a wet cloth cooling a bottle).",
+      "**Heating and cooling curves:** the temperature stays flat during melting and boiling."
+     ],
+     "keyPoints": [
+      "Q = mL. The temperature stays constant during a change of state.",
+      "Sum all stages: warming, melting, warming, boiling."
+     ],
+     "exercises": [
+      {
+       "prompt": "The heat required to change 2 kg of ice at 0 °C to water at 0 °C is (L = 3.36 × 10⁵ J kg⁻¹)",
+       "options": [
+        "3.36 × 10⁵ J",
+        "1.68 × 10⁵ J",
+        "6.72 × 10⁵ J",
+        "8.4 × 10⁵ J"
+       ],
+       "correctIndex": 2,
+       "explanation": "Q = 2 × 336 000."
+      },
+      {
+       "prompt": "During boiling, the temperature of a liquid",
+       "options": [
+        "remains constant",
+        "rises steadily",
+        "falls",
+        "rises then falls"
+       ],
+       "correctIndex": 0,
+       "explanation": "The heat supplied is used to change the state."
+      },
+      {
+       "prompt": "Salt is spread on icy roads because it",
+       "options": [
+        "raises the melting point of ice",
+        "lowers the melting point of ice",
+        "provides heat",
+        "increases friction only"
+       ],
+       "correctIndex": 1,
+       "explanation": "The ice melts at a temperature below 0 °C."
+      },
+      {
+       "prompt": "A pressure cooker cooks food faster because",
+       "options": [
+        "it lowers the boiling point",
+        "it has a thicker lid",
+        "it reduces heat loss only",
+        "a higher pressure raises the boiling point of water"
+       ],
+       "correctIndex": 3,
+       "explanation": "Water boils above 100 °C at a higher pressure."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-vapours",
+   "intro": "Vapours form when a liquid evaporates. JAMB asks about evaporation, boiling, saturated vapour and humidity, and the dew point. This is a short topic with easy marks.",
+   "keyFormula": "Evaporation: at any temperature, from the surface.  Boiling: at one temperature, throughout the liquid.",
+   "sections": [
+    {
+     "id": "vap",
+     "title": "Evaporation, boiling and humidity",
+     "body": [
+      "**Evaporation** is the escape of the faster molecules from the **surface** of a liquid at **any temperature**. It causes cooling. It is faster with a **higher temperature, a larger surface area, a draught of air, and low humidity**.",
+      "**Boiling** happens at one fixed temperature (the boiling point) when the **saturated vapour pressure equals the external pressure**; bubbles form **throughout** the liquid.",
+      "| Evaporation | Boiling |",
+      "| at any temperature | at the boiling point only |",
+      "| from the surface only | throughout the liquid |",
+      "| slow, no bubbles | rapid, with bubbles |",
+      "**Saturated vapour:** a vapour in equilibrium with its liquid in a closed space; it cannot take any more vapour at that temperature. Its pressure is the **saturated vapour pressure (SVP)**, which rises with temperature and does not depend on volume. An **unsaturated vapour** roughly obeys the gas laws.",
+      "**Humidity:** the amount of water vapour in the air. **Relative humidity** = (mass of water vapour in a given volume ÷ the mass needed to saturate it at that temperature) × 100% = (actual vapour pressure ÷ SVP) × 100%.",
+      "**Dew point:** the temperature at which the air becomes saturated and water vapour starts to condense (dew, mist and fog form). A wet-and-dry bulb **hygrometer** measures humidity: the wet bulb reads a lower temperature because of evaporation, and the bigger the difference, the drier the air.",
+      "**Uses:** refrigerators (evaporation of a volatile liquid takes in heat), drying clothes, and the cooling of the body by sweat."
+     ],
+     "keyPoints": [
+      "Boiling: SVP = external pressure.",
+      "Relative humidity = actual vapour pressure ÷ SVP × 100%."
+     ],
+     "exercises": [
+      {
+       "prompt": "Evaporation differs from boiling because evaporation",
+       "options": [
+        "takes place at any temperature",
+        "needs bubbles",
+        "occurs only at 100 °C",
+        "takes place throughout the liquid"
+       ],
+       "correctIndex": 0,
+       "explanation": "Boiling happens only at the boiling point."
+      },
+      {
+       "prompt": "Clothes dry faster on a windy day because",
+       "options": [
+        "the cloth gets hotter",
+        "water boils off",
+        "the wind removes the vapour above the cloth",
+        "the air is denser"
+       ],
+       "correctIndex": 2,
+       "explanation": "This keeps the air unsaturated."
+      },
+      {
+       "prompt": "The temperature at which air becomes saturated with water vapour is the",
+       "options": [
+        "boiling point",
+        "melting point",
+        "triple point",
+        "dew point"
+       ],
+       "correctIndex": 3,
+       "explanation": "Below it, vapour condenses as dew."
+      },
+      {
+       "prompt": "A liquid boils when its saturated vapour pressure",
+       "options": [
+        "is zero",
+        "equals the external pressure",
+        "is half the external pressure",
+        "is greater than its density"
+       ],
+       "correctIndex": 1,
+       "explanation": "Bubbles of vapour can then form inside the liquid."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-heat-transfer",
+   "intro": "Heat moves by conduction, convection and radiation. JAMB asks for examples, good and bad conductors, the vacuum flask and the greenhouse effect.",
+   "keyFormula": "Conduction: solids (particles vibrate). Convection: fluids (currents). Radiation: no medium needed",
+   "sections": [
+    {
+     "id": "transfer",
+     "title": "Conduction, convection and radiation",
+     "body": [
+      "| Method | How | Needs a medium? | Example |",
+      "| Conduction | vibrating particles and free electrons pass on energy | yes (mainly solids) | a spoon heated in tea |",
+      "| Convection | a heated fluid expands, becomes less dense and rises; cooler fluid sinks | yes (liquids and gases) | sea breeze, boiling water, a room heater |",
+      "| Radiation | infrared electromagnetic waves | **no** | heat from the sun |",
+      "**Conduction:** **metals are good conductors** (free electrons); **non-metals, liquids, gases are poor conductors (insulators)**: wood, plastic, air, wool, cork. **Rate of conduction** is greater for a larger area and a bigger temperature difference, and lower for a thicker material. The **coefficient of thermal conductivity** k: Q ÷ t = kAΔθ ÷ d.",
+      "**Convection:** gives **land and sea breezes** (by day, land warms faster, and cool air flows from the sea to the land; by night, the reverse). **Ventilation:** hot air rises out of the roof. A hot-water system uses convection currents.",
+      "**Radiation:** a **dull black** surface is a good absorber and a good emitter of radiation; a **shiny white** surface is a poor absorber and poor emitter (a good reflector). So cooking pots are black at the bottom, and houses in hot countries are painted white. Radiators are painted black.",
+      "**The vacuum (Thermos) flask** reduces all three: a **vacuum** between double glass walls stops conduction and convection; **silvered** walls reflect radiation; the **cork or plastic stopper** is a poor conductor, and the stopper stops convection.",
+      "**The greenhouse effect:** shorter-wavelength solar radiation passes through glass or the atmosphere and is absorbed by the ground, which emits longer-wavelength infrared radiation that is trapped by the glass or by gases such as carbon dioxide and methane. This warms the earth.",
+      "**Uses of insulators:** clothes (trapped air), cavity walls, lagging a hot-water tank."
+     ],
+     "keyPoints": [
+      "Metals conduct best (free electrons). Air is a poor conductor.",
+      "Black surfaces absorb and emit best. Silvered surfaces reflect."
+     ],
+     "exercises": [
+      {
+       "prompt": "Heat from the sun reaches the earth by",
+       "options": [
+        "conduction",
+        "convection",
+        "radiation",
+        "evaporation"
+       ],
+       "correctIndex": 2,
+       "explanation": "Radiation does not need a medium."
+      },
+      {
+       "prompt": "Which of these is the poorest conductor of heat?",
+       "options": [
+        "Air",
+        "Copper",
+        "Iron",
+        "Aluminium"
+       ],
+       "correctIndex": 0,
+       "explanation": "Trapped air is a good insulator."
+      },
+      {
+       "prompt": "The vacuum in a Thermos flask prevents heat transfer by",
+       "options": [
+        "radiation only",
+        "conduction and convection",
+        "evaporation",
+        "reflection"
+       ],
+       "correctIndex": 1,
+       "explanation": "There are no particles to carry heat."
+      },
+      {
+       "prompt": "A good absorber of radiant heat is also a good",
+       "options": [
+        "reflector of radiant heat",
+        "insulator",
+        "conductor of sound",
+        "emitter of radiant heat"
+       ],
+       "correctIndex": 3,
+       "explanation": "Dull black surfaces both absorb and emit well."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-waves",
+   "intro": "A wave transfers energy without transferring matter. JAMB asks about transverse and longitudinal waves, the wave equation, and reflection, refraction, diffraction and interference.",
+   "keyFormula": "v = fλ.   f = 1 ÷ T",
+   "sections": [
+    {
+     "id": "wave",
+     "title": "Types and properties of waves",
+     "body": [
+      "| Wave | Particles vibrate | Examples |",
+      "| Transverse | at right angles to the direction of travel | light, all electromagnetic waves, water waves, waves on a string |",
+      "| Longitudinal | along the direction of travel (compressions and rarefactions) | sound, waves in a spring |",
+      "**Mechanical waves** (sound, water) need a medium; **electromagnetic waves** do not.",
+      "**Terms:** the **amplitude** is the maximum displacement from the rest position. The **wavelength (λ)** is the distance between two successive crests (or compressions). The **period (T)** is the time for one complete wave to pass. The **frequency (f)** is the number of waves per second (hertz). **Wave equation: v = fλ**.",
+      "**Example:** a wave has a frequency of 50 Hz and a wavelength of 2 m. The speed is 50 × 2 = **100 m s⁻¹**. Its period is 1 ÷ 50 = 0.02 s.",
+      "**Wave properties:** **Reflection** (the angle of incidence equals the angle of reflection); **refraction** (a change of speed and direction when the wave enters another medium, with the **frequency unchanged**; in a shallower region of water the wave slows and the wavelength shortens); **diffraction** (spreading round obstacles or through gaps; most when the gap is about the same size as the wavelength); **interference** (two waves meeting: **constructive** when crests meet crests, **destructive** when crest meets trough).",
+      "**Stationary (standing) waves** form when two similar waves travel in opposite directions. They have **nodes** (no movement) and **antinodes** (maximum movement); the distance between successive nodes is **λ ÷ 2**.",
+      "**Polarisation** happens only to **transverse** waves, so it shows light is a transverse wave.",
+      "**Ripple tank** experiments show reflection, refraction and diffraction of water waves."
+     ],
+     "keyPoints": [
+      "v = fλ. Frequency stays the same when the wave refracts.",
+      "Sound is longitudinal. Light is transverse."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which of these is a longitudinal wave?",
+       "options": [
+        "Sound",
+        "Light",
+        "Radio waves",
+        "X-rays"
+       ],
+       "correctIndex": 0,
+       "explanation": "The air particles vibrate along the direction of the wave."
+      },
+      {
+       "prompt": "A wave of frequency 200 Hz has a wavelength of 1.5 m. Its speed is",
+       "options": [
+        "133 m s⁻¹",
+        "201.5 m s⁻¹",
+        "300 m s⁻¹",
+        "0.0075 m s⁻¹"
+       ],
+       "correctIndex": 2,
+       "explanation": "v = fλ = 200 × 1.5."
+      },
+      {
+       "prompt": "When a wave passes from one medium into another, the quantity that does NOT change is the",
+       "options": [
+        "wavelength",
+        "speed",
+        "direction",
+        "frequency"
+       ],
+       "correctIndex": 3,
+       "explanation": "The frequency is set by the source."
+      },
+      {
+       "prompt": "Polarisation can occur only in",
+       "options": [
+        "longitudinal waves",
+        "transverse waves",
+        "sound waves",
+        "all waves"
+       ],
+       "correctIndex": 1,
+       "explanation": "Longitudinal waves vibrate along the direction of travel, so they cannot be polarised."
+      }
+     ],
+     "figure": {
+      "file": "jphy-waves.svg",
+      "alt": "A transverse wave with the amplitude and wavelength marked, and a longitudinal wave drawn as vertical lines bunched into compressions and spread into rarefactions.",
+      "caption": "Transverse: vibration at right angles to the wave. Longitudinal: along the wave."
+     }
+    }
+   ]
+  },
+  {
+   "id": "phy-sound",
+   "intro": "Sound is a longitudinal wave that needs a medium. JAMB asks about its speed, echoes, resonance in pipes, strings, beats and the Doppler effect. Take the speed of sound in air as 340 m s⁻¹ unless told otherwise.",
+   "keyFormula": "Echo: d = vt ÷ 2.   Closed pipe: λ = 4L.   Open pipe: λ = 2L",
+   "sections": [
+    {
+     "id": "sound",
+     "title": "Properties of sound",
+     "body": [
+      "Sound is produced by **vibrating bodies** and travels as compressions and rarefactions. It **cannot travel in a vacuum**. Speed: **air about 340 m s⁻¹; water about 1 500 m s⁻¹; steel about 5 000 m s⁻¹** (faster in solids than in liquids, and faster in liquids than in gases). The speed in air **increases with temperature**, is **independent of pressure**, and increases with humidity.",
+      "**Echo:** the reflection of sound. The distance to a reflecting surface **d = vt ÷ 2**. **Example:** an echo is heard 0.5 s after a shout. d = 340 × 0.5 ÷ 2 = **85 m**. To hear a separate echo, the surface must be at least about 17 m away (the delay must be at least 0.1 s). **Uses:** **sonar** (depth of the sea), **ultrasound** scans, **bats** finding insects.",
+      "**Characteristics of a musical note:** **pitch** depends on **frequency** (higher frequency, higher pitch); **loudness** depends on **amplitude** (and intensity); **quality (timbre)** depends on the **waveform (the overtones present)**, which lets us tell a flute from a piano playing the same note.",
+      "**Audible range:** about 20 Hz to 20 000 Hz. **Ultrasound** is above 20 kHz; **infrasound** is below 20 Hz.",
+      "**Intensity level** is measured in **decibels (dB)**. Over about 85 dB for long periods can damage hearing.",
+      "**Beats:** two notes of slightly different frequencies give a periodic rise and fall in loudness. **Beat frequency = f₁ − f₂**. Tuning two instruments uses beats.",
+      "**Doppler effect:** the apparent change in the frequency of a sound when the source and the listener are in relative motion. The pitch of an ambulance siren is **higher as it approaches** and lower as it moves away."
+     ],
+     "keyPoints": [
+      "Echo distance = vt ÷ 2. Sound travels fastest in solids.",
+      "Pitch: frequency. Loudness: amplitude. Quality: waveform."
+     ],
+     "exercises": [
+      {
+       "prompt": "Sound cannot travel through",
+       "options": [
+        "water",
+        "steel",
+        "a vacuum",
+        "air"
+       ],
+       "correctIndex": 2,
+       "explanation": "It needs a material medium."
+      },
+      {
+       "prompt": "A man hears an echo 2 s after he shouts. The distance to the reflecting wall is (speed of sound = 340 m s⁻¹)",
+       "options": [
+        "340 m",
+        "680 m",
+        "170 m",
+        "1 360 m"
+       ],
+       "correctIndex": 0,
+       "explanation": "d = 340 × 2 ÷ 2."
+      },
+      {
+       "prompt": "The pitch of a musical note depends on its",
+       "options": [
+        "amplitude",
+        "frequency",
+        "speed",
+        "waveform"
+       ],
+       "correctIndex": 1,
+       "explanation": "A higher frequency gives a higher pitch."
+      },
+      {
+       "prompt": "Two notes of frequencies 256 Hz and 260 Hz sounded together produce a beat frequency of",
+       "options": [
+        "516 Hz",
+        "258 Hz",
+        "1 Hz",
+        "4 Hz"
+       ],
+       "correctIndex": 3,
+       "explanation": "260 − 256."
+      }
+     ]
+    },
+    {
+     "id": "resonance",
+     "title": "Resonance, pipes and strings",
+     "body": [
+      "**Resonance** occurs when a system is forced to vibrate at its natural frequency, and the amplitude becomes large. Examples: a tuning fork over a tube of air, a swing, a singer shattering a glass.",
+      "**A closed pipe** (closed at one end): fundamental wavelength **λ = 4L**, frequency f = v ÷ 4L; it produces only **odd harmonics** (f, 3f, 5f). **An open pipe**: **λ = 2L**, f = v ÷ 2L; it produces **all harmonics** (f, 2f, 3f). So an open pipe of the same length has a note one octave higher.",
+      "**Resonance tube experiment:** the air column in a tube closed at one end resonates when its length is λ/4 (the first resonance), 3λ/4 (the second) and so on. The speed of sound is found from v = 4f(l + e), where e is the end correction.",
+      "**Example:** a closed pipe of length 0.17 m: λ = 0.68 m, so f = 340 ÷ 0.68 = **500 Hz**.",
+      "**Vibrating strings (sonometer):** the frequency of the fundamental **f = (1 ÷ 2l)√(T ÷ μ)**, where l is the length, T the tension and μ the mass per unit length. A **shorter, tighter, thinner** string gives a **higher** note. The frequency is inversely proportional to the length: halving the length doubles the frequency.",
+      "**Overtones and harmonics:** the fundamental is the first harmonic."
+     ],
+     "keyPoints": [
+      "Closed pipe: λ = 4L, odd harmonics. Open pipe: λ = 2L, all harmonics.",
+      "String: f ∝ 1/l, f ∝ √T."
+     ],
+     "exercises": [
+      {
+       "prompt": "The fundamental wavelength in a closed pipe of length L is",
+       "options": [
+        "4L",
+        "2L",
+        "L",
+        "L/2"
+       ],
+       "correctIndex": 0,
+       "explanation": "Only a quarter of a wavelength fits."
+      },
+      {
+       "prompt": "Which of these pipes produces only odd harmonics?",
+       "options": [
+        "An open pipe",
+        "Both",
+        "A closed pipe",
+        "Neither"
+       ],
+       "correctIndex": 2,
+       "explanation": "Closed at one end: a node at that end and an antinode at the open end."
+      },
+      {
+       "prompt": "If the length of a vibrating string is halved at constant tension, its frequency",
+       "options": [
+        "halves",
+        "is unchanged",
+        "quadruples",
+        "doubles"
+       ],
+       "correctIndex": 3,
+       "explanation": "f is inversely proportional to the length."
+      },
+      {
+       "prompt": "The phenomenon in which a body vibrates strongly when driven at its own natural frequency is",
+       "options": [
+        "reverberation",
+        "resonance",
+        "interference",
+        "diffraction"
+       ],
+       "correctIndex": 1,
+       "explanation": "The amplitude builds up."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-light-reflection",
+   "intro": "Light travels in straight lines and is reflected by mirrors. JAMB asks for the laws of reflection, images in plane mirrors, and the mirror formula for curved mirrors.",
+   "keyFormula": "1/f = 1/u + 1/v.   f = R/2.   m = v/u = image height ÷ object height",
+   "sections": [
+    {
+     "id": "plane",
+     "title": "Reflection and plane mirrors",
+     "body": [
+      "**Light** is a form of energy that travels in straight lines at 3 × 10⁸ m s⁻¹ in a vacuum. **Rectilinear propagation** is shown by shadows, eclipses and the pinhole camera. An **umbra** is the region of total shadow; a **penumbra** is partial shadow. A **solar eclipse** occurs when the moon is between the sun and earth; a **lunar eclipse** when the earth is between the sun and moon.",
+      "**Laws of reflection:** (1) the angle of incidence equals the angle of reflection; (2) the incident ray, the reflected ray and the normal lie in the same plane.",
+      "**Image in a plane mirror:** **virtual** (cannot be put on a screen), **upright**, **the same size** as the object, as far behind the mirror as the object is in front, and **laterally inverted** (left and right are swapped).",
+      "**Rotating a mirror:** if a mirror turns through an angle θ, the reflected ray turns through **2θ**. **Two mirrors** at an angle θ give a number of images n = 360° ÷ θ − 1; for parallel mirrors the images are infinite; at 90° there are 3 images.",
+      "**Uses of plane mirrors:** the periscope, the kaleidoscope, dressing mirrors and the sextant. The **number of images** formed by two mirrors at 60° is 360 ÷ 60 − 1 = **5**.",
+      "**A man needs a mirror at least half his own height** to see his whole image."
+     ],
+     "keyPoints": [
+      "Angle of incidence = angle of reflection.",
+      "Plane mirror image: virtual, same size, laterally inverted. Rotate the mirror θ: ray turns 2θ."
+     ],
+     "exercises": [
+      {
+       "prompt": "The image formed by a plane mirror is",
+       "options": [
+        "real and inverted",
+        "real and upright",
+        "virtual and upright",
+        "virtual and inverted"
+       ],
+       "correctIndex": 2,
+       "explanation": "It cannot be formed on a screen."
+      },
+      {
+       "prompt": "If a plane mirror is rotated through 15°, the reflected ray turns through",
+       "options": [
+        "30°",
+        "15°",
+        "7.5°",
+        "60°"
+       ],
+       "correctIndex": 0,
+       "explanation": "The ray turns through twice the angle of the mirror."
+      },
+      {
+       "prompt": "Two plane mirrors inclined at 60° form",
+       "options": [
+        "6 images",
+        "5 images",
+        "3 images",
+        "2 images"
+       ],
+       "correctIndex": 1,
+       "explanation": "360 ÷ 60 − 1 = 5."
+      },
+      {
+       "prompt": "A solar eclipse occurs when",
+       "options": [
+        "the earth is between the sun and the moon",
+        "the sun is between the earth and the moon",
+        "the moon is full",
+        "the moon is between the sun and the earth"
+       ],
+       "correctIndex": 3,
+       "explanation": "The moon’s shadow falls on the earth."
+      }
+     ]
+    },
+    {
+     "id": "curved",
+     "title": "Concave and convex mirrors",
+     "body": [
+      "A **concave (converging) mirror** curves inward. A **convex (diverging) mirror** curves outward. Terms: the **centre of curvature C** is the centre of the sphere; the **radius of curvature R = CP**; the **principal focus F** is where parallel rays meet (or seem to come from); **the focal length f = R ÷ 2**.",
+      "**Mirror formula: 1 ÷ f = 1 ÷ u + 1 ÷ v.** **Magnification m = v ÷ u** = height of image ÷ height of object. Use the **real-is-positive** sign convention: distances to real objects and images are positive; **a concave mirror has positive f, and a convex mirror has negative f (its image is virtual, so v is negative).**",
+      "**Concave mirror images:**",
+      "| Object position | Image |",
+      "| beyond C | real, inverted, smaller, between F and C |",
+      "| at C | real, inverted, same size, at C |",
+      "| between C and F | real, inverted, larger, beyond C |",
+      "| at F | at infinity |",
+      "| between F and the mirror | virtual, upright, magnified (shaving mirror) |",
+      "**Convex mirror:** always a virtual, upright, diminished image behind the mirror, with a wide field of view (driving mirrors, security mirrors).",
+      "**Example:** an object is placed 30 cm from a concave mirror of focal length 10 cm. 1 ÷ v = 1 ÷ 10 − 1 ÷ 30 = 2 ÷ 30, so v = **15 cm** (real). m = 15 ÷ 30 = 0.5 (smaller, inverted).",
+      "**Uses of concave mirrors:** shaving or make-up mirrors, car headlamps and torches (with the lamp at the focus, for a parallel beam), reflecting telescopes, and dish aerials."
+     ],
+     "keyPoints": [
+      "1/f = 1/u + 1/v. f = R/2.",
+      "Concave mirror with the object inside F: virtual, upright, magnified."
+     ],
+     "exercises": [
+      {
+       "prompt": "The focal length of a concave mirror of radius of curvature 24 cm is",
+       "options": [
+        "12 cm",
+        "24 cm",
+        "48 cm",
+        "6 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "f = R ÷ 2."
+      },
+      {
+       "prompt": "An object is 20 cm from a concave mirror of focal length 10 cm. The image is formed at",
+       "options": [
+        "10 cm behind the mirror",
+        "at infinity",
+        "20 cm in front of the mirror",
+        "30 cm behind the mirror"
+       ],
+       "correctIndex": 2,
+       "explanation": "1 ÷ v = 1 ÷ 10 − 1 ÷ 20 = 1 ÷ 20, so v = 20 cm: the object is at C and the image is at C."
+      },
+      {
+       "prompt": "The mirror used as a driving mirror is a",
+       "options": [
+        "concave mirror",
+        "plane mirror",
+        "parabolic mirror",
+        "convex mirror"
+       ],
+       "correctIndex": 3,
+       "explanation": "It gives an upright, diminished image with a wide field of view."
+      },
+      {
+       "prompt": "When an object is placed between the focus and the pole of a concave mirror, the image is",
+       "options": [
+        "real, inverted and magnified",
+        "virtual, upright and magnified",
+        "real, inverted and smaller",
+        "virtual and smaller"
+       ],
+       "correctIndex": 1,
+       "explanation": "A shaving mirror works like this."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-refraction",
+   "intro": "Refraction is the bending of light as it passes between media. JAMB asks for Snell’s law, refractive index, total internal reflection and the lens formula.",
+   "keyFormula": "n = sin i ÷ sin r = c ÷ v.   sin C = 1 ÷ n.   1/f = 1/u + 1/v",
+   "sections": [
+    {
+     "id": "refr",
+     "title": "Refraction and total internal reflection",
+     "body": [
+      "**Refraction** is the change in the direction of light as it enters another medium, because its speed changes. Going into a **denser** medium (air to glass), light bends **towards the normal**; going into a less dense medium, it bends away.",
+      "**Snell’s law:** sin i ÷ sin r = constant = **n**, the **refractive index** of the medium. **n = c ÷ v** (speed in a vacuum ÷ speed in the medium) = real depth ÷ apparent depth. Water has n = 1.33; glass about 1.5; diamond 2.4.",
+      "**Example:** light goes from air into glass at i = 45°, r = 28°. n = sin 45° ÷ sin 28° = 0.707 ÷ 0.469 = **1.5**. The speed of light in this glass = 3 × 10⁸ ÷ 1.5 = **2 × 10⁸ m s⁻¹**.",
+      "**Apparent depth:** a pool of real depth 3 m appears to have a depth of 3 ÷ 1.33 = **2.25 m**. A coin in water seems raised, and a straight stick in water seems bent.",
+      "**Total internal reflection** occurs when light goes from a denser to a less dense medium and the angle of incidence exceeds the **critical angle C**, so all the light is reflected. **sin C = 1 ÷ n.** For glass (n = 1.5), C = 42°; for water, C = 49°; for diamond, C = 24°.",
+      "**Conditions:** light travels from a denser to a less dense medium **and** the angle of incidence is greater than the critical angle.",
+      "**Applications:** **optical fibres** (communication and endoscopes), **prismatic binoculars and periscopes** (right-angled prisms of glass), **mirages**, and the sparkle of diamond. **A rectangular glass block** displaces a ray sideways without changing its direction."
+     ],
+     "keyPoints": [
+      "n = sin i ÷ sin r = c ÷ v = real depth ÷ apparent depth.",
+      "Total internal reflection: denser to less dense and i greater than C. sin C = 1/n."
+     ],
+     "exercises": [
+      {
+       "prompt": "The refractive index of glass is 1.5. The speed of light in the glass is (c = 3 × 10⁸ m s⁻¹)",
+       "options": [
+        "4.5 × 10⁸ m s⁻¹",
+        "1.5 × 10⁸ m s⁻¹",
+        "2 × 10⁸ m s⁻¹",
+        "3 × 10⁸ m s⁻¹"
+       ],
+       "correctIndex": 2,
+       "explanation": "v = c ÷ n."
+      },
+      {
+       "prompt": "The critical angle for a medium of refractive index 2 is",
+       "options": [
+        "30°",
+        "60°",
+        "45°",
+        "90°"
+       ],
+       "correctIndex": 0,
+       "explanation": "sin C = 1 ÷ 2, so C = 30°."
+      },
+      {
+       "prompt": "A pool is 4 m deep and n for water is 1.33. Its apparent depth is about",
+       "options": [
+        "5.3 m",
+        "3 m",
+        "4 m",
+        "2 m"
+       ],
+       "correctIndex": 1,
+       "explanation": "4 ÷ 1.33 = 3.0 m."
+      },
+      {
+       "prompt": "Optical fibres work by",
+       "options": [
+        "diffraction",
+        "dispersion",
+        "polarisation",
+        "total internal reflection"
+       ],
+       "correctIndex": 3,
+       "explanation": "Light stays inside the fibre by repeated total reflection."
+      }
+     ]
+    },
+    {
+     "id": "lens",
+     "title": "Lenses",
+     "body": [
+      "A **convex (converging) lens** is thicker in the middle. A **concave (diverging) lens** is thinner in the middle. **Lens formula: 1 ÷ f = 1 ÷ u + 1 ÷ v**, using real-is-positive: a convex lens has positive f; a concave lens has negative f. **Magnification m = v ÷ u.** **Power P = 1 ÷ f** (f in metres), in **dioptres (D)**.",
+      "**Convex lens images:**",
+      "| Object position | Image |",
+      "| beyond 2F | real, inverted, smaller (camera, eye) |",
+      "| at 2F | real, inverted, same size |",
+      "| between F and 2F | real, inverted, magnified (projector) |",
+      "| at F | at infinity (a spotlight) |",
+      "| inside F | virtual, upright, magnified (a magnifying glass) |",
+      "**Concave lens:** always a virtual, upright, diminished image.",
+      "**Example:** a convex lens has f = 15 cm and an object is 30 cm away: 1 ÷ v = 1 ÷ 15 − 1 ÷ 30 = 1 ÷ 30, so **v = 30 cm** and m = 1 (the object is at 2F). **Power** of a 20 cm lens = 1 ÷ 0.2 = **5 D**.",
+      "**Lenses in contact:** the powers add, P = P₁ + P₂. A convex lens of 5 D and a concave lens of −2 D together give 3 D.",
+      "**Eye defects:** **short sight** (myopia; the image forms in front of the retina) is corrected with a **concave** lens. **Long sight** (hypermetropia; the image forms behind the retina) is corrected with a **convex** lens."
+     ],
+     "keyPoints": [
+      "1/f = 1/u + 1/v. Power = 1/f in metres.",
+      "Convex lens, object inside F: virtual, upright, magnified."
+     ],
+     "exercises": [
+      {
+       "prompt": "The power of a convex lens of focal length 25 cm is",
+       "options": [
+        "4 D",
+        "0.04 D",
+        "25 D",
+        "2.5 D"
+       ],
+       "correctIndex": 0,
+       "explanation": "P = 1 ÷ 0.25 = 4 D."
+      },
+      {
+       "prompt": "An object is placed 20 cm from a convex lens of focal length 10 cm. The image distance is",
+       "options": [
+        "10 cm",
+        "30 cm",
+        "20 cm",
+        "5 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "1 ÷ v = 1 ÷ 10 − 1 ÷ 20 = 1 ÷ 20."
+      },
+      {
+       "prompt": "A concave lens always forms an image which is",
+       "options": [
+        "real and inverted",
+        "real and magnified",
+        "virtual and magnified",
+        "virtual, upright and diminished"
+       ],
+       "correctIndex": 3,
+       "explanation": "A diverging lens cannot form a real image of a real object."
+      },
+      {
+       "prompt": "Long sight is corrected by using a",
+       "options": [
+        "concave lens",
+        "convex lens",
+        "plane mirror",
+        "prism"
+       ],
+       "correctIndex": 1,
+       "explanation": "The extra converging power brings the image onto the retina."
+      }
+     ],
+     "figure": {
+      "file": "jphy-lens.svg",
+      "alt": "A ray diagram for a convex lens with the object beyond 2F. A ray parallel to the axis bends through the focus and a ray through the centre goes straight, meeting to form a smaller, inverted, real image between F and 2F.",
+      "caption": "Object beyond 2F gives a real, inverted, smaller image."
+     }
+    }
+   ]
+  },
+  {
+   "id": "phy-optical-instruments",
+   "intro": "Optical instruments use mirrors and lenses to help us see. JAMB asks about the camera, microscope, telescope and the eye. Know how they work and what type of image each forms.",
+   "keyFormula": "Camera and eye: real inverted image. Microscope and telescope: two lenses",
+   "sections": [
+    {
+     "id": "inst",
+     "title": "The eye, camera and magnifier",
+     "body": [
+      "| Part | Eye | Camera |",
+      "| Lens | convex lens (the lens and the cornea) | convex lens |",
+      "| Where the image forms | retina | film or sensor |",
+      "| Controlling the light | iris and pupil | diaphragm (aperture) |",
+      "| Focusing | the ciliary muscles change the lens shape | the lens is moved forward and back |",
+      "| Image | real, inverted, smaller | real, inverted, smaller |",
+      "**Accommodation:** the eye focuses on near or far objects by changing the shape (thickness) of the lens. The **near point** is about 25 cm for a normal eye, and the **far point** is infinity.",
+      "**Simple magnifying glass:** a convex lens of short focal length with the object **inside its focal length**, so it gives a **virtual, upright, magnified image**. Magnification **m = 1 + D ÷ f** (D = 25 cm) when the image is at the near point, and D ÷ f when it is at infinity.",
+      "**Pinhole camera:** a light-tight box with a small hole; it gives an inverted image. A smaller hole gives a sharper but dimmer image.",
+      "**Projector:** a convex lens with the slide just beyond F, so it forms a **real, inverted, magnified** image on the screen (the slide is put in upside down)."
+     ],
+     "keyPoints": [
+      "Camera and eye: real, inverted, diminished images.",
+      "Magnifier: object inside F, virtual upright image."
+     ],
+     "exercises": [
+      {
+       "prompt": "The part of the eye that corresponds to the film in a camera is the",
+       "options": [
+        "iris",
+        "cornea",
+        "retina",
+        "pupil"
+       ],
+       "correctIndex": 2,
+       "explanation": "The image forms on the retina."
+      },
+      {
+       "prompt": "The image formed on the retina is",
+       "options": [
+        "real, inverted and diminished",
+        "virtual and upright",
+        "real and upright",
+        "virtual and magnified"
+       ],
+       "correctIndex": 0,
+       "explanation": "The brain interprets it as upright."
+      },
+      {
+       "prompt": "A simple magnifying glass is a",
+       "options": [
+        "concave lens",
+        "convex lens with the object inside its focal length",
+        "convex lens with the object beyond 2F",
+        "plane mirror"
+       ],
+       "correctIndex": 1,
+       "explanation": "It forms a virtual, magnified, upright image."
+      },
+      {
+       "prompt": "The part of a camera which controls the amount of light that enters is the",
+       "options": [
+        "shutter only",
+        "film",
+        "lens cap",
+        "diaphragm"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is like the iris of the eye."
+      }
+     ]
+    },
+    {
+     "id": "mt",
+     "title": "The microscope and the telescope",
+     "body": [
+      "**The compound microscope** has two convex lenses: the **objective** (a short focal length, close to the object, forming a real, inverted, magnified image) and the **eyepiece** (a magnifier, used on that image, forming a final virtual, inverted, highly magnified image). **Total magnification = M(objective) × M(eyepiece).**",
+      "**The astronomical (refracting) telescope** has an **objective** of long focal length (it forms a real, inverted image of the distant object at its focus) and an **eyepiece** of short focal length. In normal adjustment (the final image at infinity), the lenses are separated by **fₒ + fₑ** and the **magnifying power = fₒ ÷ fₑ**.",
+      "**Example:** a telescope has an objective of focal length 100 cm and an eyepiece of 5 cm. Magnifying power = 100 ÷ 5 = **20**; the lens separation is 105 cm.",
+      "**Reflecting telescope:** uses a concave mirror as the objective, which avoids colour fringes (chromatic aberration) and can be made much larger.",
+      "**Other instruments:** the **spectrometer**, **periscope**, **binoculars** and the **sextant**. **Defects of lenses:** **spherical aberration** (blurred image) and **chromatic aberration** (colour fringes, because different colours refract differently)."
+     ],
+     "keyPoints": [
+      "Telescope magnification = fₒ ÷ fₑ.",
+      "Microscope: objective short f, eyepiece as magnifier."
+     ],
+     "exercises": [
+      {
+       "prompt": "In a telescope in normal adjustment, the magnifying power is the ratio",
+       "options": [
+        "focal length of objective ÷ focal length of eyepiece",
+        "focal length of eyepiece ÷ focal length of objective",
+        "sum of the focal lengths",
+        "product of the focal lengths"
+       ],
+       "correctIndex": 0,
+       "explanation": "M = fₒ ÷ fₑ."
+      },
+      {
+       "prompt": "A telescope has an objective of focal length 80 cm and magnifying power 16. The focal length of the eyepiece is",
+       "options": [
+        "64 cm",
+        "1 280 cm",
+        "5 cm",
+        "0.2 cm"
+       ],
+       "correctIndex": 2,
+       "explanation": "fₑ = 80 ÷ 16."
+      },
+      {
+       "prompt": "The objective lens of a microscope has",
+       "options": [
+        "a very long focal length",
+        "no focal length",
+        "a negative focal length",
+        "a very short focal length"
+       ],
+       "correctIndex": 3,
+       "explanation": "It gives a highly magnified real image."
+      },
+      {
+       "prompt": "Chromatic aberration is caused by",
+       "options": [
+        "reflection from the lens",
+        "different colours being refracted by different amounts",
+        "light being polarised",
+        "diffraction of light"
+       ],
+       "correctIndex": 1,
+       "explanation": "The lens focuses blue and red light at different points."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-dispersion",
+   "intro": "White light is a mixture of colours. JAMB asks about the spectrum, colour mixing, the electromagnetic spectrum and the uses of each region.",
+   "keyFormula": "All electromagnetic waves travel at 3 × 10⁸ m/s in a vacuum.  c = fλ",
+   "sections": [
+    {
+     "id": "colour",
+     "title": "Dispersion and colours",
+     "body": [
+      "**Dispersion** is the splitting of white light into its colours by a prism. Red is bent the **least** and violet the **most**, because violet light travels slowest in glass. The order is **Red, Orange, Yellow, Green, Blue, Indigo, Violet (ROYGBIV)**. A **rainbow** is the dispersion of sunlight by raindrops (refraction, internal reflection, then refraction).",
+      "**Colour of objects:** an object has the colour of the light it **reflects**; it absorbs the others. A red shirt in red light looks red, but in green light it looks **black**. A white object reflects all colours.",
+      "| Primary lights | Mixing |",
+      "| Red + green | yellow |",
+      "| Red + blue | magenta |",
+      "| Green + blue | cyan |",
+      "| Red + green + blue | white |",
+      "The **primary colours of light** are red, green and blue. **Secondary colours** are yellow, cyan and magenta. **Complementary colours** add to give white: yellow + blue, cyan + red, magenta + green.",
+      "**Mixing pigments (subtraction):** the primary pigments are **cyan, magenta and yellow**; mixing them gives black. Yellow paint plus blue paint gives green, because each absorbs different colours.",
+      "**Colour filters** allow only their own colour through: a red filter in white light passes only red.",
+      "**Pure spectrum** has the colours well separated. **Impure spectrum** has overlapping colours."
+     ],
+     "keyPoints": [
+      "Violet bends most; red bends least.",
+      "Red + green = yellow. Red + green + blue = white."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which colour of light is bent the least when white light passes through a glass prism?",
+       "options": [
+        "Violet",
+        "Blue",
+        "Red",
+        "Green"
+       ],
+       "correctIndex": 2,
+       "explanation": "Red has the longest wavelength and travels fastest in glass."
+      },
+      {
+       "prompt": "Red and green lights mixed together give",
+       "options": [
+        "yellow",
+        "white",
+        "cyan",
+        "magenta"
+       ],
+       "correctIndex": 0,
+       "explanation": "These are the additive primary colours."
+      },
+      {
+       "prompt": "A blue object viewed in red light appears",
+       "options": [
+        "blue",
+        "black",
+        "red",
+        "white"
+       ],
+       "correctIndex": 1,
+       "explanation": "It absorbs red light and reflects none."
+      },
+      {
+       "prompt": "The phenomenon that produces a rainbow is",
+       "options": [
+        "diffraction",
+        "polarisation",
+        "interference",
+        "dispersion of sunlight"
+       ],
+       "correctIndex": 3,
+       "explanation": "Raindrops act like prisms."
+      }
+     ]
+    },
+    {
+     "id": "em",
+     "title": "The electromagnetic spectrum",
+     "body": [
+      "Electromagnetic waves are **transverse**, need **no medium**, travel at **3 × 10⁸ m s⁻¹ in a vacuum**, and can be reflected, refracted, diffracted and polarised. **c = fλ.** In order of **increasing frequency (decreasing wavelength)**:",
+      "| Wave | Source | Use or effect |",
+      "| Radio waves | electric circuits | broadcasting, communication |",
+      "| Microwaves | magnetron | cooking, radar, mobile phones |",
+      "| Infrared | hot bodies | heating, remote controls, thermal imaging |",
+      "| Visible light | sun, lamps | vision |",
+      "| Ultraviolet | sun, mercury lamp | makes vitamin D; sterilising; sunburn, skin cancer |",
+      "| X-rays | fast electrons hitting metal | medical imaging, airport security |",
+      "| Gamma rays | radioactive nuclei | treating cancer, sterilising equipment |",
+      "**Memory aid (low to high frequency):** “**R**eally **M**ean **I**nsects **V**ery **U**gly **X**-**G**ame” → Radio, Microwave, Infrared, Visible, Ultraviolet, X-ray, Gamma.",
+      "**Example:** a radio station broadcasts at 100 MHz. λ = c ÷ f = 3 × 10⁸ ÷ 10⁸ = **3 m**.",
+      "**Dangers:** ultraviolet, X-rays and gamma rays are ionising and can damage cells."
+     ],
+     "keyPoints": [
+      "Radio, microwave, infrared, visible, UV, X-ray, gamma: frequency increases.",
+      "c = fλ for all of them."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which electromagnetic wave has the highest frequency?",
+       "options": [
+        "Gamma rays",
+        "X-rays",
+        "Ultraviolet",
+        "Infrared"
+       ],
+       "correctIndex": 0,
+       "explanation": "Gamma rays have the shortest wavelength."
+      },
+      {
+       "prompt": "Which radiation is used for cooking and in radar?",
+       "options": [
+        "Radio waves",
+        "Ultraviolet",
+        "Microwaves",
+        "Gamma rays"
+       ],
+       "correctIndex": 2,
+       "explanation": "They are produced by a magnetron."
+      },
+      {
+       "prompt": "The wavelength of an electromagnetic wave of frequency 3 × 10⁸ Hz is",
+       "options": [
+        "10 m",
+        "0.1 m",
+        "100 m",
+        "1 m"
+       ],
+       "correctIndex": 3,
+       "explanation": "λ = 3 × 10⁸ ÷ 3 × 10⁸."
+      },
+      {
+       "prompt": "All electromagnetic waves travel in a vacuum with the same",
+       "options": [
+        "frequency",
+        "speed",
+        "wavelength",
+        "energy"
+       ],
+       "correctIndex": 1,
+       "explanation": "The speed is 3 × 10⁸ m s⁻¹."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-electrostatics",
+   "intro": "Electrostatics deals with charges at rest. JAMB asks about charging, the electroscope, Coulomb’s law, electric fields and potential, and lightning conductors.",
+   "keyFormula": "F = kq₁q₂/r²,  k = 9 × 10⁹ N m² C⁻².   E = F/q.   V = W/q",
+   "sections": [
+    {
+     "id": "charge",
+     "title": "Charges, Coulomb’s law and fields",
+     "body": [
+      "There are two kinds of charge: **positive and negative**. **Like charges repel; unlike charges attract.** **Charging by friction:** a plastic rod rubbed with wool becomes negative (it gains electrons); a glass rod rubbed with silk becomes positive (it loses electrons). **Only electrons move.** The unit is the **coulomb (C)**. The charge on an electron is 1.6 × 10⁻¹⁹ C.",
+      "**Conductors** (metals) allow charge to flow; **insulators** (plastic, glass, rubber) do not. **Charging by induction:** bring a charged rod near an uncharged conductor, earth it briefly, and remove the earth and then the rod: the conductor has the **opposite** charge to the rod.",
+      "**The gold-leaf electroscope** detects charge: the leaf rises when charge is present. A **charged** electroscope diverges more when a body of the **same** charge is brought near, and it collapses when an **opposite** charge is brought near. Only a repulsion test **confirms** the sign of a charge.",
+      "**Coulomb’s law:** the force between two point charges is proportional to the product of the charges and inversely proportional to the square of the distance between them: **F = k q₁q₂ ÷ r²**, where k = 9 × 10⁹ N m² C⁻² in air. Double the distance, and the force falls to a quarter.",
+      "**Electric field** is the region around a charge where it exerts a force. **Field strength E = F ÷ q** (N C⁻¹ or V m⁻¹). Field lines go **from positive to negative**; they never cross; the closer they are, the stronger the field. In a uniform field between parallel plates, E = V ÷ d.",
+      "**Electric potential** at a point is the work done per unit charge in bringing a positive charge from infinity to that point (volt = joule per coulomb). **Potential difference** V = W ÷ q.",
+      "**Distribution of charge:** it collects on the **outside** of a conductor and is most dense at **pointed** parts. **Action of points:** a point discharges (the charge leaks away, as in a lightning conductor). A **lightning conductor** is a pointed metal strip joined to the earth. **Van de Graaff generator:** produces high voltages.",
+      "**Dangers of static:** sparks near fuel. A petrol tanker is earthed with a chain."
+     ],
+     "keyPoints": [
+      "Like charges repel. Only electrons move.",
+      "F = kq₁q₂ ÷ r². Charge concentrates at points."
+     ],
+     "exercises": [
+      {
+       "prompt": "When two bodies are rubbed together and one becomes positively charged, it has",
+       "options": [
+        "gained electrons",
+        "gained protons",
+        "lost electrons",
+        "lost protons"
+       ],
+       "correctIndex": 2,
+       "explanation": "Electrons are the particles that move."
+      },
+      {
+       "prompt": "The force between two charges is quartered when the distance between them",
+       "options": [
+        "is doubled",
+        "is halved",
+        "is quadrupled",
+        "is unchanged"
+       ],
+       "correctIndex": 0,
+       "explanation": "F is inversely proportional to r²."
+      },
+      {
+       "prompt": "A lightning conductor works because charge",
+       "options": [
+        "is stored in the metal",
+        "leaks away easily from sharp points",
+        "is attracted to its base",
+        "is reflected"
+       ],
+       "correctIndex": 1,
+       "explanation": "Charge is concentrated at points and leaks off."
+      },
+      {
+       "prompt": "The SI unit of electric charge is the",
+       "options": [
+        "ampere",
+        "volt",
+        "farad",
+        "coulomb"
+       ],
+       "correctIndex": 3,
+       "explanation": "1 C = 1 A for 1 s."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-capacitors",
+   "intro": "A capacitor stores charge and energy. JAMB asks for capacitance, capacitors in series and parallel, the parallel-plate formula and the energy stored.",
+   "keyFormula": "C = Q/V.   Series: 1/C = 1/C₁ + 1/C₂.   Parallel: C = C₁ + C₂.   E = ½CV²",
+   "sections": [
+    {
+     "id": "cap",
+     "title": "Capacitance",
+     "body": [
+      "A **capacitor** is two conductors (plates) separated by an insulator (the **dielectric**). It stores charge. **Capacitance C = Q ÷ V**, in **farads (F)** (usually microfarads, 1 µF = 10⁻⁶ F, or picofarads, 1 pF = 10⁻¹² F).",
+      "**Parallel-plate capacitor:** **C = ε₀A ÷ d** (or εA ÷ d with a dielectric, where ε = ε_r ε₀). The capacitance **increases** with a **larger plate area**, a **smaller plate separation**, and a **dielectric of higher permittivity** (mica, paper, ceramic). ε₀ = 8.85 × 10⁻¹² F m⁻¹.",
+      "**Energy stored:** **E = ½QV = ½CV² = Q² ÷ 2C.**",
+      "**Combinations:** in **parallel**, the voltage is the same and **C = C₁ + C₂ + …** (total capacitance increases). In **series**, the charge is the same and **1 ÷ C = 1 ÷ C₁ + 1 ÷ C₂ + …** (total capacitance is smaller than the smallest). Two equal capacitors C in series give C ÷ 2.",
+      "**Example:** capacitors of 3 µF and 6 µF in series: C = (3 × 6) ÷ (3 + 6) = **2 µF**. In parallel they give **9 µF**.",
+      "**Example (energy):** a 10 µF capacitor charged to 100 V stores ½ × 10 × 10⁻⁶ × 100² = **0.05 J**. Its charge is Q = CV = 10 × 10⁻⁶ × 100 = 10⁻³ C.",
+      "**Uses:** smoothing in power supplies, tuning radio circuits, camera flash units, and timing circuits. A capacitor **blocks direct current** but allows alternating current to pass.",
+      "**Charging and discharging:** the voltage across a charging capacitor rises gradually; the **time constant** is RC."
+     ],
+     "keyPoints": [
+      "C = Q ÷ V. Parallel adds; series is the reciprocal.",
+      "E = ½CV²."
+     ],
+     "exercises": [
+      {
+       "prompt": "Two capacitors of 4 µF and 4 µF are connected in series. The total capacitance is",
+       "options": [
+        "2 µF",
+        "8 µF",
+        "4 µF",
+        "16 µF"
+       ],
+       "correctIndex": 0,
+       "explanation": "(4 × 4) ÷ 8."
+      },
+      {
+       "prompt": "The energy stored in a 2 µF capacitor charged to 10 V is",
+       "options": [
+        "2 × 10⁻⁵ J",
+        "1 × 10⁻⁶ J",
+        "1 × 10⁻⁴ J",
+        "2 × 10⁻⁴ J"
+       ],
+       "correctIndex": 2,
+       "explanation": "½ × 2 × 10⁻⁶ × 100 = 10⁻⁴ J."
+      },
+      {
+       "prompt": "The capacitance of a parallel-plate capacitor increases when",
+       "options": [
+        "the plates are moved apart",
+        "the plate area is reduced",
+        "air is used instead of mica",
+        "the plates are brought closer together"
+       ],
+       "correctIndex": 3,
+       "explanation": "C = εA ÷ d."
+      },
+      {
+       "prompt": "A capacitor of capacitance 5 µF holds a charge of 100 µC. The potential difference across it is",
+       "options": [
+        "500 V",
+        "20 V",
+        "0.05 V",
+        "5 V"
+       ],
+       "correctIndex": 1,
+       "explanation": "V = Q ÷ C = 100 ÷ 5."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-cells",
+   "intro": "A cell converts chemical energy into electrical energy. JAMB asks about e.m.f., internal resistance, and the common cells and their faults.",
+   "keyFormula": "E = V + Ir.   Terminal p.d. V = E − Ir",
+   "sections": [
+    {
+     "id": "cell",
+     "title": "E.m.f., internal resistance and types of cell",
+     "body": [
+      "The **electromotive force (e.m.f.) E** of a cell is the energy supplied per unit charge (the p.d. across its terminals when **no current** flows). The **terminal p.d. V** is lower when current flows, because of the **internal resistance r**: **E = V + Ir**, or V = E − Ir.",
+      "**Example:** a cell of e.m.f. 1.5 V and internal resistance 0.5 Ω supplies 2 A. Terminal p.d. = 1.5 − 2 × 0.5 = **0.5 V**. For a circuit of external resistance R: **I = E ÷ (R + r)**.",
+      "**Cells in series:** the e.m.f.s add (n cells: nE), and the internal resistances add. **Cells in parallel** (identical): the e.m.f. is that of one cell (E), the internal resistance is r ÷ n, and they last longer. Cells must be connected the same way round.",
+      "| Type | Features |",
+      "| Primary cell | cannot be recharged |",
+      "| Secondary cell | can be recharged |",
+      "**The simple (voltaic) cell** has copper and zinc plates in dilute sulphuric acid. **Defects:** **polarisation** (hydrogen bubbles collect on the copper plate and increase resistance; cured by a depolariser such as manganese(IV) oxide) and **local action** (impurities in the zinc cause it to be used up even when no current is drawn; cured by **amalgamating** the zinc with mercury).",
+      "**The Leclanché (dry) cell:** zinc case (negative), carbon rod (positive), an electrolyte of ammonium chloride paste and manganese(IV) oxide as the depolariser; e.m.f. 1.5 V; for torches and radios.",
+      "**The lead-acid accumulator:** lead plates and lead(IV) oxide in dilute sulphuric acid; e.m.f. about 2 V per cell (12 V car battery has 6 cells); it can be recharged and gives a large current. When it is discharged, the acid becomes more dilute and the density of the electrolyte falls: a hydrometer tests the charge. **Alkaline (Nife) accumulators:** nickel and iron; lighter and last longer.",
+      "A **voltmeter** across a cell with no current reads the e.m.f. (approximately)."
+     ],
+     "keyPoints": [
+      "E = V + Ir. Terminal voltage drops as current rises.",
+      "Polarisation: depolariser. Local action: amalgamate the zinc."
+     ],
+     "exercises": [
+      {
+       "prompt": "A cell of e.m.f. 6 V and internal resistance 1 Ω is connected to a 5 Ω resistor. The current is",
+       "options": [
+        "1 A",
+        "6 A",
+        "1.2 A",
+        "0.83 A"
+       ],
+       "correctIndex": 0,
+       "explanation": "I = E ÷ (R + r) = 6 ÷ 6."
+      },
+      {
+       "prompt": "The defect of a simple cell caused by the collection of hydrogen bubbles on the copper plate is",
+       "options": [
+        "local action",
+        "internal resistance",
+        "polarisation",
+        "short-circuiting"
+       ],
+       "correctIndex": 2,
+       "explanation": "The bubbles increase the internal resistance."
+      },
+      {
+       "prompt": "Four identical 1.5 V cells connected in series give a total e.m.f. of",
+       "options": [
+        "1.5 V",
+        "3 V",
+        "0.375 V",
+        "6 V"
+       ],
+       "correctIndex": 3,
+       "explanation": "The e.m.f.s add up in series."
+      },
+      {
+       "prompt": "The terminal p.d. of a cell is less than its e.m.f. when current flows because of",
+       "options": [
+        "external resistance",
+        "internal resistance",
+        "polarisation only",
+        "the voltmeter"
+       ],
+       "correctIndex": 1,
+       "explanation": "There is a voltage drop Ir inside the cell."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-current",
+   "intro": "Current electricity is a high-scoring topic. JAMB asks for Ohm’s law, resistors in series and parallel, resistivity, meters and the Wheatstone bridge. Practise combining resistors.",
+   "keyFormula": "V = IR.   Series: R = R₁ + R₂.   Parallel: 1/R = 1/R₁ + 1/R₂.   R = ρL/A",
+   "sections": [
+    {
+     "id": "ohm",
+     "title": "Current, voltage, resistance and Ohm’s law",
+     "body": [
+      "**Current (I)** = charge ÷ time: **I = Q ÷ t** (ampere; 1 A = 1 C s⁻¹). Conventional current flows from positive to negative; electrons actually flow the opposite way. **Potential difference (V)** = energy ÷ charge (volt; 1 V = 1 J C⁻¹). **Resistance (R)** = V ÷ I (ohm, Ω).",
+      "**Ohm’s law:** the current through a conductor is proportional to the p.d. across it at constant temperature: **V = IR**. The graph of V against I is a straight line through the origin. **Non-ohmic** conductors: a filament lamp (the resistance rises with temperature), a diode and a thermistor.",
+      "**Resistivity:** **R = ρL ÷ A** (ρ in Ω m). Resistance is greater in a **longer, thinner** wire; it is higher in a hotter metal. **Example:** a wire of length 2 m, cross-section 1 × 10⁻⁶ m² and ρ = 1.7 × 10⁻⁸ Ω m has R = 1.7 × 10⁻⁸ × 2 ÷ 10⁻⁶ = **0.034 Ω**. Doubling the length doubles R; doubling the diameter divides R by 4.",
+      "**Resistors in series:** the same current; **R = R₁ + R₂ + …**; the p.d. divides in proportion to the resistances. **In parallel:** the same p.d.; **1 ÷ R = 1 ÷ R₁ + 1 ÷ R₂ + …**; the current divides; the total resistance is less than the smallest. **Two resistors in parallel:** R = R₁R₂ ÷ (R₁ + R₂).",
+      "**Example:** 6 Ω and 3 Ω in parallel give 18 ÷ 9 = **2 Ω**. If they are connected to a 12 V battery, the current is 12 ÷ 2 = 6 A in total (2 A in the 6 Ω and 4 A in the 3 Ω).",
+      "**Example (mixed):** a 4 Ω resistor in series with a parallel pair of 6 Ω and 3 Ω: total = 4 + 2 = **6 Ω**.",
+      "**Meters:** an **ammeter** is connected in **series** and has a **very low resistance**; a **voltmeter** is in **parallel** and has a **very high resistance**. A **shunt** (a low resistance in parallel) converts a galvanometer into an ammeter; a **multiplier** (a high resistance in series) converts it into a voltmeter.",
+      "**Wheatstone bridge:** it is balanced (no galvanometer deflection) when **P ÷ Q = R ÷ S**. The **metre bridge** uses a wire to find an unknown resistance: X = R × l ÷ (100 − l)."
+     ],
+     "keyPoints": [
+      "V = IR. Series adds; parallel adds reciprocals.",
+      "Ammeter in series (low R). Voltmeter in parallel (high R)."
+     ],
+     "example": {
+      "problem": "A 6 V battery of negligible internal resistance is connected to a 2 Ω resistor in series with a parallel pair of 6 Ω and 3 Ω. Find the current from the battery.",
+      "steps": [
+       "The parallel pair: (6 × 3) ÷ 9 = 2 Ω.",
+       "Total resistance = 2 + 2 = 4 Ω.",
+       "I = V ÷ R = 6 ÷ 4."
+      ],
+      "answer": "1.5 A"
+     },
+     "exercises": [
+      {
+       "prompt": "Resistors of 4 Ω and 12 Ω are connected in parallel. Their total resistance is",
+       "options": [
+        "16 Ω",
+        "8 Ω",
+        "3 Ω",
+        "48 Ω"
+       ],
+       "correctIndex": 2,
+       "explanation": "(4 × 12) ÷ 16 = 3 Ω."
+      },
+      {
+       "prompt": "A current of 2 A flows through a 10 Ω resistor. The p.d. across it is",
+       "options": [
+        "20 V",
+        "5 V",
+        "12 V",
+        "0.2 V"
+       ],
+       "correctIndex": 0,
+       "explanation": "V = IR = 2 × 10."
+      },
+      {
+       "prompt": "The resistance of a wire is doubled when its",
+       "options": [
+        "diameter is doubled",
+        "length is doubled",
+        "temperature is lowered",
+        "length is halved"
+       ],
+       "correctIndex": 1,
+       "explanation": "R is directly proportional to L."
+      },
+      {
+       "prompt": "An ammeter must be connected",
+       "options": [
+        "in parallel with the component",
+        "across the battery only",
+        "in series with a high resistance",
+        "in series with the circuit"
+       ],
+       "correctIndex": 3,
+       "explanation": "It must carry the current to be measured."
+      }
+     ],
+     "figure": {
+      "file": "jphy-circuits.svg",
+      "alt": "Two circuits with a battery and two resistors: one with the resistors in series in a single loop and one with the resistors in parallel branches.",
+      "caption": "Series: same current. Parallel: same p.d. across each branch."
+     }
+    }
+   ]
+  },
+  {
+   "id": "phy-electric-power",
+   "intro": "Electrical energy and power drive our appliances. JAMB asks for P = IV, the cost of electricity, fuses and house wiring.",
+   "keyFormula": "P = IV = I²R = V²/R.   Energy = Pt.   1 kWh = 3.6 × 10⁶ J",
+   "sections": [
+    {
+     "id": "power",
+     "title": "Electrical power and energy",
+     "body": [
+      "**Electrical energy** W = VIt = I²Rt = V²t ÷ R (joules). **Power** P = W ÷ t = **IV = I²R = V²÷R** (watts).",
+      "**Example:** a 60 W bulb on a 240 V supply takes I = 60 ÷ 240 = **0.25 A**, and has a resistance R = V²÷P = 57 600 ÷ 60 = **960 Ω**.",
+      "**Cost of electricity:** the unit is the **kilowatt-hour (kWh)**: energy (kWh) = power (kW) × time (h). **Example:** a 2 kW heater is used for 3 hours a day for 30 days. Energy = 2 × 3 × 30 = 180 kWh. At ₦60 per kWh, the cost = **₦10 800**. 1 kWh = 3.6 × 10⁶ J.",
+      "**Heating effect:** a current produces heat in a resistor: Q = I²Rt. **Uses:** heaters, kettles, irons, filament lamps and **fuses**. **Filament lamp:** a tungsten filament (a high melting point) in an inert gas (argon) to prevent burning.",
+      "**Fuse:** a thin wire of low melting point in series with the appliance; it **melts and breaks the circuit** if the current is too high. It is in the **live** wire. The fuse rating should be slightly above the normal current: a 3 kW kettle on 240 V takes 12.5 A, so a **13 A** fuse is used.",
+      "**House wiring:** three wires: **live** (brown), **neutral** (blue) and **earth** (green and yellow). The **earth wire** connects the metal case to the ground, and protects the user from shock if the live wire touches the case. **Switches and fuses** are fitted on the **live** wire. Domestic circuits are connected in **parallel**, so each appliance gets the full voltage and works independently. A **circuit breaker** may replace a fuse. **Short circuit:** a low-resistance path causes a very high current.",
+      "**Safety:** never touch electrical equipment with wet hands."
+     ],
+     "keyPoints": [
+      "P = IV. Energy (kWh) = kW × hours.",
+      "Fuse in the live wire; earth wire protects the case."
+     ],
+     "exercises": [
+      {
+       "prompt": "The power dissipated by a 20 Ω resistor carrying 3 A is",
+       "options": [
+        "180 W",
+        "60 W",
+        "6.7 W",
+        "23 W"
+       ],
+       "correctIndex": 0,
+       "explanation": "P = I²R = 9 × 20."
+      },
+      {
+       "prompt": "The number of kilowatt-hours used by a 500 W appliance in 4 hours is",
+       "options": [
+        "2 000 kWh",
+        "20 kWh",
+        "2 kWh",
+        "0.125 kWh"
+       ],
+       "correctIndex": 2,
+       "explanation": "0.5 kW × 4 h."
+      },
+      {
+       "prompt": "A fuse is connected in the",
+       "options": [
+        "neutral wire",
+        "earth wire",
+        "all three wires",
+        "live wire"
+       ],
+       "correctIndex": 3,
+       "explanation": "So that it cuts off the live supply when it blows."
+      },
+      {
+       "prompt": "Household appliances are connected in parallel so that",
+       "options": [
+        "they use less power",
+        "each gets the full supply voltage",
+        "the current is small",
+        "they are protected from fire"
+       ],
+       "correctIndex": 1,
+       "explanation": "Each can also be switched on or off independently."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-magnetism",
+   "intro": "A magnet attracts iron and has two poles. JAMB asks about magnetic poles and fields, magnetisation, the earth’s field and the properties of magnetic materials.",
+   "keyFormula": "Like poles repel, unlike poles attract. Field lines go from North to South outside the magnet",
+   "sections": [
+    {
+     "id": "mag",
+     "title": "Magnets and magnetic fields",
+     "body": [
+      "A magnet has a **north pole and a south pole**; **like poles repel and unlike poles attract**. **Repulsion** is the only sure test for a magnet (attraction also happens with an unmagnetised iron bar). A freely suspended magnet points north–south.",
+      "**Magnetic materials:** **ferromagnetic** (iron, steel, nickel, cobalt) are strongly attracted. **Soft iron** is easily magnetised and demagnetised (used in electromagnets, transformer cores). **Steel** is hard to magnetise but keeps its magnetism (**permanent magnets**). **Non-magnetic**: copper, aluminium, wood, plastic, glass.",
+      "**Magnetic field:** the region around a magnet where it exerts a force. **Field lines** leave the **north pole** and enter the **south pole** outside the magnet; they never cross; they are closer where the field is stronger. A **neutral point** is where two fields cancel out.",
+      "**Making magnets:** **stroking** a steel bar with one pole of a magnet; **the electrical method** (placing the bar in a solenoid carrying direct current); **induction** (a bar placed near a magnet). **Demagnetising:** hammering, heating, or an alternating current in a solenoid.",
+      "**Domain theory:** a magnetic material is made of tiny regions called **domains**, each a small magnet. In an **unmagnetised** bar, the domains point in random directions and cancel. When **magnetised**, they line up. **Magnetic saturation** is reached when all the domains are lined up.",
+      "**The earth’s magnetic field:** the earth behaves as a huge bar magnet, with a **magnetic south pole near the geographic north**. **Declination** is the angle between the magnetic and the geographic meridian; the **angle of dip (inclination)** is the angle the field makes with the horizontal (90° at the magnetic poles and 0° at the magnetic equator).",
+      "**Keepers:** a piece of soft iron across the poles of a stored magnet to prevent loss of magnetism. **Electromagnets:** a coil with a soft iron core; its strength increases with more turns and more current (used in cranes, relays, electric bells)."
+     ],
+     "keyPoints": [
+      "Repulsion tests for a magnet.",
+      "Soft iron: temporary magnet. Steel: permanent magnet."
+     ],
+     "exercises": [
+      {
+       "prompt": "The only sure test that a bar is a magnet is",
+       "options": [
+        "attraction to a known pole",
+        "attraction of iron filings",
+        "repulsion by a known pole",
+        "it floats on water"
+       ],
+       "correctIndex": 2,
+       "explanation": "An unmagnetised iron bar is also attracted."
+      },
+      {
+       "prompt": "Which material is used to make the core of an electromagnet?",
+       "options": [
+        "Soft iron",
+        "Steel",
+        "Copper",
+        "Brass"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is easily magnetised and demagnetised."
+      },
+      {
+       "prompt": "Magnetic field lines outside a bar magnet go from the",
+       "options": [
+        "south pole to the north pole",
+        "north pole to the south pole",
+        "centre to the north pole",
+        "centre to the south pole"
+       ],
+       "correctIndex": 1,
+       "explanation": "By convention."
+      },
+      {
+       "prompt": "According to the domain theory, an unmagnetised piece of iron has domains which are",
+       "options": [
+        "all aligned",
+        "absent",
+        "all pointing north",
+        "randomly arranged"
+       ],
+       "correctIndex": 3,
+       "explanation": "Their effects cancel out."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-magnetic-force",
+   "intro": "A current in a magnetic field feels a force. This is the principle of electric motors and moving-coil meters. JAMB asks for F = BIL, Fleming’s left-hand rule and how motors and meters work.",
+   "keyFormula": "F = BIL sin θ.   Fleming’s left-hand rule: First finger = Field, seCond = Current, thuMb = Motion",
+   "sections": [
+    {
+     "id": "force",
+     "title": "Force on a current-carrying conductor, motors and meters",
+     "body": [
+      "A wire carrying a current in a magnetic field experiences a force: **F = B I L** (when the wire is at right angles to the field; F = BIL sin θ at an angle θ). B is the **magnetic flux density** in **tesla (T)**. The force is **zero if the wire is parallel to the field**.",
+      "**Example:** a 0.2 m wire carrying 5 A in a field of 0.3 T at right angles feels F = 0.3 × 5 × 0.2 = **0.3 N**.",
+      "**Fleming’s left-hand rule (the motor rule):** hold the **thumb, first finger and second finger** at right angles. The **First finger** shows the **Field** (north to south), the se**C**ond finger the **Current** (positive to negative), and the thu**M**b the **Motion** (the force).",
+      "**Parallel currents:** two parallel wires carrying current in the **same direction attract**; in **opposite directions they repel**.",
+      "**The D.C. motor:** a rectangular coil in a magnetic field, a **split-ring commutator** to reverse the current every half turn (so that the coil keeps turning in one direction), and carbon brushes. The speed or turning force is increased with a **stronger magnet, more turns, a bigger current and a soft iron core**.",
+      "**The moving-coil galvanometer:** a coil on a soft iron core between curved magnet poles (a radial field), hairsprings giving a restoring torque, and a pointer. The deflection is proportional to the current (an even scale). Its sensitivity increases with more turns, a stronger magnet and weaker springs. A **shunt** converts it to an ammeter; a **multiplier** converts it into a voltmeter.",
+      "**Magnetic field of a current:** a straight wire has circular field lines (use the **right-hand grip rule**: the thumb along the current, and the fingers curl in the direction of the field). A **solenoid** has a field like a bar magnet; **its strength increases with the current, the number of turns per metre, and a soft iron core**. The end where the current looks **clockwise** is the south pole. **Applications:** electric bell, relay, loudspeaker, telephone earpiece."
+     ],
+     "keyPoints": [
+      "F = BIL. Left hand for motors; right hand for generators.",
+      "Motors need a commutator."
+     ],
+     "exercises": [
+      {
+       "prompt": "A wire of length 0.5 m carrying 4 A is at right angles to a field of 0.2 T. The force on it is",
+       "options": [
+        "0.4 N",
+        "10 N",
+        "0.1 N",
+        "4 N"
+       ],
+       "correctIndex": 0,
+       "explanation": "F = BIL = 0.2 × 4 × 0.5."
+      },
+      {
+       "prompt": "The function of the split-ring commutator in a d.c. motor is to",
+       "options": [
+        "increase the voltage",
+        "reduce friction",
+        "reverse the current in the coil every half-turn",
+        "make the coil lighter"
+       ],
+       "correctIndex": 2,
+       "explanation": "This keeps the turning force in the same direction."
+      },
+      {
+       "prompt": "The force on a current-carrying conductor in a magnetic field is zero when the conductor is",
+       "options": [
+        "perpendicular to the field",
+        "at 45° to the field",
+        "very long",
+        "parallel to the field"
+       ],
+       "correctIndex": 3,
+       "explanation": "F = BIL sin θ, and sin 0° = 0."
+      },
+      {
+       "prompt": "Two parallel wires carrying current in the same direction",
+       "options": [
+        "repel each other",
+        "attract each other",
+        "have no force",
+        "rotate"
+       ],
+       "correctIndex": 1,
+       "explanation": "Opposite directions would give repulsion."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-em-induction",
+   "intro": "Moving a conductor in a magnetic field produces an e.m.f. This is the basis of generators and transformers. JAMB asks for Faraday’s and Lenz’s laws, and calculations with transformers.",
+   "keyFormula": "Vs/Vp = Ns/Np.   For an ideal transformer, Vs Is = Vp Ip",
+   "sections": [
+    {
+     "id": "ind",
+     "title": "Induction and generators",
+     "body": [
+      "**Electromagnetic induction:** an e.m.f. is induced in a conductor when there is a **change in the magnetic flux** through it (a magnet moved into a coil, a wire moved across a field).",
+      "**Faraday’s law:** the induced e.m.f. is proportional to the **rate of change of magnetic flux** (or the rate at which flux is cut). The e.m.f. is increased by a **stronger magnet, more turns on the coil, and faster motion**.",
+      "**Lenz’s law:** the induced current flows in the direction that **opposes the change** that produced it. (It is a result of the conservation of energy.) When a north pole is pushed into a coil, the end of the coil nearest the magnet becomes a north pole and repels it.",
+      "**Fleming’s right-hand rule (the dynamo rule):** the **thuMb** shows **Motion**, the **First finger** shows **Field** and the **seCond** shows the **induced Current**.",
+      "**The simple A.C. generator (alternator):** a coil rotating in a magnetic field, joined to **slip rings** and brushes. The e.m.f. is a **sine wave**; it is greatest when the coil is parallel to the field (cutting the flux fastest) and zero when it is perpendicular. The **D.C. generator (dynamo)** uses a **split-ring commutator** instead.",
+      "**Self-induction:** a changing current in a coil induces an e.m.f. in that same coil, opposing the change (the inductance in henry, H). This is why a spark appears when a circuit with a large coil is broken.",
+      "**Eddy currents** are induced currents in solid metals (they heat them and waste energy). They are reduced by **laminating** the core. They are used in induction heating and magnetic braking."
+     ],
+     "keyPoints": [
+      "Induced e.m.f. needs changing flux. Lenz: it opposes the change.",
+      "Right hand for generators; slip rings for a.c."
+     ],
+     "exercises": [
+      {
+       "prompt": "The direction of an induced current is given by",
+       "options": [
+        "Ohm’s law",
+        "Boyle’s law",
+        "Lenz’s law",
+        "Coulomb’s law"
+       ],
+       "correctIndex": 2,
+       "explanation": "It opposes the change that produces it."
+      },
+      {
+       "prompt": "An e.m.f. is induced in a coil when",
+       "options": [
+        "the magnetic flux through it changes",
+        "a steady current flows",
+        "it is stationary in a steady field",
+        "it is cooled"
+       ],
+       "correctIndex": 0,
+       "explanation": "A steady flux gives no e.m.f."
+      },
+      {
+       "prompt": "The slip rings in an a.c. generator",
+       "options": [
+        "reverse the current each half turn",
+        "allow the coil to connect to the external circuit while rotating",
+        "increase the voltage",
+        "reduce friction"
+       ],
+       "correctIndex": 1,
+       "explanation": "They keep the output alternating."
+      },
+      {
+       "prompt": "Eddy currents in a transformer core are reduced by",
+       "options": [
+        "making it thicker",
+        "using copper",
+        "increasing the current",
+        "laminating the core"
+       ],
+       "correctIndex": 3,
+       "explanation": "Thin insulated sheets break up the eddy current paths."
+      }
+     ]
+    },
+    {
+     "id": "transformer",
+     "title": "Transformers and power transmission",
+     "body": [
+      "A **transformer** changes the voltage of an alternating supply. It has a **primary coil** and a **secondary coil** wound on a **laminated soft-iron core**. It **works only with a.c.**, since a changing flux is needed.",
+      "**Transformer equation:** **Vs ÷ Vp = Ns ÷ Np.** A **step-up** transformer has more turns on the secondary (the voltage rises, the current falls). A **step-down** transformer has fewer turns on the secondary.",
+      "**Power:** for an ideal (100% efficient) transformer, **VsIs = VpIp.** **Efficiency** = (Vs Is ÷ Vp Ip) × 100%. Losses: **resistance heating (copper loss), eddy currents, hysteresis, and flux leakage**.",
+      "**Example:** a transformer has 200 turns on the primary and 50 turns on the secondary, with a 240 V supply. Vs = 240 × 50 ÷ 200 = **60 V** (a step-down transformer). If the secondary current is 4 A, the primary current in an ideal transformer is 60 × 4 ÷ 240 = **1 A**.",
+      "**Power transmission:** electricity is sent at a **high voltage** (such as 330 kV) so that the **current is small and the heat loss (I²R) is small**. A step-up transformer at the power station raises the voltage; step-down transformers at substations lower it for homes. A.c. is used because its voltage is easily changed.",
+      "**Induction coil:** uses a make-and-break contact to make high voltages from a low d.c. supply (car ignition)."
+     ],
+     "keyPoints": [
+      "Vs ÷ Vp = Ns ÷ Np. Step-up: more turns on the secondary.",
+      "High-voltage transmission reduces I²R loss."
+     ],
+     "exercises": [
+      {
+       "prompt": "A transformer has 100 turns on the primary and 500 turns on the secondary. If the primary voltage is 20 V, the secondary voltage is",
+       "options": [
+        "100 V",
+        "4 V",
+        "10 000 V",
+        "25 V"
+       ],
+       "correctIndex": 0,
+       "explanation": "Vs = 20 × 500 ÷ 100."
+      },
+      {
+       "prompt": "Electricity is transmitted at high voltage in order to",
+       "options": [
+        "increase the current",
+        "make the cables lighter",
+        "reduce the power loss in the cables",
+        "save the transformers"
+       ],
+       "correctIndex": 2,
+       "explanation": "A high voltage means a low current, so I²R is small."
+      },
+      {
+       "prompt": "A transformer will NOT work on",
+       "options": [
+        "alternating current",
+        "high voltage a.c.",
+        "low voltage a.c.",
+        "direct current"
+       ],
+       "correctIndex": 3,
+       "explanation": "A steady current produces no changing flux."
+      },
+      {
+       "prompt": "A step-down transformer has",
+       "options": [
+        "more turns on the secondary",
+        "fewer turns on the secondary than on the primary",
+        "equal turns on both coils",
+        "no core"
+       ],
+       "correctIndex": 1,
+       "explanation": "The voltage is stepped down."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-ac",
+   "intro": "Alternating current changes direction continuously. JAMB asks for peak and r.m.s. values, reactance, impedance, and resonance in L–C–R circuits.",
+   "keyFormula": "V_rms = V₀/√2.   X_L = 2πfL.   X_C = 1/(2πfC).   Z = √(R² + (X_L − X_C)²)",
+   "sections": [
+    {
+     "id": "ac",
+     "title": "A.C. circuits",
+     "body": [
+      "An **a.c. voltage** is V = V₀ sin(2πft). **Peak value V₀**; **r.m.s. (root mean square) value** = **V₀ ÷ √2 = 0.707 V₀**, which is the d.c. value that would give the same heating. The mains of 240 V is an r.m.s. value, so its peak is 240 × √2 = 339 V. **Frequency** of the Nigerian mains is **50 Hz** (period 0.02 s).",
+      "| Component | Opposition (in ohms) | Phase |",
+      "| Resistor | R | current in phase with the voltage |",
+      "| Inductor | **inductive reactance X_L = 2πfL** (increases with frequency) | current **lags** the voltage by 90° |",
+      "| Capacitor | **capacitive reactance X_C = 1 ÷ 2πfC** (decreases with frequency) | current **leads** the voltage by 90° |",
+      "A capacitor **blocks d.c.** (the reactance is infinite) and an inductor passes d.c. easily. A **choke** (an inductor) reduces a.c. with little power loss. A capacitor can pass high frequencies and an inductor passes low frequencies.",
+      "**Impedance of a series L–C–R circuit:** **Z = √(R² + (X_L − X_C)²)**. The current I = V ÷ Z.",
+      "**Resonance** in a series L–C–R circuit occurs when **X_L = X_C**. Then **Z = R** (minimum), the **current is maximum**, and the resonant frequency is **f₀ = 1 ÷ (2π√(LC))**. This is used in **tuning a radio** (changing C).",
+      "**Example:** an inductor of 0.1 H on a 50 Hz supply: X_L = 2π × 50 × 0.1 = **31.4 Ω**.",
+      "**Power in an a.c. circuit:** P = V_rms I_rms cos φ, where cos φ is the **power factor**. For a pure inductor or capacitor, no power is used on average (cos 90° = 0). **Rectification** changes a.c. to d.c. with diodes."
+     ],
+     "keyPoints": [
+      "V_rms = V₀ ÷ √2. Resonance: X_L = X_C.",
+      "Capacitors block d.c.; inductors pass d.c."
+     ],
+     "exercises": [
+      {
+       "prompt": "The peak value of an a.c. voltage whose r.m.s. value is 100 V is about",
+       "options": [
+        "71 V",
+        "100 V",
+        "141 V",
+        "200 V"
+       ],
+       "correctIndex": 2,
+       "explanation": "V₀ = 100 × √2."
+      },
+      {
+       "prompt": "At resonance in a series L–C–R circuit, the",
+       "options": [
+        "current is a maximum",
+        "current is zero",
+        "impedance is a maximum",
+        "inductive reactance is zero"
+       ],
+       "correctIndex": 0,
+       "explanation": "Z = R, which is its minimum value."
+      },
+      {
+       "prompt": "The inductive reactance of a coil increases when the",
+       "options": [
+        "frequency decreases",
+        "frequency increases",
+        "current decreases",
+        "voltage is rectified"
+       ],
+       "correctIndex": 1,
+       "explanation": "X_L = 2πfL."
+      },
+      {
+       "prompt": "A capacitor in a circuit",
+       "options": [
+        "blocks alternating current",
+        "has no reactance",
+        "acts like a short circuit for d.c.",
+        "blocks direct current"
+       ],
+       "correctIndex": 3,
+       "explanation": "Its reactance to d.c. is infinite."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-conduction-liquids-gases",
+   "intro": "Conduction of electricity through liquids and gases leads to electrolysis, discharge tubes and the discovery of the electron. JAMB asks about the laws of electrolysis, cathode rays and the cathode ray oscilloscope.",
+   "keyFormula": "m = zIt (Faraday’s first law of electrolysis).   Cathode rays are electrons",
+   "sections": [
+    {
+     "id": "liquids",
+     "title": "Conduction in liquids and gases",
+     "body": [
+      "**Conduction in liquids (electrolysis):** an electrolyte contains **ions**. Positive ions move to the **cathode** and negative ions to the **anode**. **Faraday’s first law:** the mass of a substance deposited is proportional to the quantity of charge: **m = zIt**, where z is the **electrochemical equivalent** (kg C⁻¹). **Second law:** the masses deposited by the same charge are proportional to their **chemical equivalents** (atomic mass ÷ valency).",
+      "**Example:** a current of 2 A for 30 minutes deposits copper (z = 3.3 × 10⁻⁷ kg C⁻¹): m = 3.3 × 10⁻⁷ × 2 × 1 800 = **1.19 × 10⁻³ kg (1.19 g)**.",
+      "**Applications:** **electroplating**, refining metals, anodising, and charging batteries. A **voltameter** measures a charge by the mass deposited. Pure water is a very poor conductor; adding acid or salt makes it conduct.",
+      "**Conduction in gases:** a gas is normally an insulator. At **low pressure** and **high voltage**, it conducts and gives a glowing discharge: neon lights, fluorescent tubes and sodium lamps.",
+      "**Cathode rays** are **streams of electrons** from a hot cathode in an evacuated tube (**thermionic emission**: heating a metal releases electrons). They **travel in straight lines**, are **deflected by electric and magnetic fields** (towards the positive plate, showing they are negatively charged), carry energy (turning a paddle wheel), make some materials fluoresce, and **produce X-rays** when they strike a metal target.",
+      "**Thermionic emission** is used in valves, TV tubes and X-ray tubes. **J.J. Thomson** measured the charge-to-mass ratio of the electron. **Millikan** measured its charge (1.6 × 10⁻¹⁹ C).",
+      "**The cathode-ray oscilloscope (CRO):** it has an **electron gun**, **deflecting plates** (X and Y plates) and a **fluorescent screen**. The Y-plates show the voltage signal, and the **time base** sweeps the beam across the X-axis. **Uses:** displaying waveforms, measuring voltage, frequency (from the period), and comparing phase."
+     ],
+     "keyPoints": [
+      "m = zIt. Cathode rays are electrons.",
+      "CRO: electron gun, deflecting plates, screen."
+     ],
+     "exercises": [
+      {
+       "prompt": "Cathode rays are",
+       "options": [
+        "streams of electrons",
+        "streams of protons",
+        "electromagnetic waves",
+        "alpha particles"
+       ],
+       "correctIndex": 0,
+       "explanation": "They are deflected towards a positive plate."
+      },
+      {
+       "prompt": "According to Faraday’s first law, the mass of a substance liberated during electrolysis is proportional to the",
+       "options": [
+        "voltage only",
+        "temperature",
+        "quantity of charge passed",
+        "area of the electrodes"
+       ],
+       "correctIndex": 2,
+       "explanation": "m = zIt = zQ."
+      },
+      {
+       "prompt": "The release of electrons from a heated metal surface is called",
+       "options": [
+        "photoelectric emission",
+        "field emission",
+        "ionisation",
+        "thermionic emission"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is used in electron guns."
+      },
+      {
+       "prompt": "The part of a CRO that deflects the beam vertically is the",
+       "options": [
+        "X-plates",
+        "Y-plates",
+        "anode",
+        "fluorescent screen"
+       ],
+       "correctIndex": 1,
+       "explanation": "They carry the input signal."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-modern",
+   "intro": "Atomic physics shows that light behaves as particles and matter behaves as waves. JAMB asks about photons, the photoelectric effect, energy levels and X-rays.",
+   "keyFormula": "E = hf.   hf = φ + ½mv²max.   h = 6.6 × 10⁻³⁴ J s",
+   "sections": [
+    {
+     "id": "photo",
+     "title": "Photons and the photoelectric effect",
+     "body": [
+      "**Planck’s quantum theory:** energy is emitted or absorbed in **packets (quanta or photons)**; the energy of a photon is **E = hf**, where **h = 6.6 × 10⁻³⁴ J s (Planck’s constant)**. Since c = fλ, E = hc ÷ λ.",
+      "**The photoelectric effect:** when light of high enough frequency falls on a metal surface, **electrons are emitted**. **Observations:** (1) there is a **threshold frequency** f₀ below which no electrons are emitted, however bright the light; (2) the **maximum kinetic energy of the electrons increases with the frequency**, but not with the intensity; (3) the **number of electrons increases with the intensity** (brightness) of the light; (4) emission is immediate.",
+      "**Einstein’s equation:** **hf = φ + ½mv²max**, where **φ = hf₀** is the **work function** (the minimum energy needed to free an electron from the metal).",
+      "**Example:** the work function of a metal is 3.3 × 10⁻¹⁹ J. Threshold frequency = 3.3 × 10⁻¹⁹ ÷ 6.6 × 10⁻³⁴ = **5 × 10¹⁴ Hz**. Light of frequency 8 × 10¹⁴ Hz gives KE = h(f − f₀) = 6.6 × 10⁻³⁴ × 3 × 10¹⁴ = **2 × 10⁻¹⁹ J**.",
+      "**Stopping potential:** eV_s = ½mv²max. **Photocells** are used in burglar alarms, automatic doors, light meters and solar cells. The effect **supports the particle nature of light**; diffraction and interference support the wave nature (**wave–particle duality**). **De Broglie:** a moving particle has a wavelength **λ = h ÷ mv**; this explains **electron diffraction**."
+     ],
+     "keyPoints": [
+      "E = hf. Photoelectric: threshold frequency; KE depends on frequency; number depends on intensity.",
+      "Work function φ = hf₀."
+     ],
+     "exercises": [
+      {
+       "prompt": "In the photoelectric effect, increasing the intensity of the light (above the threshold) increases the",
+       "options": [
+        "maximum kinetic energy of electrons",
+        "threshold frequency",
+        "number of electrons emitted per second",
+        "work function"
+       ],
+       "correctIndex": 2,
+       "explanation": "More photons give more electrons."
+      },
+      {
+       "prompt": "The minimum energy needed to remove an electron from a metal surface is the",
+       "options": [
+        "work function",
+        "threshold wavelength",
+        "stopping potential",
+        "binding energy"
+       ],
+       "correctIndex": 0,
+       "explanation": "φ = hf₀."
+      },
+      {
+       "prompt": "The energy of a photon is proportional to its",
+       "options": [
+        "wavelength",
+        "frequency",
+        "speed",
+        "amplitude"
+       ],
+       "correctIndex": 1,
+       "explanation": "E = hf."
+      },
+      {
+       "prompt": "The photoelectric effect shows that light behaves as",
+       "options": [
+        "longitudinal waves",
+        "sound waves",
+        "a continuous wave only",
+        "particles"
+       ],
+       "correctIndex": 3,
+       "explanation": "Energy is delivered in photons."
+      }
+     ]
+    },
+    {
+     "id": "levels",
+     "title": "Energy levels and X-rays",
+     "body": [
+      "**Bohr model:** electrons in an atom occupy fixed **energy levels**. An electron absorbing energy jumps to a higher level (**excitation**); when it falls back, it emits a photon of energy **hf = E₂ − E₁**. This gives **line spectra** (each element has its own), which are used to identify elements. **Ionisation** is removing an electron completely. The **ground state** is the lowest level.",
+      "**Example:** an electron falls from a level of −2.0 × 10⁻¹⁹ J to −5.0 × 10⁻¹⁹ J. The photon energy is 3.0 × 10⁻¹⁹ J, so f = 3.0 × 10⁻¹⁹ ÷ 6.6 × 10⁻³⁴ = 4.5 × 10¹⁴ Hz.",
+      "**Fluorescence** and **phosphorescence:** a substance absorbs ultraviolet and emits visible light.",
+      "**X-rays:** high-energy electromagnetic waves (wavelength about 10⁻¹⁰ m) made when **fast electrons strike a metal target (tungsten)** in an X-ray tube. The tube has a heated cathode, a very high voltage (tens of kV) and a metal target. **The intensity** (number of X-rays) depends on the **tube current** (the heating of the filament); **the penetrating power** (hard or soft X-rays) depends on the **accelerating voltage**. The minimum wavelength is λ = hc ÷ eV.",
+      "**Properties:** travel in straight lines at the speed of light, **not deflected** by electric or magnetic fields, **ionise gases**, **blacken photographic film** and **cause fluorescence**, and **diffract** from crystals (which showed that they are waves).",
+      "**Uses:** medical X-ray images of bones, cancer treatment, airport security, and studying crystal structure (X-ray diffraction). **Dangers:** radiation damage; workers use lead shielding."
+     ],
+     "keyPoints": [
+      "Photon energy = E₂ − E₁ = hf.",
+      "X-ray intensity: tube current. Penetration: voltage."
+     ],
+     "exercises": [
+      {
+       "prompt": "X-rays are produced when",
+       "options": [
+        "fast electrons strike a metal target",
+        "protons strike a screen",
+        "light enters a prism",
+        "a gas is heated"
+       ],
+       "correctIndex": 0,
+       "explanation": "The sudden stopping of fast electrons gives off X-rays."
+      },
+      {
+       "prompt": "The penetrating power of X-rays is increased by increasing the",
+       "options": [
+        "filament current",
+        "length of the tube",
+        "accelerating voltage",
+        "air pressure"
+       ],
+       "correctIndex": 2,
+       "explanation": "A higher voltage gives higher-energy photons."
+      },
+      {
+       "prompt": "Line spectra from atoms are caused by",
+       "options": [
+        "nuclear decay",
+        "heating the nucleus",
+        "collisions of atoms",
+        "electrons changing energy levels"
+       ],
+       "correctIndex": 3,
+       "explanation": "Photons of definite energies are emitted."
+      },
+      {
+       "prompt": "X-rays are",
+       "options": [
+        "deflected by magnetic fields",
+        "not deflected by electric or magnetic fields",
+        "streams of electrons",
+        "positively charged"
+       ],
+       "correctIndex": 1,
+       "explanation": "They are electromagnetic waves with no charge."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-radioactivity",
+   "intro": "Radioactivity and nuclear physics cover the three radiations, decay, half-life, nuclear energy and detectors. The chemistry topic has the same basics, so this lesson focuses on the physics: decay law, mass–energy and the detectors.",
+   "keyFormula": "E = mc².   N = N₀(½)ⁿ,  n = t ÷ t½.   Fission and fusion release energy",
+   "sections": [
+    {
+     "id": "decay",
+     "title": "Decay, half-life and the radiations",
+     "body": [
+      "**Radioactivity** is the spontaneous disintegration of an unstable nucleus into a more stable one, giving out **alpha (α, a helium nucleus ⁴₂He, +2 charge), beta (β, an electron, −1) and gamma (γ, electromagnetic waves, no charge)** radiation. It is **random** (it cannot be predicted when a particular nucleus will decay), and is not affected by temperature, pressure or chemical state. **Background radiation** comes from rocks, cosmic rays and food.",
+      "**Penetration:** alpha is stopped by paper (range about 5 cm in air); beta by a few mm of aluminium; gamma needs several cm of lead. **Ionising power:** alpha is the strongest and gamma the weakest. **Deflection:** alpha and beta are deflected in opposite directions by electric and magnetic fields; **gamma is not deflected**.",
+      "**Decay equations:** alpha decay: A decreases by 4 and Z by 2. Beta decay: Z increases by 1; A does not change. **Example:** ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He.",
+      "**Half-life (t½)** is the time for half of the radioactive nuclei in a sample to decay. The **activity** (disintegrations per second, **becquerel Bq**) halves in each half-life. **A = A₀(½)ⁿ**, where n = t ÷ t½.",
+      "**Example:** a source of activity 800 Bq has a half-life of 3 days. After 9 days, n = 3 and A = 800 ÷ 8 = **100 Bq**. The **decay constant** λ = 0.693 ÷ t½; A = λN.",
+      "**Uses:** carbon-14 dating; cobalt-60 in cancer treatment; thickness gauges; smoke detectors (americium-241, alpha); tracers in medicine; sterilising food. **Safety:** use tongs and lead containers; limit exposure."
+     ],
+     "keyPoints": [
+      "A = A₀ (½)ⁿ with n = t ÷ t½.",
+      "Alpha: stopped by paper. Gamma: not deflected."
+     ],
+     "exercises": [
+      {
+       "prompt": "A radioactive source has a half-life of 2 hours. The fraction left after 6 hours is",
+       "options": [
+        "1/6",
+        "1/4",
+        "1/8",
+        "1/2"
+       ],
+       "correctIndex": 2,
+       "explanation": "n = 3 and (½)³ = 1/8."
+      },
+      {
+       "prompt": "Which radiation is not deflected by a magnetic field?",
+       "options": [
+        "Gamma rays",
+        "Alpha particles",
+        "Beta particles",
+        "Cathode rays"
+       ],
+       "correctIndex": 0,
+       "explanation": "It has no charge."
+      },
+      {
+       "prompt": "After an alpha particle is emitted, the mass number of the nucleus decreases by",
+       "options": [
+        "2",
+        "4",
+        "1",
+        "0"
+       ],
+       "correctIndex": 1,
+       "explanation": "An alpha particle is ⁴₂He."
+      },
+      {
+       "prompt": "The unit of activity of a radioactive source is the",
+       "options": [
+        "coulomb",
+        "curie only",
+        "joule",
+        "becquerel"
+       ],
+       "correctIndex": 3,
+       "explanation": "1 Bq = 1 disintegration per second."
+      }
+     ]
+    },
+    {
+     "id": "nuclear",
+     "title": "Nuclear energy and detectors",
+     "body": [
+      "**Mass–energy equivalence:** **E = mc²** (c = 3 × 10⁸ m s⁻¹). The **mass defect** is the difference between the mass of the separate nucleons and the mass of the nucleus; it is converted to the **binding energy** that holds the nucleus together.",
+      "**Example:** a mass defect of 0.001 kg gives E = 0.001 × 9 × 10¹⁶ = **9 × 10¹³ J**. A mass of 1 atomic mass unit (u) is equivalent to 931 MeV.",
+      "**Nuclear fission:** a heavy nucleus (uranium-235) splits after capturing a **neutron**, into two smaller nuclei, **2 or 3 more neutrons** and a great deal of energy: this starts a **chain reaction**. In a **reactor** the reaction is controlled by **control rods** (boron or cadmium, which absorb neutrons) and a **moderator** (graphite or heavy water, which slows the neutrons), with a coolant taking away the heat. The **atomic bomb** is an uncontrolled chain reaction.",
+      "**Nuclear fusion:** light nuclei (hydrogen isotopes) join to form helium, releasing energy: the **energy source of the sun and stars**, and the hydrogen bomb. It needs a very high temperature (millions of degrees) to overcome the repulsion between nuclei.",
+      "**Detectors:** the **Geiger–Müller tube** (the radiation ionises the gas in the tube and gives a pulse that is counted: a clicking sound); the **cloud chamber** (tracks of condensed vapour: alpha tracks are thick and straight, beta thin and wavy); the **spark counter**; and the **scintillation counter**; **photographic film** (film badges).",
+      "**Effects and uses of radioisotopes:** see the Chemistry lesson on Nuclear Chemistry for medical and dating uses. **Hazards:** burns, cancer and genetic damage; dispose of nuclear waste safely."
+     ],
+     "keyPoints": [
+      "E = mc². Fission: heavy nucleus splits. Fusion: light nuclei join.",
+      "Reactor: control rods absorb neutrons, the moderator slows them."
+     ],
+     "exercises": [
+      {
+       "prompt": "The energy of the sun is produced by",
+       "options": [
+        "nuclear fusion",
+        "nuclear fission",
+        "chemical burning",
+        "radioactive decay"
+       ],
+       "correctIndex": 0,
+       "explanation": "Hydrogen nuclei fuse to form helium."
+      },
+      {
+       "prompt": "In a nuclear reactor, the control rods are used to",
+       "options": [
+        "slow down neutrons",
+        "produce neutrons",
+        "absorb neutrons",
+        "cool the core"
+       ],
+       "correctIndex": 2,
+       "explanation": "Cadmium or boron rods control the rate of the chain reaction."
+      },
+      {
+       "prompt": "A detector which shows the tracks of ionising particles is the",
+       "options": [
+        "galvanometer",
+        "voltmeter",
+        "thermocouple",
+        "cloud chamber"
+       ],
+       "correctIndex": 3,
+       "explanation": "Vapour condenses on the ions along the path."
+      },
+      {
+       "prompt": "The energy released when a mass of 2 × 10⁻³⁰ kg is destroyed is (c = 3 × 10⁸ m s⁻¹)",
+       "options": [
+        "6 × 10⁻²² J",
+        "1.8 × 10⁻¹³ J",
+        "1.8 × 10⁻¹⁴ J",
+        "6 × 10⁻³⁸ J"
+       ],
+       "correctIndex": 1,
+       "explanation": "E = mc² = 2 × 10⁻³⁰ × 9 × 10¹⁶."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phy-electronics",
+   "intro": "Electronics uses semiconductors to control current. JAMB asks about n-type and p-type materials, diodes and rectification, transistors and logic gates.",
+   "keyFormula": "Diode: current in one direction only.   Transistor: a switch or an amplifier",
+   "sections": [
+    {
+     "id": "semi",
+     "title": "Semiconductors, diodes and transistors",
+     "body": [
+      "**Semiconductors** (silicon and germanium) have a conductivity between that of a conductor and an insulator. **Their resistance falls as temperature rises**, unlike metals. **Doping** adds impurity atoms: **n-type** (silicon with a group 5 impurity such as phosphorus gives **extra free electrons**; the majority carriers are electrons) and **p-type** (a group 3 impurity such as boron gives **holes**, the majority carriers are positive holes).",
+      "**The p–n junction diode** allows current in **one direction only**. **Forward bias:** the p-side is joined to the positive terminal, and the diode conducts (after about 0.6 V for silicon). **Reverse bias:** it does not conduct (a very small leakage current).",
+      "**Rectification:** a diode changes a.c. to d.c. **Half-wave rectification** uses one diode; **full-wave** uses a bridge of four diodes (or two). A **smoothing capacitor** across the load reduces the ripple. **Other devices:** the **light-emitting diode (LED)** gives out light; the **Zener diode** keeps a steady voltage; the **photodiode** responds to light; the **thermistor** has a resistance that falls as the temperature rises; the **light-dependent resistor (LDR)** has a resistance that falls as the light intensity rises.",
+      "**The transistor** has three terminals: **base, collector and emitter** (an n-p-n or a p-n-p type). It works as a **switch** (a small base current turns on a large collector current) or an **amplifier**. The current gain = collector current ÷ base current: **I_C = βI_B**, and I_E = I_B + I_C.",
+      "**Advantages of transistors over valves:** small, cheap, no warming-up time, little heat, long life and low voltage.",
+      "**Integrated circuits (ICs)** put thousands of components on one silicon chip."
+     ],
+     "keyPoints": [
+      "n-type: electrons. p-type: holes.",
+      "A diode conducts only when forward-biased."
+     ],
+     "exercises": [
+      {
+       "prompt": "In an n-type semiconductor, the majority charge carriers are",
+       "options": [
+        "holes",
+        "protons",
+        "electrons",
+        "neutrons"
+       ],
+       "correctIndex": 2,
+       "explanation": "The donor atoms supply extra free electrons."
+      },
+      {
+       "prompt": "A diode is used in a circuit to",
+       "options": [
+        "change a.c. to d.c.",
+        "amplify a.c.",
+        "increase voltage",
+        "store charge"
+       ],
+       "correctIndex": 0,
+       "explanation": "It conducts in one direction only (rectification)."
+      },
+      {
+       "prompt": "The three terminals of a transistor are the",
+       "options": [
+        "anode, cathode and grid",
+        "base, collector and emitter",
+        "source, sink and gate",
+        "drain, base and anode"
+       ],
+       "correctIndex": 1,
+       "explanation": "These are the names of the three regions."
+      },
+      {
+       "prompt": "As the temperature rises, the resistance of a semiconductor",
+       "options": [
+        "increases",
+        "stays the same",
+        "becomes infinite",
+        "decreases"
+       ],
+       "correctIndex": 3,
+       "explanation": "More charge carriers are freed."
+      }
+     ]
+    },
+    {
+     "id": "logic",
+     "title": "Logic gates",
+     "body": [
+      "**Logic gates** work with two states: 1 (high, on, true) and 0 (low, off, false). The **truth tables** are:",
+      "| A | B | AND | OR | NAND | NOR |",
+      "| 0 | 0 | 0 | 0 | 1 | 1 |",
+      "| 0 | 1 | 0 | 1 | 1 | 0 |",
+      "| 1 | 0 | 0 | 1 | 1 | 0 |",
+      "| 1 | 1 | 1 | 1 | 0 | 0 |",
+      "**NOT (inverter):** the output is the opposite of the input: 0 → 1 and 1 → 0.",
+      "**AND:** the output is 1 only if **both** inputs are 1. **OR:** the output is 1 if **at least one** input is 1. **NAND** is AND followed by NOT. **NOR** is OR followed by NOT. **XOR:** the output is 1 if the inputs are **different**.",
+      "**NAND and NOR** are **universal gates**: any other gate can be built from them. A NAND gate with its inputs joined together is a NOT gate.",
+      "**Example:** a burglar alarm that sounds if the door is opened (A = 1) AND the system is switched on (B = 1) uses an AND gate. **Boolean algebra:** AND is written A·B, OR is A + B, and NOT is Ā.",
+      "**Binary numbers:** 1011₂ = 8 + 0 + 2 + 1 = 11."
+     ],
+     "keyPoints": [
+      "AND: both inputs 1. OR: at least one. NAND and NOR are the opposites.",
+      "A NAND gate with joined inputs is a NOT gate."
+     ],
+     "exercises": [
+      {
+       "prompt": "A two-input gate gives an output of 1 only when both inputs are 1. The gate is",
+       "options": [
+        "AND",
+        "OR",
+        "NAND",
+        "NOR"
+       ],
+       "correctIndex": 0,
+       "explanation": "This is the AND truth table."
+      },
+      {
+       "prompt": "The output of a NOR gate with inputs 0 and 0 is",
+       "options": [
+        "0",
+        "undefined",
+        "1",
+        "0 and 1"
+       ],
+       "correctIndex": 2,
+       "explanation": "NOR is the opposite of OR, and OR gives 0."
+      },
+      {
+       "prompt": "A NOT gate with an input of 1 gives an output of",
+       "options": [
+        "1",
+        "2",
+        "10",
+        "0"
+       ],
+       "correctIndex": 3,
+       "explanation": "It inverts its input."
+      },
+      {
+       "prompt": "Which gate gives an output of 0 only when both inputs are 1?",
+       "options": [
+        "AND",
+        "NAND",
+        "OR",
+        "NOR"
+       ],
+       "correctIndex": 1,
+       "explanation": "NAND is AND followed by NOT."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

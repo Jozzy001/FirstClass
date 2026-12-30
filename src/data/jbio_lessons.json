@@ -1,0 +1,3125 @@
+{
+ "courseCode": "JBIO",
+ "topics": [
+  {
+   "id": "bio-intro",
+   "intro": "Biology is the study of living things. This first topic gives you the vocabulary for everything else: what makes something alive, how living things are organised, and the main branches of the subject. JAMB asks these questions directly, and they are easy marks.",
+   "keyFormula": "Seven life processes: Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion, Nutrition (MRS GREN)",
+   "sections": [
+    {
+     "id": "living",
+     "title": "Characteristics of living things",
+     "body": [
+      "All living things carry out seven life processes. The memory aid is **MRS GREN**: **M**ovement, **R**espiration, **S**ensitivity (response to stimuli), **G**rowth, **R**eproduction, **E**xcretion and **N**utrition.",
+      "| Process | What it means |",
+      "| Movement | change of position or of part of the body (plants move parts, for example leaves towards light) |",
+      "| Respiration | release of energy from food |",
+      "| Sensitivity | detecting and responding to changes (stimuli) |",
+      "| Growth | permanent increase in size and mass |",
+      "| Reproduction | producing new individuals of the same kind |",
+      "| Excretion | removing the waste products of metabolism |",
+      "| Nutrition | taking in food for energy, growth and repair |",
+      "**Living and non-living:** a car moves and uses fuel, but it does not grow, reproduce or respond on its own, so it is not alive. A seed that is not germinating is alive but **dormant**. Viruses are borderline: they reproduce only inside host cells.",
+      "**Excretion is not egestion.** Excretion removes waste made inside cells (carbon dioxide, urea). Egestion removes undigested food (faeces) that never entered the cells."
+     ],
+     "keyPoints": [
+      "MRS GREN: seven characteristics of life.",
+      "Excretion = waste made by cells. Egestion = undigested food."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which of these is a characteristic of all living things?",
+       "options": [
+        "Reproduction",
+        "Flying",
+        "Making sound",
+        "Having a backbone"
+       ],
+       "correctIndex": 0,
+       "explanation": "Reproduction is one of the seven life processes. The other options apply to only some organisms."
+      },
+      {
+       "prompt": "The removal of the waste products of metabolism from the body is called",
+       "options": [
+        "egestion",
+        "digestion",
+        "excretion",
+        "secretion"
+       ],
+       "correctIndex": 2,
+       "explanation": "Excretion removes waste made in the cells. Egestion removes undigested food."
+      },
+      {
+       "prompt": "Which of these is NOT a feature of living things?",
+       "options": [
+        "Growth",
+        "Respiration",
+        "Sensitivity",
+        "Rusting"
+       ],
+       "correctIndex": 3,
+       "explanation": "Rusting is a chemical change in iron, not a life process."
+      }
+     ]
+    },
+    {
+     "id": "organisation",
+     "title": "Levels of organisation and branches of biology",
+     "body": [
+      "**Levels of organisation**, from smallest to largest: cell → tissue → organ → organ system → organism → population → community → ecosystem → biosphere.",
+      "A tissue is a group of similar cells doing the same job (muscle tissue). An organ is a group of tissues working together (the heart). A system is a group of organs (the circulatory system).",
+      "**Branches of biology:** botany (plants), zoology (animals), ecology (organisms and their environment), genetics (heredity), physiology (functions of organs), anatomy (structure), cytology (cells), taxonomy (classification), entomology (insects), microbiology (microorganisms), parasitology (parasites).",
+      "**Microscope:** total magnification = eyepiece lens magnification × objective lens magnification. An eyepiece of ×10 with an objective of ×40 gives ×400."
+     ],
+     "keyPoints": [
+      "cell → tissue → organ → system → organism.",
+      "Magnification = eyepiece × objective."
+     ],
+     "exercises": [
+      {
+       "prompt": "The study of heredity is called",
+       "options": [
+        "ecology",
+        "genetics",
+        "taxonomy",
+        "physiology"
+       ],
+       "correctIndex": 1,
+       "explanation": "Genetics deals with how characteristics are passed from parents to offspring."
+      },
+      {
+       "prompt": "A group of similar cells that carry out the same function is a",
+       "options": [
+        "organ",
+        "system",
+        "tissue",
+        "organelle"
+       ],
+       "correctIndex": 2,
+       "explanation": "A tissue is made of similar cells. Several tissues make an organ."
+      },
+      {
+       "prompt": "An eyepiece lens of ×10 and an objective lens of ×40 give a total magnification of",
+       "options": [
+        "×400",
+        "×50",
+        "×4",
+        "×40"
+       ],
+       "correctIndex": 0,
+       "explanation": "10 × 40 = 400."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-classification",
+   "intro": "Classification arranges living things into groups according to their similarities. It is the largest topic in the JAMB Biology paper, with questions on the kingdoms, the plant and animal groups, and the features that separate them. A good set of tables is the best way to learn it.",
+   "keyFormula": "Kingdom → Phylum → Class → Order → Family → Genus → Species",
+   "sections": [
+    {
+     "id": "system",
+     "title": "The system of classification",
+     "body": [
+      "**Taxa from largest to smallest:** Kingdom, Phylum, Class, Order, Family, Genus, Species. A memory aid: “King Philip Came Over For Good Soup”. A **species** is a group of organisms that can breed together to produce fertile offspring.",
+      "**Binomial nomenclature** (two-name system, introduced by Carolus Linnaeus): the first name is the **genus** with a capital letter, the second is the **species** with a small letter. It is written in italics or underlined: Homo sapiens. Man is Homo sapiens, the maize plant is Zea mays and the housefly is Musca domestica.",
+      "**The five kingdoms:** Monera (bacteria, with no true nucleus), Protista (single-celled organisms such as Amoeba and Paramecium), Fungi (mushrooms, yeast, moulds), Plantae (plants) and Animalia (animals).",
+      "**Viruses** are not placed in any of the five kingdoms. They are non-cellular, have no cytoplasm or organelles, and can reproduce only inside a living host cell."
+     ],
+     "keyPoints": [
+      "Species is the smallest group. Kingdom is the largest.",
+      "Binomial name: Genus (capital) species (small letter)."
+     ],
+     "exercises": [
+      {
+       "prompt": "The correct binomial name of man is",
+       "options": [
+        "homo Sapiens",
+        "Homo sapiens",
+        "Homo Sapiens",
+        "homo sapiens"
+       ],
+       "correctIndex": 1,
+       "explanation": "The genus starts with a capital letter and the species with a small letter."
+      },
+      {
+       "prompt": "Which of these is the smallest unit of classification?",
+       "options": [
+        "Genus",
+        "Family",
+        "Order",
+        "Species"
+       ],
+       "correctIndex": 3,
+       "explanation": "The order is Kingdom, Phylum, Class, Order, Family, Genus, Species."
+      },
+      {
+       "prompt": "Which of these organisms is placed in the kingdom Fungi?",
+       "options": [
+        "Mushroom",
+        "Amoeba",
+        "Moss",
+        "Bacterium"
+       ],
+       "correctIndex": 0,
+       "explanation": "Mushrooms are fungi. Amoeba is a protist and a bacterium belongs to Monera."
+      }
+     ]
+    },
+    {
+     "id": "plants",
+     "title": "Classification of plants",
+     "body": [
+      "| Group | Examples | Key features |",
+      "| Bryophytes | mosses, liverworts | no true roots, stems or leaves; no vascular tissue; need water to reproduce |",
+      "| Pteridophytes | ferns | true roots, stems and leaves; vascular tissue; reproduce by spores |",
+      "| Gymnosperms | pine, cycad | seeds are naked (in cones); no flowers or fruits |",
+      "| Angiosperms | maize, mango, bean | flowering plants; seeds enclosed in fruits |",
+      "**Angiosperms** divide into **monocotyledons** and **dicotyledons**.",
+      "| Feature | Monocot (maize, grass) | Dicot (bean, mango) |",
+      "| Seed leaves (cotyledons) | one | two |",
+      "| Leaf veins | parallel | net-like (reticulate) |",
+      "| Root system | fibrous | tap root |",
+      "| Vascular bundles in the stem | scattered | in a ring |",
+      "| Flower parts | in threes | in fours or fives |"
+     ],
+     "keyPoints": [
+      "Moss: no vascular tissue. Fern: spores. Pine: naked seeds. Mango: seeds in fruits.",
+      "Monocot: one cotyledon, parallel veins. Dicot: two, net veins."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which of these plants reproduces by spores and has true roots, stems and leaves?",
+       "options": [
+        "Moss",
+        "Pine",
+        "Fern",
+        "Maize"
+       ],
+       "correctIndex": 2,
+       "explanation": "Ferns are pteridophytes. Mosses have no true roots, and pine and maize reproduce by seeds."
+      },
+      {
+       "prompt": "A plant with seeds in cones and no flowers belongs to the",
+       "options": [
+        "angiosperms",
+        "bryophytes",
+        "pteridophytes",
+        "gymnosperms"
+       ],
+       "correctIndex": 3,
+       "explanation": "Gymnosperms have naked seeds in cones."
+      },
+      {
+       "prompt": "Which feature belongs to a monocotyledonous plant?",
+       "options": [
+        "Two cotyledons",
+        "Parallel leaf veins",
+        "Tap root system",
+        "Vascular bundles in a ring"
+       ],
+       "correctIndex": 1,
+       "explanation": "Monocots have parallel veins. The other three features belong to dicots."
+      },
+      {
+       "prompt": "Which of these is a dicotyledonous plant?",
+       "options": [
+        "Maize",
+        "Rice",
+        "Bean",
+        "Sugar cane"
+       ],
+       "correctIndex": 2,
+       "explanation": "Beans have two cotyledons. Maize, rice and sugar cane are monocots."
+      }
+     ]
+    },
+    {
+     "id": "animals",
+     "title": "Classification of animals",
+     "body": [
+      "**Invertebrates** have no backbone. The biggest group is the **Arthropoda**: jointed legs, a hard exoskeleton of chitin, and a segmented body.",
+      "| Arthropod class | Legs | Body parts | Examples |",
+      "| Insecta | 6 | head, thorax, abdomen | housefly, mosquito, bee, cockroach |",
+      "| Arachnida | 8 | cephalothorax, abdomen | spider, scorpion, tick |",
+      "| Crustacea | 10 or more | cephalothorax, abdomen | crab, prawn, lobster |",
+      "| Myriapoda | many | head and long body | millipede, centipede |",
+      "Other invertebrates: **Annelida** (segmented worms such as the earthworm), **Mollusca** (soft body, often a shell: snail, oyster), **Nematoda** (roundworms), **Platyhelminthes** (flatworms such as the tapeworm), **Coelenterata** (hydra, jellyfish) and **Porifera** (sponges).",
+      "**Vertebrates** have a backbone. There are five classes.",
+      "| Class | Body covering | Temperature | Reproduction and breathing | Examples |",
+      "| Pisces (fish) | scales | cold-blooded | lay eggs in water; gills | tilapia, catfish |",
+      "| Amphibia | moist skin | cold-blooded | eggs in water; gills then lungs and skin | frog, toad |",
+      "| Reptilia | dry scales | cold-blooded | eggs on land; lungs | lizard, snake, crocodile |",
+      "| Aves (birds) | feathers | warm-blooded | hard-shelled eggs; lungs | fowl, eagle |",
+      "| Mammalia | hair or fur | warm-blooded | live young, milk from mammary glands; lungs | man, dog, bat, whale |"
+     ],
+     "keyPoints": [
+      "Insects have 6 legs and 3 body parts. Spiders have 8 legs.",
+      "Mammals: hair, mammary glands, live young (the platypus lays eggs)."
+     ],
+     "exercises": [
+      {
+       "prompt": "An animal with six legs and a body divided into head, thorax and abdomen belongs to the class",
+       "options": [
+        "Insecta",
+        "Arachnida",
+        "Crustacea",
+        "Myriapoda"
+       ],
+       "correctIndex": 0,
+       "explanation": "Six legs and three body parts are the features of insects."
+      },
+      {
+       "prompt": "Which of these is an arachnid?",
+       "options": [
+        "Crab",
+        "Scorpion",
+        "Millipede",
+        "Cockroach"
+       ],
+       "correctIndex": 1,
+       "explanation": "Arachnids have eight legs. A scorpion is one; a crab is a crustacean."
+      },
+      {
+       "prompt": "Which group of vertebrates has a moist skin and spends part of its life in water and part on land?",
+       "options": [
+        "Reptilia",
+        "Aves",
+        "Pisces",
+        "Amphibia"
+       ],
+       "correctIndex": 3,
+       "explanation": "Amphibians such as frogs have a larval stage in water."
+      },
+      {
+       "prompt": "Animals with hair and mammary glands belong to the class",
+       "options": [
+        "Mammalia",
+        "Aves",
+        "Reptilia",
+        "Amphibia"
+       ],
+       "correctIndex": 0,
+       "explanation": "Hair and mammary glands (which produce milk) are the key features of mammals."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-cell",
+   "intro": "The cell is the basic unit of life. JAMB asks you to name the parts of a cell, state what each does, and compare plant and animal cells. The tables in this lesson cover almost every question on the topic.",
+   "keyFormula": "Cell membrane controls entry and exit. Nucleus controls the cell. Mitochondria release energy. Chloroplasts make food.",
+   "sections": [
+    {
+     "id": "organelles",
+     "title": "Cell structures and their functions",
+     "body": [
+      "| Structure | Function |",
+      "| Cell membrane | controls what enters and leaves; it is partially (selectively) permeable |",
+      "| Cytoplasm | jelly-like fluid where many chemical reactions take place |",
+      "| Nucleus | contains the chromosomes (DNA) and controls all the activities of the cell |",
+      "| Mitochondria | respiration: they release energy in the form of ATP |",
+      "| Ribosomes | make proteins |",
+      "| Endoplasmic reticulum | transports materials within the cell (rough ER has ribosomes) |",
+      "| Golgi apparatus | packages and secretes substances |",
+      "| Lysosomes | contain digestive enzymes that break down old cell parts |",
+      "| Vacuole | stores water, salts and sugars (large and central in plant cells) |",
+      "| Chloroplasts | contain chlorophyll for photosynthesis (plants only) |",
+      "| Cell wall | made of cellulose; gives shape and support (plants only) |",
+      "**The mitochondria are called the “powerhouses” of the cell** because they release energy. The nucleus is the control centre.",
+      "**Specialised cells:** red blood cells (no nucleus, carry oxygen), root hair cells (large surface area to absorb water), nerve cells (long, carry impulses), sperm cells (tail for swimming) and palisade cells (many chloroplasts)."
+     ],
+     "keyPoints": [
+      "Mitochondria = energy. Ribosomes = protein. Nucleus = control. Chloroplast = food.",
+      "Cell wall and chloroplasts: plants only."
+     ],
+     "exercises": [
+      {
+       "prompt": "The organelle responsible for the release of energy in a cell is the",
+       "options": [
+        "ribosome",
+        "nucleus",
+        "mitochondrion",
+        "Golgi apparatus"
+       ],
+       "correctIndex": 2,
+       "explanation": "Mitochondria carry out aerobic respiration."
+      },
+      {
+       "prompt": "Which organelle is the site of protein synthesis?",
+       "options": [
+        "Lysosome",
+        "Vacuole",
+        "Mitochondrion",
+        "Ribosome"
+       ],
+       "correctIndex": 3,
+       "explanation": "Ribosomes assemble amino acids into proteins."
+      },
+      {
+       "prompt": "The part of the cell that controls the passage of substances in and out is the",
+       "options": [
+        "cell wall",
+        "cell membrane",
+        "nucleus",
+        "cytoplasm"
+       ],
+       "correctIndex": 1,
+       "explanation": "The cell membrane is selectively permeable. The cell wall is freely permeable."
+      },
+      {
+       "prompt": "Which of these is found in plant cells but not in animal cells?",
+       "options": [
+        "Mitochondrion",
+        "Nucleus",
+        "Chloroplast",
+        "Ribosome"
+       ],
+       "correctIndex": 2,
+       "explanation": "Chloroplasts (and the cell wall) are found only in plant cells."
+      }
+     ],
+     "figure": {
+      "file": "jbio-cells.svg",
+      "alt": "A plant cell and an animal cell side by side, with the nucleus, mitochondria and membrane labelled in both, and the cell wall, chloroplasts and large vacuole labelled in the plant cell only.",
+      "caption": "Plant cells have a cell wall, chloroplasts and a large vacuole. Animal cells do not."
+     }
+    },
+    {
+     "id": "compare",
+     "title": "Plant and animal cells, and prokaryotes",
+     "body": [
+      "| Feature | Plant cell | Animal cell |",
+      "| Cell wall | present (cellulose) | absent |",
+      "| Chloroplasts | present | absent |",
+      "| Vacuole | one large central vacuole | small or none |",
+      "| Shape | fixed, regular | irregular, can change |",
+      "| Stored food | starch | glycogen |",
+      "**Prokaryotes** (bacteria) have no true nucleus. Their DNA lies free in the cytoplasm and they have no mitochondria. **Eukaryotes** (plants, animals, fungi, protists) have a true nucleus enclosed in a membrane.",
+      "**The microscope:** the light microscope shows cells and larger organelles. Its magnification is eyepiece × objective. The electron microscope has a much higher magnification and resolving power, which is why the ribosomes and the inside of mitochondria were first seen with it.",
+      "**Cell size:** the cell is measured in micrometres (µm). 1 mm = 1 000 µm."
+     ],
+     "keyPoints": [
+      "Plant cell: cell wall, chloroplasts, large vacuole, stores starch.",
+      "Bacteria: no true nucleus."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which feature distinguishes a plant cell from an animal cell?",
+       "options": [
+        "Presence of a cellulose cell wall",
+        "Presence of a nucleus",
+        "Presence of a cell membrane",
+        "Presence of cytoplasm"
+       ],
+       "correctIndex": 0,
+       "explanation": "Only plant cells have a cell wall made of cellulose."
+      },
+      {
+       "prompt": "Bacteria differ from plant cells because bacteria",
+       "options": [
+        "have chloroplasts",
+        "have no true nucleus",
+        "have a nucleus",
+        "have mitochondria"
+       ],
+       "correctIndex": 1,
+       "explanation": "Bacteria are prokaryotes: their DNA is not enclosed in a nuclear membrane."
+      },
+      {
+       "prompt": "Animals store carbohydrate as",
+       "options": [
+        "starch",
+        "cellulose",
+        "sucrose",
+        "glycogen"
+       ],
+       "correctIndex": 3,
+       "explanation": "Animals store glycogen in the liver and muscles. Plants store starch."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-cell-division",
+   "intro": "Cells divide to make a body grow, repair damage and produce gametes. JAMB tests the two types of division, mitosis and meiosis, and how they differ. This topic also covers growth and the movement of organisms.",
+   "keyFormula": "Mitosis: 1 cell → 2 identical diploid cells. Meiosis: 1 cell → 4 different haploid cells.",
+   "sections": [
+    {
+     "id": "mitosis",
+     "title": "Mitosis",
+     "body": [
+      "**Chromosomes** are thread-like structures in the nucleus that carry genes. Each species has a fixed number. Man has **46 chromosomes in 23 pairs**. A cell with the full number is **diploid** (2n). A cell with half the number is **haploid** (n).",
+      "**Mitosis** produces **two identical daughter cells** with the same number of chromosomes as the parent. It happens in body (somatic) cells and is used for **growth, repair of damaged tissue, replacement of cells, and asexual reproduction**.",
+      "**The stages** (PMAT): **P**rophase (chromosomes become visible and the nuclear membrane breaks down), **M**etaphase (chromosomes line up at the equator), **A**naphase (chromatids are pulled to opposite poles), **T**elophase (two new nuclei form and the cell divides). Before this, in **interphase**, the DNA is copied.",
+      "Result: from a cell with 46 chromosomes, mitosis gives two cells each with 46 chromosomes."
+     ],
+     "keyPoints": [
+      "Mitosis: growth and repair. Two identical diploid cells.",
+      "Stages: prophase, metaphase, anaphase, telophase."
+     ],
+     "exercises": [
+      {
+       "prompt": "Mitosis in a cell with 46 chromosomes gives daughter cells with",
+       "options": [
+        "46 chromosomes each",
+        "23 chromosomes each",
+        "92 chromosomes each",
+        "46 chromosomes in total"
+       ],
+       "correctIndex": 0,
+       "explanation": "The daughter cells are identical to the parent, so each has 46."
+      },
+      {
+       "prompt": "Which of the following is a function of mitosis?",
+       "options": [
+        "Production of gametes",
+        "Reduction of chromosome number",
+        "Repair of damaged tissues",
+        "Production of variation"
+       ],
+       "correctIndex": 2,
+       "explanation": "Mitosis produces genetically identical cells for growth and repair."
+      },
+      {
+       "prompt": "During which stage of mitosis do the chromatids move to opposite poles?",
+       "options": [
+        "Prophase",
+        "Metaphase",
+        "Telophase",
+        "Anaphase"
+       ],
+       "correctIndex": 3,
+       "explanation": "In anaphase the spindle fibres pull the chromatids apart."
+      }
+     ]
+    },
+    {
+     "id": "meiosis",
+     "title": "Meiosis and the comparison",
+     "body": [
+      "**Meiosis** is the division that makes **gametes** (sperm and egg cells) in the reproductive organs. It involves **two divisions** and gives **four daughter cells**, each with **half** the chromosome number (haploid). In man, each gamete has 23 chromosomes.",
+      "During meiosis, homologous chromosomes pair and **cross over**, exchanging pieces. This, with the random sorting of chromosomes, creates **genetic variation**.",
+      "At fertilisation, a haploid sperm (23) fuses with a haploid egg (23) to restore the diploid number (46) in the zygote.",
+      "| Feature | Mitosis | Meiosis |",
+      "| Where | body cells | reproductive organs |",
+      "| Divisions | one | two |",
+      "| Daughter cells | 2 | 4 |",
+      "| Chromosome number | stays diploid | halved (haploid) |",
+      "| Daughter cells identical? | yes | no |",
+      "| Purpose | growth and repair | gamete formation and variation |",
+      "**Movement in organisms:** **locomotion** is movement from place to place. **Tropisms** are growth movements of plants in response to a stimulus (towards the stimulus is positive): phototropism (light), geotropism (gravity), hydrotropism (water). **Taxis** is the movement of a whole organism towards or away from a stimulus."
+     ],
+     "keyPoints": [
+      "Meiosis: gametes, halves the chromosome number, 4 different cells.",
+      "Tropism: a plant’s growth response."
+     ],
+     "exercises": [
+      {
+       "prompt": "Meiosis produces cells which are",
+       "options": [
+        "diploid and identical",
+        "haploid and genetically different",
+        "haploid and identical",
+        "diploid and different"
+       ],
+       "correctIndex": 1,
+       "explanation": "Meiosis halves the chromosome number and crossing over gives variation."
+      },
+      {
+       "prompt": "How many cells are produced at the end of meiosis from one parent cell?",
+       "options": [
+        "2",
+        "1",
+        "4",
+        "8"
+       ],
+       "correctIndex": 2,
+       "explanation": "Two successive divisions give four cells."
+      },
+      {
+       "prompt": "The growth of a plant shoot towards light is called",
+       "options": [
+        "positive phototropism",
+        "negative geotropism",
+        "positive hydrotropism",
+        "taxis"
+       ],
+       "correctIndex": 0,
+       "explanation": "Growth towards light is positive phototropism."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-diffusion",
+   "intro": "Materials move in and out of cells by three processes: diffusion, osmosis and active transport. JAMB asks you to define them, tell them apart, and apply them to plant cells and red blood cells.",
+   "keyFormula": "Diffusion and osmosis: no energy, down a gradient. Active transport: uses energy, against a gradient.",
+   "sections": [
+    {
+     "id": "passive",
+     "title": "Diffusion and osmosis",
+     "body": [
+      "**Diffusion** is the movement of molecules from a region of **higher concentration** to a region of **lower concentration**, until they are evenly spread. It needs no energy. Examples: oxygen entering blood in the lungs, the smell of food spreading through a room, and carbon dioxide entering a leaf.",
+      "**Factors that increase the rate of diffusion:** a steeper concentration gradient, a higher temperature, a larger surface area and a shorter distance.",
+      "**Osmosis** is the movement of **water** molecules from a region of **high water concentration (a dilute solution)** to a region of **low water concentration (a concentrated solution)** through a **partially permeable membrane**. No energy is needed.",
+      "**Osmosis in plant cells:** in pure water, a plant cell takes in water and becomes **turgid** (swollen and firm). The turgid cells support soft plant parts. In a strong salt or sugar solution the cell loses water and the cytoplasm shrinks away from the wall: this is **plasmolysis**, and the cell is **flaccid**. Plants wilt when their cells lose turgor.",
+      "**Osmosis in animal cells:** a red blood cell placed in pure water takes in water and bursts (it has no cell wall). In a concentrated solution, it shrinks."
+     ],
+     "keyPoints": [
+      "Osmosis is the diffusion of WATER through a partially permeable membrane.",
+      "Plant cell in water: turgid. In strong solution: plasmolysed."
+     ],
+     "exercises": [
+      {
+       "prompt": "The movement of water through a partially permeable membrane from a dilute to a concentrated solution is",
+       "options": [
+        "diffusion",
+        "osmosis",
+        "active transport",
+        "transpiration"
+       ],
+       "correctIndex": 1,
+       "explanation": "That is the definition of osmosis."
+      },
+      {
+       "prompt": "A plant cell placed in a concentrated salt solution will",
+       "options": [
+        "become turgid",
+        "burst",
+        "remain unchanged",
+        "become plasmolysed"
+       ],
+       "correctIndex": 3,
+       "explanation": "Water leaves the cell by osmosis, so the cytoplasm shrinks away from the wall."
+      },
+      {
+       "prompt": "Which of these processes does NOT need energy from the cell?",
+       "options": [
+        "Diffusion",
+        "Active transport",
+        "Protein synthesis",
+        "Muscle contraction"
+       ],
+       "correctIndex": 0,
+       "explanation": "Diffusion is passive and follows the concentration gradient."
+      },
+      {
+       "prompt": "A red blood cell placed in distilled water will",
+       "options": [
+        "shrink",
+        "become turgid",
+        "burst",
+        "remain the same"
+       ],
+       "correctIndex": 2,
+       "explanation": "Water enters by osmosis. Without a cell wall, the cell bursts."
+      }
+     ]
+    },
+    {
+     "id": "active",
+     "title": "Active transport",
+     "body": [
+      "**Active transport** is the movement of substances **against a concentration gradient** (from low to high concentration) using **energy (ATP) from respiration**.",
+      "Examples: root hair cells take in mineral ions (nitrate, phosphate) from the soil when the ions are at a lower concentration than in the cell; glucose is absorbed in the intestine and the kidney; sodium ions are pumped out of nerve cells.",
+      "| Feature | Diffusion | Osmosis | Active transport |",
+      "| What moves | any molecules | water only | ions and molecules |",
+      "| Direction | high to low | high to low water concentration | low to high |",
+      "| Energy | no | no | yes (ATP) |",
+      "| Membrane needed | no | yes (partially permeable) | yes (carrier proteins) |",
+      "Because active transport needs energy, it **stops if respiration stops**, for example in a waterlogged soil with no oxygen, or when poison like cyanide is present."
+     ],
+     "keyPoints": [
+      "Active transport: against the gradient, needs ATP.",
+      "Stops when respiration stops."
+     ],
+     "exercises": [
+      {
+       "prompt": "The uptake of mineral salts by root hairs against a concentration gradient is by",
+       "options": [
+        "osmosis",
+        "diffusion",
+        "transpiration",
+        "active transport"
+       ],
+       "correctIndex": 3,
+       "explanation": "The ions move from low to high concentration, which needs energy."
+      },
+      {
+       "prompt": "Which of these is true of active transport?",
+       "options": [
+        "It moves substances down a gradient",
+        "It requires energy from respiration",
+        "It involves only water",
+        "It does not need carrier proteins"
+       ],
+       "correctIndex": 1,
+       "explanation": "Active transport uses ATP and carrier proteins."
+      },
+      {
+       "prompt": "Plants growing in a waterlogged soil absorb fewer minerals because",
+       "options": [
+        "osmosis stops",
+        "there is too much water to diffuse",
+        "there is not enough oxygen for respiration to supply energy",
+        "the root hairs become turgid"
+       ],
+       "correctIndex": 2,
+       "explanation": "Without oxygen, respiration stops and active transport has no energy."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-photosynthesis",
+   "intro": "Photosynthesis is how plants make food from carbon dioxide and water using light. It is the base of nearly every food chain. JAMB asks for the equation, the conditions, the factors that limit the rate, the tests for starch, and the roles of mineral elements.",
+   "keyFormula": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (in light, with chlorophyll)",
+   "sections": [
+    {
+     "id": "process",
+     "title": "The process of photosynthesis",
+     "body": [
+      "**Photosynthesis** is the process by which green plants make carbohydrates (glucose) from carbon dioxide and water, using light energy trapped by **chlorophyll**. Oxygen is released as a by-product.",
+      "**Equation:** 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (light energy and chlorophyll).",
+      "**Raw materials:** carbon dioxide (enters through the **stomata**) and water (absorbed by the roots and carried by the xylem). **Conditions:** light and chlorophyll. **Products:** glucose and oxygen. Glucose is changed to **starch** for storage, to sucrose for transport, and to cellulose, proteins and fats.",
+      "**Two stages:** in the **light reaction** (in the grana of the chloroplast) light splits water, releasing oxygen. In the **dark reaction** (in the stroma) carbon dioxide is turned into glucose. The dark reaction does not need light itself, but needs the products of the light reaction.",
+      "**Limiting factors:** the rate of photosynthesis is controlled by whichever of these is in shortest supply: **light intensity, carbon dioxide concentration and temperature** (with an optimum around 30 – 35 °C, above which enzymes are denatured).",
+      "**Importance:** it is the source of food for almost all life, it releases oxygen into the air, and it removes carbon dioxide."
+     ],
+     "keyPoints": [
+      "Needs light, chlorophyll, CO₂ and water. Makes glucose and oxygen.",
+      "Light, CO₂ and temperature limit the rate."
+     ],
+     "exercises": [
+      {
+       "prompt": "The gas released during photosynthesis is",
+       "options": [
+        "oxygen",
+        "carbon dioxide",
+        "nitrogen",
+        "hydrogen"
+       ],
+       "correctIndex": 0,
+       "explanation": "Oxygen is the by-product of the splitting of water."
+      },
+      {
+       "prompt": "The raw materials for photosynthesis are",
+       "options": [
+        "oxygen and water",
+        "carbon dioxide and water",
+        "glucose and oxygen",
+        "carbon dioxide and glucose"
+       ],
+       "correctIndex": 1,
+       "explanation": "Glucose and oxygen are the products."
+      },
+      {
+       "prompt": "Which part of the chloroplast is the site of the light reaction?",
+       "options": [
+        "Stroma",
+        "Nucleus",
+        "Vacuole",
+        "Grana"
+       ],
+       "correctIndex": 3,
+       "explanation": "The light reaction takes place in the grana."
+      },
+      {
+       "prompt": "Carbon dioxide enters the leaf for photosynthesis through the",
+       "options": [
+        "stomata",
+        "cuticle",
+        "xylem",
+        "epidermis"
+       ],
+       "correctIndex": 0,
+       "explanation": "Stomata are the pores in the leaf, opened by the guard cells."
+      }
+     ]
+    },
+    {
+     "id": "tests",
+     "title": "Testing for photosynthesis and mineral nutrition",
+     "body": [
+      "**Test for starch** (shows photosynthesis happened): boil the leaf in water to kill it, boil it in ethanol to remove the chlorophyll, rinse it, then add **iodine solution**. A **blue-black** colour shows starch. A leaf that was kept in the dark (destarched) stays brown.",
+      "**Experiments:** a variegated leaf stains blue-black only in the green parts (chlorophyll is needed). A leaf covered with black paper does not form starch (light is needed). A plant with soda lime (which absorbs CO₂) makes no starch (CO₂ is needed).",
+      "| Mineral | Needed for | Deficiency sign |",
+      "| Nitrogen | proteins, chlorophyll | stunted growth, pale leaves |",
+      "| Magnesium | chlorophyll | yellow leaves (chlorosis) |",
+      "| Phosphorus | roots, energy compounds | poor root growth |",
+      "| Potassium | flowers, fruits, enzymes | yellow leaf edges |",
+      "| Iron | chlorophyll formation | chlorosis in young leaves |",
+      "**Other ways of feeding:** **saprophytes** feed on dead matter (mushroom, mould). **Parasites** feed on a living host (mistletoe, dodder). Some plants such as the **pitcher plant** and **Venus flytrap** catch insects to get nitrogen, because the soil they live in is poor in nitrates. **Legumes** (beans) have **Rhizobium** bacteria in root nodules that fix nitrogen."
+     ],
+     "keyPoints": [
+      "Iodine turns blue-black with starch.",
+      "No chlorophyll, no light, no CO₂: no starch."
+     ],
+     "exercises": [
+      {
+       "prompt": "A leaf that has been kept in sunlight is boiled in water, then ethanol, then iodine is added. The colour that shows starch is",
+       "options": [
+        "red",
+        "green",
+        "blue-black",
+        "yellow"
+       ],
+       "correctIndex": 2,
+       "explanation": "Iodine turns blue-black in the presence of starch."
+      },
+      {
+       "prompt": "Why is the leaf boiled in ethanol in the starch test?",
+       "options": [
+        "To kill bacteria",
+        "To add starch",
+        "To make iodine stronger",
+        "To remove chlorophyll"
+       ],
+       "correctIndex": 3,
+       "explanation": "Chlorophyll would hide the colour change."
+      },
+      {
+       "prompt": "Lack of magnesium in the soil causes",
+       "options": [
+        "wilting",
+        "yellowing of leaves",
+        "early flowering",
+        "larger leaves"
+       ],
+       "correctIndex": 1,
+       "explanation": "Magnesium is needed to make chlorophyll, so leaves become yellow (chlorosis)."
+      },
+      {
+       "prompt": "Insectivorous plants such as the pitcher plant trap insects to obtain",
+       "options": [
+        "water",
+        "light",
+        "nitrogen",
+        "carbon"
+       ],
+       "correctIndex": 2,
+       "explanation": "They grow in soils poor in nitrates and digest the insects to get nitrogen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-animal-nutrition",
+   "intro": "Food gives energy, material for growth and repair, and protection from disease. JAMB asks about the seven food classes, the tests for each, deficiency diseases and balanced diets. The tables in this topic cover the questions.",
+   "keyFormula": "Benedict’s: sugar (brick-red). Iodine: starch (blue-black). Biuret: protein (violet). Ethanol emulsion: fat (milky). DCPIP: vitamin C.",
+   "sections": [
+    {
+     "id": "classes",
+     "title": "Food classes and food tests",
+     "body": [
+      "| Food class | Main function | Sources |",
+      "| Carbohydrates | energy | rice, yam, bread, sugar |",
+      "| Proteins | growth and repair | meat, fish, beans, eggs |",
+      "| Fats and oils | energy store, insulation | palm oil, groundnut, butter |",
+      "| Vitamins | protection, regulate body processes | fruits, vegetables |",
+      "| Mineral salts | bones, teeth, blood | milk, fish, green vegetables |",
+      "| Water | solvent, transport, regulates temperature | drinks, fruits |",
+      "| Fibre (roughage) | helps peristalsis, prevents constipation | vegetables, whole grains |",
+      "**Energy values:** fats give about 39 kJ/g, and carbohydrates and proteins about 17 kJ/g, so fats are the richest source of energy.",
+      "| Test | Reagent | Positive result |",
+      "| Reducing sugar (glucose) | Benedict’s solution, heat | blue to green to yellow to **brick-red** |",
+      "| Starch | iodine solution | **blue-black** |",
+      "| Protein | Biuret (sodium hydroxide + copper sulphate) | **violet** |",
+      "| Fat or oil | ethanol, then add water | **milky white emulsion** |",
+      "| Vitamin C | DCPIP | blue DCPIP is **decolourised** |"
+     ],
+     "keyPoints": [
+      "Benedict’s: brick-red = reducing sugar. Biuret: violet = protein.",
+      "Fats give the most energy per gram."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which food test uses iodine solution?",
+       "options": [
+        "Starch",
+        "Protein",
+        "Fat",
+        "Reducing sugar"
+       ],
+       "correctIndex": 0,
+       "explanation": "Iodine turns blue-black with starch."
+      },
+      {
+       "prompt": "A food sample was heated with Benedict’s solution and a brick-red precipitate formed. The food contains",
+       "options": [
+        "starch",
+        "a reducing sugar",
+        "protein",
+        "fat"
+       ],
+       "correctIndex": 1,
+       "explanation": "Benedict’s solution gives a brick-red precipitate with reducing sugars such as glucose."
+      },
+      {
+       "prompt": "The class of food that is the main source of materials for growth and repair is",
+       "options": [
+        "carbohydrate",
+        "fat",
+        "vitamin",
+        "protein"
+       ],
+       "correctIndex": 3,
+       "explanation": "Proteins are made of amino acids that build and repair tissues."
+      },
+      {
+       "prompt": "A violet colour in the Biuret test shows the presence of",
+       "options": [
+        "protein",
+        "starch",
+        "glucose",
+        "fat"
+       ],
+       "correctIndex": 0,
+       "explanation": "Biuret gives a violet colour with protein."
+      }
+     ]
+    },
+    {
+     "id": "deficiency",
+     "title": "Deficiency diseases and a balanced diet",
+     "body": [
+      "| Deficiency | Disease and signs |",
+      "| Protein | **kwashiorkor**: swollen belly, thin limbs, discoloured hair, in children |",
+      "| Energy and protein (all food) | **marasmus**: severe wasting, shrunken body |",
+      "| Vitamin A | night blindness, dry eyes |",
+      "| Vitamin B₁ | **beriberi**: nerve and muscle weakness |",
+      "| Vitamin C | **scurvy**: bleeding gums, slow healing |",
+      "| Vitamin D or calcium | **rickets**: soft, bent bones in children |",
+      "| Vitamin K | poor blood clotting |",
+      "| Iron | **anaemia**: tiredness, pale skin |",
+      "| Iodine | **goitre**: swelling of the thyroid gland in the neck |",
+      "**A balanced diet** has all the food classes in the correct proportions for the age, sex, activity and condition of the person. A growing child needs more protein. A pregnant woman needs more iron and calcium. A heavy labourer needs more carbohydrates.",
+      "**Malnutrition** is a diet lacking one or more food classes, or having too much of one (obesity). **Starvation** is a lack of enough food."
+     ],
+     "keyPoints": [
+      "Protein: kwashiorkor. Vit C: scurvy. Vit D: rickets. Iodine: goitre. Iron: anaemia.",
+      "Balanced diet depends on age, sex and activity."
+     ],
+     "exercises": [
+      {
+       "prompt": "Kwashiorkor is caused by a deficiency of",
+       "options": [
+        "vitamin C",
+        "iron",
+        "protein",
+        "iodine"
+       ],
+       "correctIndex": 2,
+       "explanation": "Kwashiorkor is a protein-deficiency disease of young children."
+      },
+      {
+       "prompt": "Scurvy results from lack of",
+       "options": [
+        "vitamin A",
+        "vitamin D",
+        "vitamin B",
+        "vitamin C"
+       ],
+       "correctIndex": 3,
+       "explanation": "Vitamin C is found in citrus fruits."
+      },
+      {
+       "prompt": "The disease caused by deficiency of vitamin D or calcium in children is",
+       "options": [
+        "beriberi",
+        "rickets",
+        "goitre",
+        "anaemia"
+       ],
+       "correctIndex": 1,
+       "explanation": "Without them, the bones do not harden properly and bend."
+      },
+      {
+       "prompt": "Goitre is caused by lack of",
+       "options": [
+        "iron",
+        "calcium",
+        "iodine",
+        "vitamin A"
+       ],
+       "correctIndex": 2,
+       "explanation": "The thyroid gland needs iodine to make thyroxine."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-digestion",
+   "intro": "Digestion changes large, insoluble food molecules into small, soluble ones that the blood can carry. JAMB tests the parts of the digestive system, the enzymes and where they work, and the teeth.",
+   "keyFormula": "Starch → maltose → glucose (amylase, maltase)   |   Protein → peptides → amino acids (pepsin, trypsin)   |   Fat → fatty acids + glycerol (lipase)",
+   "sections": [
+    {
+     "id": "canal",
+     "title": "The alimentary canal and the enzymes",
+     "body": [
+      "**The path of food:** mouth → oesophagus → stomach → duodenum → ileum (small intestine) → colon → rectum → anus. Food is pushed along by waves of muscle contraction called **peristalsis**.",
+      "| Place | What happens |",
+      "| Mouth | teeth chew; **salivary amylase** begins to digest starch to maltose |",
+      "| Stomach | **pepsin** begins protein digestion in acid (pH about 2); hydrochloric acid kills bacteria |",
+      "| Duodenum | receives **bile** and pancreatic juice |",
+      "| Ileum | digestion is completed; most **absorption** happens here |",
+      "| Colon | water is absorbed |",
+      "| Rectum | stores faeces |",
+      "**Enzymes** are biological catalysts made of protein. They are specific to one substance, work best at an optimum temperature and pH, and are destroyed by high temperatures.",
+      "| Enzyme | Where made | Substrate → product |",
+      "| Amylase | salivary glands, pancreas | starch → maltose |",
+      "| Maltase | small intestine | maltose → glucose |",
+      "| Pepsin | stomach | protein → peptides |",
+      "| Trypsin | pancreas | protein → peptides |",
+      "| Lipase | pancreas | fats → fatty acids and glycerol |",
+      "**Bile** is made in the **liver** and stored in the **gall bladder**. It is **not an enzyme**. It neutralises stomach acid and **emulsifies fats** (breaks them into tiny droplets) so lipase can work faster."
+     ],
+     "keyPoints": [
+      "Amylase: starch. Pepsin and trypsin: protein. Lipase: fat.",
+      "Bile is made in the liver, stored in the gall bladder, and emulsifies fat."
+     ],
+     "exercises": [
+      {
+       "prompt": "The enzyme in saliva that acts on starch is",
+       "options": [
+        "amylase",
+        "pepsin",
+        "lipase",
+        "trypsin"
+       ],
+       "correctIndex": 0,
+       "explanation": "Salivary amylase changes starch to maltose."
+      },
+      {
+       "prompt": "Bile is produced in the",
+       "options": [
+        "gall bladder",
+        "liver",
+        "pancreas",
+        "duodenum"
+       ],
+       "correctIndex": 1,
+       "explanation": "Bile is made in the liver and stored in the gall bladder."
+      },
+      {
+       "prompt": "In which part of the alimentary canal does most absorption of digested food take place?",
+       "options": [
+        "Stomach",
+        "Colon",
+        "Oesophagus",
+        "Ileum"
+       ],
+       "correctIndex": 3,
+       "explanation": "The ileum is long and has villi, giving a large surface area."
+      },
+      {
+       "prompt": "The end products of protein digestion are",
+       "options": [
+        "amino acids",
+        "fatty acids",
+        "glucose",
+        "glycerol"
+       ],
+       "correctIndex": 0,
+       "explanation": "Proteins are broken down to amino acids."
+      }
+     ]
+    },
+    {
+     "id": "teeth",
+     "title": "Teeth and absorption",
+     "body": [
+      "| Tooth | Function | Number in adult man |",
+      "| Incisors | cutting and biting | 8 |",
+      "| Canines | tearing | 4 |",
+      "| Premolars | crushing and grinding | 8 |",
+      "| Molars | grinding | 12 |",
+      "The adult dental formula is **2123 / 2123**, for a total of **32 teeth**. (Incisors, canines, premolars, molars on each half jaw.) A child has 20 milk teeth, with no premolars.",
+      "**Parts of a tooth:** the crown (above the gum), the root, **enamel** (the hardest tissue in the body), dentine, pulp cavity (nerves and blood vessels) and cement (fixes the root to the jaw).",
+      "**Dental decay** is caused by bacteria in plaque turning sugar into acid, which dissolves the enamel. Brush after meals and cut down on sugar.",
+      "**Absorption:** the ileum has finger-like **villi** with a rich blood supply and thin walls. Glucose and amino acids go into the blood capillaries. Fatty acids and glycerol go into the **lacteals** (lymph vessels). **Assimilation** is the use of the absorbed food by the cells.",
+      "**Carnivores** (lion) have large canines and cutting back teeth (carnassials). **Herbivores** (cow) have flat molars for grinding and a gap (diastema) in place of canines. Herbivores have a longer intestine because plant food is harder to digest."
+     ],
+     "keyPoints": [
+      "Dental formula 2123/2123 = 32 teeth.",
+      "Villi: a large surface area for absorption."
+     ],
+     "exercises": [
+      {
+       "prompt": "The number of teeth in a normal adult human is",
+       "options": [
+        "20",
+        "28",
+        "32",
+        "36"
+       ],
+       "correctIndex": 2,
+       "explanation": "The formula 2123/2123 gives 16 teeth in each jaw, 32 in all."
+      },
+      {
+       "prompt": "Which of these teeth is used for tearing flesh?",
+       "options": [
+        "Molar",
+        "Incisor",
+        "Premolar",
+        "Canine"
+       ],
+       "correctIndex": 3,
+       "explanation": "Canines are pointed for tearing."
+      },
+      {
+       "prompt": "The hardest part of a tooth is the",
+       "options": [
+        "dentine",
+        "enamel",
+        "pulp",
+        "cement"
+       ],
+       "correctIndex": 1,
+       "explanation": "Enamel covers the crown."
+      },
+      {
+       "prompt": "The finger-like projections in the small intestine that increase absorption are",
+       "options": [
+        "alveoli",
+        "nephrons",
+        "villi",
+        "cilia"
+       ],
+       "correctIndex": 2,
+       "explanation": "Villi greatly increase the surface area."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-transport",
+   "intro": "Large animals need a transport system to carry food, oxygen and wastes. In mammals the blood does this, pumped by the heart through blood vessels. JAMB asks about blood components, the heart, circulation and blood groups.",
+   "keyFormula": "Arteries carry blood away from the heart. Veins carry blood to the heart. Capillaries exchange materials.",
+   "sections": [
+    {
+     "id": "blood",
+     "title": "Blood and blood vessels",
+     "body": [
+      "**Blood** is a liquid tissue. About 55% is **plasma** (a yellow liquid, mostly water, carrying dissolved food, hormones, urea and carbon dioxide) and 45% is cells.",
+      "| Component | Features | Function |",
+      "| Red blood cells (erythrocytes) | biconcave disc, no nucleus, contain haemoglobin | carry oxygen as oxyhaemoglobin |",
+      "| White blood cells (leucocytes) | have a nucleus, can change shape | fight germs by engulfing them (phagocytosis) and making antibodies |",
+      "| Platelets | cell fragments | help the blood to clot |",
+      "| Plasma | liquid | transports food, hormones, wastes and heat |",
+      "Red blood cells are made in the **bone marrow** and destroyed in the **liver and spleen**. Lack of iron or haemoglobin causes **anaemia**. **Sickle cell anaemia** is an inherited condition in which the red cells are sickle-shaped.",
+      "| Vessel | Wall | Blood | Valves |",
+      "| Artery | thick, muscular, elastic | carries blood away from the heart, high pressure, usually oxygenated | none (except at the heart) |",
+      "| Vein | thin | carries blood to the heart, low pressure, usually deoxygenated | present |",
+      "| Capillary | one cell thick | exchange of materials with the tissues | none |",
+      "The **pulmonary artery** is the exception: it carries deoxygenated blood to the lungs. The **pulmonary vein** carries oxygenated blood to the heart."
+     ],
+     "keyPoints": [
+      "Red cells: oxygen. White cells: defence. Platelets: clotting.",
+      "Artery away from the heart, vein to the heart."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which blood cells are responsible for transporting oxygen?",
+       "options": [
+        "Red blood cells",
+        "White blood cells",
+        "Platelets",
+        "Lymphocytes"
+       ],
+       "correctIndex": 0,
+       "explanation": "Haemoglobin in red cells combines with oxygen."
+      },
+      {
+       "prompt": "The blood component that helps in clotting is the",
+       "options": [
+        "plasma",
+        "red blood cell",
+        "platelet",
+        "lymphocyte"
+       ],
+       "correctIndex": 2,
+       "explanation": "Platelets release substances that start clotting."
+      },
+      {
+       "prompt": "Which blood vessel has valves?",
+       "options": [
+        "Artery",
+        "Capillary",
+        "Aorta",
+        "Vein"
+       ],
+       "correctIndex": 3,
+       "explanation": "Valves in veins stop the blood from flowing backwards."
+      },
+      {
+       "prompt": "The artery that carries deoxygenated blood is the",
+       "options": [
+        "aorta",
+        "pulmonary artery",
+        "carotid artery",
+        "renal artery"
+       ],
+       "correctIndex": 1,
+       "explanation": "It carries blood from the heart to the lungs to be oxygenated."
+      }
+     ]
+    },
+    {
+     "id": "heart",
+     "title": "The heart, circulation and blood groups",
+     "body": [
+      "The mammalian heart has **four chambers**: two thin-walled **atria** (upper) that receive blood, and two thick-walled **ventricles** (lower) that pump blood out. The **left ventricle** has the thickest wall because it pumps blood around the whole body. **Valves** (the bicuspid on the left, the tricuspid on the right) stop backflow.",
+      "**Double circulation:** blood passes through the heart twice in one complete circuit. **Pulmonary circulation:** right ventricle → pulmonary artery → lungs → pulmonary vein → left atrium. **Systemic circulation:** left ventricle → aorta → body → vena cava → right atrium.",
+      "| Part | Blood it carries |",
+      "| Vena cava | deoxygenated, body to the right atrium |",
+      "| Pulmonary artery | deoxygenated, right ventricle to lungs |",
+      "| Pulmonary vein | oxygenated, lungs to left atrium |",
+      "| Aorta | oxygenated, left ventricle to body |",
+      "**Pulse:** the heart rate of a resting adult is about 70 beats a minute. Exercise raises it because muscles need more oxygen.",
+      "**Blood groups:** A, B, AB and O, decided by antigens on the red cells. **Group O** is the **universal donor** (no antigens). **Group AB** is the **universal recipient** (no antibodies). The **Rhesus factor** (Rh+ or Rh−) is another antigen. A Rh-negative mother carrying a Rh-positive baby may form antibodies that harm a later baby.",
+      "**Blood clotting:** a damaged vessel releases an enzyme that changes the soluble protein **fibrinogen** to insoluble **fibrin**. The fibrin threads trap cells to form a clot (needs calcium ions and vitamin K)."
+     ],
+     "keyPoints": [
+      "Left ventricle: thickest wall. Double circulation.",
+      "O = universal donor. AB = universal recipient."
+     ],
+     "exercises": [
+      {
+       "prompt": "The chamber of the heart with the thickest muscular wall is the",
+       "options": [
+        "right ventricle",
+        "left atrium",
+        "left ventricle",
+        "right atrium"
+       ],
+       "correctIndex": 2,
+       "explanation": "It pumps blood at high pressure to the whole body."
+      },
+      {
+       "prompt": "Blood returns from the lungs to the heart through the",
+       "options": [
+        "pulmonary vein",
+        "pulmonary artery",
+        "vena cava",
+        "aorta"
+       ],
+       "correctIndex": 0,
+       "explanation": "It empties into the left atrium."
+      },
+      {
+       "prompt": "The universal blood donor belongs to group",
+       "options": [
+        "A",
+        "O",
+        "B",
+        "AB"
+       ],
+       "correctIndex": 1,
+       "explanation": "Group O red cells have no A or B antigens."
+      },
+      {
+       "prompt": "Which protein forms the threads of a blood clot?",
+       "options": [
+        "Fibrinogen",
+        "Haemoglobin",
+        "Albumin",
+        "Fibrin"
+       ],
+       "correctIndex": 3,
+       "explanation": "Fibrinogen is changed to fibrin, which forms a net over the wound."
+      }
+     ],
+     "figure": {
+      "file": "jbio-heart.svg",
+      "alt": "A simplified heart with four chambers. The vena cava enters the right atrium, the pulmonary artery leaves the right ventricle, the pulmonary vein enters the left atrium and the aorta leaves the left ventricle. The left side is red for oxygenated blood and the right side is blue for deoxygenated blood.",
+      "caption": "The left ventricle has the thickest wall because it pumps blood around the whole body."
+     }
+    }
+   ]
+  },
+  {
+   "id": "bio-respiration",
+   "intro": "Respiration releases energy from food. Gaseous exchange is the intake of oxygen and removal of carbon dioxide. JAMB asks for the equations, the difference between aerobic and anaerobic respiration, and the breathing organs of different animals.",
+   "keyFormula": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy (aerobic)",
+   "sections": [
+    {
+     "id": "types",
+     "title": "Aerobic and anaerobic respiration",
+     "body": [
+      "**Respiration** is the release of energy from food in the cells. It is not the same as breathing. Energy is stored as **ATP**.",
+      "**Aerobic respiration** needs oxygen: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + **much energy** (2 870 kJ per mole of glucose). It takes place in the mitochondria.",
+      "**Anaerobic respiration** takes place without oxygen and releases little energy. In **yeast** (fermentation): glucose → ethanol + carbon dioxide + a little energy, used to make bread, beer and palm wine. In **muscles** during hard exercise: glucose → **lactic acid** + a little energy. The lactic acid builds up and causes cramp and tiredness. After exercise the body repays the **oxygen debt** by breathing hard.",
+      "| Feature | Aerobic | Anaerobic |",
+      "| Oxygen | needed | not needed |",
+      "| Energy released | large | small |",
+      "| Products | CO₂ and water | ethanol and CO₂ (yeast), lactic acid (muscle) |",
+      "**Test for carbon dioxide:** it turns **lime water milky**, and it turns **bicarbonate indicator** from red to yellow. Germinating seeds, a hot compost heap and exhaled air show respiration releasing carbon dioxide and heat."
+     ],
+     "keyPoints": [
+      "Aerobic: glucose + oxygen → CO₂ + water + lots of energy.",
+      "Yeast: ethanol and CO₂. Muscle: lactic acid."
+     ],
+     "exercises": [
+      {
+       "prompt": "The products of anaerobic respiration in yeast are",
+       "options": [
+        "ethanol and carbon dioxide",
+        "lactic acid and water",
+        "carbon dioxide and water",
+        "oxygen and glucose"
+       ],
+       "correctIndex": 0,
+       "explanation": "Yeast ferments glucose to alcohol and carbon dioxide."
+      },
+      {
+       "prompt": "The gas that turns lime water milky is",
+       "options": [
+        "oxygen",
+        "nitrogen",
+        "carbon dioxide",
+        "hydrogen"
+       ],
+       "correctIndex": 2,
+       "explanation": "It forms a white precipitate of calcium carbonate."
+      },
+      {
+       "prompt": "Cramps in the muscles after hard exercise are caused by build-up of",
+       "options": [
+        "ethanol",
+        "glucose",
+        "carbon dioxide",
+        "lactic acid"
+       ],
+       "correctIndex": 3,
+       "explanation": "Anaerobic respiration in muscle makes lactic acid."
+      },
+      {
+       "prompt": "In which organelle does aerobic respiration mainly take place?",
+       "options": [
+        "Ribosome",
+        "Mitochondrion",
+        "Chloroplast",
+        "Nucleus"
+       ],
+       "correctIndex": 1,
+       "explanation": "Mitochondria contain the enzymes for aerobic respiration."
+      }
+     ]
+    },
+    {
+     "id": "gas",
+     "title": "Gaseous exchange and breathing organs",
+     "body": [
+      "**Breathing in:** the diaphragm contracts and flattens, the intercostal muscles raise the ribs, so the chest volume increases and the pressure falls, and air rushes in. **Breathing out:** the diaphragm relaxes and rises, the ribs fall, the volume decreases and air is forced out.",
+      "**Path of air:** nose → pharynx → larynx → trachea → bronchi → bronchioles → alveoli. The trachea is held open by rings of cartilage. The **alveoli** are the site of gaseous exchange: they have thin walls (one cell thick), a moist surface, a rich supply of blood capillaries and a large surface area.",
+      "| Gas | Inhaled air | Exhaled air |",
+      "| Oxygen | about 21% | about 16% |",
+      "| Carbon dioxide | 0.03% | about 4% |",
+      "| Water vapour | variable | high |",
+      "| Animal | Breathing organ |",
+      "| Man and other mammals | lungs |",
+      "| Fish | gills |",
+      "| Insects (grasshopper, cockroach) | tracheae, opening through spiracles |",
+      "| Earthworm | moist skin |",
+      "| Frog (adult) | lungs, skin and mouth lining; tadpole: gills |",
+      "| Plants | stomata and lenticels |",
+      "**Smoking** harms the lungs: tar causes cancer, nicotine is addictive, and carbon monoxide combines with haemoglobin and reduces the oxygen carried."
+     ],
+     "keyPoints": [
+      "Alveoli: thin, moist, large surface area.",
+      "Fish: gills. Insects: tracheae. Earthworm: skin."
+     ],
+     "exercises": [
+      {
+       "prompt": "The organs of gaseous exchange in fish are the",
+       "options": [
+        "lungs",
+        "spiracles",
+        "gills",
+        "skin"
+       ],
+       "correctIndex": 2,
+       "explanation": "Gills have many filaments with blood vessels."
+      },
+      {
+       "prompt": "Gaseous exchange in the mammalian lung takes place in the",
+       "options": [
+        "alveoli",
+        "bronchi",
+        "trachea",
+        "bronchioles"
+       ],
+       "correctIndex": 0,
+       "explanation": "The alveoli have thin walls and a rich blood supply."
+      },
+      {
+       "prompt": "During inhalation the diaphragm",
+       "options": [
+        "relaxes and rises",
+        "contracts and flattens",
+        "remains unchanged",
+        "contracts and rises"
+       ],
+       "correctIndex": 1,
+       "explanation": "This enlarges the chest cavity and reduces the pressure."
+      },
+      {
+       "prompt": "Insects breathe through openings called",
+       "options": [
+        "stomata",
+        "lenticels",
+        "alveoli",
+        "spiracles"
+       ],
+       "correctIndex": 3,
+       "explanation": "Air goes in through the spiracles into the tracheae."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-excretion",
+   "intro": "Excretion removes the poisonous waste made by the body’s chemistry. JAMB tests the excretory organs, the structure of the kidney and nephron, and osmoregulation. The skin, lungs, liver and kidneys all excrete.",
+   "keyFormula": "Kidney: filters blood, makes urine. Urea made in the liver. Skin: sweat. Lungs: CO₂.",
+   "sections": [
+    {
+     "id": "organs",
+     "title": "Excretory organs and the kidney",
+     "body": [
+      "| Organ | What it excretes |",
+      "| Kidneys | urea, excess water and salts (as urine) |",
+      "| Lungs | carbon dioxide and water vapour |",
+      "| Skin | sweat (water, salts and a little urea) |",
+      "| Liver | bile pigments; makes urea from excess amino acids (deamination) |",
+      "**Deamination** takes place in the liver: excess amino acids lose their nitrogen part, which is turned into **urea**. The rest is used for energy.",
+      "**The urinary system:** kidney → ureter → bladder → urethra. The **kidney** has an outer **cortex**, an inner **medulla** and a **pelvis** that collects urine. The working unit is the **nephron**.",
+      "**The nephron:** (1) the **glomerulus**, a knot of capillaries inside the **Bowman’s capsule**, where **ultrafiltration** forces water, glucose, salts and urea out of the blood under pressure (proteins and blood cells stay behind). (2) The **convoluted tubules**, where **selective reabsorption** returns all the glucose and most of the water and salts to the blood. (3) The **loop of Henle** conserves water. (4) The **collecting duct** carries urine to the pelvis.",
+      "Urine contains **water, urea and salts**. It contains no glucose and no protein in a healthy person; glucose in urine shows **diabetes**."
+     ],
+     "keyPoints": [
+      "Glomerulus filters. Tubules reabsorb. Urine = water, urea, salts.",
+      "Liver makes urea (deamination)."
+     ],
+     "exercises": [
+      {
+       "prompt": "The functional unit of the kidney is the",
+       "options": [
+        "nephron",
+        "neuron",
+        "villus",
+        "alveolus"
+       ],
+       "correctIndex": 0,
+       "explanation": "Each kidney has about a million nephrons."
+      },
+      {
+       "prompt": "Urea is formed in the",
+       "options": [
+        "kidney",
+        "bladder",
+        "liver",
+        "pancreas"
+       ],
+       "correctIndex": 2,
+       "explanation": "Excess amino acids are deaminated in the liver."
+      },
+      {
+       "prompt": "Which substance is completely reabsorbed in the kidney tubules of a healthy person?",
+       "options": [
+        "Urea",
+        "Salts",
+        "Water",
+        "Glucose"
+       ],
+       "correctIndex": 3,
+       "explanation": "Glucose is reabsorbed by active transport, so it is absent from normal urine."
+      },
+      {
+       "prompt": "Ultrafiltration takes place in the",
+       "options": [
+        "loop of Henle",
+        "glomerulus",
+        "collecting duct",
+        "ureter"
+       ],
+       "correctIndex": 1,
+       "explanation": "High pressure in the glomerulus forces small molecules into the Bowman’s capsule."
+      }
+     ]
+    },
+    {
+     "id": "osmo",
+     "title": "Osmoregulation and the skin",
+     "body": [
+      "**Osmoregulation** is the control of the water and salt content of the body. When the blood is too concentrated, the pituitary releases more **ADH** (anti-diuretic hormone). The kidney tubules then reabsorb more water, and a small amount of concentrated urine is passed. When there is too much water, less ADH is released and a large amount of dilute urine is passed.",
+      "**The skin** has the epidermis, dermis, sweat glands, hair follicles and fat layer. **Sweating** removes some wastes and, as it evaporates, cools the body. In cold weather the blood vessels near the skin **constrict** (vasoconstriction) and hairs stand up to keep heat. In hot weather they **dilate** and more sweat is made. This temperature control is a form of **homeostasis**.",
+      "**Kidney failure** is treated by **dialysis** (a machine filters the blood) or a kidney transplant.",
+      "**Excretion in plants:** oxygen and carbon dioxide leave through the stomata. Other wastes are stored in the leaves and bark and fall off, or are stored as crystals, gums, resins, latex and tannins."
+     ],
+     "keyPoints": [
+      "ADH: more water reabsorbed, less urine.",
+      "Hot: vasodilation and sweat. Cold: vasoconstriction."
+     ],
+     "exercises": [
+      {
+       "prompt": "The hormone that controls the amount of water reabsorbed in the kidney is",
+       "options": [
+        "insulin",
+        "adrenaline",
+        "ADH",
+        "thyroxine"
+       ],
+       "correctIndex": 2,
+       "explanation": "Anti-diuretic hormone increases water reabsorption."
+      },
+      {
+       "prompt": "The control of water and salt level in the body is",
+       "options": [
+        "osmoregulation",
+        "respiration",
+        "excretion",
+        "digestion"
+       ],
+       "correctIndex": 0,
+       "explanation": "Osmoregulation keeps the body fluids at the right concentration."
+      },
+      {
+       "prompt": "In cold weather, the blood vessels near the skin",
+       "options": [
+        "dilate",
+        "constrict",
+        "burst",
+        "increase in number"
+       ],
+       "correctIndex": 1,
+       "explanation": "This reduces blood flow to the skin and loss of heat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-support",
+   "intro": "Support and movement are done by the skeleton and muscles. JAMB asks about the types of skeleton, the bones of the vertebral column and limbs, the joints, and how muscles produce movement.",
+   "keyFormula": "Muscles pull; they can only contract. Antagonistic pairs: biceps and triceps.",
+   "sections": [
+    {
+     "id": "skeleton",
+     "title": "Skeletons and bones",
+     "body": [
+      "**Functions of the skeleton:** support, protection of delicate organs (the skull protects the brain, the ribs protect the heart and lungs), movement, making blood cells (in bone marrow) and storing calcium.",
+      "**Types of skeleton:** an **exoskeleton** is outside the body (insects, crabs). A **hydrostatic skeleton** is fluid held under pressure (earthworm). An **endoskeleton** is inside the body (vertebrates), made of bone and cartilage. **Cartilage** is softer and more flexible than bone (it is found in the ear and nose and at the end of bones).",
+      "**The human skeleton:** the **axial skeleton** is the skull, vertebral column and rib cage. The **appendicular skeleton** is the limbs and the girdles (pectoral and pelvic).",
+      "| Region of the vertebral column | Number | Special feature |",
+      "| Cervical (neck) | 7 | atlas (first) and axis (second) allow nodding and turning |",
+      "| Thoracic (chest) | 12 | carry the ribs |",
+      "| Lumbar (loin) | 5 | large, strong |",
+      "| Sacral | 5 fused | joined to the pelvic girdle |",
+      "| Caudal (tail) | 4 fused | coccyx |",
+      "The limb bones: the **humerus** (upper arm), the **radius and ulna** (forearm), the **femur** (thigh, the longest bone), the **tibia and fibula** (shin). The **scapula** (shoulder blade) and **clavicle** (collar bone) form the pectoral girdle."
+     ],
+     "keyPoints": [
+      "Vertebrae: 7 cervical, 12 thoracic, 5 lumbar.",
+      "Femur: the longest bone. Humerus: the upper arm."
+     ],
+     "exercises": [
+      {
+       "prompt": "The longest bone in the human body is the",
+       "options": [
+        "humerus",
+        "tibia",
+        "radius",
+        "femur"
+       ],
+       "correctIndex": 3,
+       "explanation": "The femur is the thigh bone."
+      },
+      {
+       "prompt": "The first cervical vertebra is called the",
+       "options": [
+        "atlas",
+        "axis",
+        "sacrum",
+        "coccyx"
+       ],
+       "correctIndex": 0,
+       "explanation": "The atlas supports the skull and allows nodding."
+      },
+      {
+       "prompt": "The skeleton of insects is an",
+       "options": [
+        "endoskeleton",
+        "hydrostatic skeleton",
+        "exoskeleton",
+        "cartilage"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is a hard chitinous covering outside the body."
+      },
+      {
+       "prompt": "The ribs protect the",
+       "options": [
+        "brain",
+        "kidneys only",
+        "stomach",
+        "heart and lungs"
+       ],
+       "correctIndex": 3,
+       "explanation": "The rib cage encloses the thoracic organs."
+      }
+     ]
+    },
+    {
+     "id": "joints",
+     "title": "Joints and muscles",
+     "body": [
+      "A **joint** is where two bones meet. **Ball-and-socket joints** (shoulder, hip) allow movement in all directions. **Hinge joints** (elbow, knee, fingers) allow movement in one plane only. **Pivot joints** (between the atlas and axis) allow rotation. **Fixed (immovable) joints** (the skull) allow no movement.",
+      "In a movable joint, **cartilage** covers the bone ends to reduce friction, **synovial fluid** lubricates it, and **ligaments** join **bone to bone**. **Tendons** join **muscle to bone**.",
+      "**Muscles** can only **contract** (pull), so they work in pairs called **antagonistic muscles**. To bend the arm, the **biceps contracts** and the triceps relaxes. To straighten it, the **triceps contracts** and the biceps relaxes.",
+      "| Muscle type | Where | Control |",
+      "| Skeletal (striated) | attached to bones | voluntary |",
+      "| Smooth (visceral) | gut, blood vessels, bladder | involuntary |",
+      "| Cardiac | heart | involuntary, never tires |",
+      "**Common disorders:** a **sprain** is a torn ligament. A **dislocation** is a bone pulled out of its socket. **Arthritis** is inflammation of the joints."
+     ],
+     "keyPoints": [
+      "Ligament: bone to bone. Tendon: muscle to bone.",
+      "Biceps bends the arm. Triceps straightens it."
+     ],
+     "exercises": [
+      {
+       "prompt": "The structure that joins a muscle to a bone is a",
+       "options": [
+        "ligament",
+        "tendon",
+        "cartilage",
+        "joint capsule"
+       ],
+       "correctIndex": 1,
+       "explanation": "Ligaments join bone to bone."
+      },
+      {
+       "prompt": "The elbow is an example of a",
+       "options": [
+        "ball-and-socket joint",
+        "pivot joint",
+        "hinge joint",
+        "fixed joint"
+       ],
+       "correctIndex": 2,
+       "explanation": "It allows movement in one plane only."
+      },
+      {
+       "prompt": "When the biceps muscle contracts, the arm",
+       "options": [
+        "bends",
+        "straightens",
+        "rotates",
+        "remains straight"
+       ],
+       "correctIndex": 0,
+       "explanation": "The triceps relaxes at the same time."
+      },
+      {
+       "prompt": "Which type of muscle makes up the heart wall?",
+       "options": [
+        "Skeletal muscle",
+        "Cardiac muscle",
+        "Smooth muscle",
+        "Striated voluntary muscle"
+       ],
+       "correctIndex": 1,
+       "explanation": "Cardiac muscle contracts rhythmically without tiring."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-plant-reproduction",
+   "intro": "Flowering plants reproduce sexually by seeds and asexually by vegetative parts. JAMB tests the parts of a flower, pollination, fertilisation, and the different fruits and seeds.",
+   "keyFormula": "Pollination → fertilisation → ovule becomes seed, ovary becomes fruit",
+   "sections": [
+    {
+     "id": "flower",
+     "title": "The flower, pollination and fertilisation",
+     "body": [
+      "**Parts of a flower:** the **sepals** (together the calyx) protect the bud. The **petals** (the corolla) attract insects. The **stamen** is the male part: the **anther** makes pollen and the **filament** holds it up. The **carpel** (pistil) is the female part: the **stigma** receives pollen, the **style** is the stalk and the **ovary** holds the **ovules**.",
+      "**Pollination** is the transfer of pollen from the anther to the stigma. **Self-pollination** is within the same flower or plant. **Cross-pollination** is between different plants of the same species, which produces more variation.",
+      "| Feature | Insect-pollinated | Wind-pollinated |",
+      "| Petals | large, bright, scented | small, dull |",
+      "| Nectar | present | absent |",
+      "| Pollen | sticky, spiny, fewer | light, smooth, very many |",
+      "| Stigma | small, inside the flower | feathery, hangs outside |",
+      "| Anthers | inside | hang outside |",
+      "**Fertilisation:** a pollen grain lands on the stigma and grows a **pollen tube** down the style to the ovule. The male nucleus fuses with the egg cell to give a **zygote**. In flowering plants, **double fertilisation** also forms the endosperm.",
+      "**After fertilisation:** the ovule becomes the **seed**, the ovary becomes the **fruit**, and the zygote becomes the embryo (plumule, radicle, cotyledons). The petals and stamens wither."
+     ],
+     "keyPoints": [
+      "Anther = male. Stigma, style and ovary = female.",
+      "After fertilisation: ovule → seed, ovary → fruit."
+     ],
+     "exercises": [
+      {
+       "prompt": "The part of the flower that receives pollen is the",
+       "options": [
+        "anther",
+        "ovary",
+        "filament",
+        "stigma"
+       ],
+       "correctIndex": 3,
+       "explanation": "The stigma is sticky or feathery to catch pollen."
+      },
+      {
+       "prompt": "After fertilisation the ovary develops into the",
+       "options": [
+        "fruit",
+        "seed",
+        "flower",
+        "embryo"
+       ],
+       "correctIndex": 0,
+       "explanation": "The ovules develop into seeds."
+      },
+      {
+       "prompt": "Which of these is a characteristic of wind-pollinated flowers?",
+       "options": [
+        "Brightly coloured petals",
+        "Sweet scent",
+        "Feathery stigma",
+        "Sticky pollen"
+       ],
+       "correctIndex": 2,
+       "explanation": "The feathery stigma catches pollen from the air."
+      },
+      {
+       "prompt": "The transfer of pollen from an anther to the stigma of another plant of the same species is",
+       "options": [
+        "self-pollination",
+        "fertilisation",
+        "germination",
+        "cross-pollination"
+       ],
+       "correctIndex": 3,
+       "explanation": "Cross-pollination gives variation."
+      }
+     ],
+     "figure": {
+      "file": "jbio-flower.svg",
+      "alt": "A flower cut in half, showing the sepals, petals, stamens (anther and filament), and the carpel (stigma, style and ovary with ovules).",
+      "caption": "Male parts: anther and filament. Female parts: stigma, style and ovary."
+     }
+    },
+    {
+     "id": "fruits",
+     "title": "Fruits, seed dispersal and vegetative reproduction",
+     "body": [
+      "**Fruits** may be fleshy (mango, tomato, orange) or dry (groundnut, bean pod, maize grain). A **true fruit** develops from the ovary only. A **false fruit** (apple, cashew) includes other parts, such as the swollen flower stalk.",
+      "| Method of dispersal | Features | Examples |",
+      "| Wind | wings, hairs, parachutes, very light | tridax, cotton, ceiba |",
+      "| Animals (hooks) | hooks and spines | Bidens, spear grass |",
+      "| Animals (eaten) | fleshy, bright, edible | mango, tomato |",
+      "| Water | light, fibrous, waterproof | coconut |",
+      "| Explosive (mechanical) | pods dry and burst | beans, flamboyant, castor oil |",
+      "**Vegetative propagation** is asexual reproduction from parts of the parent plant, so the offspring are identical to it.",
+      "| Method | Plant |",
+      "| Rhizome | ginger, grass |",
+      "| Stem tuber | Irish potato, yam |",
+      "| Bulb | onion |",
+      "| Corm | cocoyam |",
+      "| Runner (stolon) | strawberry |",
+      "| Leaf buds | Bryophyllum |",
+      "| Stem cuttings | cassava, sugar cane |",
+      "Farmers use **grafting** and **budding** (joining a bud or stem of one plant onto another) to keep good varieties."
+     ],
+     "keyPoints": [
+      "Wind: light and winged. Animals: hooks or fleshy. Explosive: dry pods.",
+      "Vegetative propagation: identical offspring."
+     ],
+     "exercises": [
+      {
+       "prompt": "Coconut fruits are dispersed mainly by",
+       "options": [
+        "wind",
+        "water",
+        "animals",
+        "explosion"
+       ],
+       "correctIndex": 1,
+       "explanation": "The fibrous husk makes it float."
+      },
+      {
+       "prompt": "Which of these plants reproduces by rhizome?",
+       "options": [
+        "Onion",
+        "Yam",
+        "Ginger",
+        "Cocoyam"
+       ],
+       "correctIndex": 2,
+       "explanation": "Ginger has an underground horizontal stem, a rhizome."
+      },
+      {
+       "prompt": "Fruits with hooks are dispersed by",
+       "options": [
+        "animals",
+        "water",
+        "wind",
+        "explosion"
+       ],
+       "correctIndex": 0,
+       "explanation": "The hooks cling to the fur of animals."
+      },
+      {
+       "prompt": "The advantage of vegetative propagation is that",
+       "options": [
+        "it gives variation",
+        "the offspring are identical to the parent",
+        "it needs seeds",
+        "it needs pollination"
+       ],
+       "correctIndex": 1,
+       "explanation": "There is no fertilisation, so no mixing of genes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-mammal-reproduction",
+   "intro": "Mammals reproduce sexually and the young develop inside the mother. JAMB asks about the male and female reproductive systems, the menstrual cycle, pregnancy and the placenta.",
+   "keyFormula": "Sperm + egg → zygote → embryo → foetus. Placenta feeds the foetus.",
+   "sections": [
+    {
+     "id": "systems",
+     "title": "The reproductive systems",
+     "body": [
+      "**Male system:** the **testes** (in the scrotum, slightly cooler than the body) make **sperm** and the hormone **testosterone**. Sperm pass along the **sperm duct (vas deferens)**. The **prostate gland** and seminal vesicles add fluid to make **semen**. Semen leaves through the **urethra** in the penis.",
+      "**Female system:** the **ovaries** make **eggs (ova)** and the hormones **oestrogen and progesterone**. The **oviduct (fallopian tube)** carries the egg to the **uterus (womb)**, where the embryo grows. **Fertilisation** happens in the oviduct. The **cervix** is the neck of the uterus and the **vagina** receives the penis.",
+      "**Gametes:** a sperm is small, has a head with the nucleus, a middle piece full of mitochondria and a tail for swimming. An egg is much bigger, has stored food and cannot move itself. Each is **haploid**.",
+      "**Puberty:** boys develop a deep voice, beard and broad shoulders (testosterone). Girls develop breasts, wider hips and begin menstruation (oestrogen).",
+      "**The menstrual cycle** lasts about **28 days**. **Menstruation** is the loss of the lining of the uterus (days 1–5). **Ovulation**, the release of an egg from the ovary, occurs at about **day 14**. If the egg is not fertilised, the lining breaks down again."
+     ],
+     "keyPoints": [
+      "Testes: sperm. Ovary: eggs. Fertilisation: oviduct.",
+      "Menstrual cycle 28 days; ovulation about day 14."
+     ],
+     "exercises": [
+      {
+       "prompt": "Fertilisation in humans normally takes place in the",
+       "options": [
+        "uterus",
+        "ovary",
+        "vagina",
+        "oviduct"
+       ],
+       "correctIndex": 3,
+       "explanation": "The sperm meets the egg in the fallopian tube."
+      },
+      {
+       "prompt": "The male hormone produced by the testes is",
+       "options": [
+        "testosterone",
+        "oestrogen",
+        "progesterone",
+        "insulin"
+       ],
+       "correctIndex": 0,
+       "explanation": "Testosterone controls male characteristics."
+      },
+      {
+       "prompt": "The release of an egg from the ovary is called",
+       "options": [
+        "menstruation",
+        "fertilisation",
+        "ovulation",
+        "implantation"
+       ],
+       "correctIndex": 2,
+       "explanation": "It occurs about the 14th day of a 28-day cycle."
+      },
+      {
+       "prompt": "The tube that carries sperm out of the male body is the",
+       "options": [
+        "ureter",
+        "sperm duct",
+        "oviduct",
+        "urethra"
+       ],
+       "correctIndex": 3,
+       "explanation": "The urethra carries both urine and semen."
+      }
+     ]
+    },
+    {
+     "id": "pregnancy",
+     "title": "Pregnancy and birth",
+     "body": [
+      "After fertilisation, the zygote divides as it moves down the oviduct, then **implants** in the lining of the uterus. The embryo is protected by the **amnion**, which holds the **amniotic fluid** that cushions it against shock.",
+      "The **placenta** is the organ that joins the foetus to the mother. Through it **oxygen, glucose, amino acids, vitamins and antibodies** pass from the mother to the foetus, and **carbon dioxide and urea** pass the other way. The mother’s blood and the baby’s blood do not mix. The foetus is joined to the placenta by the **umbilical cord**.",
+      "Pregnancy (gestation) lasts about **40 weeks (nine months)** in humans. **Birth** (parturition) is caused by strong contractions of the uterus. After birth the baby is fed by milk made in the **mammary glands**. The hormone **prolactin** causes the production of milk.",
+      "**Twins:** **identical twins** come from one egg that splits in two, so they are of the same sex and genetically identical. **Fraternal (non-identical) twins** come from two eggs fertilised by two sperms.",
+      "**Family planning:** the condom and the diaphragm (barriers), the pill (hormones), the IUD, and abstinence. The condom also protects against sexually transmitted infections."
+     ],
+     "keyPoints": [
+      "Placenta: exchange of food and oxygen. Mother and baby blood do not mix.",
+      "Identical twins: one egg. Fraternal twins: two eggs."
+     ],
+     "exercises": [
+      {
+       "prompt": "The structure through which a foetus gets food and oxygen from its mother is the",
+       "options": [
+        "amnion",
+        "placenta",
+        "uterus",
+        "cervix"
+       ],
+       "correctIndex": 1,
+       "explanation": "The placenta lets materials diffuse between the two blood systems."
+      },
+      {
+       "prompt": "The fluid that protects the foetus from shock is the",
+       "options": [
+        "plasma",
+        "lymph",
+        "amniotic fluid",
+        "blood"
+       ],
+       "correctIndex": 2,
+       "explanation": "The amnion holds the fluid around the baby."
+      },
+      {
+       "prompt": "Identical twins are formed when",
+       "options": [
+        "one fertilised egg splits into two",
+        "two eggs are fertilised",
+        "one egg is fertilised by two sperms",
+        "two sperms fuse"
+       ],
+       "correctIndex": 0,
+       "explanation": "They have the same genes."
+      },
+      {
+       "prompt": "Which hormone stimulates milk production?",
+       "options": [
+        "Insulin",
+        "Prolactin",
+        "Testosterone",
+        "Adrenaline"
+       ],
+       "correctIndex": 1,
+       "explanation": "Prolactin is released from the pituitary after birth."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-growth",
+   "intro": "Growth is a permanent increase in size and dry mass. This topic covers growth in plants and animals, how seeds germinate, and the conditions they need. JAMB likes the conditions for germination and the epigeal and hypogeal types.",
+   "keyFormula": "Germination needs water, oxygen and a suitable temperature.",
+   "sections": [
+    {
+     "id": "germ",
+     "title": "Germination",
+     "body": [
+      "**A seed** has a seed coat (testa), a food store (the cotyledons or the endosperm) and an embryo made of the **radicle** (the future root) and the **plumule** (the future shoot).",
+      "**Conditions for germination:** **water** (to soften the testa and activate enzymes), **oxygen** (for respiration) and a **suitable temperature** (about 25–35 °C). **Light is not usually needed.** Dormant seeds do not germinate even with the right conditions until the dormancy is broken.",
+      "During germination the stored food is digested by enzymes. The **dry mass of the seed falls** at first, because food is used for respiration, then rises when the seedling can photosynthesise.",
+      "| Type | What happens | Examples |",
+      "| Epigeal | the cotyledons are carried **above** the ground by the elongating hypocotyl | bean, groundnut, cotton, castor oil |",
+      "| Hypogeal | the cotyledons stay **below** the ground; the epicotyl elongates | maize, pea, mango, oil palm, yam |",
+      "The **radicle** emerges first and grows downwards (positive geotropism), followed by the plumule growing upwards."
+     ],
+     "keyPoints": [
+      "Water, oxygen, warmth. Light not needed.",
+      "Epigeal: cotyledons above ground (bean). Hypogeal: below (maize)."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which of these is NOT necessary for the germination of seeds?",
+       "options": [
+        "Water",
+        "Oxygen",
+        "Warmth",
+        "Light"
+       ],
+       "correctIndex": 3,
+       "explanation": "Most seeds germinate in the dark."
+      },
+      {
+       "prompt": "The part of the embryo that develops into the root is the",
+       "options": [
+        "radicle",
+        "plumule",
+        "cotyledon",
+        "testa"
+       ],
+       "correctIndex": 0,
+       "explanation": "The radicle emerges first."
+      },
+      {
+       "prompt": "Which of these shows epigeal germination?",
+       "options": [
+        "Maize",
+        "Pea",
+        "Bean",
+        "Oil palm"
+       ],
+       "correctIndex": 2,
+       "explanation": "The cotyledons of the bean come above the soil."
+      },
+      {
+       "prompt": "During early germination, the dry mass of a seed",
+       "options": [
+        "increases",
+        "remains constant",
+        "doubles",
+        "decreases"
+       ],
+       "correctIndex": 3,
+       "explanation": "Food reserves are used in respiration before photosynthesis starts."
+      }
+     ]
+    },
+    {
+     "id": "growth",
+     "title": "Growth in plants and animals",
+     "body": [
+      "**Growth in plants:** takes place at regions of cell division called **meristems**. The **apical meristems** at the tips of the roots and shoots cause growth in length (**primary growth**). The **cambium** causes growth in width (**secondary growth**), which makes the thick stems of trees. Plants grow all their lives.",
+      "**Growth hormones in plants:** **auxins** control the growth of shoots, and cause the bending of shoots towards light (phototropism). Auxin collects on the shaded side, which grows faster.",
+      "**Growth in animals** is for a limited period. **Metamorphosis** is a change in body form during the life cycle. In **complete metamorphosis** (housefly, butterfly, mosquito) the stages are egg → larva → pupa → adult. In **incomplete metamorphosis** (cockroach, grasshopper) the stages are egg → nymph → adult, with no pupa.",
+      "**Ecdysis (moulting)** is when arthropods shed their exoskeleton to grow.",
+      "**Measuring growth:** height, mass, length and, most reliably for plants, **dry mass**. A graph of growth against time gives an **S-shaped (sigmoid) curve**."
+     ],
+     "keyPoints": [
+      "Cambium: growth in width. Apical meristem: growth in length.",
+      "Complete: egg, larva, pupa, adult. Incomplete: egg, nymph, adult."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which insect shows incomplete metamorphosis?",
+       "options": [
+        "Housefly",
+        "Cockroach",
+        "Butterfly",
+        "Mosquito"
+       ],
+       "correctIndex": 1,
+       "explanation": "The cockroach has a nymph and no pupa."
+      },
+      {
+       "prompt": "The tissue responsible for increase in the girth of a tree is the",
+       "options": [
+        "apical meristem",
+        "phloem",
+        "cambium",
+        "epidermis"
+       ],
+       "correctIndex": 2,
+       "explanation": "The cambium divides to add xylem and phloem."
+      },
+      {
+       "prompt": "The correct sequence of stages in complete metamorphosis is",
+       "options": [
+        "egg, larva, pupa, adult",
+        "egg, nymph, adult",
+        "egg, pupa, larva, adult",
+        "larva, egg, pupa, adult"
+       ],
+       "correctIndex": 0,
+       "explanation": "The pupa is the resting stage in which the adult forms."
+      },
+      {
+       "prompt": "Shedding of the exoskeleton in arthropods is known as",
+       "options": [
+        "metamorphosis",
+        "ecdysis",
+        "germination",
+        "excretion"
+       ],
+       "correctIndex": 1,
+       "explanation": "The animal must moult to grow."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-nervous",
+   "intro": "The nervous system detects changes and coordinates the body’s response quickly. JAMB tests the parts of the nervous system, the reflex arc, and the structure of the eye and ear.",
+   "keyFormula": "Stimulus → receptor → sensory neurone → CNS → motor neurone → effector → response",
+   "sections": [
+    {
+     "id": "nerves",
+     "title": "The nervous system and reflex action",
+     "body": [
+      "The **central nervous system (CNS)** is the **brain and spinal cord**. The **peripheral nervous system** is the nerves that link the CNS to the rest of the body. The **neurone** (nerve cell) has a cell body, dendrites and a long **axon**. Messages travel as **electrical impulses**.",
+      "| Neurone | Job |",
+      "| Sensory | carries impulses from receptors to the CNS |",
+      "| Relay (intermediate) | links neurones inside the CNS |",
+      "| Motor | carries impulses from the CNS to the effector (muscle or gland) |",
+      "**The brain:** the **cerebrum** controls thinking, memory and voluntary actions. The **cerebellum** controls balance and coordination. The **medulla oblongata** controls involuntary actions such as breathing and heartbeat. The **hypothalamus** controls body temperature.",
+      "**Reflex action** is a fast, automatic response that does not involve thinking. The path is the **reflex arc**: stimulus → receptor → sensory neurone → relay neurone in the spinal cord → motor neurone → effector. Examples: withdrawing the hand from a hot object, blinking, the knee jerk and coughing. A voluntary action, such as writing, involves the cerebrum.",
+      "The gap between two neurones is a **synapse**. A chemical transmitter crosses the gap, and the impulse then continues in one direction only."
+     ],
+     "keyPoints": [
+      "CNS = brain + spinal cord.",
+      "Reflex: automatic, fast, passes through the spinal cord."
+     ],
+     "exercises": [
+      {
+       "prompt": "The part of the brain that controls balance and coordination is the",
+       "options": [
+        "cerebellum",
+        "cerebrum",
+        "medulla oblongata",
+        "hypothalamus"
+       ],
+       "correctIndex": 0,
+       "explanation": "The cerebellum coordinates muscle movement."
+      },
+      {
+       "prompt": "The neurone that carries impulses from the spinal cord to a muscle is the",
+       "options": [
+        "sensory neurone",
+        "relay neurone",
+        "motor neurone",
+        "receptor"
+       ],
+       "correctIndex": 2,
+       "explanation": "It carries the impulses to the effector."
+      },
+      {
+       "prompt": "Which of these is a reflex action?",
+       "options": [
+        "Writing an essay",
+        "Playing football",
+        "Solving a problem",
+        "Blinking when dust enters the eye"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is fast, automatic and involuntary."
+      },
+      {
+       "prompt": "The central nervous system consists of the",
+       "options": [
+        "brain and nerves",
+        "brain and spinal cord",
+        "spinal cord and nerves",
+        "sense organs and brain"
+       ],
+       "correctIndex": 1,
+       "explanation": "Nerves outside it form the peripheral nervous system."
+      }
+     ]
+    },
+    {
+     "id": "senses",
+     "title": "The eye and the ear",
+     "body": [
+      "**The eye:** light passes through the **cornea** (which does most of the bending of light), the **aqueous humour**, the **pupil** (controlled by the **iris**), the **lens** (which fine-focuses by changing its shape) and the **vitreous humour**, to form an image on the **retina**. The retina has **rods** (dim light, no colour) and **cones** (bright light, colour). The **optic nerve** takes the impulse to the brain. The **fovea** (yellow spot) gives the sharpest vision. The point where the optic nerve leaves is the **blind spot**.",
+      "**Pupil reflex:** in bright light the iris makes the pupil **smaller**. In dim light the pupil becomes **larger**. **Accommodation:** to see near objects, the **ciliary muscles contract** and the lens becomes thicker (more curved). For distant objects the lens is thinner.",
+      "| Defect | Problem | Correction |",
+      "| Short sight (myopia) | cannot see distant objects, image forms in front of the retina | concave lens |",
+      "| Long sight (hypermetropia) | cannot see near objects, image forms behind the retina | convex lens |",
+      "| Astigmatism | uneven cornea | cylindrical lens |",
+      "| Cataract | cloudy lens | surgery |",
+      "**The ear:** has three parts. The **outer ear** (pinna and ear canal) collects sound. The **middle ear** has the eardrum and the three ear bones (**malleus, incus, stapes**), which pass vibrations on. The **inner ear** has the **cochlea** (hearing) and the **semicircular canals** (balance). The **Eustachian tube** equalises the air pressure.",
+      "**Other senses:** the skin (touch, pressure, pain, heat and cold), the tongue (taste: sweet, sour, salt, bitter) and the nose (smell)."
+     ],
+     "keyPoints": [
+      "Retina: rods and cones. Iris controls the pupil. Lens focuses.",
+      "Ear: cochlea for hearing, semicircular canals for balance."
+     ],
+     "exercises": [
+      {
+       "prompt": "The part of the eye on which the image is formed is the",
+       "options": [
+        "cornea",
+        "lens",
+        "retina",
+        "iris"
+       ],
+       "correctIndex": 2,
+       "explanation": "The retina has the light-sensitive cells."
+      },
+      {
+       "prompt": "Short sight is corrected with a",
+       "options": [
+        "concave lens",
+        "convex lens",
+        "plane mirror",
+        "cylindrical lens"
+       ],
+       "correctIndex": 0,
+       "explanation": "A concave lens spreads the light out before it enters the eye."
+      },
+      {
+       "prompt": "The part of the ear responsible for balance is the",
+       "options": [
+        "cochlea",
+        "semicircular canals",
+        "eardrum",
+        "pinna"
+       ],
+       "correctIndex": 1,
+       "explanation": "They detect movement of the head."
+      },
+      {
+       "prompt": "In bright light, the pupil of the eye",
+       "options": [
+        "becomes larger",
+        "is unchanged",
+        "closes completely",
+        "becomes smaller"
+       ],
+       "correctIndex": 3,
+       "explanation": "The circular muscles of the iris contract to protect the retina."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-hormones",
+   "intro": "Hormones are chemical messengers made by endocrine glands and carried in the blood. They act more slowly than nerves but their effects last longer. JAMB asks which gland makes which hormone, and about homeostasis.",
+   "keyFormula": "Hormone = chemical messenger from a ductless gland, carried by the blood",
+   "sections": [
+    {
+     "id": "glands",
+     "title": "The endocrine glands",
+     "body": [
+      "| Gland | Hormone | Effect |",
+      "| Pituitary (the “master gland”) | growth hormone, ADH, FSH, LH, prolactin | controls growth and other glands |",
+      "| Thyroid | **thyroxine** | controls metabolic rate; needs iodine |",
+      "| Adrenal | **adrenaline** | “fight or flight”: faster heartbeat, more glucose in the blood |",
+      "| Pancreas | **insulin** and **glucagon** | control blood sugar |",
+      "| Ovary | oestrogen, progesterone | female characteristics, menstrual cycle |",
+      "| Testis | testosterone | male characteristics |",
+      "**Endocrine glands have no ducts**; they release hormones directly into the blood. **Exocrine glands** (salivary glands, sweat glands) have ducts.",
+      "**Disorders:** too little growth hormone causes **dwarfism**. Too much causes **gigantism**. Lack of iodine makes the thyroid swell (**goitre**). Too little insulin causes **diabetes mellitus**: the blood sugar is too high and glucose appears in the urine.",
+      "| Feature | Nervous control | Hormonal control |",
+      "| Pathway | neurones | blood |",
+      "| Speed | very fast | slower |",
+      "| Duration | short | longer |"
+     ],
+     "keyPoints": [
+      "Insulin: lowers blood glucose. Adrenaline: fight or flight.",
+      "Pituitary = master gland. Thyroxine needs iodine."
+     ],
+     "exercises": [
+      {
+       "prompt": "The hormone that lowers the level of glucose in the blood is",
+       "options": [
+        "insulin",
+        "glucagon",
+        "adrenaline",
+        "thyroxine"
+       ],
+       "correctIndex": 0,
+       "explanation": "Insulin makes the liver store glucose as glycogen."
+      },
+      {
+       "prompt": "Which gland is called the master gland?",
+       "options": [
+        "Thyroid",
+        "Adrenal",
+        "Pituitary",
+        "Pancreas"
+       ],
+       "correctIndex": 2,
+       "explanation": "It controls many other endocrine glands."
+      },
+      {
+       "prompt": "The hormone that prepares the body for “fight or flight” is",
+       "options": [
+        "insulin",
+        "oestrogen",
+        "thyroxine",
+        "adrenaline"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is made by the adrenal glands."
+      },
+      {
+       "prompt": "Diabetes mellitus is caused by lack of",
+       "options": [
+        "thyroxine",
+        "insulin",
+        "adrenaline",
+        "growth hormone"
+       ],
+       "correctIndex": 1,
+       "explanation": "Without insulin, the blood sugar level stays high."
+      }
+     ]
+    },
+    {
+     "id": "homeostasis",
+     "title": "Homeostasis",
+     "body": [
+      "**Homeostasis** is the maintenance of a constant internal environment (temperature, water content, blood sugar, pH) in spite of outside changes. It works by **negative feedback**: when a level rises above normal, the body acts to bring it down, and the other way round.",
+      "**Blood sugar:** after a meal the sugar rises, and the pancreas releases **insulin**, which makes the liver turn glucose into **glycogen** and the cells take up glucose, so the level falls. When the blood sugar is low, the pancreas releases **glucagon**, which changes glycogen back to glucose.",
+      "**Body temperature (about 37 °C):** controlled by the **hypothalamus**. When it is hot: sweating and vasodilation. When it is cold: shivering, vasoconstriction and hairs standing up.",
+      "**Water balance:** ADH from the pituitary and the kidneys (see Excretion).",
+      "The **liver**, **kidneys**, **skin** and **lungs** are the organs of homeostasis."
+     ],
+     "keyPoints": [
+      "Negative feedback keeps conditions steady.",
+      "Insulin: glucose → glycogen. Glucagon: glycogen → glucose."
+     ],
+     "exercises": [
+      {
+       "prompt": "The organ that stores glucose as glycogen is the",
+       "options": [
+        "kidney",
+        "pancreas",
+        "liver",
+        "lung"
+       ],
+       "correctIndex": 2,
+       "explanation": "The liver stores glycogen and releases glucose when needed."
+      },
+      {
+       "prompt": "The part of the brain that controls body temperature is the",
+       "options": [
+        "hypothalamus",
+        "cerebellum",
+        "cerebrum",
+        "medulla"
+       ],
+       "correctIndex": 0,
+       "explanation": "It acts as the body’s thermostat."
+      },
+      {
+       "prompt": "The maintenance of a constant internal environment is",
+       "options": [
+        "metabolism",
+        "homeostasis",
+        "excretion",
+        "osmosis"
+       ],
+       "correctIndex": 1,
+       "explanation": "It involves negative feedback."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-ecology",
+   "intro": "Ecology is the study of living things and their surroundings. It is the biggest topic in the paper (around 300 questions in FOT’s bank). JAMB asks about ecosystems, food chains and webs, energy flow, nutrient cycles and the factors of the environment.",
+   "keyFormula": "Producers → primary consumers → secondary consumers → decomposers. Energy flows one way; nutrients cycle.",
+   "sections": [
+    {
+     "id": "basics",
+     "title": "Ecosystems, habitats and food chains",
+     "body": [
+      "A **habitat** is where an organism lives. A **population** is all the organisms of one species in an area. A **community** is all the populations living together. An **ecosystem** is the community together with its non-living environment. The **biosphere** is the whole part of the earth where life exists.",
+      "**Abiotic factors** are non-living: temperature, light, water, soil, wind and pH. **Biotic factors** are living: predators, competitors, parasites and food. **Edaphic factors** are those of the soil (**texture, water content, pH, humus**). **Climatic** factors include rainfall, humidity and temperature.",
+      "**Trophic levels:** **producers** (green plants) make food. **Primary consumers** (herbivores) eat plants. **Secondary consumers** (carnivores) eat herbivores. **Tertiary consumers** eat other carnivores. **Decomposers** (bacteria and fungi) break down dead matter and return minerals to the soil.",
+      "A **food chain** shows who eats whom: grass → grasshopper → toad → snake → hawk. The arrow means “is eaten by”. A **food web** is many connected food chains. A **pyramid of numbers or biomass** is wide at the bottom and narrow at the top.",
+      "Feeding types: **herbivores** (plants), **carnivores** (flesh), **omnivores** (both), **scavengers** (dead animals, such as vultures), **saprophytes** (dead matter, such as fungi) and **parasites** (live on a host)."
+     ],
+     "keyPoints": [
+      "Producers at the base. The arrow points to the eater.",
+      "Decomposers recycle minerals."
+     ],
+     "exercises": [
+      {
+       "prompt": "In a food chain the organisms at the beginning are",
+       "options": [
+        "primary consumers",
+        "decomposers",
+        "carnivores",
+        "producers"
+       ],
+       "correctIndex": 3,
+       "explanation": "Green plants make food by photosynthesis."
+      },
+      {
+       "prompt": "Which of these is an abiotic factor?",
+       "options": [
+        "Temperature",
+        "Predator",
+        "Parasite",
+        "Grass"
+       ],
+       "correctIndex": 0,
+       "explanation": "The other three are living things."
+      },
+      {
+       "prompt": "Organisms that feed on dead and decaying matter and return minerals to the soil are",
+       "options": [
+        "producers",
+        "herbivores",
+        "decomposers",
+        "predators"
+       ],
+       "correctIndex": 2,
+       "explanation": "Bacteria and fungi are decomposers."
+      },
+      {
+       "prompt": "A group of organisms of the same species living together in an area is a",
+       "options": [
+        "community",
+        "ecosystem",
+        "biosphere",
+        "population"
+       ],
+       "correctIndex": 3,
+       "explanation": "A community has several populations."
+      }
+     ]
+    },
+    {
+     "id": "energy",
+     "title": "Energy flow and nutrient cycles",
+     "body": [
+      "**The sun is the source of energy.** Only about **1%** of sunlight is trapped by plants. At each step in a food chain, only about **10%** of the energy passes to the next level. The rest is lost as heat in respiration, in movement, and in undigested parts. This is why food chains are short (rarely more than five links) and why there are fewer organisms at the top.",
+      "**Energy flows one way** (sun → plants → animals → heat). **Nutrients are recycled.**",
+      "**The carbon cycle:** plants take carbon dioxide from the air in photosynthesis. Animals and plants release it by respiration. Decomposition and the burning of fuels also release carbon dioxide. Deforestation raises the carbon dioxide level in the air.",
+      "**The nitrogen cycle:** nitrogen is 78% of the air, but most organisms cannot use it directly. **Nitrogen-fixing bacteria** (Rhizobium in legume nodules, Azotobacter in the soil) change it to nitrates. **Nitrifying bacteria** change ammonia to nitrite and then nitrate (Nitrosomonas, Nitrobacter). Plants take up nitrates and make protein, and animals eat the plants. **Decay bacteria** turn dead matter into ammonia. **Denitrifying bacteria** turn nitrates back to nitrogen gas. Lightning also fixes some nitrogen.",
+      "**The water cycle:** evaporation and transpiration → clouds (condensation) → rain → streams and rivers → the sea.",
+      "**Symbiosis:** two organisms living together. **Mutualism** both benefit (Rhizobium and legumes; lichen is an alga and a fungus). **Commensalism** one benefits and the other is unaffected. **Parasitism** one benefits and the other is harmed (tapeworm and man)."
+     ],
+     "keyPoints": [
+      "10% of energy passes up each level.",
+      "Rhizobium fixes nitrogen. Denitrifying bacteria release nitrogen gas."
+     ],
+     "exercises": [
+      {
+       "prompt": "Approximately what percentage of energy is passed from one trophic level to the next?",
+       "options": [
+        "50%",
+        "10%",
+        "90%",
+        "1%"
+       ],
+       "correctIndex": 1,
+       "explanation": "About 90% is lost, mostly as heat."
+      },
+      {
+       "prompt": "Bacteria in the root nodules of legumes help the plant by",
+       "options": [
+        "fixing carbon dioxide",
+        "making chlorophyll",
+        "fixing nitrogen",
+        "absorbing water"
+       ],
+       "correctIndex": 2,
+       "explanation": "This is mutualism."
+      },
+      {
+       "prompt": "The relationship in which both organisms benefit is",
+       "options": [
+        "mutualism",
+        "parasitism",
+        "commensalism",
+        "competition"
+       ],
+       "correctIndex": 0,
+       "explanation": "Lichen is an example."
+      },
+      {
+       "prompt": "Which gas is released when decay bacteria and fungi break down dead organisms?",
+       "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Hydrogen",
+        "Nitrogen only"
+       ],
+       "correctIndex": 1,
+       "explanation": "Decomposers respire and release carbon dioxide."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-population",
+   "intro": "Populations change in size. This topic covers how populations are measured, how organisms are adapted to different habitats, and the stages of ecological succession.",
+   "keyFormula": "Population size changes by births, deaths, immigration and emigration",
+   "sections": [
+    {
+     "id": "pop",
+     "title": "Population studies",
+     "body": [
+      "**Population density** is the number of individuals per unit area. A population grows by **birth** and **immigration** and falls by **death** and **emigration**.",
+      "**Sampling methods:** **the quadrat** (a frame, usually 1 m × 1 m, thrown at random) estimates plant populations. **The transect** (a line across a habitat) studies the changes in species along a gradient. **Capture-mark-release-recapture** estimates animal populations: population = (number first caught × number caught the second time) ÷ number of marked animals recaptured.",
+      "**Example:** 50 fish are caught, marked and released. Later 40 are caught and 10 of them are marked. Population = (50 × 40) ÷ 10 = 200.",
+      "**Population growth** follows an S-shaped curve: a slow start, a fast rise, then a levelling off at the **carrying capacity**, which is the largest population the environment can support. Limiting factors are food, space, disease, predators and competition.",
+      "**Competition** is the struggle for limited resources (food, water, light, space). **Predation:** a predator eats its prey, and predator and prey numbers rise and fall together."
+     ],
+     "keyPoints": [
+      "Capture-recapture: (first × second) ÷ marked recaptured.",
+      "Carrying capacity: the maximum the environment supports."
+     ],
+     "exercises": [
+      {
+       "prompt": "In a capture-recapture study, 30 animals were marked. In a second catch of 20 animals, 5 were marked. The estimated population is",
+       "options": [
+        "150",
+        "600",
+        "30",
+        "120"
+       ],
+       "correctIndex": 3,
+       "explanation": "(30 × 20) ÷ 5 = 120."
+      },
+      {
+       "prompt": "A quadrat is used to",
+       "options": [
+        "estimate the number of plants in an area",
+        "catch fish",
+        "measure rainfall",
+        "measure temperature"
+       ],
+       "correctIndex": 0,
+       "explanation": "The count in the quadrat is multiplied up to the whole area."
+      },
+      {
+       "prompt": "The largest population an environment can support is its",
+       "options": [
+        "density",
+        "dominance",
+        "carrying capacity",
+        "succession"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is set by food, space and other limiting factors."
+      }
+     ]
+    },
+    {
+     "id": "adapt",
+     "title": "Adaptation and succession",
+     "body": [
+      "**Adaptation** is a feature of an organism that helps it survive in its habitat.",
+      "| Habitat | Plant or animal | Adaptation |",
+      "| Desert | cactus | thick fleshy stem stores water; leaves reduced to spines; waxy cuticle; deep roots |",
+      "| Desert | camel | stores fat in the hump; can go without water; wide feet |",
+      "| Water | water lily | floating leaves with stomata on top; air spaces for buoyancy |",
+      "| Aquatic | fish | streamlined body, gills, fins, scales |",
+      "| Forest | tall trees | tall, with big leaves to reach light |",
+      "| Mangrove (swamp) | mangrove | stilt and breathing roots |",
+      "| Cold | polar bear | thick fur, fat layer, white colour |",
+      "**Succession** is the gradual change in the species of a community over time until a stable **climax community** is reached. **Primary succession** begins on bare rock or sand. The sequence: **lichens (pioneers)** → mosses → grasses → shrubs → trees (climax). **Secondary succession** begins on soil that has been disturbed, such as an abandoned farm.",
+      "**Pollution:** air pollution (carbon monoxide, sulphur dioxide) causes acid rain. Water pollution (oil spills, sewage) kills aquatic life and causes **eutrophication**, in which too many nutrients make algae grow rapidly, then die, and decay uses up the oxygen. **Conservation** protects the environment through national parks, game reserves, afforestation, and laws."
+     ],
+     "keyPoints": [
+      "Pioneers: lichens on bare rock. Climax: trees.",
+      "Eutrophication: too many nutrients, oxygen drops."
+     ],
+     "exercises": [
+      {
+       "prompt": "The pioneer organisms on a bare rock are",
+       "options": [
+        "grasses",
+        "shrubs",
+        "trees",
+        "lichens"
+       ],
+       "correctIndex": 3,
+       "explanation": "Lichens can survive without soil."
+      },
+      {
+       "prompt": "The final stable stage of a succession is the",
+       "options": [
+        "pioneer community",
+        "climax community",
+        "seral stage",
+        "sere"
+       ],
+       "correctIndex": 1,
+       "explanation": "It stays the same unless disturbed."
+      },
+      {
+       "prompt": "Which of these is an adaptation of a cactus to desert conditions?",
+       "options": [
+        "Large flat leaves",
+        "Shallow roots only",
+        "Leaves reduced to spines",
+        "Many stomata on the leaves"
+       ],
+       "correctIndex": 2,
+       "explanation": "This reduces water loss by transpiration."
+      },
+      {
+       "prompt": "The sudden growth of algae in a pond because of too many nutrients is",
+       "options": [
+        "eutrophication",
+        "succession",
+        "osmosis",
+        "pollination"
+       ],
+       "correctIndex": 0,
+       "explanation": "The decay of the algae uses up the oxygen and kills fish."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-variation",
+   "intro": "Offspring look like their parents but are not exactly the same. Variation is the differences between individuals of the same species. JAMB asks about the kinds of variation and what causes them.",
+   "keyFormula": "Variation = differences between individuals of the same species",
+   "sections": [
+    {
+     "id": "var",
+     "title": "Types and causes of variation",
+     "body": [
+      "**Continuous variation** shows a smooth range of values, for example height, mass and skin colour. Graphs of it give a **bell-shaped curve**. It is controlled by many genes and is affected by the environment.",
+      "**Discontinuous variation** shows clear-cut groups with nothing in between, for example the **blood groups (A, B, AB, O)**, the ability to roll the tongue, sex (male or female) and eye colour (brown or blue). It is controlled by one or a few genes and is little affected by the environment. It gives a bar chart.",
+      "**Causes of variation:** **genetic** causes are the mixing of genes in sexual reproduction (crossing over, random fertilisation) and **mutation**. **Environmental** causes are food, light, climate and disease. An example is a plant grown in the shade being taller and paler than one grown in the sun.",
+      "**Mutation** is a sudden change in a gene or chromosome. It may be caused by **radiation (X-rays, ultraviolet)** and certain chemicals. Most mutations are harmful, but a few are useful, and mutation is the source of new alleles. Examples: sickle-cell anaemia, albinism and Down’s syndrome (an extra chromosome 21).",
+      "**Identical twins** are used to study the effect of the environment, because their genes are the same."
+     ],
+     "keyPoints": [
+      "Continuous: height, mass. Discontinuous: blood group, sex.",
+      "Mutation: a sudden change in the genes."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which of these is an example of discontinuous variation?",
+       "options": [
+        "Height",
+        "Blood group",
+        "Body mass",
+        "Skin colour"
+       ],
+       "correctIndex": 1,
+       "explanation": "Blood groups are clear groups with nothing in between."
+      },
+      {
+       "prompt": "A sudden change in a gene is a",
+       "options": [
+        "variation",
+        "adaptation",
+        "segregation",
+        "mutation"
+       ],
+       "correctIndex": 3,
+       "explanation": "Radiation and chemicals can cause mutations."
+      },
+      {
+       "prompt": "Variation that is due to the environment includes",
+       "options": [
+        "differences in height due to diet",
+        "blood group",
+        "sex",
+        "eye colour"
+       ],
+       "correctIndex": 0,
+       "explanation": "Food affects growth, but the other three are genetic."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-heredity",
+   "intro": "Heredity is the passing of characters from parents to offspring through genes. Gregor Mendel worked out the laws by crossing pea plants. JAMB tests crosses, ratios, blood groups and sex-linked traits. Practise the Punnett squares in this lesson.",
+   "keyFormula": "Monohybrid cross F₂ ratio: 3 dominant : 1 recessive (genotypes 1 : 2 : 1)",
+   "sections": [
+    {
+     "id": "mendel",
+     "title": "Mendel’s laws and monohybrid crosses",
+     "body": [
+      "**Terms:** a **gene** is a unit of heredity. An **allele** is one form of a gene (T for tall, t for short). A **dominant** allele (capital letter) shows in the **heterozygous** state. A **recessive** allele shows only when the organism is **homozygous recessive**. The **genotype** is the genetic make-up (TT, Tt, tt). The **phenotype** is the visible character (tall, short).",
+      "**Mendel’s first law (segregation):** the two alleles of a gene separate when gametes are formed, so each gamete carries only one.",
+      "**Worked cross:** pure tall (TT) × pure short (tt). All the F₁ offspring are Tt (tall). Crossing two F₁ plants Tt × Tt gives gametes T and t from each parent:",
+      "| | T | t |",
+      "| T | TT | Tt |",
+      "| t | Tt | tt |",
+      "The F₂ genotypes are 1 TT : 2 Tt : 1 tt, and the phenotypes are **3 tall : 1 short**.",
+      "**Test cross:** an organism of unknown genotype with the dominant character is crossed with a homozygous recessive (tt). If any offspring are recessive, the unknown parent is heterozygous (Tt). If all are dominant, it is TT.",
+      "**Dihybrid cross:** two pairs of genes. The F₂ phenotype ratio is **9 : 3 : 3 : 1** (**Mendel’s second law: independent assortment**).",
+      "**Incomplete dominance:** neither allele dominates, so the heterozygote is in between, for example red × white flowers giving pink (the 1 : 2 : 1 ratio in the F₂)."
+     ],
+     "keyPoints": [
+      "Tt × Tt gives 3 dominant : 1 recessive.",
+      "Test cross with tt. Dihybrid ratio 9:3:3:1."
+     ],
+     "exercises": [
+      {
+       "prompt": "When two heterozygous tall plants (Tt) are crossed, the proportion of short offspring is",
+       "options": [
+        "1 in 2",
+        "3 in 4",
+        "1 in 4",
+        "none"
+       ],
+       "correctIndex": 2,
+       "explanation": "Only the tt combination is short, which is one of four."
+      },
+      {
+       "prompt": "The physical appearance of an organism is its",
+       "options": [
+        "genotype",
+        "allele",
+        "gene",
+        "phenotype"
+       ],
+       "correctIndex": 3,
+       "explanation": "The genotype is the genetic make-up."
+      },
+      {
+       "prompt": "The F₂ phenotypic ratio of a dihybrid cross is",
+       "options": [
+        "3 : 1",
+        "9 : 3 : 3 : 1",
+        "1 : 2 : 1",
+        "1 : 1 : 1 : 1"
+       ],
+       "correctIndex": 1,
+       "explanation": "It is the result of independent assortment."
+      },
+      {
+       "prompt": "A cross between Tt and tt gives offspring in the ratio",
+       "options": [
+        "3 tall : 1 short",
+        "all tall",
+        "1 tall : 1 short",
+        "all short"
+       ],
+       "correctIndex": 2,
+       "explanation": "Half the offspring are Tt and half are tt."
+      }
+     ]
+    },
+    {
+     "id": "sex",
+     "title": "Sex determination, blood groups and sex-linked traits",
+     "body": [
+      "**Sex determination in man:** females have **XX** and males have **XY**. Every egg carries an X. Half the sperms carry X and half carry Y. So the **sex of the baby is decided by the sperm**, and the chance of a boy or a girl is **50 : 50**.",
+      "**Blood groups** are controlled by three alleles: I^A, I^B and i. I^A and I^B are **co-dominant** (both show) and both are dominant to i. Group A is I^A I^A or I^A i. Group B is I^B I^B or I^B i. Group **AB** is I^A I^B. Group **O** is ii.",
+      "**Sex-linked characters** are controlled by genes on the **X chromosome**. Examples are **haemophilia** (the blood does not clot) and **colour blindness**. They are more common in males because a male has only one X: one recessive allele is enough to show the trait. A female must have two. A carrier mother (X^H X^h) and a normal father give 50% of their sons the disease, and 50% of their daughters are carriers.",
+      "**Sickle cell:** the allele (S) is recessive. **SS** is normal, **Ss** is a carrier (sickle-cell trait, with some protection against malaria), **ss** is sickle-cell anaemia. Two carriers have a 1 in 4 chance of a child with anaemia, 2 in 4 carriers and 1 in 4 normal.",
+      "**Genetic counselling** helps couples to know the risk of passing a condition to their children. **Genetic engineering** uses enzymes to move genes between organisms (for example making human insulin in bacteria)."
+     ],
+     "keyPoints": [
+      "Male XY, female XX. The sperm decides the sex.",
+      "Haemophilia and colour blindness: X-linked, more common in males."
+     ],
+     "exercises": [
+      {
+       "prompt": "The sex chromosomes of a normal human male are",
+       "options": [
+        "XY",
+        "XX",
+        "YY",
+        "XO"
+       ],
+       "correctIndex": 0,
+       "explanation": "The Y chromosome comes from the father."
+      },
+      {
+       "prompt": "A sex-linked disease in man is",
+       "options": [
+        "sickle-cell anaemia",
+        "haemophilia",
+        "albinism",
+        "diabetes"
+       ],
+       "correctIndex": 1,
+       "explanation": "The gene is carried on the X chromosome."
+      },
+      {
+       "prompt": "A man of blood group AB and a woman of blood group O can only have children of group",
+       "options": [
+        "A only",
+        "AB or O",
+        "O only",
+        "A or B"
+       ],
+       "correctIndex": 3,
+       "explanation": "The father gives I^A or I^B and the mother gives i, so each child is I^A i (group A) or I^B i (group B)."
+      },
+      {
+       "prompt": "Two carriers of the sickle-cell allele (Ss × Ss) have a chance of having a child with the anaemia of",
+       "options": [
+        "25%",
+        "50%",
+        "75%",
+        "100%"
+       ],
+       "correctIndex": 0,
+       "explanation": "Only ss has the disease, which is 1 in 4."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-plant-structure",
+   "intro": "This topic covers the structure of the roots, stems and leaves, and how water and food are carried. JAMB asks about xylem and phloem, transpiration and the structure of the leaf.",
+   "keyFormula": "Xylem carries water up. Phloem carries food up and down.",
+   "sections": [
+    {
+     "id": "tissues",
+     "title": "Root, stem and tissues",
+     "body": [
+      "**Roots:** fix the plant, absorb water and minerals through the **root hairs** (which increase the surface area), and sometimes store food (carrot, cassava). The **root cap** protects the growing tip.",
+      "**Vascular tissues:**",
+      "| Tissue | Carries | Direction | Structure |",
+      "| Xylem | water and mineral salts | upwards only | dead, hollow tubes with lignin; also supports the plant |",
+      "| Phloem | sucrose and amino acids (this is **translocation**) | up and down | living sieve tubes with companion cells |",
+      "**In the stem:** the vascular bundles are in a **ring** in a dicot and **scattered** in a monocot. The **cambium** lies between xylem and phloem in a dicot, and is absent in monocots. The **cortex** is the tissue under the epidermis. The **pith** is the central tissue.",
+      "**How water goes up:** root pressure, the **cohesion** of water molecules in the xylem and **transpiration pull** (water lost from the leaves draws water up).",
+      "**Water uptake:** root hairs absorb by **osmosis**. The soil water has a higher water concentration than the cell sap, so water moves in."
+     ],
+     "keyPoints": [
+      "Xylem: water, up, dead. Phloem: food, both ways, living.",
+      "Root hairs: more surface area for absorption."
+     ],
+     "exercises": [
+      {
+       "prompt": "The tissue that conducts water in plants is the",
+       "options": [
+        "phloem",
+        "cambium",
+        "xylem",
+        "cortex"
+       ],
+       "correctIndex": 2,
+       "explanation": "The xylem also gives support."
+      },
+      {
+       "prompt": "The movement of manufactured food in the phloem is called",
+       "options": [
+        "transpiration",
+        "osmosis",
+        "diffusion",
+        "translocation"
+       ],
+       "correctIndex": 3,
+       "explanation": "Translocation moves sugars from the leaves to storage and growth regions."
+      },
+      {
+       "prompt": "Root hairs help the plant by",
+       "options": [
+        "storing food",
+        "increasing the surface area for absorption",
+        "making food",
+        "supporting the plant"
+       ],
+       "correctIndex": 1,
+       "explanation": "They are extensions of the epidermal cells."
+      },
+      {
+       "prompt": "Vascular bundles arranged in a ring are found in the stem of a",
+       "options": [
+        "monocotyledon",
+        "fern",
+        "dicotyledon",
+        "moss"
+       ],
+       "correctIndex": 2,
+       "explanation": "In monocots they are scattered."
+      }
+     ]
+    },
+    {
+     "id": "leaf",
+     "title": "The leaf and transpiration",
+     "body": [
+      "**Layers of a leaf (from the top):** the **upper epidermis** with a waxy **cuticle** (reduces water loss), the **palisade mesophyll** (tall cells packed with chloroplasts, where most photosynthesis happens), the **spongy mesophyll** (loosely packed, with air spaces for gas movement), the **lower epidermis** with the **stomata** and **guard cells**. The **veins** have xylem and phloem.",
+      "**Stomata** are pores that let gases in and out. The **guard cells** open them when they are turgid (in light) and close them when they are flaccid. Most stomata are on the **lower surface**, to reduce water loss.",
+      "**Transpiration** is the loss of water vapour from the plant, mostly through the stomata. **Factors:** transpiration is **faster** in high temperature, low humidity, wind and bright light. It is **slower** in humid, still, cool and dark conditions.",
+      "**Importance of transpiration:** it pulls water and minerals up the plant, cools the leaves, and supplies water for photosynthesis. It is measured with a **potometer**. A wilting plant in a dry hot day has lost water faster than the roots can supply it.",
+      "**Xerophytes** (cactus) reduce transpiration with thick cuticles, sunken stomata and small leaves. **Hydrophytes** (water lily) have stomata on the upper surface."
+     ],
+     "keyPoints": [
+      "Palisade layer: most photosynthesis. Stomata: mostly on the lower surface.",
+      "Transpiration rises with heat, dryness, wind and light."
+     ],
+     "exercises": [
+      {
+       "prompt": "Most photosynthesis in a leaf takes place in the",
+       "options": [
+        "palisade mesophyll",
+        "spongy mesophyll",
+        "epidermis",
+        "cuticle"
+       ],
+       "correctIndex": 0,
+       "explanation": "The palisade cells have the most chloroplasts."
+      },
+      {
+       "prompt": "The instrument used to measure the rate of water uptake in a plant is the",
+       "options": [
+        "barometer",
+        "potometer",
+        "hygrometer",
+        "thermometer"
+       ],
+       "correctIndex": 1,
+       "explanation": "It measures water uptake as a measure of transpiration."
+      },
+      {
+       "prompt": "Which condition will increase the rate of transpiration?",
+       "options": [
+        "Cool and humid",
+        "Dark and still",
+        "Cold and wet",
+        "Hot, dry and windy"
+       ],
+       "correctIndex": 3,
+       "explanation": "These conditions make evaporation faster."
+      },
+      {
+       "prompt": "The cells that control the opening of the stomata are the",
+       "options": [
+        "guard cells",
+        "palisade cells",
+        "companion cells",
+        "root hairs"
+       ],
+       "correctIndex": 0,
+       "explanation": "Their shape changes with turgor."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-animal-reproduction",
+   "intro": "Lower animals have a range of life cycles. This short topic covers the life cycles of the housefly, mosquito, cockroach and the frog, and how they matter to health.",
+   "keyFormula": "Insect cycles: complete (egg, larva, pupa, adult) or incomplete (egg, nymph, adult)",
+   "sections": [
+    {
+     "id": "cycles",
+     "title": "Life cycles of lower animals",
+     "body": [
+      "| Animal | Life cycle | Importance |",
+      "| Housefly | egg → maggot (larva) → pupa → adult | carries germs (typhoid, cholera, dysentery) on its feet and body |",
+      "| Mosquito (Anopheles) | egg → larva (wriggler) → pupa → adult; eggs and larvae in water | the female carries malaria |",
+      "| Mosquito (Aedes) | same | carries yellow fever and dengue |",
+      "| Mosquito (Culex) | same | carries filariasis |",
+      "| Tsetse fly | adult → larva born live → pupa | carries sleeping sickness (trypanosomiasis) |",
+      "| Cockroach | egg → nymph → adult (incomplete) | contaminates food |",
+      "| Frog | egg (frogspawn) → tadpole → froglet → adult (an amphibian) | indicator of a clean environment |",
+      "**Control of mosquitoes** breaks the cycle: drain stagnant water, cover water containers, spray oil on ponds (this blocks the larvae’s air tubes), stock ponds with fish, use mosquito nets and insecticides, and clear bushes.",
+      "**Control of houseflies:** proper disposal of refuse and faeces, covering food, and insecticides.",
+      "**Fish and birds:** most fish lay many eggs that are fertilised in water (external fertilisation). Birds have internal fertilisation and lay eggs with shells, then incubate them."
+     ],
+     "keyPoints": [
+      "Mosquito eggs, larvae and pupae live in water.",
+      "Housefly: maggot. Cockroach: nymph, no pupa."
+     ],
+     "exercises": [
+      {
+       "prompt": "The larva of the housefly is called",
+       "options": [
+        "nymph",
+        "wriggler",
+        "maggot",
+        "tadpole"
+       ],
+       "correctIndex": 2,
+       "explanation": "It lives in rotting matter."
+      },
+      {
+       "prompt": "The insect which does NOT have a pupa stage is the",
+       "options": [
+        "mosquito",
+        "housefly",
+        "butterfly",
+        "cockroach"
+       ],
+       "correctIndex": 3,
+       "explanation": "It goes from egg to nymph to adult."
+      },
+      {
+       "prompt": "Pouring oil on stagnant water kills mosquito larvae because it",
+       "options": [
+        "poisons the water",
+        "blocks their breathing tubes",
+        "heats the water",
+        "adds food"
+       ],
+       "correctIndex": 1,
+       "explanation": "The larvae come to the surface to breathe."
+      },
+      {
+       "prompt": "The life cycle of the frog is",
+       "options": [
+        "egg, larva, pupa, adult",
+        "egg, nymph, adult",
+        "egg, tadpole, froglet, adult",
+        "egg, pupa, adult"
+       ],
+       "correctIndex": 2,
+       "explanation": "It undergoes metamorphosis in water and on land."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-diseases",
+   "intro": "Diseases are caused by germs, parasites, poor diet and faulty genes. JAMB asks for the cause, the carrier (vector) and the control of the common diseases in West Africa, and about immunity.",
+   "keyFormula": "Pathogen + vector + control: know them in pairs",
+   "sections": [
+    {
+     "id": "diseases",
+     "title": "Common diseases, carriers and control",
+     "body": [
+      "A **pathogen** is a germ that causes disease. A **vector** carries the pathogen from one host to another. A **parasite** lives on or in a host and harms it.",
+      "| Disease | Cause | Vector or way of spread |",
+      "| Malaria | Plasmodium (protozoan) | female Anopheles mosquito |",
+      "| Sleeping sickness | Trypanosoma (protozoan) | tsetse fly |",
+      "| Cholera | bacterium | contaminated water and food |",
+      "| Typhoid | bacterium (Salmonella) | contaminated food and water, flies |",
+      "| Tuberculosis | bacterium | droplets from coughing |",
+      "| Tetanus | bacterium | soil entering a wound |",
+      "| Gonorrhoea, syphilis | bacteria | sexual contact |",
+      "| Elephantiasis (filariasis) | filarial worm | Culex mosquito |",
+      "| River blindness (onchocerciasis) | filarial worm | blackfly (Simulium) |",
+      "| Bilharzia (schistosomiasis) | blood fluke | freshwater snail |",
+      "| Guinea worm | Dracunculus | water flea (Cyclops) in water |",
+      "| Hookworm | nematode | enters through the bare foot |",
+      "| Tapeworm | flatworm | undercooked beef or pork |",
+      "| Ringworm, athlete’s foot | fungus | contact |",
+      "| Polio, HIV/AIDS, measles, rabies, hepatitis, Ebola, COVID-19 | viruses | contact, blood, droplets or an animal bite |",
+      "**Control:** clean water and good sewage disposal, vaccination, killing vectors, good personal hygiene, cooking meat well, wearing shoes, using nets, and treating patients early.",
+      "**Immunity and vaccination:** the body defends itself with white cells and **antibodies**. A **vaccine** has dead or weakened germs that make the body produce antibodies and **memory cells** without causing the disease (active immunity). Antibodies from the mother through the placenta and milk give **passive immunity**. **Antibiotics** such as penicillin kill bacteria but do not work against viruses.",
+      "**HIV** attacks the white cells and causes AIDS. It spreads by sexual contact, infected blood and from mother to child. It does not spread by handshake or mosquitoes."
+     ],
+     "keyPoints": [
+      "Malaria: Anopheles. Sleeping sickness: tsetse. River blindness: blackfly. Bilharzia: snail.",
+      "Vaccine: weak germs, makes antibodies. Antibiotics: bacteria only."
+     ],
+     "exercises": [
+      {
+       "prompt": "Malaria is caused by a",
+       "options": [
+        "protozoan",
+        "bacterium",
+        "virus",
+        "fungus"
+       ],
+       "correctIndex": 0,
+       "explanation": "The parasite is Plasmodium."
+      },
+      {
+       "prompt": "The vector of sleeping sickness is the",
+       "options": [
+        "housefly",
+        "tsetse fly",
+        "Anopheles mosquito",
+        "blackfly"
+       ],
+       "correctIndex": 1,
+       "explanation": "It carries Trypanosoma."
+      },
+      {
+       "prompt": "Bilharzia is transmitted through",
+       "options": [
+        "mosquitoes",
+        "houseflies",
+        "tsetse flies",
+        "freshwater snails"
+       ],
+       "correctIndex": 3,
+       "explanation": "The snail is the intermediate host of the blood fluke."
+      },
+      {
+       "prompt": "Antibiotics are NOT effective against",
+       "options": [
+        "viruses",
+        "bacteria",
+        "Salmonella",
+        "Vibrio cholerae"
+       ],
+       "correctIndex": 0,
+       "explanation": "Antibiotics act only on bacteria."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bio-evolution",
+   "intro": "Evolution is the gradual change of living things over a very long time. JAMB tests the evidence for evolution, the theories of Lamarck and Darwin, and how natural selection works.",
+   "keyFormula": "Natural selection: variation → struggle for existence → survival of the fittest → offspring inherit the useful traits",
+   "sections": [
+    {
+     "id": "theories",
+     "title": "Evidence and the theories",
+     "body": [
+      "**Evidence for evolution:** **fossils** (remains of ancient organisms in rocks, such as the horse’s gradual change); **comparative anatomy** (the pentadactyl limb with five digits is the same basic plan in man, bat, whale and horse, which shows a common ancestor: these are **homologous structures**); **embryology** (embryos of vertebrates look alike); **geographical distribution**; and **vestigial organs** (the appendix and the tail bone in man, which have lost their use); and **molecular evidence** (similar DNA and proteins).",
+      "**Analogous structures** do the same job but have a different origin, such as the wing of a bird and the wing of an insect.",
+      "**Lamarck’s theory:** an organism **acquires** a character by use or disuse of an organ and passes it to its offspring. For example, giraffes stretched their necks for leaves and their young were born with longer necks. This is **not accepted**, because acquired characters are not inherited.",
+      "**Darwin’s theory of natural selection** (from his voyage on HMS Beagle, with Alfred Russel Wallace): (1) organisms produce more offspring than can survive; (2) there is variation among them; (3) there is a **struggle for existence**; (4) those with the useful variations survive and breed (**survival of the fittest**); (5) they pass the useful traits to their offspring. Over many generations, a new species can arise.",
+      "**Example: industrial melanism.** In the peppered moth, the dark form became common near polluted, sooty cities because it was better hidden from birds on the dark trees. **Antibiotic resistance** in bacteria and **insecticide resistance** in mosquitoes are also natural selection."
+     ],
+     "keyPoints": [
+      "Darwin: natural selection. Lamarck: inheritance of acquired characters (rejected).",
+      "Homologous: same origin. Analogous: same function."
+     ],
+     "exercises": [
+      {
+       "prompt": "The theory of natural selection was proposed by",
+       "options": [
+        "Lamarck",
+        "Mendel",
+        "Charles Darwin",
+        "Pasteur"
+       ],
+       "correctIndex": 2,
+       "explanation": "Darwin published “On the Origin of Species” in 1859."
+      },
+      {
+       "prompt": "The wing of a bird and the wing of a butterfly are",
+       "options": [
+        "homologous structures",
+        "vestigial organs",
+        "fossils",
+        "analogous structures"
+       ],
+       "correctIndex": 3,
+       "explanation": "They do the same job but have a different origin."
+      },
+      {
+       "prompt": "Which of these is a vestigial organ in man?",
+       "options": [
+        "Heart",
+        "Appendix",
+        "Liver",
+        "Kidney"
+       ],
+       "correctIndex": 1,
+       "explanation": "It has lost its function."
+      },
+      {
+       "prompt": "Lamarck’s theory is based on",
+       "options": [
+        "natural selection",
+        "mutation",
+        "inheritance of acquired characters",
+        "survival of the fittest"
+       ],
+       "correctIndex": 2,
+       "explanation": "Modern genetics shows that acquired characters are not inherited."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

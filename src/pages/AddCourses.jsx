@@ -188,7 +188,7 @@ export default function AddCourses() {
               <button
                 key={course.id}
                 onClick={() => toggle(course.id)}
-                className={`press w-full flex items-center justify-between border rounded-lg px-4 py-3.5 text-left transition-colors ${
+                className={`press w-full flex items-center justify-between border-2 rounded-xl px-4 py-3.5 text-left transition-colors ${
                   isSelected ? 'border-cobalt bg-cobalt-pale' : 'border-line bg-white hover:border-cobalt/50'
                 }`}
               >

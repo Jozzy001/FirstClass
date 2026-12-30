@@ -6,7 +6,7 @@ import LoadingBlock from '../components/LoadingBlock.jsx'
 import { recordTopicPractice } from '../lib/store.js'
 import { useCountUp } from '../lib/useMotion.js'
 import { TOPIC_PASS_PCT } from '../lib/campus.js'
-import { QuestionImage, OptionBody } from '../components/QuestionMedia.jsx'
+import { QuestionImage, QuestionPassage, OptionBody } from '../components/QuestionMedia.jsx'
 
 export default function Practice() {
   const { code, topicId } = useParams()
@@ -120,6 +120,7 @@ export default function Practice() {
       </div>
 
       <div className="bg-white border border-line rounded-2xl p-8">
+        <QuestionPassage question={question} />
         <div className="font-display text-lg font-semibold mb-6 leading-relaxed whitespace-pre-wrap">
           {question.prompt}
         </div>
@@ -137,9 +138,9 @@ export default function Practice() {
               <button
                 key={i}
                 onClick={() => handleSelect(i)}
-                className={`press w-full flex items-center gap-3.5 border rounded-lg px-4 py-3.5 text-left text-sm transition-colors min-h-[48px] ${cls} ${selected !== null && isSelected && !isCorrect ? 'shake' : ''}`}
+                className={`press w-full flex items-center gap-3.5 border-2 rounded-xl px-4 py-3.5 text-left text-sm transition-colors min-h-[48px] ${cls} ${selected !== null && isSelected && !isCorrect ? 'shake' : ''}`}
               >
-                <span className="w-6 h-6 rounded flex items-center justify-center font-mono text-xs border border-line flex-shrink-0">
+                <span className="w-7 h-7 rounded-full flex items-center justify-center font-bold text-xs bg-cobalt-pale text-cobalt-deep flex-shrink-0">
                   {String.fromCharCode(65 + i)}
                 </span>
                 <OptionBody opt={opt} letter={String.fromCharCode(65 + i)} />

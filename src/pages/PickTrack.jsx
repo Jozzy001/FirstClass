@@ -1,0 +1,67 @@
+import React, { useState } from 'react'
+import { useNavigate } from 'react-router-dom'
+import { doc, setDoc } from 'firebase/firestore'
+import { db } from '../lib/firebase.js'
+import { useAuth } from '../context/AuthContext.jsx'
+
+// First step after sign-up: what are you studying for? JAMB and Post-UTME students go straight to /jamb.
+// University students carry on to level, faculty and courses. Existing accounts have no track and stay as they are.
+const OPTIONS = [
+  { id: 'jamb', title: 'JAMB or Post-UTME', text: 'Get ready for the exam that gets you into university. Lessons, past questions and timed mock exams.' },
+  { id: 'university', title: 'University', text: 'Study your own courses, test yourself and track your CGPA from 100 level up.' }
+]
+
+export default function PickTrack() {
+  const { user, profile, refreshProfile } = useAuth()
+  const navigate = useNavigate()
+  const [choice, setChoice] = useState(profile?.track || null)
+  const [error, setError] = useState(null)
+  const [saving, setSaving] = useState(false)
+
+  async function handleContinue() {
+    if (!choice || !user) return
+    setError(null)
+    setSaving(true)
+    try {
+      await setDoc(doc(db, 'users', user.uid), { track: choice }, { merge: true })
+      await refreshProfile()
+      navigate(choice === 'jamb' ? '/jamb' : '/pick-level')
+    } catch {
+      setError('We could not save that. Check your internet connection and try again.')
+      setSaving(false)
+    }
+  }
+
+  return (
+    <div className="min-h-[100dvh] flex items-center justify-center bg-paper px-6 py-16">
+      <div className="w-full max-w-[480px]">
+        <h1 className="font-display text-2xl font-semibold mb-2">What are you studying for?</h1>
+        <p className="text-graphite/60 text-sm mb-7">Pick one now. You can switch any time.</p>
+        <div className="space-y-3 mb-8" role="radiogroup" aria-label="What are you studying for">
+          {OPTIONS.map((o) => (
+            <button
+              key={o.id}
+              role="radio"
+              aria-checked={choice === o.id}
+              onClick={() => setChoice(o.id)}
+              data-testid={`track-${o.id}`}
+              className={`press w-full text-left border rounded-lg p-5 transition-colors ${choice === o.id ? 'border-cobalt bg-cobalt-pale' : 'border-line bg-white hover:border-cobalt/50'}`}
+            >
+              <div className="font-display text-[17px] font-semibold">{o.title}</div>
+              <div className="text-[13.5px] text-graphite/60 mt-1">{o.text}</div>
+            </button>
+          ))}
+        </div>
+        {error && <p className="text-sm text-rose mb-4" role="alert">{error}</p>}
+        <button
+          onClick={handleContinue}
+          disabled={!choice || saving}
+          data-testid="track-continue"
+          className="press w-full bg-cobalt text-white py-3.5 rounded font-medium disabled:opacity-40"
+        >
+          {saving ? 'Saving…' : 'Continue'}
+        </button>
+      </div>
+    </div>
+  )
+}

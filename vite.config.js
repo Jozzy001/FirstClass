@@ -38,7 +38,7 @@ export default defineConfig({
       manifest: {
         name: 'Alma Online',
         short_name: 'Alma Online',
-        description: 'Learn at your own pace, pass your exams and move up a level.',
+        description: 'JAMB and Post-UTME prep, university courses, past questions and timed mock exams.',
         theme_color: '#14171C',
         background_color: '#FAFAF8',
         display: 'standalone',
@@ -55,7 +55,7 @@ export default defineConfig({
         // The app itself is saved on first visit. The per-course data files (about 8 MB for all courses)
         // are NOT downloaded up front: each is saved the first time a student opens that course, so
         // nobody pays data for courses they never study, and an opened course still works offline.
-        globIgnores: ['**/*_questions-*.js', '**/*_lessons-*.js', '**/*_notes-*.js'],
+        globIgnores: ['**/*_questions-*.js', '**/*_lessons-*.js', '**/*_notes-*.js', '**/_worker.js'],
         // Cache course notes/questions data so students can keep reading
         // material they've already opened even when their data runs out.
         runtimeCaching: [

@@ -1,0 +1,2743 @@
+{
+ "courseCode": "JCHM",
+ "topics": [
+  {
+   "id": "chm-matter",
+   "intro": "Chemistry is the study of matter and how it changes. This topic sets up the vocabulary: elements, compounds, mixtures, physical and chemical change, and the states of matter.",
+   "keyFormula": "Pure substance: element or compound. Mixture: parts can be separated by physical means.",
+   "sections": [
+    {
+     "id": "classify",
+     "title": "Classifying matter",
+     "body": [
+      "**Matter** is anything that has mass and occupies space. It exists as a solid, a liquid or a gas.",
+      "| Type | Meaning | Examples |",
+      "| Element | one kind of atom; cannot be split by chemical means | iron, oxygen, carbon |",
+      "| Compound | two or more elements chemically combined in a fixed ratio | water, carbon dioxide, NaCl |",
+      "| Mixture | substances just mixed together, in any proportion, keeping their own properties | air, sea water, brass |",
+      "**Compound and mixture compared:** a compound has a fixed composition and a definite melting point, and its parts can be separated only by a chemical reaction. A mixture has a variable composition and a range of melting points, and its parts can be separated by physical methods.",
+      "**Physical change:** no new substance is formed, and it is usually reversible (melting, boiling, dissolving). **Chemical change:** a new substance forms and it is usually not easy to reverse (burning, rusting, cooking, souring of milk). Signs of a chemical change are a colour change, a gas given off, a precipitate, or a change in temperature.",
+      "**States of matter:** in a solid, the particles are close, in fixed positions, and only vibrate. In a liquid, they are close but can slide past each other. In a gas, they are far apart and move freely. A change of state is a physical change: melting, freezing, boiling (evaporation), condensation, and **sublimation** (solid directly to gas, as in iodine, dry ice and ammonium chloride)."
+     ],
+     "keyPoints": [
+      "Element: one kind of atom. Compound: fixed ratio, chemical bonds. Mixture: physical mix.",
+      "Rusting, burning and cooking are chemical changes."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which of these is a compound?",
+       "options": [
+        "Water",
+        "Air",
+        "Brass",
+        "Sea water"
+       ],
+       "correctIndex": 0,
+       "explanation": "Water is made of hydrogen and oxygen chemically combined in a fixed ratio. The others are mixtures."
+      },
+      {
+       "prompt": "Which of these is a chemical change?",
+       "options": [
+        "Melting of ice",
+        "Dissolving sugar in water",
+        "Rusting of iron",
+        "Boiling of water"
+       ],
+       "correctIndex": 2,
+       "explanation": "Rusting forms a new substance, iron oxide."
+      },
+      {
+       "prompt": "The change of a solid directly into a gas is called",
+       "options": [
+        "condensation",
+        "evaporation",
+        "melting",
+        "sublimation"
+       ],
+       "correctIndex": 3,
+       "explanation": "Iodine and ammonium chloride sublime on heating."
+      },
+      {
+       "prompt": "Which of these is an element?",
+       "options": [
+        "Brass",
+        "Sulphur",
+        "Limestone",
+        "Common salt"
+       ],
+       "correctIndex": 1,
+       "explanation": "Sulphur is made of one kind of atom."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-separation",
+   "intro": "Mixtures are separated by physical methods, chosen according to the properties of the parts. JAMB gives you a mixture and asks which method to use, so match the method to the property.",
+   "keyFormula": "Choose the method by the property that differs: solubility, boiling point, size, magnetism, density",
+   "sections": [
+    {
+     "id": "methods",
+     "title": "Methods of separation",
+     "body": [
+      "| Method | Separates | Example |",
+      "| Filtration | an insoluble solid from a liquid | sand from water |",
+      "| Evaporation | a dissolved solid from a solution | salt from salt water |",
+      "| Crystallisation | a pure crystalline solid from its hot concentrated solution | copper(II) sulphate |",
+      "| Simple distillation | a solvent from a solution (boiling points far apart) | pure water from salt water |",
+      "| Fractional distillation | liquids with close boiling points | ethanol from water; crude oil fractions; liquid air |",
+      "| Separating funnel | two immiscible liquids | oil and water |",
+      "| Decantation | a liquid from a heavy settled solid | muddy water after standing |",
+      "| Sublimation | a solid that sublimes from one that does not | ammonium chloride from sand |",
+      "| Magnetic separation | a magnetic substance from a non-magnetic one | iron filings from sulphur |",
+      "| Chromatography | substances that move at different rates, such as dyes and pigments | inks, plant pigments |",
+      "| Winnowing, sieving | by size or weight | chaff from grain |",
+      "**Chromatography:** a spot of the mixture is placed above the solvent on filter paper. The solvent rises and carries the components different distances. The **Rf value** = distance moved by the substance ÷ distance moved by the solvent, and it is always less than 1.",
+      "**Distillation of crude oil:** fractional distillation gives, from the lowest boiling point upward: refinery gas (LPG), petrol (gasoline), kerosene, diesel, lubricating oil, and bitumen (the residue). The smaller the molecules, the lower the boiling point.",
+      "**Purity:** a pure substance has a sharp, fixed melting point and boiling point. Impurities lower the melting point and raise the boiling point."
+     ],
+     "keyPoints": [
+      "Match the method to the property that differs.",
+      "Pure substances have a sharp melting point."
+     ],
+     "exercises": [
+      {
+       "prompt": "The best method of separating a mixture of sand and salt is to dissolve it in water, then",
+       "options": [
+        "distil it at once",
+        "use a separating funnel",
+        "filter, then evaporate the filtrate",
+        "use a magnet"
+       ],
+       "correctIndex": 2,
+       "explanation": "Sand is insoluble and stays on the filter paper. Evaporating the filtrate leaves the salt."
+      },
+      {
+       "prompt": "Two liquids that do not mix, such as oil and water, are separated using a",
+       "options": [
+        "separating funnel",
+        "filter funnel",
+        "fractional column",
+        "sieve"
+       ],
+       "correctIndex": 0,
+       "explanation": "The denser layer is run off from the bottom."
+      },
+      {
+       "prompt": "Ethanol and water are separated by",
+       "options": [
+        "filtration",
+        "fractional distillation",
+        "crystallisation",
+        "decantation"
+       ],
+       "correctIndex": 1,
+       "explanation": "Their boiling points are fairly close (78 °C and 100 °C)."
+      },
+      {
+       "prompt": "Which of these can be separated by sublimation?",
+       "options": [
+        "Salt and sand",
+        "Sugar and water",
+        "Oil and water",
+        "Iodine and sand"
+       ],
+       "correctIndex": 3,
+       "explanation": "Iodine sublimes on heating, but sand does not."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-laws",
+   "intro": "The laws of chemical combination show that atoms combine in fixed, whole-number ways. JAMB asks you to name the law that explains a set of data, so learn what each one says.",
+   "keyFormula": "Conservation of mass · Definite proportions · Multiple proportions · Gay-Lussac · Avogadro",
+   "sections": [
+    {
+     "id": "laws",
+     "title": "The laws",
+     "body": [
+      "| Law | Statement |",
+      "| Conservation of mass (Lavoisier) | matter is neither created nor destroyed in a chemical reaction, so total mass is the same before and after |",
+      "| Definite (constant) proportions (Proust) | a pure compound always contains the same elements in the same ratio by mass, whatever its source |",
+      "| Multiple proportions (Dalton) | when two elements form more than one compound, the masses of one that combine with a fixed mass of the other are in a simple whole-number ratio |",
+      "| Gay-Lussac’s law of combining volumes | gases react in volumes that are in a simple whole-number ratio, at the same temperature and pressure |",
+      "| Avogadro’s law | equal volumes of all gases at the same temperature and pressure contain the same number of molecules |",
+      "**Example (multiple proportions):** carbon forms two oxides. In carbon monoxide, 12 g of carbon combine with 16 g of oxygen. In carbon dioxide, 12 g of carbon combine with 32 g of oxygen. The masses of oxygen, 16 : 32, are in the ratio 1 : 2. This supports Dalton’s law.",
+      "**Example (Gay-Lussac):** 2 volumes of hydrogen + 1 volume of oxygen → 2 volumes of steam. The ratio is 2 : 1 : 2.",
+      "**Dalton’s atomic theory:** matter is made of tiny indivisible atoms; atoms of one element are alike; atoms combine in simple whole-number ratios; atoms are neither created nor destroyed in a reaction. (We now know that atoms can be split, and that isotopes of an element differ in mass.)"
+     ],
+     "keyPoints": [
+      "Same ratio from any source: definite proportions. Two oxides: multiple proportions.",
+      "Gases combine in simple volume ratios: Gay-Lussac."
+     ],
+     "exercises": [
+      {
+       "prompt": "The law of definite proportions states that a compound always contains",
+       "options": [
+        "the same elements in the same proportion by mass",
+        "different elements in different amounts",
+        "elements in the ratio of their volumes",
+        "elements that cannot be separated"
+       ],
+       "correctIndex": 0,
+       "explanation": "The composition of a pure compound is fixed."
+      },
+      {
+       "prompt": "Carbon monoxide and carbon dioxide illustrate the law of",
+       "options": [
+        "definite proportions",
+        "conservation of mass",
+        "multiple proportions",
+        "Avogadro"
+       ],
+       "correctIndex": 2,
+       "explanation": "The masses of oxygen per fixed mass of carbon are in the ratio 1 : 2."
+      },
+      {
+       "prompt": "2 volumes of hydrogen react with 1 volume of oxygen to give 2 volumes of steam. This is an example of",
+       "options": [
+        "Boyle’s law",
+        "Charles’s law",
+        "the law of conservation of mass",
+        "Gay-Lussac’s law"
+       ],
+       "correctIndex": 3,
+       "explanation": "The gases combine in a simple ratio of volumes."
+      },
+      {
+       "prompt": "In the reaction of 4 g of hydrogen with 32 g of oxygen, the mass of water formed is",
+       "options": [
+        "28 g",
+        "36 g",
+        "4 g",
+        "32 g"
+       ],
+       "correctIndex": 1,
+       "explanation": "Mass is conserved, so 4 + 32 = 36 g."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-gas-laws",
+   "intro": "Gases are described by their pressure, volume and temperature. JAMB gives calculations on Boyle’s, Charles’s and the combined gas law, plus Graham’s law of diffusion. Always convert temperature to kelvin.",
+   "keyFormula": "P₁V₁/T₁ = P₂V₂/T₂   (T in kelvin: K = °C + 273)",
+   "sections": [
+    {
+     "id": "kinetic",
+     "title": "Kinetic theory and the gas laws",
+     "body": [
+      "**Kinetic theory of gases:** gas particles are in constant random motion; the volume of the particles is negligible compared with the space between them; there are no forces of attraction between them; collisions are perfectly elastic; and the average kinetic energy is proportional to the **absolute (kelvin) temperature**.",
+      "**Boyle’s law:** at constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure: **P₁V₁ = P₂V₂**.",
+      "**Charles’s law:** at constant pressure, the volume of a fixed mass of gas is directly proportional to its absolute temperature: **V₁/T₁ = V₂/T₂**.",
+      "**Pressure law:** at constant volume, P₁/T₁ = P₂/T₂.",
+      "**Combined gas law:** P₁V₁/T₁ = P₂V₂/T₂.",
+      "**Standard temperature and pressure (s.t.p.):** 0 °C (273 K) and 760 mmHg (101 325 Pa, or 1 atm). **Molar volume** of any gas at s.t.p. = **22.4 dm³** (22 400 cm³).",
+      "**Ideal gas equation:** **PV = nRT**, where R = 8.31 J K⁻¹ mol⁻¹.",
+      "**Graham’s law of diffusion:** at the same temperature and pressure, the rate of diffusion of a gas is inversely proportional to the square root of its density or of its molar mass. A lighter gas diffuses faster: hydrogen diffuses 4 times faster than oxygen, since √(32/2) = 4."
+     ],
+     "keyPoints": [
+      "Always use kelvin: K = °C + 273.",
+      "Molar volume at s.t.p. = 22.4 dm³."
+     ],
+     "example": {
+      "problem": "A gas occupies 400 cm³ at 2 atm. What volume does it occupy at 4 atm at the same temperature?",
+      "steps": [
+       "Boyle’s law: P₁V₁ = P₂V₂.",
+       "2 × 400 = 4 × V₂.",
+       "V₂ = 800 ÷ 4 = 200 cm³."
+      ],
+      "answer": "200 cm³"
+     },
+     "exercises": [
+      {
+       "prompt": "Which gas law states that the volume of a gas is inversely proportional to its pressure at constant temperature?",
+       "options": [
+        "Charles’s law",
+        "Graham’s law",
+        "Boyle’s law",
+        "Dalton’s law"
+       ],
+       "correctIndex": 2,
+       "explanation": "P × V is constant for a fixed mass at constant temperature."
+      },
+      {
+       "prompt": "The volume of 1 mole of any gas at s.t.p. is",
+       "options": [
+        "22.4 dm³",
+        "2.24 dm³",
+        "24 dm³",
+        "11.2 dm³"
+       ],
+       "correctIndex": 0,
+       "explanation": "This is the molar volume."
+      },
+      {
+       "prompt": "A gas at 27 °C has a volume of 300 cm³. At constant pressure, its volume at 127 °C is",
+       "options": [
+        "600 cm³",
+        "400 cm³",
+        "225 cm³",
+        "1 350 cm³"
+       ],
+       "correctIndex": 1,
+       "explanation": "V₂ = 300 × 400/300 = 400 cm³, using T₁ = 300 K and T₂ = 400 K."
+      },
+      {
+       "prompt": "Which gas diffuses fastest under the same conditions?",
+       "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Hydrogen"
+       ],
+       "correctIndex": 3,
+       "explanation": "It has the smallest molar mass, so by Graham’s law it diffuses fastest."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-atomic",
+   "intro": "The atom is the smallest particle of an element that can take part in a chemical reaction. JAMB asks about particles, isotopes, electron configuration and the quantum numbers. Practise writing configurations until it is automatic.",
+   "keyFormula": "Mass number A = protons + neutrons;  atomic number Z = protons",
+   "sections": [
+    {
+     "id": "particles",
+     "title": "Particles, isotopes and relative atomic mass",
+     "body": [
+      "| Particle | Charge | Relative mass | Where |",
+      "| Proton | +1 | 1 | nucleus |",
+      "| Neutron | 0 | 1 | nucleus |",
+      "| Electron | −1 | about 1/1840 | shells around the nucleus |",
+      "The **atomic number (Z)** is the number of protons. The **mass number (A)** is protons + neutrons. For ²³₁₁Na: 11 protons, 11 electrons and 23 − 11 = 12 neutrons.",
+      "**Isotopes** are atoms of the same element (same atomic number) with different mass numbers because they have different numbers of neutrons. Examples: ¹²C, ¹³C and ¹⁴C; ³⁵Cl and ³⁷Cl. They have the same chemical properties but different physical properties.",
+      "**Relative atomic mass** is the weighted average mass of the isotopes. Chlorine is 75% ³⁵Cl and 25% ³⁷Cl, so its relative atomic mass = (75 × 35 + 25 × 37) ÷ 100 = **35.5**.",
+      "**Ions:** a cation is a positive ion (lost electrons). An anion is a negative ion (gained electrons). Na⁺ has 11 protons and 10 electrons.",
+      "**Atomic models:** Dalton (solid sphere), Thomson (“plum pudding”, electron discovery), **Rutherford** (gold-foil experiment: a small, dense, positive nucleus, with mostly empty space), **Bohr** (electrons in fixed energy levels), and the wave-mechanical model (orbitals). **Chadwick** discovered the neutron."
+     ],
+     "keyPoints": [
+      "Z = protons. A = protons + neutrons. Isotopes: same Z, different A.",
+      "Chlorine’s atomic mass of 35.5 comes from its isotope mix."
+     ],
+     "exercises": [
+      {
+       "prompt": "The number of neutrons in ²³₁₁Na is",
+       "options": [
+        "12",
+        "11",
+        "23",
+        "10"
+       ],
+       "correctIndex": 0,
+       "explanation": "23 − 11 = 12."
+      },
+      {
+       "prompt": "Isotopes of an element have the same",
+       "options": [
+        "mass number",
+        "number of neutrons",
+        "number of protons",
+        "physical properties"
+       ],
+       "correctIndex": 2,
+       "explanation": "They differ in the number of neutrons."
+      },
+      {
+       "prompt": "The particle with the smallest mass in an atom is the",
+       "options": [
+        "proton",
+        "neutron",
+        "nucleus",
+        "electron"
+       ],
+       "correctIndex": 3,
+       "explanation": "The electron’s mass is about 1/1840 of a proton."
+      },
+      {
+       "prompt": "Rutherford’s gold-foil experiment showed that",
+       "options": [
+        "electrons are in shells",
+        "an atom has a small, dense, positive nucleus",
+        "atoms are indivisible",
+        "atoms are solid spheres"
+       ],
+       "correctIndex": 1,
+       "explanation": "Most alpha particles passed straight through, and a few were deflected back."
+      }
+     ]
+    },
+    {
+     "id": "config",
+     "title": "Electron configuration",
+     "body": [
+      "Electrons fill shells and subshells in order of increasing energy. The **maximum in a shell** is 2n²: 2, 8, 18, 32. Subshells: **s holds 2, p holds 6, d holds 10, f holds 14**.",
+      "**Order of filling (Aufbau principle):** 1s → 2s → 2p → 3s → 3p → **4s** → 3d → 4p → 5s → 4d → 5p → 6s. Note that **4s fills before 3d**.",
+      "**Pauli exclusion principle:** an orbital holds at most 2 electrons, and they must have opposite spins. **Hund’s rule:** electrons fill orbitals of the same subshell singly first, before they pair up.",
+      "| Element | Z | Configuration |",
+      "| Carbon | 6 | 1s² 2s² 2p² |",
+      "| Oxygen | 8 | 1s² 2s² 2p⁴ |",
+      "| Sodium | 11 | 1s² 2s² 2p⁶ 3s¹ |",
+      "| Chlorine | 17 | 1s² 2s² 2p⁶ 3s² 3p⁵ |",
+      "| Potassium | 19 | 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ |",
+      "| Iron | 26 | 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s² |",
+      "**Exceptions:** chromium is [Ar] 3d⁵ 4s¹ and copper is [Ar] 3d¹⁰ 4s¹, because a half-filled or full d subshell is extra stable.",
+      "**Transition-metal ions** lose the 4s electrons first: Fe²⁺ is [Ar] 3d⁶.",
+      "**Quantum numbers:** n (principal, the shell), l (the subshell shape: s, p, d, f), m (orientation of the orbital) and s (spin, +½ or −½). **Shapes:** s orbitals are spherical, p orbitals are dumb-bell shaped, and there are three p orbitals."
+     ],
+     "keyPoints": [
+      "4s fills before 3d. s = 2, p = 6, d = 10, f = 14 electrons.",
+      "Hund: single first, then pair."
+     ],
+     "exercises": [
+      {
+       "prompt": "The electron configuration of sodium (Z = 11) is",
+       "options": [
+        "1s² 2s² 2p⁶ 3s²",
+        "1s² 2s² 2p⁵ 3s²",
+        "1s² 2s² 2p⁶ 3s¹",
+        "1s² 2s² 2p⁶ 3p¹"
+       ],
+       "correctIndex": 2,
+       "explanation": "The 11th electron goes into the 3s orbital."
+      },
+      {
+       "prompt": "The maximum number of electrons in the p subshell is",
+       "options": [
+        "6",
+        "2",
+        "10",
+        "14"
+       ],
+       "correctIndex": 0,
+       "explanation": "There are three p orbitals, each with two electrons."
+      },
+      {
+       "prompt": "Which orbital is filled immediately after 3p?",
+       "options": [
+        "3d",
+        "4s",
+        "4p",
+        "3s"
+       ],
+       "correctIndex": 1,
+       "explanation": "The 4s orbital has lower energy than 3d."
+      },
+      {
+       "prompt": "The number of unpaired electrons in an oxygen atom (1s² 2s² 2p⁴) is",
+       "options": [
+        "4",
+        "0",
+        "1",
+        "2"
+       ],
+       "correctIndex": 3,
+       "explanation": "By Hund’s rule, the 2p orbitals hold 2, 1, 1 electrons, leaving two unpaired."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-periodicity",
+   "intro": "The periodic table arranges elements by atomic number so that elements with the same number of outer electrons fall in the same group. JAMB tests trends in atomic radius, ionisation energy, electronegativity and the properties of the groups.",
+   "keyFormula": "Across a period: radius falls, ionisation energy rises. Down a group: radius rises, ionisation energy falls.",
+   "sections": [
+    {
+     "id": "trends",
+     "title": "Trends in the periodic table",
+     "body": [
+      "**Period** = row (the number of shells). **Group** = column (the number of outer electrons). Elements in a group have similar properties. The table has the **s-block** (groups 1 and 2), **p-block** (groups 13–18), **d-block** (the transition metals) and **f-block**.",
+      "| Property | Across a period (left to right) | Down a group |",
+      "| Atomic radius | decreases (more nuclear charge, same shell) | increases (more shells) |",
+      "| Ionisation energy | increases | decreases |",
+      "| Electronegativity | increases | decreases |",
+      "| Metallic character | decreases | increases |",
+      "| Electron affinity | generally increases | decreases |",
+      "**First ionisation energy** is the energy needed to remove one electron from each atom of a gaseous element. A big jump between successive ionisation energies shows the number of outer electrons: a big jump after the second means the element is in group 2.",
+      "**Irregularities:** the first ionisation energy of oxygen is lower than nitrogen’s (electron repulsion in a paired p orbital), and boron’s is lower than beryllium’s.",
+      "**Group 1: the alkali metals** (Li, Na, K): soft, low density, very reactive, store under oil. They react with water: 2Na + 2H₂O → 2NaOH + H₂. Reactivity **increases** down the group.",
+      "**Group 2: the alkaline earth metals** (Mg, Ca, Ba): harder, less reactive than group 1. **Group 17: the halogens** (F, Cl, Br, I): diatomic, coloured, reactivity **decreases** down the group. Fluorine is the most reactive and chlorine is a greenish-yellow gas, bromine a red-brown liquid and iodine a purple-black solid. **Group 18: the noble gases**: full outer shell, unreactive, monatomic."
+     ],
+     "keyPoints": [
+      "Across a period: radius down, ionisation energy up.",
+      "Group 1 reactivity rises down; group 17 reactivity falls down."
+     ],
+     "exercises": [
+      {
+       "prompt": "Down group 1 of the periodic table, the reactivity of the metals",
+       "options": [
+        "increases",
+        "decreases",
+        "remains the same",
+        "first increases then decreases"
+       ],
+       "correctIndex": 0,
+       "explanation": "The outer electron is further from the nucleus and is lost more easily."
+      },
+      {
+       "prompt": "Which element has the largest atomic radius?",
+       "options": [
+        "Lithium",
+        "Sodium",
+        "Potassium",
+        "Magnesium"
+       ],
+       "correctIndex": 2,
+       "explanation": "Potassium is the lowest in group 1 and has the most shells (and group 1 atoms are larger than group 2 in the same period)."
+      },
+      {
+       "prompt": "Which of these has the highest first ionisation energy?",
+       "options": [
+        "Sodium",
+        "Magnesium",
+        "Fluorine",
+        "Neon"
+       ],
+       "correctIndex": 3,
+       "explanation": "Noble gases have the highest, since their outer shells are full."
+      },
+      {
+       "prompt": "The most reactive halogen is",
+       "options": [
+        "chlorine",
+        "fluorine",
+        "bromine",
+        "iodine"
+       ],
+       "correctIndex": 1,
+       "explanation": "Reactivity decreases down group 17."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-bonding",
+   "intro": "Atoms join by sharing, giving or pooling electrons. JAMB asks you to identify the type of bond, compare properties, and give the shapes of simple molecules.",
+   "keyFormula": "Ionic: transfer. Covalent: sharing. Metallic: sea of electrons.",
+   "sections": [
+    {
+     "id": "types",
+     "title": "Types of bonds",
+     "body": [
+      "| Bond | How it forms | Properties | Examples |",
+      "| Ionic (electrovalent) | transfer of electrons from a metal to a non-metal | high melting point, conducts when molten or dissolved, soluble in water | NaCl, MgO, CaCl₂ |",
+      "| Covalent | sharing of electron pairs between non-metals | low melting and boiling points, do not conduct, often dissolve in organic solvents | H₂O, CH₄, CO₂, Cl₂ |",
+      "| Dative (coordinate) | both shared electrons come from one atom | as covalent | NH₄⁺, H₃O⁺, CO |",
+      "| Metallic | positive ions in a “sea” of delocalised electrons | conduct heat and electricity, malleable, ductile, shiny | all metals |",
+      "**Single, double and triple bonds:** Cl–Cl (single), O=O (double), N≡N (triple). The more bonds, the shorter and stronger.",
+      "**Giant covalent structures** (diamond, graphite, silica) have very high melting points. **Diamond** is very hard, has no free electrons, and does not conduct. **Graphite** has layers that slide (a lubricant), and it conducts because of delocalised electrons.",
+      "**Polar bonds:** where two atoms have different electronegativities, the shared pair is pulled towards one, so the bond is polar (HCl, H₂O). **Intermolecular forces:** **hydrogen bonds** (between H and N, O or F; these give water its high boiling point), **dipole-dipole** attraction, and weak **van der Waals** forces (which increase with molecular size)."
+     ],
+     "keyPoints": [
+      "Ionic = metal + non-metal. Covalent = non-metal + non-metal.",
+      "Graphite conducts; diamond does not."
+     ],
+     "exercises": [
+      {
+       "prompt": "The type of bond in sodium chloride is",
+       "options": [
+        "covalent",
+        "metallic",
+        "ionic",
+        "dative"
+       ],
+       "correctIndex": 2,
+       "explanation": "Sodium transfers an electron to chlorine."
+      },
+      {
+       "prompt": "Which of these has a covalent bond?",
+       "options": [
+        "Methane",
+        "Magnesium oxide",
+        "Sodium chloride",
+        "Calcium chloride"
+       ],
+       "correctIndex": 0,
+       "explanation": "Carbon and hydrogen are both non-metals and share electrons."
+      },
+      {
+       "prompt": "A substance that conducts electricity only when molten or dissolved in water is likely to be",
+       "options": [
+        "metallic",
+        "ionic",
+        "giant covalent",
+        "simple molecular"
+       ],
+       "correctIndex": 1,
+       "explanation": "The ions are free to move only when the solid is molten or dissolved."
+      },
+      {
+       "prompt": "The high boiling point of water compared with H₂S is due to",
+       "options": [
+        "ionic bonding",
+        "metallic bonding",
+        "covalent bonding",
+        "hydrogen bonding"
+       ],
+       "correctIndex": 3,
+       "explanation": "Hydrogen bonds between water molecules need more energy to break."
+      }
+     ]
+    },
+    {
+     "id": "shapes",
+     "title": "Shapes of simple molecules",
+     "body": [
+      "The shape depends on how many bonding pairs and lone pairs surround the central atom. Electron pairs repel and spread out as far as possible (**VSEPR**). **Lone pairs repel more than bonding pairs.**",
+      "| Molecule | Bonding pairs | Lone pairs | Shape | Bond angle |",
+      "| BeCl₂, CO₂ | 2 | 0 | linear | 180° |",
+      "| BF₃ | 3 | 0 | trigonal planar | 120° |",
+      "| CH₄ | 4 | 0 | tetrahedral | 109.5° |",
+      "| NH₃ | 3 | 1 | pyramidal | 107° |",
+      "| H₂O | 2 | 2 | bent (V-shaped) | 104.5° |",
+      "**Why the angles shrink:** in NH₃ there is one lone pair and in H₂O there are two, and the extra repulsion squeezes the angle below 109.5°.",
+      "**Dot-and-cross diagrams** show only the outer electrons. In H₂O, oxygen shares a pair with each hydrogen and keeps two lone pairs."
+     ],
+     "keyPoints": [
+      "CH₄ tetrahedral 109.5°. NH₃ pyramidal. H₂O bent. CO₂ linear.",
+      "Lone pairs squeeze the bond angle."
+     ],
+     "exercises": [
+      {
+       "prompt": "The shape of a methane molecule is",
+       "options": [
+        "tetrahedral",
+        "planar",
+        "linear",
+        "pyramidal"
+       ],
+       "correctIndex": 0,
+       "explanation": "Four bonding pairs and no lone pairs."
+      },
+      {
+       "prompt": "The water molecule is bent because the oxygen atom has",
+       "options": [
+        "no lone pair",
+        "three lone pairs",
+        "two lone pairs",
+        "one lone pair"
+       ],
+       "correctIndex": 2,
+       "explanation": "The two lone pairs push the bonded pairs closer together."
+      },
+      {
+       "prompt": "Carbon dioxide has a bond angle of",
+       "options": [
+        "120°",
+        "109.5°",
+        "104.5°",
+        "180°"
+       ],
+       "correctIndex": 3,
+       "explanation": "The molecule is linear, with two double bonds."
+      },
+      {
+       "prompt": "The shape of the ammonia molecule is",
+       "options": [
+        "tetrahedral",
+        "pyramidal",
+        "linear",
+        "trigonal planar"
+       ],
+       "correctIndex": 1,
+       "explanation": "It has three bonding pairs and one lone pair."
+      }
+     ],
+     "figure": {
+      "file": "jchm-shapes.svg",
+      "alt": "Five molecules drawn with their bonds and lone pairs: carbon dioxide (linear), boron trifluoride (trigonal planar), methane (tetrahedral), ammonia (pyramidal) and water (bent).",
+      "caption": "The more lone pairs on the central atom, the smaller the bond angle."
+     }
+    }
+   ]
+  },
+  {
+   "id": "chm-nuclear",
+   "intro": "Radioactivity is the spontaneous breakdown of an unstable nucleus. JAMB asks about the three kinds of radiation, nuclear equations, half-life and the uses and dangers of radioisotopes.",
+   "keyFormula": "After n half-lives, the fraction left is (½)ⁿ",
+   "sections": [
+    {
+     "id": "radiation",
+     "title": "Types of radiation and nuclear equations",
+     "body": [
+      "| Radiation | Nature | Charge | Penetration | Stopped by |",
+      "| Alpha (α) | helium nucleus ⁴₂He | +2 | least | paper, skin |",
+      "| Beta (β) | fast electron ⁰₋₁e | −1 | medium | thin aluminium |",
+      "| Gamma (γ) | electromagnetic wave | 0 | most | thick lead or concrete |",
+      "The ionising power is highest for alpha and lowest for gamma. In an electric field, alpha bends towards the negative plate, beta towards the positive plate (more strongly), and gamma is not deflected.",
+      "**Nuclear equations:** the mass numbers and atomic numbers must balance on both sides. **Alpha decay** lowers the mass number by 4 and the atomic number by 2: ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He. **Beta decay** raises the atomic number by 1 and leaves the mass number unchanged: ¹⁴₆C → ¹⁴₇N + ⁰₋₁e. **Gamma emission** changes neither.",
+      "**Fission** is the splitting of a heavy nucleus (uranium-235) into smaller ones, releasing energy (nuclear reactors and the atomic bomb). **Fusion** is the joining of light nuclei (hydrogen into helium) and powers the sun."
+     ],
+     "keyPoints": [
+      "Alpha: −4 mass, −2 atomic. Beta: +1 atomic. Gamma: no change.",
+      "Alpha most ionising, gamma most penetrating."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which radiation has the greatest penetrating power?",
+       "options": [
+        "Alpha particles",
+        "Beta particles",
+        "Gamma rays",
+        "Cathode rays"
+       ],
+       "correctIndex": 2,
+       "explanation": "It needs thick lead or concrete to stop it."
+      },
+      {
+       "prompt": "When an atom emits an alpha particle, its atomic number",
+       "options": [
+        "decreases by 2",
+        "increases by 2",
+        "decreases by 4",
+        "does not change"
+       ],
+       "correctIndex": 0,
+       "explanation": "An alpha particle carries away 2 protons."
+      },
+      {
+       "prompt": "In the decay ²³⁸₉₂U → ²³⁴₉₀Th + X, the particle X is",
+       "options": [
+        "a beta particle",
+        "an alpha particle",
+        "a gamma ray",
+        "a neutron"
+       ],
+       "correctIndex": 1,
+       "explanation": "The mass number falls by 4 and the atomic number by 2, which is ⁴₂He."
+      },
+      {
+       "prompt": "The process by which the sun produces energy is",
+       "options": [
+        "nuclear fission",
+        "radioactive decay",
+        "combustion",
+        "nuclear fusion"
+       ],
+       "correctIndex": 3,
+       "explanation": "Hydrogen nuclei fuse to form helium."
+      }
+     ]
+    },
+    {
+     "id": "halflife",
+     "title": "Half-life and uses",
+     "body": [
+      "The **half-life (t½)** is the time taken for half of the atoms in a radioactive sample to decay. It is constant for a given isotope and is not changed by temperature or pressure.",
+      "**Worked example:** a sample has 80 g of an isotope with a half-life of 4 days. After 12 days, the number of half-lives is 12 ÷ 4 = 3. The mass left = 80 × (½)³ = 80 ÷ 8 = **10 g**.",
+      "**Uses of radioisotopes:** **carbon-14** dating of old wood and fossils; **cobalt-60** gamma rays to treat cancer and to sterilise equipment; **iodine-131** for the thyroid; **tracers** to detect leaks in pipes and to study uptake of fertilisers; thickness gauges; and **uranium-238** dating of rocks.",
+      "**Dangers:** radiation damages cells and causes burns, cancer and genetic mutations. Radioactive waste must be stored carefully, and workers use lead shields and badges."
+     ],
+     "keyPoints": [
+      "Fraction left = (½)ⁿ where n = time ÷ half-life.",
+      "C-14 dates organic remains."
+     ],
+     "example": {
+      "problem": "A sample of 64 g of a radioisotope has a half-life of 2 hours. How much is left after 8 hours?",
+      "steps": [
+       "Number of half-lives = 8 ÷ 2 = 4.",
+       "Mass left = 64 × (½)⁴ = 64 ÷ 16."
+      ],
+      "answer": "4 g"
+     },
+     "exercises": [
+      {
+       "prompt": "A radioactive element has a half-life of 5 days. What fraction of it remains after 15 days?",
+       "options": [
+        "1/8",
+        "1/3",
+        "1/4",
+        "1/15"
+       ],
+       "correctIndex": 0,
+       "explanation": "15 ÷ 5 = 3 half-lives, and (½)³ = 1/8."
+      },
+      {
+       "prompt": "The isotope used for dating ancient wood is",
+       "options": [
+        "cobalt-60",
+        "iodine-131",
+        "carbon-14",
+        "uranium-235"
+       ],
+       "correctIndex": 2,
+       "explanation": "The ratio of C-14 to C-12 shows how long ago the plant died."
+      },
+      {
+       "prompt": "The half-life of a radioactive substance is affected by",
+       "options": [
+        "temperature",
+        "pressure",
+        "chemical combination",
+        "none of these factors"
+       ],
+       "correctIndex": 3,
+       "explanation": "It depends only on the nucleus."
+      },
+      {
+       "prompt": "Cobalt-60 is used in medicine as a source of",
+       "options": [
+        "alpha particles",
+        "gamma rays",
+        "neutrons",
+        "beta particles only"
+       ],
+       "correctIndex": 1,
+       "explanation": "Gamma rays kill cancer cells."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-air-pollution",
+   "intro": "Air is a mixture, and human activity pollutes it. JAMB asks about the composition of air, the main pollutants, their sources and effects, and global warming and acid rain.",
+   "keyFormula": "Air: 78% nitrogen, 21% oxygen, 0.03% carbon dioxide",
+   "sections": [
+    {
+     "id": "air",
+     "title": "Composition of air and pollution",
+     "body": [
+      "**Composition of dry air by volume:** nitrogen 78%, oxygen 21%, argon about 0.9%, carbon dioxide 0.03%, plus traces of other noble gases and a variable amount of water vapour.",
+      "| Pollutant | Source | Effect |",
+      "| Carbon monoxide (CO) | incomplete burning of fuels, car exhausts | poisonous: combines with haemoglobin and stops oxygen carriage |",
+      "| Carbon dioxide (CO₂) | burning of fuels, respiration, deforestation | global warming (a greenhouse gas) |",
+      "| Sulphur dioxide (SO₂) | burning coal and fuel oil, smelting | acid rain, breathing problems |",
+      "| Oxides of nitrogen (NO, NO₂) | car engines, lightning | acid rain, smog |",
+      "| Hydrocarbons | unburnt fuel | smog, cancer |",
+      "| Lead compounds | leaded petrol | brain damage in children |",
+      "| Chlorofluorocarbons (CFCs) | aerosols, fridges | break down the ozone layer |",
+      "| Particulates, soot | burning, gas flares | respiratory disease |",
+      "**Acid rain** is rain with a pH below 5.6, caused by SO₂ and NO₂ dissolving to form sulphuric and nitric acids. It damages buildings (it attacks limestone and marble), kills fish and trees, and corrodes metals.",
+      "**Global warming and the greenhouse effect:** CO₂, methane, water vapour and CFCs trap heat in the atmosphere. This raises the earth’s temperature, melts ice and raises sea levels.",
+      "**The ozone layer** is in the stratosphere and absorbs harmful ultraviolet rays. CFCs destroy it.",
+      "**Controlling pollution:** use catalytic converters in vehicles, use unleaded petrol, plant trees, use cleaner fuels (natural gas, solar), stop gas flaring, and treat waste before release."
+     ],
+     "keyPoints": [
+      "CO poisons by combining with haemoglobin. SO₂ and NO₂ make acid rain.",
+      "CFCs damage ozone. CO₂ and methane cause global warming."
+     ],
+     "exercises": [
+      {
+       "prompt": "The gas that causes the destruction of the ozone layer is",
+       "options": [
+        "carbon dioxide",
+        "sulphur dioxide",
+        "chlorofluorocarbon",
+        "carbon monoxide"
+       ],
+       "correctIndex": 2,
+       "explanation": "CFCs release chlorine atoms in the stratosphere."
+      },
+      {
+       "prompt": "Acid rain is mainly caused by",
+       "options": [
+        "sulphur dioxide and oxides of nitrogen",
+        "carbon monoxide and ozone",
+        "methane and CO₂",
+        "argon and neon"
+       ],
+       "correctIndex": 0,
+       "explanation": "They form sulphuric and nitric acids with water."
+      },
+      {
+       "prompt": "Carbon monoxide is poisonous because it",
+       "options": [
+        "dissolves in blood",
+        "combines with haemoglobin",
+        "forms acid in the blood",
+        "makes the blood clot"
+       ],
+       "correctIndex": 1,
+       "explanation": "It forms carboxyhaemoglobin, which cannot carry oxygen."
+      },
+      {
+       "prompt": "The percentage by volume of oxygen in air is about",
+       "options": [
+        "78%",
+        "1%",
+        "0.03%",
+        "21%"
+       ],
+       "correctIndex": 3,
+       "explanation": "Nitrogen is 78%."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-solubility",
+   "intro": "A solution is a uniform mixture of a solute dissolved in a solvent. JAMB asks about saturated solutions, solubility curves, colloids and the factors that affect solubility.",
+   "keyFormula": "Solubility = mass of solute that saturates a given mass of solvent at a given temperature",
+   "sections": [
+    {
+     "id": "sol",
+     "title": "Solutions and solubility",
+     "body": [
+      "A **solution** is made of a **solute** (the substance that dissolves) and a **solvent** (the substance that dissolves it). Water is the **universal solvent**. “Like dissolves like”: polar and ionic solutes dissolve in water, and non-polar solutes (grease, wax, iodine) dissolve in non-polar solvents such as kerosene, ethanol or tetrachloromethane.",
+      "| Solution type | Meaning |",
+      "| Unsaturated | can still dissolve more solute at that temperature |",
+      "| Saturated | holds the most solute possible at that temperature; extra solute stays undissolved |",
+      "| Supersaturated | holds more than normal; unstable, crystals form quickly |",
+      "**Solubility** is the number of grams of solute that saturate 100 g of water (or 1 dm³) at a given temperature. A **solubility curve** is a graph of solubility against temperature. For most solids, **solubility rises with temperature** (KNO₃ strongly, NaCl slightly). For **gases**, solubility **falls** as temperature rises and rises with pressure (Henry’s law), which is why fizzy drinks go flat when warm.",
+      "**Example:** if 100 g of water dissolves 36 g of NaCl at 20 °C, then a saturated solution holds 36 g of NaCl per 100 g of water. If 50 g of water is used, it dissolves 18 g.",
+      "**Concentration:** mol dm⁻³ (molarity) = moles of solute ÷ volume in dm³. Mass concentration (g dm⁻³) = molarity × molar mass.",
+      "**Crystallisation** from a saturated solution: cool a hot saturated solution and the solute that is less soluble in the cold crystallises out."
+     ],
+     "keyPoints": [
+      "Solid solubility usually rises with temperature; gas solubility falls.",
+      "Saturated: no more can dissolve at that temperature."
+     ],
+     "exercises": [
+      {
+       "prompt": "A solution which can dissolve no more solute at a given temperature is",
+       "options": [
+        "saturated",
+        "unsaturated",
+        "dilute",
+        "supersaturated"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is in equilibrium with undissolved solute."
+      },
+      {
+       "prompt": "Which of these will dissolve in kerosene but not in water?",
+       "options": [
+        "Sodium chloride",
+        "Sugar",
+        "Candle wax",
+        "Copper sulphate"
+       ],
+       "correctIndex": 2,
+       "explanation": "Wax is non-polar, so it dissolves in a non-polar solvent."
+      },
+      {
+       "prompt": "The solubility of a gas in water",
+       "options": [
+        "increases as temperature increases",
+        "is independent of temperature",
+        "decreases as pressure increases",
+        "decreases as temperature increases"
+       ],
+       "correctIndex": 3,
+       "explanation": "Hot water holds less dissolved gas."
+      },
+      {
+       "prompt": "If 36 g of NaCl saturate 100 g of water, the mass that saturates 250 g of water is",
+       "options": [
+        "36 g",
+        "90 g",
+        "72 g",
+        "144 g"
+       ],
+       "correctIndex": 1,
+       "explanation": "36 × 250 ÷ 100 = 90 g."
+      }
+     ]
+    },
+    {
+     "id": "colloid",
+     "title": "Colloids, suspensions and solutions",
+     "body": [
+      "| Type | Particle size | Settles? | Passes through filter paper? | Example |",
+      "| True solution | very small (under 1 nm) | no | yes | salt water |",
+      "| Colloid | 1 to 1000 nm | no | yes | milk, fog, starch solution, blood, ink |",
+      "| Suspension | large | yes | no | muddy water, chalk in water |",
+      "A colloid scatters light: the **Tyndall effect** (a beam of light is seen passing through it). Examples: an **emulsion** (liquid in liquid, such as milk), a **foam**, an **aerosol** (fog, smoke) and a **gel** (jelly).",
+      "**Efflorescence:** a hydrated salt loses its water of crystallisation to dry air (washing soda, Na₂CO₃·10H₂O). **Deliquescence:** a substance absorbs so much water from the air that it dissolves (NaOH, CaCl₂, anhydrous FeCl₃). **Hygroscopic:** a substance takes up water from the air without dissolving (conc. H₂SO₄, silica gel, CaO)."
+     ],
+     "keyPoints": [
+      "Tyndall effect: colloids scatter light.",
+      "Efflorescent: loses water. Deliquescent: dissolves in absorbed water."
+     ],
+     "exercises": [
+      {
+       "prompt": "A mixture whose particles scatter a beam of light but do not settle on standing is a",
+       "options": [
+        "suspension",
+        "true solution",
+        "colloid",
+        "precipitate"
+       ],
+       "correctIndex": 2,
+       "explanation": "This is the Tyndall effect."
+      },
+      {
+       "prompt": "Sodium hydroxide pellets left exposed to air become wet and dissolve. This property is",
+       "options": [
+        "deliquescence",
+        "efflorescence",
+        "sublimation",
+        "dehydration"
+       ],
+       "correctIndex": 0,
+       "explanation": "It absorbs water from the air until it dissolves."
+      },
+      {
+       "prompt": "Which of these is a suspension?",
+       "options": [
+        "Salt solution",
+        "Muddy water",
+        "Milk",
+        "Starch solution"
+       ],
+       "correctIndex": 1,
+       "explanation": "The soil particles settle and can be filtered off."
+      },
+      {
+       "prompt": "Washing soda crystals turn into powder in dry air. This is",
+       "options": [
+        "deliquescence",
+        "hydration",
+        "crystallisation",
+        "efflorescence"
+       ],
+       "correctIndex": 3,
+       "explanation": "The crystals lose water of crystallisation."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-acids-bases",
+   "intro": "Acids and bases are among the most tested ideas in chemistry. JAMB asks for definitions (Arrhenius, Brønsted-Lowry, Lewis), strength, properties and indicators.",
+   "keyFormula": "Acid: proton (H⁺) donor. Base: proton acceptor. Alkali: soluble base.",
+   "sections": [
+    {
+     "id": "defs",
+     "title": "Definitions and properties",
+     "body": [
+      "**Arrhenius:** an acid gives H⁺ ions in water; a base gives OH⁻ ions in water. **Brønsted-Lowry:** an acid is a **proton donor** and a base is a **proton acceptor**. **Lewis:** an acid is an electron-pair acceptor and a base is an electron-pair donor.",
+      "An **alkali** is a base that dissolves in water (NaOH, KOH, NH₃ solution, Ca(OH)₂). Most bases (CuO, MgO, Fe₂O₃) are insoluble.",
+      "**Conjugate pairs:** HCl + H₂O → H₃O⁺ + Cl⁻. HCl is the acid and Cl⁻ is its conjugate base. H₂O is the base and H₃O⁺ is its conjugate acid. **Water is amphoteric** (it can act as an acid or a base), and so are Al₂O₃ and ZnO.",
+      "**Strong or weak:** a strong acid ionises completely (HCl, HNO₃, H₂SO₄). A weak acid ionises only slightly (ethanoic acid CH₃COOH, carbonic acid H₂CO₃). **Strong bases:** NaOH, KOH. **Weak base:** NH₃. Strength is not the same as concentration.",
+      "**Basicity** is the number of H⁺ ions an acid can give: HCl is monobasic, H₂SO₄ is dibasic and H₃PO₄ is tribasic.",
+      "**Reactions of acids:** acid + metal → salt + hydrogen (Zn + 2HCl → ZnCl₂ + H₂); acid + base → salt + water (neutralisation); acid + carbonate → salt + water + carbon dioxide.",
+      "| Indicator | In acid | In alkali |",
+      "| Litmus | red | blue |",
+      "| Methyl orange | red | yellow |",
+      "| Phenolphthalein | colourless | pink |",
+      "| Universal indicator | red to yellow | blue to purple |",
+      "**Titration indicators:** methyl orange for a strong acid with a weak base; phenolphthalein for a weak acid with a strong base; either for a strong acid with a strong base."
+     ],
+     "keyPoints": [
+      "Acid = proton donor. Base = proton acceptor.",
+      "Phenolphthalein: colourless in acid, pink in alkali."
+     ],
+     "exercises": [
+      {
+       "prompt": "According to Brønsted-Lowry, an acid is a substance that",
+       "options": [
+        "donates protons",
+        "accepts protons",
+        "donates electrons",
+        "accepts electrons"
+       ],
+       "correctIndex": 0,
+       "explanation": "A proton is an H⁺ ion."
+      },
+      {
+       "prompt": "Which of these is a weak acid?",
+       "options": [
+        "Hydrochloric acid",
+        "Nitric acid",
+        "Ethanoic acid",
+        "Sulphuric acid"
+       ],
+       "correctIndex": 2,
+       "explanation": "It ionises only slightly in water."
+      },
+      {
+       "prompt": "Phenolphthalein turns pink in",
+       "options": [
+        "hydrochloric acid",
+        "sulphuric acid",
+        "vinegar",
+        "sodium hydroxide solution"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is pink in alkaline solutions."
+      },
+      {
+       "prompt": "In the reaction NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, water acts as",
+       "options": [
+        "a base",
+        "an acid",
+        "a catalyst",
+        "an oxidising agent"
+       ],
+       "correctIndex": 1,
+       "explanation": "Water donates a proton to ammonia."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-salts",
+   "intro": "A salt forms when the H⁺ of an acid is replaced by a metal or by ammonium. JAMB asks about the types of salt, how to prepare them, and why some salt solutions are acidic or basic (hydrolysis).",
+   "keyFormula": "Acid + base → salt + water.  Soluble salt: use titration or excess solid.  Insoluble salt: precipitation.",
+   "sections": [
+    {
+     "id": "types",
+     "title": "Types of salts and their preparation",
+     "body": [
+      "| Type | Meaning | Example |",
+      "| Normal salt | all the H⁺ replaced | NaCl, Na₂SO₄ |",
+      "| Acid salt | only part of the H⁺ replaced | NaHSO₄, NaHCO₃ |",
+      "| Basic salt | contains OH⁻ or O²⁻ | Zn(OH)Cl |",
+      "| Double salt | two salts crystallise together | alum, K₂SO₄·Al₂(SO₄)₃·24H₂O |",
+      "| Complex salt | contains a complex ion | K₄Fe(CN)₆ |",
+      "**Preparation of salts:** **(1) Soluble salt from an acid + insoluble base, metal or carbonate:** add excess solid to the warm acid, filter off the excess, evaporate the filtrate and crystallise. **(2) Soluble salt of sodium, potassium or ammonium:** titrate the alkali with the acid using an indicator, then repeat without the indicator and crystallise. **(3) Insoluble salt:** mix two soluble solutions (precipitation), then filter, wash and dry (BaSO₄ from BaCl₂ + Na₂SO₄). **(4) Anhydrous chlorides** (FeCl₃, AlCl₃) are made by passing dry chlorine over heated metal.",
+      "**Solubility rules:** all **nitrates**, all **sodium, potassium and ammonium** salts are soluble. Most **chlorides** are soluble except **AgCl and PbCl₂**. Most **sulphates** are soluble except **BaSO₄, PbSO₄ and CaSO₄** (slightly). Most **carbonates** are insoluble except those of Na, K and NH₄.",
+      "**Hydrolysis of salts:** salt of a strong acid and strong base (NaCl) gives a **neutral** solution. Strong acid + weak base (NH₄Cl, CuSO₄) gives an **acidic** solution. Weak acid + strong base (Na₂CO₃, CH₃COONa) gives an **alkaline** solution.",
+      "**Water of crystallisation:** CuSO₄·5H₂O (blue) loses water on heating to give white anhydrous CuSO₄, which turns blue again with water (a test for water)."
+     ],
+     "keyPoints": [
+      "Nitrates, Na, K and NH₄ salts are all soluble.",
+      "Strong acid + weak base: acidic. Weak acid + strong base: alkaline."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which of these salts is insoluble in water?",
+       "options": [
+        "Sodium sulphate",
+        "Potassium nitrate",
+        "Barium sulphate",
+        "Ammonium chloride"
+       ],
+       "correctIndex": 2,
+       "explanation": "BaSO₄ is insoluble, so it is made by precipitation."
+      },
+      {
+       "prompt": "An aqueous solution of sodium carbonate is",
+       "options": [
+        "alkaline",
+        "acidic",
+        "neutral",
+        "amphoteric"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is the salt of a strong base and a weak acid."
+      },
+      {
+       "prompt": "Which is an acid salt?",
+       "options": [
+        "NaCl",
+        "NaHCO₃",
+        "Na₂CO₃",
+        "KNO₃"
+       ],
+       "correctIndex": 1,
+       "explanation": "Only one of the two H⁺ of carbonic acid has been replaced."
+      },
+      {
+       "prompt": "Anhydrous copper(II) sulphate is used to test for",
+       "options": [
+        "oxygen",
+        "carbon dioxide",
+        "hydrogen",
+        "water"
+       ],
+       "correctIndex": 3,
+       "explanation": "It turns from white to blue."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-ph",
+   "intro": "The pH scale measures acidity. JAMB gives calculations: find pH from concentration, find concentration from pH, and use Kw. These are quick marks once you know the three formulae.",
+   "keyFormula": "pH = −log[H⁺]   pOH = −log[OH⁻]   pH + pOH = 14   (at 25 °C)",
+   "sections": [
+    {
+     "id": "ph",
+     "title": "pH calculations",
+     "body": [
+      "**pH** = −log₁₀[H⁺]. A solution with pH 7 is neutral, below 7 acidic, and above 7 alkaline. Each pH unit is a ten-fold change in [H⁺].",
+      "**Water** ionises slightly: H₂O ⇌ H⁺ + OH⁻. The **ionic product of water, Kw = [H⁺][OH⁻] = 1 × 10⁻¹⁴ mol² dm⁻⁶** at 25 °C. So **pH + pOH = 14**.",
+      "**Examples:** 0.001 mol dm⁻³ HCl (a strong acid): [H⁺] = 10⁻³, so pH = 3. 0.01 mol dm⁻³ NaOH: [OH⁻] = 10⁻², pOH = 2, so pH = 12. 0.05 mol dm⁻³ H₂SO₄ (dibasic): [H⁺] = 0.10 = 10⁻¹, so pH = 1.",
+      "**Finding [H⁺] from pH:** [H⁺] = 10^(−pH). A solution of pH 4 has [H⁺] = 10⁻⁴ mol dm⁻³.",
+      "**Weak acids:** **Ka** = [H⁺][A⁻] ÷ [HA], and **pKa = −log Ka**. The stronger the acid, the larger the Ka and the smaller the pKa. For a weak base, **Kb** and **pKb** work the same way. **Ka × Kb = Kw** for a conjugate pair.",
+      "**Buffer solution:** resists changes in pH when small amounts of acid or alkali are added. It is made from a weak acid and its salt (ethanoic acid + sodium ethanoate) or a weak base and its salt (NH₃ + NH₄Cl).",
+      "**Measuring pH:** a pH meter is accurate; universal indicator paper gives an approximate value."
+     ],
+     "keyPoints": [
+      "pH = −log[H⁺]. pH + pOH = 14. Kw = 10⁻¹⁴.",
+      "Dibasic acid: [H⁺] is double the acid concentration."
+     ],
+     "example": {
+      "problem": "Calculate the pH of 0.02 mol dm⁻³ HCl, giving your answer to one decimal place (log 2 = 0.30).",
+      "steps": [
+       "HCl is a strong monobasic acid, so [H⁺] = 0.02 = 2 × 10⁻².",
+       "pH = −log(2 × 10⁻²) = −(0.30 − 2) = 2 − 0.30."
+      ],
+      "answer": "pH = 1.7"
+     },
+     "exercises": [
+      {
+       "prompt": "The pH of a 0.001 mol dm⁻³ solution of hydrochloric acid is",
+       "options": [
+        "3",
+        "1",
+        "11",
+        "0.001"
+       ],
+       "correctIndex": 0,
+       "explanation": "pH = −log(10⁻³) = 3."
+      },
+      {
+       "prompt": "The pH of a 0.01 mol dm⁻³ solution of sodium hydroxide is",
+       "options": [
+        "2",
+        "10",
+        "12",
+        "14"
+       ],
+       "correctIndex": 2,
+       "explanation": "pOH = 2, so pH = 14 − 2 = 12."
+      },
+      {
+       "prompt": "A solution with a pH of 5 has a hydrogen ion concentration of",
+       "options": [
+        "5 mol dm⁻³",
+        "10⁵ mol dm⁻³",
+        "10⁻⁹ mol dm⁻³",
+        "10⁻⁵ mol dm⁻³"
+       ],
+       "correctIndex": 3,
+       "explanation": "[H⁺] = 10^(−pH)."
+      },
+      {
+       "prompt": "Which of these is a buffer solution?",
+       "options": [
+        "Hydrochloric acid and sodium chloride",
+        "Ethanoic acid and sodium ethanoate",
+        "Sodium hydroxide and water",
+        "Sulphuric acid and water"
+       ],
+       "correctIndex": 1,
+       "explanation": "A weak acid with its salt resists pH changes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-redox",
+   "intro": "Redox is the transfer of electrons: oxidation and reduction always happen together. JAMB asks for oxidation numbers, which species are oxidised or reduced, and oxidising and reducing agents.",
+   "keyFormula": "OIL RIG: Oxidation Is Loss of electrons; Reduction Is Gain",
+   "sections": [
+    {
+     "id": "defs",
+     "title": "Oxidation, reduction and oxidation numbers",
+     "body": [
+      "| | Oxidation | Reduction |",
+      "| Electrons | loss | gain |",
+      "| Oxygen | gain | loss |",
+      "| Hydrogen | loss | gain |",
+      "| Oxidation number | increases | decreases |",
+      "**Rules for oxidation numbers:** an uncombined element is 0 (Cu, O₂). A simple ion has its charge (Na⁺ = +1, O²⁻ = −2). Oxygen is −2 (except in peroxides, −1). Hydrogen is +1 (except in metal hydrides, −1). Fluorine is always −1. The sum in a neutral compound is 0 and in an ion equals its charge.",
+      "**Examples:** Mn in KMnO₄: +1 + Mn + 4(−2) = 0, so Mn = **+7**. Cr in Cr₂O₇²⁻: 2Cr + 7(−2) = −2, so Cr = **+6**. S in H₂SO₄: 2 + S − 8 = 0, so S = **+6**. N in NH₃ = **−3**. Cl in HClO₃ = **+5**.",
+      "**Oxidising agent** (oxidant): takes electrons and is reduced. Examples: KMnO₄, K₂Cr₂O₇, Cl₂, conc. HNO₃, H₂O₂. **Reducing agent** (reductant): gives electrons and is oxidised. Examples: metals, H₂, CO, H₂S, SO₂, Fe²⁺, KI.",
+      "**Worked example:** Zn + CuSO₄ → ZnSO₄ + Cu. Zinc goes from 0 to +2: it is **oxidised** and is the **reducing agent**. Copper goes from +2 to 0: it is **reduced**, and Cu²⁺ is the **oxidising agent**.",
+      "**Disproportionation:** one species is both oxidised and reduced, as in Cl₂ + 2NaOH → NaCl + NaOCl + H₂O.",
+      "**Tests:** acidified KMnO₄ is decolourised (purple to colourless) by a reducing agent. Acidified K₂Cr₂O₇ turns from orange to green with a reducing agent. KI turns brown (iodine) with an oxidising agent."
+     ],
+     "keyPoints": [
+      "OIL RIG. The oxidising agent is reduced. The reducing agent is oxidised.",
+      "Mn in KMnO₄ is +7. Cr in Cr₂O₇²⁻ is +6."
+     ],
+     "exercises": [
+      {
+       "prompt": "The oxidation number of manganese in KMnO₄ is",
+       "options": [
+        "+2",
+        "+4",
+        "+7",
+        "+6"
+       ],
+       "correctIndex": 2,
+       "explanation": "+1 + Mn − 8 = 0, so Mn = +7."
+      },
+      {
+       "prompt": "In the reaction Zn + Cu²⁺ → Zn²⁺ + Cu, the oxidising agent is",
+       "options": [
+        "Cu²⁺",
+        "Zn",
+        "Zn²⁺",
+        "Cu"
+       ],
+       "correctIndex": 0,
+       "explanation": "Cu²⁺ gains electrons and is reduced, so it is the oxidising agent."
+      },
+      {
+       "prompt": "The oxidation number of sulphur in H₂SO₄ is",
+       "options": [
+        "+4",
+        "+6",
+        "−2",
+        "+2"
+       ],
+       "correctIndex": 1,
+       "explanation": "2 + S − 8 = 0."
+      },
+      {
+       "prompt": "Which colour change shows that acidified potassium dichromate(VI) has been reduced?",
+       "options": [
+        "Green to orange",
+        "Purple to colourless",
+        "Colourless to brown",
+        "Orange to green"
+       ],
+       "correctIndex": 3,
+       "explanation": "Cr(VI) is orange and Cr(III) is green."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-electrolysis",
+   "intro": "Electrolysis uses electricity to cause chemical change, and electrochemical cells use chemical change to make electricity. JAMB tests the products at each electrode, Faraday’s laws and the electrochemical series.",
+   "keyFormula": "Anode (+): oxidation. Cathode (−): reduction.  Mass = (Q × molar mass) ÷ (n × 96 500)",
+   "sections": [
+    {
+     "id": "electrolysis",
+     "title": "Electrolysis",
+     "body": [
+      "**Electrolysis** is the breakdown of an ionic compound, molten or dissolved, by electric current. The **electrolyte** is the liquid that conducts. The **anode** is the positive electrode, where **oxidation** takes place (anions lose electrons). The **cathode** is the negative electrode, where **reduction** takes place (cations gain electrons). Current in the wire is carried by electrons; in the electrolyte it is carried by ions.",
+      "**Which ion is discharged?** Cations: the one lower in the electrochemical series is discharged first (Cu²⁺ and Ag⁺ and H⁺ before Na⁺). Anions: OH⁻ before SO₄²⁻ and NO₃⁻; **Cl⁻ is discharged in preference to OH⁻ when concentrated**.",
+      "| Electrolyte | Cathode product | Anode product |",
+      "| Molten NaCl | sodium | chlorine |",
+      "| Concentrated brine (NaCl solution) | hydrogen | chlorine (NaOH stays in solution) |",
+      "| Dilute H₂SO₄ (inert electrodes) | hydrogen | oxygen |",
+      "| CuSO₄ solution, copper electrodes | copper deposited | anode dissolves (copper refining) |",
+      "| CuSO₄ solution, platinum electrodes | copper | oxygen |",
+      "| Molten Al₂O₃ in cryolite | aluminium | oxygen |",
+      "**Uses:** **electroplating** (the object to be plated is the cathode, and the plating metal is the anode); **purification** of copper; manufacture of NaOH, Cl₂ and H₂ by the brine process; extraction of aluminium and sodium; anodising of aluminium."
+     ],
+     "keyPoints": [
+      "Anode: oxidation (anions). Cathode: reduction (cations).",
+      "Electroplating: the object is the cathode."
+     ],
+     "exercises": [
+      {
+       "prompt": "During the electrolysis of dilute sulphuric acid using platinum electrodes, the gas liberated at the anode is",
+       "options": [
+        "oxygen",
+        "hydrogen",
+        "sulphur dioxide",
+        "carbon dioxide"
+       ],
+       "correctIndex": 0,
+       "explanation": "OH⁻ is discharged in preference to SO₄²⁻."
+      },
+      {
+       "prompt": "In electroplating a spoon with silver, the spoon is made the",
+       "options": [
+        "anode",
+        "electrolyte",
+        "cathode",
+        "salt bridge"
+       ],
+       "correctIndex": 2,
+       "explanation": "Silver ions are reduced to silver at the cathode."
+      },
+      {
+       "prompt": "The product at the cathode in the electrolysis of concentrated brine is",
+       "options": [
+        "sodium",
+        "chlorine",
+        "oxygen",
+        "hydrogen"
+       ],
+       "correctIndex": 3,
+       "explanation": "H⁺ is discharged in preference to Na⁺."
+      },
+      {
+       "prompt": "The electrode at which oxidation takes place is the",
+       "options": [
+        "cathode",
+        "anode",
+        "electrolyte",
+        "conductor"
+       ],
+       "correctIndex": 1,
+       "explanation": "Oxidation is loss of electrons, and happens at the anode."
+      }
+     ],
+     "figure": {
+      "file": "jchm-cells.svg",
+      "alt": "Left, an electrolysis cell with a battery, a cathode and an anode in an electrolyte. Right, a Daniell cell with a zinc electrode, a copper electrode, a salt bridge and a voltmeter.",
+      "caption": "Anode: oxidation. Cathode: reduction. In a galvanic cell the more reactive metal is the anode."
+     }
+    },
+    {
+     "id": "faraday",
+     "title": "Faraday’s laws and electrochemical cells",
+     "body": [
+      "**Faraday’s first law:** the mass of a substance liberated is proportional to the quantity of electricity: **Q = I × t** (charge in coulombs = current in amperes × time in seconds). **One faraday (1 F) = 96 500 C**, the charge of one mole of electrons.",
+      "**Second law:** the same quantity of electricity liberates masses in the ratio of their equivalent masses. 1 mole of a metal ion Mⁿ⁺ needs n faradays: Ag⁺ needs 1 F, Cu²⁺ needs 2 F and Al³⁺ needs 3 F.",
+      "**Worked example:** a current of 2 A passes for 965 s through CuSO₄ solution. Q = 2 × 965 = 1 930 C. Moles of electrons = 1 930 ÷ 96 500 = 0.02. Cu²⁺ + 2e⁻ → Cu, so moles of Cu = 0.01. Mass = 0.01 × 63.5 = **0.635 g**.",
+      "**Electrochemical (galvanic) cells** turn chemical energy into electrical energy. In the **Daniell cell** (Zn and Cu), zinc is the **anode** (negative; oxidation: Zn → Zn²⁺ + 2e⁻) and copper is the **cathode** (positive; reduction: Cu²⁺ + 2e⁻ → Cu). A **salt bridge** completes the circuit.",
+      "**E° cell** = E° (cathode) − E° (anode). The metal with the more negative electrode potential is the anode. In the electrochemical series, the order (most reactive first) is K, Na, Ca, Mg, Al, Zn, Fe, Pb, **H**, Cu, Ag, Au. The higher metal displaces the lower one from solution.",
+      "**Other cells:** the dry (Leclanché) cell uses zinc and carbon, with manganese(IV) oxide and ammonium chloride. The lead-acid accumulator uses lead and lead(IV) oxide with sulphuric acid, and is rechargeable."
+     ],
+     "keyPoints": [
+      "Q = I × t. 1 F = 96 500 C.",
+      "In a cell, anode = more reactive metal = negative."
+     ],
+     "example": {
+      "problem": "What mass of silver (Ag = 108) is deposited when 1 A of current flows for 9 650 s through silver nitrate solution?",
+      "steps": [
+       "Q = 1 × 9 650 = 9 650 C.",
+       "Moles of electrons = 9 650 ÷ 96 500 = 0.1.",
+       "Ag⁺ + e⁻ → Ag, so moles of Ag = 0.1.",
+       "Mass = 0.1 × 108."
+      ],
+      "answer": "10.8 g"
+     },
+     "exercises": [
+      {
+       "prompt": "The quantity of electricity in 3 A flowing for 100 seconds is",
+       "options": [
+        "33 C",
+        "103 C",
+        "300 C",
+        "3 C"
+       ],
+       "correctIndex": 2,
+       "explanation": "Q = I × t = 3 × 100."
+      },
+      {
+       "prompt": "In a Zn/Cu galvanic cell, the electrode that is the anode is",
+       "options": [
+        "zinc",
+        "copper",
+        "salt bridge",
+        "the electrolyte"
+       ],
+       "correctIndex": 0,
+       "explanation": "Zinc is more reactive, so it is oxidised."
+      },
+      {
+       "prompt": "How many faradays are needed to deposit 1 mole of aluminium from Al³⁺?",
+       "options": [
+        "1",
+        "3",
+        "2",
+        "6"
+       ],
+       "correctIndex": 1,
+       "explanation": "Al³⁺ + 3e⁻ → Al."
+      },
+      {
+       "prompt": "Which metal will displace copper from copper(II) sulphate solution?",
+       "options": [
+        "Silver",
+        "Gold",
+        "Mercury",
+        "Zinc"
+       ],
+       "correctIndex": 3,
+       "explanation": "Zinc is above copper in the series."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-energy",
+   "intro": "Every reaction involves an energy change. JAMB asks about exothermic and endothermic reactions, enthalpy changes, Hess’s law and entropy.",
+   "keyFormula": "ΔH negative: exothermic. ΔH positive: endothermic. ΔG = ΔH − TΔS",
+   "sections": [
+    {
+     "id": "enthalpy",
+     "title": "Enthalpy changes",
+     "body": [
+      "**Exothermic** reactions give out heat; the temperature of the surroundings rises and **ΔH is negative** (burning, neutralisation, respiration). **Endothermic** reactions take in heat; the temperature falls and **ΔH is positive** (photosynthesis, dissolving NH₄NO₃, thermal decomposition).",
+      "| Enthalpy change | Meaning |",
+      "| Formation (ΔHf) | one mole of a compound formed from its elements in their standard states |",
+      "| Combustion (ΔHc) | one mole of a substance burnt completely in oxygen |",
+      "| Neutralisation | one mole of water formed from an acid and an alkali (about −57 kJ mol⁻¹ for strong acid and strong base) |",
+      "| Solution | one mole of solute dissolved |",
+      "**Bond energy:** breaking bonds takes in energy; making bonds gives out energy. **ΔH = (energy to break bonds) − (energy released making bonds)**.",
+      "**Hess’s law:** the total enthalpy change of a reaction is the same whichever route is taken, as long as the start and end are the same. This is used when a reaction cannot be measured directly.",
+      "**Heat calculation:** q = m × c × ΔT, where c for water is 4.2 J g⁻¹ K⁻¹. **Example:** 100 g of water warms by 10 °C, so q = 100 × 4.2 × 10 = 4 200 J.",
+      "**Energy profile diagram:** the **activation energy (Ea)** is the minimum energy needed for a reaction to start. A catalyst lowers Ea but does not change ΔH."
+     ],
+     "keyPoints": [
+      "Exothermic: ΔH negative, heat out. Endothermic: ΔH positive.",
+      "Bonds break: energy in. Bonds form: energy out."
+     ],
+     "exercises": [
+      {
+       "prompt": "A reaction in which the surroundings become hotter is",
+       "options": [
+        "exothermic",
+        "endothermic",
+        "reversible",
+        "electrolytic"
+       ],
+       "correctIndex": 0,
+       "explanation": "Heat is released to the surroundings, so ΔH is negative."
+      },
+      {
+       "prompt": "The heat needed to raise 200 g of water by 5 °C (c = 4.2 J g⁻¹ K⁻¹) is",
+       "options": [
+        "840 J",
+        "1 000 J",
+        "4 200 J",
+        "210 J"
+       ],
+       "correctIndex": 2,
+       "explanation": "q = 200 × 4.2 × 5."
+      },
+      {
+       "prompt": "The minimum energy that reactants need before a reaction can start is the",
+       "options": [
+        "bond energy",
+        "enthalpy of formation",
+        "lattice energy",
+        "activation energy"
+       ],
+       "correctIndex": 3,
+       "explanation": "A catalyst lowers it."
+      },
+      {
+       "prompt": "Hess’s law is a consequence of the law of conservation of",
+       "options": [
+        "mass",
+        "energy",
+        "charge",
+        "momentum"
+       ],
+       "correctIndex": 1,
+       "explanation": "The enthalpy change depends only on the start and end states."
+      }
+     ]
+    },
+    {
+     "id": "entropy",
+     "title": "Entropy and spontaneity",
+     "body": [
+      "**Entropy (S)** is a measure of disorder. Gases have more entropy than liquids, and liquids more than solids. Dissolving a solid and increasing the number of gas molecules both increase entropy.",
+      "**Gibbs free energy:** **ΔG = ΔH − TΔS** (T in kelvin). A reaction is **spontaneous** (feasible) if **ΔG is negative**. If ΔG is zero, the system is at equilibrium. If ΔG is positive, the reaction does not go by itself.",
+      "| ΔH | ΔS | Spontaneous? |",
+      "| negative | positive | always |",
+      "| positive | negative | never |",
+      "| negative | negative | at low temperature |",
+      "| positive | positive | at high temperature |",
+      "**Example:** melting of ice has ΔH positive and ΔS positive, so it happens only above 0 °C. **Spontaneous** does not mean fast: the rusting of iron is spontaneous but slow."
+     ],
+     "keyPoints": [
+      "Spontaneous: ΔG negative.",
+      "Gas has more entropy than liquid, and liquid more than solid."
+     ],
+     "exercises": [
+      {
+       "prompt": "A reaction is spontaneous when its free energy change ΔG is",
+       "options": [
+        "positive",
+        "zero",
+        "negative",
+        "infinite"
+       ],
+       "correctIndex": 2,
+       "explanation": "ΔG = ΔH − TΔS must be below zero."
+      },
+      {
+       "prompt": "Which of these has the highest entropy?",
+       "options": [
+        "Steam",
+        "Ice",
+        "Liquid water",
+        "Water at 4 °C"
+       ],
+       "correctIndex": 0,
+       "explanation": "Gases are the most disordered."
+      },
+      {
+       "prompt": "A reaction with a negative ΔH and a positive ΔS is",
+       "options": [
+        "never spontaneous",
+        "spontaneous at all temperatures",
+        "spontaneous only at high temperature",
+        "spontaneous only at low temperature"
+       ],
+       "correctIndex": 1,
+       "explanation": "ΔG = ΔH − TΔS is always negative."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-rates",
+   "intro": "Some reactions are fast and some are slow. JAMB asks what affects the rate, how to follow it, and how a catalyst works. This topic is mostly about explaining, using collision theory.",
+   "keyFormula": "Rate = change in concentration ÷ time.  Collision theory: particles must collide with enough energy and the correct orientation.",
+   "sections": [
+    {
+     "id": "rate",
+     "title": "Factors affecting the rate",
+     "body": [
+      "**Rate of reaction** = amount of reactant used (or product made) per unit time. It can be followed by measuring the volume of gas given off, the mass lost, the time for a cloudy precipitate to form (sulphur from sodium thiosulphate and acid), or colour change.",
+      "**Collision theory:** reaction occurs only when particles collide with at least the **activation energy** and in the correct orientation. Most collisions do not result in reaction.",
+      "| Factor | Effect on rate | Reason |",
+      "| Concentration | higher: faster | more particles per volume, so more frequent collisions |",
+      "| Pressure (gases) | higher: faster | same reason |",
+      "| Temperature | higher: faster | more particles have the activation energy, and they collide more often (the rate roughly doubles for each 10 °C rise) |",
+      "| Surface area | powder reacts faster than lumps | more particles exposed to collision |",
+      "| Catalyst | faster | gives a different path with a lower activation energy |",
+      "| Light | faster for some reactions | provides energy (photochemical: AgBr, photosynthesis) |",
+      "A **catalyst** is a substance that changes the rate without being used up and without changing the products or ΔH. Examples: MnO₂ for H₂O₂, iron in the Haber process, V₂O₅ in the Contact process, platinum in the Ostwald process, **enzymes** in living things. **An inhibitor** slows a reaction.",
+      "**Graph of volume against time:** the slope is steepest at the start and flattens when the reactant is used up. A steeper curve means a faster rate.",
+      "**Rate law:** for a reaction A + B → products, rate = k[A]ᵐ[B]ⁿ. The **order** of the reaction is the sum of the powers, and it must be found by experiment, not from the equation. Doubling the concentration of a first-order reactant doubles the rate."
+     ],
+     "keyPoints": [
+      "More collisions with enough energy: faster.",
+      "A catalyst lowers the activation energy and is not used up."
+     ],
+     "exercises": [
+      {
+       "prompt": "A catalyst increases the rate of a reaction by",
+       "options": [
+        "increasing the temperature",
+        "increasing the concentration",
+        "increasing the activation energy",
+        "providing a path with lower activation energy"
+       ],
+       "correctIndex": 3,
+       "explanation": "More particles then have enough energy to react."
+      },
+      {
+       "prompt": "Powdered zinc reacts faster with acid than lumps of zinc because the powder has",
+       "options": [
+        "a larger surface area",
+        "a lower activation energy",
+        "a higher temperature",
+        "more mass"
+       ],
+       "correctIndex": 0,
+       "explanation": "More particles are exposed to the acid."
+      },
+      {
+       "prompt": "Raising the temperature increases the rate mainly because",
+       "options": [
+        "the activation energy falls",
+        "the particles become larger",
+        "more particles have energy at least equal to the activation energy",
+        "there are more particles"
+       ],
+       "correctIndex": 2,
+       "explanation": "More collisions are successful."
+      },
+      {
+       "prompt": "Which of these is used as a catalyst in the Haber process?",
+       "options": [
+        "Platinum",
+        "Vanadium(V) oxide",
+        "Nickel",
+        "Iron"
+       ],
+       "correctIndex": 3,
+       "explanation": "Finely divided iron is used with promoters."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-equilibrium",
+   "intro": "In a reversible reaction in a closed vessel, the forward and backward reactions go at the same rate and the amounts stop changing. JAMB asks for Le Chatelier’s principle and the equilibrium constant.",
+   "keyFormula": "Le Chatelier: if a system at equilibrium is disturbed, it shifts to oppose the change",
+   "sections": [
+    {
+     "id": "principle",
+     "title": "Equilibrium and Le Chatelier’s principle",
+     "body": [
+      "A **reversible reaction** (⇌) can go both ways. **Dynamic equilibrium** is reached when the rates of the forward and backward reactions are equal. The concentrations stay constant, but both reactions continue. It needs a closed system.",
+      "**Le Chatelier’s principle:** when a change is made to a system at equilibrium, the position of equilibrium moves to oppose the change.",
+      "| Change | Shift |",
+      "| Add reactant | towards products |",
+      "| Remove a product | towards products |",
+      "| Increase pressure (gases) | towards the side with **fewer gas molecules** |",
+      "| Increase temperature | in the **endothermic** direction |",
+      "| Decrease temperature | in the **exothermic** direction |",
+      "| Add a catalyst | **no shift**; equilibrium is reached faster |",
+      "**Haber process:** N₂ + 3H₂ ⇌ 2NH₃, ΔH = −92 kJ mol⁻¹ (exothermic). The forward reaction has 4 molecules becoming 2, so high pressure (about 200 atm) favours ammonia. Low temperature favours the yield, but is too slow, so a compromise of about 450 °C is used with an **iron catalyst**.",
+      "**Contact process:** 2SO₂ + O₂ ⇌ 2SO₃, ΔH = −196 kJ mol⁻¹. It uses a V₂O₅ catalyst, about 450 °C and about 1–2 atm. The extra pressure is not worth the cost because the yield is already high."
+     ],
+     "keyPoints": [
+      "Pressure favours the side with fewer gas molecules.",
+      "Heating favours the endothermic direction. A catalyst does not shift equilibrium."
+     ],
+     "exercises": [
+      {
+       "prompt": "For N₂ + 3H₂ ⇌ 2NH₃ (exothermic), increasing the pressure will",
+       "options": [
+        "decrease the yield of ammonia",
+        "increase the yield of ammonia",
+        "have no effect",
+        "change the catalyst"
+       ],
+       "correctIndex": 1,
+       "explanation": "The right side has fewer gas molecules (2 against 4)."
+      },
+      {
+       "prompt": "A catalyst added to a system at equilibrium",
+       "options": [
+        "shifts it to the right",
+        "shifts it to the left",
+        "does not change the position of equilibrium",
+        "stops the reaction"
+       ],
+       "correctIndex": 2,
+       "explanation": "It speeds up both directions equally."
+      },
+      {
+       "prompt": "For an exothermic reversible reaction, raising the temperature",
+       "options": [
+        "favours the backward reaction",
+        "favours the forward reaction",
+        "has no effect",
+        "increases the equilibrium constant"
+       ],
+       "correctIndex": 0,
+       "explanation": "The system shifts in the endothermic direction to absorb heat."
+      },
+      {
+       "prompt": "At dynamic equilibrium",
+       "options": [
+        "the reaction stops",
+        "the forward and backward reaction rates are equal",
+        "only the forward reaction occurs",
+        "the concentrations of reactants and products are equal"
+       ],
+       "correctIndex": 1,
+       "explanation": "Concentrations are constant, but not necessarily equal."
+      }
+     ]
+    },
+    {
+     "id": "kc",
+     "title": "The equilibrium constant",
+     "body": [
+      "For aA + bB ⇌ cC + dD, **Kc = [C]ᶜ[D]ᵈ ÷ [A]ᵃ[B]ᵇ**, using the equilibrium concentrations in mol dm⁻³. Solids and pure liquids are left out. For gases, **Kp** is written the same way with partial pressures.",
+      "**Examples:** N₂ + 3H₂ ⇌ 2NH₃: Kc = [NH₃]² ÷ ([N₂][H₂]³). H₂ + I₂ ⇌ 2HI: Kc = [HI]² ÷ ([H₂][I₂]).",
+      "**Meaning:** a large Kc (over 1) means the position lies to the right (mostly products). A small Kc means it lies to the left. **Kc changes only with temperature.** Changes in concentration or pressure, or adding a catalyst, do not change Kc.",
+      "**Worked example:** at equilibrium, [H₂] = 0.5, [I₂] = 0.5 and [HI] = 1.0 mol dm⁻³. Kc = (1.0)² ÷ (0.5 × 0.5) = 1 ÷ 0.25 = **4**.",
+      "**Units:** for this reaction the units cancel, so Kc has no units. For N₂ + 3H₂ ⇌ 2NH₃, the units are mol⁻² dm⁶."
+     ],
+     "keyPoints": [
+      "Kc = products ÷ reactants, each raised to its coefficient.",
+      "Kc depends only on temperature."
+     ],
+     "exercises": [
+      {
+       "prompt": "The equilibrium constant expression for N₂ + 3H₂ ⇌ 2NH₃ is",
+       "options": [
+        "[NH₃] ÷ ([N₂][H₂])",
+        "[N₂][H₂]³ ÷ [NH₃]²",
+        "2[NH₃] ÷ (3[H₂][N₂])",
+        "[NH₃]² ÷ ([N₂][H₂]³)"
+       ],
+       "correctIndex": 3,
+       "explanation": "Each concentration is raised to its coefficient."
+      },
+      {
+       "prompt": "The value of the equilibrium constant is changed by a change in",
+       "options": [
+        "temperature",
+        "pressure",
+        "catalyst",
+        "concentration"
+       ],
+       "correctIndex": 0,
+       "explanation": "Only temperature changes Kc."
+      },
+      {
+       "prompt": "For H₂ + I₂ ⇌ 2HI, the equilibrium concentrations are [H₂] = 0.2, [I₂] = 0.2, [HI] = 0.8 mol dm⁻³. Kc is",
+       "options": [
+        "4",
+        "0.04",
+        "16",
+        "8"
+       ],
+       "correctIndex": 2,
+       "explanation": "Kc = 0.8² ÷ (0.2 × 0.2) = 0.64 ÷ 0.04 = 16."
+      },
+      {
+       "prompt": "A very large value of Kc shows that",
+       "options": [
+        "the reaction is very slow",
+        "the equilibrium lies far to the left",
+        "there is no reaction",
+        "the equilibrium lies far to the right"
+       ],
+       "correctIndex": 3,
+       "explanation": "Products are much more abundant than reactants."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-mole",
+   "intro": "The mole is the chemist’s counting unit, and almost every calculation in the JAMB paper depends on it. Master the three conversions below and you can solve most stoichiometry questions.",
+   "keyFormula": "n = mass ÷ molar mass = volume at s.t.p. ÷ 22.4 dm³ = number of particles ÷ 6.02 × 10²³",
+   "sections": [
+    {
+     "id": "mole",
+     "title": "The mole and molar mass",
+     "body": [
+      "One **mole** is the amount of substance containing as many particles as there are atoms in 12 g of carbon-12. This number is **Avogadro’s constant, 6.02 × 10²³ mol⁻¹**.",
+      "**Molar mass** is the mass of one mole, in g mol⁻¹. It equals the relative formula mass. Take H = 1, C = 12, N = 14, O = 16, Na = 23, Mg = 24, Al = 27, S = 32, Cl = 35.5, K = 39, Ca = 40, Fe = 56, Cu = 63.5, Zn = 65.",
+      "**Examples:** H₂O = 2 + 16 = 18 g mol⁻¹. CaCO₃ = 40 + 12 + 48 = 100. H₂SO₄ = 2 + 32 + 64 = 98. Na₂CO₃·10H₂O = 106 + 180 = 286.",
+      "**Three conversions:** moles = mass ÷ molar mass. Moles of a gas at s.t.p. = volume (dm³) ÷ 22.4. Moles = number of particles ÷ 6.02 × 10²³. Moles of solute = concentration (mol dm⁻³) × volume (dm³).",
+      "**Examples:** 36 g of water is 36 ÷ 18 = 2 mol. 11.2 dm³ of CO₂ at s.t.p. is 0.5 mol, which has a mass of 0.5 × 44 = 22 g. 0.5 mol of any substance contains 3.01 × 10²³ particles.",
+      "**Percentage composition:** % of an element = (mass of the element in one mole ÷ molar mass) × 100. For CaCO₃, % Ca = 40 ÷ 100 × 100 = 40%."
+     ],
+     "keyPoints": [
+      "Moles = mass ÷ M. Gas at s.t.p.: ÷ 22.4. Particles: ÷ 6.02 × 10²³.",
+      "Moles of solute = concentration × volume (dm³)."
+     ],
+     "exercises": [
+      {
+       "prompt": "The number of moles in 49 g of H₂SO₄ is",
+       "options": [
+        "0.5",
+        "2",
+        "0.25",
+        "49"
+       ],
+       "correctIndex": 0,
+       "explanation": "Molar mass is 98 g mol⁻¹, so 49 ÷ 98 = 0.5 mol."
+      },
+      {
+       "prompt": "What volume of oxygen at s.t.p. contains 2 moles?",
+       "options": [
+        "22.4 dm³",
+        "11.2 dm³",
+        "44.8 dm³",
+        "32 dm³"
+       ],
+       "correctIndex": 2,
+       "explanation": "2 × 22.4 = 44.8 dm³."
+      },
+      {
+       "prompt": "The number of molecules in 0.1 mole of a gas is",
+       "options": [
+        "6.02 × 10²⁴",
+        "6.02 × 10²³",
+        "6.02 × 10²⁰",
+        "6.02 × 10²²"
+       ],
+       "correctIndex": 3,
+       "explanation": "0.1 × 6.02 × 10²³ = 6.02 × 10²²."
+      },
+      {
+       "prompt": "The percentage by mass of oxygen in water (H = 1, O = 16) is",
+       "options": [
+        "11.1%",
+        "88.9%",
+        "50%",
+        "16%"
+       ],
+       "correctIndex": 1,
+       "explanation": "16 ÷ 18 × 100 = 88.9%."
+      }
+     ]
+    },
+    {
+     "id": "formula",
+     "title": "Formulae and stoichiometry",
+     "body": [
+      "**Empirical formula** is the simplest whole-number ratio of atoms. **Molecular formula** = empirical formula × n, where n = molar mass ÷ empirical formula mass.",
+      "**To find the empirical formula:** (1) write the masses or percentages; (2) divide each by its atomic mass; (3) divide all by the smallest answer; (4) round to whole numbers (multiply if you get halves or thirds).",
+      "**Example:** a compound is 40% carbon, 6.7% hydrogen and 53.3% oxygen. C: 40 ÷ 12 = 3.33. H: 6.7 ÷ 1 = 6.7. O: 53.3 ÷ 16 = 3.33. Dividing by 3.33 gives C : H : O = 1 : 2 : 1, so the empirical formula is **CH₂O**. If the molar mass is 180, then n = 180 ÷ 30 = 6, and the molecular formula is **C₆H₁₂O₆**.",
+      "**Stoichiometry:** use the balanced equation’s mole ratio. For CaCO₃ → CaO + CO₂: from 10 g of CaCO₃ (0.1 mol) we get 0.1 mol CaO (5.6 g) and 0.1 mol CO₂ (2.24 dm³ at s.t.p.).",
+      "**Limiting reactant:** the one that is used up first, and it decides how much product forms.",
+      "**Percentage yield** = actual yield ÷ theoretical yield × 100.",
+      "**Balancing equations:** the number of each atom must be equal on both sides. Example: Al + O₂ → Al₂O₃ becomes 4Al + 3O₂ → 2Al₂O₃.",
+      "**Titration:** for aA + bB, **(C_A × V_A) ÷ (C_B × V_B) = n_A ÷ n_B**, where n are the coefficients in the equation."
+     ],
+     "keyPoints": [
+      "Empirical formula: divide by atomic mass, then by the smallest.",
+      "Use the mole ratio from the balanced equation."
+     ],
+     "example": {
+      "problem": "25.0 cm³ of 0.10 mol dm⁻³ NaOH neutralises 20.0 cm³ of H₂SO₄. Find the concentration of the acid. (2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O)",
+      "steps": [
+       "Moles of NaOH = 0.10 × 0.0250 = 0.0025 mol.",
+       "Mole ratio NaOH : H₂SO₄ = 2 : 1, so moles of acid = 0.00125 mol.",
+       "Concentration = 0.00125 ÷ 0.0200."
+      ],
+      "answer": "0.0625 mol dm⁻³"
+     },
+     "exercises": [
+      {
+       "prompt": "A compound contains 80% carbon and 20% hydrogen. Its empirical formula is",
+       "options": [
+        "CH",
+        "CH₂",
+        "CH₃",
+        "C₂H"
+       ],
+       "correctIndex": 2,
+       "explanation": "C: 80 ÷ 12 = 6.67. H: 20 ÷ 1 = 20. The ratio is 1 : 3."
+      },
+      {
+       "prompt": "What mass of calcium oxide is formed when 20 g of calcium carbonate decomposes? (CaCO₃ = 100, CaO = 56)",
+       "options": [
+        "11.2 g",
+        "5.6 g",
+        "20 g",
+        "56 g"
+       ],
+       "correctIndex": 0,
+       "explanation": "20 g is 0.2 mol, and 0.2 × 56 = 11.2 g."
+      },
+      {
+       "prompt": "The balanced equation for the burning of hydrogen is",
+       "options": [
+        "H₂ + O₂ → H₂O",
+        "2H₂ + O₂ → 2H₂O",
+        "H₂ + 2O₂ → 2H₂O",
+        "2H₂ + O₂ → H₂O"
+       ],
+       "correctIndex": 1,
+       "explanation": "There are 4 H and 2 O atoms on each side."
+      },
+      {
+       "prompt": "If the empirical formula of a compound is CH₂ and its molar mass is 56, its molecular formula is",
+       "options": [
+        "C₂H₄",
+        "C₃H₆",
+        "C₅H₁₀",
+        "C₄H₈"
+       ],
+       "correctIndex": 3,
+       "explanation": "n = 56 ÷ 14 = 4."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-water",
+   "intro": "Water is vital for life and industry. JAMB asks about the types of hardness, how to soften water, and how water is treated.",
+   "keyFormula": "Temporary hardness: Ca(HCO₃)₂ — removed by boiling.  Permanent: CaSO₄, CaCl₂ — needs washing soda or ion exchange.",
+   "sections": [
+    {
+     "id": "hard",
+     "title": "Hard water and water treatment",
+     "body": [
+      "**Soft water** lathers easily with soap. **Hard water** forms a scum with soap (calcium or magnesium stearate) before it lathers, and it forms scale in kettles and boilers.",
+      "| Type | Cause | Removed by |",
+      "| Temporary hardness | dissolved calcium or magnesium **hydrogencarbonates**, Ca(HCO₃)₂ | boiling: Ca(HCO₃)₂ → CaCO₃ + H₂O + CO₂ |",
+      "| Permanent hardness | dissolved calcium or magnesium **sulphates and chlorides** | adding washing soda (Na₂CO₃), or ion exchange |",
+      "**Methods of softening:** **boiling** (temporary only); **adding sodium carbonate (washing soda)**, which precipitates the Ca²⁺ and Mg²⁺ as insoluble carbonates (both types): Ca²⁺ + CO₃²⁻ → CaCO₃; **adding slaked lime** (Clark’s method; temporary); **ion exchange** (a permutit or resin column exchanges Ca²⁺ and Mg²⁺ for Na⁺; both types); and **distillation**.",
+      "**Advantages of hard water:** the calcium is good for bones and teeth, it tastes better, and it forms a protective coat in lead pipes. **Disadvantages:** it wastes soap, forms scale (a layer of CaCO₃ that blocks pipes and wastes fuel).",
+      "**Treatment of town water:** the water is **screened** (removes large objects), allowed to **settle** in a tank, treated with **alum** (coagulation) to settle fine particles, **filtered** through sand and gravel, and **chlorinated** to kill germs. It is then stored and piped out.",
+      "**Test for water:** it turns anhydrous copper(II) sulphate from white to blue and anhydrous cobalt chloride from blue to pink. **Pure water** boils at 100 °C and freezes at 0 °C at one atmosphere.",
+      "**Water pollution:** sewage, oil, industrial waste and fertilisers. A high **biochemical oxygen demand (BOD)** shows heavy organic pollution."
+     ],
+     "keyPoints": [
+      "Boiling removes only temporary hardness.",
+      "Washing soda and ion exchange remove both types."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which substance causes temporary hardness of water?",
+       "options": [
+        "Calcium hydrogencarbonate",
+        "Calcium sulphate",
+        "Calcium chloride",
+        "Magnesium sulphate"
+       ],
+       "correctIndex": 0,
+       "explanation": "It decomposes on boiling to the insoluble carbonate."
+      },
+      {
+       "prompt": "Which method removes both temporary and permanent hardness?",
+       "options": [
+        "Boiling",
+        "Filtration",
+        "Adding sodium carbonate",
+        "Adding chlorine"
+       ],
+       "correctIndex": 2,
+       "explanation": "The carbonate precipitates the calcium and magnesium ions."
+      },
+      {
+       "prompt": "The substance added to water during treatment to make fine particles settle is",
+       "options": [
+        "chlorine",
+        "washing soda",
+        "slaked lime",
+        "alum"
+       ],
+       "correctIndex": 3,
+       "explanation": "Alum is a coagulant."
+      },
+      {
+       "prompt": "Chlorine is added to town water to",
+       "options": [
+        "soften it",
+        "kill germs",
+        "remove colour",
+        "remove salts"
+       ],
+       "correctIndex": 1,
+       "explanation": "Chlorination disinfects the water."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-industrial",
+   "intro": "Chemical industries turn raw materials into the products we use. JAMB asks for the raw materials, conditions and catalysts for the main processes, and the uses of the products.",
+   "keyFormula": "Know each process in four parts: raw materials, conditions, catalyst, product",
+   "sections": [
+    {
+     "id": "processes",
+     "title": "The main industrial processes",
+     "body": [
+      "| Process | Product | Raw materials | Conditions and catalyst |",
+      "| Haber | ammonia | nitrogen (from air) and hydrogen (from natural gas or water) | 450 °C, 200 atm, iron |",
+      "| Contact | sulphuric acid | sulphur or sulphide ore, air, water | 450 °C, 1–2 atm, vanadium(V) oxide |",
+      "| Ostwald | nitric acid | ammonia, air, water | about 900 °C, platinum–rhodium gauze |",
+      "| Brine electrolysis | sodium hydroxide, chlorine, hydrogen | concentrated sodium chloride solution | electrolysis in a diaphragm or mercury cell |",
+      "| Solvay | sodium carbonate | brine, ammonia, limestone | |",
+      "| Cement | cement | limestone (or chalk) and clay, heated in a rotary kiln, then gypsum added | 1 400 °C |",
+      "| Glass | glass | sand (SiO₂), soda ash (Na₂CO₃) and limestone (CaCO₃) | about 1 500 °C |",
+      "| Soap | soap and glycerol | fat or oil and sodium hydroxide | saponification, then salting out with NaCl |",
+      "**The Contact process in steps:** S + O₂ → SO₂; 2SO₂ + O₂ ⇌ 2SO₃ (V₂O₅); SO₃ is absorbed in concentrated H₂SO₄ to form **oleum** (H₂S₂O₇), which is then diluted: SO₃ is not added to water directly because it makes a fine acid mist.",
+      "**Uses:** ammonia for fertilisers and explosives; sulphuric acid for fertilisers, car batteries, detergents and paints; nitric acid for fertilisers and explosives; sodium hydroxide for soap, paper and aluminium purification; chlorine for water treatment and bleach.",
+      "**Petroleum:** crude oil is separated by fractional distillation (see Separation). **Cracking** breaks large hydrocarbon molecules into smaller, more useful ones (petrol and alkenes). **Reforming** changes straight-chain alkanes into branched and aromatic compounds for higher-octane petrol.",
+      "**Fermentation:** yeast turns sugars into ethanol: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ (zymase, about 35 °C, no oxygen)."
+     ],
+     "keyPoints": [
+      "Haber: iron. Contact: V₂O₅. Ostwald: platinum.",
+      "Glass: sand, soda ash and limestone."
+     ],
+     "exercises": [
+      {
+       "prompt": "The catalyst used in the Contact process is",
+       "options": [
+        "iron",
+        "platinum",
+        "vanadium(V) oxide",
+        "nickel"
+       ],
+       "correctIndex": 2,
+       "explanation": "V₂O₅ is used to oxidise SO₂ to SO₃."
+      },
+      {
+       "prompt": "The raw materials for making glass include",
+       "options": [
+        "sand, sodium carbonate and limestone",
+        "clay and gypsum",
+        "salt and ammonia",
+        "sulphur and air"
+       ],
+       "correctIndex": 0,
+       "explanation": "These are heated together to about 1 500 °C."
+      },
+      {
+       "prompt": "Soap is made by the reaction of fat or oil with",
+       "options": [
+        "sulphuric acid",
+        "sodium hydroxide",
+        "hydrogen",
+        "chlorine"
+       ],
+       "correctIndex": 1,
+       "explanation": "This is saponification."
+      },
+      {
+       "prompt": "The process used to make ammonia is the",
+       "options": [
+        "Contact process",
+        "Solvay process",
+        "Ostwald process",
+        "Haber process"
+       ],
+       "correctIndex": 3,
+       "explanation": "It combines nitrogen and hydrogen over an iron catalyst."
+      }
+     ],
+     "figure": {
+      "file": "jchm-industry.svg",
+      "alt": "Two flow diagrams. Haber process: nitrogen and hydrogen go through a compressor and an iron reactor, then a cooler that turns ammonia to liquid, and unreacted gas is recycled. Contact process: a sulphur burner, a purifier, a V2O5 converter and an absorber that makes oleum.",
+      "caption": "Know the catalyst and conditions for each: iron at 450 °C for Haber, V₂O₅ at 450 °C for Contact."
+     }
+    }
+   ]
+  },
+  {
+   "id": "chm-nonmetals",
+   "intro": "Non-metals and their compounds make up the biggest topic in the Chemistry paper. JAMB asks how each gas is made and tested, plus its properties and uses. Use the tables to learn them in groups.",
+   "keyFormula": "Know for each gas: how it is made, how it is collected, how it is tested",
+   "sections": [
+    {
+     "id": "gases",
+     "title": "Hydrogen, oxygen, nitrogen and carbon dioxide",
+     "body": [
+      "| Gas | Laboratory preparation | Collection | Test |",
+      "| Hydrogen | Zn + dilute HCl (or H₂SO₄) → ZnCl₂ + H₂ | over water, or upward delivery of air (it is lighter than air) | burns with a **pop** with a lighted splint |",
+      "| Oxygen | 2H₂O₂ → 2H₂O + O₂ (MnO₂ catalyst); or heating KClO₃ with MnO₂ | over water | **relights a glowing splint** |",
+      "| Nitrogen | fractional distillation of liquid air | | extinguishes a burning splint |",
+      "| Carbon dioxide | CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ | downward delivery (heavier than air) | turns **lime water milky** |",
+      "| Ammonia | 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃ (heat) | upward delivery (lighter than air); dried with quicklime | turns damp red litmus **blue**; white fumes with HCl |",
+      "| Chlorine | MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂ (heat) | downward delivery; dried with conc. H₂SO₄ | **bleaches** damp litmus paper |",
+      "**Hydrogen** is the lightest gas. It is a reducing agent: CuO + H₂ → Cu + H₂O. Uses: making ammonia, margarine (hydrogenation of oils), fuel, and filling balloons.",
+      "**Oxygen:** supports burning. Uses: welding, breathing, rocket fuel, steel-making. **The oxygen cycle:** respiration uses it and photosynthesis makes it.",
+      "**Nitrogen:** unreactive because of the strong triple bond. Used for making ammonia and fertilisers, and as a cold liquid.",
+      "**Carbon dioxide:** is a colourless, odourless gas, denser than air, slightly soluble (it forms carbonic acid). Uses: fire extinguishers, fizzy drinks, dry ice (solid CO₂) for refrigeration. **Carbon monoxide** is a poisonous reducing agent made by the incomplete burning of carbon.",
+      "**Ammonia** is very soluble, alkaline, and has a pungent smell. Uses: fertilisers (ammonium sulphate, urea), nitric acid, cleaning agents, and refrigerants."
+     ],
+     "keyPoints": [
+      "H₂: pop. O₂: relights a glowing splint. CO₂: lime water milky. NH₃: damp red litmus blue.",
+      "Ammonia and hydrogen are collected upwards (lighter than air)."
+     ],
+     "exercises": [
+      {
+       "prompt": "The gas that relights a glowing splint is",
+       "options": [
+        "oxygen",
+        "hydrogen",
+        "nitrogen",
+        "carbon dioxide"
+       ],
+       "correctIndex": 0,
+       "explanation": "Oxygen supports combustion."
+      },
+      {
+       "prompt": "Ammonia is collected by",
+       "options": [
+        "downward displacement of air",
+        "displacement of water",
+        "upward delivery",
+        "a gas syringe only"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is lighter than air and very soluble in water."
+      },
+      {
+       "prompt": "Which gas turns damp red litmus paper blue?",
+       "options": [
+        "Carbon dioxide",
+        "Chlorine",
+        "Hydrogen chloride",
+        "Ammonia"
+       ],
+       "correctIndex": 3,
+       "explanation": "Ammonia is an alkaline gas."
+      },
+      {
+       "prompt": "The gas that burns with a pop when a lighted splint is applied is",
+       "options": [
+        "oxygen",
+        "hydrogen",
+        "carbon dioxide",
+        "chlorine"
+       ],
+       "correctIndex": 1,
+       "explanation": "It combines explosively with oxygen."
+      }
+     ],
+     "figure": {
+      "file": "jchm-gases.svg",
+      "alt": "Three ways of collecting a gas: downward delivery into an upright jar, upward delivery into an inverted jar, and over water in a trough.",
+      "caption": "Heavier than air: downward. Lighter than air: upward. Not very soluble: over water."
+     }
+    },
+    {
+     "id": "acids",
+     "title": "Sulphur, chlorine and nitrogen compounds",
+     "body": [
+      "**Sulphur** has two crystalline forms (**allotropes**): **rhombic** (stable below 96 °C) and **monoclinic** (above 96 °C), plus plastic sulphur. It is used to make sulphuric acid, to vulcanise rubber, and in matches and gunpowder.",
+      "**Sulphur dioxide:** from burning sulphur or roasting sulphide ores. It is acidic, a **bleach** (by reduction), and it decolourises acidified KMnO₄. It is dried with conc. H₂SO₄.",
+      "**Concentrated sulphuric acid** is: a **dehydrating agent** (it turns sugar to black carbon, and blue CuSO₄·5H₂O to white), a **drying agent** for gases (not for NH₃), an **oxidising agent** (with hot copper or carbon), and a strong acid when dilute.",
+      "**Hydrogen chloride and hydrochloric acid:** NaCl + conc. H₂SO₄ → NaHSO₄ + HCl. HCl is very soluble and fumes in moist air. Test for chloride: acidified silver nitrate gives a white precipitate that dissolves in ammonia.",
+      "**Nitric acid:** a strong acid and a powerful oxidising agent. Concentrated HNO₃ with copper gives brown **nitrogen dioxide**; dilute HNO₃ with copper gives colourless **nitrogen monoxide**, which turns brown in air. Nitric acid does not usually produce hydrogen with metals.",
+      "**Oxides of nitrogen:** N₂O (laughing gas, an anaesthetic), NO (colourless, turns brown in air) and NO₂ (brown, acidic). **Nitrates** decompose on heating: sodium and potassium nitrates give the nitrite + O₂; most others give the metal oxide + NO₂ + O₂; ammonium nitrate gives N₂O + water.",
+      "**Carbon:** allotropes are diamond, graphite and amorphous carbon (soot, charcoal, coke). **Carbonates:** most decompose on heating to the oxide and CO₂ (CaCO₃ → CaO + CO₂); sodium and potassium carbonates do not. **Hydrogencarbonates** decompose on heating to the carbonate, water and CO₂. The **test for CO₂** is lime water: with excess it turns clear again, forming soluble Ca(HCO₃)₂."
+     ],
+     "keyPoints": [
+      "Conc. H₂SO₄: dehydrating, drying and oxidising.",
+      "Chloride test: AgNO₃ gives a white precipitate."
+     ],
+     "exercises": [
+      {
+       "prompt": "The property of concentrated sulphuric acid shown when it turns sugar black is",
+       "options": [
+        "oxidation of the acid",
+        "neutralisation",
+        "dehydration",
+        "hydrolysis"
+       ],
+       "correctIndex": 2,
+       "explanation": "The acid removes water from the sugar, leaving carbon."
+      },
+      {
+       "prompt": "Dilute nitric acid reacts with copper to give mainly",
+       "options": [
+        "nitrogen monoxide",
+        "hydrogen",
+        "nitrogen dioxide",
+        "ammonia"
+       ],
+       "correctIndex": 0,
+       "explanation": "The NO turns brown in air."
+      },
+      {
+       "prompt": "Which pair are allotropes of carbon?",
+       "options": [
+        "Carbon monoxide and carbon dioxide",
+        "Diamond and graphite",
+        "Coke and coal",
+        "Charcoal and limestone"
+       ],
+       "correctIndex": 1,
+       "explanation": "Allotropes are different forms of the same element."
+      },
+      {
+       "prompt": "The reagent used to test for a chloride is",
+       "options": [
+        "barium chloride solution",
+        "lead nitrate",
+        "sodium hydroxide",
+        "silver nitrate solution"
+       ],
+       "correctIndex": 3,
+       "explanation": "It forms white silver chloride."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-metals",
+   "intro": "Metals are good conductors, shiny, malleable and ductile. JAMB asks about the reactivity series, how the common metals are extracted, and the properties of sodium, calcium, aluminium, iron, zinc and copper and their compounds.",
+   "keyFormula": "Reactivity series: K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au",
+   "sections": [
+    {
+     "id": "series",
+     "title": "Reactivity and extraction",
+     "body": [
+      "**Reactivity series** (most to least reactive): **K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au.** A more reactive metal displaces a less reactive one from a compound and has a more stable compound that is harder to decompose.",
+      "| Metal | Reaction with water or steam | Reaction with dilute acid |",
+      "| K, Na, Ca | cold water, vigorous or fast, giving hydroxide + H₂ | violent |",
+      "| Mg | slowly with cold water; burns in steam to give MgO + H₂ | fast |",
+      "| Al, Zn, Fe | steam (a protective oxide layer stops Al reacting at first) | slowly to moderately |",
+      "| Cu, Ag, Au | no reaction | no reaction |",
+      "**Extraction depends on reactivity:** **very reactive** metals (K, Na, Ca, Mg, Al) by **electrolysis of the molten ore**. **Middle** metals (Zn, Fe, Pb) by **reduction with carbon or carbon monoxide**. **Unreactive** metals (Cu, Ag, Au) are found native or are made by heating the ore.",
+      "**Iron** (blast furnace): iron ore (haematite Fe₂O₃), coke and limestone. Coke burns to give CO; CO reduces the ore: Fe₂O₃ + 3CO → 2Fe + 3CO₂. Limestone removes silica impurities as **slag** (CaSiO₃). **Aluminium:** from bauxite (purified to Al₂O₃), electrolysed in molten **cryolite** (which lowers the melting point), with carbon electrodes. **Sodium:** electrolysis of molten NaCl (Down’s cell). **Zinc:** roasting the sulphide ore (ZnS) and reducing the oxide with carbon. **Copper:** from copper pyrites, then refined by electrolysis.",
+      "**Corrosion and rusting:** iron rusts in the presence of **both oxygen and water** (Fe₂O₃·xH₂O). Rusting is helped by salt and acid. **Prevention:** painting, greasing, galvanising (zinc coating), tin-plating, and **sacrificial protection** with magnesium or zinc blocks.",
+      "**Uses:** aluminium for aircraft and cooking pots (light, does not corrode) and cables; copper for electric wires; zinc for galvanising and dry cells; sodium for sodium vapour lamps and as a coolant; iron for steel."
+     ],
+     "keyPoints": [
+      "Very reactive: electrolysis. Middle: carbon reduction. Unreactive: found native.",
+      "Rusting needs oxygen and water."
+     ],
+     "exercises": [
+      {
+       "prompt": "Aluminium is extracted by",
+       "options": [
+        "electrolysis of its molten oxide in cryolite",
+        "reduction with carbon",
+        "heating the ore alone",
+        "displacement by sodium"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is too reactive to be reduced by carbon."
+      },
+      {
+       "prompt": "In the blast furnace, the gas that reduces iron(III) oxide is",
+       "options": [
+        "carbon dioxide",
+        "oxygen",
+        "carbon monoxide",
+        "hydrogen"
+       ],
+       "correctIndex": 2,
+       "explanation": "Fe₂O₃ + 3CO → 2Fe + 3CO₂."
+      },
+      {
+       "prompt": "Which metal is stored under oil?",
+       "options": [
+        "Copper",
+        "Iron",
+        "Zinc",
+        "Sodium"
+       ],
+       "correctIndex": 3,
+       "explanation": "It reacts with water and air."
+      },
+      {
+       "prompt": "Iron rusts only when it is in contact with",
+       "options": [
+        "air alone",
+        "air and water",
+        "water alone",
+        "nitrogen and water"
+       ],
+       "correctIndex": 1,
+       "explanation": "Both oxygen and water are needed."
+      }
+     ],
+     "figure": {
+      "file": "jchm-furnace.svg",
+      "alt": "A blast furnace with raw materials going in at the top, hot air entering near the bottom, waste gases leaving at the top, and slag and molten iron tapped at the bottom. The main reactions are written at each level.",
+      "caption": "Carbon monoxide does the reducing. Limestone removes silica as slag."
+     }
+    },
+    {
+     "id": "compounds",
+     "title": "Important compounds of metals",
+     "body": [
+      "**Sodium hydroxide** is a strong, deliquescent alkali. **Sodium chloride** is made from sea water by evaporation (salt pans) or mined as rock salt. **Sodium carbonate** (washing soda) is used in glass and soap making, and to soften water. **Sodium hydrogencarbonate** (baking soda) is used in baking powder and as an antacid.",
+      "**Calcium:** limestone, chalk and marble are calcium carbonate. **Quicklime (CaO)** is made by heating limestone: CaCO₃ → CaO + CO₂. **Slaked lime, Ca(OH)₂**, is made by adding water to quicklime. Uses: cement, treating acid soil, neutralising acidic waste, and drying agent (CaO). **Lime water** is saturated Ca(OH)₂ solution.",
+      "**Aluminium** is **amphoteric**: its oxide and hydroxide react with both acids and alkalis. Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O; Al₂O₃ + 2NaOH + 3H₂O → 2NaAl(OH)₄. Aluminium resists corrosion because of a thin layer of oxide.",
+      "**Zinc oxide** and **lead(II) oxide** are also amphoteric. **Copper(II) oxide** is black; **copper(II) sulphate pentahydrate** is blue.",
+      "**Alloys** are mixtures of a metal with other elements to improve its properties. **Brass** = copper + zinc. **Bronze** = copper + tin. **Solder** = tin + lead. **Steel** = iron + carbon. **Duralumin** = aluminium + copper (+ magnesium), strong and light."
+     ],
+     "keyPoints": [
+      "Amphoteric oxides: Al, Zn, Pb.",
+      "Brass: Cu + Zn. Bronze: Cu + Sn. Steel: Fe + C."
+     ],
+     "exercises": [
+      {
+       "prompt": "Quicklime is",
+       "options": [
+        "calcium hydroxide",
+        "calcium carbonate",
+        "calcium oxide",
+        "calcium sulphate"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is made by heating limestone."
+      },
+      {
+       "prompt": "Which of these oxides is amphoteric?",
+       "options": [
+        "Aluminium oxide",
+        "Sodium oxide",
+        "Magnesium oxide",
+        "Calcium oxide"
+       ],
+       "correctIndex": 0,
+       "explanation": "It reacts with both acids and alkalis."
+      },
+      {
+       "prompt": "Brass is an alloy of",
+       "options": [
+        "copper and tin",
+        "copper and zinc",
+        "iron and carbon",
+        "lead and tin"
+       ],
+       "correctIndex": 1,
+       "explanation": "Bronze is copper and tin."
+      },
+      {
+       "prompt": "Which of these is used to soften water and make glass?",
+       "options": [
+        "Sodium chloride",
+        "Sodium hydroxide",
+        "Calcium sulphate",
+        "Sodium carbonate"
+       ],
+       "correctIndex": 3,
+       "explanation": "Washing soda is sodium carbonate."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-transition",
+   "intro": "Transition metals are the d-block metals between groups 2 and 13. JAMB asks for their typical properties, coloured compounds and alloys.",
+   "keyFormula": "Variable oxidation states, coloured ions, catalysts, complex ions",
+   "sections": [
+    {
+     "id": "props",
+     "title": "Properties of transition metals and alloys",
+     "body": [
+      "The **transition metals** (Sc to Zn, including **iron, copper, nickel, chromium, manganese, cobalt and zinc**) have partly filled d orbitals. They are hard, dense, have high melting points and are good conductors.",
+      "**Typical properties:** (1) **variable oxidation states** (Fe²⁺ and Fe³⁺; Mn from +2 to +7); (2) **coloured compounds**; (3) **catalytic action** (Fe in the Haber process, V₂O₅ in the Contact process, Ni in hydrogenation, MnO₂ in the decomposition of H₂O₂); (4) formation of **complex ions** such as [Cu(NH₃)₄]²⁺ and [Fe(CN)₆]⁴⁻; (5) **paramagnetism** (they are attracted by magnets when they have unpaired electrons).",
+      "| Ion | Colour in solution |",
+      "| Cu²⁺ | blue |",
+      "| Fe²⁺ | pale green |",
+      "| Fe³⁺ | yellow-brown |",
+      "| Mn²⁺ | pale pink |",
+      "| MnO₄⁻ | purple |",
+      "| Cr³⁺ | green |",
+      "| Cr₂O₇²⁻ | orange |",
+      "| Co²⁺ | pink |",
+      "| Ni²⁺ | green |",
+      "**Test for iron ions with sodium hydroxide:** Fe²⁺ gives a **green** precipitate of Fe(OH)₂, and Fe³⁺ gives a **reddish-brown** precipitate of Fe(OH)₃. Cu²⁺ gives a **blue** precipitate, which dissolves in excess ammonia to give a deep blue solution.",
+      "**Zinc** is not a true transition metal because its ion Zn²⁺ has a full d subshell (3d¹⁰): its compounds are white and it has only one oxidation state.",
+      "**Alloys of transition metals:** **stainless steel** (iron, chromium and nickel) does not rust. **Steel** (iron with 0.1–1.5% carbon) is stronger than pure iron. **Brass, bronze, nichrome** (nickel and chromium, used for heating elements) and **cupro-nickel** (coins)."
+     ],
+     "keyPoints": [
+      "Variable oxidation states, coloured compounds, catalysts, complex ions.",
+      "Fe(OH)₂ is green; Fe(OH)₃ is reddish-brown; Cu(OH)₂ is blue."
+     ],
+     "exercises": [
+      {
+       "prompt": "A reddish-brown precipitate with sodium hydroxide solution shows the presence of",
+       "options": [
+        "Fe³⁺",
+        "Fe²⁺",
+        "Cu²⁺",
+        "Zn²⁺"
+       ],
+       "correctIndex": 0,
+       "explanation": "Fe(OH)₃ is reddish-brown."
+      },
+      {
+       "prompt": "Which of these is a characteristic property of transition metals?",
+       "options": [
+        "Low melting points",
+        "Colourless compounds",
+        "Variable oxidation states",
+        "Low density"
+       ],
+       "correctIndex": 2,
+       "explanation": "The d electrons can be lost in different numbers."
+      },
+      {
+       "prompt": "The metal used with chromium and iron to make stainless steel is",
+       "options": [
+        "aluminium",
+        "zinc",
+        "tin",
+        "nickel"
+       ],
+       "correctIndex": 3,
+       "explanation": "Stainless steel is Fe, Cr and Ni."
+      },
+      {
+       "prompt": "The colour of an aqueous solution of copper(II) sulphate is",
+       "options": [
+        "green",
+        "blue",
+        "pink",
+        "yellow"
+       ],
+       "correctIndex": 1,
+       "explanation": "Hydrated Cu²⁺ ions are blue."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-analysis",
+   "intro": "Qualitative analysis finds out what a substance contains; quantitative analysis finds how much. JAMB asks for the tests for ions and gases, and for titration calculations.",
+   "keyFormula": "Qualitative: tests for ions. Quantitative: titration and gravimetric analysis.",
+   "sections": [
+    {
+     "id": "qual",
+     "title": "Tests for cations, anions and gases",
+     "body": [
+      "**Tests for cations** (add sodium hydroxide solution, then excess):",
+      "| Cation | With NaOH | In excess NaOH |",
+      "| Ca²⁺ | white precipitate | insoluble |",
+      "| Mg²⁺ | white precipitate | insoluble |",
+      "| Al³⁺ | white precipitate | **dissolves** |",
+      "| Zn²⁺ | white precipitate | **dissolves** |",
+      "| Pb²⁺ | white precipitate | **dissolves** |",
+      "| Cu²⁺ | blue precipitate | insoluble (dissolves in excess ammonia) |",
+      "| Fe²⁺ | green precipitate | insoluble |",
+      "| Fe³⁺ | reddish-brown precipitate | insoluble |",
+      "| NH₄⁺ | no precipitate; **ammonia gas on warming** | |",
+      "With **ammonia solution**, Zn²⁺ dissolves in excess but Al³⁺ and Pb²⁺ do not. A **flame test** gives: sodium, golden yellow; potassium, lilac; calcium, brick red; copper, blue-green; barium, apple green; lithium, crimson.",
+      "**Tests for anions:**",
+      "| Anion | Test | Result |",
+      "| Cl⁻ | acidified AgNO₃ | white precipitate |",
+      "| Br⁻ | acidified AgNO₃ | cream precipitate |",
+      "| I⁻ | acidified AgNO₃ | yellow precipitate |",
+      "| SO₄²⁻ | acidified BaCl₂ | white precipitate |",
+      "| CO₃²⁻ | dilute acid | effervescence; CO₂ turns lime water milky |",
+      "| NO₃⁻ | NaOH + aluminium foil, warm | ammonia gas given off; or the **brown ring test** |",
+      "| SO₃²⁻ | dilute acid | SO₂ gas that turns acidified dichromate green |",
+      "**Tests for gases:** hydrogen (pop), oxygen (relights a glowing splint), carbon dioxide (lime water milky), ammonia (damp red litmus turns blue), chlorine (bleaches damp litmus), sulphur dioxide (turns acidified potassium dichromate from orange to green), hydrogen sulphide (turns lead ethanoate paper black; smells of rotten eggs), nitrogen dioxide (brown, acidic)."
+     ],
+     "keyPoints": [
+      "Dissolves in excess NaOH: Al, Zn, Pb. Does not: Ca, Mg.",
+      "Halide test: white, cream, yellow with silver nitrate."
+     ],
+     "exercises": [
+      {
+       "prompt": "A white precipitate that dissolves in excess sodium hydroxide solution indicates",
+       "options": [
+        "Ca²⁺",
+        "Mg²⁺",
+        "Al³⁺",
+        "Fe²⁺"
+       ],
+       "correctIndex": 2,
+       "explanation": "Calcium and magnesium hydroxides are insoluble in excess."
+      },
+      {
+       "prompt": "A yellow precipitate with acidified silver nitrate shows the presence of",
+       "options": [
+        "iodide ions",
+        "chloride ions",
+        "bromide ions",
+        "sulphate ions"
+       ],
+       "correctIndex": 0,
+       "explanation": "AgI is yellow."
+      },
+      {
+       "prompt": "The flame test for sodium gives a",
+       "options": [
+        "brick-red flame",
+        "golden yellow flame",
+        "lilac flame",
+        "green flame"
+       ],
+       "correctIndex": 1,
+       "explanation": "Potassium is lilac, and calcium is brick red."
+      },
+      {
+       "prompt": "Which test confirms the presence of a sulphate?",
+       "options": [
+        "Silver nitrate gives a white precipitate",
+        "Dilute acid gives a gas that turns lime water milky",
+        "Sodium hydroxide gives a blue precipitate",
+        "Acidified barium chloride gives a white precipitate"
+       ],
+       "correctIndex": 3,
+       "explanation": "Barium sulphate is insoluble in acid."
+      }
+     ]
+    },
+    {
+     "id": "quant",
+     "title": "Quantitative analysis",
+     "body": [
+      "**Titration** finds the concentration of an unknown solution by reacting it with a solution of known concentration. A **burette** delivers the titre, a **pipette** measures a fixed volume (usually 25.0 cm³), and the **end point** is shown by an indicator.",
+      "**Standard solution:** one of known concentration. **Primary standards** (pure, stable, not hygroscopic) such as anhydrous Na₂CO₃ and oxalic acid are used to make them. NaOH is not a primary standard because it absorbs water and CO₂.",
+      "**Calculation steps:** write the balanced equation, find moles of the known solution (c × V in dm³), use the mole ratio to find moles of the unknown, then find its concentration.",
+      "**Worked example:** 25.0 cm³ of Na₂CO₃ solution needs 20.0 cm³ of 0.10 mol dm⁻³ HCl. Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂. Moles of HCl = 0.10 × 0.0200 = 0.0020. Moles of Na₂CO₃ = 0.0010. Concentration = 0.0010 ÷ 0.0250 = **0.040 mol dm⁻³**.",
+      "**Gravimetric analysis** weighs a precipitate (such as BaSO₄) to find the amount of an ion. **Chromatography** and **spectroscopy** are modern methods.",
+      "**Percentage purity** = mass of pure substance ÷ mass of impure sample × 100."
+     ],
+     "keyPoints": [
+      "Primary standards: Na₂CO₃ and oxalic acid, not NaOH.",
+      "Use the balanced equation’s mole ratio in titration."
+     ],
+     "exercises": [
+      {
+       "prompt": "The apparatus used to measure a fixed volume of 25.0 cm³ accurately is a",
+       "options": [
+        "pipette",
+        "burette",
+        "measuring cylinder",
+        "beaker"
+       ],
+       "correctIndex": 0,
+       "explanation": "A pipette is calibrated for one volume."
+      },
+      {
+       "prompt": "Which of these is a primary standard?",
+       "options": [
+        "Sodium hydroxide",
+        "Concentrated HCl",
+        "Anhydrous sodium carbonate",
+        "Potassium permanganate"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is pure, stable and not hygroscopic."
+      },
+      {
+       "prompt": "25 cm³ of 0.2 mol dm⁻³ NaOH is neutralised by 25 cm³ of HCl. The concentration of the HCl is",
+       "options": [
+        "0.1 mol dm⁻³",
+        "0.4 mol dm⁻³",
+        "0.04 mol dm⁻³",
+        "0.2 mol dm⁻³"
+       ],
+       "correctIndex": 3,
+       "explanation": "The mole ratio is 1 : 1 and the volumes are equal."
+      },
+      {
+       "prompt": "The point in a titration at which the indicator changes colour is the",
+       "options": [
+        "standard point",
+        "end point",
+        "saturation point",
+        "reflux point"
+       ],
+       "correctIndex": 1,
+       "explanation": "It should be as close as possible to the equivalence point."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chm-organic",
+   "intro": "Organic chemistry is the chemistry of carbon compounds, and it has the most questions in the paper. Learn the homologous series, their names and their characteristic reactions.",
+   "keyFormula": "Alkane CₙH₂ₙ₊₂ · Alkene CₙH₂ₙ · Alkyne CₙH₂ₙ₋₂ · Alkanol CₙH₂ₙ₊₁OH · Alkanoic acid CₙH₂ₙ₊₁COOH",
+   "sections": [
+    {
+     "id": "series",
+     "title": "Hydrocarbons",
+     "body": [
+      "Carbon forms four covalent bonds and can join to other carbon atoms in chains and rings (**catenation**). A **homologous series** is a family with the same functional group and general formula, each member differing by CH₂. They have similar chemical properties and a gradual change in physical properties.",
+      "| Series | General formula | Bond | First members |",
+      "| Alkanes | CₙH₂ₙ₊₂ | all single (saturated) | methane CH₄, ethane C₂H₆, propane C₃H₈, butane C₄H₁₀ |",
+      "| Alkenes | CₙH₂ₙ | one C=C (unsaturated) | ethene C₂H₄, propene C₃H₆ |",
+      "| Alkynes | CₙH₂ₙ₋₂ | one C≡C (unsaturated) | ethyne C₂H₂, propyne C₃H₄ |",
+      "**Alkanes** are fairly unreactive. They burn completely to give CO₂ and water (and incompletely to CO and soot). Their main reaction is **substitution** with chlorine in sunlight: CH₄ + Cl₂ → CH₃Cl + HCl.",
+      "**Alkenes and alkynes** undergo **addition** reactions. With bromine water they **decolourise it** (the test for unsaturation); with hydrogen (Ni catalyst) they give alkanes; with water (steam, H₃PO₄ catalyst) alkenes give alcohols; with HCl they give chloroalkanes. **Polymerisation:** many ethene molecules join to make **polythene**: n C₂H₄ → (−CH₂−CH₂−)ₙ. Propene gives polypropene and chloroethene gives PVC.",
+      "**Ethyne** is made from calcium carbide and water: CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂. It burns with a very hot, sooty flame (welding).",
+      "**Isomers** are compounds with the same molecular formula but different structures. C₄H₁₀ has two isomers: **butane** and **2-methylpropane**. C₅H₁₂ has three: pentane, 2-methylbutane and 2,2-dimethylpropane.",
+      "**Naming (IUPAC):** find the longest carbon chain (meth-, eth-, prop-, but-, pent-, hex-); number from the end that gives the lowest numbers to branches and double bonds; name substituents alphabetically. CH₃CH=CHCH₃ is **but-2-ene**.",
+      "**Aromatic hydrocarbons:** **benzene** C₆H₆ is a ring with delocalised electrons. It undergoes substitution (nitration, halogenation), not addition, under ordinary conditions."
+     ],
+     "keyPoints": [
+      "Alkane: substitution. Alkene and alkyne: addition.",
+      "Bromine water is decolourised by unsaturated compounds."
+     ],
+     "exercises": [
+      {
+       "prompt": "The general formula of the alkenes is",
+       "options": [
+        "CₙH₂ₙ₊₂",
+        "CₙH₂ₙ₋₂",
+        "CₙH₂ₙ",
+        "CₙHₙ"
+       ],
+       "correctIndex": 2,
+       "explanation": "Ethene is C₂H₄."
+      },
+      {
+       "prompt": "Which reagent distinguishes an alkene from an alkane?",
+       "options": [
+        "Bromine water",
+        "Water",
+        "Dilute HCl",
+        "Sodium hydroxide"
+       ],
+       "correctIndex": 0,
+       "explanation": "The alkene decolourises it."
+      },
+      {
+       "prompt": "The number of structural isomers of butane (C₄H₁₀) is",
+       "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "correctIndex": 1,
+       "explanation": "Butane and 2-methylpropane."
+      },
+      {
+       "prompt": "The reaction of ethene molecules joining together to form polythene is",
+       "options": [
+        "substitution",
+        "esterification",
+        "cracking",
+        "polymerisation"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is addition polymerisation."
+      }
+     ]
+    },
+    {
+     "id": "fgroups",
+     "title": "Alkanols, alkanoic acids, esters and other compounds",
+     "body": [
+      "| Series | Functional group | Example |",
+      "| Alkanols (alcohols) | –OH | ethanol C₂H₅OH |",
+      "| Alkanals (aldehydes) | –CHO | ethanal CH₃CHO |",
+      "| Alkanones (ketones) | C=O inside the chain | propanone CH₃COCH₃ |",
+      "| Alkanoic (carboxylic) acids | –COOH | ethanoic acid CH₃COOH |",
+      "| Alkyl alkanoates (esters) | –COO– | ethyl ethanoate CH₃COOC₂H₅ |",
+      "| Amines | –NH₂ | methylamine |",
+      "**Ethanol** is made by the fermentation of sugars (see Industrial Chemistry) and by hydration of ethene. Reactions: burns (a clean fuel); with sodium gives hydrogen and sodium ethoxide; with **conc. H₂SO₄ at 170 °C** it dehydrates to ethene; it is **oxidised** (acidified K₂Cr₂O₇) first to ethanal and then to **ethanoic acid**.",
+      "**Alkanols classes:** a primary alcohol is oxidised to an aldehyde then an acid; a secondary alcohol is oxidised to a ketone; a tertiary alcohol is not easily oxidised.",
+      "**Ethanoic acid** is a weak acid. It reacts with metals, bases and carbonates to give ethanoates. **Esterification:** acid + alcohol ⇌ ester + water (conc. H₂SO₄ catalyst): CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O. Esters have fruity smells (perfumes and flavours). **Hydrolysis of an ester** by alkali is **saponification**, which is how soap is made: fat + NaOH → glycerol + soap.",
+      "**Fats and oils** are esters of glycerol (propane-1,2,3-triol) and long-chain fatty acids. **Hydrogenation** (nickel catalyst) of vegetable oils makes margarine. **Soap** is the sodium salt of a fatty acid. A **detergent** (soapless) does not form scum in hard water.",
+      "**Carbohydrates** are sugars and starch. **Glucose** C₆H₁₂O₆ is a monosaccharide; **sucrose** C₁₂H₂₂O₁₁ is a disaccharide; **starch** and **cellulose** are polysaccharides. **Proteins** are polymers of **amino acids** joined by **peptide bonds**. Test: Fehling’s or Benedict’s solution turns brick-red with reducing sugars (not with sucrose or starch).",
+      "**Polymers:** **addition polymers** (polythene, PVC, polystyrene, PTFE, perspex) and **condensation polymers** (nylon, a polyamide; terylene, a polyester). Rubber is a polymer of isoprene, and **vulcanisation** with sulphur makes it harder.",
+      "**Petroleum** is the main source of hydrocarbons. **Natural gas** is mainly methane. **Biogas** is made by the decay of waste without oxygen."
+     ],
+     "keyPoints": [
+      "Alcohol → aldehyde → acid by oxidation. Acid + alcohol → ester + water.",
+      "Saponification: fat + NaOH → soap + glycerol."
+     ],
+     "exercises": [
+      {
+       "prompt": "The functional group of the alkanoic acids is",
+       "options": [
+        "–COOH",
+        "–OH",
+        "–CHO",
+        "–COO–"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is the carboxyl group."
+      },
+      {
+       "prompt": "The product of heating ethanol with excess concentrated sulphuric acid at 170 °C is",
+       "options": [
+        "ethane",
+        "ethanal",
+        "ethene",
+        "ethyl ethanoate"
+       ],
+       "correctIndex": 2,
+       "explanation": "The acid dehydrates the alcohol."
+      },
+      {
+       "prompt": "Ethanoic acid reacts with ethanol to form",
+       "options": [
+        "ethanal",
+        "ethene",
+        "diethyl ether",
+        "ethyl ethanoate"
+       ],
+       "correctIndex": 3,
+       "explanation": "This is esterification."
+      },
+      {
+       "prompt": "Which of the following is a condensation polymer?",
+       "options": [
+        "Polythene",
+        "Nylon",
+        "PVC",
+        "Polystyrene"
+       ],
+       "correctIndex": 1,
+       "explanation": "Nylon forms with the loss of water molecules."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

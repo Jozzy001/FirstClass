@@ -1,0 +1,2475 @@
+{
+ "courseCode": "JACC",
+ "topics": [
+  {
+   "id": "acc-intro",
+   "intro": "Accounting is the language of business. JAMB asks what accounting and book-keeping are, who uses accounts, and the branches of accounting. These are definition questions, so learn each one exactly.",
+   "keyFormula": "Book-keeping records. Accounting records, classifies, summarises and interprets.",
+   "sections": [
+    {
+     "id": "meaning",
+     "title": "Meaning, users and branches of accounting",
+     "body": [
+      "**Book-keeping** is the **systematic recording of business transactions** in the books of account. **Accounting** goes further: it **records, classifies, summarises, analyses and interprets** financial information, and **communicates** it to users. Book-keeping is the first stage of accounting.",
+      "**Objectives of accounting:** to **keep a record of transactions**, to **find the profit or loss** for a period, to **show the financial position** (assets and liabilities), to **provide information for decisions**, to **prevent and detect fraud**, to **meet legal requirements** (tax, company law) and to **help in planning and control**.",
+      "**Users of accounting information:** **owners** (how well is the business doing?), **managers**, **employees** (job security and pay), **creditors and suppliers** (can the business pay?), **banks and lenders**, **investors**, **the tax authority (FIRS)**, **government agencies**, **customers** and **the public**.",
+      "**Branches of accounting:** **Financial accounting** (records transactions and prepares final accounts for outsiders); **Management accounting** (information for managers: budgets, forecasts and decisions); **Cost accounting** (the cost of producing goods and services); **Auditing** (independent examination of accounts); **Tax accounting**; **Public sector (government) accounting**; and **Forensic accounting** (investigation of fraud).",
+      "**An accountant** prepares and interprets accounts; **an auditor** checks them independently; **a book-keeper** records transactions. **Professional bodies in Nigeria:** the **Institute of Chartered Accountants of Nigeria (ICAN)** and the **Association of National Accountants of Nigeria (ANAN)**.",
+      "**Types of business:** **sole proprietorship**, **partnership**, **limited liability company**, **cooperative society**, **non-profit organisations** and **public sector bodies**; each keeps accounts in its own form."
+     ],
+     "keyPoints": [
+      "Book-keeping: recording. Accounting: recording plus interpreting.",
+      "Branches: financial, management, cost, auditing."
+     ],
+     "exercises": [
+      {
+       "prompt": "The systematic recording of business transactions is called",
+       "options": [
+        "book-keeping",
+        "auditing",
+        "budgeting",
+        "forecasting"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is the first stage of accounting."
+      },
+      {
+       "prompt": "The independent examination of the accounts of an organisation is",
+       "options": [
+        "book-keeping",
+        "costing",
+        "auditing",
+        "budgeting"
+       ],
+       "correctIndex": 2,
+       "explanation": "The auditor reports on whether the accounts are true and fair."
+      },
+      {
+       "prompt": "Which of these is an external user of accounting information?",
+       "options": [
+        "The managing director",
+        "The accountant",
+        "The store keeper",
+        "The tax authority"
+       ],
+       "correctIndex": 3,
+       "explanation": "Owners and managers are internal users."
+      },
+      {
+       "prompt": "The branch of accounting that deals with the cost of producing goods is",
+       "options": [
+        "financial accounting",
+        "cost accounting",
+        "tax accounting",
+        "public accounting"
+       ],
+       "correctIndex": 1,
+       "explanation": "It tells the business what each unit costs."
+      },
+      {
+       "prompt": "The professional body for chartered accountants in Nigeria is",
+       "options": [
+        "NBA",
+        "NMA",
+        "ICAN",
+        "NUT"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is the Institute of Chartered Accountants of Nigeria."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-concepts",
+   "intro": "Accounting concepts and conventions are the rules that keep accounts consistent and comparable. JAMB asks you to name them and say what each means, so learn the one-line definition of each.",
+   "keyFormula": "Going concern, accrual, consistency, prudence, materiality, money measurement, entity, cost",
+   "sections": [
+    {
+     "id": "concepts",
+     "title": "Concepts",
+     "body": [
+      "| Concept | Meaning |",
+      "| Business entity | the business is separate from its owner; the owner’s private affairs are not recorded |",
+      "| Going concern | the business will continue to operate in the foreseeable future, so assets are valued on that basis |",
+      "| Money measurement | only transactions that can be measured in money are recorded |",
+      "| Historical cost | assets are recorded at the price paid, not their present value |",
+      "| Accrual (matching) | income and expenses are matched to the period in which they are earned or incurred, not when cash is paid |",
+      "| Periodicity (accounting period) | the life of the business is divided into periods (usually a year) for reporting |",
+      "| Dual aspect (duality) | every transaction has two effects: a debit and a credit of equal amount |",
+      "| Realisation | revenue is recorded when the goods are delivered or the service is done, not when cash is received |",
+      "| Objectivity | records are based on evidence (receipts, invoices) and not on personal opinion |",
+      "| Stable monetary unit | the value of money is assumed to be constant |",
+      "**Example (going concern):** a machine bought for ₦500,000 is shown at cost less depreciation, not at the price it would fetch if the business were closed down tomorrow.",
+      "**Example (business entity):** if the owner pays his child’s school fees from the business account, it is recorded as **drawings**, not as a business expense.",
+      "**Example (accrual):** rent for December is a cost of December even if it is paid in January."
+     ],
+     "keyPoints": [
+      "Business entity: owner and business are separate.",
+      "Going concern, accrual, dual aspect, historical cost, money measurement."
+     ],
+     "exercises": [
+      {
+       "prompt": "The concept that treats the owner and the business as separate persons is",
+       "options": [
+        "business entity",
+        "going concern",
+        "prudence",
+        "materiality"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is why private expenses are drawings."
+      },
+      {
+       "prompt": "Recording assets at the price paid for them follows the",
+       "options": [
+        "going concern concept",
+        "historical cost concept",
+        "realisation concept",
+        "accrual concept"
+       ],
+       "correctIndex": 1,
+       "explanation": "Current market value is ignored."
+      },
+      {
+       "prompt": "The concept that every transaction has two effects is",
+       "options": [
+        "consistency",
+        "materiality",
+        "periodicity",
+        "dual aspect"
+       ],
+       "correctIndex": 3,
+       "explanation": "Each debit has an equal credit."
+      },
+      {
+       "prompt": "Only transactions that can be expressed in money are recorded under the",
+       "options": [
+        "money measurement concept",
+        "realisation concept",
+        "going concern concept",
+        "entity concept"
+       ],
+       "correctIndex": 0,
+       "explanation": "The skills of the staff cannot be recorded."
+      },
+      {
+       "prompt": "Matching expenses with the revenue of the period is the",
+       "options": [
+        "objectivity concept",
+        "prudence concept",
+        "accrual concept",
+        "entity concept"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is also called the matching concept."
+      }
+     ]
+    },
+    {
+     "id": "conventions",
+     "title": "Conventions and bases",
+     "body": [
+      "| Convention | Meaning |",
+      "| Consistency | the same accounting methods are used from one period to the next, so results can be compared |",
+      "| Prudence (conservatism) | do not overstate profit or assets: provide for all expected losses but do not anticipate profits |",
+      "| Materiality | only significant items need to be reported separately; small items can be combined |",
+      "| Full disclosure | all important information must be shown in the accounts |",
+      "| Neutrality | accounts should be free from bias |",
+      "| Comparability | accounts of different periods or businesses can be compared |",
+      "**Prudence example:** stock is valued at **cost or net realisable value, whichever is lower**. A provision for doubtful debts is made, but a profit that might be earned later is not recorded.",
+      "**Consistency example:** if a firm uses the straight-line method of depreciation this year, it should use the same method next year unless there is a good reason to change (which must be disclosed).",
+      "**Materiality example:** the cost of a stapler is charged as an expense, even though it lasts for years, because it is too small to matter.",
+      "**Differences:** **concepts** are the basic assumptions; **conventions** are the practices that guide how they are applied."
+     ],
+     "keyPoints": [
+      "Prudence: never overstate profit. Consistency: same method every period.",
+      "Materiality: only important items matter."
+     ],
+     "exercises": [
+      {
+       "prompt": "Valuing stock at the lower of cost and net realisable value follows",
+       "options": [
+        "consistency",
+        "materiality",
+        "objectivity",
+        "prudence"
+       ],
+       "correctIndex": 3,
+       "explanation": "Profits are not overstated."
+      },
+      {
+       "prompt": "Using the same method of depreciation each year follows",
+       "options": [
+        "prudence",
+        "consistency",
+        "realisation",
+        "dual aspect"
+       ],
+       "correctIndex": 1,
+       "explanation": "It allows comparison between years."
+      },
+      {
+       "prompt": "Charging the cost of a cheap stapler as an expense follows",
+       "options": [
+        "going concern",
+        "consistency",
+        "materiality",
+        "full disclosure"
+       ],
+       "correctIndex": 2,
+       "explanation": "The amount is too small to matter."
+      },
+      {
+       "prompt": "The convention that says expected losses should be provided for but expected profits not recorded is",
+       "options": [
+        "prudence",
+        "materiality",
+        "consistency",
+        "neutrality"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is also called conservatism."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-equation",
+   "intro": "The accounting equation is the foundation of double entry. JAMB asks you to find missing values and show how transactions change the equation. The equation must always balance.",
+   "keyFormula": "Assets = Capital + Liabilities",
+   "sections": [
+    {
+     "id": "equation",
+     "title": "The accounting equation",
+     "body": [
+      "**Assets** are **things the business owns** that have value (cash, stock, equipment, debtors, buildings). **Liabilities** are **amounts the business owes** to outsiders (creditors, bank loans, bank overdraft). **Capital** is **the amount owed by the business to its owner** (what the owner has invested plus profit less drawings).",
+      "**The accounting equation:** **Assets = Capital + Liabilities**. Rearranged: **Capital = Assets − Liabilities**, and **Liabilities = Assets − Capital**.",
+      "**Example 1:** assets ₦120,000 and liabilities ₦45,000. **Capital = 120,000 − 45,000 = ₦75,000.**",
+      "**Types of assets:** **non-current (fixed) assets** are kept for long-term use (land, buildings, machinery, vehicles). **Current assets** are used or converted to cash within a year (stock, debtors, cash, bank). **Types of liabilities:** **non-current (long-term)** (a 5-year loan) and **current** (creditors, overdraft, accrued expenses).",
+      "**Effect of transactions** (the equation always balances):",
+      "| Transaction | Effect |",
+      "| Owner starts with ₦100,000 cash | Assets (cash) +100,000; Capital +100,000 |",
+      "| Buys goods for cash ₦20,000 | Stock +20,000; Cash −20,000 (assets change places) |",
+      "| Buys goods on credit ₦30,000 | Stock +30,000; Creditors +30,000 |",
+      "| Pays a creditor ₦10,000 | Cash −10,000; Creditors −10,000 |",
+      "| Owner takes ₦5,000 for private use | Cash −5,000; Capital −5,000 |",
+      "| Earns ₦8,000 commission in cash | Cash +8,000; Capital +8,000 (profit) |",
+      "| Pays wages ₦3,000 | Cash −3,000; Capital −3,000 (expense) |",
+      "**Capital changes:** **Closing capital = Opening capital + Profit − Drawings** (+ any extra capital introduced). **Profit = Closing capital − Opening capital + Drawings.**",
+      "**Example 2:** opening capital ₦60,000; drawings ₦12,000; closing capital ₦75,000. **Profit = 75,000 − 60,000 + 12,000 = ₦27,000.**"
+     ],
+     "keyPoints": [
+      "Assets = Capital + Liabilities.",
+      "Profit = closing capital − opening capital + drawings."
+     ],
+     "exercises": [
+      {
+       "prompt": "If assets are ₦200,000 and liabilities are ₦80,000, capital is",
+       "options": [
+        "₦280,000",
+        "₦120,000",
+        "₦80,000",
+        "₦200,000"
+       ],
+       "correctIndex": 1,
+       "explanation": "Capital = assets − liabilities."
+      },
+      {
+       "prompt": "Which of these is a liability?",
+       "options": [
+        "Stock",
+        "Cash in hand",
+        "A delivery van",
+        "A bank loan"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is owed to outsiders."
+      },
+      {
+       "prompt": "The owner takes goods for his private use. This",
+       "options": [
+        "reduces the capital",
+        "increases assets",
+        "reduces liabilities",
+        "increases capital"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is drawings."
+      },
+      {
+       "prompt": "Opening capital ₦50,000, drawings ₦10,000 and closing capital ₦70,000 give a profit of",
+       "options": [
+        "₦10,000",
+        "₦20,000",
+        "₦30,000",
+        "₦130,000"
+       ],
+       "correctIndex": 2,
+       "explanation": "70,000 − 50,000 + 10,000."
+      },
+      {
+       "prompt": "Buying goods on credit",
+       "options": [
+        "reduces cash",
+        "reduces capital",
+        "increases capital",
+        "increases both stock and creditors"
+       ],
+       "correctIndex": 3,
+       "explanation": "An asset and a liability both rise."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-source-docs",
+   "intro": "Every entry in the books starts from a document. JAMB asks you to match the source document to the book of original entry. Learn the pairs.",
+   "keyFormula": "Document → book of original entry → ledger",
+   "sections": [
+    {
+     "id": "docs",
+     "title": "Source documents and books of original entry",
+     "body": [
+      "A **source document** is **written evidence of a transaction**. **A book of original entry (day book)** is the book where transactions are **first recorded**, before being **posted to the ledger**.",
+      "| Source document | Book of original entry |",
+      "| Sales invoice | Sales day book |",
+      "| Purchases invoice | Purchases day book |",
+      "| Credit note issued (by us, for goods returned by customers) | Returns inwards (sales returns) book |",
+      "| Credit note received (from supplier, for goods we returned) | Returns outwards (purchases returns) book |",
+      "| Receipts, cheque counterfoils, paying-in slips | Cash book |",
+      "| Petty cash vouchers | Petty cash book |",
+      "| Others (opening entries, errors, bad debts, purchase of assets on credit) | Journal |",
+      "**Other documents:** **a quotation** (price offered by the seller), **an order** (request to buy), **a delivery note** (goods delivered), **a debit note** (sent to the supplier to ask for a credit), **a statement of account** (a list of what a customer owes), **a receipt** (proof of payment), **a cheque** (a written order to the bank to pay money) and **a pro-forma invoice**.",
+      "**Trade discount** is a reduction in the list price given to the trader; it is deducted on the invoice and **not recorded in the books**. **Cash discount** is a reduction for prompt payment; it **is recorded** in the books.",
+      "**Example:** list price ₦10,000, trade discount 10%. The invoice total is 10,000 − 1,000 = **₦9,000**, and only ₦9,000 is recorded.",
+      "**The journal** has columns: date, details (account to debit then account to credit, with a narration), folio, debit and credit amounts.",
+      "**The petty cash book** records small expenses (postage, transport, tea), using the **imprest system**: the cashier gets a fixed amount (the imprest) at the start of a period and at the end is reimbursed the amount spent, to restore the float. **Example:** imprest ₦20,000; expenses ₦14,500; the cashier is reimbursed ₦14,500.",
+      "**Posting** is **transferring entries from the books of original entry to the ledger accounts**. **Folio** columns give cross-references."
+     ],
+     "keyPoints": [
+      "Invoice → day books. Credit note → returns books. Receipts and cheques → cash book. Rest → journal.",
+      "Trade discount is not recorded. Cash discount is."
+     ],
+     "exercises": [
+      {
+       "prompt": "Goods bought on credit are first recorded in the",
+       "options": [
+        "sales day book",
+        "purchases day book",
+        "cash book",
+        "returns outwards book"
+       ],
+       "correctIndex": 1,
+       "explanation": "The supplier’s invoice is the source document."
+      },
+      {
+       "prompt": "The document sent to a customer who returns goods, reducing the amount owed, is a",
+       "options": [
+        "debit note",
+        "receipt",
+        "credit note",
+        "statement"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is recorded in returns inwards."
+      },
+      {
+       "prompt": "A trade discount of 20% on goods listed at ₦5,000 gives an invoice total of",
+       "options": [
+        "₦4,000",
+        "₦1,000",
+        "₦5,000",
+        "₦6,000"
+       ],
+       "correctIndex": 0,
+       "explanation": "5,000 − 1,000 = 4,000."
+      },
+      {
+       "prompt": "Petty cash is run on the",
+       "options": [
+        "accrual system",
+        "imprest system",
+        "cash-flow system",
+        "consignment system"
+       ],
+       "correctIndex": 1,
+       "explanation": "A fixed float is restored each period."
+      },
+      {
+       "prompt": "The book that records the purchase of a machine on credit is the",
+       "options": [
+        "purchases day book",
+        "cash book",
+        "sales day book",
+        "journal"
+       ],
+       "correctIndex": 3,
+       "explanation": "The purchases day book is for goods for resale only."
+      }
+     ],
+     "figure": {
+      "file": "jacc-flow.svg",
+      "alt": "Five boxes in order: source documents, books of original entry, ledger, trial balance, final accounts.",
+      "caption": "How a transaction travels from document to final accounts."
+     }
+    }
+   ]
+  },
+  {
+   "id": "acc-ledger",
+   "intro": "The ledger is where every account is kept. JAMB tests the rules of debit and credit, balancing accounts and posting from the day books. Learn the rule for each type of account and then practise.",
+   "keyFormula": "Debit the receiver. Credit the giver.",
+   "sections": [
+    {
+     "id": "rules",
+     "title": "Double entry and the ledger",
+     "body": [
+      "**Double entry** records **every transaction twice: once as a debit and once as a credit, for equal amounts**. The **ledger** is the book of accounts. Each account has a **debit (left, Dr)** side and a **credit (right, Cr)** side.",
+      "| Account type | To increase | To decrease |",
+      "| Assets (cash, stock, debtors, equipment) | Debit | Credit |",
+      "| Expenses (rent, wages) | Debit | Credit |",
+      "| Drawings | Debit | – |",
+      "| Liabilities (creditors, loans) | Credit | Debit |",
+      "| Capital | Credit | Debit |",
+      "| Income (sales, commission received) | Credit | Debit |",
+      "**Memory aid: DEAD CLIC.** **D**rawings, **E**xpenses, **A**ssets are **D**ebits; **C**apital, **L**iabilities, **I**ncome are **C**redits.",
+      "**Examples of entries:**",
+      "| Transaction | Debit | Credit |",
+      "| Owner invests ₦100,000 cash | Cash | Capital |",
+      "| Buys goods for cash | Purchases | Cash |",
+      "| Buys goods on credit from Ade | Purchases | Ade (creditor) |",
+      "| Sells goods on credit to Bola | Bola (debtor) | Sales |",
+      "| Pays wages in cash | Wages | Cash |",
+      "| Receives cash from Bola | Cash | Bola |",
+      "| Pays Ade by cheque | Ade | Bank |",
+      "| Owner takes cash for personal use | Drawings | Cash |",
+      "| Returns goods to Ade | Ade | Returns outwards |",
+      "| Bola returns goods | Returns inwards | Bola |",
+      "| Buys a van for cash | Motor vehicles | Cash |",
+      "**Balancing an account:** add both sides; put the larger total on both sides; the difference is the **balance carried down (c/d)** on the smaller side and **brought down (b/d)** on the opposite side. **A debit balance** on a personal account is a **debtor** (they owe us); **a credit balance** is a **creditor** (we owe them).",
+      "**Example:** Bola’s account: sold goods ₦30,000 (debit), received cash ₦20,000 (credit). **Balance = ₦10,000 debit (b/d)**: Bola still owes ₦10,000.",
+      "**Types of accounts:** **personal accounts** (debtors and creditors), **real accounts** (assets: cash, stock, equipment), and **nominal accounts** (expenses, incomes, and gains and losses). **Rule (traditional):** personal: debit the receiver, credit the giver; real: debit what comes in, credit what goes out; nominal: debit expenses and losses, credit incomes and gains.",
+      "**Returns:** **returns inwards** (sales returns) are goods returned **by** customers; **returns outwards** (purchases returns) are goods returned **to** suppliers. **Carriage inwards** (on purchases) is added to the cost of purchases; **carriage outwards** (on sales) is a selling expense."
+     ],
+     "keyPoints": [
+      "Assets, expenses, drawings: debit to increase. Liabilities, capital, income: credit to increase.",
+      "Debit balance on a personal account = debtor."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which account is debited when goods are bought on credit?",
+       "options": [
+        "Purchases",
+        "Sales",
+        "Creditor",
+        "Capital"
+       ],
+       "correctIndex": 0,
+       "explanation": "Purchases (an expense) increase, so they are debited."
+      },
+      {
+       "prompt": "When a customer pays in cash, the entries are",
+       "options": [
+        "debit the debtor, credit cash",
+        "debit sales, credit cash",
+        "debit cash, credit the debtor",
+        "debit cash, credit sales"
+       ],
+       "correctIndex": 2,
+       "explanation": "Cash comes in; the debtor’s balance falls."
+      },
+      {
+       "prompt": "A credit balance on a supplier’s account means the business",
+       "options": [
+        "is owed by the supplier",
+        "has overpaid",
+        "has a bank deposit",
+        "owes the supplier"
+       ],
+       "correctIndex": 3,
+       "explanation": "The supplier is a creditor."
+      },
+      {
+       "prompt": "Which account is credited when the owner introduces more capital in cash?",
+       "options": [
+        "Cash",
+        "Capital",
+        "Drawings",
+        "Sales"
+       ],
+       "correctIndex": 1,
+       "explanation": "Capital is a credit balance."
+      },
+      {
+       "prompt": "Drawings are",
+       "options": [
+        "credited",
+        "not recorded",
+        "debited",
+        "a liability"
+       ],
+       "correctIndex": 2,
+       "explanation": "They reduce the owner’s capital."
+      }
+     ],
+     "figure": {
+      "file": "jacc-taccount.svg",
+      "alt": "A debit side and a credit side listing what increases or decreases on each, with the DEAD CLIC memory aid.",
+      "caption": "Debit and credit rules."
+     }
+    }
+   ]
+  },
+  {
+   "id": "acc-cash-book",
+   "intro": "The cash book is both a book of original entry and a ledger account. JAMB asks about the columns, discounts, contra entries and balancing. Learn which side each item goes on.",
+   "keyFormula": "Receipts on the debit side. Payments on the credit side.",
+   "sections": [
+    {
+     "id": "cb",
+     "title": "The three-column cash book",
+     "body": [
+      "The **cash book** records **all cash and bank transactions**. **Debit side:** receipts. **Credit side:** payments. The **three-column cash book** has **cash, bank and discount** columns on each side.",
+      "**Discount allowed** (given to customers who pay promptly) is on the **debit side** (it is an expense). **Discount received** (from suppliers) is on the **credit side** (it is an income). **At the end of the period,** the totals of the discount columns are **posted to the discount accounts**: discount allowed total to the **debit** of Discount Allowed account; discount received total to the **credit** of Discount Received account.",
+      "**Contra entry:** a transaction affecting **both** the cash and the bank columns. **Cash paid into the bank:** debit bank, credit cash (**both entries in the cash book**, with “C” in the folio). **Cash withdrawn from the bank for office use:** debit cash, credit bank.",
+      "**Example:**",
+      "**Debit side (receipts):**",
+      "| Details | Disc | Cash | Bank |",
+      "| Balance b/d | | 5,000 | 40,000 |",
+      "| Sales | | 12,000 | |",
+      "| T. Ade (debtor, paid by cheque) | 500 | | 9,500 |",
+      "| Cash paid into bank (C) | | | 8,000 |",
+      "**Credit side (payments):**",
+      "| Details | Disc | Cash | Bank |",
+      "| Purchases | | 3,000 | |",
+      "| Rent | | | 6,000 |",
+      "| K. Obi (creditor, paid by cheque) | 400 | | 7,600 |",
+      "| Cash paid into bank (C) | | 8,000 | |",
+      "**Calculation:** Cash receipts = 5,000 + 12,000 = 17,000; payments = 3,000 + 8,000 = 11,000; **cash balance c/d = ₦6,000 (debit).** Bank receipts = 40,000 + 9,500 + 8,000 = 57,500; payments = 6,000 + 7,600 = 13,600; **bank balance c/d = ₦43,900 (debit).** **Discount allowed total = ₦500**; **discount received total = ₦400.**",
+      "**A bank overdraft** is a credit balance in the bank column (the bank is owed money). **Dishonoured cheque** (returned “refer to drawer”): debit the debtor’s account, credit the bank. **Bank charges and interest** are debits to expense and credits to bank (paid out). **Standing orders** and **direct debits** are payments made automatically by the bank.",
+      "**The single-column cash book** records only cash; the **two-column** has cash and bank. **The petty cash book** is separate (see source documents)."
+     ],
+     "keyPoints": [
+      "Cash book: receipts on debit, payments on credit.",
+      "Discount allowed: debit side. Discount received: credit side. Contra: both columns."
+     ],
+     "exercises": [
+      {
+       "prompt": "Discount allowed is entered on the",
+       "options": [
+        "debit side of the cash book",
+        "credit side of the cash book",
+        "journal only",
+        "sales day book"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is an expense to the business."
+      },
+      {
+       "prompt": "Paying cash into the bank is",
+       "options": [
+        "a dishonoured cheque",
+        "a contra entry",
+        "a discount",
+        "a drawing"
+       ],
+       "correctIndex": 1,
+       "explanation": "Both entries are in the cash book."
+      },
+      {
+       "prompt": "A credit balance in the bank column means",
+       "options": [
+        "a profit",
+        "a deposit",
+        "a provision",
+        "an overdraft"
+       ],
+       "correctIndex": 3,
+       "explanation": "The business owes the bank."
+      },
+      {
+       "prompt": "A cheque from a customer which the bank returns unpaid is entered by",
+       "options": [
+        "debiting the debtor and crediting the bank",
+        "debiting the bank and crediting the debtor",
+        "debiting cash and crediting sales",
+        "crediting the debtor only"
+       ],
+       "correctIndex": 0,
+       "explanation": "The customer owes the money again."
+      },
+      {
+       "prompt": "Cash receipts ₦17,000 and cash payments ₦11,000 leave a cash balance of",
+       "options": [
+        "₦6,000 credit",
+        "₦28,000 debit",
+        "₦6,000 debit",
+        "₦11,000 debit"
+       ],
+       "correctIndex": 2,
+       "explanation": "Receipts exceed payments."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-trial-balance",
+   "intro": "A trial balance checks that total debits equal total credits. JAMB asks you to prepare one, and to say which errors it does not reveal.",
+   "keyFormula": "Total debits = total credits",
+   "sections": [
+    {
+     "id": "tb",
+     "title": "Preparing a trial balance and errors it does not reveal",
+     "body": [
+      "A **trial balance** is **a list of all the ledger balances at a given date, with debit balances in one column and credit balances in the other**. If the entries are correct, **the total of the debits equals the total of the credits**. It is **not a final account**.",
+      "| Debit balances | Credit balances |",
+      "| Assets (cash, bank, stock, debtors, equipment) | Capital |",
+      "| Expenses (rent, wages, purchases) | Liabilities (creditors, loans) |",
+      "| Drawings | Income (sales, discount received) |",
+      "| Returns inwards, discount allowed | Returns outwards |",
+      "**Example:**",
+      "| Account | Debit (₦) | Credit (₦) |",
+      "| Cash | 6,000 | |",
+      "| Bank | 43,900 | |",
+      "| Debtors | 25,000 | |",
+      "| Stock (1 Jan) | 30,000 | |",
+      "| Equipment | 80,000 | |",
+      "| Purchases | 60,000 | |",
+      "| Wages | 12,000 | |",
+      "| Drawings | 8,000 | |",
+      "| Creditors | | 20,000 |",
+      "| Sales | | 120,000 |",
+      "| Capital | | 124,900 |",
+      "| Total | 264,900 | 264,900 |",
+      "**Uses:** it **checks the arithmetic** of the books, **helps to prepare final accounts** and **helps to locate errors**.",
+      "**Errors that DO NOT affect the trial balance** (it still agrees): **(1) Error of omission:** a transaction is left out completely. **(2) Error of commission:** an entry is made in the **wrong account of the same class** (debited to Ade instead of Obi). **(3) Error of principle:** an entry is made in the **wrong class of account** (a van bought is debited to purchases or an expense). **(4) Error of original entry:** the **wrong amount** is entered on both sides. **(5) Compensating errors:** two errors that cancel each other. **(6) Complete reversal:** the debit and the credit are entered on the opposite sides.",
+      "**Errors that DO affect it:** a **one-sided entry**, a **wrong total or balance**, **an entry on the same side of both accounts**, an **amount different on each side**, and **a transposition error** if only one side is wrongly written (for example, 540 written as 450).",
+      "**If the trial balance does not agree,** the difference is **put into a suspense account** (see the next lessons) until the errors are found."
+     ],
+     "keyPoints": [
+      "Trial balance: debits = credits. Assets, expenses, drawings are debits.",
+      "Errors not revealed: omission, commission, principle, original entry, compensating, reversal."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which of these appears on the credit side of a trial balance?",
+       "options": [
+        "Wages",
+        "Stock",
+        "Drawings",
+        "Sales"
+       ],
+       "correctIndex": 3,
+       "explanation": "Income accounts have credit balances."
+      },
+      {
+       "prompt": "Which error does NOT affect the agreement of the trial balance?",
+       "options": [
+        "A wrongly added account",
+        "Error of principle",
+        "A one-sided entry",
+        "Posting different amounts to each side"
+       ],
+       "correctIndex": 1,
+       "explanation": "The debit and credit amounts are still equal."
+      },
+      {
+       "prompt": "A purchase of a motor van debited to the purchases account is an error of",
+       "options": [
+        "commission",
+        "omission",
+        "principle",
+        "original entry"
+       ],
+       "correctIndex": 2,
+       "explanation": "It was recorded in the wrong class of account."
+      },
+      {
+       "prompt": "A transaction left out of the books completely is an error of",
+       "options": [
+        "omission",
+        "commission",
+        "principle",
+        "compensation"
+       ],
+       "correctIndex": 0,
+       "explanation": "No entry was made at all."
+      },
+      {
+       "prompt": "The trial balance is",
+       "options": [
+        "a final account",
+        "a list of ledger balances",
+        "a statement of cash flows",
+        "a summary of the journal"
+       ],
+       "correctIndex": 1,
+       "explanation": "It is used to check the books."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-errors",
+   "intro": "Errors found after the trial balance must be corrected by journal entries. JAMB asks for the correcting entry and the effect on profit. Use a suspense account only when the trial balance does not agree.",
+   "keyFormula": "Correct by journal: reverse the wrong entry, then make the right one",
+   "sections": [
+    {
+     "id": "errors",
+     "title": "Correcting errors and the suspense account",
+     "body": [
+      "**Steps in correcting an error:** (1) find out **what entry was made**; (2) work out **what entry should have been made**; (3) the **correcting entry** is the one that **fixes the difference**; (4) record it in the **journal**. **If the error affected the trial balance, the suspense account** is used.",
+      "**Examples of corrections:**",
+      "| Error | Correction |",
+      "| Equipment bought for ₦20,000 debited to purchases (principle) | Debit Equipment 20,000; Credit Purchases 20,000 |",
+      "| ₦5,000 received from Obi credited to Ade (commission) | Debit Ade 5,000; Credit Obi 5,000 |",
+      "| Rent ₦3,000 paid was left out (omission) | Debit Rent 3,000; Credit Cash 3,000 |",
+      "| Wages ₦4,500 entered as ₦5,400 on both sides (original entry) | Debit Cash 900; Credit Wages 900 |",
+      "**Effect on profit:** an error that overstated an expense or understated income **reduced** profit, so correcting it **increases** profit. In the first example, purchases were overstated by ₦20,000 and so net profit was **understated** by ₦20,000 (unless depreciation applies).",
+      "**Suspense account:** a temporary account that holds **the difference** when the trial balance does not agree. **If debits are less than credits,** the difference is **debited** to suspense. **If credits are less than debits,** the difference is **credited**.",
+      "**Example:** debit total ₦100,000; credit total ₦98,500. The credits are short by ₦1,500, so **credit** suspense ₦1,500. Later it is found that (a) a sale of ₦1,000 to Ade was debited to Ade but never credited to sales, and (b) discount received of ₦500 was never credited to the discount received account. **Corrections:** **Debit Suspense 1,500; Credit Sales 1,000; Credit Discount Received 500.** The suspense account balance becomes **nil**.",
+      "**Note:** an error that is **one-sided** or involves different amounts causes a suspense balance. **Errors which do not affect the trial balance** are corrected without using suspense."
+     ],
+     "keyPoints": [
+      "Journal correction: reverse the wrong, make the right.",
+      "Suspense: holds the trial balance difference. Credits short → credit suspense."
+     ],
+     "exercises": [
+      {
+       "prompt": "A suspense account is opened when",
+       "options": [
+        "the trial balance does not agree",
+        "the profit is too high",
+        "a debtor fails to pay",
+        "stock is undervalued"
+       ],
+       "correctIndex": 0,
+       "explanation": "It holds the difference until the errors are found."
+      },
+      {
+       "prompt": "Equipment of ₦20,000 was debited to purchases. The correction is",
+       "options": [
+        "debit Purchases, credit Equipment",
+        "debit Equipment, credit Cash",
+        "debit Equipment, credit Purchases",
+        "debit Suspense, credit Purchases"
+       ],
+       "correctIndex": 2,
+       "explanation": "Move the amount to the right class of account."
+      },
+      {
+       "prompt": "The trial balance debits exceed the credits by ₦800. The suspense account is",
+       "options": [
+        "debited with ₦800",
+        "credited with ₦1,600",
+        "not used",
+        "credited with ₦800"
+       ],
+       "correctIndex": 3,
+       "explanation": "The credit side is short."
+      },
+      {
+       "prompt": "An error of commission is",
+       "options": [
+        "a transaction left out",
+        "an entry in the wrong account of the same class",
+        "an entry in the wrong class of account",
+        "two errors cancelling"
+       ],
+       "correctIndex": 1,
+       "explanation": "For example, debiting Ade instead of Obi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-bank-reconciliation",
+   "intro": "The bank reconciliation statement explains why the cash book and the bank statement disagree. JAMB asks for the statement and for the corrected cash book balance. Know which items go where.",
+   "keyFormula": "Updated cash book balance = bank statement balance + uncredited lodgements − unpresented cheques",
+   "sections": [
+    {
+     "id": "recon",
+     "title": "The bank reconciliation statement",
+     "body": [
+      "The **bank statement** is the bank’s record of the business’s account. The **cash book (bank column)** is the business’s record. The two balances **often differ** for **timing** reasons or because of **items one side has not recorded**. A **bank reconciliation statement** explains the difference.",
+      "**Items that cause differences:** **(1) Unpresented (outstanding) cheques:** cheques we have written and recorded but the bank has not yet paid. **(2) Uncredited lodgements (deposits in transit):** money we have paid in, but the bank has not yet credited. **(3) Bank charges and interest** shown by the bank but not yet in the cash book. **(4) Standing orders and direct debits** paid by the bank, not yet in the cash book. **(5) Direct credits** (customers paying directly, dividends, transfers) not yet in the cash book. **(6) Dishonoured cheques** (shown on the statement as a debit). **(7) Errors** by either party.",
+      "**Step 1: update the cash book** for items (3) to (6): **add** receipts the bank has shown (direct credits) and **deduct** payments the bank has made (charges, standing orders, dishonoured cheques). **Step 2: prepare the reconciliation statement** starting from the **bank statement balance**: **add uncredited lodgements**, **subtract unpresented cheques**, to reach the **updated cash book balance**.",
+      "**Example:** the cash book balance (debit) is ₦43,900. The bank statement shows bank charges ₦700, a direct credit from a debtor ₦5,000 and a standing order for insurance ₦1,200, none yet in the cash book. There are uncredited lodgements of ₦9,000 and unpresented cheques of ₦5,500.",
+      "**Updated cash book:** 43,900 − 700 + 5,000 − 1,200 = **₦47,000**.",
+      "| Bank reconciliation statement | ₦ |",
+      "| Balance per bank statement | 43,500 |",
+      "| Add: uncredited lodgements | 9,000 |",
+      "| | 52,500 |",
+      "| Less: unpresented cheques | (5,500) |",
+      "| Balance per updated cash book | 47,000 |",
+      "**Overdraft:** if the cash book shows an **overdraft** (credit balance), the signs reverse. **Rule of thumb:** a **favourable** bank statement balance (positive) is **increased by lodgements and decreased by unpresented cheques**.",
+      "**Purposes:** to **detect errors and fraud**, to **ensure the cash book is accurate** and to **explain the difference** to the owners and auditors."
+     ],
+     "keyPoints": [
+      "Unpresented cheques: subtract from the statement. Uncredited lodgements: add.",
+      "Bank charges and standing orders: adjust the cash book."
+     ],
+     "exercises": [
+      {
+       "prompt": "Cheques written by the business but not yet paid by the bank are",
+       "options": [
+        "uncredited lodgements",
+        "dishonoured cheques",
+        "unpresented cheques",
+        "direct debits"
+       ],
+       "correctIndex": 2,
+       "explanation": "They reduce the bank statement balance in the reconciliation."
+      },
+      {
+       "prompt": "Bank charges shown on the statement but not in the cash book require",
+       "options": [
+        "a deduction from the cash book balance",
+        "an addition to the cash book balance",
+        "an addition to the bank statement",
+        "no entry"
+       ],
+       "correctIndex": 0,
+       "explanation": "The bank has taken the money."
+      },
+      {
+       "prompt": "Starting with the bank statement balance, uncredited lodgements are",
+       "options": [
+        "subtracted",
+        "added",
+        "ignored",
+        "shown as liabilities"
+       ],
+       "correctIndex": 1,
+       "explanation": "The money has been paid in and will be credited."
+      },
+      {
+       "prompt": "The cash book shows ₦20,000. The bank charges of ₦500 are not yet recorded. The updated cash book balance is",
+       "options": [
+        "₦20,500",
+        "₦20,000",
+        "₦19,000",
+        "₦19,500"
+       ],
+       "correctIndex": 3,
+       "explanation": "Bank charges reduce the balance."
+      },
+      {
+       "prompt": "A direct credit shown on the bank statement but not in the cash book",
+       "options": [
+        "should be added to the cash book",
+        "should be subtracted from the cash book",
+        "is an unpresented cheque",
+        "is an error by the bank"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is a receipt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-control-accounts",
+   "intro": "Control accounts check the accuracy of the sales and purchases ledgers. JAMB asks you to prepare them and find the missing figure. Know which items go on which side.",
+   "keyFormula": "Sales ledger control: debtors. Purchases ledger control: creditors.",
+   "sections": [
+    {
+     "id": "control",
+     "title": "Sales and purchases ledger control accounts",
+     "body": [
+      "A **control account** is a **summary account for a whole ledger** (all the debtors or all the creditors). Its balance should **equal the total of the individual balances**. **Purposes:** **to check the accuracy** of the ledger, **to locate errors quickly**, **to prevent and detect fraud** (different people keep the control account and the ledger), and **to give totals for the balance sheet.**",
+      "**Sales ledger control account (debtors):**",
+      "| Debit side | Credit side |",
+      "| Opening debtors (balance b/d) | Cash and cheques received |",
+      "| Credit sales | Discount allowed |",
+      "| Dishonoured cheques | Returns inwards |",
+      "| Interest charged to debtors | Bad debts written off |",
+      "| | Contra (set-off) with the purchases ledger |",
+      "| | Closing debtors (balance c/d) |",
+      "**Example:** opening debtors ₦40,000; credit sales ₦250,000; dishonoured cheques ₦3,000; cash received ₦200,000; discount allowed ₦4,000; returns inwards ₦6,000; bad debts ₦2,500. **Closing debtors = 40,000 + 250,000 + 3,000 − 200,000 − 4,000 − 6,000 − 2,500 = ₦80,500.**",
+      "**Purchases ledger control account (creditors):**",
+      "| Debit side | Credit side |",
+      "| Payments to suppliers | Opening creditors (balance b/d) |",
+      "| Discount received | Credit purchases |",
+      "| Returns outwards | |",
+      "| Contra (set-off) with the sales ledger | |",
+      "| Closing creditors (balance c/d) | |",
+      "**Example:** opening creditors ₦25,000; credit purchases ₦120,000; payments ₦100,000; discount received ₦2,000; returns outwards ₦4,000. **Closing creditors = 25,000 + 120,000 − 100,000 − 2,000 − 4,000 = ₦39,000.**",
+      "**Items NOT in control accounts:** **cash sales**, **cash purchases**, and **provisions for doubtful debts** (no debtor’s account is affected).",
+      "**Contra:** when a person is both a debtor and a creditor (for example, owing ₦3,000 and owed ₦2,000), the smaller amount is set off against the bigger one: **debit** the purchases ledger control, **credit** the sales ledger control.",
+      "**If the control account balance and the list of balances disagree,** there is an error in one of them to be found: a wrong total in a day book, a **posting error**, or an **omission**."
+     ],
+     "keyPoints": [
+      "Debtors control: debit credit sales, credit cash received. Creditors control: opposite.",
+      "Cash sales are not in the control account."
+     ],
+     "exercises": [
+      {
+       "prompt": "A sales ledger control account contains",
+       "options": [
+        "cash sales",
+        "cash purchases",
+        "credit sales and cash received from debtors",
+        "payments to creditors"
+       ],
+       "correctIndex": 2,
+       "explanation": "Only dealings with debtors are included."
+      },
+      {
+       "prompt": "Which item appears on the credit side of the sales ledger control account?",
+       "options": [
+        "Credit sales",
+        "Dishonoured cheques",
+        "Opening debtors",
+        "Returns inwards"
+       ],
+       "correctIndex": 3,
+       "explanation": "It reduces the debtors."
+      },
+      {
+       "prompt": "Opening debtors ₦10,000, credit sales ₦60,000, cash received ₦50,000. Closing debtors are",
+       "options": [
+        "₦120,000",
+        "₦20,000",
+        "₦0",
+        "₦30,000"
+       ],
+       "correctIndex": 1,
+       "explanation": "10,000 + 60,000 − 50,000."
+      },
+      {
+       "prompt": "Which of these is NOT recorded in a control account?",
+       "options": [
+        "Credit sales",
+        "Discount allowed",
+        "Cash sales",
+        "Bad debts written off"
+       ],
+       "correctIndex": 2,
+       "explanation": "The customer is not a debtor."
+      },
+      {
+       "prompt": "One purpose of control accounts is to",
+       "options": [
+        "locate errors in the ledgers",
+        "calculate net profit",
+        "value stock",
+        "reduce tax"
+       ],
+       "correctIndex": 0,
+       "explanation": "It also helps to prevent fraud."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-adjustments",
+   "intro": "Adjustments make the accounts follow the accrual concept. JAMB asks you to deal with prepayments, accruals, bad debts, provisions for doubtful debts and depreciation. Learn the formula and the effect on profit for each.",
+   "keyFormula": "Expense charged = amount paid + accrued − prepaid",
+   "sections": [
+    {
+     "id": "prepay",
+     "title": "Accruals, prepayments and bad debts",
+     "body": [
+      "**Accrued expense:** an expense **incurred but not yet paid** (a liability; **added** to the expense; shown as a **current liability**). **Prepaid expense:** a payment made **in advance** for a future period (an asset; **subtracted** from the expense; shown as a **current asset**).",
+      "**Formula:** **Expense for the year = amount paid + accrued at the end − prepaid at the end** (and adjust for the opening accruals and prepayments).",
+      "**Example (prepayment):** rent paid in the year ₦48,000, of which ₦6,000 is for the following year. **Charge to profit and loss = 48,000 − 6,000 = ₦42,000.** ₦6,000 is a current asset.",
+      "**Example (accrual):** wages paid ₦90,000; ₦10,000 owed at the year end. **Charge = 90,000 + 10,000 = ₦100,000.** ₦10,000 is a current liability.",
+      "**Accrued income** (earned but not received) is **added** to income; **income received in advance** is **subtracted** (a liability).",
+      "**Bad debts:** a debt that **cannot be collected**. It is **written off:** debit Bad Debts account, credit the debtor. Bad debts are an **expense** in the profit and loss account. **Bad debts recovered:** a debt previously written off is later paid: debit Cash, credit Bad Debts Recovered (income).",
+      "**Provision for doubtful debts:** an estimate of debts that **may** prove bad, based on past experience (for example, 4% of debtors). It is made **after** deducting bad debts written off. **Only the change** in the provision is charged: **an increase** is an expense; **a decrease** is an income.",
+      "**Example:** debtors ₦80,000; bad debts to be written off ₦5,000; provision 4% on the remaining debtors; opening provision ₦2,000. **Debtors after bad debts = 75,000. New provision = 4% × 75,000 = ₦3,000. Increase = 3,000 − 2,000 = ₦1,000** (charged to profit and loss). **Total charge: 5,000 + 1,000 = ₦6,000.** In the balance sheet, debtors are shown as **75,000 less provision 3,000 = ₦72,000.**",
+      "**Provision for discount allowed** is also estimated in the same way. **Prudence** supports provisions."
+     ],
+     "keyPoints": [
+      "Expense = paid + accrued − prepaid. Increase in provision is an expense.",
+      "Provision is calculated on debtors after bad debts are written off."
+     ],
+     "exercises": [
+      {
+       "prompt": "Rent paid ₦24,000 includes ₦4,000 paid in advance. The charge for the year is",
+       "options": [
+        "₦28,000",
+        "₦20,000",
+        "₦24,000",
+        "₦4,000"
+       ],
+       "correctIndex": 1,
+       "explanation": "Subtract the prepayment."
+      },
+      {
+       "prompt": "Wages paid ₦60,000 and wages owing ₦5,000. The expense for the year is",
+       "options": [
+        "₦55,000",
+        "₦60,000",
+        "₦5,000",
+        "₦65,000"
+       ],
+       "correctIndex": 3,
+       "explanation": "Add the accrual."
+      },
+      {
+       "prompt": "An accrued expense is shown in the balance sheet as",
+       "options": [
+        "a current liability",
+        "a current asset",
+        "a non-current asset",
+        "capital"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is owed to a supplier of a service."
+      },
+      {
+       "prompt": "A decrease in the provision for doubtful debts is",
+       "options": [
+        "deducted from profit",
+        "shown as a liability",
+        "added to profit",
+        "ignored"
+       ],
+       "correctIndex": 2,
+       "explanation": "The old provision was more than needed."
+      },
+      {
+       "prompt": "Debtors ₦50,000 less bad debts ₦2,000 with a 5% provision gives a provision of",
+       "options": [
+        "₦2,500",
+        "₦2,600",
+        "₦100",
+        "₦2,400"
+       ],
+       "correctIndex": 3,
+       "explanation": "5% of 48,000."
+      }
+     ]
+    },
+    {
+     "id": "dep",
+     "title": "Depreciation",
+     "body": [
+      "**Depreciation** is the **fall in the value of a non-current asset** because of **wear and tear, use, passing of time, obsolescence or depletion**. It is **an expense** charged to profit and loss; **it does not involve a cash payment.**",
+      "**Straight-line method:** **annual depreciation = (cost − residual value) ÷ useful life**. The same amount each year. **Example:** a machine costs ₦500,000, residual value ₦50,000, life 5 years. **Depreciation = (500,000 − 50,000) ÷ 5 = ₦90,000 a year.**",
+      "**Reducing balance method:** a fixed percentage of the **net book value** (cost less accumulated depreciation). **Example:** cost ₦500,000, 20% reducing balance. **Year 1: 20% × 500,000 = ₦100,000** (NBV 400,000). **Year 2: 20% × 400,000 = ₦80,000** (NBV 320,000).",
+      "**Net book value (NBV) = cost − accumulated depreciation.** **Provision for depreciation account:** each year, **debit Depreciation (profit and loss), credit Provision for Depreciation**. In the balance sheet, show **cost, accumulated depreciation and NBV**.",
+      "**Disposal of an asset:** compare the proceeds with the NBV. **Example:** a machine cost ₦400,000; accumulated depreciation ₦250,000; sold for ₦180,000. **NBV = 150,000; proceeds 180,000; profit on disposal = ₦30,000.** If sold for ₦120,000 there would be a **loss of ₦30,000**. Use a **Disposal account**: debit the asset at cost, credit provision for depreciation and cash, balance is the profit or loss.",
+      "**Other methods:** **revaluation**, **sum of the years’ digits**, **units of production** (depreciation per unit used). **Depletion** is the exhaustion of natural resources (mines); **amortisation** is the write-off of an intangible (a patent).",
+      "**Depreciation is not a way of saving money to replace the asset**; it is an **accounting charge** to spread the cost over the years of use."
+     ],
+     "keyPoints": [
+      "Straight line: (cost − residual) ÷ life. Reducing balance: % of NBV.",
+      "NBV = cost − accumulated depreciation. Disposal profit = proceeds − NBV."
+     ],
+     "exercises": [
+      {
+       "prompt": "A machine costs ₦300,000, scrap value ₦30,000, life 9 years. The annual straight-line depreciation is",
+       "options": [
+        "₦33,333",
+        "₦30,000",
+        "₦270,000",
+        "₦27,000"
+       ],
+       "correctIndex": 1,
+       "explanation": "(300,000 − 30,000) ÷ 9."
+      },
+      {
+       "prompt": "Depreciation of 10% on reducing balance on an asset with NBV ₦200,000 is",
+       "options": [
+        "₦10,000",
+        "₦180,000",
+        "₦20,000",
+        "₦22,222"
+       ],
+       "correctIndex": 2,
+       "explanation": "10% of 200,000."
+      },
+      {
+       "prompt": "An asset with cost ₦100,000 and accumulated depreciation ₦60,000 has a net book value of",
+       "options": [
+        "₦40,000",
+        "₦160,000",
+        "₦60,000",
+        "₦100,000"
+       ],
+       "correctIndex": 0,
+       "explanation": "NBV = cost − accumulated depreciation."
+      },
+      {
+       "prompt": "An asset with NBV ₦40,000 is sold for ₦50,000. The result is",
+       "options": [
+        "a loss of ₦10,000",
+        "a profit of ₦10,000",
+        "a profit of ₦50,000",
+        "no gain or loss"
+       ],
+       "correctIndex": 1,
+       "explanation": "Proceeds are above NBV."
+      },
+      {
+       "prompt": "Depreciation is",
+       "options": [
+        "a cash payment",
+        "an asset",
+        "a liability",
+        "an expense that does not involve a cash payment"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is a charge to profit and loss."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-stock-valuation",
+   "intro": "Closing stock must be valued before the final accounts can be prepared. JAMB asks for FIFO, LIFO and weighted average, and for the rule “lower of cost and net realisable value”.",
+   "keyFormula": "Stock is valued at the lower of cost and net realisable value",
+   "sections": [
+    {
+     "id": "stock",
+     "title": "Methods of stock valuation",
+     "body": [
+      "**Stock (inventory)** is **goods held for sale**, raw materials and work in progress. **Valuation rule (IAS 2 and prudence):** stock is valued at the **lower of cost and net realisable value (NRV)**. **NRV = selling price − costs to sell (repairs, selling expenses).**",
+      "**Example (lower of cost and NRV):** goods cost ₦8,000; they can be sold for ₦7,500 after spending ₦1,000 on repairs. NRV = 6,500. **Value = ₦6,500** (the lower figure).",
+      "**Methods of pricing issues:** **FIFO (first in, first out):** the earliest stock is issued first, so **closing stock is valued at the latest prices**. **LIFO (last in, first out):** the latest stock is issued first, so **closing stock is valued at the earliest prices** (not allowed under IAS 2). **AVCO (weighted average cost):** the issue price is the average cost of all units in stock.",
+      "**Example:** a trader’s purchases: **100 units at ₦10, 100 units at ₦12 and 200 units at ₦14** (400 units, total cost ₦5,000). He sells **250 units**, leaving **150 units**.",
+      "| Method | Closing stock (150 units) | Cost of goods sold |",
+      "| FIFO | 150 × 14 = ₦2,100 | 5,000 − 2,100 = ₦2,900 |",
+      "| LIFO | 100 × 10 + 50 × 12 = ₦1,600 | 5,000 − 1,600 = ₦3,400 |",
+      "| AVCO | 150 × 12.50 = ₦1,875 | 5,000 − 1,875 = ₦3,125 |",
+      "**Effect on profit when prices are rising:** **FIFO gives the highest closing stock and the highest profit**; **LIFO gives the lowest profit** (and so lowest tax). **AVCO** is in between.",
+      "**Stock-taking:** a physical count of stock, usually at the year end. **Perpetual inventory:** records after every movement (a **stock card**). **Stock adjustments after the year-end date:** if stock was counted on a different date, adjust by purchases, sales and returns to arrive at the year-end figure.",
+      "**Importance of stock valuation:** **it affects the gross profit and net profit**; **if closing stock is overvalued, profit is overstated** (and the next year’s opening stock too). **The consistency convention** requires the same method every year."
+     ],
+     "keyPoints": [
+      "Stock = lower of cost and NRV. FIFO: closing stock at latest prices.",
+      "Rising prices: FIFO gives the highest profit."
+     ],
+     "exercises": [
+      {
+       "prompt": "Stock is valued at the",
+       "options": [
+        "lower of cost and net realisable value",
+        "higher of cost and selling price",
+        "selling price",
+        "replacement cost only"
+       ],
+       "correctIndex": 0,
+       "explanation": "This follows prudence."
+      },
+      {
+       "prompt": "In a period of rising prices, the method that gives the highest closing stock value is",
+       "options": [
+        "LIFO",
+        "AVCO",
+        "FIFO",
+        "standard cost"
+       ],
+       "correctIndex": 2,
+       "explanation": "The most recent (highest) prices remain in stock."
+      },
+      {
+       "prompt": "Net realisable value is",
+       "options": [
+        "cost plus profit",
+        "purchase price",
+        "replacement cost",
+        "selling price less costs of selling"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is the net amount expected from selling."
+      },
+      {
+       "prompt": "If closing stock is overvalued, then",
+       "options": [
+        "the profit is understated",
+        "the profit for the year is overstated",
+        "the assets are understated",
+        "the liabilities are overstated"
+       ],
+       "correctIndex": 1,
+       "explanation": "Cost of goods sold is too low."
+      },
+      {
+       "prompt": "Under FIFO, the goods issued first are",
+       "options": [
+        "the ones bought last",
+        "the cheapest",
+        "the ones bought first",
+        "the dearest"
+       ],
+       "correctIndex": 2,
+       "explanation": "First in, first out."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-final-accounts",
+   "intro": "The final accounts show the profit for the year and the financial position of the business. JAMB tests the trading account, the profit and loss account and the balance sheet of a sole trader. Learn the layout and the formulae.",
+   "keyFormula": "Gross profit = net sales − cost of goods sold",
+   "sections": [
+    {
+     "id": "trading",
+     "title": "Trading account and profit and loss account",
+     "body": [
+      "**The trading account** finds the **gross profit**. **Net sales = sales − returns inwards.** **Cost of goods sold (COGS) = opening stock + purchases + carriage inwards − returns outwards − closing stock.** **Gross profit = net sales − cost of goods sold.**",
+      "**The profit and loss account** starts with the gross profit, **adds other income** (discount received, commission received, rent received) and **deducts the expenses** (wages, rent, electricity, depreciation, bad debts, discount allowed, carriage outwards). The result is the **net profit** (or net loss).",
+      "**Example:** sales ₦300,000; returns inwards ₦10,000; opening stock ₦30,000; purchases ₦180,000; carriage inwards ₦5,000; returns outwards ₦8,000; closing stock ₦40,000. Expenses: wages ₦50,000, rent ₦18,000, electricity ₦6,000, depreciation ₦12,000, discount allowed ₦2,000, bad debts ₦1,000. Discount received ₦3,000.",
+      "| Trading and profit and loss account | ₦ | ₦ |",
+      "| Sales | | 300,000 |",
+      "| Less returns inwards | | (10,000) |",
+      "| Net sales | | 290,000 |",
+      "| Opening stock | 30,000 | |",
+      "| Add purchases | 180,000 | |",
+      "| Add carriage inwards | 5,000 | |",
+      "| Less returns outwards | (8,000) | |",
+      "| Goods available | 207,000 | |",
+      "| Less closing stock | (40,000) | |",
+      "| Cost of goods sold | | (167,000) |",
+      "| Gross profit | | 123,000 |",
+      "| Add discount received | | 3,000 |",
+      "| Less: wages | 50,000 | |",
+      "| rent | 18,000 | |",
+      "| electricity | 6,000 | |",
+      "| depreciation | 12,000 | |",
+      "| discount allowed | 2,000 | |",
+      "| bad debts | 1,000 | |",
+      "| Total expenses | | (89,000) |",
+      "| Net profit | | 37,000 |",
+      "**Ratios:** **Gross profit margin = 123,000 ÷ 290,000 × 100 = 42.4%.** **Net profit margin = 37,000 ÷ 290,000 × 100 = 12.8%.** **Mark-up = gross profit ÷ cost of sales × 100** (123,000 ÷ 167,000 = 73.7%). **Rate of stock turnover = cost of goods sold ÷ average stock** (167,000 ÷ 35,000 = 4.8 times).",
+      "**Carriage inwards** is part of the cost of goods sold; **carriage outwards** is a selling expense. **Drawings** do not appear in the profit and loss account."
+     ],
+     "keyPoints": [
+      "COGS = opening stock + purchases + carriage in − returns out − closing stock.",
+      "Net profit = gross profit + other income − expenses."
+     ],
+     "exercises": [
+      {
+       "prompt": "Cost of goods sold equals",
+       "options": [
+        "opening stock + purchases − closing stock",
+        "sales − purchases",
+        "purchases + expenses",
+        "closing stock − opening stock"
+       ],
+       "correctIndex": 0,
+       "explanation": "Adjust for returns and carriage inwards where given."
+      },
+      {
+       "prompt": "Sales ₦100,000, cost of goods sold ₦70,000 and expenses ₦20,000 give a net profit of",
+       "options": [
+        "₦30,000",
+        "₦10,000",
+        "₦20,000",
+        "₦50,000"
+       ],
+       "correctIndex": 1,
+       "explanation": "100 − 70 = 30 gross; 30 − 20 = 10."
+      },
+      {
+       "prompt": "Carriage outwards is",
+       "options": [
+        "added to purchases",
+        "a current asset",
+        "a liability",
+        "a selling expense in the profit and loss account"
+       ],
+       "correctIndex": 3,
+       "explanation": "Carriage inwards, not outwards, is part of the cost of sales."
+      },
+      {
+       "prompt": "Drawings are",
+       "options": [
+        "deducted from capital",
+        "an expense",
+        "deducted from sales",
+        "added to purchases"
+       ],
+       "correctIndex": 0,
+       "explanation": "They are shown in the balance sheet."
+      },
+      {
+       "prompt": "A gross profit of ₦40,000 on net sales of ₦200,000 is a margin of",
+       "options": [
+        "25%",
+        "40%",
+        "20%",
+        "5%"
+       ],
+       "correctIndex": 2,
+       "explanation": "40,000 ÷ 200,000 × 100."
+      }
+     ]
+    },
+    {
+     "id": "bs",
+     "title": "The balance sheet of a sole trader",
+     "body": [
+      "The **balance sheet** shows **assets, liabilities and capital at a date**. It is **a statement, not an account**. **Assets are arranged in order of permanence** (fixed assets first) or liquidity.",
+      "**Non-current assets** (land, buildings, machinery, vehicles): shown at **cost less accumulated depreciation**. **Current assets** (stock, debtors, prepayments, bank, cash). **Current liabilities** (creditors, accruals, overdraft). **Non-current liabilities** (long-term loans). **Working capital = current assets − current liabilities.** **Capital employed = capital + non-current liabilities = net assets.**",
+      "**Capital section:** **Opening capital + net profit − drawings = closing capital.**",
+      "**Continuing the example:** opening capital ₦100,000; drawings ₦10,000; non-current assets cost ₦120,000, accumulated depreciation ₦30,000; stock ₦40,000; debtors ₦30,000; bank ₦20,000; cash ₦2,000; creditors ₦35,000; long-term loan ₦20,000.",
+      "| Balance sheet | ₦ | ₦ |",
+      "| Non-current assets (cost 120,000 less depreciation 30,000) | | 90,000 |",
+      "| Stock | 40,000 | |",
+      "| Debtors | 30,000 | |",
+      "| Bank | 20,000 | |",
+      "| Cash | 2,000 | |",
+      "| Current assets | 92,000 | |",
+      "| Less current liabilities (creditors) | (35,000) | |",
+      "| Working capital | | 57,000 |",
+      "| | | 147,000 |",
+      "| Less long-term loan | | (20,000) |",
+      "| Net assets | | 127,000 |",
+      "| Capital: opening | | 100,000 |",
+      "| Add net profit | | 37,000 |",
+      "| Less drawings | | (10,000) |",
+      "| Closing capital | | 127,000 |",
+      "**Check:** net assets = closing capital = ₦127,000, so the balance sheet balances. **Current ratio = 92,000 ÷ 35,000 = 2.6:1.** **Quick (acid test) ratio = (92,000 − 40,000) ÷ 35,000 = 1.5:1.**"
+     ],
+     "keyPoints": [
+      "Working capital = current assets − current liabilities.",
+      "Closing capital = opening capital + net profit − drawings."
+     ],
+     "exercises": [
+      {
+       "prompt": "Working capital is",
+       "options": [
+        "fixed assets minus capital",
+        "capital minus drawings",
+        "sales minus cost of sales",
+        "current assets minus current liabilities"
+       ],
+       "correctIndex": 3,
+       "explanation": "It measures the short-term strength."
+      },
+      {
+       "prompt": "Opening capital ₦50,000, net profit ₦20,000 and drawings ₦8,000 give a closing capital of",
+       "options": [
+        "₦78,000",
+        "₦62,000",
+        "₦58,000",
+        "₦70,000"
+       ],
+       "correctIndex": 1,
+       "explanation": "50 + 20 − 8."
+      },
+      {
+       "prompt": "Which is a current asset?",
+       "options": [
+        "Land",
+        "Motor van",
+        "Debtors",
+        "Long-term loan"
+       ],
+       "correctIndex": 2,
+       "explanation": "It will be converted to cash within a year."
+      },
+      {
+       "prompt": "Current assets ₦92,000 and current liabilities ₦46,000 give a current ratio of",
+       "options": [
+        "2:1",
+        "1:2",
+        "46:1",
+        "1.5:1"
+       ],
+       "correctIndex": 0,
+       "explanation": "92 ÷ 46."
+      },
+      {
+       "prompt": "A long-term loan appears in the balance sheet as",
+       "options": [
+        "a current asset",
+        "a non-current liability",
+        "capital",
+        "a current liability"
+       ],
+       "correctIndex": 1,
+       "explanation": "It is repayable after more than a year."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-incomplete-records",
+   "intro": "Many small traders keep no full books. JAMB asks you to find profit from the change in net worth, and to work out missing figures using control accounts, mark-up and margin. Practise these formulae.",
+   "keyFormula": "Profit = closing capital − opening capital + drawings",
+   "sections": [
+    {
+     "id": "single",
+     "title": "Single entry and the statement of affairs",
+     "body": [
+      "**Single entry (incomplete records)** is a system where **only some transactions are recorded**, with no full double entry. The accountant has to **reconstruct** the figures. **A statement of affairs** is **a list of assets and liabilities at a date**, from which **capital = assets − liabilities** is found.",
+      "**Net worth (capital) method:** **Profit = closing capital − opening capital + drawings − additional capital introduced.** **Example:** opening capital ₦60,000; closing capital ₦85,000; drawings ₦18,000. **Profit = 85,000 − 60,000 + 18,000 = ₦43,000.** If the owner also brought in ₦5,000 fresh capital, profit = 38,000.",
+      "**Cash and bank summary:** the cash and bank receipts and payments are summarised to find **a missing figure** (for example, cash drawings or expenses). **Receipts = payments + closing balance − opening balance.**",
+      "**Missing figures from control accounts:**",
+      "**Credit sales = cash received from debtors + closing debtors − opening debtors** (adjusting for discounts, returns and bad debts). **Example:** opening debtors ₦12,000; cash received ₦80,000; closing debtors ₦15,000. **Credit sales = 80,000 + 15,000 − 12,000 = ₦83,000.** **Total sales = credit sales + cash sales.**",
+      "**Credit purchases = payments to creditors + closing creditors − opening creditors.** **Example:** opening creditors ₦9,000; payments ₦60,000; closing creditors ₦11,000. **Credit purchases = 60,000 + 11,000 − 9,000 = ₦62,000.**",
+      "**Drawings** may be in the form of goods taken (valued at cost) or cash. **Expenses paid in cash** may be found from the cash summary.",
+      "**Disadvantages of single entry:** **no accuracy check (no trial balance)**, **errors and fraud are hard to detect**, **profit is only an estimate**, **it is not accepted by tax authorities and lenders**, and **it gives limited information.**"
+     ],
+     "keyPoints": [
+      "Profit = closing capital − opening capital + drawings.",
+      "Credit sales = cash received + closing debtors − opening debtors."
+     ],
+     "exercises": [
+      {
+       "prompt": "Opening capital ₦40,000, closing capital ₦55,000 and drawings ₦10,000 give a profit of",
+       "options": [
+        "₦25,000",
+        "₦5,000",
+        "₦15,000",
+        "₦35,000"
+       ],
+       "correctIndex": 0,
+       "explanation": "55 − 40 + 10."
+      },
+      {
+       "prompt": "A statement of affairs shows",
+       "options": [
+        "income and expenses",
+        "cash receipts and payments",
+        "assets and liabilities at a date",
+        "budgeted profit"
+       ],
+       "correctIndex": 2,
+       "explanation": "Capital is the balancing figure."
+      },
+      {
+       "prompt": "Opening debtors ₦5,000, cash from debtors ₦40,000 and closing debtors ₦8,000. Credit sales are",
+       "options": [
+        "₦37,000",
+        "₦53,000",
+        "₦47,000",
+        "₦43,000"
+       ],
+       "correctIndex": 3,
+       "explanation": "40 + 8 − 5."
+      },
+      {
+       "prompt": "A weakness of single entry is that",
+       "options": [
+        "it records too much detail",
+        "there is no trial balance to check accuracy",
+        "it shows profit exactly",
+        "it needs expensive books"
+       ],
+       "correctIndex": 1,
+       "explanation": "Errors and fraud are hard to detect."
+      }
+     ]
+    },
+    {
+     "id": "margin",
+     "title": "Mark-up, margin and stock lost",
+     "body": [
+      "**Mark-up** is the profit as a percentage of **cost**. **Margin** is the profit as a percentage of **selling price (sales)**.",
+      "**Conversion:** if **mark-up = 25%**, then margin = 25 ÷ 125 = **20%**. If **margin = 20%**, then mark-up = 20 ÷ 80 = **25%**. **General rule:** margin = mark-up ÷ (100 + mark-up); mark-up = margin ÷ (100 − margin).",
+      "**Example:** cost of goods sold ₦80,000; **mark-up 25%.** **Gross profit = 25% × 80,000 = ₦20,000. Sales = ₦100,000.** The margin is 20,000 ÷ 100,000 = 20%.",
+      "**Finding stock lost by fire or theft:** (1) use sales and the gross margin to find **cost of goods sold**; (2) work out **goods available** = opening stock + purchases; (3) **stock at the date = goods available − cost of goods sold.** **Example:** opening stock ₦10,000; purchases ₦70,000; sales to the date of the fire ₦90,000; **margin 20%.** **Cost of goods sold = 90,000 × 80% = 72,000. Goods available = 80,000. Stock at the date of the fire = 80,000 − 72,000 = ₦8,000.**",
+      "**Rate of stock turnover = cost of goods sold ÷ average stock.** **Average stock = (opening stock + closing stock) ÷ 2.**",
+      "**Using the figures:** if gross profit is 20% of sales and the sales are ₦200,000, the cost of sales is ₦160,000."
+     ],
+     "keyPoints": [
+      "Margin = profit ÷ sales. Mark-up = profit ÷ cost.",
+      "Mark-up 25% = margin 20%. Stock lost = goods available − cost of sales."
+     ],
+     "exercises": [
+      {
+       "prompt": "A mark-up of 25% on cost is equal to a margin of",
+       "options": [
+        "25%",
+        "75%",
+        "20%",
+        "33.3%"
+       ],
+       "correctIndex": 2,
+       "explanation": "25 ÷ 125."
+      },
+      {
+       "prompt": "Cost of goods sold ₦60,000 with a mark-up of 50% gives sales of",
+       "options": [
+        "₦90,000",
+        "₦110,000",
+        "₦30,000",
+        "₦120,000"
+       ],
+       "correctIndex": 0,
+       "explanation": "60,000 + 30,000."
+      },
+      {
+       "prompt": "Opening stock ₦5,000, purchases ₦45,000 and cost of goods sold ₦42,000. Stock lost is",
+       "options": [
+        "₦2,000",
+        "₦8,000",
+        "₦92,000",
+        "₦3,000"
+       ],
+       "correctIndex": 1,
+       "explanation": "50,000 − 42,000."
+      },
+      {
+       "prompt": "Sales of ₦200,000 with a margin of 30% give a cost of sales of",
+       "options": [
+        "₦60,000",
+        "₦170,000",
+        "₦260,000",
+        "₦140,000"
+       ],
+       "correctIndex": 3,
+       "explanation": "70% of sales."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-partnership",
+   "intro": "A partnership is a business owned by two or more people. JAMB asks for the partnership agreement, the appropriation account, current accounts, goodwill and the admission of a new partner. Practise the share calculations.",
+   "keyFormula": "Net profit is shared after interest on capital and salaries",
+   "sections": [
+    {
+     "id": "partnership",
+     "title": "Partnership and the appropriation account",
+     "body": [
+      "A **partnership** is **a business owned by two to twenty persons carrying on business together to make a profit**. **Features:** **unlimited liability** (except a limited partner), **shared capital and skills**, and **mutual agency** (each partner can bind the others). **The partnership agreement (deed)** states: **capital contribution, profit-sharing ratio, interest on capital, salaries, interest on drawings, and interest on loans.**",
+      "**If there is no agreement** (the Partnership Act rule): **profits and losses are shared equally**, **no interest on capital**, **no salaries**, **no interest on drawings**, and **5% interest on loans from a partner** (the loan is separate from capital).",
+      "**Capital accounts and current accounts:** with **fixed capital**, the **capital account** stays unchanged; the **current account** records **profit share, interest on capital, salaries, drawings and interest on drawings**. A **credit balance** in a current account means the partnership owes the partner; a **debit balance** means the partner has over-drawn.",
+      "**The appropriation account** shows **how the net profit is shared**: **Net profit; add interest on drawings; less interest on capital; less partners’ salaries; the balance is shared in the profit-sharing ratio.**",
+      "**Example:** A and B. Capitals: A ₦80,000, B ₦40,000. Interest on capital 10%. Salary: B ₦6,000. Profits shared 3 : 2. Interest on drawings: A ₦800, B ₦400. Net profit ₦50,000.",
+      "| Appropriation account | ₦ |",
+      "| Net profit | 50,000 |",
+      "| Add interest on drawings (A 800 + B 400) | 1,200 |",
+      "| | 51,200 |",
+      "| Less interest on capital: A 8,000, B 4,000 | (12,000) |",
+      "| Less salary: B | (6,000) |",
+      "| Residual profit | 33,200 |",
+      "| Share of A (3/5) | 19,920 |",
+      "| Share of B (2/5) | 13,280 |",
+      "**Total to A:** 8,000 + 19,920 − 800 (the drawings interest is charged to him in his current account) = ₦27,120 net. **Total to B:** 4,000 + 6,000 + 13,280 − 400 = ₦22,880 net. Add the two totals: 27,120 + 22,880 = 50,000 ✓.",
+      "**A partnership’s balance sheet** shows the capital accounts and current accounts of each partner. **A loan from a partner** is a liability, not capital."
+     ],
+     "keyPoints": [
+      "No agreement: equal shares, no interest, 5% on loans.",
+      "Appropriation: interest on capital and salaries first, balance in ratio."
+     ],
+     "exercises": [
+      {
+       "prompt": "If the partnership deed is silent, profits are shared",
+       "options": [
+        "equally",
+        "in the ratio of capital",
+        "in the ratio of salaries",
+        "by the oldest partner"
+       ],
+       "correctIndex": 0,
+       "explanation": "This is the rule in the Partnership Act."
+      },
+      {
+       "prompt": "Interest on drawings is",
+       "options": [
+        "deducted from profit",
+        "a partner’s salary",
+        "added to the profit available for sharing",
+        "an expense of the business"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is charged to the partner and credited to the firm."
+      },
+      {
+       "prompt": "A partner’s salary appears in the",
+       "options": [
+        "trading account",
+        "balance sheet capital",
+        "sales account",
+        "appropriation account"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is a share of profit, not an expense."
+      },
+      {
+       "prompt": "Unless otherwise agreed, interest on a partner’s loan is",
+       "options": [
+        "10% a year",
+        "5% a year",
+        "nothing",
+        "equal to the profit"
+       ],
+       "correctIndex": 1,
+       "explanation": "The loan is separate from capital."
+      },
+      {
+       "prompt": "Interest on capital of 10% on ₦40,000 is",
+       "options": [
+        "₦400",
+        "₦40,000",
+        "₦4,000",
+        "₦10,000"
+       ],
+       "correctIndex": 2,
+       "explanation": "10% of 40,000."
+      }
+     ]
+    },
+    {
+     "id": "goodwill",
+     "title": "Goodwill and the admission of a new partner",
+     "body": [
+      "**Goodwill** is the **value of a business over and above its net assets**: reputation, loyal customers, location and skill. It arises when the **price paid for a business exceeds the value of its net assets**. **Methods of valuation:** **(1) Number of years’ purchase of average profits** (for example, average profits ₦30,000 × 3 years = ₦90,000); **(2) Super-profit method** (the profit above a normal return, multiplied by years); **(3) Capitalisation of profits.**",
+      "**When a new partner is admitted:** the **assets are revalued** (the **revaluation account**; the profit or loss goes to the old partners in the old ratio) and **goodwill is valued**. **Goodwill is shared by the old partners in their old ratio** (in the old ratio of profit sharing) because it was earned before the new partner came. **A premium** paid by the new partner for goodwill goes to the old partners.",
+      "**Example:** A and B (profits 3 : 2) admit C, who takes 1/5 of the profits. Goodwill is valued at ₦50,000. C’s share of the goodwill is 1/5 × 50,000 = ₦10,000, paid to A and B in the old ratio: **A gets 6,000 and B gets 4,000.**",
+      "**New profit-sharing ratio:** C takes 1/5; the old partners share the remaining 4/5 in their old ratio 3 : 2. **A = 3/5 × 4/5 = 12/25; B = 2/5 × 4/5 = 8/25; C = 1/5 = 5/25.** **New ratio A : B : C = 12 : 8 : 5.**",
+      "**Retirement or death of a partner:** the **retiring partner’s capital and current account balances, share of goodwill and revaluation profit** are paid to him (or his estate). **The new ratio** is worked out for the continuing partners.",
+      "**Dissolution:** the **realisation account** records the sale of assets and payment of liabilities. **Order of payment:** **outside creditors first**, **partners’ loans**, **partners’ capital**, and any balance as a profit share. **Garner v Murray rule:** if a partner is insolvent, the **other solvent partners share the deficiency in the ratio of their capitals.**"
+     ],
+     "keyPoints": [
+      "Goodwill: value above net assets. Shared by old partners in the old ratio.",
+      "New ratio = old partners’ share × what is left."
+     ],
+     "exercises": [
+      {
+       "prompt": "Goodwill is the",
+       "options": [
+        "excess of the business’s value over its net assets",
+        "value of the stock",
+        "cash in hand",
+        "total of its debts"
+       ],
+       "correctIndex": 0,
+       "explanation": "It reflects reputation and customers."
+      },
+      {
+       "prompt": "When a new partner is admitted, goodwill is shared by the old partners in",
+       "options": [
+        "the new profit-sharing ratio",
+        "the old profit-sharing ratio",
+        "equal shares",
+        "the ratio of drawings"
+       ],
+       "correctIndex": 1,
+       "explanation": "It arose before the new partner joined."
+      },
+      {
+       "prompt": "A and B share profits 3 : 2. C takes 1/5 of the profits from them in proportion. The new ratio of A : B : C is",
+       "options": [
+        "3 : 2 : 1",
+        "3 : 2 : 5",
+        "6 : 4 : 1",
+        "12 : 8 : 5"
+       ],
+       "correctIndex": 3,
+       "explanation": "A: 3/5 × 4/5; B: 2/5 × 4/5."
+      },
+      {
+       "prompt": "Average profit ₦30,000 and 3 years’ purchase give goodwill of",
+       "options": [
+        "₦90,000",
+        "₦10,000",
+        "₦33,000",
+        "₦27,000"
+       ],
+       "correctIndex": 0,
+       "explanation": "30,000 × 3."
+      },
+      {
+       "prompt": "The account used at dissolution to record the sale of assets is the",
+       "options": [
+        "appropriation account",
+        "current account",
+        "realisation account",
+        "capital account"
+       ],
+       "correctIndex": 2,
+       "explanation": "It finds the profit or loss on dissolution."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-company",
+   "intro": "A company is a separate legal person owned by shareholders. JAMB asks for share capital, the types of shares, debentures, dividends, reserves and the layout of company accounts. The key idea: dividends come out of profit, but debenture interest is an expense.",
+   "keyFormula": "Share capital: authorised, issued, called-up, paid-up",
+   "sections": [
+    {
+     "id": "shares",
+     "title": "Share capital, debentures and issue of shares",
+     "body": [
+      "A **company** is **a legal entity separate from its owners**, with **limited liability**. **Private limited company (Ltd):** shares not offered to the public; **public limited company (Plc):** shares offered to the public and listed on the Exchange. In Nigeria, companies are registered with the **Corporate Affairs Commission (CAC)** under the **Companies and Allied Matters Act (CAMA 2020)**.",
+      "**Share capital:** **authorised (nominal)** = the maximum allowed by the memorandum; **issued** = the part offered to shareholders; **called-up** = the part the company has asked for; **paid-up** = the part actually paid. **Calls in arrear** = called amounts not yet paid.",
+      "**Types of shares:** **ordinary shares** (variable dividend; vote; paid last; carry the risk) and **preference shares** (fixed dividend; paid before ordinary; usually no vote; may be **cumulative** or **redeemable**). **Debentures** are loans to the company with **fixed interest**, paid **whether or not there is profit**, and they are **a liability**, not capital.",
+      "**Issue at a premium:** shares issued at more than their nominal value. **Example:** 100,000 ordinary shares of ₦1 issued at ₦1.50. **Bank 150,000; share capital 100,000; share premium 50,000.** **Share premium is not distributable as dividends**; it is a **capital reserve**.",
+      "**Bonus (capitalisation) issue:** free shares given to shareholders from **reserves** (for example, 1 bonus for every 5 held). It **does not bring in cash**; it turns reserves into share capital. **Rights issue:** shares offered to **existing shareholders** at a **price below the market price**; it brings in cash.",
+      "**Reserves:** **capital reserves** (share premium, revaluation reserve) cannot be paid as dividends; **revenue reserves** (general reserve, retained profit) can. **Debenture interest** is **an expense** in the profit and loss account. **Dividends** are **an appropriation** of profit.",
+      "**Ordinary shares vs debentures:** | Ordinary shares | Debentures |",
+      "| owners | creditors |",
+      "| dividends vary and are not guaranteed | fixed interest guaranteed |",
+      "| vote | no vote |",
+      "| paid after creditors | paid before shareholders |"
+     ],
+     "keyPoints": [
+      "Share premium: capital reserve. Debenture interest: expense. Dividend: appropriation.",
+      "Bonus issue: no cash. Rights issue: cash."
+     ],
+     "exercises": [
+      {
+       "prompt": "The maximum share capital a company may issue is the",
+       "options": [
+        "issued share capital",
+        "called-up share capital",
+        "paid-up share capital",
+        "authorised share capital"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is stated in the memorandum."
+      },
+      {
+       "prompt": "Debenture interest is",
+       "options": [
+        "an appropriation of profit",
+        "an expense in the profit and loss account",
+        "a dividend",
+        "capital"
+       ],
+       "correctIndex": 1,
+       "explanation": "It is paid even if there is no profit."
+      },
+      {
+       "prompt": "Shares issued at ₦1.50 with a nominal value of ₦1 give a share premium of",
+       "options": [
+        "₦1.50 per share",
+        "₦0.25 per share",
+        "₦0.50 per share",
+        "₦1 per share"
+       ],
+       "correctIndex": 2,
+       "explanation": "1.50 − 1.00."
+      },
+      {
+       "prompt": "Free shares given to existing shareholders from reserves are a",
+       "options": [
+        "bonus issue",
+        "rights issue",
+        "public issue",
+        "debenture issue"
+       ],
+       "correctIndex": 0,
+       "explanation": "No cash is received."
+      },
+      {
+       "prompt": "The body that registers companies in Nigeria is the",
+       "options": [
+        "Securities and Exchange Commission",
+        "Corporate Affairs Commission",
+        "Central Bank",
+        "FIRS"
+       ],
+       "correctIndex": 1,
+       "explanation": "It operates under CAMA 2020."
+      }
+     ]
+    },
+    {
+     "id": "companyaccounts",
+     "title": "Company profit and loss appropriation and balance sheet",
+     "body": [
+      "**Profit and loss account (company):** the net profit is found as for a sole trader, with additional items: **directors’ fees**, **auditors’ fees**, **debenture interest** (expenses). **Corporation tax (company income tax)** is deducted from the profit before appropriation.",
+      "**Appropriation account:** **Net profit after tax + retained profit brought forward − transfers to reserves − dividends (preference and ordinary) = retained profit carried forward.**",
+      "**Example:** profit before tax ₦500,000; tax ₦150,000; retained profit b/f ₦40,000. Transfer to general reserve ₦50,000. Preference dividend 5% on ₦400,000 preference shares; ordinary dividend 10% on ₦1,000,000 of ordinary shares.",
+      "| Appropriation account | ₦ |",
+      "| Profit after tax (500,000 − 150,000) | 350,000 |",
+      "| Add retained profit b/f | 40,000 |",
+      "| | 390,000 |",
+      "| Less transfer to general reserve | (50,000) |",
+      "| Less preference dividend (5% × 400,000) | (20,000) |",
+      "| Less ordinary dividend (10% × 1,000,000) | (100,000) |",
+      "| Retained profit c/f | 220,000 |",
+      "**Balance sheet layout:** **Non-current assets; current assets; current liabilities; non-current liabilities (debentures); capital and reserves:** **share capital** (ordinary and preference), **share premium**, **general reserve** and **retained profit**. **Shareholders’ funds** = share capital + reserves.",
+      "**Dividend calculations:** a dividend is a **percentage of nominal value** unless stated as per share. **Dividend per share = total dividend ÷ number of shares.** **Earnings per share (EPS) = profit after tax and preference dividend ÷ number of ordinary shares.**",
+      "**Proposed dividends** at the year end are shown as **current liabilities** only if they have been declared. **Interim dividend** is paid during the year; **final dividend** is proposed at the year end and approved at the **Annual General Meeting (AGM).**"
+     ],
+     "keyPoints": [
+      "Profit after tax − dividends − transfers = retained profit.",
+      "Shareholders’ funds = share capital + reserves."
+     ],
+     "exercises": [
+      {
+       "prompt": "Company dividends are paid from",
+       "options": [
+        "gross profit only",
+        "share premium",
+        "capital",
+        "profit after tax"
+       ],
+       "correctIndex": 3,
+       "explanation": "They are an appropriation of profit."
+      },
+      {
+       "prompt": "A 10% dividend on ₦500,000 of ordinary shares is",
+       "options": [
+        "₦50,000",
+        "₦5,000",
+        "₦500,000",
+        "₦10,000"
+       ],
+       "correctIndex": 0,
+       "explanation": "10% of the nominal value."
+      },
+      {
+       "prompt": "Which of these is NOT part of shareholders’ funds?",
+       "options": [
+        "Share capital",
+        "Share premium",
+        "Debentures",
+        "Retained profit"
+       ],
+       "correctIndex": 2,
+       "explanation": "Debentures are a liability."
+      },
+      {
+       "prompt": "Net profit after tax ₦300,000, dividends ₦120,000 and a transfer to reserves ₦50,000 give a retained profit for the year of",
+       "options": [
+        "₦250,000",
+        "₦180,000",
+        "₦70,000",
+        "₦130,000"
+       ],
+       "correctIndex": 3,
+       "explanation": "300 − 120 − 50."
+      },
+      {
+       "prompt": "The final dividend is approved at the",
+       "options": [
+        "Board meeting",
+        "Annual General Meeting",
+        "Extraordinary meeting only",
+        "Statutory meeting"
+       ],
+       "correctIndex": 1,
+       "explanation": "The shareholders vote at the AGM."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-manufacturing",
+   "intro": "A manufacturing account finds the cost of making the goods. JAMB asks for prime cost, factory overheads and the cost of production. Learn the order of the lines.",
+   "keyFormula": "Prime cost → factory cost → cost of goods manufactured",
+   "sections": [
+    {
+     "id": "manu",
+     "title": "The manufacturing account",
+     "body": [
+      "A **manufacturing account** shows the **cost of producing goods in a factory**. It is prepared **before the trading account**, and its result (the **cost of goods manufactured**) is **transferred to the trading account** in place of purchases.",
+      "**Direct costs:** **direct materials** (raw materials used), **direct labour** (wages of production workers) and **direct expenses** (for example, royalties). **Prime cost = direct materials + direct labour + direct expenses.** **Factory overheads (indirect costs):** indirect wages, **factory rent and rates, power, depreciation of machinery, factory insurance, indirect materials.**",
+      "**Raw materials used = opening raw materials + purchases + carriage inwards − returns − closing raw materials.**",
+      "**Factory cost of production = prime cost + factory overheads + opening work in progress − closing work in progress.**",
+      "**Example:** opening raw materials ₦10,000; purchases ₦80,000; closing raw materials ₦12,000; direct wages ₦50,000; direct expenses ₦5,000; indirect wages ₦12,000; power ₦8,000; depreciation of machinery ₦10,000; opening work in progress ₦6,000; closing work in progress ₦4,000.",
+      "| Manufacturing account | ₦ |",
+      "| Raw materials: opening | 10,000 |",
+      "| Add purchases | 80,000 |",
+      "| | 90,000 |",
+      "| Less closing | (12,000) |",
+      "| Raw materials used | 78,000 |",
+      "| Direct wages | 50,000 |",
+      "| Direct expenses | 5,000 |",
+      "| Prime cost | 133,000 |",
+      "| Indirect wages | 12,000 |",
+      "| Power | 8,000 |",
+      "| Depreciation of machinery | 10,000 |",
+      "| Factory overheads | 30,000 |",
+      "| | 163,000 |",
+      "| Add opening work in progress | 6,000 |",
+      "| Less closing work in progress | (4,000) |",
+      "| Factory cost of goods completed | 165,000 |",
+      "**Trading account:** **Cost of goods sold = opening finished goods + factory cost of goods completed − closing finished goods.** With opening finished goods ₦15,000 and closing ₦20,000: **cost of goods sold = 15,000 + 165,000 − 20,000 = ₦160,000.**",
+      "**Transfer at a mark-up:** some firms transfer goods to the trading account at **a price above cost** (market value). The difference is the **manufacturing profit**. **Example:** transferred at cost plus 20% = 198,000, so manufacturing profit = ₦33,000. **A provision for unrealised profit** is made on the unsold closing stock.",
+      "**Cost of goods sold ≠ factory cost.** **Prime cost** excludes overheads. **Work in progress** is partly finished goods."
+     ],
+     "keyPoints": [
+      "Prime cost = direct materials + direct labour + direct expenses.",
+      "Factory cost = prime cost + overheads ± work in progress."
+     ],
+     "exercises": [
+      {
+       "prompt": "Prime cost consists of",
+       "options": [
+        "all factory expenses",
+        "selling and distribution costs",
+        "direct materials, direct labour and direct expenses",
+        "overheads only"
+       ],
+       "correctIndex": 2,
+       "explanation": "Indirect costs are added later."
+      },
+      {
+       "prompt": "Which of these is a factory overhead?",
+       "options": [
+        "Depreciation of machinery",
+        "Direct wages",
+        "Raw materials used",
+        "Carriage outwards"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is an indirect cost of production."
+      },
+      {
+       "prompt": "Prime cost ₦100,000, factory overheads ₦20,000, opening WIP ₦5,000 and closing WIP ₦8,000 give a factory cost of",
+       "options": [
+        "₦133,000",
+        "₦117,000",
+        "₦123,000",
+        "₦105,000"
+       ],
+       "correctIndex": 1,
+       "explanation": "100 + 20 + 5 − 8."
+      },
+      {
+       "prompt": "Direct materials used are found by",
+       "options": [
+        "closing stock − opening stock",
+        "purchases + sales",
+        "sales − purchases",
+        "opening stock + purchases − closing stock of raw materials"
+       ],
+       "correctIndex": 3,
+       "explanation": "Adjust for carriage and returns."
+      },
+      {
+       "prompt": "The result of the manufacturing account is transferred to the",
+       "options": [
+        "trading account",
+        "balance sheet only",
+        "appropriation account",
+        "cash book"
+       ],
+       "correctIndex": 0,
+       "explanation": "It replaces purchases."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-departmental",
+   "intro": "Departmental accounts show the profit of each part of a business. JAMB asks how shared costs are apportioned and how to find each department’s profit.",
+   "keyFormula": "Apportion shared costs on a fair basis",
+   "sections": [
+    {
+     "id": "dept",
+     "title": "Departmental accounts",
+     "body": [
+      "A **departmental account** is a **trading and profit and loss account for each department** (for example, a supermarket’s groceries, clothing and electronics). **Purposes:** to **show which departments are profitable**, **compare performance**, **control costs**, **decide where to expand or close**, and to **reward managers**.",
+      "**Direct expenses** of a department (its own staff) are charged to it. **Common (shared) expenses** are **apportioned** on a fair basis:",
+      "| Expense | Basis of apportionment |",
+      "| Rent, rates, heating, cleaning | Floor area |",
+      "| Lighting | Number of light points or floor area |",
+      "| Wages (shared staff) | Number of employees or time spent |",
+      "| Insurance of stock | Value of stock |",
+      "| Insurance of equipment | Value of equipment |",
+      "| Depreciation | Cost or value of assets |",
+      "| Advertising | Sales |",
+      "| Delivery costs | Sales or weight of goods |",
+      "| Discount | Sales or purchases |",
+      "**Example:** rent ₦12,000 is shared by floor area: Department A 200 m², Department B 100 m². **A = 12,000 × 200/300 = ₦8,000; B = 12,000 × 100/300 = ₦4,000.**",
+      "**Gross profit of each department** = department sales − cost of sales. **Net profit** = gross profit − its share of expenses. **Total (combined) profit** = the sum of the departmental profits. The **combined** column should agree with the sum of the departments.",
+      "**Interdepartmental transfers:** goods moved from one department to another are **recorded at cost** or **at a transfer price** (cost plus a mark-up). **At cost:** the transferring department’s purchases are reduced and the receiving one’s are increased. **At a mark-up:** an **unrealised profit** is included in unsold stock, so **a provision** is needed.",
+      "**Advantages of departmental accounts:** show **profitable and unprofitable departments**, **help control**, **help planning**. **Disadvantages:** **costs are partly arbitrary** (apportionment), **extra work**, and **disputes over transfer prices**."
+     ],
+     "keyPoints": [
+      "Common expenses apportioned: rent by area, insurance by stock value, advertising by sales.",
+      "Combined profit = sum of departmental profits."
+     ],
+     "exercises": [
+      {
+       "prompt": "Rent in departmental accounts is normally apportioned by",
+       "options": [
+        "floor area",
+        "sales",
+        "number of employees",
+        "value of stock"
+       ],
+       "correctIndex": 0,
+       "explanation": "The space used decides the share."
+      },
+      {
+       "prompt": "Advertising is usually apportioned by",
+       "options": [
+        "floor area",
+        "number of staff",
+        "sales",
+        "value of equipment"
+       ],
+       "correctIndex": 2,
+       "explanation": "The departments with higher sales benefit more."
+      },
+      {
+       "prompt": "Rent of ₦9,000 shared by floor area 60 m² and 30 m² gives the first department",
+       "options": [
+        "₦3,000",
+        "₦4,500",
+        "₦9,000",
+        "₦6,000"
+       ],
+       "correctIndex": 3,
+       "explanation": "60/90 × 9,000."
+      },
+      {
+       "prompt": "One advantage of departmental accounts is that they",
+       "options": [
+        "remove the need for a balance sheet",
+        "show which departments are profitable",
+        "reduce taxes",
+        "guarantee profits"
+       ],
+       "correctIndex": 1,
+       "explanation": "Management can compare the departments."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-branch",
+   "intro": "A branch is a part of a business in another place. JAMB asks for the branch account in the head office books, and for the profit of the branch. Know the debtors system and the stock system.",
+   "keyFormula": "Branch profit = sales + closing stock − opening stock − goods sent − expenses",
+   "sections": [
+    {
+     "id": "branch",
+     "title": "Branch accounts",
+     "body": [
+      "A **branch** is **a section of the business at a different location**, controlled by the **head office (HO)**. **Dependent branches** have no separate books of their own; HO keeps the accounts. **Independent branches** keep their own books and send a trial balance to HO.",
+      "**Goods sent to branch:** HO sends goods at **cost** or at **invoice price (selling price)**. **At cost:** the branch account is debited and **Goods sent to branch** is credited. **At invoice price:** a **stock reserve (loading)** is needed so that profit is only counted when the goods are sold.",
+      "**Debtors system (HO books):** a **Branch Account** shows: **Debit:** opening stock, opening debtors, opening petty cash, goods sent to the branch, branch expenses paid by HO, and the **net profit** (balancing figure). **Credit:** cash sales received, cash from debtors, returns, closing stock, closing debtors and closing petty cash.",
+      "**Example (profit):** branch **sales ₦100,000** (cash ₦70,000; credit ₦30,000); opening stock ₦10,000; goods sent by HO ₦80,000; closing stock ₦15,000; branch expenses ₦12,000.",
+      "| Branch trading and profit and loss | ₦ |",
+      "| Sales | 100,000 |",
+      "| Opening stock | 10,000 |",
+      "| Add goods from HO | 80,000 |",
+      "| | 90,000 |",
+      "| Less closing stock | (15,000) |",
+      "| Cost of goods sold | (75,000) |",
+      "| Gross profit | 25,000 |",
+      "| Less expenses | (12,000) |",
+      "| Net profit | 13,000 |",
+      "**Stock and debtors system:** HO keeps a **branch stock account** (at selling price), a **branch debtors account**, and a **branch adjustment (stock reserve) account**. The **stock account** shows what goods **ought** to be in the branch; any difference is **shortage or surplus**. **Goods in transit** are goods sent but not yet received by the branch.",
+      "**Remittances:** cash sent by the branch to HO. **Branch current account:** in the books of an independent branch, it shows the relationship with HO; at HO, the **Branch account** shows the relationship with the branch.",
+      "**Foreign branches:** the accounts are **translated into the home currency:** **fixed assets at the rate on the date of acquisition (or closing rate)**, **current assets and liabilities at the closing rate**, **profit at the average rate**; any difference is an **exchange difference**.",
+      "**Advantages of branches:** wider market, better service, shared brand. **Problems:** control, fraud, communication and costs."
+     ],
+     "keyPoints": [
+      "Branch profit: sales + closing stock − opening stock − goods sent − expenses.",
+      "Dependent branch: HO keeps the books."
+     ],
+     "exercises": [
+      {
+       "prompt": "A branch whose accounts are kept by the head office is a",
+       "options": [
+        "independent branch",
+        "foreign branch",
+        "dependent branch",
+        "subsidiary company"
+       ],
+       "correctIndex": 2,
+       "explanation": "The branch keeps no full books."
+      },
+      {
+       "prompt": "Branch sales ₦50,000, opening stock ₦5,000, goods from HO ₦40,000 and closing stock ₦8,000 give a gross profit of",
+       "options": [
+        "₦13,000",
+        "₦3,000",
+        "₦10,000",
+        "₦17,000"
+       ],
+       "correctIndex": 0,
+       "explanation": "COGS = 5 + 40 − 8 = 37; GP = 50 − 37."
+      },
+      {
+       "prompt": "The debtors system branch account is kept in the books of the",
+       "options": [
+        "branch debtors",
+        "head office",
+        "auditor",
+        "bank"
+       ],
+       "correctIndex": 1,
+       "explanation": "It finds the branch profit."
+      },
+      {
+       "prompt": "Goods sent but not yet received at the branch are",
+       "options": [
+        "returns",
+        "bad debts",
+        "drawings",
+        "goods in transit"
+       ],
+       "correctIndex": 3,
+       "explanation": "They are included in the head office records."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-non-profit",
+   "intro": "Clubs, churches and societies do not aim to make profit. JAMB asks for the receipts and payments account, the income and expenditure account, the accumulated fund and the subscriptions formula. These are tested often.",
+   "keyFormula": "Accumulated fund = assets − liabilities",
+   "sections": [
+    {
+     "id": "npo",
+     "title": "Receipts and payments, and income and expenditure",
+     "body": [
+      "A **non-profit organisation** (club, society, church, association, school PTA) **exists to provide services to its members, not to make a profit**. **Its accounts show a surplus or a deficit.**",
+      "**Receipts and payments account:** a **summary of the cash book** for the period. **Debit side:** receipts and opening balance; **credit side:** payments and closing balance. It includes **capital and revenue items**, **no adjustments for accruals** and **no depreciation**.",
+      "**Income and expenditure account:** like a profit and loss account, **on the accrual basis**. **Income** (subscriptions, donations, profit from bar, fees) is on the **credit** side; **expenditure** (wages, rent, depreciation) on the **debit** side. **Surplus** = income > expenditure; **deficit** = expenditure > income. **Only revenue items** appear; **capital items** (purchase of equipment) do not.",
+      "**Differences:** | Receipts and payments | Income and expenditure |",
+      "| a cash summary | an accrual account |",
+      "| capital and revenue | revenue only |",
+      "| no depreciation | has depreciation |",
+      "| opening and closing cash balances | no cash balances |",
+      "| does not show surplus | shows surplus or deficit |",
+      "**Subscriptions for the year** = cash received − arrears at the start (for last year) + arrears at the end + advance at the start (for this year) − advance at the end.",
+      "**Example:** received ₦85,000; arrears b/f ₦5,000; arrears c/f ₦8,000; advance b/f ₦2,000; advance c/f ₦3,000. **Subscriptions income = 85,000 − 5,000 + 8,000 + 2,000 − 3,000 = ₦87,000.**",
+      "**Accumulated fund** = **the capital of a non-profit organisation** = **assets − liabilities** at the start. **Example:** assets: club house ₦200,000, equipment ₦40,000, cash ₦15,000, subscription arrears ₦5,000 (total ₦260,000); liabilities: creditors ₦12,000, subscriptions in advance ₦2,000 (total ₦14,000). **Accumulated fund = 260,000 − 14,000 = ₦246,000.** A surplus **increases** it; a deficit **reduces** it.",
+      "**Special items:** **Bar or tuck shop:** a **trading account** is prepared and the **profit** is taken to the income and expenditure account. **Entrance fees:** may be treated as income or capital. **Life membership fees:** a **capital receipt**, with a part transferred to income each year. **Donations:** **general** donations are income; **specific donations** (for a building) are capital. **Legacies** are capital. **Sale of old equipment** is a capital item, and the profit or loss is shown as income or expenditure. **Specific funds** (a building fund, prize fund) are kept separate."
+     ],
+     "keyPoints": [
+      "Subscription income = received − arrears b/f + arrears c/f + advance b/f − advance c/f.",
+      "Accumulated fund = assets − liabilities."
+     ],
+     "exercises": [
+      {
+       "prompt": "The capital of a club is called the",
+       "options": [
+        "accumulated fund",
+        "share capital",
+        "drawings",
+        "goodwill"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is assets less liabilities."
+      },
+      {
+       "prompt": "A summary of the cash book of a club is the",
+       "options": [
+        "income and expenditure account",
+        "balance sheet",
+        "receipts and payments account",
+        "trading account"
+       ],
+       "correctIndex": 2,
+       "explanation": "It starts and ends with cash balances."
+      },
+      {
+       "prompt": "Which item does NOT appear in an income and expenditure account?",
+       "options": [
+        "Subscriptions",
+        "Depreciation",
+        "Wages",
+        "Purchase of new equipment"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is a capital item."
+      },
+      {
+       "prompt": "If income is greater than expenditure, the club has",
+       "options": [
+        "a deficit",
+        "a surplus",
+        "a loss",
+        "a drawing"
+       ],
+       "correctIndex": 1,
+       "explanation": "The surplus is added to the accumulated fund."
+      },
+      {
+       "prompt": "Subscriptions received ₦40,000, arrears at the end ₦6,000 and none at the start give an income of",
+       "options": [
+        "₦34,000",
+        "₦40,000",
+        "₦46,000",
+        "₦6,000"
+       ],
+       "correctIndex": 2,
+       "explanation": "Add the arrears at the end."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-public-sector",
+   "intro": "Public sector accounting deals with the money of governments. JAMB asks for the Consolidated Revenue Fund, the sources of revenue, the budget, the Appropriation Act and the officers who control public money.",
+   "keyFormula": "Consolidated Revenue Fund, Appropriation Act, Accountant-General, Auditor-General",
+   "sections": [
+    {
+     "id": "public",
+     "title": "Government accounting",
+     "body": [
+      "**Public sector accounting** is the **recording and reporting of the finances of the federal, state and local governments**. **It differs from business accounting:** the **aim is accountability, not profit**; it is **controlled by law (the Constitution, Finance Act, Financial Regulations)**; it uses the **budget and the Appropriation Act**; and traditionally it used the **cash basis** (Nigeria has been moving to **accrual-based IPSAS**).",
+      "**Funds:** the **Consolidated Revenue Fund (Section 80 of the 1999 Constitution)**: all revenue of the Federation is paid into it, and **no money can be withdrawn from it except as authorised by the National Assembly (the Appropriation Act)**. **The Federation Account (Section 162):** the account into which the money from oil and other federal revenue is paid, to be **shared among the federal, state and local governments**. **The Contingencies Fund:** for urgent, unforeseen expenditure. **The Treasury Single Account (TSA):** a single bank account at the CBN for all government revenue and payments (introduced 2015).",
+      "**Sources of revenue:** **oil revenue** (petroleum profit tax, royalties), **company income tax**, **VAT**, **customs and excise duties**, **personal income tax**, **fees and fines**, **grants and loans**, **sales of government assets** and **earnings of government enterprises**. **Expenditure:** **recurrent** (salaries, pensions, debt service, overheads) and **capital** (projects).",
+      "**The budget cycle:** **preparation** by the **executive** (the President presents the **Appropriation Bill**), **approval** by the **legislature** (the **Appropriation Act**), **execution** by ministries, and **audit** of the accounts. **Supplementary budget:** extra spending during the year. **Virement:** moving funds from one head to another with authority. **Warrant:** an authority to spend, issued by the Minister of Finance. **Vote:** an amount of money approved for a department.",
+      "**Officers:** the **Accountant-General of the Federation** (the chief accountant, keeps the accounts); the **Auditor-General for the Federation** (an independent officer who audits the public accounts and reports to the National Assembly); the **Public Accounts Committees (PAC)** of the legislature (examine the audit report); the **Minister of Finance**. **The Auditor-General** is appointed by the President on the recommendation of the **Federal Civil Service Commission** and **confirmed by the Senate**. **Internal audit** takes place within each ministry.",
+      "**Problems of public sector accounting:** **corruption**, **poor record keeping**, **delay in audit reports**, **a weak enforcement of sanctions**, **ghost workers**, **budget padding**, **lack of trained staff** and **a weak implementation of the budget**.",
+      "**Public financial management reforms:** IPSAS adoption, TSA, IPPIS (the payroll), GIFMIS (the integrated financial management system), and the **Fiscal Responsibility Act (2007).**"
+     ],
+     "keyPoints": [
+      "CRF: Section 80. Federation Account: Section 162. Appropriation Act authorises spending.",
+      "Auditor-General audits; Accountant-General keeps accounts."
+     ],
+     "exercises": [
+      {
+       "prompt": "Money cannot be withdrawn from the Consolidated Revenue Fund unless authorised by",
+       "options": [
+        "the National Assembly",
+        "the President alone",
+        "the Central Bank alone",
+        "the Auditor-General"
+       ],
+       "correctIndex": 0,
+       "explanation": "This is by the Appropriation Act."
+      },
+      {
+       "prompt": "The officer who audits the public accounts of the Federation is the",
+       "options": [
+        "Accountant-General",
+        "Auditor-General",
+        "Minister of Finance",
+        "Governor of the Central Bank"
+       ],
+       "correctIndex": 1,
+       "explanation": "He reports to the National Assembly."
+      },
+      {
+       "prompt": "Salaries and pensions are examples of",
+       "options": [
+        "capital expenditure",
+        "a loan",
+        "a grant",
+        "recurrent expenditure"
+       ],
+       "correctIndex": 3,
+       "explanation": "They recur every year."
+      },
+      {
+       "prompt": "A single bank account for all government revenue and payments is the",
+       "options": [
+        "Treasury Single Account",
+        "Federation Account",
+        "Contingencies Fund",
+        "Consolidated Revenue Fund"
+       ],
+       "correctIndex": 0,
+       "explanation": "It was introduced in 2015."
+      },
+      {
+       "prompt": "Moving funds from one budget head to another with authority is",
+       "options": [
+        "a warrant",
+        "a vote",
+        "virement",
+        "a supplementary budget"
+       ],
+       "correctIndex": 2,
+       "explanation": "It needs approval."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acc-cost-accounting",
+   "intro": "Cost accounting finds the cost of products and helps in pricing and decisions. JAMB asks for the classification of costs, the break-even point and the contribution. Learn the formulae.",
+   "keyFormula": "Break-even point = fixed costs ÷ contribution per unit",
+   "sections": [
+    {
+     "id": "cost",
+     "title": "Classification of costs and break-even",
+     "body": [
+      "**Cost accounting** is the **process of finding and controlling the costs of producing goods or services**. **Elements of cost:** **materials, labour and expenses** (each **direct** or **indirect**).",
+      "**Classification:** **Direct costs** can be traced to a product (raw materials, production wages). **Indirect costs (overheads)** cannot (factory rent, supervisors). **Fixed costs** do not change with output (rent, insurance); **variable costs** change with output (raw materials, piece-rate labour); **semi-variable costs** have both parts (telephone). **Product costs** (in stock) and **period costs** (charged to the period).",
+      "**Cost formulae:** **Prime cost = direct materials + direct labour + direct expenses.** **Production cost = prime cost + factory overheads.** **Total cost = production cost + administrative and selling costs.** **Selling price = total cost + profit.** **Unit cost = total cost ÷ number of units.**",
+      "**Overhead absorption:** **overhead absorption rate = budgeted overhead ÷ budgeted activity (labour hours or machine hours).** **Example:** overheads ₦120,000; direct labour hours 4,000. **Rate = ₦30 per hour.** A job taking 50 hours is charged ₦1,500.",
+      "**Contribution** = **selling price per unit − variable cost per unit.** **Break-even point (BEP)** is the level of sales at which **total revenue = total cost (no profit, no loss)**. **BEP (units) = fixed costs ÷ contribution per unit.** **BEP (value) = BEP units × selling price.**",
+      "**Example:** fixed costs ₦60,000; selling price ₦50 a unit; variable cost ₦30 a unit. **Contribution = ₦20. BEP = 60,000 ÷ 20 = 3,000 units. BEP in value = 3,000 × 50 = ₦150,000.** At 4,000 units: **profit = 4,000 × 20 − 60,000 = ₦20,000.** **Margin of safety** = actual − break-even sales = 4,000 − 3,000 = **1,000 units** (25% of actual sales).",
+      "**Target profit:** **units required = (fixed costs + target profit) ÷ contribution per unit.** For a target of ₦40,000: (60,000 + 40,000) ÷ 20 = 5,000 units.",
+      "**Costing methods:** **job costing** (a specific order), **process costing** (continuous production), **batch costing**, **contract costing**, **marginal costing** (only variable costs go into the product cost) and **absorption costing** (all production costs). **Budgeting** sets plans; **variance analysis** compares actual to standard.",
+      "**Stock control levels:** **re-order level**, **minimum level**, **maximum level** and **economic order quantity (EOQ).** **Uses of cost accounting:** pricing, control, decisions, planning."
+     ],
+     "keyPoints": [
+      "BEP = fixed costs ÷ contribution per unit. Contribution = SP − variable cost.",
+      "Prime cost excludes overheads."
+     ],
+     "exercises": [
+      {
+       "prompt": "Contribution per unit is",
+       "options": [
+        "selling price minus total cost",
+        "variable cost minus fixed cost",
+        "selling price plus variable cost",
+        "selling price minus variable cost"
+       ],
+       "correctIndex": 3,
+       "explanation": "It contributes to fixed costs and profit."
+      },
+      {
+       "prompt": "Fixed costs ₦90,000 and a contribution of ₦30 per unit give a break-even point of",
+       "options": [
+        "300 units",
+        "3,000 units",
+        "2,700,000 units",
+        "30 units"
+       ],
+       "correctIndex": 1,
+       "explanation": "90,000 ÷ 30."
+      },
+      {
+       "prompt": "Which is a variable cost?",
+       "options": [
+        "Rent",
+        "Insurance",
+        "Raw materials",
+        "Salary of the manager"
+       ],
+       "correctIndex": 2,
+       "explanation": "It changes with output."
+      },
+      {
+       "prompt": "At the break-even point, the business makes",
+       "options": [
+        "no profit and no loss",
+        "the maximum profit",
+        "a loss",
+        "a profit equal to fixed costs"
+       ],
+       "correctIndex": 0,
+       "explanation": "Revenue equals total costs."
+      },
+      {
+       "prompt": "Actual sales 5,000 units and break-even 3,500 units give a margin of safety of",
+       "options": [
+        "3,500 units",
+        "1,500 units",
+        "8,500 units",
+        "5,000 units"
+       ],
+       "correctIndex": 1,
+       "explanation": "5,000 − 3,500."
+      }
+     ],
+     "figure": {
+      "file": "jacc-breakeven.svg",
+      "alt": "A chart with revenue, total cost and fixed cost lines against units sold, crossing at the break-even point of 3,000 units and 150,000 naira.",
+      "caption": "Below the crossing point is a loss; above it is a profit."
+     }
+    }
+   ]
+  },
+  {
+   "id": "acc-ratios",
+   "intro": "Ratios turn the figures in the accounts into measures of performance. JAMB asks for profitability, liquidity and efficiency ratios and what they mean. Memorise the formulae and the typical interpretation.",
+   "keyFormula": "Profitability, liquidity, efficiency, gearing",
+   "sections": [
+    {
+     "id": "ratios",
+     "title": "Financial ratios",
+     "body": [
+      "**Ratio analysis** compares figures in the final accounts to **judge performance and financial position**. Users compare with **past years, other firms or the industry** average.",
+      "| Ratio | Formula | Meaning |",
+      "| Gross profit margin | gross profit ÷ net sales × 100 | profit on each naira of sales before expenses |",
+      "| Net profit margin | net profit ÷ net sales × 100 | profit after all expenses |",
+      "| Mark-up | gross profit ÷ cost of sales × 100 | profit on cost |",
+      "| Return on capital employed (ROCE) | net profit ÷ capital employed × 100 | return from the money invested |",
+      "| Current ratio | current assets ÷ current liabilities | ability to pay short-term debts (about 2:1 is considered safe) |",
+      "| Quick (acid test) ratio | (current assets − stock) ÷ current liabilities | short-term liquidity without stock (about 1:1) |",
+      "| Stock turnover | cost of goods sold ÷ average stock | times stock is sold in a year |",
+      "| Debtors collection period | debtors ÷ credit sales × 365 | days taken by customers to pay |",
+      "| Creditors payment period | creditors ÷ credit purchases × 365 | days taken to pay suppliers |",
+      "| Gearing | long-term debt ÷ capital employed × 100 | reliance on borrowing |",
+      "| Earnings per share | profit after tax and preference dividend ÷ ordinary shares | profit per share |",
+      "| Price/earnings ratio | market price ÷ earnings per share | how the market values the share |",
+      "| Dividend yield | dividend per share ÷ market price × 100 | return to the shareholder |",
+      "**Example (using the final accounts of the sole trader):** net sales ₦290,000; gross profit ₦123,000; net profit ₦37,000; capital employed = ₦127,000 + ₦20,000 loan = ₦147,000; current assets ₦92,000; current liabilities ₦35,000; stock ₦40,000; debtors ₦30,000 (credit sales ₦240,000); creditors ₦35,000 (credit purchases ₦175,000).",
+      "**Gross profit margin = 42.4%. Net profit margin = 12.8%. ROCE = 37,000 ÷ 147,000 × 100 = 25.2%. Current ratio = 2.6 : 1. Quick ratio = 1.5 : 1. Debtors collection period = 30,000 ÷ 240,000 × 365 = 45.6 days. Creditors payment period = 35,000 ÷ 175,000 × 365 = 73 days. Gearing = 20,000 ÷ 147,000 × 100 = 13.6%.**",
+      "**Interpretation:** a **falling gross margin** suggests rising costs or price cuts; a **low current ratio** means a risk of failing to pay debts; **a long debtors period** suggests poor credit control; **high gearing** is risky because of **interest and repayment**; **high stock turnover** shows efficient selling.",
+      "**Users:** **owners and investors** (profitability), **lenders** (liquidity and gearing), **suppliers** (liquidity and payment period), **managers** (all). **Limitations of ratios:** based on **historical cost**, **window dressing**, **different accounting policies**, **inflation**, **they ignore non-financial factors**, and **one year’s figures can mislead**."
+     ],
+     "keyPoints": [
+      "Current ratio = CA ÷ CL. Quick ratio excludes stock. ROCE = net profit ÷ capital employed.",
+      "Debtors period = debtors ÷ credit sales × 365."
+     ],
+     "exercises": [
+      {
+       "prompt": "The ratio that measures the ability to pay short-term debts without selling stock is the",
+       "options": [
+        "gross margin",
+        "ROCE",
+        "stock turnover",
+        "quick (acid test) ratio"
+       ],
+       "correctIndex": 3,
+       "explanation": "Stock is excluded because it is the least liquid current asset."
+      },
+      {
+       "prompt": "Current assets ₦60,000 and current liabilities ₦30,000 give a current ratio of",
+       "options": [
+        "2 : 1",
+        "1 : 2",
+        "0.5 : 1",
+        "90 : 1"
+       ],
+       "correctIndex": 0,
+       "explanation": "60 ÷ 30."
+      },
+      {
+       "prompt": "Net profit ₦20,000 and capital employed ₦200,000 give a ROCE of",
+       "options": [
+        "1%",
+        "20%",
+        "10%",
+        "40%"
+       ],
+       "correctIndex": 2,
+       "explanation": "20,000 ÷ 200,000 × 100."
+      },
+      {
+       "prompt": "Debtors ₦36,500 and credit sales ₦365,000 give a collection period of",
+       "options": [
+        "10 days",
+        "100 days",
+        "365 days",
+        "36.5 days"
+       ],
+       "correctIndex": 3,
+       "explanation": "36,500 ÷ 365,000 × 365."
+      },
+      {
+       "prompt": "A business with a high proportion of borrowed funds is said to be",
+       "options": [
+        "highly liquid",
+        "highly geared",
+        "overcapitalised",
+        "insolvent"
+       ],
+       "correctIndex": 1,
+       "explanation": "It carries a heavy interest burden."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

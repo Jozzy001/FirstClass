@@ -54,7 +54,7 @@ export default function PickDepartment() {
             <React.Fragment key={d.id}>
             <button
               onClick={() => { setSelected(d.id); setOther(false) }}
-              className={`press flex items-center justify-between gap-2 text-left border rounded-lg px-4 py-3.5 text-sm font-medium transition-colors ${
+              className={`press flex items-center justify-between gap-2 text-left border-2 rounded-xl px-4 py-3.5 text-sm font-medium transition-colors ${
                 !other && selected === d.id ? 'border-cobalt bg-cobalt-pale text-cobalt-deep' : 'border-line bg-white hover:border-cobalt/50'
               }`}
               data-testid={`dept-${d.id}`}
@@ -71,7 +71,7 @@ export default function PickDepartment() {
         <button
           onClick={() => { setOther(true); setSelected(null) }}
           aria-pressed={other}
-          className={`press w-full text-left border rounded-lg px-4 py-3.5 text-sm font-medium mt-3 ${other ? 'border-cobalt bg-cobalt-pale text-cobalt-deep' : 'border-line bg-white hover:border-cobalt/50'}`}
+          className={`press w-full text-left border-2 rounded-xl px-4 py-3.5 text-sm font-medium mt-3 ${other ? 'border-cobalt bg-cobalt-pale text-cobalt-deep' : 'border-line bg-white hover:border-cobalt/50'}`}
           data-testid="dept-other"
         >
           My department is not listed

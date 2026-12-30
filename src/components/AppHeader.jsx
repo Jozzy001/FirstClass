@@ -12,7 +12,7 @@ export default function AppHeader() {
   const [open, setOpen] = useState(false)
   const box = useRef(null)
   const link = ({ isActive }) =>
-    `press whitespace-nowrap text-sm font-medium px-3 py-2.5 rounded ${isActive ? 'bg-paper-2 text-graphite' : 'text-graphite/60 hover:text-graphite'}`
+    `press whitespace-nowrap text-sm font-medium px-3 py-2.5 rounded ${isActive ? 'bg-white/15 text-white' : 'text-white/70 hover:text-white'}`
   const row = ({ isActive }) =>
     `press block w-full text-left px-4 py-3.5 text-[15px] font-medium ${isActive ? 'bg-paper-2 text-graphite' : 'text-graphite/80'}`
 
@@ -39,9 +39,9 @@ export default function AppHeader() {
   const paid = isPaidProfile(profile)
 
   return (
-    <header className="no-print sticky top-0 z-30 bg-paper/95 backdrop-blur border-b border-line" style={{ paddingTop: 'env(safe-area-inset-top)' }}>
+    <header className="no-print sticky top-0 z-30 bg-night/95 text-white backdrop-blur border-b border-white/10 [&_.text-flame]:text-zest" style={{ paddingTop: 'env(safe-area-inset-top)' }}>
       <div className="max-w-[1120px] mx-auto px-4 sm:px-7 h-14 flex items-center justify-between">
-        <Link to="/" className="font-display text-[17px] font-semibold -tracking-wide py-2.5 pr-3">
+        <Link to="/" className="font-display text-[19px] font-extrabold -tracking-wide py-2.5 pr-3">
           <BrandMark />
         </Link>
 
@@ -64,14 +64,14 @@ export default function AppHeader() {
                   Admin{unread > 0 && <span className="ml-1.5 bg-flame text-white text-[10px] font-mono rounded-full px-1.5 py-0.5 align-middle" aria-label={`${unread} unread`}>{unread}</span>}
                 </NavLink>
               )}
-              <button onClick={handleLogOut} className="press whitespace-nowrap text-sm font-medium px-3 py-2.5 text-graphite/60 hover:text-graphite">Log out</button>
+              <button onClick={handleLogOut} className="press whitespace-nowrap text-sm font-medium px-3 py-2.5 text-white/70 hover:text-white">Log out</button>
             </nav>
 
             {/* Phones: one menu button */}
             <div className="sm:hidden relative" ref={box}>
               <button
                 onClick={() => setOpen((o) => !o)}
-                className="press w-11 h-11 -mr-2 flex items-center justify-center rounded"
+                className="press w-11 h-11 -mr-2 flex items-center justify-center rounded-full"
                 aria-label={open ? 'Close menu' : 'Open menu'}
                 aria-expanded={open}
                 aria-controls="mobile-menu"
@@ -80,10 +80,10 @@ export default function AppHeader() {
                 <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
                   {open ? <path d="M5 5l12 12M17 5L5 17" /> : <path d="M3 6h16M3 11h16M3 16h16" />}
                 </svg>
-                {unread > 0 && !open && <span className="absolute top-2 right-1.5 w-2.5 h-2.5 rounded-full bg-flame border-2 border-paper" data-testid="menu-dot" />}
+                {unread > 0 && !open && <span className="absolute top-2 right-1.5 w-2.5 h-2.5 rounded-full bg-flame border-2 border-night" data-testid="menu-dot" />}
               </button>
               {open && (
-                <nav id="mobile-menu" aria-label="Main" className="absolute right-0 top-full mt-1 w-56 bg-white border border-line rounded-xl shadow-lg overflow-hidden py-1" data-testid="mobile-menu">
+                <nav id="mobile-menu" aria-label="Main" className="absolute right-0 top-full mt-1 w-56 bg-white text-graphite border border-line rounded-2xl shadow-pop overflow-hidden py-1" data-testid="mobile-menu">
                   <NavLink to="/" end className={row}>Dashboard</NavLink>
                   <NavLink to="/tools" className={row} data-testid="menu-tools">Study tools</NavLink>
                   <NavLink to="/results" className={row}>Results</NavLink>
@@ -113,7 +113,7 @@ export default function AppHeader() {
         ) : (
           <nav className="flex items-center gap-1">
             <NavLink to="/login" className={link}>Log in</NavLink>
-            <Link to="/signup" className="press ml-1 bg-cobalt text-white text-[13px] sm:text-sm font-medium px-3 sm:px-3.5 py-2.5 rounded">
+            <Link to="/signup" className="press ml-1 bg-zest !text-night text-[13px] sm:text-sm font-extrabold px-4 py-2.5 rounded-full !shadow-none !bg-none">
               Start free
             </Link>
           </nav>

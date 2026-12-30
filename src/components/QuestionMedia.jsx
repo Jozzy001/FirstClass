@@ -1,6 +1,21 @@
 import React from 'react'
 import { figureUrl, normOption } from '../lib/questionMedia.js'
 
+/** Reading passage for comprehension questions; shown above the question, open by default. */
+export function QuestionPassage({ question }) {
+  const p = question?.passage
+  if (!p) return null
+  return (
+    <details open className="mb-5 rounded-lg border border-line bg-paper/60 text-[14px] leading-relaxed">
+      <summary className="cursor-pointer px-4 py-2.5 font-medium select-none">{p.title || 'Read the passage'}</summary>
+      <div className="px-4 pb-4 pt-1 whitespace-pre-wrap max-h-[45vh] overflow-y-auto">
+        {p.image && <img src={figureUrl(p.image)} alt="" className="block max-w-full h-auto max-h-[240px] mx-auto mb-3 rounded border border-line bg-white p-1" />}
+        {p.text}
+      </div>
+    </details>
+  )
+}
+
 /** Diagram shown under a question prompt. Renders nothing for questions without one. */
 export function QuestionImage({ question, className = '' }) {
   if (!question?.image) return null

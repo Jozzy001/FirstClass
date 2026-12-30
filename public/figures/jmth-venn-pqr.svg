@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 290" width="320" height="290" font-family="Times New Roman,serif"><rect width="320" height="290" fill="#fff"/>
+<defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#111" stroke-width="1.6"/></pattern>
+<clipPath id="cq"><circle cx="195" cy="105" r="75"/></clipPath><clipPath id="cr"><circle cx="150" cy="180" r="75"/></clipPath>
+<mask id="np"><rect width="320" height="290" fill="#fff"/><circle cx="115" cy="105" r="75" fill="#000"/></mask></defs>
+<g mask="url(#np)"><g clip-path="url(#cr)"><rect x="0" y="0" width="320" height="290" fill="url(#h)" clip-path="url(#cq)"/></g></g>
+<g fill="none" stroke="#111" stroke-width="2"><circle cx="115" cy="105" r="75"/><circle cx="195" cy="105" r="75"/><circle cx="150" cy="180" r="75"/></g>
+<g font-size="20" font-weight="700" fill="#111"><text x="28" y="40">P</text><text x="282" y="40">Q</text><text x="218" y="268">R</text></g></svg>

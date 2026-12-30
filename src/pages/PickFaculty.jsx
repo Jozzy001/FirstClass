@@ -47,7 +47,7 @@ export default function PickFaculty() {
             <button
               key={faculty}
               onClick={() => setSelected(faculty)}
-              className={`press flex items-center justify-between gap-2 text-left border rounded-lg px-4 py-3.5 text-sm font-medium transition-colors ${
+              className={`press flex items-center justify-between gap-2 text-left border-2 rounded-xl px-4 py-3.5 text-sm font-medium transition-colors ${
                 selected === faculty
                   ? 'border-cobalt bg-cobalt-pale text-cobalt-deep'
                   : 'border-line bg-white hover:border-cobalt/50'

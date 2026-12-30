@@ -10,7 +10,8 @@ const FIG_DIR = 'figures/mth103q/'
 export function figureUrl(file) {
   if (!file) return ''
   const base = import.meta.env.BASE_URL || '/'
-  const path = file.includes('/') ? file : FIG_DIR + file
+  // JAMB banks (jmth-, jphy-, jchm- ...) keep their images directly in figures/
+  const path = file.includes('/') ? file : (/^j[a-z]{2,3}-/.test(file) ? 'figures/' + file : FIG_DIR + file)
   return base + path.replace(/^\/+/, '')
 }
 

@@ -31,7 +31,7 @@ export function LevelJourney() {
   return (
     <section className="px-5 sm:px-7 py-16 sm:py-20" data-testid="level-journey">
       <div className="max-w-[1120px] mx-auto">
-        <Head kicker="Level by level" title="Start at your level. Pass your exams. Move up." text="Study each course at your own pace, pass a test after every topic, then write the course exam. Clear them all and you are promoted." />
+        <Head kicker="University: level by level" title="Start at your level. Pass your exams. Move up." text="Study each course at your own pace, pass a test after every topic, then write the course exam. Clear them all and you are promoted." />
         <div className="grid md:grid-cols-[1.25fr_1fr] gap-5 items-stretch">
           <Reveal className="bg-white border border-line rounded-2xl p-6 sm:p-8">
             <div className="relative">
