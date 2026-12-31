@@ -7,7 +7,8 @@ import { useAuth } from '../context/AuthContext.jsx'
 // First step after sign-up: what are you studying for? JAMB and Post-UTME students go straight to /jamb.
 // University students carry on to level, faculty and courses. Existing accounts have no track and stay as they are.
 const OPTIONS = [
-  { id: 'jamb', title: 'JAMB or Post-UTME', text: 'Get ready for the exam that gets you into university. Lessons, past questions and timed mock exams.' },
+  { id: 'jamb', title: 'JAMB (UTME)', text: 'Lessons, past questions and timed mock exams for the exam that gets you in, with a live countdown.' },
+  { id: 'postutme', title: 'Post-UTME', text: 'Your school\'s own screening exam. Practise by subject and take timed mocks.' },
   { id: 'university', title: 'University', text: 'Study your own courses, test yourself and track your CGPA from 100 level up.' }
 ]
 
@@ -25,7 +26,7 @@ export default function PickTrack() {
     try {
       await setDoc(doc(db, 'users', user.uid), { track: choice }, { merge: true })
       await refreshProfile()
-      navigate(choice === 'jamb' ? '/jamb' : '/pick-level')
+      navigate(choice === 'jamb' ? '/jamb' : choice === 'postutme' ? '/postutme' : '/pick-level')
     } catch {
       setError('We could not save that. Check your internet connection and try again.')
       setSaving(false)

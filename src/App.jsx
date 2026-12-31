@@ -43,6 +43,7 @@ import PickTrack from './pages/PickTrack.jsx'
 import JambMock from './pages/JambMock.jsx'
 import JambSubject from './pages/JambSubject.jsx'
 import Jamb from './pages/Jamb.jsx'
+import PostUtme from './pages/PostUtme.jsx'
 import { previewingAsStudent } from './data/plans.js'
 import { TopicGate, TestGate, ExamGate } from './components/Gates.jsx'
 import AppHeader from './components/AppHeader.jsx'
@@ -100,6 +101,7 @@ function Root() {
   }
   if (profile === undefined) return <Splash />
   if (profile?.track === 'jamb' && !profile?.faculty) return <Navigate to="/jamb" replace />
+  if (profile?.track === 'postutme' && !profile?.faculty) return <Navigate to="/postutme" replace />
   if (!profile?.faculty) return <Navigate to={profile?.level ? '/pick-faculty' : '/pick-level'} replace />
   if (!profile.courses?.length) {
     // Only 100 level has courses so far; higher levels wait on a short notice page.
@@ -148,6 +150,7 @@ export default function App() {
       <Route path="/pick-programme" element={<RequireAuth><PickProgramme /></RequireAuth>} />
       <Route path="/add-courses" element={<RequireAuth><AddCourses /></RequireAuth>} />
       <Route path="/jamb" element={<RequireAuth><Jamb /></RequireAuth>} />
+      <Route path="/postutme" element={<RequireAuth><PostUtme /></RequireAuth>} />
       <Route path="/jamb/subject/:code" element={<RequireAuth><JambSubject /></RequireAuth>} />
       <Route path="/jamb/mock" element={<RequireAuth><JambMock /></RequireAuth>} />
       <Route path="/course/:code" element={<RequireAuth><CourseTopics /></RequireAuth>} />
