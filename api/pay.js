@@ -41,7 +41,7 @@ export function baseUrlOf(req, env = process.env) {
   const fromEnv = String(env.APP_URL || '').trim().replace(/\/+$/, '')
   if (/^https:\/\/[a-z0-9.-]+(:\d+)?$/i.test(fromEnv)) return fromEnv
   const host = String(req.headers['x-forwarded-host'] || req.headers.host || '').split(',')[0].trim()
-  return /^[a-z0-9.-]+(:\d+)?$/i.test(host) ? `https://${host}` : 'https://first-class-lovat.vercel.app'
+  return /^[a-z0-9.-]+(:\d+)?$/i.test(host) ? `https://${host}` : 'https://almaonline.vercel.app'
 }
 
 export default async function handler(req, res) {

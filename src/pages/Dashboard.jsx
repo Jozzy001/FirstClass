@@ -195,25 +195,37 @@ export default function Dashboard() {
 
       <MotionNotice />
       <ReferralNote />
-      <CgpaReminder />
-      <DepartmentPrompt profile={profile} />
-      <StudyPlanCard />
-      <PromotionCard />
-      <ToolsCard />
-      <Link to="/jamb" className="press lift mb-5 flex items-center gap-4 hero-glow text-white rounded-2xl p-4 sm:p-5 shadow-pop relative overflow-hidden" data-testid="jamb-entry">
-        <span className="w-12 h-12 rounded-2xl bg-zest text-night flex items-center justify-center text-[24px] flex-shrink-0" aria-hidden="true">🎯</span>
-        <span className="flex-1 text-[14px] leading-snug"><span className="block font-display font-extrabold text-[17px]">JAMB and Post-UTME</span>Lessons, past questions and timed mocks in all 11 subjects.</span>
-        <span className="chip bg-white text-night font-extrabold">Open</span>
-      </Link>
-      <InstallCard />
-      <ExamCountdown />
-      <PromoterInvite />
+      {/* Next best action */}
+      {focus && (
+        <section className="hero-glow text-white shadow-pop sheen rounded-3xl p-5 sm:p-7 mb-4 flex flex-wrap items-center justify-between gap-4 rise" style={{ '--i': 4 }} data-testid="focus-card">
+          <div>
+            <div className="font-mono text-[11px] text-zest uppercase tracking-wide mb-1.5">{focus.label}</div>
+            <div className="font-display text-[22px] sm:text-2xl font-extrabold leading-tight">{focus.title}</div>
+            {focus.sub && <div className="text-xs text-white/70 mt-1 font-mono">{focus.sub}</div>}
+          </div>
+          <Link to={focus.to} className="press !bg-none !bg-zest !text-night px-6 py-3.5 rounded-full font-extrabold text-sm !shadow-none w-full sm:w-auto text-center">
+            {focus.cta}
+          </Link>
+        </section>
+      )}
 
+        <div className={`rounded-2xl p-4 sm:p-5 mb-4 flex items-center justify-between gap-4 rise ${dailyDone ? 'bg-mint-pale border border-mint/25' : 'bg-flame text-white'}`} style={{ '--i': 4 }} data-testid="daily-card">
+          <div>
+            <div className={`font-mono text-[11px] uppercase tracking-wide mb-1.5 ${dailyDone ? 'text-mint' : 'text-white/75'}`}>Daily challenge</div>
+            <div className="font-display text-lg font-semibold">{dailyDone ? 'Done for today' : 'Five questions, bonus XP'}</div>
+            <div className={`text-xs mt-1 ${dailyDone ? 'text-graphite/60' : 'text-white/80'}`}>
+              {dailyDone ? 'A new set arrives tomorrow.' : 'Takes about three minutes.'}
+            </div>
+          </div>
+          <Link to="/daily" className={`press shrink-0 px-5 py-3 rounded font-medium text-sm ${dailyDone ? 'border border-mint/40 text-graphite' : 'bg-white text-flame'}`}>
+            {dailyDone ? 'See result' : 'Start'}
+          </Link>
+        </div>
       {/* Headline stats */}
-      <section className="grid gap-4 md:grid-cols-[1.3fr_1fr_1fr] mb-4">
-        <div className="hero-glow text-white rounded-3xl p-6 sm:p-7 rise sheen shadow-pop" style={{ '--i': 1 }} data-testid="cgpa-card">
+      <section className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-[1.3fr_1fr_1fr] mb-4">
+        <div className="col-span-2 md:col-span-1 hero-glow text-white rounded-3xl p-5 sm:p-7 rise sheen shadow-pop" style={{ '--i': 1 }} data-testid="cgpa-card">
           <div className="font-mono text-[11px] text-white/60 uppercase tracking-wide mb-2">Your CGPA</div>
-          <div className="font-display text-5xl sm:text-6xl font-bold leading-none">
+          <div className="font-display text-[44px] sm:text-6xl font-bold leading-none">
             {gpa.gpa === null ? '—' : gpaShown}
             <span className="text-lg text-white/40"> / 5.00</span>
           </div>
@@ -236,9 +248,9 @@ export default function Dashboard() {
           </Link>
         </div>
 
-        <div className="bg-white border border-line rounded-2xl p-6 rise" style={{ '--i': 2 }} data-testid="goal-card">
+        <div className="bg-white border border-line rounded-2xl p-4 sm:p-6 rise" style={{ '--i': 2 }} data-testid="goal-card">
           <div className="font-mono text-[11px] text-graphite/50 uppercase tracking-wide mb-3">Today's goal</div>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4">
             <Ring pct={goalPct} hit={answeredToday >= DAILY_GOAL} />
             <div>
               <div className="font-display text-2xl font-bold leading-none">
@@ -251,17 +263,17 @@ export default function Dashboard() {
           </div>
         </div>
 
-        <div className="bg-white border border-line rounded-2xl p-6 rise" style={{ '--i': 3 }} data-testid="streak-card">
+        <div className="bg-white border border-line rounded-2xl p-4 sm:p-6 rise" style={{ '--i': 3 }} data-testid="streak-card">
           <div className="font-mono text-[11px] text-graphite/50 uppercase tracking-wide mb-3">Study streak</div>
-          <div className="font-display text-4xl font-bold leading-none">
+          <div className="font-display text-3xl sm:text-4xl font-bold leading-none">
             {streak > 0 && <span className="flicker mr-1.5 text-3xl" aria-hidden="true">🔥</span>}{streakShown}<span className="text-graphite/40 text-base"> day{streak === 1 ? '' : 's'}</span>
           </div>
-          <div className="flex gap-1.5 mt-4">
+          <div className="grid grid-cols-7 gap-1 sm:gap-1.5 mt-3 sm:mt-4">
             {week.map((d, di) => (
-              <div key={d.key} className="flex flex-col items-center gap-1">
+              <div key={d.key} className="flex flex-col items-center gap-1 min-w-0">
                 <div
                   style={{ '--i': di }}
-                  className={`w-7 h-7 rounded-md text-[11px] flex items-center justify-center ${
+                  className={`w-full aspect-square max-w-7 rounded-md text-[11px] flex items-center justify-center ${
                     d.active ? 'bg-mint text-white pop' : 'bg-paper-2 text-transparent'
                   } ${d.isToday ? 'ring-2 ring-cobalt/40' : ''}`}
                 >
@@ -288,7 +300,35 @@ export default function Dashboard() {
           <Link to="/achievements" className="press ml-auto shrink-0 text-[13px] font-medium text-flame px-3 py-2.5">View</Link>
         </section>
       )}
-      <section className="grid gap-4 md:grid-cols-2 mb-4">
+
+      {/* Courses */}
+      <section className="mb-10" data-testid="courses-section">
+        <div className="flex items-end justify-between mb-4 rise" style={{ '--i': 5 }}>
+          <h2 className="font-display text-xl font-semibold -tracking-wide">My courses</h2>
+          <Link to="/add-courses" className="text-sm text-cobalt font-medium py-2">+ Add or remove courses</Link>
+        </div>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {courses.map((c, ci) => (
+            <CourseProgressCard key={c.code} c={c} index={ci} />
+          ))}
+        </div>
+      </section>
+
+      <Link to="/jamb" className="press lift mb-5 flex items-center gap-4 hero-glow text-white rounded-2xl p-4 sm:p-5 shadow-pop relative overflow-hidden" data-testid="jamb-entry">
+        <span className="w-12 h-12 rounded-2xl bg-zest text-night flex items-center justify-center text-[24px] flex-shrink-0" aria-hidden="true">🎯</span>
+        <span className="flex-1 text-[14px] leading-snug"><span className="block font-display font-extrabold text-[17px]">JAMB and Post-UTME</span>Lessons, past questions and timed mocks in all 11 subjects.</span>
+        <span className="chip bg-white text-night font-extrabold">Open</span>
+      </Link>
+      {/* Set-up nudges and extras, after the main study actions */}
+      <CgpaReminder />
+      <DepartmentPrompt profile={profile} />
+      <StudyPlanCard />
+      <PromotionCard />
+      <ToolsCard />
+      <InstallCard />
+      <ExamCountdown />
+      <PromoterInvite />
+      <section className="mb-4">
         <Link to="/achievements" className="press block bg-white border border-line rounded-2xl p-5 sm:p-6 rise" style={{ '--i': 3 }} data-testid="rank-card">
           <div className="flex items-center gap-4">
             <div className="text-4xl" aria-hidden="true">{game.rank.rank.icon}</div>
@@ -309,47 +349,7 @@ export default function Dashboard() {
           </div>
         </Link>
 
-        <div className={`rounded-2xl p-5 sm:p-6 flex items-center justify-between gap-4 rise ${dailyDone ? 'bg-mint-pale border border-mint/25' : 'bg-flame text-white'}`} style={{ '--i': 4 }} data-testid="daily-card">
-          <div>
-            <div className={`font-mono text-[11px] uppercase tracking-wide mb-1.5 ${dailyDone ? 'text-mint' : 'text-white/75'}`}>Daily challenge</div>
-            <div className="font-display text-lg font-semibold">{dailyDone ? 'Done for today' : 'Five questions, bonus XP'}</div>
-            <div className={`text-xs mt-1 ${dailyDone ? 'text-graphite/60' : 'text-white/80'}`}>
-              {dailyDone ? 'A new set arrives tomorrow.' : 'Takes about three minutes.'}
-            </div>
-          </div>
-          <Link to="/daily" className={`press shrink-0 px-5 py-3 rounded font-medium text-sm ${dailyDone ? 'border border-mint/40 text-graphite' : 'bg-white text-flame'}`}>
-            {dailyDone ? 'See result' : 'Start'}
-          </Link>
-        </div>
       </section>
-
-      {/* Next best action */}
-      {focus && (
-        <section className="bg-flame-pale border border-flame/20 rounded-2xl p-5 sm:p-6 mb-8 flex flex-wrap items-center justify-between gap-4 rise" style={{ '--i': 4 }} data-testid="focus-card">
-          <div>
-            <div className="font-mono text-[11px] text-flame uppercase tracking-wide mb-1.5">{focus.label}</div>
-            <div className="font-display text-lg font-semibold">{focus.title}</div>
-            {focus.sub && <div className="text-xs text-graphite/60 mt-0.5 font-mono">{focus.sub}</div>}
-          </div>
-          <Link to={focus.to} className="press bg-flame text-white px-5 py-3 rounded font-medium text-sm">
-            {focus.cta}
-          </Link>
-        </section>
-      )}
-
-      {/* Courses */}
-      <section className="mb-10" data-testid="courses-section">
-        <div className="flex items-end justify-between mb-4 rise" style={{ '--i': 5 }}>
-          <h2 className="font-display text-xl font-semibold -tracking-wide">My courses</h2>
-          <Link to="/add-courses" className="text-sm text-cobalt font-medium py-2">+ Add or remove courses</Link>
-        </div>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {courses.map((c, ci) => (
-            <CourseProgressCard key={c.code} c={c} index={ci} />
-          ))}
-        </div>
-      </section>
-
       <div className="grid lg:grid-cols-[1.4fr_1fr] gap-4 mb-10 items-start [&>*]:min-w-0">
         {/* Weak topics */}
         <section className="bg-white border border-line rounded-2xl p-6 rise" style={{ '--i': 7 }} data-testid="weak-card">

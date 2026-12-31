@@ -1,0 +1,1265 @@
+{
+  "courseCode": "CHM113",
+  "topics": [
+    {
+      "id": "lab-foundations",
+      "questions": [
+        {
+          "prompt": "Which compound is a suitable primary standard?",
+          "options": [
+            "Sodium hydroxide",
+            "Concentrated sulphuric acid",
+            "Potassium permanganate",
+            "Potassium hydrogen phthalate"
+          ],
+          "correctIndex": 3,
+          "explanation": "Potassium hydrogen phthalate is pure, stable, anhydrous and has a high molar mass.",
+          "id": "chm113-lab--01",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Primary standards must have impurities below about",
+          "options": [
+            "1%",
+            "5%",
+            "0.01%",
+            "10%"
+          ],
+          "correctIndex": 2,
+          "explanation": "Very high purity is needed so that the stated mass equals the true amount of compound.",
+          "id": "chm113-lab--02",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "At what temperature should a primary standard stay stable?",
+          "options": [
+            "About 110 °C (oven drying)",
+            "About 500 °C",
+            "Only below 0 °C",
+            "Only at 25 °C"
+          ],
+          "correctIndex": 0,
+          "explanation": "It is dried at about 110 °C before weighing, so it must not decompose.",
+          "id": "chm113-lab--03",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "To add the last drops of water to a volumetric flask correctly, the",
+          "options": [
+            "top of the meniscus sits on the mark",
+            "water just reaches the neck",
+            "bottom of the meniscus sits on the calibration mark",
+            "flask is filled to the brim"
+          ],
+          "correctIndex": 2,
+          "explanation": "The standard reading is made at the bottom of the meniscus.",
+          "id": "chm113-lab--04",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Why is NaOH weighed in a stoppered bottle?",
+          "options": [
+            "It is hygroscopic and absorbs CO₂ and water",
+            "It is explosive",
+            "It is volatile",
+            "It is a primary standard"
+          ],
+          "correctIndex": 0,
+          "explanation": "NaOH absorbs moisture and CO₂ from the air, so it is weighed quickly in a closed bottle.",
+          "id": "chm113-lab--05",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Which unit is used for molarity?",
+          "options": [
+            "g dm⁻³",
+            "mol kg⁻¹",
+            "dm³ mol⁻¹",
+            "mol dm⁻³"
+          ],
+          "correctIndex": 3,
+          "explanation": "Molarity is moles of solute per dm³ of solution.",
+          "id": "chm113-lab--06",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "How many mL of 12 M HCl are needed to make 250 mL of 1.00 M HCl?",
+          "options": [
+            "12.0 mL",
+            "20.8 mL",
+            "41.7 mL",
+            "83.3 mL"
+          ],
+          "correctIndex": 1,
+          "explanation": "V₁ = 1.00 × 250 ÷ 12 = 20.8 mL.",
+          "id": "chm113-lab--07",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "What mass of Na₂CO₃ (M = 106) makes 250 mL of 0.05 M solution?",
+          "options": [
+            "5.3 g",
+            "0.53 g",
+            "13.25 g",
+            "1.325 g"
+          ],
+          "correctIndex": 3,
+          "explanation": "n = 0.05 × 0.25 = 0.0125 mol, and 0.0125 × 106 = 1.325 g.",
+          "id": "chm113-lab--08",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "A burn from dilute acid on the skin is first washed with water and then treated with",
+          "options": [
+            "1% ethanoic acid",
+            "Saturated sodium hydrogencarbonate",
+            "Dilute NaOH",
+            "Ethanol"
+          ],
+          "correctIndex": 1,
+          "explanation": "The weak base neutralises the acid without causing a new burn.",
+          "id": "chm113-lab--09",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "A flammable low-boiling solvent (below 80 °C) should be heated on",
+          "options": [
+            "A water bath",
+            "A naked flame",
+            "A Bunsen burner directly",
+            "A hot plate with the flask open"
+          ],
+          "correctIndex": 0,
+          "explanation": "Water-bath heating keeps the temperature safe and avoids sparks.",
+          "id": "chm113-lab--10",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Why must results be recorded directly in ink in the record book?",
+          "options": [
+            "Because pencil is toxic",
+            "To make the page waterproof",
+            "So the record is permanent and honest, with no loose scraps",
+            "Because ink is cheaper"
+          ],
+          "correctIndex": 2,
+          "explanation": "A permanent, dated record shows exactly what was observed.",
+          "id": "chm113-lab--11",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "What is the purpose of a blank (control) test?",
+          "options": [
+            "To save reagent",
+            "To check whether an unclear result is caused by the reagents or the method",
+            "To heat the sample",
+            "To clean the glassware"
+          ],
+          "correctIndex": 1,
+          "explanation": "The blank shows what the reagents do alone, so you can interpret the real test.",
+          "id": "chm113-lab--12",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The percent yield is 78.1% when 57 g is collected. What was the theoretical yield?",
+          "options": [
+            "57 g",
+            "90 g",
+            "146 g",
+            "73 g"
+          ],
+          "correctIndex": 3,
+          "explanation": "57 ÷ 0.781 = 73 g, the value found from 45 g of limiting acid.",
+          "id": "chm113-lab--13",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The ester diethyl ethanedioate has molar mass 146 g mol⁻¹ and ethanedioic acid has 90 g mol⁻¹. How much ester forms theoretically from 45 g of acid?",
+          "options": [
+            "146 g",
+            "90 g",
+            "73 g",
+            "45 g"
+          ],
+          "correctIndex": 2,
+          "explanation": "146 ÷ 90 × 45 = 73 g.",
+          "id": "chm113-lab--14",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        }
+      ]
+    },
+    {
+      "id": "melting-point-recrystallisation",
+      "questions": [
+        {
+          "prompt": "How wide is the melting range of a pure solid?",
+          "options": [
+            "10–15 °C",
+            "1–2 °C",
+            "20–30 °C",
+            "There is no range"
+          ],
+          "correctIndex": 1,
+          "explanation": "Pure compounds melt sharply.",
+          "id": "chm113-melt-01",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Impurities in a solid usually",
+          "options": [
+            "Lower the melting point and broaden the range",
+            "Raise the melting point",
+            "Narrow the range",
+            "Have no effect"
+          ],
+          "correctIndex": 0,
+          "explanation": "This is melting point depression.",
+          "id": "chm113-melt-02",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "How tall should the sample column in the capillary tube be?",
+          "options": [
+            "30–50 mm",
+            "1 cm of liquid",
+            "3–5 mm",
+            "Completely filled"
+          ],
+          "correctIndex": 2,
+          "explanation": "A short column heats evenly and melts clearly.",
+          "id": "chm113-melt-03",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Where must the rubber band holding the capillary be?",
+          "options": [
+            "Below the oil",
+            "Above the level of the paraffin oil",
+            "At the bulb of the thermometer",
+            "It is not used"
+          ],
+          "correctIndex": 1,
+          "explanation": "The band would soften and the sample could be contaminated if it were in the hot oil.",
+          "id": "chm113-melt-04",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "After finding the approximate melting range, what is done next?",
+          "options": [
+            "Reheat the same capillary quickly",
+            "Stop the experiment",
+            "Add more oil",
+            "Cool about 20 °C below it, take a fresh capillary and heat slowly"
+          ],
+          "correctIndex": 3,
+          "explanation": "The second, slow run gives the accurate melting point.",
+          "id": "chm113-melt-05",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Heating too fast near the melting point gives a reading that is",
+          "options": [
+            "Artificially low",
+            "Exactly correct",
+            "Artificially high and broad",
+            "Impossible to read"
+          ],
+          "correctIndex": 2,
+          "explanation": "The thermometer lags behind the sample temperature.",
+          "id": "chm113-melt-06",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "A mixed melting point is carried out by mixing the unknown with",
+          "options": [
+            "An authentic sample of the suspected compound",
+            "Water",
+            "Paraffin oil",
+            "An unrelated solid"
+          ],
+          "correctIndex": 0,
+          "explanation": "The comparison shows identity.",
+          "id": "chm113-melt-07",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "A mixed melting point is lower than either pure sample. The two compounds are",
+          "options": [
+            "The same",
+            "Both pure",
+            "Different",
+            "Both liquids"
+          ],
+          "correctIndex": 2,
+          "explanation": "Depression of the melting point shows they are not identical.",
+          "id": "chm113-melt-08",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "In the solvent test, a solvent is rejected if the solid needs more than",
+          "options": [
+            "5 times the volume when hot",
+            "1 mL",
+            "2 times the volume",
+            "No solvent at all"
+          ],
+          "correctIndex": 0,
+          "explanation": "Too much solvent would be needed and the recovery would be poor.",
+          "id": "chm113-melt-09",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "What do you do if crystals do not form on cooling?",
+          "options": [
+            "Heat it again at once",
+            "Add more charcoal",
+            "Throw it away",
+            "Scratch the inside of the flask with a glass rod"
+          ],
+          "correctIndex": 3,
+          "explanation": "Scratching provides nucleation sites for crystal growth.",
+          "id": "chm113-melt-10",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Why is the solution filtered while hot?",
+          "options": [
+            "To remove water",
+            "So the product stays dissolved and does not crystallise in the funnel",
+            "To cool it faster",
+            "To add charcoal"
+          ],
+          "correctIndex": 1,
+          "explanation": "Hot filtration removes charcoal and insoluble impurities.",
+          "id": "chm113-melt-11",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Why is a closed flask used for cooling?",
+          "options": [
+            "To increase pressure",
+            "To speed up boiling",
+            "To dissolve more solid",
+            "To avoid evaporation and contamination"
+          ],
+          "correctIndex": 3,
+          "explanation": "Slow, undisturbed cooling in a covered flask gives better crystals.",
+          "id": "chm113-melt-12",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "A Buchner funnel is used for",
+          "options": [
+            "Distillation",
+            "Vacuum filtration of crystals",
+            "Titration",
+            "Melting point"
+          ],
+          "correctIndex": 1,
+          "explanation": "The water pump draws liquid through the paper quickly.",
+          "id": "chm113-melt-13",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "If 10 g of solid dissolves best in 147 mL of boiling water (solubility 6.8 g/100 mL), roughly how much is lost in the cold solution at 25 °C (0.33 g/100 mL)?",
+          "options": [
+            "0.49 g",
+            "0.33 g",
+            "4.9 g",
+            "0.049 g"
+          ],
+          "correctIndex": 0,
+          "explanation": "147 × 0.33 ÷ 100 = 0.49 g.",
+          "id": "chm113-melt-14",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The maximum recovery in that recrystallisation is about",
+          "options": [
+            "49%",
+            "67%",
+            "95.1%",
+            "100%"
+          ],
+          "correctIndex": 2,
+          "explanation": "(10 − 0.49) ÷ 10 × 100 = 95.1%.",
+          "id": "chm113-melt-15",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        }
+      ]
+    },
+    {
+      "id": "distillation",
+      "questions": [
+        {
+          "prompt": "Simple distillation is suitable for",
+          "options": [
+            "Liquids with widely different boiling points",
+            "Liquids with identical boiling points",
+            "Separating two solids",
+            "Measuring density"
+          ],
+          "correctIndex": 0,
+          "explanation": "Large boiling point differences allow a clean separation.",
+          "id": "chm113-dist-01",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "A fractionating column is",
+          "options": [
+            "A type of condenser",
+            "A thermometer",
+            "A heating mantle",
+            "Packed or Vigreux and gives repeated vapour-liquid equilibria"
+          ],
+          "correctIndex": 3,
+          "explanation": "The extra surface causes many condensation-vaporisation cycles.",
+          "id": "chm113-dist-02",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Boiling chips should be added",
+          "options": [
+            "To the boiling liquid",
+            "Before heating, to the cold liquid",
+            "After distillation",
+            "Only at the end"
+          ],
+          "correctIndex": 1,
+          "explanation": "Adding them to a hot liquid can make it boil over violently.",
+          "id": "chm113-dist-03",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The thermometer bulb should be placed",
+          "options": [
+            "In the boiling liquid",
+            "At the top of the condenser",
+            "Outside the apparatus",
+            "Just below or at the side-arm level"
+          ],
+          "correctIndex": 3,
+          "explanation": "It must read the temperature of the vapour that distils.",
+          "id": "chm113-dist-04",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Which of these must never be done?",
+          "options": [
+            "Use boiling chips",
+            "Distil the flask to dryness",
+            "Use a water condenser",
+            "Use a water bath for flammables"
+          ],
+          "correctIndex": 1,
+          "explanation": "Residues may overheat, decompose or explode.",
+          "id": "chm113-dist-05",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Low-boiling flammable liquids (below 80 °C) are heated on",
+          "options": [
+            "A water bath",
+            "A naked flame",
+            "A sand bath at 300 °C",
+            "Direct hot coals"
+          ],
+          "correctIndex": 0,
+          "explanation": "A water bath cannot get hotter than 100 °C and has no sparks.",
+          "id": "chm113-dist-06",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The temperature reading during distillation of a pure liquid",
+          "options": [
+            "Rises steadily",
+            "Falls steadily",
+            "Stays constant (plateau)",
+            "Oscillates wildly"
+          ],
+          "correctIndex": 2,
+          "explanation": "The vapour has constant composition and boils at a fixed temperature.",
+          "id": "chm113-dist-07",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "In the distillation experiments, temperature is recorded every 2 mL in Expt 3 and every ______ in Expts 4A and 4B.",
+          "options": [
+            "10 mL",
+            "0.5 mL",
+            "1 L",
+            "5 mL"
+          ],
+          "correctIndex": 1,
+          "explanation": "A smaller step shows the plateaus more clearly.",
+          "id": "chm113-dist-08",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Fractional distillation compared with simple distillation gives",
+          "options": [
+            "Broader plateaus",
+            "Lower purity",
+            "No difference",
+            "Sharper plateaus and higher purity"
+          ],
+          "correctIndex": 3,
+          "explanation": "The column makes the separation more efficient.",
+          "id": "chm113-dist-09",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "An azeotrope",
+          "options": [
+            "Always boils at 100 °C",
+            "Separates easily by simple distillation",
+            "Boils at constant composition and temperature",
+            "Is a solid"
+          ],
+          "correctIndex": 2,
+          "explanation": "The vapour has the same composition as the liquid.",
+          "id": "chm113-dist-10",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Immiscible liquids boil at a temperature",
+          "options": [
+            "Below the boiling point of the lower-boiling component",
+            "Above the higher boiling point",
+            "Equal to the average",
+            "At 0 °C"
+          ],
+          "correctIndex": 0,
+          "explanation": "The total vapour pressure is the sum of the two, so the boiling point is lowered.",
+          "id": "chm113-dist-11",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Steam distillation is based on",
+          "options": [
+            "Freezing point depression",
+            "Sublimation",
+            "Immiscible liquids boiling below the lower boiling point",
+            "Chromatography"
+          ],
+          "correctIndex": 2,
+          "explanation": "The mixture of water and an organic liquid distils at below 100 °C.",
+          "id": "chm113-dist-12",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "In esterification with benzene or toluene and a water separator, the water",
+          "options": [
+            "Leaves as an azeotrope and collects in the trap",
+            "Is absorbed by the ester",
+            "Turns into steam only",
+            "Stays in the flask"
+          ],
+          "correctIndex": 0,
+          "explanation": "The trap lets the benzene return and keeps the water out.",
+          "id": "chm113-dist-13",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        }
+      ]
+    },
+    {
+      "id": "acetanilide-aspirin",
+      "questions": [
+        {
+          "prompt": "Acetanilide is made by acylating",
+          "options": [
+            "Phenol",
+            "Aniline",
+            "Benzene",
+            "Ethanol"
+          ],
+          "correctIndex": 1,
+          "explanation": "The –NH₂ group of aniline reacts with ethanoic anhydride to form an amide.",
+          "id": "chm113-acet-01",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "How long is the acetanilide mixture refluxed?",
+          "options": [
+            "2 minutes",
+            "6 hours",
+            "48 hours",
+            "20–30 minutes"
+          ],
+          "correctIndex": 3,
+          "explanation": "This is long enough for complete reaction.",
+          "id": "chm113-acet-02",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "What mass of aniline is used in Expt 5?",
+          "options": [
+            "93 g",
+            "0.93 g",
+            "9.3 g",
+            "19.3 g"
+          ],
+          "correctIndex": 2,
+          "explanation": "The manual uses 9.3 g, roughly 0.10 mol.",
+          "id": "chm113-acet-03",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The literature melting point of acetanilide is about",
+          "options": [
+            "113–114 °C",
+            "35 °C",
+            "135–137 °C",
+            "200 °C"
+          ],
+          "correctIndex": 0,
+          "explanation": "Acetanilide melts near 114 °C. 135–137 °C is aspirin.",
+          "id": "chm113-acet-04",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The acetanilide mixture is poured into about",
+          "options": [
+            "20 mL of ethanol",
+            "1 mL of acid",
+            "200 mL of water",
+            "2 L of oil"
+          ],
+          "correctIndex": 2,
+          "explanation": "Water hydrolyses the anhydride and precipitates the product.",
+          "id": "chm113-acet-05",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Which technique distinguishes mono-acetyl from diacetyl derivatives?",
+          "options": [
+            "Mixed melting point with authentic acetanilide, or IR/NMR",
+            "Filtration",
+            "Titration with NaOH only",
+            "Weighing"
+          ],
+          "correctIndex": 0,
+          "explanation": "These show the identity and the presence of N–H in the mono-acetyl compound.",
+          "id": "chm113-acet-06",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The functional group in aspirin that comes from the reaction of the phenolic –OH is",
+          "options": [
+            "An amide",
+            "An aldehyde",
+            "An ether",
+            "An ester"
+          ],
+          "correctIndex": 3,
+          "explanation": "Acylation of a phenol gives an ester.",
+          "id": "chm113-acet-07",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "What mass of salicylic acid is used in Expt 9?",
+          "options": [
+            "97 g",
+            "9.7 g",
+            "0.97 g",
+            "19.4 g"
+          ],
+          "correctIndex": 1,
+          "explanation": "The manual uses 9.7 g.",
+          "id": "chm113-acet-08",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The reaction temperature for aspirin preparation is",
+          "options": [
+            "0 °C",
+            "100 °C reflux for 10 hours",
+            "Room temperature only",
+            "About 60 °C"
+          ],
+          "correctIndex": 3,
+          "explanation": "Gentle warming speeds up the reaction without decomposing the aspirin.",
+          "id": "chm113-acet-09",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The melting point of aspirin is",
+          "options": [
+            "113–114 °C",
+            "135–137 °C (decomposes)",
+            "60 °C",
+            "200 °C sharp"
+          ],
+          "correctIndex": 1,
+          "explanation": "Aspirin melts with decomposition around 135–137 °C.",
+          "id": "chm113-acet-10",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Which reagent confirms free salicylic acid in an aspirin sample?",
+          "options": [
+            "5% FeCl₃ solution",
+            "Silver nitrate",
+            "Phenolphthalein",
+            "Iodine only"
+          ],
+          "correctIndex": 0,
+          "explanation": "Salicylic acid is a phenol and gives a purple complex with Fe³⁺.",
+          "id": "chm113-acet-11",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The by-product when ethanoic anhydride acylates aniline or salicylic acid is",
+          "options": [
+            "Water",
+            "Hydrogen",
+            "Ethanoic acid",
+            "Carbon dioxide"
+          ],
+          "correctIndex": 2,
+          "explanation": "One ethanoyl group is transferred; the other becomes ethanoic acid.",
+          "id": "chm113-acet-12",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Compared with acetyl chloride, ethanoic anhydride is",
+          "options": [
+            "More corrosive",
+            "Safer and less fuming",
+            "A gas",
+            "More expensive and explosive"
+          ],
+          "correctIndex": 1,
+          "explanation": "Acetyl chloride fumes in moist air and releases HCl.",
+          "id": "chm113-acet-13",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Percent yield is calculated using the",
+          "options": [
+            "Solvent",
+            "Catalyst",
+            "Excess reagent",
+            "Limiting reagent"
+          ],
+          "correctIndex": 3,
+          "explanation": "The limiting reagent sets the theoretical yield.",
+          "id": "chm113-acet-14",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        }
+      ]
+    },
+    {
+      "id": "functional-group-tests",
+      "questions": [
+        {
+          "prompt": "2,4-Dinitrophenylhydrazine gives a precipitate with",
+          "options": [
+            "Alcohols",
+            "Ethers",
+            "Alkanes",
+            "Aldehydes and ketones"
+          ],
+          "correctIndex": 3,
+          "explanation": "The C=O group condenses with 2,4-DNP to give a coloured hydrazone.",
+          "id": "chm113-func-01",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The colour of a positive 2,4-DNP result is",
+          "options": [
+            "Blue",
+            "Yellow, orange or red",
+            "Colourless",
+            "Green"
+          ],
+          "correctIndex": 1,
+          "explanation": "The hydrazone precipitate is yellow to red.",
+          "id": "chm113-func-02",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "A positive Tollens' test is",
+          "options": [
+            "A silver mirror",
+            "A blue solution",
+            "A white precipitate of CuI",
+            "A red-violet colour"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ag⁺ is reduced to silver by the aldehyde.",
+          "id": "chm113-func-03",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Which compound gives a silver mirror with Tollens' reagent?",
+          "options": [
+            "Propanone",
+            "3-Pentanone",
+            "Ethanal",
+            "Ethoxyethane"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ethanal is an aldehyde. Propanone and 3-pentanone are ketones and ethoxyethane is an ether.",
+          "id": "chm113-func-04",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "A positive Benedict's test gives",
+          "options": [
+            "A silver mirror",
+            "A brick-red or orange precipitate",
+            "A purple solution",
+            "Fizzing"
+          ],
+          "correctIndex": 1,
+          "explanation": "Cu²⁺ is reduced to copper(I) oxide.",
+          "id": "chm113-func-05",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The iodoform product is",
+          "options": [
+            "CH₃I, a gas",
+            "CH₂I₂, a liquid",
+            "I₂ crystals",
+            "CHI₃, a pale yellow solid with m.p. 119 °C"
+          ],
+          "correctIndex": 3,
+          "explanation": "Triiodomethane is the yellow precipitate of the haloform test.",
+          "id": "chm113-func-06",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Which alcohol does not give the iodoform test?",
+          "options": [
+            "Ethanol",
+            "Propan-2-ol",
+            "Methanol",
+            "Butan-2-ol"
+          ],
+          "correctIndex": 2,
+          "explanation": "Methanol has no CH₃CH(OH)– group.",
+          "id": "chm113-func-07",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The iodoform mechanism involves",
+          "options": [
+            "Three alpha-halogenations in base, then cleavage to RCOO⁻ and CHI₃",
+            "Free radical chlorination",
+            "Elimination of water",
+            "Nitration"
+          ],
+          "correctIndex": 0,
+          "explanation": "After the CI₃ group forms, hydroxide cleaves the C–C bond.",
+          "id": "chm113-func-08",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Sodium metal added to an alcohol gives",
+          "options": [
+            "Oxygen",
+            "Carbon dioxide",
+            "Hydrogen gas",
+            "Chlorine"
+          ],
+          "correctIndex": 2,
+          "explanation": "2ROH + 2Na → 2RONa + H₂.",
+          "id": "chm113-func-09",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Chromium trioxide in H₂SO₄ turns blue-green with",
+          "options": [
+            "Primary and secondary alcohols",
+            "Tertiary alcohols",
+            "Alkanes",
+            "Ethers"
+          ],
+          "correctIndex": 0,
+          "explanation": "1° and 2° alcohols are oxidised, reducing Cr(VI) to Cr(III).",
+          "id": "chm113-func-10",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "In the Lucas test, which alcohol reacts slowest?",
+          "options": [
+            "Secondary",
+            "Tertiary",
+            "All react at the same rate",
+            "Primary"
+          ],
+          "correctIndex": 3,
+          "explanation": "Primary carbocations are the least stable.",
+          "id": "chm113-func-11",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "In the Lucas test, a secondary alcohol typically becomes cloudy in",
+          "options": [
+            "Instantly",
+            "2–5 minutes",
+            "24 hours",
+            "It never does"
+          ],
+          "correctIndex": 1,
+          "explanation": "Secondary alcohols give turbidity after a few minutes.",
+          "id": "chm113-func-12",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Which reagent turns from purple to brown MnO₂ with an alkene?",
+          "options": [
+            "Bromine water",
+            "FeCl₃",
+            "NaHCO₃",
+            "Cold dilute KMnO₄"
+          ],
+          "correctIndex": 3,
+          "explanation": "The alkene is oxidised to a diol while MnO₄⁻ is reduced to MnO₂.",
+          "id": "chm113-func-13",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Decolourisation of bromine with no HBr fumes shows",
+          "options": [
+            "An alkane",
+            "An alkene (addition, not substitution)",
+            "A benzene ring",
+            "An acid"
+          ],
+          "correctIndex": 1,
+          "explanation": "Substitution would release HBr.",
+          "id": "chm113-func-14",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Which reagent confirms a phenol?",
+          "options": [
+            "Neutral FeCl₃",
+            "Lucas reagent",
+            "Tollens' reagent",
+            "Iodoform reagent"
+          ],
+          "correctIndex": 0,
+          "explanation": "Phenols give a coloured complex with Fe³⁺.",
+          "id": "chm113-func-15",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Which carbonyl compound would 2,4-DNP identify but Tollens' would not?",
+          "options": [
+            "Ethanal",
+            "Methanal",
+            "A ketone such as 3-pentanone",
+            "Propanal"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ketones form hydrazones but do not reduce Tollens' reagent.",
+          "id": "chm113-func-16",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        }
+      ]
+    },
+    {
+      "id": "exam-revision-sheet",
+      "questions": [
+        {
+          "prompt": "Which pair of numbers belongs to aspirin?",
+          "options": [
+            "m.p. 113–114 °C and reflux 30 min",
+            "m.p. 119 °C and 10 g",
+            "m.p. 135–137 °C and 60 °C reaction",
+            "m.p. 25 °C and 0 °C"
+          ],
+          "correctIndex": 2,
+          "explanation": "Aspirin melts at 135–137 °C and is made at 60 °C.",
+          "id": "chm113-exam-01",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "An unknown liquid forms a precipitate with 2,4-DNP and gives a silver mirror. It is",
+          "options": [
+            "An aldehyde",
+            "A ketone",
+            "An ether",
+            "An alcohol"
+          ],
+          "correctIndex": 0,
+          "explanation": "Positive 2,4-DNP means a carbonyl. The silver mirror means an aldehyde.",
+          "id": "chm113-exam-02",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Which reagent decolourises rapidly without giving HBr fumes?",
+          "options": [
+            "Bromine with an alkane",
+            "Bromine with benzene",
+            "Bromine in CCl₄ with an alkene",
+            "Bromine with an alcohol"
+          ],
+          "correctIndex": 2,
+          "explanation": "Addition to a double bond gives no HBr. Substitution gives HBr fumes.",
+          "id": "chm113-exam-03",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The mixed melting point of an unknown with authentic acetanilide is 90–105 °C. The unknown is",
+          "options": [
+            "A different compound",
+            "Acetanilide",
+            "Aspirin",
+            "Benzoic acid"
+          ],
+          "correctIndex": 0,
+          "explanation": "Depression and broadening show it is not acetanilide.",
+          "id": "chm113-exam-04",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "A student collects 57 g of ester from a limiting reagent that should give 73 g. The percent yield is",
+          "options": [
+            "57%",
+            "128%",
+            "73%",
+            "78.1%"
+          ],
+          "correctIndex": 3,
+          "explanation": "57 ÷ 73 × 100 = 78.1%.",
+          "id": "chm113-exam-05",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "For safety, concentrated acid is diluted by",
+          "options": [
+            "Adding water to acid",
+            "Adding acid to water with stirring",
+            "Heating the acid first",
+            "Pouring both together"
+          ],
+          "correctIndex": 1,
+          "explanation": "This keeps the heat spread through a large volume of water.",
+          "id": "chm113-exam-06",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "A solution gives a deep red-violet colour in the hydroxamic acid test. It contains",
+          "options": [
+            "A ketone",
+            "A phenol only",
+            "An alcohol",
+            "An ester"
+          ],
+          "correctIndex": 3,
+          "explanation": "Hydroxamic acid formed from the ester complexes with Fe³⁺.",
+          "id": "chm113-exam-07",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Which cooling water direction is correct in a condenser?",
+          "options": [
+            "In at the top, out at the bottom",
+            "In at the bottom, out at the top",
+            "Either way",
+            "No water is used"
+          ],
+          "correctIndex": 1,
+          "explanation": "This keeps the jacket full.",
+          "id": "chm113-exam-08",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Which reagent is added as a catalyst in the aspirin preparation?",
+          "options": [
+            "Concentrated sulphuric acid",
+            "Zinc dust",
+            "Sodium hydroxide",
+            "Charcoal"
+          ],
+          "correctIndex": 0,
+          "explanation": "A few drops of conc. H₂SO₄ activate the anhydride.",
+          "id": "chm113-exam-09",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Which step removes coloured impurities in recrystallisation?",
+          "options": [
+            "Washing with cold solvent",
+            "Vacuum drying",
+            "Boiling with charcoal then filtering hot",
+            "Scratching the flask"
+          ],
+          "correctIndex": 2,
+          "explanation": "Charcoal adsorbs colour and is filtered off hot.",
+          "id": "chm113-exam-10",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        }
+      ]
+    }
+  ]
+}

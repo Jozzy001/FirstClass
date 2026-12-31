@@ -1,0 +1,14 @@
+{
+  // Alma Online on Cloudflare Workers. Cloudflare serves the app from dist/ and passes /api/... on to the server
+  // functions that stay on Vercel (see public/_worker.js). Change API_ORIGIN if your Vercel address is different.
+  "name": "alma-online",
+  "main": "public/_worker.js",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    "API_ORIGIN": "https://almaonline.vercel.app"
+  }
+}

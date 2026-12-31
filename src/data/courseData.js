@@ -99,7 +99,9 @@ const META = {
     code: 'CHM101',
     title: 'General Chemistry I',
     faculty: 'Sciences',
-    creditUnits: 2
+    creditUnits: 2,
+    // The CHM101 files also hold the CHM122 volumetric practical topic, so CHM101 lists its own topics explicitly.
+    topics: ['mole-stoichiometry', 'gas-laws', 'atomic-structure', 'chemical-bonding', 'periodic-trends', 'group-chemistry', 'nuclear-chemistry', 'acids-bases', 'colligative-properties', 'chemical-equilibrium', 'redox-electrochemistry']
   },
   // UNIBEN General Chemistry I and II share the CHM101 content (Jozzy's General Chemistry Study Guide and
   // the CHM101 past-question bank), split by semester following the guide's chapter tags.
@@ -119,7 +121,7 @@ const META = {
     // here; confirm against the student's department handbook before CGPA is relied on.
     creditUnits: 3,
     contentFrom: 'CHM101',
-    topics: ['redox-electrochemistry', 'acids-bases', 'colligative-properties', 'chemical-equilibrium', 'nuclear-chemistry']
+    topics: ['redox-electrochemistry', 'acids-bases', 'colligative-properties', 'chemical-equilibrium', 'nuclear-chemistry', 'volumetric-analysis-practical']
   },
   // CHM102 here is Organic Chemistry (Life Sciences, Engineering and Industrial Physics, 2 units). It has its own
   // content. The General Chemistry II topics (redox, acids and bases, colligative properties, equilibrium, nuclear
@@ -129,6 +131,14 @@ const META = {
     title: 'Organic Chemistry',
     faculty: 'Sciences',
     creditUnits: 2, // UNIBEN Kofa portal and Industrial Physics outline
+  },
+  // CHM113 organic chemistry practical (Chemistry department). Content: Jozzy's Practical Chemistry Study Guide.
+  // Title and units are provisional: confirm against the department handbook.
+  CHM113: {
+    code: 'CHM113',
+    title: 'Organic Chemistry Practical',
+    faculty: 'Sciences',
+    creditUnits: 1
   },
   CHM107: {
     code: 'CHM107',

@@ -14,6 +14,7 @@ export default function SignUp() {
   if (fromLink) rememberLinkCode(fromLink)
   const [refCode, setRefCode] = useState(() => tidyCode(fromLink) || linkCode())
   const [refState, setRefState] = useState('empty')
+  const [showRef, setShowRef] = useState(() => !!(tidyCode(fromLink) || linkCode()))
   const [form, setForm] = useState({ username: '', phoneNumber: '', email: '', password: '' })
   const [error, setError] = useState(null)
   const [loading, setLoading] = useState(false)
@@ -47,14 +48,20 @@ export default function SignUp() {
 
   return (
     <div className="min-h-[100dvh] flex items-center justify-center bg-paper px-6 py-16">
-      <div className="w-full max-w-[420px] bg-white border border-line rounded-lg p-8">
+      <div className="w-full max-w-[420px] bg-white border border-line rounded-2xl p-7 sm:p-8 shadow-[0_12px_32px_-18px_rgba(20,30,60,0.25)]">
         <div className="font-mono text-xs tracking-wider text-flame uppercase mb-3 font-medium">
           Create account
         </div>
         <h1 className="font-display text-2xl font-semibold mb-6">Start free with Alma Online</h1>
 
         <form onSubmit={handleSubmit} className="space-y-4">
-          <ReferralBox value={refCode} onChange={setRefCode} onStatus={setRefState} compact />
+          {showRef ? (
+            <ReferralBox value={refCode} onChange={setRefCode} onStatus={setRefState} compact />
+          ) : (
+            <button type="button" onClick={() => setShowRef(true)} className="press text-[13px] font-medium text-cobalt py-1.5 -my-1" data-testid="referral-toggle">
+              🎁 Did a promoter send you? Add their code
+            </button>
+          )}
           <Field label="Username" value={form.username} onChange={update('username')} required />
           <Field
             label="Phone number"

@@ -6,6 +6,65 @@
       "intro": "This topic tells the story of computing, from the abacus and the early calculating machines to the five generations of computers. You will learn who invented what, and what technology marks each generation.",
       "sections": [
         {
+          "id": "what-is",
+          "title": "What a computer is and what it does",
+          "body": [
+            "A **computer** is a programmable electronic machine that **accepts data (input), stores it, processes it by following a set of instructions (a program), and produces meaningful output.**",
+            "**Data** means raw, unprocessed facts: numbers, letters, readings. **Information** is data that has been processed and organised so it means something and helps a decision. 25, 18 and 31 are data. 'The class average is 24.7' is information.",
+            "The **four core functions** are: **accepting** data, **storing** it (in memory, measured in bytes), **processing** it (arithmetic and logic: comparing and sorting) and **producing information** (output).",
+            "**Stored-program concept:** the instructions are kept in memory alongside the data. The machine can then run a program automatically, instead of being rewired for every new job. This idea is the heart of every modern computer.",
+            "**Characteristics of a computer.** **Speed**, measured in **hertz (Hz)**: cycles per second, scaling to kHz, MHz and GHz. **Word length**: the number of bits processed at once (16-bit, 32-bit, 64-bit); a longer word means more processing power. **Storage and retrieval** of huge amounts of data. **Accuracy**, with the warning **GIGO: Garbage In, Garbage Out.** **Flexibility** (the same machine can run many programs), **automation**, and **diligence**: it never gets tired or bored.",
+            "**Limitations, and a common exam trap.** A computer has **no brain, feelings or judgement of its own**. It cannot solve a problem nobody has told it how to solve. It also has costs: equipment is expensive, hardware and software become obsolete quickly, and many people still lack computer skills."
+          ],
+          "keyPoints": [
+            "Data = raw facts. Information = processed data with meaning.",
+            "Four functions: accept, store, process, produce information.",
+            "Stored-program concept: instructions kept in memory with the data.",
+            "Speed is measured in hertz; word length is the number of bits processed at once.",
+            "GIGO: wrong input gives wrong output. Computers do not think for themselves."
+          ],
+          "figure": {
+            "file": "cos101-input-process-output.png",
+            "alt": "A flow diagram: input on the left goes to a central processing box, which sends information to output on the right. A storage box below exchanges data with the processing box. A note says GIGO: garbage in, garbage out.",
+            "caption": "Input, process, store and output"
+          },
+          "exercises": [
+            {
+              "prompt": "Processed data that has meaning is called",
+              "options": [
+                "data",
+                "a program",
+                "information",
+                "a byte"
+              ],
+              "correctIndex": 2,
+              "explanation": "Raw facts are data. Once they are processed and organised, they become information."
+            },
+            {
+              "prompt": "The computer speed unit hertz (Hz) measures",
+              "options": [
+                "cycles per second",
+                "bits per word",
+                "bytes stored",
+                "pages printed"
+              ],
+              "correctIndex": 0,
+              "explanation": "One hertz is one cycle per second. Processor speed is quoted in MHz or GHz."
+            },
+            {
+              "prompt": "GIGO stands for",
+              "options": [
+                "Graphics In, Graphics Out",
+                "General Input, General Output",
+                "Great In, Great Out",
+                "Garbage In, Garbage Out"
+              ],
+              "correctIndex": 3,
+              "explanation": "If the input or the logic is flawed, the output is flawed, because the computer only follows its instructions."
+            }
+          ]
+        },
+        {
           "id": "early",
           "title": "Early calculating devices",
           "body": [
@@ -98,6 +157,65 @@
               ],
               "correctIndex": 1,
               "explanation": "The abacus can match a person with a calculator."
+            }
+          ]
+        },
+        {
+          "id": "timeline",
+          "title": "The timeline: who invented what, and when",
+          "body": [
+            "Examiners love matching **machine to inventor to date.** Learn this table.",
+            "**1617: Napier's bones** (John Napier), rods that turn multiplication into addition. **1642: Pascaline** (Blaise Pascal), a gear-driven adder with an odometer-like carry. **1670s: Stepped Reckoner** (Gottfried Wilhelm Leibniz), a four-function calculator; Leibniz also argued for **binary** arithmetic. A **calculating clock** by **Wilhelm Schickard** (1623) came earlier still.",
+            "**1801: Jacquard loom** (Joseph-Marie Jacquard), the first widely used machine controlled by **punched cards**. **1822 onwards: Difference Engine and Analytical Engine** (Charles Babbage). The Analytical Engine had a **Store** (memory), a **Mill** (processor) and conditional branching. **Ada Lovelace** wrote the notes that are called the **first computer program**.",
+            "**1890: census tabulator** (Herman Hollerith), a punched-card machine; his company became part of **IBM**. **1944: Harvard Mark I** (Harvard and IBM), an **electromechanical** computer built from relays and switches.",
+            "**Electronic machines.** The **ABC computer** (J. V. **Atanasoff** and Clifford **Berry**) used binary arithmetic and capacitor storage. **Colossus** (British codebreakers, WWII) was special-purpose. **Konrad Zuse's Z3** (1941) was an early programmable binary machine. **ENIAC** (Mauchly and Eckert, mid-1940s) used about **18,000 vacuum tubes** and was all-electronic. **EDVAC** introduced the **stored-program** design. **UNIVAC** (1950s) was the first major **commercial** computer.",
+            "**1971: Intel 4004**, the first commercial **microprocessor**: a whole CPU on one chip with about **2,300 transistors**. It started the fourth generation and the personal computer."
+          ],
+          "keyPoints": [
+            "Napier 1617, Pascal 1642, Leibniz 1670s, Jacquard 1801, Babbage 1822+, Hollerith 1890.",
+            "Babbage: Difference Engine and Analytical Engine (Store + Mill). Ada Lovelace: first programmer.",
+            "ENIAC: about 18,000 vacuum tubes. EDVAC: stored program. UNIVAC: first commercial.",
+            "Intel 4004 (1971): first microprocessor, about 2,300 transistors.",
+            "Harvard Mark I is electromechanical, not electronic."
+          ],
+          "figure": {
+            "file": "cos101-timeline.png",
+            "alt": "A timeline from 1617 to 1971 with eleven milestones: Napier 1617, Pascal 1642, Leibniz 1670s, Jacquard 1801, Babbage 1822, Hollerith 1890, Atanasoff and Berry ABC 1937 to 42, Harvard Mark I 1944, ENIAC 1945, UNIVAC 1950s and Intel 4004 in 1971. The first six are shown as the mechanical age and the rest as the electronic age.",
+            "caption": "Machines, inventors and dates"
+          },
+          "exercises": [
+            {
+              "prompt": "The Stepped Reckoner was invented by",
+              "options": [
+                "Blaise Pascal",
+                "Gottfried Wilhelm Leibniz",
+                "John Napier",
+                "Herman Hollerith"
+              ],
+              "correctIndex": 1,
+              "explanation": "Leibniz built it. It could add, subtract, multiply and divide."
+            },
+            {
+              "prompt": "Which machine used punched cards to tabulate the 1890 US census?",
+              "options": [
+                "The Pascaline",
+                "Hollerith's census tabulator",
+                "The Difference Engine",
+                "ENIAC"
+              ],
+              "correctIndex": 1,
+              "explanation": "Herman Hollerith's machine later led to the company that became IBM."
+            },
+            {
+              "prompt": "Which computer introduced the stored-program design?",
+              "options": [
+                "Harvard Mark I",
+                "Napier's bones",
+                "Jacquard loom",
+                "EDVAC"
+              ],
+              "correctIndex": 3,
+              "explanation": "EDVAC stored its instructions in memory with the data. ENIAC had to be rewired for each task."
             }
           ]
         },
@@ -217,7 +335,12 @@
               "correctIndex": 1,
               "explanation": "FLOW-MATIC led later to COBOL."
             }
-          ]
+          ],
+          "figure": {
+            "file": "cos101-generations.png",
+            "alt": "Five cards for the five computer generations. First: 1940 to 1956, vacuum tubes, machine language, ENIAC and UNIVAC. Second: 1956 to 1963, transistors, assembly, FORTRAN and COBOL. Third: 1964 to 1971, integrated circuits, high-level languages and operating systems. Fourth: 1971 to now, microprocessors, GUIs and networks. Fifth: present and future, AI and parallel processing.",
+            "caption": "The five generations at a glance"
+          }
         }
       ]
     },
@@ -563,6 +686,175 @@
               "explanation": "0001 0000 0101 0110 regrouped in threes gives 10126."
             }
           ]
+        },
+        {
+          "id": "conversion-summary",
+          "title": "Conversions at a glance, with worked checks",
+          "body": [
+            "There are only **three methods** to learn. **(1) Any base to decimal:** multiply each digit by its place value and add. **1A in hex = 1 × 16 + 10 × 1 = 26.** **(2) Decimal to another base:** divide repeatedly by the base and read the **remainders from the bottom up.** **(3) Binary to octal or hex:** group the bits, **3 bits for octal and 4 bits for hex**, starting from the point.",
+            "**Check 1.** Convert **156** to binary, octal and hex. 156 = 128 + 16 + 8 + 4, so binary is **10011100.** Group in 3s from the right: 010 011 100 gives **234** in octal. Group in 4s: 1001 1100 gives **9C** in hex.",
+            "**Check 2.** Add **101101₂ + 011110₂.** That is 45 + 30 = 75, and 75 in binary is **1001011.** The answer needs 7 bits, so a 6-bit register produces a **carry out** (overflow).",
+            "**Binary addition rules:** 0 + 0 = 0, 0 + 1 = 1, 1 + 1 = **0 carry 1**, 1 + 1 + 1 = **1 carry 1.**",
+            "**Capacity units.** In computing, 1 KB = 2¹⁰ = **1,024 bytes**, 1 MB = 2²⁰ bytes, 1 GB = 2³⁰ bytes, 1 TB = 2⁴⁰ bytes. Storage makers often use powers of 10 instead (1 KB = 1,000 bytes), which is why a drive shows less space than advertised. Remember: **nibble = 4 bits, byte = 8 bits, word = the CPU's natural unit.**"
+          ],
+          "keyPoints": [
+            "Divide by the base, read remainders upwards.",
+            "Octal = groups of 3 bits. Hex = groups of 4 bits.",
+            "156 = 10011100₂ = 234₈ = 9C₁₆.",
+            "1 + 1 = 10 in binary (0 carry 1).",
+            "Nibble = 4 bits; byte = 8 bits."
+          ],
+          "figure": {
+            "file": "cos101-conversions.png",
+            "alt": "Two worked conversions. On the left, 25 is divided by 2 repeatedly with remainders 1, 0, 0, 1, 1, read upwards to give 11001. On the right, the binary number 11010110 is grouped in fours to give hex D6 and in threes to give octal 326.",
+            "caption": "Division method and bit-grouping method"
+          },
+          "exercises": [
+            {
+              "prompt": "Convert 156 (decimal) to hexadecimal.",
+              "options": [
+                "9C",
+                "9A",
+                "A9",
+                "C9"
+              ],
+              "correctIndex": 0,
+              "explanation": "156 = 10011100 in binary. Groups of four: 1001 = 9 and 1100 = C, so 9C."
+            },
+            {
+              "prompt": "A nibble is",
+              "options": [
+                "8 bits",
+                "2 bits",
+                "4 bits",
+                "16 bits"
+              ],
+              "correctIndex": 2,
+              "explanation": "A nibble is half a byte: four bits, one hexadecimal digit."
+            },
+            {
+              "prompt": "What is 1101₂ + 0111₂ ?",
+              "options": [
+                "10010₂",
+                "11000₂",
+                "10100₂",
+                "1100₂"
+              ],
+              "correctIndex": 2,
+              "explanation": "13 + 7 = 20, and 20 in binary is 10100."
+            }
+          ]
+        },
+        {
+          "id": "negative",
+          "title": "Negative numbers and two’s complement",
+          "body": [
+            "A computer has no minus sign. It stores a negative number with a pattern of bits. There are three ways, and **only one is used today.**",
+            "**Sign-magnitude:** the first bit is the sign (0 = positive, 1 = negative). So +5 = 00000101 and −5 = 10000101. It has **two zeros** (+0 and −0).",
+            "**One's complement:** flip every bit. −5 = 11111010. It also has **two zeros.**",
+            "**Two's complement (the standard):** flip every bit, then **add 1.** −5 = 11111011. It has **one zero**, and subtraction becomes addition: **A − B = A + (−B).**",
+            "**Worked example: −38 in 8 bits.** 38 = 00100110. Flip: 11011001. Add 1: **11011010.**",
+            "**Range.** With n bits, two's complement covers **−2ⁿ⁻¹ to 2ⁿ⁻¹ − 1.** For 8 bits that is **−128 to +127.**",
+            "**Overflow trap.** Overflow happens when you add two numbers of the **same sign** and the answer has the **opposite sign** (two positives giving a negative, for example). Adding numbers of different signs can never overflow."
+          ],
+          "keyPoints": [
+            "Two's complement: flip the bits, add 1.",
+            "−5 = 11111011 and −38 = 11011010 (8 bits).",
+            "n-bit range: −2^(n−1) to 2^(n−1) − 1; 8 bits: −128 to +127.",
+            "Sign-magnitude and one's complement both have two zeros.",
+            "Overflow: same-sign inputs, opposite-sign result."
+          ],
+          "figure": {
+            "file": "cos101-twos-complement.png",
+            "alt": "Steps for finding minus 5 in 8 bits: start with 00000101, flip all bits to 11111010, then add 1 to get 11111011. A table compares sign-magnitude, one's complement and two's complement, and notes the range minus 128 to 127 and the overflow rule.",
+            "caption": "Finding −5 in two’s complement"
+          },
+          "exercises": [
+            {
+              "prompt": "The 8-bit two's complement of −38 is",
+              "options": [
+                "11011010",
+                "11011001",
+                "00100110",
+                "10100110"
+              ],
+              "correctIndex": 0,
+              "explanation": "38 = 00100110. Flip: 11011001. Add 1: 11011010."
+            },
+            {
+              "prompt": "The range of an 8-bit two's complement integer is",
+              "options": [
+                "−127 to +127",
+                "0 to 255",
+                "−256 to +255",
+                "−128 to +127"
+              ],
+              "correctIndex": 3,
+              "explanation": "The range is −2⁷ to 2⁷ − 1."
+            },
+            {
+              "prompt": "Which representation has only one zero?",
+              "options": [
+                "Sign-magnitude",
+                "Two's complement",
+                "One's complement",
+                "All of them"
+              ],
+              "correctIndex": 1,
+              "explanation": "Sign-magnitude and one's complement both have +0 and −0."
+            }
+          ]
+        },
+        {
+          "id": "codes",
+          "title": "BCD, ASCII, Unicode and floating point",
+          "body": [
+            "**BCD (binary-coded decimal)** stores each decimal digit separately in 4 bits. 49 becomes **0100 1001.** Pure binary needs only 6 bits for 49 (110001), so **BCD wastes space**, but it makes decimal digits easy to display.",
+            "**ASCII** gives every character a number. It is a **7-bit code with 128 characters**, usually stored in one 8-bit byte. Three values to remember: **'0' = 48**, **'A' = 65**, **'a' = 97.** A capital and its small letter differ by **32.**",
+            "**Unicode** (UTF-8, UTF-16) uses one or more bytes per character and covers the world's scripts, symbols and emoji, far beyond ASCII.",
+            "**Floating point** stores a number as **± significand (mantissa) × base^exponent.** It gives a huge range, but it can only approximate some values, so **rounding errors** appear (this is why 0.1 + 0.2 may not equal exactly 0.3 on a computer)."
+          ],
+          "keyPoints": [
+            "BCD: one decimal digit = 4 bits.",
+            "ASCII: 7 bits, 128 characters; 'A' = 65, 'a' = 97, '0' = 48.",
+            "Unicode: multi-byte, all world scripts.",
+            "Floating point: mantissa × base^exponent; rounding errors possible."
+          ],
+          "exercises": [
+            {
+              "prompt": "How many bits does ASCII use for one character (standard form)?",
+              "options": [
+                "4",
+                "7",
+                "16",
+                "32"
+              ],
+              "correctIndex": 1,
+              "explanation": "Standard ASCII is a 7-bit code with 128 characters, usually stored in an 8-bit byte."
+            },
+            {
+              "prompt": "The BCD code for the decimal number 49 is",
+              "options": [
+                "110001",
+                "0011 0001",
+                "1001 0100",
+                "0100 1001"
+              ],
+              "correctIndex": 3,
+              "explanation": "Each digit gets 4 bits: 4 = 0100 and 9 = 1001."
+            },
+            {
+              "prompt": "The ASCII value of capital 'A' is",
+              "options": [
+                "65",
+                "97",
+                "48",
+                "32"
+              ],
+              "correctIndex": 0,
+              "explanation": "'A' = 65, 'a' = 97 and '0' = 48."
+            }
+          ]
         }
       ],
       "keyFormula": "n bits give 2ⁿ values; octal digit = 3 bits; hex digit = 4 bits"
@@ -668,6 +960,62 @@
           ]
         },
         {
+          "id": "von-neumann",
+          "title": "Computer architecture: the Von Neumann model and the buses",
+          "body": [
+            "**Computer architecture** is the design and organisation of the parts of a computer and how they connect. The standard model is the **Von Neumann architecture:** a CPU, one memory that holds **both programs and data**, and input and output devices, joined by buses.",
+            "The **CPU** has a **control unit (CU)**, which fetches and decodes instructions and sends control signals, and an **arithmetic and logic unit (ALU)**, which does arithmetic (+ − × ÷) and logic (AND, OR, NOT, comparisons). It also holds **registers**: tiny, very fast storage places such as the **Program Counter (PC)**, the **Instruction Register (IR)**, the **Memory Address Register (MAR)** and the **Memory Data Register (MDR).**",
+            "A **bus** is a set of wires that carries signals. The **address bus** carries the memory address and is **one-way** (CPU to memory). The **data bus** carries the actual data or instruction and is **two-way.** The **control bus** carries timing and command signals such as read, write, clock and interrupt.",
+            "**The Von Neumann bottleneck:** because instructions and data share one path to memory, the CPU can wait for memory. **Registers and cache memory** reduce this waiting."
+          ],
+          "keyPoints": [
+            "CPU = control unit + ALU + registers.",
+            "Von Neumann: programs and data share one memory.",
+            "Address bus is one-way; data bus is two-way; control bus carries command signals.",
+            "MAR holds the address; MDR holds the data being transferred."
+          ],
+          "figure": {
+            "file": "cos101-von-neumann.png",
+            "alt": "A block diagram. The input unit feeds the CPU, which contains a control unit and an ALU with registers, and the CPU feeds the output unit. Below, the address bus, data bus and control bus run across the page, connecting the CPU to primary memory (RAM and ROM) and secondary storage.",
+            "caption": "CPU, memory, I/O and the three buses"
+          },
+          "exercises": [
+            {
+              "prompt": "Which bus is one-way, from the CPU to memory?",
+              "options": [
+                "Data bus",
+                "Control bus",
+                "Address bus",
+                "All buses"
+              ],
+              "correctIndex": 2,
+              "explanation": "The CPU sends the address it wants. Memory never sends addresses back."
+            },
+            {
+              "prompt": "In the Von Neumann architecture, instructions and data are",
+              "options": [
+                "stored in separate memories",
+                "kept only on the hard disk",
+                "stored in the same memory",
+                "kept only in the cache"
+              ],
+              "correctIndex": 2,
+              "explanation": "A single shared memory holding both is the defining feature."
+            },
+            {
+              "prompt": "The part of the CPU that carries out arithmetic and logic is the",
+              "options": [
+                "ALU",
+                "Control unit",
+                "MDR",
+                "Cache"
+              ],
+              "correctIndex": 0,
+              "explanation": "The ALU performs calculations and comparisons."
+            }
+          ]
+        },
+        {
           "id": "cpu",
           "title": "The CPU and the machine cycle",
           "body": [
@@ -747,7 +1095,12 @@
               "correctIndex": 1,
               "explanation": "Clock speed is in MHz or GHz."
             }
-          ]
+          ],
+          "figure": {
+            "file": "cos101-instruction-cycle.png",
+            "alt": "The instruction cycle as four boxes in a loop: fetch the instruction using the program counter, decode it, execute it in the ALU, and store the result. The loop repeats.",
+            "caption": "Fetch, decode, execute, store"
+          }
         },
         {
           "id": "memory",
@@ -827,6 +1180,99 @@
               "correctIndex": 0,
               "explanation": "Static RAM is faster than dynamic RAM."
             }
+          ],
+          "figure": {
+            "file": "cos101-memory-hierarchy.png",
+            "alt": "A pyramid of memory types. At the top are registers, then cache, then primary memory (RAM and ROM), then secondary storage. Speed and cost per byte rise towards the top, and capacity rises towards the bottom.",
+            "caption": "Memory hierarchy"
+          }
+        },
+        {
+          "id": "memory-types",
+          "title": "RAM, ROM, cache and storage: the exam differences",
+          "body": [
+            "**RAM (random-access memory)** is **volatile**: it loses its contents when power is cut. It holds the operating system, programs and data in use. **DRAM** (dynamic RAM) must be refreshed constantly and is dense and cheap, so it is used as main memory. **SRAM** (static RAM) needs no refresh, is faster and costlier, and is used for **cache.**",
+            "**ROM (read-only memory)** is **non-volatile** and holds start-up instructions (firmware). **PROM** can be programmed once. **EPROM** is erased with ultraviolet light. **EEPROM** and flash are erased electrically.",
+            "**Cache** (L1, L2, L3) sits between the CPU and RAM and keeps recently used items. It works because of **locality of reference:** programs tend to reuse the same data soon (temporal) and nearby data (spatial).",
+            "**Secondary storage** (hard disk, SSD, optical disc, tape) is **non-volatile**, slower and much cheaper per byte. It keeps files when the power is off."
+          ],
+          "keyPoints": [
+            "RAM = volatile, read/write. ROM = non-volatile, start-up instructions.",
+            "DRAM needs refresh (main memory); SRAM is faster (cache).",
+            "PROM once; EPROM by UV light; EEPROM electrically.",
+            "Cache works because of locality of reference."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which memory is non-volatile?",
+              "options": [
+                "RAM",
+                "Cache",
+                "Registers",
+                "ROM"
+              ],
+              "correctIndex": 3,
+              "explanation": "ROM keeps its contents without power."
+            },
+            {
+              "prompt": "Cache memory is usually built from",
+              "options": [
+                "DRAM",
+                "SRAM",
+                "tape",
+                "optical discs"
+              ],
+              "correctIndex": 1,
+              "explanation": "SRAM is fast and needs no refresh, which suits cache."
+            },
+            {
+              "prompt": "EPROM is erased using",
+              "options": [
+                "an electric pulse only",
+                "ultraviolet light",
+                "a magnet",
+                "a laser printer"
+              ],
+              "correctIndex": 1,
+              "explanation": "EPROM has a quartz window for UV erasing. EEPROM is erased electrically."
+            }
+          ]
+        },
+        {
+          "id": "ports",
+          "title": "Ports and cables: which one for what",
+          "body": [
+            "**USB:** peripherals, flash drives and charging. **HDMI:** digital **video and audio** together to a TV or monitor. **VGA:** older **analogue video.** **DVI:** digital (and sometimes analogue) video. **3.5 mm jack:** headphones, speakers and microphones.",
+            "**Ethernet (RJ-45):** wired network cable to a switch or router. **RJ-11:** the narrower **telephone or DSL modem** line. Remember: RJ-45 is **bigger** (8 pins) and RJ-11 is **smaller** (usually 4 or 6)."
+          ],
+          "keyPoints": [
+            "HDMI carries video and audio; VGA is analogue video.",
+            "RJ-45 = Ethernet LAN; RJ-11 = telephone line.",
+            "3.5 mm jack = audio."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which cable carries both digital video and audio?",
+              "options": [
+                "VGA",
+                "RJ-11",
+                "Serial",
+                "HDMI"
+              ],
+              "correctIndex": 3,
+              "explanation": "HDMI sends high-definition video and sound together."
+            },
+            {
+              "prompt": "An RJ-45 connector is used for",
+              "options": [
+                "Ethernet networking",
+                "telephone lines",
+                "headphones",
+                "charging"
+              ],
+              "correctIndex": 0,
+              "explanation": "RJ-45 has 8 pins and is the standard Ethernet LAN plug."
+            }
           ]
         }
       ]
@@ -902,7 +1348,12 @@
               "correctIndex": 1,
               "explanation": "It does a user's task."
             }
-          ]
+          ],
+          "figure": {
+            "file": "cos101-software-layers.png",
+            "alt": "Five stacked layers from top to bottom: end user, application software, system software, firmware (BIOS or UEFI) and hardware. Each layer works only with the one next to it.",
+            "caption": "The layers of a computer system"
+          }
         },
         {
           "id": "os",
@@ -1081,6 +1532,50 @@
               ],
               "correctIndex": 1,
               "explanation": "1GL is machine language."
+            }
+          ],
+          "figure": {
+            "file": "cos101-translators.png",
+            "alt": "Three rows. An assembler turns assembly language into machine code. A compiler turns high-level source code into executable code, translating the whole program first. An interpreter runs high-level code directly, one statement at a time.",
+            "caption": "Assembler, compiler and interpreter"
+          }
+        },
+        {
+          "id": "licensing",
+          "title": "Firmware, utilities and software licences",
+          "body": [
+            "**Firmware** is software stored permanently in a hardware chip, such as the **BIOS or UEFI.** It starts the computer, tests the hardware and loads the operating system. Application software never does this.",
+            "**Utility software** looks after the computer: file compression, **backup**, **disk defragmentation**, antivirus and firewall tools, and system monitors.",
+            "**Licensing.** **Proprietary (commercial):** closed source and paid for. **Open source:** the source code is open to inspect, change and share (Linux is the classic example). **Freeware:** free to use, usually closed source. **Shareware or trial:** free for a limited time or with limited features. Open source does **not** always mean free of conditions: licences such as GPL, MIT and Apache set rules."
+          ],
+          "keyPoints": [
+            "Firmware (BIOS/UEFI) starts the machine and loads the OS.",
+            "Utilities: backup, compression, defragmenter, antivirus.",
+            "Open source = source code available to read and change. Freeware = free to use.",
+            "Shareware = trial or limited version."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which software starts the computer and loads the operating system?",
+              "options": [
+                "A word processor",
+                "A spreadsheet",
+                "Firmware (BIOS or UEFI)",
+                "A web browser"
+              ],
+              "correctIndex": 2,
+              "explanation": "Firmware is stored in a chip and runs first when the power comes on."
+            },
+            {
+              "prompt": "Software whose source code anyone may study and modify is",
+              "options": [
+                "proprietary",
+                "shareware",
+                "open source",
+                "a utility"
+              ],
+              "correctIndex": 2,
+              "explanation": "Open-source licences allow viewing, changing and sharing of the source code."
             }
           ]
         }
@@ -1307,6 +1802,120 @@
               ],
               "correctIndex": 1,
               "explanation": "URLs contain symbols too."
+            }
+          ]
+        },
+        {
+          "id": "network-types",
+          "title": "Network types, topologies and devices",
+          "body": [
+            "A **network** links two or more computers so they can share data and resources such as printers and internet links. By size: **PAN** (a few metres, for example Bluetooth), **LAN** (a room, building or campus), **MAN** (a city) and **WAN** (countries or continents; the Internet is the biggest WAN).",
+            "**Topology** is the layout. **Star:** every node connects to a central switch; faults are easy to find, but the switch is a **single point of failure.** **Bus:** one shared backbone; cheap, but a backbone fault stops everything. **Ring:** a closed loop; orderly, but one break can stop it. **Mesh:** many redundant paths; very reliable, but expensive to cable.",
+            "**Devices.** **NIC** (network interface card): connects a host to the network. **Hub** (physical layer): repeats data to every port. **Switch** (data-link layer): sends frames only to the right port using **MAC addresses.** **Router** (network layer): joins different networks using **IP addresses.** **Bridge:** joins two segments. **Gateway:** connects dissimilar networks. **Repeater:** regenerates a weak signal. **Modem:** converts digital to analogue and back. **Firewall:** filters traffic.",
+            "**Intranet, extranet, Internet.** An **intranet** is a private network using Internet technology. An **extranet** extends an intranet to approved outsiders such as partners. The **Internet** is the public global network of networks."
+          ],
+          "keyPoints": [
+            "PAN < LAN < MAN < WAN by size.",
+            "Star: central switch; bus: one backbone; ring: loop; mesh: many paths.",
+            "Switch uses MAC addresses; router uses IP addresses; hub repeats to all ports.",
+            "Intranet = private; extranet = shared with partners; Internet = public."
+          ],
+          "figure": {
+            "file": "cos101-topologies.png",
+            "alt": "Four network layouts side by side: star with a central switch, bus along a single backbone, ring as a closed loop, and mesh with many direct links. Each has a short list of advantages and disadvantages.",
+            "caption": "Star, bus, ring and mesh topologies"
+          },
+          "exercises": [
+            {
+              "prompt": "The main weakness of a star topology is that",
+              "options": [
+                "the central switch is a single point of failure",
+                "one cable break stops the whole network",
+                "it needs the most cable",
+                "it cannot be expanded"
+              ],
+              "correctIndex": 0,
+              "explanation": "If the central device fails, every node loses connection."
+            },
+            {
+              "prompt": "Which device forwards data between different networks using IP addresses?",
+              "options": [
+                "Hub",
+                "Repeater",
+                "NIC",
+                "Router"
+              ],
+              "correctIndex": 3,
+              "explanation": "Routers work at the network layer and connect separate networks."
+            },
+            {
+              "prompt": "A private network that uses Internet technology is an",
+              "options": [
+                "extranet",
+                "intranet",
+                "ethernet",
+                "internet"
+              ],
+              "correctIndex": 1,
+              "explanation": "An intranet is internal to an organisation. An extranet extends it to approved outsiders."
+            }
+          ]
+        },
+        {
+          "id": "layers-addresses",
+          "title": "Layers, addresses and how data travels",
+          "body": [
+            "Networks are described by layers. The **OSI model** has **7 layers**, from top to bottom: **Application, Presentation, Session, Transport, Network, Data link, Physical.** (A memory aid, top to bottom: 'All People Seem To Need Data Processing.') The **TCP/IP model** has **4 layers:** Application, Transport, Internet and Network access.",
+            "**Transport layer:** **TCP** is **reliable** (it checks and resends lost data), good for downloads and web pages. **UDP** is **connectionless and fast** with no resending, good for live voice, video and games.",
+            "**Addresses.** A **MAC address** is a 48-bit hardware address used on the local network. An **IP address** is a logical address used to route across networks: **IPv4 is 32-bit** (dotted decimal such as 192.168.1.5) and **IPv6 is 128-bit.** **DNS** turns a name (example.edu) into an IP address. **ARP** turns an IP address into a MAC address. **DHCP** hands out IP addresses automatically. **NAT** lets many private addresses (192.168.x.x, 10.x.x.x) share one public address.",
+            "**Packet switching.** A message is cut into small **packets**, each routed separately and reassembled at the destination. **Bandwidth** is the maximum amount of data per second; **latency** is the delay for one packet to arrive.",
+            "**Protocols and acronyms to know.** HTTP/HTTPS (web, S = secure), FTP (file transfer), SMTP (sending email), DNS, DHCP, TCP/IP, UDP, URL (Uniform Resource Locator), VoIP (voice over IP). **Telnet** gives remote control; **broadcast** sends to all hosts."
+          ],
+          "keyPoints": [
+            "OSI has 7 layers; TCP/IP has 4.",
+            "TCP is reliable; UDP is fast and connectionless.",
+            "MAC = 48-bit hardware address; IPv4 = 32-bit; IPv6 = 128-bit.",
+            "DNS: name to IP. ARP: IP to MAC. DHCP: assigns IPs. NAT: shares one public IP.",
+            "Bandwidth = capacity; latency = delay."
+          ],
+          "figure": {
+            "file": "cos101-osi-tcpip.png",
+            "alt": "The seven OSI layers on the left (application, presentation, session, transport, network, data link, physical) matched to the four TCP/IP layers on the right (application, transport, internet, network access), with example protocols for each OSI layer.",
+            "caption": "OSI and TCP/IP layers"
+          },
+          "exercises": [
+            {
+              "prompt": "Which protocol is best for a live video call?",
+              "options": [
+                "TCP",
+                "UDP",
+                "FTP",
+                "SMTP"
+              ],
+              "correctIndex": 1,
+              "explanation": "UDP is fast and does not resend late packets, which suits live media."
+            },
+            {
+              "prompt": "What does DNS do?",
+              "options": [
+                "Assigns IP addresses automatically",
+                "Translates IP addresses into MAC addresses",
+                "Encrypts web traffic",
+                "Translates domain names into IP addresses"
+              ],
+              "correctIndex": 3,
+              "explanation": "DNS is the Internet's phone book. DHCP assigns addresses and ARP finds MAC addresses."
+            },
+            {
+              "prompt": "How many bits are in an IPv4 address?",
+              "options": [
+                "32",
+                "48",
+                "64",
+                "128"
+              ],
+              "correctIndex": 0,
+              "explanation": "IPv4 uses 32 bits. IPv6 uses 128 bits and a MAC address uses 48."
             }
           ]
         }
@@ -1749,7 +2358,12 @@
               "correctIndex": 3,
               "explanation": "A combined IF has multiple conditions in the decision symbol."
             }
-          ]
+          ],
+          "figure": {
+            "file": "cos101-flowchart-symbols.png",
+            "alt": "Six flowchart symbols: terminal (oval) for start or end, process (rectangle), input or output (parallelogram), decision (diamond), flowline (arrow) and connector (small circle).",
+            "caption": "Standard flowchart symbols"
+          }
         },
         {
           "id": "errors",
@@ -1863,6 +2477,381 @@
               ],
               "correctIndex": 0,
               "explanation": "It shows as the program runs."
+            }
+          ]
+        },
+        {
+          "id": "good-program",
+          "title": "Algorithms, trace tables and a good program",
+          "body": [
+            "An **algorithm** is a **finite, unambiguous, step-by-step** procedure that takes input and produces output. It is **independent of any programming language.** Every algorithm has a finite number of steps, a clear action in each, input and output.",
+            "**Pseudocode** is plain-English program logic (keywords such as INPUT, COMPUTE, PRINT, IF, ELSE, WHILE). It is easier to edit than a big flowchart. A **flowchart** shows the same logic with symbols. Flowcharts are clear to read, but they become cluttered for complex logic and are costly to redraw.",
+            "**Loops.** **WHILE** tests the condition **before** the body, so the body may never run. **REPEAT–UNTIL** tests **after** the body, so it always runs at least once. Every loop needs an **initial value, a condition and an update**, or it will run forever.",
+            "**Trace (dry-run) table.** Write the variables as columns and record their values after each step. To sum 1 to 4: Sum goes 0, 1, 3, 6, 10 as N goes 1, 2, 3, 4. This is how you find errors on paper.",
+            "**Top-down design** splits a big problem into smaller parts. **Bottom-up** builds small parts first and joins them.",
+            "**A good program** is correct, easy to understand, easy to maintain, efficient, reliable, flexible and portable. **Error types:** **syntax** (breaks the language rules, found when compiling), **runtime or execution** (for example dividing by zero), and **logic** (runs but gives wrong results, the hardest to find; for example writing * instead of +)."
+          ],
+          "keyPoints": [
+            "Algorithm: finite, unambiguous, language-independent.",
+            "WHILE tests first; REPEAT–UNTIL tests last (runs at least once).",
+            "Loops need initialise, test and update.",
+            "Syntax error: caught at compile time. Runtime error: during the run. Logic error: wrong answer, no warning."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which loop always runs its body at least once?",
+              "options": [
+                "WHILE",
+                "Neither",
+                "REPEAT–UNTIL",
+                "Both"
+              ],
+              "correctIndex": 2,
+              "explanation": "REPEAT–UNTIL tests the condition after the body."
+            },
+            {
+              "prompt": "A program runs without any error message but prints the wrong total. This is a",
+              "options": [
+                "syntax error",
+                "compiler error",
+                "logic error",
+                "hardware error"
+              ],
+              "correctIndex": 2,
+              "explanation": "The instructions are valid, but the logic is wrong. These are the hardest errors to find."
+            },
+            {
+              "prompt": "Which of these is NOT a characteristic of an algorithm?",
+              "options": [
+                "It depends on one specific programming language",
+                "It has a finite number of steps",
+                "Each step is clear",
+                "It produces output"
+              ],
+              "correctIndex": 0,
+              "explanation": "An algorithm is language-independent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "databases",
+      "intro": "This topic explains how data is organised in databases: tables, keys, normal forms, the main SQL commands and the four ACID properties of a transaction.",
+      "keyFormula": "Primary key = unique + never NULL; 1NF atomic values, 2NF no partial dependency, 3NF no transitive dependency; ACID = Atomicity, Consistency, Isolation, Durability",
+      "sections": [
+        {
+          "id": "dbms-basics",
+          "title": "Databases, DBMS and keys",
+          "body": [
+            "A **database** is an organised collection of data kept so it can be found, updated and queried quickly. A **DBMS (database management system)** is the software that creates, queries, updates and manages databases. Examples: **MySQL, PostgreSQL, Oracle, SQLite, SQL Server, MS Access.**",
+            "The **schema** is the blueprint of the database (tables, columns, rules). The **instance** is the actual data in it at a moment in time. **Data independence** means programs are protected from changes in how data is stored.",
+            "In a **relational database**, data lives in **tables (relations).** A **row** is a record (tuple). A **column** is a field (attribute).",
+            "**Keys.** A **candidate key** is a minimal set of columns that identifies each row uniquely. The **primary key** is the candidate key you choose; it must be **unique and never NULL.** A **foreign key** is a column that refers to the primary key of another table; it keeps the tables consistent (**referential integrity**). A **composite key** uses two or more columns together.",
+            "Other models: **hierarchical** and **network** (older, pointer-based), and **NoSQL** (document, key-value, graph; flexible and good for scale)."
+          ],
+          "keyPoints": [
+            "Database = organised data; DBMS = software that manages it.",
+            "Row = record; column = field.",
+            "Primary key: unique and not NULL. Foreign key: points to a primary key elsewhere.",
+            "Schema = structure; instance = current data."
+          ],
+          "figure": {
+            "file": "cos101-database-keys.png",
+            "alt": "Two tables. Students has StudentID as primary key, plus Name and Faculty. Enrolments has EnrolID as primary key, StudentID as a foreign key, and CourseID. An arrow shows each StudentID in Enrolments must match a StudentID in Students. Below are definitions of primary, foreign, candidate and composite keys.",
+            "caption": "Tables, primary keys and foreign keys"
+          },
+          "exercises": [
+            {
+              "prompt": "A column that refers to the primary key of another table is a",
+              "options": [
+                "candidate key",
+                "composite key",
+                "secondary key",
+                "foreign key"
+              ],
+              "correctIndex": 3,
+              "explanation": "A foreign key creates the link between two tables."
+            },
+            {
+              "prompt": "A primary key must be",
+              "options": [
+                "repeated in every row",
+                "unique and not NULL",
+                "a text value only",
+                "a foreign key"
+              ],
+              "correctIndex": 1,
+              "explanation": "It must identify each row uniquely, so it can never be missing."
+            },
+            {
+              "prompt": "Which of these is a DBMS?",
+              "options": [
+                "HTML",
+                "MySQL",
+                "Windows",
+                "Chrome"
+              ],
+              "correctIndex": 1,
+              "explanation": "MySQL is database software. The others are a markup language, an OS and a browser."
+            }
+          ]
+        },
+        {
+          "id": "normalisation-sql",
+          "title": "Normalisation and SQL",
+          "body": [
+            "**Normalisation** splits tables to remove repeated data and avoid **insertion, update and deletion anomalies.**",
+            "**1NF:** every cell holds a single (atomic) value, there are no repeating groups, and there is a primary key. **2NF:** in 1NF, and **no partial dependency** (a non-key column must not depend on only part of a composite key). **3NF:** in 2NF, and **no transitive dependency** (a non-key column must not depend on another non-key column).",
+            "**Worked example.** Table Enrolment(StudentID, CourseID, StudentName, Instructor) has the composite key (StudentID, CourseID). StudentName depends only on StudentID, and Instructor depends only on CourseID. Those are **partial dependencies**, so split it into Student(StudentID, StudentName), Course(CourseID, Instructor) and Enrolment(StudentID, CourseID).",
+            "**SQL command groups.** **DDL** (structure): CREATE, ALTER, DROP, TRUNCATE. **DML** (data): SELECT, INSERT, UPDATE, DELETE. **DCL** (permissions): GRANT, REVOKE. **TCL** (transactions): COMMIT, ROLLBACK, SAVEPOINT.",
+            "A query is written as SELECT columns FROM table WHERE condition GROUP BY column HAVING condition ORDER BY column. **WHERE filters rows before grouping. HAVING filters groups after grouping** (for example, only departments with an average above 60). **Joins** (INNER, LEFT, RIGHT, FULL) combine rows from related tables."
+          ],
+          "keyPoints": [
+            "1NF atomic values; 2NF no partial dependency; 3NF no transitive dependency.",
+            "DDL: CREATE, ALTER, DROP. DML: SELECT, INSERT, UPDATE, DELETE.",
+            "WHERE filters rows; HAVING filters groups.",
+            "CRUD = Create, Read, Update, Delete (INSERT, SELECT, UPDATE, DELETE)."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which normal form removes partial dependencies?",
+              "options": [
+                "First normal form (1NF)",
+                "Third normal form (3NF)",
+                "No normal form",
+                "Second normal form (2NF)"
+              ],
+              "correctIndex": 3,
+              "explanation": "2NF requires that non-key columns depend on the whole composite key."
+            },
+            {
+              "prompt": "Which SQL clause filters groups after GROUP BY?",
+              "options": [
+                "HAVING",
+                "WHERE",
+                "ORDER BY",
+                "FROM"
+              ],
+              "correctIndex": 0,
+              "explanation": "WHERE works on rows before grouping. HAVING works on the groups."
+            },
+            {
+              "prompt": "Which command belongs to DDL?",
+              "options": [
+                "SELECT",
+                "COMMIT",
+                "CREATE TABLE",
+                "GRANT"
+              ],
+              "correctIndex": 2,
+              "explanation": "DDL defines structure: CREATE, ALTER, DROP and TRUNCATE."
+            }
+          ]
+        },
+        {
+          "id": "transactions-acid",
+          "title": "Transactions and the ACID properties",
+          "body": [
+            "A **transaction** is a unit of work that must either finish completely or leave no trace. Moving money from one account to another is the classic example: both the debit and the credit must happen.",
+            "**A: Atomicity.** All steps succeed together or all are undone (rolled back). **C: Consistency.** The database moves from one valid state to another and all rules still hold. **I: Isolation.** Transactions running at the same time do not disturb each other's unfinished work. **D: Durability.** Once committed, the change survives a crash or power failure.",
+            "**COMMIT** saves a transaction permanently. **ROLLBACK** undoes it. **SAVEPOINT** marks a point you can return to."
+          ],
+          "keyPoints": [
+            "ACID = Atomicity, Consistency, Isolation, Durability.",
+            "COMMIT makes changes permanent; ROLLBACK undoes them.",
+            "Durability: committed data survives a crash."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which ACID property says 'all or nothing'?",
+              "options": [
+                "Durability",
+                "Isolation",
+                "Atomicity",
+                "Consistency"
+              ],
+              "correctIndex": 2,
+              "explanation": "Atomicity means a transaction is treated as one indivisible unit."
+            },
+            {
+              "prompt": "Which command undoes the changes made in a transaction?",
+              "options": [
+                "ROLLBACK",
+                "COMMIT",
+                "GRANT",
+                "CREATE"
+              ],
+              "correctIndex": 0,
+              "explanation": "ROLLBACK cancels the uncommitted changes."
+            },
+            {
+              "prompt": "Committed data surviving a power failure shows",
+              "options": [
+                "isolation",
+                "atomicity",
+                "normalisation",
+                "durability"
+              ],
+              "correctIndex": 3,
+              "explanation": "Durability guarantees that committed changes are permanent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lab-workbook",
+      "intro": "These are the facts the lab workbooks (Labs I to V) test again and again: acronyms, matching tables, ports, protocols and shortcuts. Learn the lists, then test yourself.",
+      "keyFormula": "ENIAC = Electronic Numerical Integrator and Calculator; UNIVAC = Universal Automatic Computer; BIT = Binary Digit; FLOPS = Floating-point Operations Per Second",
+      "sections": [
+        {
+          "id": "acronyms",
+          "title": "Acronyms you must be able to expand",
+          "body": [
+            "**History and hardware.** **ENIAC:** Electronic Numerical Integrator and Calculator. **EDVAC:** Electronic Discrete Variable Automatic Computer. **UNIVAC:** Universal Automatic Computer. **IBM:** International Business Machines. **FORTRAN:** Formula Translation. **COBOL:** Common Business-Oriented Language. **FLOPS:** Floating-Point Operations Per Second. **MITS:** Micro Instrumentation and Telemetry Systems (the makers of the Altair 8800). **BIT:** Binary Digit.",
+            "**Parts of the computer.** **CPU:** Central Processing Unit. **ALU:** Arithmetic and Logic Unit. **RAM:** Random-Access Memory. **DRAM:** Dynamic RAM. **ROM:** Read-Only Memory. **PROM:** Programmable ROM. **EPROM:** Erasable Programmable ROM. **EEPROM:** Electrically Erasable Programmable ROM. **I/O:** Input/Output. **DVD:** Digital Versatile Disc. **CD-RW:** Compact Disc ReWritable.",
+            "**Networking.** **TCP/IP:** Transmission Control Protocol/Internet Protocol. **HTTPS:** Hypertext Transfer Protocol Secure. **UDP:** User Datagram Protocol. **DHCP:** Dynamic Host Configuration Protocol. **DNS:** Domain Name System. **URL:** Uniform Resource Locator. **SMTP:** Simple Mail Transfer Protocol. **FTP:** File Transfer Protocol. **VoIP:** Voice over Internet Protocol. **NIC:** Network Interface Card. **LAN, MAN, WAN:** Local, Metropolitan, Wide Area Network."
+          ],
+          "keyPoints": [
+            "ENIAC, EDVAC, UNIVAC: learn the three expansions.",
+            "PROM, EPROM, EEPROM: programmable, erasable, electrically erasable.",
+            "FLOPS measures floating-point operations per second."
+          ],
+          "exercises": [
+            {
+              "prompt": "FORTRAN stands for",
+              "options": [
+                "Formal Translation",
+                "Formula Translation",
+                "Fortress Translation",
+                "Format Transfer"
+              ],
+              "correctIndex": 1,
+              "explanation": "FORTRAN was the first major scientific high-level language."
+            },
+            {
+              "prompt": "UNIVAC stands for",
+              "options": [
+                "United Automatic Computer",
+                "Universal Automatic Computer",
+                "Universal Analog Calculator",
+                "Unit Variable Computer"
+              ],
+              "correctIndex": 1,
+              "explanation": "UNIVAC was the first major commercial computer."
+            },
+            {
+              "prompt": "DHCP stands for",
+              "options": [
+                "Data Host Control Protocol",
+                "Digital Hosting Connection Port",
+                "Dynamic Hypertext Control Process",
+                "Dynamic Host Configuration Protocol"
+              ],
+              "correctIndex": 3,
+              "explanation": "DHCP gives devices their IP addresses automatically."
+            }
+          ]
+        },
+        {
+          "id": "matching",
+          "title": "Matching tables: inventors, protocols and software",
+          "body": [
+            "**Inventors:** Pascaline: **Blaise Pascal.** Napier's bones: **John Napier.** Stepped Reckoner: **Gottfried Wilhelm Leibniz.** Difference and Analytical Engines: **Charles Babbage.** Census tabulator: **Herman Hollerith.** Harvard Mark I: **Harvard and IBM.** Differential analyser: **Vannevar Bush.**",
+            "**Protocols and terms:** remote control: **Telnet.** Connectionless transport: **UDP.** Unique device address: **IP address.** Secure web transfer: **HTTPS.** Reliable delivery of packets: **TCP/IP.** Computers that provide services: **servers.** Viewing web documents: **WWW.** Sending to every host: **broadcast.** Web client program: **browser.** Wired LAN technology: **Ethernet.**",
+            "**Software categories and examples.** Spreadsheet: Excel, Google Sheets. Word processing: Word, Google Docs. Presentation: PowerPoint, Keynote. Database: Access, MySQL, Oracle. Graphics: Photoshop, GIMP, CorelDRAW. Security: Windows Defender, Norton, Avast. High-level languages: Python, Java, C++, Fortran. Operating systems: Windows, macOS, Linux, Android, iOS.",
+            "**Keyboard shortcuts:** **Ctrl+C** copy, **Ctrl+V** paste, **Ctrl+X** cut, **Ctrl+Z** undo, **Ctrl+B** bold, **Ctrl+Alt+Del** security screen / task manager.",
+            "**Wired vs wireless.** Wired (Ethernet, fibre): stable, fast, less interference, but less mobile. Wireless (Wi-Fi, Bluetooth, cellular): mobile and convenient, but weaker signal and more interference. Wireless examples: Wi-Fi (IEEE 802.11), Bluetooth, Zigbee, LTE/5G, LoRaWAN."
+          ],
+          "keyPoints": [
+            "Pascal: Pascaline. Napier: bones. Leibniz: Stepped Reckoner. Babbage: engines. Hollerith: census tabulator.",
+            "Telnet = remote control; UDP = connectionless; HTTPS = secure web.",
+            "Ctrl+C copy, Ctrl+V paste, Ctrl+Z undo."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which protocol gives remote control of another computer?",
+              "options": [
+                "Telnet",
+                "UDP",
+                "SMTP",
+                "DNS"
+              ],
+              "correctIndex": 0,
+              "explanation": "Telnet lets you log in and control a remote machine."
+            },
+            {
+              "prompt": "The keyboard shortcut for undo is",
+              "options": [
+                "Ctrl+C",
+                "Ctrl+V",
+                "Ctrl+Z",
+                "Ctrl+B"
+              ],
+              "correctIndex": 2,
+              "explanation": "Ctrl+Z undoes the last action."
+            },
+            {
+              "prompt": "Which of these is a wireless technology?",
+              "options": [
+                "Ethernet",
+                "Fibre optic cable",
+                "Bluetooth",
+                "RJ-45"
+              ],
+              "correctIndex": 2,
+              "explanation": "Bluetooth uses radio waves. The others are wired."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam-revision-sheet",
+      "intro": "This sheet puts the most testable facts of COS101 on one page. Read it the night before the exam.",
+      "keyFormula": "Dates, numbers and definitions in one place",
+      "sections": [
+        {
+          "id": "revision",
+          "title": "One-page revision sheet",
+          "body": [
+            "**Definitions.** Data = raw facts. Information = processed data. Computer = accepts, stores, processes and outputs. GIGO = Garbage In, Garbage Out. Stored-program concept = instructions kept in memory with the data.",
+            "**Dates.** Napier 1617. Pascaline 1642. Jacquard loom 1801. Babbage's engines from 1822. Hollerith 1890. Harvard Mark I 1944. ENIAC mid-1940s (about 18,000 vacuum tubes). Intel 4004 in 1971. **Generations:** 1st vacuum tubes, 2nd transistors, 3rd integrated circuits, 4th microprocessors, 5th AI and parallel processing.",
+            "**Numbers.** nibble = 4 bits; byte = 8 bits. 1 KB = 1,024 bytes. Octal = groups of 3 bits; hex = groups of 4 bits; A to F = 10 to 15. ASCII: 7 bits, 128 characters, 'A' = 65, 'a' = 97, '0' = 48. Two's complement: flip the bits and add 1. 8-bit range: −128 to +127. Overflow: same-sign inputs, opposite-sign output.",
+            "**Hardware.** CPU = control unit + ALU + registers. PC, IR, MAR, MDR. Cycle: fetch, decode, execute, store. Buses: address (one-way), data (two-way), control. RAM volatile; ROM not. Cache uses SRAM; main memory uses DRAM. Memory hierarchy: registers, cache, RAM, secondary storage.",
+            "**Software.** System software (OS, drivers, translators, utilities) vs application software. Assembler: assembly to machine code. Compiler: whole program first. Interpreter: line by line. Firmware: BIOS/UEFI.",
+            "**Networks.** PAN, LAN, MAN, WAN. Topologies: star, bus, ring, mesh. Switch uses MAC; router uses IP. OSI has 7 layers; TCP/IP has 4. TCP reliable; UDP fast. IPv4 32-bit; IPv6 128-bit; MAC 48-bit. DNS name to IP; DHCP assigns IPs; ARP IP to MAC.",
+            "**Databases and programming.** Primary key: unique, not NULL. Foreign key: points to another table's primary key. 1NF atomic; 2NF no partial dependency; 3NF no transitive dependency. DDL, DML, DCL, TCL. ACID. WHERE filters rows; HAVING filters groups. Flowchart: oval start/end, rectangle process, parallelogram I/O, diamond decision. Errors: syntax, runtime, logic."
+          ],
+          "keyPoints": [
+            "Learn the dates and the generation technologies in order.",
+            "Practise conversions and two's complement by hand.",
+            "Know the difference between compiler, interpreter and assembler.",
+            "Know TCP vs UDP and switch vs router."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which generation of computers used integrated circuits?",
+              "options": [
+                "Third",
+                "First",
+                "Second",
+                "Fourth"
+              ],
+              "correctIndex": 0,
+              "explanation": "1st vacuum tubes, 2nd transistors, 3rd integrated circuits, 4th microprocessors."
+            },
+            {
+              "prompt": "Which device uses MAC addresses to forward frames in a LAN?",
+              "options": [
+                "Router",
+                "Modem",
+                "Gateway",
+                "Switch"
+              ],
+              "correctIndex": 3,
+              "explanation": "Switches work at the data-link layer with MAC addresses."
             }
           ]
         }

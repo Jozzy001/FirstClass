@@ -3590,6 +3590,38 @@
      "explanation": "%Δ clothing = 100%, %Δ income = 50%, so YED = 100/50 = 2.0.",
      "year": 1999,
      "source": "JAMB 1999"
+    },
+    {
+     "id": "jeco-eco-demand-052",
+     "prompt": "The curve shows the relationship between the price of commodity X and the quantity demanded of commodity Y. X and Y are",
+     "options": [
+      "complementary goods",
+      "substitutes",
+      "inferior goods",
+      "luxury goods"
+     ],
+     "correctIndex": 1,
+     "explanation": "When the price of X rises, people buy more of Y instead, so the quantity demanded of Y rises with the price of X. That positive relationship (positive cross elasticity) marks substitutes.",
+     "year": 1989,
+     "source": "JAMB 1989",
+     "image": "jeco-9bb9b9885e.webp",
+     "imageAlt": "Upward-sloping curve with price of X on the vertical axis and quantity demanded of Y on the horizontal axis."
+    },
+    {
+     "id": "jeco-eco-demand-053",
+     "prompt": "In the diagram, a shift in the demand curve from D0D0 to D1D1 implies",
+     "options": [
+      "a rise in the demand for the commodity",
+      "fluctuation in the demand for the commodity",
+      "a fall in the demand for the commodity",
+      "an equilibrium in the demand for the commodity"
+     ],
+     "correctIndex": 0,
+     "explanation": "D1 lies to the right of D0, so more is demanded at every price. That is a rise (increase) in demand.",
+     "year": 1993,
+     "source": "JAMB 1993",
+     "image": "jeco-604965729b.webp",
+     "imageAlt": "Demand curves D0 and D1 and supply curves S0 and S1 with prices P0, P1 and quantities Q0, Q1."
     }
    ]
   },
@@ -4406,6 +4438,70 @@
      "explanation": "The cardinal approach assumes utility can be measured in units.",
      "year": 2004,
      "source": "JAMB 2004"
+    },
+    {
+     "id": "jeco-eco-consumer-060",
+     "prompt": "Which of the graphs represents the price-quantity relationship between tea and lemon if they are perfect complements?",
+     "options": [
+      "Graph A",
+      "Graph B",
+      "Graph C",
+      "Graph D"
+     ],
+     "correctIndex": 1,
+     "explanation": "Perfect complements are consumed in a fixed ratio, so the curve is L-shaped (graph B). Graph A is a straight rising line, C a falling straight line and D a smooth convex curve.",
+     "year": 1990,
+     "source": "JAMB 1990",
+     "image": "jeco-4b4812778b.webp",
+     "imageAlt": "Four small graphs A to D of tea price against lemon quantity; graph B is L-shaped."
+    },
+    {
+     "id": "jeco-eco-consumer-061",
+     "prompt": "The shaded triangle in the diagram (the area under the demand curve and above the price P1 up to the quantity Q1) is known as",
+     "options": [
+      "excess supply",
+      "consumer surplus",
+      "excess consumption",
+      "producer surplus"
+     ],
+     "correctIndex": 1,
+     "explanation": "Consumer surplus is the difference between what consumers would be willing to pay (the demand curve) and what they actually pay (P1) for the units bought.",
+     "year": 1998,
+     "source": "JAMB 1998",
+     "image": "jeco-74142260a4.webp",
+     "imageAlt": "Downward demand curve D with price P1 and quantity Q1 marked."
+    },
+    {
+     "id": "jeco-eco-consumer-062",
+     "prompt": "In the diagram, L1L1 and L2L2 are budget lines and I1, I2 and I3 are indifference curves. Which points are optimal (consumer equilibrium)?",
+     "options": [
+      "U and W",
+      "U and Z",
+      "V and W",
+      "Y and Z"
+     ],
+     "correctIndex": 2,
+     "explanation": "The optimum is where a budget line just touches (is tangent to) an indifference curve: V on L2 and W on L1. U lies on a budget line but cuts an indifference curve, and Y and Z are beyond the budget lines.",
+     "year": 2000,
+     "source": "JAMB 2000",
+     "image": "jeco-2b6b7adb9d.webp",
+     "imageAlt": "Two budget lines and three indifference curves with points U, V, W, Y and Z."
+    },
+    {
+     "id": "jeco-eco-consumer-063",
+     "prompt": "From the indifference curves shown, the consumer will prefer the combination",
+     "options": [
+      "F",
+      "S",
+      "M",
+      "K"
+     ],
+     "correctIndex": 1,
+     "explanation": "A higher indifference curve means more satisfaction. S is on I3, the highest curve, while F and K are on I1 and M is on I2.",
+     "year": 2013,
+     "source": "JAMB 2013",
+     "image": "jeco-fae658d262.webp",
+     "imageAlt": "Three indifference curves I1, I2, I3 with points F, K, M, N and S."
     }
    ]
   },
@@ -5000,6 +5096,106 @@
      "correctIndex": 1,
      "explanation": "The correct answer is “Adding individual quantities supplied at each price”.",
      "source": "FOT classwork"
+    },
+    {
+     "id": "jeco-eco-supply-046",
+     "prompt": "The curves D0D0 and S0S0 in the diagram are the demand and supply curves. What happens when the government subsidizes producers in order to boost output?",
+     "options": [
+      "The supply curve will shift from S0S0 to S2S2",
+      "The supply curve will shift from S0S0 to S1S1",
+      "The supply curve will shift from S2S2 to S1S1",
+      "The supply curve will shift from S1S1 to S0S0",
+      "The demand curve will shift from D0D0 to D1D1"
+     ],
+     "correctIndex": 0,
+     "explanation": "A subsidy lowers producers' costs, so they supply more at every price. The supply curve shifts to the right (and down), which is S2S2, the lowest of the three supply curves. The demand curve does not move.",
+     "year": 1983,
+     "source": "JAMB 1983",
+     "image": "jeco-c920bcb106.webp",
+     "imageAlt": "Demand curves D1, D0, D2 and supply curves S1, S0, S2 with price and quantity P0 and Q0 marked."
+    },
+    {
+     "id": "jeco-eco-supply-047",
+     "prompt": "In the diagram, P1S is the supply curve for a manufactured good. It shows that",
+     "options": [
+      "when price is P1 quantity supplied is infinitely elastic",
+      "the higher the price the greater the quantity supplied",
+      "the higher the price the lower the quantity supplied",
+      "when price is zero quantity supplied becomes infinite",
+      "when price is infinite quantity supplied becomes zero"
+     ],
+     "correctIndex": 0,
+     "explanation": "A horizontal supply curve means producers will supply any quantity at the single price P1, so supply is perfectly (infinitely) elastic at that price.",
+     "year": 1983,
+     "source": "JAMB 1983",
+     "image": "jeco-ce4ffa4c5e.webp",
+     "imageAlt": "A horizontal supply curve P1S drawn at price P1."
+    },
+    {
+     "id": "jeco-eco-supply-048",
+     "prompt": "In the diagram, the supply curve S0S0 shifts to a new position S1S1. This indicates",
+     "options": [
+      "a drop in supply",
+      "a rise in supply",
+      "a supply-push inflation",
+      "a stable supply curve",
+      "an increase in quantity supplied"
+     ],
+     "correctIndex": 1,
+     "explanation": "A shift of the whole supply curve to the right means more is supplied at every price, which is a rise (increase) in supply. An increase in quantity supplied would be a movement along one curve instead.",
+     "year": 1984,
+     "source": "JAMB 1984",
+     "image": "jeco-586ae1fd6c.webp",
+     "imageAlt": "Supply curve S0 shifting right and down to S1."
+    },
+    {
+     "id": "jeco-eco-supply-049",
+     "prompt": "In the figure, at point H the price elasticity of supply is",
+     "options": [
+      "perfectly inelastic",
+      "inelastic",
+      "unit elastic",
+      "perfectly elastic",
+      "elastic"
+     ],
+     "correctIndex": 1,
+     "explanation": "Near H the supply curve is steep: a large rise in price brings only a small rise in quantity supplied, so the percentage change in quantity is smaller than the percentage change in price. Supply is inelastic there.",
+     "year": 1985,
+     "source": "JAMB 1985",
+     "image": "jeco-427befc58e.webp",
+     "imageAlt": "Upward-sloping supply curve S with points F, G and H and quantities Q1, Q2, Q3."
+    },
+    {
+     "id": "jeco-eco-supply-050",
+     "prompt": "In the diagram, when there is a change from T to N it implies that",
+     "options": [
+      "supply has increased",
+      "quantity supplied has increased",
+      "quantity demanded has increased",
+      "price has fallen"
+     ],
+     "correctIndex": 0,
+     "explanation": "T is on supply curve S1 and N is on S2, a different curve to the right. A move onto another supply curve is a change in supply (an increase here), not just a movement along one curve.",
+     "year": 2004,
+     "source": "JAMB 2004",
+     "image": "jeco-8300338f66.webp",
+     "imageAlt": "Two supply curves S1 and S2 with points M and T on S1 and N on S2."
+    },
+    {
+     "id": "jeco-eco-supply-051",
+     "prompt": "In the same diagram, a movement from M to T implies that there has been",
+     "options": [
+      "a decrease in supply",
+      "an increase in demand",
+      "a decrease in price",
+      "an increase in price"
+     ],
+     "correctIndex": 3,
+     "explanation": "M and T are both on S1, so this is a movement along one supply curve. T is higher up the curve, so price has risen and quantity supplied has increased.",
+     "year": 2004,
+     "source": "JAMB 2004",
+     "image": "jeco-8300338f66.webp",
+     "imageAlt": "Two supply curves S1 and S2 with points M and T on S1 and N on S2."
     }
    ]
   },
@@ -7247,6 +7443,86 @@
      "explanation": "A price ceiling below equilibrium causes shortages, and some goods are sold illegally at higher prices.",
      "year": 2004,
      "source": "JAMB 2004"
+    },
+    {
+     "id": "jeco-eco-price-162",
+     "prompt": "In the demand and supply diagram, if the quantity supplied is OQ, then",
+     "options": [
+      "price will be OP",
+      "there will be an excess demand of RT",
+      "price will be ON",
+      "price will tend to rise"
+     ],
+     "correctIndex": 2,
+     "explanation": "At the quantity OQ, the demand curve is at T, so buyers will only pay ON for that many units. The supply curve would need OP, so there is an excess supply and the price falls to ON for OQ to be sold.",
+     "year": 1988,
+     "source": "JAMB 1988",
+     "image": "jeco-e9cd9a172a.webp",
+     "imageAlt": "Downward demand and upward supply curves meeting at R with price levels P and N and quantity OQ marked."
+    },
+    {
+     "id": "jeco-eco-price-163",
+     "prompt": "In the diagram, what happens when the minimum wage is fixed at OW?",
+     "options": [
+      "Unemployment is reduced",
+      "Unemployment results",
+      "The demand schedule will shift",
+      "The supply schedule will become steeper"
+     ],
+     "correctIndex": 1,
+     "explanation": "OW is above the equilibrium wage where demand and supply cross. At that wage more workers want jobs than firms want to hire, so unemployment results.",
+     "year": 1989,
+     "source": "JAMB 1989",
+     "image": "jeco-12bd779942.webp",
+     "imageAlt": "Labour demand D and supply S with a minimum wage line W above the equilibrium."
+    },
+    {
+     "id": "jeco-eco-price-164",
+     "prompt": "In the diagram, the price P2 in a price control situation is referred to as",
+     "options": [
+      "minimum price",
+      "mark-up price",
+      "maximum price",
+      "mark-down price"
+     ],
+     "correctIndex": 0,
+     "explanation": "P2 is above the equilibrium price where the curves cross. A legal price set above equilibrium is a minimum price (price floor).",
+     "year": 1998,
+     "source": "JAMB 1998",
+     "image": "jeco-9b9e54cf34.webp",
+     "imageAlt": "Demand and supply curves with price levels P1 (equilibrium) and P2 above it."
+    },
+    {
+     "id": "jeco-eco-price-165",
+     "prompt": "In the diagram, what is the excess demand at the price of N60?",
+     "options": [
+      "3000",
+      "100",
+      "600",
+      "200"
+     ],
+     "correctIndex": 3,
+     "explanation": "At N60, quantity demanded is 300 and quantity supplied is 100. Excess demand = 300 - 100 = 200.",
+     "year": 2002,
+     "source": "JAMB 2002",
+     "image": "jeco-1c4289701b.webp",
+     "imageAlt": "Demand curve D and supply curve S with price 60 and quantities 100, 200 and 300 marked."
+    },
+    {
+     "id": "jeco-eco-price-166",
+     "prompt": "From the graph, the price elasticity of demand is",
+     "options": [
+      "unitarily elastic",
+      "perfectly elastic",
+      "perfectly inelastic",
+      "fairly inelastic"
+     ],
+     "correctIndex": 2,
+     "explanation": "A vertical demand curve means quantity demanded stays at Q whatever the price, so demand is perfectly inelastic.",
+     "year": 2013,
+     "source": "JAMB 2013",
+     "image": "jeco-5a0950b6d5.webp",
+     "imageAlt": "Vertical demand curve D at quantity Q."
     }
    ]
   },
@@ -9458,6 +9734,22 @@
      "explanation": "In the short run at least one factor is fixed, so only variable inputs can be changed.",
      "year": 2003,
      "source": "JAMB 2003"
+    },
+    {
+     "id": "jeco-eco-production-159",
+     "prompt": "In the diagram, I, II and III are isoquants and the straight line UT is the isocost line. The optimal point of production is",
+     "options": [
+      "R",
+      "T",
+      "U",
+      "S"
+     ],
+     "correctIndex": 3,
+     "explanation": "The producer is in equilibrium where the isocost line is tangent to the highest isoquant it can reach. UT touches isoquant II at S. R is on a higher isoquant the budget cannot reach, while T and U lie where the line cuts isoquant I.",
+     "year": 2011,
+     "source": "JAMB 2011",
+     "image": "jeco-a55bebe339.webp",
+     "imageAlt": "Three isoquants I, II, III and a straight isocost line UT with points R, S, T and U."
     }
    ]
   },
@@ -9822,6 +10114,22 @@
      "explanation": "Raw material costs change with the level of output.",
      "year": 2004,
      "source": "JAMB 2004"
+    },
+    {
+     "id": "jeco-eco-costs-028",
+     "prompt": "In the diagram, the curve which represents the firm's short-run average variable cost is",
+     "options": [
+      "I",
+      "II",
+      "III",
+      "IV"
+     ],
+     "correctIndex": 1,
+     "explanation": "Curve I falls throughout, which is average fixed cost. IV is the steep rising marginal cost curve. III and II are both U-shaped, and the one that is lower is average variable cost, because average total cost equals AVC plus AFC. That is curve II.",
+     "year": 1997,
+     "source": "JAMB 1997",
+     "image": "jeco-20504fe440.webp",
+     "imageAlt": "Four cost curves I to IV against quantity of output per period."
     }
    ]
   },
@@ -11667,6 +11975,55 @@
      "explanation": "Wholesalers and retailers stand between the producer and the consumer.",
      "year": 2002,
      "source": "JAMB 2002"
+    },
+    {
+     "id": "jeco-eco-markets-111",
+     "prompt": "In the figure, the broken downward-sloping line labelled M is the marginal revenue curve of a",
+     "options": [
+      "monopoly",
+      "competitive firm",
+      "state corporation",
+      "partnership",
+      "monopsony"
+     ],
+     "correctIndex": 0,
+     "explanation": "A firm facing a downward-sloping demand curve (N) has a marginal revenue curve (M) that lies below it. That is the case for a monopolist. A competitive firm faces a horizontal demand curve with MR equal to price.",
+     "year": 1985,
+     "source": "JAMB 1985",
+     "image": "jeco-b88e0c6d22.webp",
+     "imageAlt": "Downward demand line N, a steeper broken marginal revenue line M and a broken rising cost curve T."
+    },
+    {
+     "id": "jeco-eco-markets-112",
+     "prompt": "In the diagram, the profit-maximizing output is",
+     "options": [
+      "Q1, while I = AC and II = MC",
+      "Q1, while I = MC and II = AC",
+      "Q2, while I = MC and II = AC",
+      "Q3, while I = AC and II = MC"
+     ],
+     "correctIndex": 1,
+     "explanation": "Profit is maximised where MR = MC, which is at Q1 where MR cuts curve I. So curve I is MC. Curve II, which MC cuts at its lowest point, is AC. AR meets AC at Q3, where there is only normal profit.",
+     "year": 1992,
+     "source": "JAMB 1992",
+     "image": "jeco-abe0f114a7.webp",
+     "imageAlt": "MR and AR lines with two U-shaped cost curves I and II and outputs Q1, Q2, Q3."
+    },
+    {
+     "id": "jeco-eco-markets-113",
+     "prompt": "In the diagram, profit is maximized at the output level",
+     "options": [
+      "ON",
+      "OK",
+      "OL",
+      "OF"
+     ],
+     "correctIndex": 3,
+     "explanation": "Profit is maximised where MC = MR with MC rising. The horizontal MR line (the price) is cut by the rising part of MC at F. At N the MC is falling, which is a point of minimum profit.",
+     "year": 1998,
+     "source": "JAMB 1998",
+     "image": "jeco-99d6d752aa.webp",
+     "imageAlt": "Horizontal MR line, U-shaped MC and AC curves and outputs N, K, L and F."
     }
    ]
   },
@@ -13127,6 +13484,38 @@
      "explanation": "GDP counts output produced within the country's borders, regardless of who owns the factors.",
      "year": 2004,
      "source": "JAMB 2004"
+    },
+    {
+     "id": "jeco-eco-national-income-106",
+     "prompt": "In the graph, the dotted line moves in the opposite direction to output. What type of unemployment does it show?",
+     "options": [
+      "Frictional unemployment",
+      "Cyclical unemployment",
+      "Circular unemployment",
+      "Underemployment"
+     ],
+     "correctIndex": 1,
+     "explanation": "Unemployment rises when output falls (recession) and falls when output rises (boom). Unemployment that follows the swings of the business cycle is cyclical unemployment.",
+     "year": 1993,
+     "source": "JAMB 1993",
+     "image": "jeco-0c8972aad0.webp",
+     "imageAlt": "Wavy solid line for output and a dotted line for unemployment moving in opposite phase over time."
+    },
+    {
+     "id": "jeco-eco-national-income-107",
+     "prompt": "In the circular flow of income shown, the direction of flow of payments for consumption purchases is shown by the arrow",
+     "options": [
+      "K",
+      "L",
+      "M",
+      "N"
+     ],
+     "correctIndex": 0,
+     "explanation": "Households pay money to business units for the goods they buy. Money flows are on the outer loop, and the one running from households to businesses is K. N is the outer flow of factor payments from businesses to households. L and M are the inner loop of real flows (goods and factor services).",
+     "year": 1995,
+     "source": "JAMB 1995",
+     "image": "jeco-de7366eeba.webp",
+     "imageAlt": "Circular flow between Households and Business Units with arrows K, L, M and N."
     }
    ]
   },

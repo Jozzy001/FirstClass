@@ -8,7 +8,7 @@ This gives you a working **Admin page** (student count, course chart, student li
 ---
 
 ## Step 1. Make sure your admin account exists
-1. Open https://first-class-lovat.vercel.app and sign up with your admin number typed exactly as `09121192596` (digits only, starting with 0). Skip this if you already did.
+1. Open https://almaonline.vercel.app and sign up with your admin number typed exactly as `09121192596` (digits only, starting with 0). Skip this if you already did.
 
 ## Step 2. Copy your User UID
 1. Go to https://console.firebase.google.com and open project **firstclass-887f7**.

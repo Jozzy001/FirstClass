@@ -10,9 +10,32 @@
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
   <title>Alma Online — JAMB, Post-UTME and university study</title>
+  <style>
+    html, body { margin: 0; }
+    #boot { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; padding: 0 24px; color: #fff; text-align: center; font-family: "Plus Jakarta Sans", Inter, sans-serif;
+      background: radial-gradient(34rem 18rem at 100% 0%, rgba(91,61,245,0.55), transparent 60%), radial-gradient(28rem 16rem at 0% 100%, rgba(203,243,60,0.16), transparent 60%), #0F0A2E; }
+    #boot img { width: 84px; height: 84px; border-radius: 24px; margin-bottom: 24px; box-shadow: 0 0 0 2px rgba(203,243,60,0.4); }
+    #boot h1 { margin: 0; font: 800 36px/1.1 "Bricolage Grotesque", Inter, sans-serif; letter-spacing: -0.02em; }
+    #boot h1 b { color: #CBF33C; }
+    #boot p { margin: 8px 0 0; font-size: 15px; color: rgba(255,255,255,0.7); }
+    #boot .bar { display: flex; gap: 6px; height: 12px; margin-top: 36px; }
+    #boot .bar i { display: block; width: 26px; height: 100%; border-radius: 4px; background: #CBF33C; opacity: 0.25; animation: bootseg 1.2s ease-in-out infinite; }
+    #boot .bar i:nth-child(2) { animation-delay: 0.12s; } #boot .bar i:nth-child(3) { animation-delay: 0.24s; } #boot .bar i:nth-child(4) { animation-delay: 0.36s; } #boot .bar i:nth-child(5) { animation-delay: 0.48s; }
+    #boot small { position: absolute; bottom: 28px; font-size: 12px; color: rgba(255,255,255,0.55); }
+    @keyframes bootseg { 0%, 100% { opacity: 0.25; transform: scaleY(0.7); } 40% { opacity: 1; transform: scaleY(1); } }
+    @media (prefers-reduced-motion: reduce) { #boot .bar i { animation: none; opacity: 0.8; } }
+  </style>
 </head>
 <body class="bg-paper text-graphite font-sans">
-  <div id="root"></div>
+  <div id="root">
+    <div id="boot" role="status" aria-label="Loading Alma Online">
+      <img src="/icons/icon-192.png" alt="" width="84" height="84" />
+      <h1>Alma <b>Online</b></h1>
+      <p>Study online. Level by level.</p>
+      <div class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <small>Powered by Jozzy Technologies</small>
+    </div>
+  </div>
   <script type="module" src="/src/main.jsx"></script>
 </body>
 </html>

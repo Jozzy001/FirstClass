@@ -1,3 +1,4 @@
+import Splash from './components/Splash.jsx'
 import BrandMark from './components/BrandMark.jsx'
 import React, { Suspense, lazy } from 'react'
 import { Routes, Route, Navigate, Link, useLocation } from 'react-router-dom'
@@ -80,16 +81,6 @@ function PreviewBanner() {
     <div className="bg-cobalt-pale border-b border-cobalt/20 px-4 py-2.5 text-center text-[13.5px]" data-testid="preview-banner">
       You are viewing Alma Online as a student.{' '}
       <Link to="/account" className="font-medium text-cobalt underline underline-offset-2 inline-block py-1">Go back to admin view</Link>
-    </div>
-  )
-}
-
-function Splash() {
-  return (
-    <div className="min-h-[100dvh] flex items-center justify-center bg-paper">
-      <div className="font-display text-xl font-semibold logo-pulse">
-        <BrandMark />
-      </div>
     </div>
   )
 }

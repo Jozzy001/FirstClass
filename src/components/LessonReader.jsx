@@ -9,18 +9,33 @@ function Rich({ text }) {
   return parts.map((p, i) => (i % 2 ? <strong key={i} className="font-semibold">{p}</strong> : <React.Fragment key={i}>{p}</React.Fragment>))
 }
 
-/** Body lines that start with "| " are table rows (first row = header); consecutive rows form one table. */
+/**
+ * Table rows in a lesson body are written two ways:
+ *  - "| a | b |" (leading and trailing bars), or
+ *  - "a | b | c" (plain cells split by " | "; the header row is wrapped in **bold**).
+ * Consecutive rows of the same kind form one table.
+ */
+const stripBold = (c) => c.replace(/^\*\*/, '').replace(/\*\*$/, '').trim()
+function rowCells(line) {
+  if (/^\|\s.*\|$/.test(line)) return line.slice(1, -1).split('|').map((c) => c.trim())
+  if (line.length < 420 && line.includes(' | ')) {
+    const cells = line.split(' | ').map((c) => c.trim())
+    if (cells.length >= 2 && cells.every((c) => c.length > 0)) return cells
+  }
+  return null
+}
 function groupBody(body) {
   const out = []
   for (const line of body) {
-    if (/^\|\s.*\|$/.test(line)) {
-      const cells = line.slice(1, -1).split('|').map((c) => c.trim())
+    const cells = rowCells(line)
+    if (cells) {
       const last = out[out.length - 1]
       if (last?.table) last.table.push(cells)
-      else out.push({ table: [cells] })
+      else out.push({ table: [cells], boldHead: /^\*\*/.test(line) && !/^\|/.test(line) })
     } else out.push({ text: line })
   }
-  return out
+  // a one-line "table" is just text with a bar in it
+  return out.map((b) => (b.table && b.table.length < 2 ? { text: b.table[0].join(' | ') } : b))
 }
 
 const LETTERS = 'ABCDE'
@@ -108,7 +123,7 @@ export default function LessonReader({ course, topic, lesson, prevTopic, nextTop
                 <table className="w-full text-[12px] sm:text-[13.5px] leading-snug">
                   <thead>
                     <tr className="bg-paper-2 text-left">
-                      {b.table[0].map((c, j) => <th key={j} className="px-2 sm:px-2.5 py-2 font-bold text-left"><Rich text={c} /></th>)}
+                      {b.table[0].map((c, j) => <th key={j} className="px-2 sm:px-2.5 py-2 font-bold text-left"><Rich text={stripBold(c)} /></th>)}
                     </tr>
                   </thead>
                   <tbody>

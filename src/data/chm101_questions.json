@@ -10834,6 +10834,431 @@
           "source": "Jozzy CHM111/CHM122 500-question set (short answers converted to multiple choice by AI; answers checked)"
         }
       ]
+    },
+    {
+      "id": "volumetric-analysis-practical",
+      "questions": [
+        {
+          "prompt": "What is the mole ratio of Fe²⁺ to MnO₄⁻ in acidic solution?",
+          "options": [
+            "1 : 1",
+            "2 : 1",
+            "6 : 1",
+            "5 : 1"
+          ],
+          "correctIndex": 3,
+          "explanation": "MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O.",
+          "id": "chm122-vol-01",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The mole ratio of Fe²⁺ to Cr₂O₇²⁻ is",
+          "options": [
+            "5 : 1",
+            "3 : 1",
+            "6 : 1",
+            "1 : 1"
+          ],
+          "correctIndex": 2,
+          "explanation": "Cr₂O₇²⁻ + 14H⁺ + 6Fe²⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O.",
+          "id": "chm122-vol-02",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Permanganate is a self-indicator because",
+          "options": [
+            "MnO₄⁻ is purple and Mn²⁺ is almost colourless",
+            "It forms a precipitate",
+            "It glows",
+            "It is a primary standard"
+          ],
+          "correctIndex": 0,
+          "explanation": "One drop in excess makes the solution permanently pink.",
+          "id": "chm122-vol-03",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "A brown precipitate in a permanganate titration means",
+          "options": [
+            "The titration is perfect",
+            "Chloride is present",
+            "There is not enough acid, so MnO₂ formed",
+            "The solution is too cold"
+          ],
+          "correctIndex": 2,
+          "explanation": "In weakly acidic or neutral solution MnO₄⁻ is only reduced to MnO₂.",
+          "id": "chm122-vol-04",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "39.22 g of FAS (M = 392.14 g/mol) in 250 mL gives a solution of",
+          "options": [
+            "0.400 M Fe²⁺",
+            "0.100 M",
+            "0.040 M",
+            "1.00 M"
+          ],
+          "correctIndex": 0,
+          "explanation": "39.22 ÷ 392.14 = 0.1000 mol, and 0.1000 mol ÷ 0.250 L = 0.400 M.",
+          "id": "chm122-vol-05",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "25.0 mL of 0.400 M Fe²⁺ just needs 25.0 mL of KMnO₄. The KMnO₄ molarity is",
+          "options": [
+            "0.400 M",
+            "0.200 M",
+            "2.00 M",
+            "0.080 M"
+          ],
+          "correctIndex": 3,
+          "explanation": "M = 0.400 ÷ 5 = 0.080 M.",
+          "id": "chm122-vol-06",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Why is KMnO₄ solution left to stand and filtered before standardising?",
+          "options": [
+            "To cool it",
+            "To let organic matter reduce the excess permanganate and remove MnO₂",
+            "To dissolve more KMnO₄",
+            "To add indicator"
+          ],
+          "correctIndex": 1,
+          "explanation": "It makes the strength steady before it is standardised.",
+          "id": "chm122-vol-07",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Which is a primary standard?",
+          "options": [
+            "KMnO₄",
+            "Na₂S₂O₃",
+            "NaOH",
+            "K₂Cr₂O₇"
+          ],
+          "correctIndex": 3,
+          "explanation": "Potassium dichromate is pure, stable and anhydrous. The others are not.",
+          "id": "chm122-vol-08",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "An advantage of dichromate over permanganate is that it",
+          "options": [
+            "Is self-indicating",
+            "Can be a primary standard and is not attacked by Cl⁻",
+            "Is non-toxic",
+            "Works without acid"
+          ],
+          "correctIndex": 1,
+          "explanation": "Dichromate resists oxidising chloride, but it needs an indicator and its waste is toxic.",
+          "id": "chm122-vol-09",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "An advantage of permanganate over dichromate is that it",
+          "options": [
+            "Is self-indicating and avoids toxic chromium waste",
+            "Is a primary standard",
+            "Needs no acid",
+            "Is cheaper to standardise"
+          ],
+          "correctIndex": 0,
+          "explanation": "The pink end point needs no indicator.",
+          "id": "chm122-vol-10",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "In iodometry, the end point is when",
+          "options": [
+            "A blue colour first appears",
+            "A brown precipitate forms",
+            "The blue starch-iodine colour disappears",
+            "The solution turns purple"
+          ],
+          "correctIndex": 2,
+          "explanation": "The iodine has all been reduced by thiosulphate.",
+          "id": "chm122-vol-11",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Starch is added in iodometry",
+          "options": [
+            "At the start",
+            "Only when the solution is pale yellow",
+            "At the end of the titration after the blue is gone",
+            "It is not used"
+          ],
+          "correctIndex": 1,
+          "explanation": "Early addition causes a persistent dark complex.",
+          "id": "chm122-vol-12",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "In the iodometric determination of Cu²⁺, the white suspension at the end point is",
+          "options": [
+            "CuO",
+            "CuSO₄",
+            "Cu₂O",
+            "CuI"
+          ],
+          "correctIndex": 3,
+          "explanation": "Cu²⁺ is reduced by I⁻ to CuI, which is white, while I₂ is released.",
+          "id": "chm122-vol-13",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Why is Fe wire dissolved in dilute H₂SO₄ for the iron titration?",
+          "options": [
+            "It makes Fe insoluble",
+            "It is a catalyst",
+            "It prevents Fe²⁺ oxidising and supplies H⁺",
+            "It forms a precipitate"
+          ],
+          "correctIndex": 2,
+          "explanation": "Acid also provides the H⁺ needed in the permanganate half-equation.",
+          "id": "chm122-vol-14",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "A back titration is used when",
+          "options": [
+            "The analyte is insoluble or reacts slowly",
+            "The titrant is cheap",
+            "The sample is a gas only",
+            "No indicator exists"
+          ],
+          "correctIndex": 0,
+          "explanation": "Excess reagent ensures complete reaction before the leftover is titrated.",
+          "id": "chm122-vol-15",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "In the ammonium back titration, the NH₃ is boiled off so that",
+          "options": [
+            "The solution turns pink",
+            "It dissolves the sample",
+            "It does not consume acid during the titration",
+            "It is oxidised"
+          ],
+          "correctIndex": 2,
+          "explanation": "NH₃ is basic and would react with the acid titrant.",
+          "id": "chm122-vol-16",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Which indicator is used in the chalk experiment to back-titrate the excess HCl with NaOH?",
+          "options": [
+            "Methyl orange",
+            "Starch",
+            "Diphenylamine sulphonate",
+            "Litmus paper only"
+          ],
+          "correctIndex": 0,
+          "explanation": "The course guide uses methyl orange, which changes colour in the acidic region where the end point of this strong acid titration lies.",
+          "id": "chm122-vol-17",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "When Na₂CO₃ is titrated with HCl, the first end point (phenolphthalein) corresponds to",
+          "options": [
+            "HCO₃⁻ → H₂CO₃",
+            "H₂CO₃ → CO₂",
+            "No reaction",
+            "CO₃²⁻ → HCO₃⁻"
+          ],
+          "correctIndex": 3,
+          "explanation": "Half of the acid is used up when the carbonate has become bicarbonate.",
+          "id": "chm122-vol-18",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The second end point of the Na₂CO₃ titration (methyl orange) corresponds to",
+          "options": [
+            "CO₃²⁻ → HCO₃⁻",
+            "HCO₃⁻ → H₂CO₃ (CO₂ + H₂O)",
+            "OH⁻ → H₂O",
+            "Cl⁻ → Cl₂"
+          ],
+          "correctIndex": 1,
+          "explanation": "All the carbonate species end as carbonic acid.",
+          "id": "chm122-vol-19",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The first end point of the carbonate titration is less accurate because",
+          "options": [
+            "Methyl orange is colourless",
+            "HCl is too dilute",
+            "The flask is too small",
+            "The pH change is gradual and the bicarbonate buffers the solution"
+          ],
+          "correctIndex": 3,
+          "explanation": "The curve has no steep jump there.",
+          "id": "chm122-vol-20",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "For a pure Na₂CO₃ sample, V₁ (first step) and V₂ (second step) are",
+          "options": [
+            "V₂ is twice V₁",
+            "Equal",
+            "V₁ is zero",
+            "V₂ is three times V₁"
+          ],
+          "correctIndex": 1,
+          "explanation": "Each step uses half of the acid.",
+          "id": "chm122-vol-21",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "A mixture contains only NaHCO₃. The first (phenolphthalein) step volume is",
+          "options": [
+            "About zero",
+            "Equal to V₂",
+            "Twice V₂",
+            "The largest"
+          ],
+          "correctIndex": 0,
+          "explanation": "Bicarbonate is already at the first end point stage.",
+          "id": "chm122-vol-22",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "A mixture of NaOH and Na₂CO₃ has equal moles of each. V₁ is",
+          "options": [
+            "V₂",
+            "3 × V₂",
+            "2 × V₂",
+            "V₂ ÷ 2"
+          ],
+          "correctIndex": 2,
+          "explanation": "Step 1 uses n (OH⁻) + n (carbonate); step 2 uses n.",
+          "id": "chm122-vol-23",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "In a titration, the equivalence point and end point are",
+          "options": [
+            "Always identical",
+            "Nearly the same, but the end point is the visible colour change",
+            "Unrelated",
+            "Both found by weighing"
+          ],
+          "correctIndex": 1,
+          "explanation": "The indicator should change at the equivalence point.",
+          "id": "chm122-vol-24",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Which indicator is used for a weak acid and a strong base?",
+          "options": [
+            "Methyl orange",
+            "Methyl red",
+            "Universal indicator only",
+            "Phenolphthalein"
+          ],
+          "correctIndex": 3,
+          "explanation": "The equivalence point is alkaline.",
+          "id": "chm122-vol-25",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "Which indicator is used for a strong acid and a weak base?",
+          "options": [
+            "Phenolphthalein",
+            "Starch",
+            "Methyl orange",
+            "Litmus only"
+          ],
+          "correctIndex": 2,
+          "explanation": "The equivalence point is acidic, so use an indicator that changes at low pH.",
+          "id": "chm122-vol-26",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "The burette reading is taken at",
+          "options": [
+            "The bottom of the meniscus",
+            "The top of the meniscus",
+            "The top of the burette",
+            "The tap"
+          ],
+          "correctIndex": 0,
+          "explanation": "Consistent readings come from the bottom of the curve at eye level.",
+          "id": "chm122-vol-27",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        },
+        {
+          "prompt": "What is the use of a white tile under the flask?",
+          "options": [
+            "It heats the flask",
+            "It stirs the solution",
+            "It makes the colour change easier to see",
+            "It adds indicator"
+          ],
+          "correctIndex": 2,
+          "explanation": "A white background shows the end point clearly.",
+          "id": "chm122-vol-28",
+          "needsReview": false,
+          "reviewNote": "",
+          "source": "Practical Chemistry Study Guide (CHM 113 and CHM 122): answers worked out and checked by Claude"
+        }
+      ]
     }
   ]
 }

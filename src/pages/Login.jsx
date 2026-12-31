@@ -31,10 +31,14 @@ export default function Login() {
   }
 
   return (
-    <div className="min-h-[calc(100vh-56px)] flex items-center justify-center bg-paper px-5 py-14">
-      <div className="w-full max-w-[420px] bg-white border border-line rounded-2xl p-7 sm:p-9 shadow-[0_1px_0_rgba(20,30,60,0.04),0_12px_32px_-18px_rgba(20,30,60,0.25)]">
-        <h1 className="font-display text-[26px] font-semibold leading-tight">Welcome back</h1>
-        <p className="text-sm text-graphite/60 mt-1.5 mb-7">Log in with the phone number you signed up with.</p>
+    <div className="night-glow min-h-[calc(100vh-56px)] flex flex-col items-center justify-center px-5 py-10 sm:py-14">
+      <div className="w-full max-w-[420px] text-white mb-6 rise" style={{ '--i': 0 }}>
+        <span className="chip bg-zest text-night mb-3">Alma Online</span>
+        <div className="font-display text-[30px] sm:text-[34px] font-extrabold leading-[1.05]">Welcome back. <span className="text-zest">Let's keep your streak alive.</span></div>
+      </div>
+      <div className="w-full max-w-[420px] bg-white border border-line rounded-3xl p-7 sm:p-9 shadow-pop rise" style={{ '--i': 1 }}>
+        <h1 className="font-display text-[22px] font-semibold leading-tight">Log in</h1>
+        <p className="text-sm text-graphite/60 mt-1.5 mb-6">Use the phone number you signed up with.</p>
         <form onSubmit={handleSubmit} className="space-y-5">
           <label className="block">
             <span className="text-[13px] font-medium text-graphite/80">Phone number</span>

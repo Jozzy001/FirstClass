@@ -1,0 +1,694 @@
+{
+  "courseCode": "CHM113",
+  "topics": [
+    {
+      "id": "lab-foundations",
+      "title": "Laboratory Foundations, Safety, Solutions and Yield",
+      "intro": "Every practical starts here: how to work safely, how to make a solution of exactly known strength, and how to judge whether a preparation worked. These are easy marks if you know the rules.",
+      "keyFormula": "M1V1 = M2V2;  % yield = actual ÷ theoretical × 100",
+      "sections": [
+        {
+          "id": "safety",
+          "title": "Safety rules and the record book",
+          "body": [
+            "**Diluting acids:** always add **acid to water** slowly, with stirring. Never add water to concentrated acid, because the heat can make it spit.",
+            "**Inflammable solvents** (ether, ethanol and similar) are heated on a **water or steam bath or a mantle**, never over a naked flame.",
+            "**Sodium and potassium fires:** never use water. Smother them with **sand or a dry extinguisher**.",
+            "**Chemical burns:** flush with plenty of water. For **acid** on skin follow with **saturated NaHCO₃**; for **alkali** on skin follow with **1% ethanoic acid**.",
+            "**Record book:** write directly in **ink** (no loose scraps), note physical properties, and run a **blank (control) test** whenever a result is unclear."
+          ],
+          "keyPoints": [
+            "Acid goes into water, never water into acid.",
+            "Flammable solvent: water bath or mantle, no naked flame.",
+            "Metal fire (Na, K): sand or dry extinguisher, never water.",
+            "Acid burn: water, then saturated NaHCO₃. Alkali burn: water, then 1% ethanoic acid.",
+            "Record in ink; use a blank test when unsure."
+          ],
+          "exercises": [
+            {
+              "prompt": "How should concentrated sulphuric acid be diluted?",
+              "options": [
+                "Add water quickly to the acid",
+                "Add both together at once",
+                "Add the acid slowly to water, stirring",
+                "Heat the acid first, then add water"
+              ],
+              "correctIndex": 2,
+              "explanation": "Adding acid to water spreads the heat through a large volume of liquid. Water added to concentrated acid can boil and spit."
+            },
+            {
+              "prompt": "After washing alkali off the skin with water, which solution is applied?",
+              "options": [
+                "1% ethanoic acid",
+                "Saturated NaHCO₃",
+                "Concentrated HCl",
+                "Ethanol"
+              ],
+              "correctIndex": 0,
+              "explanation": "A weak acid neutralises the remaining alkali. Saturated NaHCO₃ is the follow-up for acid burns."
+            },
+            {
+              "prompt": "A small sodium fire starts on the bench. What do you use?",
+              "options": [
+                "Water",
+                "A wet cloth",
+                "A foam extinguisher containing water",
+                "Sand or a dry extinguisher"
+              ],
+              "correctIndex": 3,
+              "explanation": "Sodium reacts violently with water, so smother the fire instead."
+            }
+          ]
+        },
+        {
+          "id": "standard-solutions",
+          "title": "Primary standards and standard solutions",
+          "body": [
+            "A **primary standard** is a pure compound (impurities below **0.01%**) of definite composition. It is stable at room temperature and at oven temperature (**about 110 °C**), **not hygroscopic or efflorescent**, and has a **high molar mass** so that weighing errors are small. Examples: **anhydrous Na₂CO₃, potassium hydrogen phthalate, K₂Cr₂O₇**.",
+            "**Molarity (M)** = moles of solute per **1 dm³** of solution (mol dm⁻³).",
+            "**Dilution law: M₁V₁ = M₂V₂.** The moles of solute stay the same when you add solvent.",
+            "**To prepare a standard solution:** (1) grind and weigh the solid accurately (use a stoppered bottle for hygroscopic solids such as NaOH); (2) dissolve in a small volume of distilled water with a glass rod and transfer **quantitatively** through a funnel into a volumetric flask; (3) rinse the weighing bottle, rod and funnel into the flask several times; (4) mix, then add water dropwise until the **bottom of the meniscus sits on the mark**; invert thoroughly."
+          ],
+          "keyPoints": [
+            "Primary standard: pure, stable, not hygroscopic, high molar mass.",
+            "NaOH is NOT a primary standard (it absorbs water and CO₂).",
+            "M₁V₁ = M₂V₂ for dilution.",
+            "Rinse all washings into the volumetric flask (quantitative transfer).",
+            "Read the bottom of the meniscus on the mark."
+          ],
+          "example": {
+            "problem": "How much 12 M HCl is needed to prepare 250 mL of 1.00 M HCl, and what mass of Na₂CO₃ makes 250 mL of 0.05 M solution?",
+            "steps": [
+              "Dilution: M₁V₁ = M₂V₂, so V₁ = (1.00 × 250) ÷ 12.",
+              "V₁ = 20.8 mL of 12 M HCl, added to water, then made up to 250 mL.",
+              "Na₂CO₃: n = 0.05 × 0.250 = 0.0125 mol.",
+              "Mass = 0.0125 × 106 = 1.325 g."
+            ],
+            "answer": "20.8 mL of 12 M HCl; 1.325 g of Na₂CO₃"
+          },
+          "exercises": [
+            {
+              "prompt": "Which of these is a primary standard?",
+              "options": [
+                "NaOH",
+                "Anhydrous Na₂CO₃",
+                "Concentrated HCl",
+                "KMnO₄"
+              ],
+              "correctIndex": 1,
+              "explanation": "Anhydrous Na₂CO₃ is pure and stable. NaOH absorbs water and CO₂, concentrated HCl is of variable strength and KMnO₄ slowly decomposes."
+            },
+            {
+              "prompt": "Why is a primary standard chosen with a high molar mass?",
+              "options": [
+                "It dissolves faster",
+                "It is cheaper",
+                "It does not need a balance",
+                "The weighing error becomes a smaller fraction of the amount"
+              ],
+              "correctIndex": 3,
+              "explanation": "A larger mass is weighed for the same number of moles, so a fixed balance error matters less."
+            },
+            {
+              "prompt": "A solution is diluted. Which quantity does not change?",
+              "options": [
+                "The concentration",
+                "The number of moles of solute",
+                "The volume",
+                "The density"
+              ],
+              "correctIndex": 1,
+              "explanation": "Moles of solute stay constant, which gives M₁V₁ = M₂V₂."
+            }
+          ]
+        },
+        {
+          "id": "percent-yield",
+          "title": "Percent yield",
+          "body": [
+            "**% yield = (actual yield ÷ theoretical yield) × 100.** The theoretical yield is calculated from the **limiting reagent** only; solvents and catalysts are ignored.",
+            "**Worked case from the manual:** (COOH)₂ + 2C₂H₅OH → (COOC₂H₅)₂ + 2H₂O. You start with 45 g (0.50 mol) of ethanedioic acid and 81 g (1.76 mol) of ethanol. The acid is limiting, because the equation needs only 1.00 mol of ethanol for 0.50 mol of acid. 90 g of acid would give 146 g of ester, so 45 g gives 146 ÷ 90 × 45 = **73 g** (0.50 mol).",
+            "If you actually collect 57 g, **% yield = 57 ÷ 73 × 100 = 78.1%** (the manual rounds it to 78%)."
+          ],
+          "keyPoints": [
+            "Find the limiting reagent first.",
+            "Theoretical yield is based on the limiting reagent.",
+            "% yield = actual ÷ theoretical × 100.",
+            "Worked case: 57 g actual from 73 g theoretical = 78.1%."
+          ],
+          "exercises": [
+            {
+              "prompt": "A preparation has a theoretical yield of 73 g and an actual yield of 57 g. What is the % yield?",
+              "options": [
+                "78.1%",
+                "128%",
+                "57%",
+                "21.9%"
+              ],
+              "correctIndex": 0,
+              "explanation": "57 ÷ 73 × 100 = 78.1%."
+            },
+            {
+              "prompt": "On which quantity is the theoretical yield based?",
+              "options": [
+                "The excess reagent",
+                "The solvent",
+                "The limiting reagent",
+                "The catalyst"
+              ],
+              "correctIndex": 2,
+              "explanation": "The reagent that runs out first sets the maximum amount of product."
+            },
+            {
+              "prompt": "In the esterification of 45 g (0.50 mol) ethanedioic acid with 81 g (1.76 mol) ethanol, which is the limiting reagent?",
+              "options": [
+                "Ethanol",
+                "Ethanedioic acid",
+                "Water",
+                "Neither"
+              ],
+              "correctIndex": 1,
+              "explanation": "The equation needs 2 mol ethanol per mol acid, so 0.50 mol acid needs only 1.00 mol ethanol and 1.76 mol is available."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "melting-point-recrystallisation",
+      "title": "Melting Point and Recrystallisation",
+      "intro": "Two techniques that go together: recrystallisation cleans a solid, and the melting point tells you whether it is clean. Examiners love the explanations (why a range is wide, why not reuse a capillary) and the yield calculation.",
+      "keyFormula": "Pure solid: sharp m.p. (1–2 °C); impurities lower and broaden it",
+      "sections": [
+        {
+          "id": "melting-point",
+          "title": "Melting point and mixed melting point",
+          "body": [
+            "A **pure solid melts sharply over a narrow range (1–2 °C)** at a fixed temperature. **Impurities lower the melting point and broaden the range.** A wide range therefore points to impurities (it can also mean decomposition or polymorphism).",
+            "**Method:** powder the dry sample and pack a **3–5 mm** column into a sealed capillary tube. Fasten it to the thermometer bulb with a rubber band that stays **above the paraffin oil level**. Heat with stirring to find the approximate melting range. Cool about **20 °C below** it, take a **fresh capillary**, and heat **slowly (1–2 °C per minute)** near the melting point for the accurate reading.",
+            "**Heating rate:** too fast and the thermometer lags behind the sample, giving a reading that is too high and a broad range. Too slow and the sample may decompose or oxidise.",
+            "**Never reuse a melted capillary:** the resolidified material traps air, may pack as a different crystal form, or may have partly decomposed, so the next reading is unreliable.",
+            "**Mixed melting point:** blend the unknown with an authentic sample (about 50:50). If the melting point is **not depressed**, they are the **same compound**. If it is lower and broader, they are **different**."
+          ],
+          "keyPoints": [
+            "Pure: sharp (1–2 °C). Impure: lower and broader.",
+            "Rubber band stays above the oil; sample 3–5 mm; fresh capillary every time.",
+            "Slow heating (1–2 °C/min) near the melting point.",
+            "Mixed m.p.: no depression = identical; depression = different."
+          ],
+          "figure": {
+            "file": "chm113-melting-point.png",
+            "alt": "Apparatus with a thermometer and capillary tube in a paraffin oil bath, with rubber band above the oil. Panels explain that a pure solid melts sharply over 1 to 2 degrees, an impure one melts lower and broader, and how a mixed melting point identifies an unknown.",
+            "caption": "Melting point apparatus and interpretation"
+          },
+          "exercises": [
+            {
+              "prompt": "A solid melts over a range of 8 °C. This suggests",
+              "options": [
+                "Impurities (or decomposition)",
+                "A very pure sample",
+                "A high molar mass",
+                "A liquid"
+              ],
+              "correctIndex": 0,
+              "explanation": "Impure solids melt over a wide range and at a lower temperature."
+            },
+            {
+              "prompt": "A mixed melting point shows no depression. The unknown is",
+              "options": [
+                "A different compound",
+                "A mixture of two compounds",
+                "The same compound as the authentic sample",
+                "Impossible to tell"
+              ],
+              "correctIndex": 2,
+              "explanation": "A pure compound mixed with itself keeps the same sharp melting point."
+            },
+            {
+              "prompt": "Why is the capillary not reused after the sample has melted?",
+              "options": [
+                "The resolidified sample may trap air, change crystal form or decompose",
+                "The glass becomes too hot to hold",
+                "The thermometer will break",
+                "The oil level rises"
+              ],
+              "correctIndex": 0,
+              "explanation": "Any of these changes alters the observed melting point."
+            }
+          ]
+        },
+        {
+          "id": "recrystallisation",
+          "title": "Recrystallisation and choosing a solvent",
+          "body": [
+            "Recrystallisation purifies a solid: dissolve it in a **hot solvent**, filter off the insoluble impurities **while hot**, then let the solution **cool** so that pure crystals form and the soluble impurities stay dissolved.",
+            "**A good solvent** is one in which the compound is **insoluble cold but soluble hot**, that does not react with it, and in which the impurities stay dissolved (or are removed by charcoal). **Solvent test:** try cold first; if it does not dissolve, warm it. If more than **5 times the volume** is needed when hot, reject that solvent. Cool and scratch with a glass rod to see whether crystals form.",
+            "**Steps:** boiling chips and solvent in a conical flask, boil gently on a water bath until dissolved. Add about **1/10 by weight of decolourising charcoal**, heat about 5 minutes, and **filter hot** (preheated fluted paper or Buchner funnel). Cool the closed flask, collect crystals by **vacuum filtration**, wash with a **small amount of cold solvent**, press dry and dry to **constant mass**."
+          ],
+          "keyPoints": [
+            "Good solvent: insoluble cold, soluble hot, unreactive.",
+            "Filter HOT so the product does not crystallise in the funnel.",
+            "Charcoal (about 1/10 by weight) removes coloured impurities.",
+            "Wash crystals with a little COLD solvent so little product dissolves.",
+            "Dry to constant mass."
+          ],
+          "example": {
+            "problem": "A compound has solubility 6.8 g per 100 mL in boiling water and 0.33 g per 100 mL at 25 °C. What is the maximum recovery when 10 g is recrystallised?",
+            "steps": [
+              "Minimum hot water = 10 ÷ 6.8 × 100 = 147 mL.",
+              "Left dissolved at 25 °C = 147 × 0.33 ÷ 100 = 0.49 g.",
+              "Crystals recovered = 10 − 0.49 = 9.51 g.",
+              "Maximum yield = 9.51 ÷ 10 × 100 = 95.1%."
+            ],
+            "answer": "147 mL of hot water; maximum recovery about 95.1%. (The manual prints the two solubility figures in a garbled way; these are the values it intends.)"
+          },
+          "figure": {
+            "file": "chm113-recrystallisation.png",
+            "alt": "Six step boxes: choose solvent, dissolve, decolourise with charcoal, filter hot, cool slowly, collect by vacuum filtration and dry. A worked example finds 147 mL hot water, 0.49 g lost and a 95.1 percent maximum yield, and a diagram shows a Buchner funnel on a filter flask.",
+            "caption": "Recrystallisation steps and a worked maximum-yield calculation"
+          },
+          "exercises": [
+            {
+              "prompt": "Which property makes a good recrystallisation solvent?",
+              "options": [
+                "Dissolves it equally at all temperatures",
+                "Reacts with the solid",
+                "Boils below room temperature",
+                "Dissolves the solid hot but not cold"
+              ],
+              "correctIndex": 3,
+              "explanation": "The solubility difference between hot and cold is what lets crystals form on cooling."
+            },
+            {
+              "prompt": "Why is the crystal cake washed with cold solvent?",
+              "options": [
+                "Cold solvent is cheaper",
+                "Hot or warm solvent would dissolve some of the product",
+                "To remove charcoal",
+                "To dry the crystals faster"
+              ],
+              "correctIndex": 1,
+              "explanation": "A small amount of cold solvent removes the mother liquor while losing little product."
+            },
+            {
+              "prompt": "What is added to remove coloured impurities?",
+              "options": [
+                "Boiling chips",
+                "Ice",
+                "Sodium chloride",
+                "Decolourising charcoal"
+              ],
+              "correctIndex": 3,
+              "explanation": "Charcoal adsorbs coloured impurities; it is then filtered off hot."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distillation",
+      "title": "Distillation: Simple and Fractional",
+      "intro": "Distillation separates liquids by boiling point. You need to know when simple distillation is enough, why a fractionating column sharpens the separation, and the safety rules.",
+      "keyFormula": "Simple: large b.p. difference or non-volatile impurity. Fractional: close b.p., column gives repeated vaporise-condense steps",
+      "sections": [
+        {
+          "id": "simple-fractional",
+          "title": "Simple versus fractional distillation",
+          "body": [
+            "**Simple distillation** separates liquids with **large boiling point differences**, or removes **non-volatile impurities**. **Fractional distillation** uses a **packed or Vigreux column** that gives many repeated vapour-liquid equilibria, so it can separate **miscible liquids with close boiling points**.",
+            "**Rules:** add fresh **boiling chips before heating** (never to a hot liquid), keep the **thermometer bulb at the side-arm level**, heat low-boiling flammable liquids (**below 80 °C**) on a **water bath**, and **never distil to dryness**. Cold water enters the condenser at the **bottom** and leaves at the **top**.",
+            "**Distillation curves:** record the temperature at regular volume intervals (every 2 mL in Expt 3, every 0.5 mL in Expts 4A and 4B). A **pure liquid gives a flat plateau**; a **mixture gives a sloping curve**. Fractional distillation (4B/C) gives **sharper plateaus and higher purity** than simple distillation (4A).",
+            "**Special cases:** an **azeotrope** boils at **constant composition and temperature**, so it cannot be separated by ordinary distillation. **Immiscible liquids** boil at a temperature **below the lower-boiling component**, which is the basis of **steam distillation**."
+          ],
+          "keyPoints": [
+            "Simple: big b.p. difference or non-volatile impurity. Fractional: close b.p.",
+            "Boiling chips go in before heating, never into hot liquid.",
+            "Thermometer bulb at the side-arm; water in low, out high.",
+            "Plateau = pure liquid; slope = mixture.",
+            "Azeotrope: constant composition. Immiscible liquids: boil below the lower b.p."
+          ],
+          "figure": {
+            "file": "chm113-distillation.png",
+            "alt": "Two apparatus diagrams side by side. Simple distillation has a flask, still head with thermometer, tilted condenser and receiver. Fractional distillation adds a packed column. Notes beneath each explain when to use it.",
+            "caption": "Simple and fractional distillation"
+          },
+          "exercises": [
+            {
+              "prompt": "Which method separates two miscible liquids whose boiling points are close?",
+              "options": [
+                "Simple distillation",
+                "Fractional distillation",
+                "Filtration",
+                "Sublimation"
+              ],
+              "correctIndex": 1,
+              "explanation": "The column provides repeated vaporisation and condensation, which improves separation."
+            },
+            {
+              "prompt": "Where does the cooling water enter the condenser?",
+              "options": [
+                "At the top",
+                "From the receiver",
+                "It is not used",
+                "At the bottom (low end)"
+              ],
+              "correctIndex": 3,
+              "explanation": "Entering at the bottom keeps the jacket full of water."
+            },
+            {
+              "prompt": "A boiling point against volume graph shows a flat plateau. What does it indicate?",
+              "options": [
+                "A mixture",
+                "A solid",
+                "A pure liquid distilling",
+                "An azeotrope only"
+              ],
+              "correctIndex": 2,
+              "explanation": "A pure liquid boils at a constant temperature."
+            }
+          ]
+        },
+        {
+          "id": "esterification-trap",
+          "title": "Esterification with a water separator (Expt 3)",
+          "body": [
+            "Esterification is an **equilibrium**: acid + alcohol ⇌ ester + water. Refluxing with **benzene or toluene** and a **water separator** removes the water **continuously**, because the water boils off as an **azeotrope** and collects in the trap.",
+            "By **Le Chatelier's principle**, removing a product **shifts the equilibrium to the right**, so the **yield of ester increases**."
+          ],
+          "keyPoints": [
+            "Esterification is reversible.",
+            "Removing water shifts the equilibrium towards the ester (Le Chatelier).",
+            "Benzene or toluene forms an azeotrope with water."
+          ],
+          "exercises": [
+            {
+              "prompt": "Why is water removed during esterification?",
+              "options": [
+                "To shift the equilibrium towards the ester",
+                "To make the mixture hotter",
+                "To neutralise the acid",
+                "To dissolve the ester"
+              ],
+              "correctIndex": 0,
+              "explanation": "Taking away a product pushes the reaction forward."
+            },
+            {
+              "prompt": "Which principle explains the increased ester yield?",
+              "options": [
+                "Hess's law",
+                "Boyle's law",
+                "Le Chatelier's principle",
+                "Avogadro's law"
+              ],
+              "correctIndex": 2,
+              "explanation": "The system opposes the change by making more ester and water."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acetanilide-aspirin",
+      "title": "Preparing Acetanilide and Aspirin",
+      "intro": "Both preparations are acylations with ethanoic anhydride. The exam asks for quantities, conditions, the role of each reagent, how you check the product and the percent yield.",
+      "keyFormula": "Acylation with (CH3CO)2O; % yield = actual ÷ theoretical × 100",
+      "sections": [
+        {
+          "id": "acetanilide",
+          "title": "Acetanilide (Expt 5)",
+          "body": [
+            "**Reaction:** aniline + ethanoic anhydride → **acetanilide** + ethanoic acid. This is **acylation of an amine**.",
+            "**Procedure:** mix **9.3 g aniline**, **10 mL ethanoic anhydride**, **10 mL glacial ethanoic acid** and **0.1 g zinc dust** (the zinc helps to suppress colour). **Reflux for 20–30 minutes.** Pour into **200 mL of water**, warm and stir until the anhydride smell has gone, **chill in ice**, filter, wash, dry, weigh, calculate the % yield and recrystallise 2 g.",
+            "**Checking the product:** literature melting point is about **113–114 °C**. To prove you have the **mono-acetyl compound (C₆H₅NHCOCH₃)** and not a diacetyl compound, take a **mixed melting point** with authentic acetanilide, or use **IR or NMR** (an **N–H** stretch is present), or other characterisation."
+          ],
+          "keyPoints": [
+            "Acylation of aniline with ethanoic anhydride gives acetanilide.",
+            "Reflux 20–30 min; pour into water; chill; filter.",
+            "Zinc dust suppresses coloured by-products.",
+            "Literature m.p. about 113–114 °C.",
+            "Mono-acetyl proof: mixed m.p., IR/NMR (N–H present)."
+          ],
+          "figure": {
+            "file": "chm113-reflux-preparations.png",
+            "alt": "A reflux apparatus with condenser above a round flask. Two boxes summarise the acetanilide and aspirin preparations with quantities, conditions and melting points, and a green box explains why ethanoic anhydride is used instead of ethanoic acid.",
+            "caption": "Reflux apparatus and the two acylation preparations"
+          },
+          "exercises": [
+            {
+              "prompt": "What is the purpose of the zinc dust in the preparation of acetanilide?",
+              "options": [
+                "It is the catalyst for acylation",
+                "It neutralises the acid",
+                "It dissolves the aniline",
+                "It helps to prevent coloured impurities forming"
+              ],
+              "correctIndex": 3,
+              "explanation": "Zinc reduces coloured oxidation products, giving a lighter product."
+            },
+            {
+              "prompt": "Pouring the reaction mixture into water is done to",
+              "options": [
+                "Cool it for distillation",
+                "Hydrolyse the excess anhydride and precipitate the product",
+                "Dissolve the acetanilide",
+                "Make the aniline react"
+              ],
+              "correctIndex": 1,
+              "explanation": "The excess anhydride is destroyed, and acetanilide, which is poorly soluble in cold water, crystallises."
+            },
+            {
+              "prompt": "Which observation would confirm the product is acetanilide and not aniline?",
+              "options": [
+                "Boiling point of 184 °C",
+                "A pleasant fruity smell",
+                "Dissolves in water readily",
+                "Melting point close to 113–114 °C"
+              ],
+              "correctIndex": 3,
+              "explanation": "Acetanilide is a solid melting at about 114 °C. Aniline is a liquid."
+            }
+          ]
+        },
+        {
+          "id": "aspirin",
+          "title": "Aspirin (Expt 9)",
+          "body": [
+            "**Reaction:** salicylic acid + ethanoic anhydride → **aspirin (acetylsalicylic acid)** + ethanoic acid. This acylates the **phenolic –OH group**.",
+            "**Procedure:** **9.7 g salicylic acid**, **13.2 mL ethanoic anhydride** and **10 drops of conc. H₂SO₄**, warmed at **60 °C for about 15 minutes**. Pour into **150 mL of water**, stir until the odour clears, chill, filter, wash, dry, weigh, recrystallise 2 g and check the melting point (**135–137 °C, with decomposition**). Test with **5% FeCl₃**: salicylic acid (a phenol) gives a purple colour, pure aspirin gives none.",
+            "**Role of H₂SO₄:** it **protonates the carbonyl oxygen** of the anhydride, which makes the carbonyl carbon **more electrophilic** so that the phenolic –OH can attack it.",
+            "**Why ethanoic anhydride, not ethanoic acid or acetyl chloride?** The anhydride acylates faster and almost irreversibly. Its by-product is ethanoic acid, so **no water** forms to hydrolyse the aspirin back. It is **safer and less fuming** than acetyl chloride."
+          ],
+          "keyPoints": [
+            "Aspirin = acetylsalicylic acid; the phenolic –OH is acetylated.",
+            "60 °C for 15 min with 10 drops of conc. H₂SO₄.",
+            "H₂SO₄ protonates the anhydride, making it more electrophilic.",
+            "m.p. 135–137 °C (decomposes). FeCl₃: purple means unreacted salicylic acid.",
+            "Anhydride is better than ethanoic acid (no water) and safer than acetyl chloride."
+          ],
+          "exercises": [
+            {
+              "prompt": "What is the role of concentrated sulphuric acid in the aspirin preparation?",
+              "options": [
+                "It dehydrates aspirin",
+                "It protonates the anhydride, making it more electrophilic",
+                "It neutralises salicylic acid",
+                "It colours the product"
+              ],
+              "correctIndex": 1,
+              "explanation": "Protonation of the carbonyl oxygen makes the carbonyl carbon more attractive to the phenolic oxygen."
+            },
+            {
+              "prompt": "Aspirin treated with 5% FeCl₃ gives no purple colour. This means",
+              "options": [
+                "No free phenolic –OH, so the aspirin is pure",
+                "The aspirin is impure",
+                "Salicylic acid is present",
+                "The test was done at the wrong temperature"
+              ],
+              "correctIndex": 0,
+              "explanation": "Salicylic acid has a free phenolic –OH and gives a violet complex with Fe³⁺. Aspirin has no free phenol."
+            },
+            {
+              "prompt": "Why is ethanoic anhydride preferred to ethanoic acid for acylation?",
+              "options": [
+                "It is cheaper",
+                "It is a solid",
+                "The reaction is faster and irreversible, and gives no water",
+                "It is a stronger base"
+              ],
+              "correctIndex": 2,
+              "explanation": "No water means no back-hydrolysis of the product."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "functional-group-tests",
+      "title": "Functional Group Tests",
+      "intro": "Experiments 6 to 8 give you unknown liquids and ask you to identify them. Learn each test, the positive result, and the order in which you would run them.",
+      "keyFormula": "2,4-DNP = C=O; Tollens' = aldehyde; I2/NaOH = CH3CO– or CH3CH(OH)–; Lucas = 1°/2°/3° alcohol",
+      "sections": [
+        {
+          "id": "carbonyl-alcohol-tests",
+          "title": "Carbonyls, iodoform and alcohols",
+          "body": [
+            "**2,4-DNP** gives a **yellow, orange or red precipitate** (hydrazone) with any **aldehyde or ketone**. An ether such as (C₂H₅)₂O gives nothing, so 2,4-DNP separates carbonyls from ethers.",
+            "**Tollens' reagent** gives a **silver mirror** with aldehydes only. **Benedict's** reagent gives a **brick-red or orange precipitate** with **aliphatic** aldehydes and reducing sugars. Ketones give no result, and aromatic aldehydes fail Benedict's.",
+            "**Iodoform test (I₂ + NaOH):** pale yellow **CHI₃**, antiseptic smell, **m.p. 119 °C**, with **methyl ketones (CH₃CO–)** and **CH₃CH(OH)R** alcohols. Ethanol and propan-2-ol are **positive**; methanol is **negative**. **Mechanism:** three alpha-halogenations in base give RCOCI₃, then OH⁻ cleaves it to RCOO⁻ and CHI₃.",
+            "**Alcohols:** **sodium** gives **H₂ gas**. **CrO₃/H₂SO₄** turns **blue-green** with 1° and 2° alcohols but **not 3°**. **Lucas reagent** (ZnCl₂/HCl): **3°** cloudy **immediately**, **2°** in **2–5 minutes**, **1°** **slowly**. Note that C₂H₅OH and CH₃CH₂OH are the same compound, written two ways.",
+            "**Alkenes:** Br₂/CCl₄ decolourises **rapidly without HBr fumes**, and cold dilute KMnO₄ goes from **purple to brown MnO₂**."
+          ],
+          "keyPoints": [
+            "2,4-DNP: any carbonyl (not ethers).",
+            "Tollens' (silver mirror): aldehydes only. Benedict's: aliphatic aldehydes.",
+            "Iodoform: CH₃CO– and CH₃CH(OH)R; ethanol yes, methanol no.",
+            "Lucas: 3° at once, 2° in 2–5 min, 1° slow. CrO₃: 1° and 2° blue-green.",
+            "Alkenes: Br₂ decolourised with no HBr; KMnO₄ purple to brown."
+          ],
+          "figure": {
+            "file": "chm113-functional-tests.png",
+            "alt": "A table of eight functional groups with the test reagent and the positive observation, including 2,4-DNP, Tollens, iodoform, bromine, Lucas, sodium hydrogencarbonate, ferric chloride and the hydroxamic acid test.",
+            "caption": "Summary table of functional group tests"
+          },
+          "exercises": [
+            {
+              "prompt": "Which test separates an aldehyde from a ketone?",
+              "options": [
+                "2,4-DNP",
+                "Iodoform",
+                "Tollens' reagent",
+                "Lucas test"
+              ],
+              "correctIndex": 2,
+              "explanation": "Both give a precipitate with 2,4-DNP. Only aldehydes reduce Tollens' reagent to a silver mirror."
+            },
+            {
+              "prompt": "Which of these gives a positive iodoform test?",
+              "options": [
+                "Ethanol",
+                "Methanol",
+                "Propan-1-ol",
+                "Methanal"
+              ],
+              "correctIndex": 0,
+              "explanation": "Ethanol contains CH₃CH(OH)–, which is oxidised to CH₃CHO and gives CHI₃."
+            },
+            {
+              "prompt": "A tertiary alcohol with Lucas reagent gives",
+              "options": [
+                "No reaction ever",
+                "Cloudiness only after an hour",
+                "Cloudiness immediately",
+                "A silver mirror"
+              ],
+              "correctIndex": 2,
+              "explanation": "The tertiary carbocation forms easily, so the chloride appears at once."
+            }
+          ]
+        },
+        {
+          "id": "acid-phenol-ester-tests",
+          "title": "Acids, phenols and esters",
+          "body": [
+            "**Carboxylic acids:** **NaHCO₃** gives **effervescence of CO₂**. Warming with ethanol and a drop of conc. H₂SO₄ gives a **fruity ester smell**.",
+            "**Phenols:** **neutral FeCl₃** gives a red, purple or green complex; **bromine water** gives a **white or yellow tribromo precipitate**; coupling with a diazonium salt gives a **bright azo dye**.",
+            "**Esters (hydroxamic acid test):** warm with NH₂OH and alkali, **acidify**, then add FeCl₃: a **deep red-violet Fe³⁺ complex** is positive. Lactones (cyclic esters) also respond.",
+            "**Expt 8 worked results:** NaHCO₃ gives effervescence **only with propanoic acid**. The hydroxamic acid test is positive for **ethyl propanoate** and **2-phenylbutyrolactone**. **2,4-DNP** gives a hydrazone with the ketone **3-pentanone**."
+          ],
+          "keyPoints": [
+            "Acid: NaHCO₃ effervescence.",
+            "Phenol: FeCl₃ colour, bromine water white ppt, azo dye.",
+            "Ester: hydroxamic acid test, red-violet.",
+            "Expt 8: effervescence = propanoic acid; red-violet = ester and lactone; 2,4-DNP = 3-pentanone."
+          ],
+          "exercises": [
+            {
+              "prompt": "A liquid gives effervescence with NaHCO₃. It is probably",
+              "options": [
+                "A carboxylic acid",
+                "An ester",
+                "A ketone",
+                "An ether"
+              ],
+              "correctIndex": 0,
+              "explanation": "Acids release CO₂ from hydrogencarbonates."
+            },
+            {
+              "prompt": "A white precipitate forms with bromine water. The compound is most likely",
+              "options": [
+                "An alkane",
+                "An ester",
+                "A ketone",
+                "A phenol"
+              ],
+              "correctIndex": 3,
+              "explanation": "The ring is activated, giving 2,4,6-tribromophenol."
+            },
+            {
+              "prompt": "The hydroxamic acid test gives a deep red-violet colour with",
+              "options": [
+                "An alcohol",
+                "An ester",
+                "An aldehyde",
+                "An alkane"
+              ],
+              "correctIndex": 1,
+              "explanation": "The hydroxamic acid formed complexes with Fe³⁺."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam-revision-sheet",
+      "title": "Exam Revision Sheet",
+      "intro": "One page of the facts that CHM 113 questions repeat. Read it the night before.",
+      "keyFormula": "Numbers, conditions and results in one place",
+      "sections": [
+        {
+          "id": "revision",
+          "title": "One-page revision sheet",
+          "body": [
+            "**Safety.** Acid into water. Water-bath for flammables (below 80 °C). Sodium fire: sand or dry extinguisher. Acid burn: water then saturated NaHCO₃. Alkali burn: water then 1% ethanoic acid. Record in ink; run a blank test.",
+            "**Standards and yield.** Primary standard: pure (<0.01% impurities), stable at 110 °C, not hygroscopic, high molar mass (Na₂CO₃, KHP, K₂Cr₂O₇). M₁V₁ = M₂V₂. % yield = actual ÷ theoretical × 100 using the limiting reagent. 45 g acid to 73 g ester, 57 g obtained = 78.1%.",
+            "**Melting point.** Pure: sharp, 1–2 °C. Impure: lower and broader. Capillary 3–5 mm, rubber band above oil, slow heating (1–2 °C/min), never reuse a melted capillary. Mixed m.p.: no depression = same compound.",
+            "**Recrystallisation.** Solvent insoluble cold, soluble hot. Reject if more than 5× volume needed. Charcoal about 1/10 by weight. Filter hot. Cool, vacuum filter, wash with a little cold solvent, dry to constant mass. Example: 10 g gives 147 mL hot water and 95.1% maximum recovery.",
+            "**Distillation.** Simple: large b.p. difference. Fractional: close b.p., column. Chips in before heating; thermometer at side-arm; water in low, out high; never to dryness. Plateau = pure; slope = mixture. Azeotrope = constant composition. Water trap in esterification shifts equilibrium right.",
+            "**Preparations.** Acetanilide: 9.3 g aniline, 10 mL anhydride, 10 mL glacial acid, 0.1 g Zn, reflux 20–30 min, into 200 mL water, m.p. 113–114 °C. Aspirin: 9.7 g salicylic acid, 13.2 mL anhydride, 10 drops H₂SO₄, 60 °C 15 min, 150 mL water, m.p. 135–137 °C, FeCl₃ test.",
+            "**Tests.** 2,4-DNP: carbonyl. Tollens': aldehyde. Benedict's: aliphatic aldehyde. Iodoform: CH₃CO– and CH₃CH(OH)R (ethanol yes, methanol no). Lucas: 3° immediate, 2° 2–5 min, 1° slow. NaHCO₃: acid. FeCl₃: phenol. Hydroxamic acid: ester."
+          ],
+          "keyPoints": [
+            "Learn the quantities and temperatures in the two preparations.",
+            "Know each test, positive result and which group it identifies.",
+            "Know why you do each step (the explanations are marked)."
+          ],
+          "exercises": [
+            {
+              "prompt": "Which experiment uses 9.3 g of aniline?",
+              "options": [
+                "Preparation of aspirin",
+                "Preparation of acetanilide",
+                "Recrystallisation",
+                "Melting point"
+              ],
+              "correctIndex": 1,
+              "explanation": "Expt 5 uses 9.3 g aniline, 10 mL ethanoic anhydride and 10 mL glacial acid."
+            },
+            {
+              "prompt": "Which test is positive for CH₃CH(OH)R?",
+              "options": [
+                "Tollens' test",
+                "Benedict's test",
+                "Bromine water",
+                "Iodoform test"
+              ],
+              "correctIndex": 3,
+              "explanation": "I₂/NaOH oxidises it to a methyl ketone, which then gives CHI₃."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

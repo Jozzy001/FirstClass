@@ -6,18 +6,21 @@ server (admin actions, referral check, payments later) keeps running on Vercel, 
 passes those requests along. Nothing about your Vercel project is deleted.
 
 ## 1. Create the Cloudflare project (about 10 minutes)
-1. Go to dash.cloudflare.com and sign up (free, no card needed).
-2. Left menu: **Workers & Pages** -> **Create** -> **Pages** tab -> **Connect to Git**.
-3. Connect your GitHub account and choose the **FirstClass** repository.
-4. Fill the build settings exactly:
-   - **Framework preset:** None
+Use your existing Cloudflare account (the same one as FOT).
+1. Go to dash.cloudflare.com -> **Workers & Pages** -> **Create** -> **Import a repository** (Connect to Git).
+2. Choose the **FirstClass** repository. Name the project `alma-online`.
+3. Build settings:
    - **Build command:** `npm run build`
-   - **Build output directory:** `dist`
-5. Open **Environment variables** (Production) and add:
-   - `API_ORIGIN` = your current Vercel address with https and no slash at the end,
-     e.g. `https://firstclassng.vercel.app`
-   - `NODE_VERSION` = `20`
-6. Click **Save and Deploy**. When it finishes you get an address like `alma-online.pages.dev`.
+   - **Deploy command:** `npx wrangler deploy` (leave the default)
+   - **Root directory:** leave empty (the app is at the top of this repository, not in a subfolder)
+4. Under **Build variables** (not the runtime variables) add `NODE_VERSION` = `20`, and the same 6 `VITE_FIREBASE_*`
+   values that Vercel has, because the app is built on Cloudflare now.
+5. Click **Save and Deploy**. You get an address like `alma-online.<your-name>.workers.dev`.
+   The file `wrangler.jsonc` already tells Cloudflare what to serve and where the server is
+   (`API_ORIGIN`, currently `https://almaonline.vercel.app`). If your Vercel address is different,
+   edit that one line and push.
+   (Prefer the older **Pages** route? It works too: build command `npm run build`, output folder `dist`,
+   and add `API_ORIGIN` as a variable.)
 
 ## 2. Test it on the network that has the problem
 Open the new `.pages.dev` address on the phone or network where Vercel fails.
@@ -39,6 +42,10 @@ fix it under Settings -> Environment variables, then **Retry deployment**.
 - Flashcards and timetable are saved on each phone for one address only, so they start empty on the new one.
 - Do not print flyers with the .pages.dev address. Buy your real domain first, then attach it to
   Cloudflare (Pages project -> Custom domains), and print that.
+
+## 6. Payments and links (do this once the new address works)
+In Vercel -> Settings -> Environment variables add `APP_URL` = your new Cloudflare address (https, no slash),
+then redeploy on Vercel. This makes payment links and returns come back to Cloudflare, not Vercel.
 
 ## Notes
 - Free plan limits: 500 builds a month and 100,000 server requests a day. You are far below both.

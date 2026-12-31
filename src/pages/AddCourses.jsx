@@ -43,6 +43,7 @@ const COURSE_CATALOG = [
   { code: 'CHM101', title: 'General Chemistry I', faculty: 'Sciences', dept: 'Life Sciences, Engineering, Industrial Physics · 1st semester' },
   { code: 'CHM107', title: 'General Chemistry Practical I', faculty: 'Sciences', dept: 'Life Sciences, Industrial Physics · 1st semester' },
   { code: 'CHM111', title: 'General Chemistry I', faculty: 'Sciences', dept: 'Chemistry · 1st semester' },
+  { code: 'CHM113', title: 'Organic Chemistry Practical', faculty: 'Sciences', dept: 'Chemistry · 1st semester', units: 1 },
   { code: 'CHM122', title: 'General Chemistry II', faculty: 'Sciences', dept: 'Chemistry · 2nd semester' },
   { code: 'GST121', title: 'Peace and Conflict Resolution', faculty: 'General Studies' },
   { code: 'EDF101', title: 'History of Education', faculty: 'Education' },
