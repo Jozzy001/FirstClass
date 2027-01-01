@@ -544,6 +544,66 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-electrostati-n037",
+          "prompt": "The force between 1 μC and 2 μC charges 0.3 m apart is",
+          "options": [
+            "2.0 N",
+            "0.6 N",
+            "0.2 N",
+            "0.02 N"
+          ],
+          "correctIndex": 2,
+          "explanation": "F = kq₁q₂/r² = 9 × 10⁹ × 2 × 10⁻¹² ÷ 0.09 = 0.2 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-electrostati-n038",
+          "prompt": "If the distance between two point charges is doubled, the force between them becomes",
+          "options": [
+            "one quarter",
+            "one half",
+            "double",
+            "four times"
+          ],
+          "correctIndex": 0,
+          "explanation": "Coulomb’s force varies as 1/r².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-electrostati-n039",
+          "prompt": "Charging a neutral conductor by bringing a charged rod near it, earthing it, and removing the earth connection first is called charging by",
+          "options": [
+            "conduction",
+            "friction",
+            "induction",
+            "radiation"
+          ],
+          "correctIndex": 2,
+          "explanation": "The rod never touches the conductor; the charge is induced.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-electrostati-n040",
+          "prompt": "The fact that charge always comes in whole multiples of e is called",
+          "options": [
+            "polarisation",
+            "conservation of charge",
+            "induction",
+            "quantisation of charge"
+          ],
+          "correctIndex": 3,
+          "explanation": "Charge is quantised: q = ne.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
         }
       ]
     },
@@ -985,6 +1045,81 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-electric-fie-n030",
+          "prompt": "A 2 μC charge placed in a field of 500 N/C feels a force of",
+          "options": [
+            "250 N",
+            "1.0 × 10⁻³ N",
+            "1.0 N",
+            "4 × 10⁻⁹ N"
+          ],
+          "correctIndex": 1,
+          "explanation": "F = qE = 2 × 10⁻⁶ × 500 = 1.0 × 10⁻³ N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-electric-fie-n031",
+          "prompt": "The field 0.5 m from a 5 nC point charge is",
+          "options": [
+            "360 N/C",
+            "90 N/C",
+            "180 N/C",
+            "45 N/C"
+          ],
+          "correctIndex": 2,
+          "explanation": "E = kQ/r² = 9 × 10⁹ × 5 × 10⁻⁹ ÷ 0.25 = 180 N/C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-electric-fie-n032",
+          "prompt": "A potential difference of 100 V across plates 2 cm apart gives a uniform field of",
+          "options": [
+            "200 V/m",
+            "50 V/m",
+            "5000 V/m",
+            "2000 V/m"
+          ],
+          "correctIndex": 2,
+          "explanation": "E = V/d = 100/0.02 = 5000 V/m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-electric-fie-n033",
+          "prompt": "An electron in a field of 1000 N/C has an acceleration of about (e = 1.6 × 10⁻¹⁹ C, m = 9.11 × 10⁻³¹ kg)",
+          "options": [
+            "5.7 × 10⁻¹⁸ m/s²",
+            "1.76 × 10¹¹ m/s²",
+            "1.76 × 10¹⁴ m/s²",
+            "9.8 m/s²"
+          ],
+          "correctIndex": 2,
+          "explanation": "a = eE/m = 1.6 × 10⁻¹⁹ × 1000 ÷ 9.11 × 10⁻³¹ = 1.76 × 10¹⁴ m/s².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-electric-fie-n034",
+          "prompt": "Electric field lines",
+          "options": [
+            "start on negative charges and end on positive charges",
+            "are closed loops for static charges",
+            "cross each other",
+            "start on positive charges and end on negative charges"
+          ],
+          "correctIndex": 3,
+          "explanation": "Field lines leave positive charges, enter negative ones and never cross.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
         }
       ]
     },
@@ -1381,6 +1516,81 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-gauss-law-n027",
+          "prompt": "The electric flux through a closed surface enclosing a charge Q in vacuum is",
+          "options": [
+            "Q/ε₀",
+            "Q/(4πε₀r²)",
+            "kQ",
+            "Qε₀"
+          ],
+          "correctIndex": 0,
+          "explanation": "Gauss’s law: Φ = Q_enclosed/ε₀.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-gauss-law-n028",
+          "prompt": "A closed surface encloses a net charge of zero. The net flux through it is",
+          "options": [
+            "infinite",
+            "Q/ε₀",
+            "negative",
+            "zero"
+          ],
+          "correctIndex": 3,
+          "explanation": "Net flux depends only on the enclosed charge.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-gauss-law-n029",
+          "prompt": "A charge of 8.85 nC sits at the centre of a cube. The total flux out of the cube is",
+          "options": [
+            "8.85 N·m²/C",
+            "1000 N·m²/C",
+            "100 N·m²/C",
+            "1.0 N·m²/C"
+          ],
+          "correctIndex": 1,
+          "explanation": "Φ = Q/ε₀ = 8.85 × 10⁻⁹ ÷ 8.85 × 10⁻¹² = 1000 N·m²/C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-gauss-law-n030",
+          "prompt": "For the cube in the previous question, the flux through one face is about",
+          "options": [
+            "167 N·m²/C",
+            "6000 N·m²/C",
+            "500 N·m²/C",
+            "1000 N·m²/C"
+          ],
+          "correctIndex": 0,
+          "explanation": "By symmetry each of the 6 faces carries 1000/6 ≈ 167 N·m²/C.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-gauss-law-n031",
+          "prompt": "The electric field inside the cavity of a charged conducting shell (no charge in the cavity) is",
+          "options": [
+            "σ/ε₀",
+            "kQ/r²",
+            "kQ/R²",
+            "zero"
+          ],
+          "correctIndex": 3,
+          "explanation": "Charge sits on the outer surface of a conductor, so the enclosed charge is zero.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
         }
       ]
     },
@@ -1747,6 +1957,96 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-electric-pot-n025",
+          "prompt": "The electric potential 0.3 m from a 2 nC point charge is",
+          "options": [
+            "6 V",
+            "600 V",
+            "180 V",
+            "60 V"
+          ],
+          "correctIndex": 3,
+          "explanation": "V = kQ/r = 9 × 10⁹ × 2 × 10⁻⁹ ÷ 0.3 = 60 V.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-electric-pot-n026",
+          "prompt": "The work done in moving a 2 μC charge through a potential difference of 150 V is",
+          "options": [
+            "3.0 × 10⁻⁸ J",
+            "7.5 × 10⁻⁵ J",
+            "3.0 × 10⁻⁴ J",
+            "75 J"
+          ],
+          "correctIndex": 2,
+          "explanation": "W = qΔV = 2 × 10⁻⁶ × 150 = 3.0 × 10⁻⁴ J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-electric-pot-n027",
+          "prompt": "An electron is accelerated from rest through 100 V. Its kinetic energy is",
+          "options": [
+            "1.6 eV",
+            "10 eV",
+            "1 eV",
+            "100 eV"
+          ],
+          "correctIndex": 3,
+          "explanation": "KE = eV = 100 eV = 1.6 × 10⁻¹⁷ J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-electric-pot-n028",
+          "prompt": "The potential at the midpoint between +3 nC and −3 nC charges is",
+          "options": [
+            "infinite",
+            "positive",
+            "zero",
+            "negative"
+          ],
+          "correctIndex": 2,
+          "explanation": "The two potentials are equal in size and opposite in sign, so they add to zero (though the field there is not zero).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-electric-pot-n029",
+          "prompt": "The potential energy of a 2 μC and a 3 μC charge 0.5 m apart is",
+          "options": [
+            "0.216 J",
+            "1.08 J",
+            "0.108 J",
+            "0.054 J"
+          ],
+          "correctIndex": 2,
+          "explanation": "U = kQq/r = 9 × 10⁹ × 6 × 10⁻¹² ÷ 0.5 = 0.108 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-electric-pot-n030",
+          "prompt": "Potentials from several point charges are combined by",
+          "options": [
+            "taking the largest",
+            "multiplying them",
+            "adding them as vectors",
+            "adding them as signed scalars"
+          ],
+          "correctIndex": 3,
+          "explanation": "Potential is a scalar, so there are no angles: V = kQ₁/r₁ + kQ₂/r₂ + …",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
         }
       ]
     },
@@ -2293,6 +2593,66 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-capacitors-n037",
+          "prompt": "Capacitors of 6 μF and 3 μF in series have a combined capacitance of",
+          "options": [
+            "4.5 μF",
+            "2 μF",
+            "18 μF",
+            "9 μF"
+          ],
+          "correctIndex": 1,
+          "explanation": "C = (6 × 3)/(6 + 3) = 2 μF.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-capacitors-n038",
+          "prompt": "Capacitors of 6 μF and 3 μF in parallel have a combined capacitance of",
+          "options": [
+            "18 μF",
+            "9 μF",
+            "2 μF",
+            "4.5 μF"
+          ],
+          "correctIndex": 1,
+          "explanation": "In parallel the capacitances add: 6 + 3 = 9 μF.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-capacitors-n039",
+          "prompt": "The energy stored in a 10 μF capacitor charged to 100 V is",
+          "options": [
+            "1.0 J",
+            "0.05 J",
+            "5 × 10⁻⁴ J",
+            "0.5 J"
+          ],
+          "correctIndex": 1,
+          "explanation": "U = ½CV² = ½ × 10 × 10⁻⁶ × 10⁴ = 0.05 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-capacitors-n040",
+          "prompt": "A parallel-plate air capacitor has A = 0.01 m² and d = 1 mm. Its capacitance is about",
+          "options": [
+            "8.85 pF",
+            "885 pF",
+            "88.5 pF",
+            "8.85 nF"
+          ],
+          "correctIndex": 2,
+          "explanation": "C = ε₀A/d = 8.85 × 10⁻¹² × 0.01 ÷ 0.001 = 8.85 × 10⁻¹¹ F = 88.5 pF.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
         }
       ]
     },
@@ -2614,6 +2974,111 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-dielectrics-n022",
+          "prompt": "A 10 μF air capacitor is filled with a dielectric of κ = 3. The new capacitance is",
+          "options": [
+            "30 μF",
+            "3.3 μF",
+            "13 μF",
+            "7 μF"
+          ],
+          "correctIndex": 0,
+          "explanation": "C = κC₀ = 3 × 10 = 30 μF.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-dielectrics-n023",
+          "prompt": "An isolated capacitor charged to 200 V has a dielectric of κ = 4 inserted. The voltage becomes",
+          "options": [
+            "50 V",
+            "4 V",
+            "800 V",
+            "200 V"
+          ],
+          "correctIndex": 0,
+          "explanation": "With the charge fixed, V = V₀/κ = 200/4 = 50 V.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-dielectrics-n024",
+          "prompt": "A 5 μF capacitor stays connected to a 12 V battery while a dielectric of κ = 2 is inserted. The charge on it becomes",
+          "options": [
+            "30 μC",
+            "24 μC",
+            "120 μC",
+            "60 μC"
+          ],
+          "correctIndex": 2,
+          "explanation": "With the battery connected, Q = κC₀V = 2 × 5 × 12 = 120 μC (up from 60 μC).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-dielectrics-n025",
+          "prompt": "Plates carry a charge density σ = 2 μC/m² with a dielectric of κ = 4 between them. The induced surface charge density is",
+          "options": [
+            "2 μC/m²",
+            "1.5 μC/m²",
+            "0.5 μC/m²",
+            "8 μC/m²"
+          ],
+          "correctIndex": 1,
+          "explanation": "σᵢ = σ(1 − 1/κ) = 2(1 − 1/4) = 1.5 μC/m².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-dielectrics-n026",
+          "prompt": "An air capacitor charged to 250 V is joined in parallel to an identical uncharged capacitor filled with a dielectric, and the voltage falls to 100 V. The dielectric constant is",
+          "options": [
+            "0.4",
+            "3.5",
+            "2.5",
+            "1.5"
+          ],
+          "correctIndex": 3,
+          "explanation": "1 + κ = V₀/V = 250/100 = 2.5, so κ = 1.5.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-dielectrics-n027",
+          "prompt": "The breakdown voltage of a capacitor is",
+          "options": [
+            "the voltage of its battery",
+            "the voltage at which it is fully discharged",
+            "zero for a good capacitor",
+            "the voltage at which the dielectric starts to conduct and sparks"
+          ],
+          "correctIndex": 3,
+          "explanation": "Above it the insulating dielectric fails and a spark passes between the plates.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-dielectrics-n028",
+          "prompt": "The dielectric constant κ has",
+          "options": [
+            "the unit F/m",
+            "the unit C/V",
+            "no unit",
+            "the unit N/C"
+          ],
+          "correctIndex": 2,
+          "explanation": "κ = ε/ε₀ is a ratio of two permittivities, so it is dimensionless.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
         }
       ]
     },
@@ -3295,6 +3760,51 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-current-elec-n046",
+          "prompt": "A 12 V battery of internal resistance 1 Ω drives a current of 2 A. The terminal voltage is",
+          "options": [
+            "14 V",
+            "2 V",
+            "12 V",
+            "10 V"
+          ],
+          "correctIndex": 3,
+          "explanation": "V = E − Ir = 12 − 2 × 1 = 10 V.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-current-elec-n047",
+          "prompt": "If the length of a wire is doubled and its area is unchanged, its resistance",
+          "options": [
+            "doubles",
+            "quadruples",
+            "is unchanged",
+            "halves"
+          ],
+          "correctIndex": 0,
+          "explanation": "R = ρL/A is proportional to length.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-current-elec-n048",
+          "prompt": "The power dissipated in a 4 Ω resistor carrying 3 A is",
+          "options": [
+            "36 W",
+            "12 W",
+            "7 W",
+            "48 W"
+          ],
+          "correctIndex": 0,
+          "explanation": "P = I²R = 9 × 4 = 36 W.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
         }
       ]
     },
@@ -3721,6 +4231,66 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-kirchhoff-dc-n029",
+          "prompt": "A 12 V battery drives 4 Ω and 2 Ω resistors in series. The current is",
+          "options": [
+            "6 A",
+            "3 A",
+            "2 A",
+            "1 A"
+          ],
+          "correctIndex": 2,
+          "explanation": "I = V/R = 12/6 = 2 A.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-kirchhoff-dc-n030",
+          "prompt": "Resistors of 6 Ω and 3 Ω in parallel have a combined resistance of",
+          "options": [
+            "4.5 Ω",
+            "2 Ω",
+            "18 Ω",
+            "9 Ω"
+          ],
+          "correctIndex": 1,
+          "explanation": "R = (6 × 3)/(6 + 3) = 2 Ω.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-kirchhoff-dc-n031",
+          "prompt": "Kirchhoff’s junction rule says that",
+          "options": [
+            "the sum of voltages round a loop is not zero",
+            "the total current into a junction equals the total current out",
+            "current is lost at a junction",
+            "resistance is conserved"
+          ],
+          "correctIndex": 1,
+          "explanation": "It expresses conservation of charge.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-kirchhoff-dc-n032",
+          "prompt": "Kirchhoff’s loop rule is a statement of conservation of",
+          "options": [
+            "momentum",
+            "charge",
+            "energy",
+            "mass"
+          ],
+          "correctIndex": 2,
+          "explanation": "The sum of the potential changes round a closed loop is zero.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
         }
       ]
     },
@@ -4912,6 +5482,36 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-magnetic-fie-n080",
+          "prompt": "A 0.2 m wire carrying 4 A is at right angles to a 0.5 T field. The force on it is",
+          "options": [
+            "0.1 N",
+            "0.4 N",
+            "10 N",
+            "4 N"
+          ],
+          "correctIndex": 1,
+          "explanation": "F = BIL = 0.5 × 4 × 0.2 = 0.4 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-magnetic-fie-n081",
+          "prompt": "Lenz’s law says that an induced current flows so as to",
+          "options": [
+            "be zero",
+            "assist the change that produces it",
+            "oppose the change that produces it",
+            "always be alternating"
+          ],
+          "correctIndex": 2,
+          "explanation": "This follows from conservation of energy.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
         }
       ]
     },
@@ -5593,6 +6193,66 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "PHY102 practice and exercise sets, answer re-checked"
+        },
+        {
+          "id": "phy102-ac-circuits-n046",
+          "prompt": "An AC supply has peak voltage 311 V. Its r.m.s. voltage is about",
+          "options": [
+            "440 V",
+            "220 V",
+            "311 V",
+            "155 V"
+          ],
+          "correctIndex": 1,
+          "explanation": "Vrms = V₀/√2 = 311/1.414 ≈ 220 V.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-ac-circuits-n047",
+          "prompt": "A circuit has R = 3 Ω and a net reactance of 4 Ω. Its impedance is",
+          "options": [
+            "7 Ω",
+            "5 Ω",
+            "1 Ω",
+            "12 Ω"
+          ],
+          "correctIndex": 1,
+          "explanation": "Z = √(3² + 4²) = 5 Ω.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-ac-circuits-n048",
+          "prompt": "The resonant frequency of a series LC circuit is",
+          "options": [
+            "1/(√LC)",
+            "2π√(LC)",
+            "√(LC)/2π",
+            "1/(2π√(LC))"
+          ],
+          "correctIndex": 3,
+          "explanation": "At resonance X_L = X_C, which gives f = 1/(2π√(LC)).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-ac-circuits-n049",
+          "prompt": "The reactance of an inductor",
+          "options": [
+            "decreases with frequency",
+            "is equal to R",
+            "is independent of frequency",
+            "increases with frequency"
+          ],
+          "correctIndex": 3,
+          "explanation": "X_L = 2πfL.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
         }
       ]
     },
@@ -5899,6 +6559,111 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy102-atomic-model-n021",
+          "prompt": "The energy of a photon of wavelength 500 nm is about",
+          "options": [
+            "0.50 eV",
+            "1.24 eV",
+            "4.96 eV",
+            "2.48 eV"
+          ],
+          "correctIndex": 3,
+          "explanation": "E = 1240/λ(nm) = 1240/500 = 2.48 eV.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-atomic-model-n022",
+          "prompt": "According to Bohr’s model, the radius of the second orbit of hydrogen is",
+          "options": [
+            "0.476 nm",
+            "0.212 nm",
+            "0.106 nm",
+            "0.0529 nm"
+          ],
+          "correctIndex": 1,
+          "explanation": "r_n = 0.0529 n² nm, so r₂ = 0.0529 × 4 = 0.212 nm.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-atomic-model-n023",
+          "prompt": "The energy of the hydrogen electron in the n = 2 orbit is",
+          "options": [
+            "−13.6 eV",
+            "−6.8 eV",
+            "−1.5 eV",
+            "−3.4 eV"
+          ],
+          "correctIndex": 3,
+          "explanation": "E_n = −13.6/n² eV, so E₂ = −13.6/4 = −3.4 eV.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-atomic-model-n024",
+          "prompt": "The photon emitted when a hydrogen electron falls from n = 3 to n = 2 has energy about",
+          "options": [
+            "10.2 eV",
+            "12.1 eV",
+            "1.89 eV",
+            "3.4 eV"
+          ],
+          "correctIndex": 2,
+          "explanation": "ΔE = 13.6(1/2² − 1/3²) = 13.6 × 5/36 = 1.89 eV.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-atomic-model-n025",
+          "prompt": "A photon of frequency 5 × 10¹⁴ Hz has energy about (h = 6.626 × 10⁻³⁴ J·s)",
+          "options": [
+            "3.3 × 10⁻⁴⁸ J",
+            "3.3 × 10⁻¹⁹ J",
+            "1.3 × 10⁻⁴⁸ J",
+            "7.5 × 10⁻⁴⁹ J"
+          ],
+          "correctIndex": 1,
+          "explanation": "E = hf = 6.626 × 10⁻³⁴ × 5 × 10¹⁴ = 3.3 × 10⁻¹⁹ J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-atomic-model-n026",
+          "prompt": "Which defect of Rutherford’s nuclear model did Bohr’s quantum rule remove?",
+          "options": [
+            "The nucleus is negatively charged",
+            "Alpha particles are not scattered",
+            "An orbiting electron should radiate energy and spiral into the nucleus",
+            "Atoms have no nucleus"
+          ],
+          "correctIndex": 2,
+          "explanation": "Bohr allowed only certain orbits in which the electron does not radiate, so the atom is stable.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-atomic-model-n027",
+          "prompt": "The energy needed to raise a hydrogen electron from n = 1 to n = 3 is about",
+          "options": [
+            "12.1 eV",
+            "1.9 eV",
+            "10.2 eV",
+            "13.6 eV"
+          ],
+          "correctIndex": 0,
+          "explanation": "ΔE = 13.6(1 − 1/9) = 12.1 eV.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
         }
       ]
     },
@@ -6265,6 +7030,81 @@
           "needsReview": false,
           "reviewNote": "Source item was generic filler; rewritten as a specific question about the preceding problem.",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy102-quantum-appl-n025",
+          "prompt": "A metal has work function 2.0 eV and is lit by photons of 3.0 eV. The maximum kinetic energy of the photoelectrons is",
+          "options": [
+            "1.0 eV",
+            "2.0 eV",
+            "3.0 eV",
+            "5.0 eV"
+          ],
+          "correctIndex": 0,
+          "explanation": "KEmax = hf − φ = 3.0 − 2.0 = 1.0 eV.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-quantum-appl-n026",
+          "prompt": "Light below the threshold frequency falls on a metal. Making it much brighter will",
+          "options": [
+            "heat the metal to emit electrons faster",
+            "eject electrons with more energy",
+            "eject electrons",
+            "still eject no electrons"
+          ],
+          "correctIndex": 3,
+          "explanation": "Each photon is too weak to free an electron, and intensity only changes the number of photons.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-quantum-appl-n027",
+          "prompt": "Increasing the intensity of light above the threshold frequency increases the",
+          "options": [
+            "number of photoelectrons per second",
+            "threshold frequency",
+            "maximum kinetic energy of each electron",
+            "work function"
+          ],
+          "correctIndex": 0,
+          "explanation": "More photons per second free more electrons, but KEmax depends only on frequency.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-quantum-appl-n028",
+          "prompt": "If the maximum kinetic energy of photoelectrons is 1.5 eV, the stopping potential is",
+          "options": [
+            "0.75 V",
+            "3.0 V",
+            "1.5 V",
+            "1.5 × 10⁻¹⁹ V"
+          ],
+          "correctIndex": 2,
+          "explanation": "eV_s = KEmax, so V_s = 1.5 V.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-quantum-appl-n029",
+          "prompt": "The de Broglie wavelength of a particle of momentum p is",
+          "options": [
+            "h/p",
+            "hc/p",
+            "p/h",
+            "hp"
+          ],
+          "correctIndex": 0,
+          "explanation": "λ = h/p, so doubling the momentum halves the wavelength.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
         }
       ]
     },
@@ -6691,6 +7531,66 @@
           "needsReview": false,
           "reviewNote": "",
           "source": "Jozzy PHY102/PHY103 500-question set (short answers converted to multiple choice by AI; answers checked)"
+        },
+        {
+          "id": "phy102-nuclear-phys-n029",
+          "prompt": "A radioactive sample has a half-life of 8 days. After 24 days the fraction left is",
+          "options": [
+            "1/3",
+            "1/4",
+            "1/8",
+            "1/6"
+          ],
+          "correctIndex": 2,
+          "explanation": "24 days is 3 half-lives, and (1/2)³ = 1/8.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-nuclear-phys-n030",
+          "prompt": "When a nucleus emits an alpha particle, its mass number A and atomic number Z change by",
+          "options": [
+            "A − 4 and Z − 2",
+            "A − 2 and Z − 4",
+            "A − 4 and Z − 4",
+            "A and Z + 1"
+          ],
+          "correctIndex": 0,
+          "explanation": "An alpha particle is a helium nucleus, ⁴₂He.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-nuclear-phys-n031",
+          "prompt": "In beta-minus decay, the atomic number of the nucleus",
+          "options": [
+            "decreases by 2",
+            "decreases by 1",
+            "stays the same",
+            "increases by 1"
+          ],
+          "correctIndex": 3,
+          "explanation": "A neutron becomes a proton, so Z rises by 1 and A is unchanged.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
+        },
+        {
+          "id": "phy102-nuclear-phys-n032",
+          "prompt": "The difference between the mass of a nucleus and the total mass of its separate nucleons is called the",
+          "options": [
+            "half-life",
+            "activity",
+            "mass defect",
+            "binding fraction"
+          ],
+          "correctIndex": 2,
+          "explanation": "The mass defect is converted to binding energy through E = mc².",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY102 notes)"
         }
       ]
     }

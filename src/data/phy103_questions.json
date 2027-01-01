@@ -925,6 +925,66 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-temperature--n063",
+          "prompt": "A temperature of 25 °C is about",
+          "options": [
+            "248 K",
+            "25 K",
+            "273 K",
+            "298 K"
+          ],
+          "correctIndex": 3,
+          "explanation": "T(K) = T(°C) + 273.15 = 298 K.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-temperature--n064",
+          "prompt": "Water boils at 100 °C. On the Fahrenheit scale this is",
+          "options": [
+            "100 °F",
+            "180 °F",
+            "212 °F",
+            "373 °F"
+          ],
+          "correctIndex": 2,
+          "explanation": "°F = 1.8 × 100 + 32 = 212.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-temperature--n065",
+          "prompt": "The temperature at which the Celsius and Fahrenheit readings are equal is",
+          "options": [
+            "0",
+            "100",
+            "−40",
+            "32"
+          ],
+          "correctIndex": 2,
+          "explanation": "−40 °C = −40 °F.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-temperature--n066",
+          "prompt": "Absolute zero is",
+          "options": [
+            "−273.15 °C",
+            "0 °C",
+            "−100 °C",
+            "−373.15 °C"
+          ],
+          "correctIndex": 0,
+          "explanation": "It is 0 K, the lowest possible temperature.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
         }
       ]
     },
@@ -1877,6 +1937,96 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-specific-hea-n065",
+          "prompt": "The heat needed to raise the temperature of 2 kg of water by 10 K (c = 4200 J/kg·K) is",
+          "options": [
+            "420 J",
+            "84 000 J",
+            "8 400 J",
+            "42 000 J"
+          ],
+          "correctIndex": 1,
+          "explanation": "Q = mcΔT = 2 × 4200 × 10 = 84 000 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-specific-hea-n066",
+          "prompt": "100 g of water at 80 °C is mixed with 100 g of water at 20 °C with no heat loss. The final temperature is",
+          "options": [
+            "40 °C",
+            "100 °C",
+            "50 °C",
+            "60 °C"
+          ],
+          "correctIndex": 2,
+          "explanation": "Equal masses give the average temperature.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-specific-hea-n067",
+          "prompt": "The heat needed to melt 0.5 kg of ice at 0 °C (L = 334 000 J/kg) is",
+          "options": [
+            "16 700 J",
+            "167 000 J",
+            "334 000 J",
+            "668 000 J"
+          ],
+          "correctIndex": 1,
+          "explanation": "Q = mL = 0.5 × 334 000 = 167 000 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-specific-hea-n068",
+          "prompt": "The SI unit of specific heat capacity is",
+          "options": [
+            "J/K",
+            "J/(kg·K)",
+            "kg/J",
+            "J/kg"
+          ],
+          "correctIndex": 1,
+          "explanation": "c = Q/(mΔT).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-specific-hea-n069",
+          "prompt": "A 1000 W heater warms 2 kg of water by 10 K (c = 4200 J/kg·K). The time taken is",
+          "options": [
+            "8.4 s",
+            "42 s",
+            "840 s",
+            "84 s"
+          ],
+          "correctIndex": 3,
+          "explanation": "t = Q/P = 84 000 ÷ 1000 = 84 s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-specific-hea-n070",
+          "prompt": "The heat capacity of a body equals",
+          "options": [
+            "its specific heat divided by mass",
+            "its temperature times mass",
+            "its mass times its specific heat capacity",
+            "its density times volume"
+          ],
+          "correctIndex": 2,
+          "explanation": "C = mc, in J/K.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
         }
       ]
     },
@@ -2939,6 +3089,51 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-thermal-expa-n072",
+          "prompt": "A steel rod 10 m long (α = 1.2 × 10⁻⁵ /K) is heated by 50 K. Its length increases by",
+          "options": [
+            "60 mm",
+            "6.0 mm",
+            "0.6 mm",
+            "1.2 mm"
+          ],
+          "correctIndex": 1,
+          "explanation": "ΔL = αLΔT = 1.2 × 10⁻⁵ × 10 × 50 = 6 × 10⁻³ m.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-thermal-expa-n073",
+          "prompt": "The coefficient of area expansion of a solid is approximately",
+          "options": [
+            "α",
+            "3α",
+            "α/2",
+            "2α"
+          ],
+          "correctIndex": 3,
+          "explanation": "β ≈ 2α, and the volume coefficient is γ ≈ 3α.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-thermal-expa-n074",
+          "prompt": "Water has its maximum density at",
+          "options": [
+            "4 °C",
+            "100 °C",
+            "0 °C",
+            "−4 °C"
+          ],
+          "correctIndex": 0,
+          "explanation": "Below 4 °C water expands as it cools, so ice floats.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
         }
       ]
     },
@@ -3982,6 +4177,66 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-heat-transfe-n071",
+          "prompt": "If the thickness of a conducting slab is doubled, the rate of heat conduction through it (same area and temperature difference) becomes",
+          "options": [
+            "half",
+            "double",
+            "a quarter",
+            "unchanged"
+          ],
+          "correctIndex": 0,
+          "explanation": "Rate = kAΔT/L, which is inversely proportional to L.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-heat-transfe-n072",
+          "prompt": "If the absolute temperature of a black body is doubled, the power it radiates increases by a factor of",
+          "options": [
+            "16",
+            "2",
+            "4",
+            "8"
+          ],
+          "correctIndex": 0,
+          "explanation": "Stefan’s law: P ∝ T⁴, and 2⁴ = 16.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-heat-transfe-n073",
+          "prompt": "Which method of heat transfer needs no material medium?",
+          "options": [
+            "radiation",
+            "conduction",
+            "convection",
+            "all three"
+          ],
+          "correctIndex": 0,
+          "explanation": "Radiation travels through a vacuum, as sunlight does.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-heat-transfe-n074",
+          "prompt": "Compared with shiny surfaces, dull black surfaces are",
+          "options": [
+            "better absorbers and better emitters of radiation",
+            "poorer absorbers and poorer emitters",
+            "better absorbers but poorer emitters",
+            "the same"
+          ],
+          "correctIndex": 0,
+          "explanation": "Good absorbers are also good emitters.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
         }
       ]
     },
@@ -4507,6 +4762,216 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-kinetic-theo-n037",
+          "prompt": "The pressure of 2 mol of an ideal gas at 300 K in a 0.05 m³ container is about (R = 8.31 J/mol·K)",
+          "options": [
+            "4.0 × 10⁵ Pa",
+            "1.0 × 10⁵ Pa",
+            "2.5 × 10⁴ Pa",
+            "1.0 × 10³ Pa"
+          ],
+          "correctIndex": 1,
+          "explanation": "P = nRT/V = 2 × 8.31 × 300 ÷ 0.05 ≈ 1.0 × 10⁵ Pa.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-kinetic-theo-n038",
+          "prompt": "The average translational kinetic energy of one gas molecule at 300 K is about (k = 1.38 × 10⁻²³ J/K)",
+          "options": [
+            "4.1 × 10⁻²¹ J",
+            "6.2 × 10⁻²⁴ J",
+            "6.2 × 10⁻²¹ J",
+            "1.2 × 10⁻²⁰ J"
+          ],
+          "correctIndex": 2,
+          "explanation": "KE = (3/2)kT = 1.5 × 1.38 × 10⁻²³ × 300 = 6.2 × 10⁻²¹ J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-kinetic-theo-n039",
+          "prompt": "If the absolute temperature of a gas is made four times larger, the r.m.s. speed of its molecules",
+          "options": [
+            "doubles",
+            "stays the same",
+            "halves",
+            "quadruples"
+          ],
+          "correctIndex": 0,
+          "explanation": "v_rms is proportional to √T.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-kinetic-theo-n040",
+          "prompt": "A gas at 2 atm occupies 6 L. At constant temperature it is compressed to 3 L. The new pressure is",
+          "options": [
+            "6 atm",
+            "4 atm",
+            "1 atm",
+            "2 atm"
+          ],
+          "correctIndex": 1,
+          "explanation": "Boyle’s law: P₁V₁ = P₂V₂, so P₂ = 2 × 6 ÷ 3 = 4 atm.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-kinetic-theo-n041",
+          "prompt": "A gas of volume 2 L at 300 K is heated to 600 K at constant pressure. Its volume becomes",
+          "options": [
+            "1 L",
+            "4 L",
+            "2 L",
+            "8 L"
+          ],
+          "correctIndex": 1,
+          "explanation": "Charles’s law: V/T is constant, so doubling T doubles V.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-kinetic-theo-n042",
+          "prompt": "A sealed rigid container of gas at 1 atm and 300 K is heated to 600 K. The pressure becomes",
+          "options": [
+            "1 atm",
+            "2 atm",
+            "0.5 atm",
+            "4 atm"
+          ],
+          "correctIndex": 1,
+          "explanation": "Pressure law: P/T is constant at constant volume.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-kinetic-theo-n043",
+          "prompt": "Avogadro’s number is about",
+          "options": [
+            "9.1 × 10³¹ per mole",
+            "6.62 × 10⁻³⁴ per mole",
+            "1.38 × 10⁻²³ per mole",
+            "6.02 × 10²³ per mole"
+          ],
+          "correctIndex": 3,
+          "explanation": "One mole contains 6.02 × 10²³ particles.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-kinetic-theo-n044",
+          "prompt": "One of the assumptions of the kinetic theory of an ideal gas is that",
+          "options": [
+            "collisions lose kinetic energy",
+            "molecules move in orderly paths",
+            "molecules attract one another strongly",
+            "the volume of the molecules is negligible compared with the container"
+          ],
+          "correctIndex": 3,
+          "explanation": "Ideal-gas molecules are treated as points that collide elastically.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-kinetic-theo-n045",
+          "prompt": "Real gases depart most from ideal behaviour at",
+          "options": [
+            "low pressure and low temperature",
+            "low pressure and high temperature",
+            "high pressure and low temperature",
+            "high temperature only"
+          ],
+          "correctIndex": 2,
+          "explanation": "There the molecules are close together and their attraction and volume matter.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-kinetic-theo-n046",
+          "prompt": "The number of moles in 44 g of carbon dioxide (molar mass 44 g/mol) is",
+          "options": [
+            "0.5",
+            "44",
+            "2",
+            "1"
+          ],
+          "correctIndex": 3,
+          "explanation": "n = mass/molar mass = 44/44 = 1 mol.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-kinetic-theo-n047",
+          "prompt": "The average kinetic energy of a gas molecule depends on the gas’s",
+          "options": [
+            "volume only",
+            "molar mass only",
+            "absolute temperature only",
+            "pressure only"
+          ],
+          "correctIndex": 2,
+          "explanation": "KE = (3/2)kT.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-kinetic-theo-n048",
+          "prompt": "The volume of one mole of an ideal gas at 0 °C and 1 atm is about",
+          "options": [
+            "224 L",
+            "1 L",
+            "2.24 L",
+            "22.4 L"
+          ],
+          "correctIndex": 3,
+          "explanation": "This is the molar volume at s.t.p.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-kinetic-theo-n049",
+          "prompt": "At the same temperature, hydrogen (M = 2) molecules compared with oxygen (M = 32) molecules have an r.m.s. speed that is",
+          "options": [
+            "4 times smaller",
+            "the same",
+            "4 times greater",
+            "16 times greater"
+          ],
+          "correctIndex": 2,
+          "explanation": "v_rms ∝ 1/√M, and √(32/2) = 4.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-kinetic-theo-n050",
+          "prompt": "A gas of 10 L at 1 atm and 300 K is taken to 2 atm and 600 K. Its new volume is",
+          "options": [
+            "20 L",
+            "5 L",
+            "10 L",
+            "40 L"
+          ],
+          "correctIndex": 2,
+          "explanation": "V₂ = P₁V₁T₂ ÷ (T₁P₂) = 1 × 10 × 600 ÷ (300 × 2) = 10 L.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
         }
       ]
     },
@@ -5388,6 +5853,126 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-thermodynami-n061",
+          "prompt": "A gas absorbs 500 J of heat and does 200 J of work. The change in its internal energy is",
+          "options": [
+            "100 J",
+            "−300 J",
+            "300 J",
+            "700 J"
+          ],
+          "correctIndex": 2,
+          "explanation": "First law: ΔU = Q − W = 500 − 200 = 300 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-thermodynami-n062",
+          "prompt": "For an ideal gas in an isothermal process, the change in internal energy is",
+          "options": [
+            "equal to the work done only",
+            "zero",
+            "equal to the heat added",
+            "negative"
+          ],
+          "correctIndex": 1,
+          "explanation": "Internal energy of an ideal gas depends only on temperature.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-thermodynami-n063",
+          "prompt": "In an adiabatic process",
+          "options": [
+            "the pressure is constant",
+            "the temperature is constant",
+            "the volume is constant",
+            "no heat enters or leaves the system"
+          ],
+          "correctIndex": 3,
+          "explanation": "Q = 0, so ΔU = −W.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-thermodynami-n064",
+          "prompt": "In an isochoric (constant volume) process the work done by the gas is",
+          "options": [
+            "PΔV",
+            "zero",
+            "Q",
+            "nRT"
+          ],
+          "correctIndex": 1,
+          "explanation": "There is no change in volume, so W = PΔV = 0.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-thermodynami-n065",
+          "prompt": "A gas expands by 0.002 m³ at a constant pressure of 1 × 10⁵ Pa. The work it does is",
+          "options": [
+            "0.002 J",
+            "2 × 10⁸ J",
+            "50 J",
+            "200 J"
+          ],
+          "correctIndex": 3,
+          "explanation": "W = PΔV = 10⁵ × 0.002 = 200 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-thermodynami-n066",
+          "prompt": "A Carnot engine works between 600 K and 300 K. Its efficiency is",
+          "options": [
+            "100%",
+            "75%",
+            "50%",
+            "25%"
+          ],
+          "correctIndex": 2,
+          "explanation": "η = 1 − T_c/T_h = 1 − 300/600 = 0.5.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-thermodynami-n067",
+          "prompt": "A heat engine takes 1000 J from the hot source and does 400 J of work. Its efficiency is",
+          "options": [
+            "40%",
+            "400%",
+            "60%",
+            "25%"
+          ],
+          "correctIndex": 0,
+          "explanation": "η = W/Q_h = 400/1000.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-thermodynami-n068",
+          "prompt": "The second law of thermodynamics implies that",
+          "options": [
+            "heat flows naturally from cold to hot",
+            "work cannot become heat",
+            "no engine can be 100% efficient",
+            "energy can be created"
+          ],
+          "correctIndex": 2,
+          "explanation": "Some heat must always be rejected to a cold sink.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
         }
       ]
     },
@@ -5868,6 +6453,246 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "PHY 111 Made Easy"
+        },
+        {
+          "id": "phy103-elasticity-n033",
+          "prompt": "A force of 100 N acts on a wire of cross-section 1 × 10⁻⁶ m². The stress is",
+          "options": [
+            "100 Pa",
+            "1 × 10⁸ Pa",
+            "1 × 10⁶ Pa",
+            "1 × 10⁻⁴ Pa"
+          ],
+          "correctIndex": 1,
+          "explanation": "Stress = F/A = 100 ÷ 10⁻⁶ = 10⁸ Pa.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-elasticity-n034",
+          "prompt": "A 2 m wire stretches by 1 mm. The strain is",
+          "options": [
+            "5 × 10⁻⁴",
+            "2 × 10⁻³",
+            "0.5",
+            "5 × 10⁻²"
+          ],
+          "correctIndex": 0,
+          "explanation": "Strain = ΔL/L = 0.001/2 = 5 × 10⁻⁴.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-elasticity-n035",
+          "prompt": "A wire has stress 2 × 10⁸ Pa at a strain of 1 × 10⁻³. Its Young’s modulus is",
+          "options": [
+            "2 × 10⁻¹¹ Pa",
+            "5 × 10⁻¹² Pa",
+            "2 × 10⁵ Pa",
+            "2 × 10¹¹ Pa"
+          ],
+          "correctIndex": 3,
+          "explanation": "Y = stress/strain = 2 × 10⁸ ÷ 10⁻³ = 2 × 10¹¹ Pa.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-elasticity-n036",
+          "prompt": "The SI unit of Young’s modulus is",
+          "options": [
+            "pascal (N/m²)",
+            "newton",
+            "it has no unit",
+            "metre"
+          ],
+          "correctIndex": 0,
+          "explanation": "Stress is in Pa and strain has no unit, so Y is in Pa.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-elasticity-n037",
+          "prompt": "Strain is",
+          "options": [
+            "measured in metres",
+            "measured in N/m²",
+            "a ratio with no unit",
+            "measured in newtons"
+          ],
+          "correctIndex": 2,
+          "explanation": "It is a change in length divided by the original length.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-elasticity-n038",
+          "prompt": "A spring with k = 200 N/m is stretched by 0.05 m. The force needed is",
+          "options": [
+            "1 N",
+            "10 N",
+            "4000 N",
+            "0.25 N"
+          ],
+          "correctIndex": 1,
+          "explanation": "F = kx = 200 × 0.05 = 10 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-elasticity-n039",
+          "prompt": "The elastic potential energy of a spring with k = 200 N/m stretched 0.1 m is",
+          "options": [
+            "1 J",
+            "2 J",
+            "20 J",
+            "10 J"
+          ],
+          "correctIndex": 0,
+          "explanation": "U = ½kx² = ½ × 200 × 0.01 = 1 J.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-elasticity-n040",
+          "prompt": "The elastic limit of a material is",
+          "options": [
+            "the largest stress after which it returns to its original length when released",
+            "the stress at the start of the graph",
+            "the point where Young’s modulus is zero",
+            "the point at which it breaks"
+          ],
+          "correctIndex": 0,
+          "explanation": "Beyond it the deformation is permanent.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-elasticity-n041",
+          "prompt": "Within the elastic limit, Hooke’s law says that extension is",
+          "options": [
+            "independent of the force",
+            "inversely proportional to the force",
+            "proportional to the square of the force",
+            "proportional to the applied force"
+          ],
+          "correctIndex": 3,
+          "explanation": "F ∝ x.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-elasticity-n042",
+          "prompt": "The energy stored per unit volume in a stretched wire is",
+          "options": [
+            "stress ÷ strain",
+            "stress × strain",
+            "½ × stress × strain",
+            "½ × stress ÷ strain"
+          ],
+          "correctIndex": 2,
+          "explanation": "It is the area under the stress–strain graph.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-elasticity-n043",
+          "prompt": "The area under a force–extension graph represents",
+          "options": [
+            "the strain",
+            "the stress",
+            "Young’s modulus",
+            "the work done in stretching"
+          ],
+          "correctIndex": 3,
+          "explanation": "The area is the work done (energy stored) in stretching.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-elasticity-n044",
+          "prompt": "If the diameter of a wire is doubled and the same force is applied, the stress becomes",
+          "options": [
+            "four times",
+            "one quarter",
+            "double",
+            "half"
+          ],
+          "correctIndex": 1,
+          "explanation": "Area increases by 4, so stress = F/A falls to a quarter.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-elasticity-n045",
+          "prompt": "A wire twice as long, of the same material and area, carries the same load. The extension is",
+          "options": [
+            "halved",
+            "four times",
+            "unchanged",
+            "doubled"
+          ],
+          "correctIndex": 3,
+          "explanation": "Extension is proportional to the original length.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-elasticity-n046",
+          "prompt": "The bulk modulus measures a material’s resistance to a change in",
+          "options": [
+            "volume under pressure",
+            "shape under shear",
+            "length under tension",
+            "temperature"
+          ],
+          "correctIndex": 0,
+          "explanation": "B = −ΔP/(ΔV/V).",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-elasticity-n047",
+          "prompt": "The shear modulus relates shearing stress to",
+          "options": [
+            "volume strain",
+            "shearing strain",
+            "tensile strain",
+            "temperature"
+          ],
+          "correctIndex": 1,
+          "explanation": "Shear modulus = shear stress/shear strain.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-elasticity-n048",
+          "prompt": "A material that breaks soon after its elastic limit with little plastic deformation is called",
+          "options": [
+            "malleable",
+            "elastic",
+            "ductile",
+            "brittle"
+          ],
+          "correctIndex": 3,
+          "explanation": "Glass and cast iron are brittle; copper is ductile.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
         }
       ]
     },
@@ -6664,6 +7489,126 @@
           "needsReview": false,
           "reviewNote": null,
           "source": "UNIBEN General Physics textbook, Ch.15 Stokes example (tail) (practice question, answer rechecked)"
+        },
+        {
+          "id": "phy103-fluid-proper-n054",
+          "prompt": "The pressure due to a 10 m column of water (ρ = 1000 kg/m³, g = 9.8 m/s²) is",
+          "options": [
+            "9.8 × 10⁴ Pa",
+            "9.8 × 10⁵ Pa",
+            "1.0 × 10⁴ Pa",
+            "9.8 × 10³ Pa"
+          ],
+          "correctIndex": 0,
+          "explanation": "P = ρgh = 1000 × 9.8 × 10 = 9.8 × 10⁴ Pa.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-fluid-proper-n055",
+          "prompt": "Archimedes’ principle says the upthrust on a body is equal to",
+          "options": [
+            "its own weight",
+            "the pressure of the fluid",
+            "its volume",
+            "the weight of fluid it displaces"
+          ],
+          "correctIndex": 3,
+          "explanation": "Upthrust = weight of displaced fluid.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-fluid-proper-n056",
+          "prompt": "In a hydraulic press the small piston has area 2 cm² and the large one 20 cm². A force of 50 N on the small piston gives a force on the large piston of",
+          "options": [
+            "5000 N",
+            "50 N",
+            "5 N",
+            "500 N"
+          ],
+          "correctIndex": 3,
+          "explanation": "Pascal’s principle: F₂ = F₁ × A₂/A₁ = 50 × 10 = 500 N.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-fluid-proper-n057",
+          "prompt": "Water flows at 2 m/s through a pipe of cross-section 10 cm² into a section of 5 cm². The speed in the narrow part is",
+          "options": [
+            "1 m/s",
+            "2 m/s",
+            "4 m/s",
+            "8 m/s"
+          ],
+          "correctIndex": 2,
+          "explanation": "Continuity: A₁v₁ = A₂v₂, so v₂ = 10 × 2 ÷ 5 = 4 m/s.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-fluid-proper-n058",
+          "prompt": "An object floats in a liquid when its average density is",
+          "options": [
+            "less than that of the liquid",
+            "exactly double the liquid’s",
+            "greater than that of the liquid",
+            "zero"
+          ],
+          "correctIndex": 0,
+          "explanation": "Then the upthrust at full immersion exceeds its weight.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-fluid-proper-n059",
+          "prompt": "Bernoulli’s principle says that where the speed of a fluid is higher, the pressure is",
+          "options": [
+            "the same",
+            "higher",
+            "lower",
+            "infinite"
+          ],
+          "correctIndex": 2,
+          "explanation": "This follows from conservation of energy along a streamline.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-fluid-proper-n060",
+          "prompt": "Viscosity of a liquid generally",
+          "options": [
+            "decreases as temperature rises",
+            "increases as temperature rises",
+            "becomes infinite when heated",
+            "is unaffected by temperature"
+          ],
+          "correctIndex": 0,
+          "explanation": "Warm liquids flow more easily.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
+        },
+        {
+          "id": "phy103-fluid-proper-n061",
+          "prompt": "Pressure at a point in a fluid at rest acts",
+          "options": [
+            "equally in all directions",
+            "along the surface only",
+            "upward only",
+            "downward only"
+          ],
+          "correctIndex": 0,
+          "explanation": "Pascal’s law: pressure at a point is the same in every direction.",
+          "needsReview": false,
+          "reviewNote": null,
+          "source": "FirstClass new question (written from the PHY103 notes)"
         }
       ]
     }

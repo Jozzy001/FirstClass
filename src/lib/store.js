@@ -75,7 +75,7 @@ function write(data) {
 }
 
 /** A finished topic practice run. */
-export function recordTopicPractice({ courseCode, topicId, topicTitle, correct, total }) {
+export function recordTopicPractice({ courseCode, topicId, topicTitle, correct, total, source = 'practice' }) {
   if (!total) return
   const data = read()
   data.topics.push({
@@ -84,10 +84,15 @@ export function recordTopicPractice({ courseCode, topicId, topicTitle, correct, 
     topicTitle,
     correct,
     total,
-    source: 'practice',
+    source,
     takenAt: new Date().toISOString()
   })
   write(data)
+}
+
+/** Every saved topic run (practice, drills and tests), oldest first. Used for progress over time. */
+export function getTopicRuns() {
+  return read().topics.slice().sort((a, b) => (a.takenAt < b.takenAt ? -1 : 1))
 }
 
 /**
@@ -488,6 +493,51 @@ export function recordMock(entry) {
     window.localStorage.setItem(MOCK_KEY + suffix(), JSON.stringify(list))
   } catch {
     /* non-fatal: the result still shows on screen */
+  }
+  return list
+}
+
+// ---- Post-UTME CBT paper history (kept on the device, newest first, last 30 papers) ----
+const CBT_KEYS = { postutme: 'fc_pu_cbt_v1', jamb: 'fc_jamb_cbt_v1' }
+export function getCbtHistory(track = 'postutme') {
+  const CBT_KEY = CBT_KEYS[track]
+  try {
+    const raw = window.localStorage.getItem(CBT_KEY + suffix())
+    const list = raw ? JSON.parse(raw) : []
+    return Array.isArray(list) ? list : []
+  } catch {
+    return []
+  }
+}
+
+export function recordCbt(track, entry) {
+  const CBT_KEY = CBT_KEYS[track]
+  const list = [{ ...entry, at: Date.now() }, ...getCbtHistory(track)].slice(0, 30)
+  try {
+    window.localStorage.setItem(CBT_KEY + suffix(), JSON.stringify(list))
+  } catch {
+    /* non-fatal: the result still shows on screen */
+  }
+  return list
+}
+
+// ---- JAMB past-question papers: one entry per finished year paper, newest first (last 200) ----
+const PAST_KEY = 'fc_jamb_past_v1'
+export function getPastResults() {
+  try {
+    const raw = window.localStorage.getItem(PAST_KEY + suffix())
+    const list = raw ? JSON.parse(raw) : []
+    return Array.isArray(list) ? list : []
+  } catch {
+    return []
+  }
+}
+export function recordPast(entry) {
+  const list = [{ ...entry, at: Date.now() }, ...getPastResults()].slice(0, 200)
+  try {
+    window.localStorage.setItem(PAST_KEY + suffix(), JSON.stringify(list))
+  } catch {
+    /* non-fatal */
   }
   return list
 }

@@ -1,0 +1,4151 @@
+{
+ "courseCode": "PPHY",
+ "topics": [
+  {
+   "id": "phy-mechanics",
+   "questions": [
+    {
+     "id": "pphy-mechanics-001-96fa",
+     "prompt": "The law of conservation of momentum states:",
+     "options": [
+      "Momentum is always zero",
+      "Total momentum before = total momentum after (no external force)",
+      "Momentum = mass × acceleration",
+      "Objects always gain momentum"
+     ],
+     "correctIndex": 1,
+     "explanation": "Conservation of momentum applies to all collisions and explosions in closed systems.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-mechanics-002-0eee",
+     "prompt": "The efficiency of a machine is always less than 100% because:",
+     "options": [
+      "Machines don't do work",
+      "Energy is lost to friction",
+      "Machines have limited power",
+      "Input work is zero"
+     ],
+     "correctIndex": 1,
+     "explanation": "No machine is 100% efficient — friction converts some input energy to waste heat.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-mechanics-003-d488",
+     "prompt": "A machine with a velocity ratio of 6 requires 800J of work to raise a load of 640N through a vertical distance of 1m. Find the efficiency of the machine.",
+     "options": [
+      "20%",
+      "64%",
+      "80%",
+      "75%"
+     ],
+     "correctIndex": 2,
+     "explanation": "Useful work output = Force × distance = 640 × 1 = 640J. Efficiency = (useful output/input) × 100 = (640/800) × 100 = 80%.",
+     "source": "Post-UTME 2021",
+     "year": 2021
+    },
+    {
+     "id": "pphy-mechanics-004-9b57",
+     "prompt": "Calculate the work done by a bricklayer who lifted a cement block of mass 10 kg from the floor to a height of 2.5 m. (g = 9.8 m/s²)",
+     "options": [
+      "284.0 J",
+      "245.0 J",
+      "224.5 J",
+      "25.0 J"
+     ],
+     "correctIndex": 1,
+     "explanation": "W = mgh = 10 × 9.8 × 2.5 = 245 J. ★★Recurring topic in past papers.",
+     "source": "Post-UTME 2021",
+     "year": 2021
+    },
+    {
+     "id": "pphy-mechanics-005-8b1d",
+     "prompt": "Calculate the work done by a bricklayer who lifted a cement block of mass 10 kg to a height of 2.5 m. (g = 9.8 m/s²)",
+     "options": [
+      "294.0 J",
+      "245.0 J",
+      "24.5 J",
+      "25.0 J"
+     ],
+     "correctIndex": 1,
+     "explanation": "W = mgh = 10 × 9.8 × 2.5 = 245.0 J. Recurring topic in past papers.",
+     "source": "Post-UTME 2020",
+     "year": 2020
+    },
+    {
+     "id": "pphy-mechanics-006-a030",
+     "prompt": "A simple pendulum with a period of 2.0 seconds has its initial length doubled. Its new period is:",
+     "options": [
+      "1.00 s",
+      "1.41 s",
+      "0.35 s",
+      "2.83 s"
+     ],
+     "correctIndex": 3,
+     "explanation": "T = 2π√(L/g) → T ∝ √L. T₂/T₁ = √(L₂/L₁) = √(2L/L) = √2. T₂ = 2.0 × √2 = 2.83 s. Recurring topic in past papers.",
+     "source": "Post-UTME 2017",
+     "year": 2017
+    },
+    {
+     "id": "pphy-mechanics-007-9b6f",
+     "prompt": "A body of mass 2 kg moves vertically upward. Velocity increases uniformly from 10 m/s to 14 m/s in 4 seconds. Find the upward vertical force. (g = 10 m/s²)",
+     "options": [
+      "15 N",
+      "20 N",
+      "35 N",
+      "45 N"
+     ],
+     "correctIndex": -1,
+     "explanation": "a = (14−10)/4 = 1 m/s² upward. Net upward force = ma = 2×1 = 2 N. Applied force F = mg + ma = 2×10 + 2×1 = 20+2 = 22 N. Students verify.",
+     "source": "Post-UTME 2017",
+     "year": 2017,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pphy-mechanics-008-28ba",
+     "prompt": "A 10 kg elevator descends with acceleration 1.0 m/s². g = 10 m/s². Tension in the suspending cable:",
+     "options": [
+      "1.0 N",
+      "10.0 N",
+      "90 N",
+      "110 N"
+     ],
+     "correctIndex": 2,
+     "explanation": "For downward acceleration: mg − T = ma. T = m(g−a) = 10×(10−1) = 10×9 = 90 N. (When descending and accelerating downward, tension < weight.)",
+     "source": "Post-UTME 2017",
+     "year": 2017
+    },
+    {
+     "id": "pphy-mechanics-009-83b5",
+     "prompt": "Velocity ratio of a machine = 5, efficiency = 75%. Effort needed to lift a load of 10 N:",
+     "options": [
+      "15 N",
+      "14 N",
+      "30 N",
+      "20 N"
+     ],
+     "correctIndex": 3,
+     "explanation": "Efficiency = (MA/VR) × 100. 75 = (MA/5) × 100 → MA = 3.75. MA = Load/Effort → Effort = Load/MA = 10/3.75 = 2.67 N. Alternative: Effort = Load×VR/(Efficiency/100×100) = 10×5/75×100... Students should verify. Possible: Effort = (Load×VR)/(Efficiency×VR) = 10/0.75×100/100 = 13.3 N → nearest is B (14 N) or D (20 N).",
+     "source": "Post-UTME 2017",
+     "year": 2017,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pphy-mechanics-010-7496",
+     "prompt": "The handle of a screw jack of pitch 4 mm turns through a circle of radius 21 cm. Find the velocity ratio. (π=22/7)",
+     "options": [
+      "66",
+      "165",
+      "264",
+      "330"
+     ],
+     "correctIndex": 3,
+     "explanation": "VR = circumference of effort circle / pitch = 2πr / p = 2×(22/7)×21 cm / 0.4 cm = 132/0.4 = 330.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pphy-mechanics-011-c4ac",
+     "prompt": "The derived dimension of energy is Mᵃ Lᵇ Tᶜ. What are the values of a, b, c respectively?",
+     "options": [
+      "−2, −1, 1",
+      "2, 1, −1",
+      "1, −2, 2",
+      "1, 2, −2"
+     ],
+     "correctIndex": 3,
+     "explanation": "Energy = Force × distance = MLT⁻² × L = ML²T⁻². So a=1, b=2, c=−2.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pphy-mechanics-012-c319",
+     "prompt": "In free fall, an object of mass 2 kg falls 56 m in 20 s. How long for another object of mass 4 kg to fall the same distance?",
+     "options": [
+      "10 s",
+      "20 s",
+      "40 s",
+      "80 s"
+     ],
+     "correctIndex": 1,
+     "explanation": "Free fall is independent of mass — all objects fall at the same rate under gravity. The 4 kg object will take exactly the same 20 s to fall 56 m. Note: s = ½gt² → t = √(2s/g). Mass doesn't appear.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pphy-mechanics-013-3a35",
+     "prompt": "Acceleration due to gravity on Earth = 9.8 m/s², on Mars = 3.7 m/s². Weight of object on Earth = 200 N. What is its weight on Mars?",
+     "options": [
+      "75.5 N",
+      "98.0 N",
+      "120.0 N",
+      "150.0 N"
+     ],
+     "correctIndex": 0,
+     "explanation": "Mass = W/g = 200/9.8 = 20.41 kg. Weight on Mars = mg_Mars = 20.41 × 3.7 = 75.5 N.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pphy-mechanics-014-bbed",
+     "prompt": "Displacement y = 64t⁴ + 8t³ + 2t² + 5t. Find velocity after 0.5 seconds.",
+     "options": [
+      "14.8 m/s",
+      "6.0 m/s",
+      "4.8 m/s",
+      "16.0 m/s"
+     ],
+     "correctIndex": 3,
+     "explanation": "v = dy/dt = 256t³ + 24t² + 4t + 5. At t=0.5: 256(0.125) + 24(0.25) + 4(0.5) + 5 = 32 + 6 + 2 + 5 = 45 m/s. Students should verify — different calculation gives 45. Perhaps question uses simpler expression.",
+     "source": "Post-UTME 2014",
+     "year": 2014,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pphy-mechanics-015-aa11",
+     "prompt": "Tension in elastic string increased from 15 N to 130 N; string extends by 0.1 m. Work done in increasing tension:",
+     "options": [
+      "4 J",
+      "6 J",
+      "8 J",
+      "10 J"
+     ],
+     "correctIndex": 1,
+     "explanation": "Work = ½ × (F₂² − F₁²) × extension/F = area of trapezium on F-x graph.",
+     "source": "Post-UTME 2014",
+     "year": 2014,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, the key is doubtful, or the question is garbled"
+    },
+    {
+     "id": "pphy-mechanics-016-3dc3",
+     "prompt": "A mango fruit drops from a branch 10 metres above the ground. Just before hitting the ground, its velocity is: (g = 10 m/s²)",
+     "options": [
+      "10 m/s",
+      "14.1 m/s",
+      "20 m/s",
+      "100 m/s"
+     ],
+     "correctIndex": 1,
+     "explanation": "Using v² = u² + 2as: v² = 0 + 2×10×10 = 200. v = √200 = 10√2 ≈ 14.1 m/s.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pphy-mechanics-017-17a4",
+     "prompt": "Which country had the fastest train in the world in 2011?",
+     "options": [
+      "USA",
+      "Germany",
+      "China",
+      "Japan"
+     ],
+     "correctIndex": 2,
+     "explanation": "In 2011, China's CRH380A high-speed train set a world record speed of 486.1 km/h during testing. China overtook Japan (Shinkansen) and France (TGV) to have the world's fastest operational high-speed rail network.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pphy-mechanics-018-208c",
+     "prompt": "An orange falls from a height of 20 m. How long does it take to reach the ground? (g = 10 m/s²)",
+     "options": [
+      "2.0 s",
+      "0.5 s",
+      "1.6 s",
+      "4.0 s"
+     ],
+     "correctIndex": 0,
+     "explanation": "Using s = ut + ½gt²: 20 = 0 + ½×10×t² = 5t². t² = 4. t = 2.0 s.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pphy-mechanics-019-99c1",
+     "prompt": "A piece of stone weighs 80 g in air and 50 g when completely immersed in water. It weighs 65 g in liquid Y. What is the relative density of liquid Y?",
+     "options": [
+      "0.2",
+      "1.5",
+      "0.5",
+      "2.0"
+     ],
+     "correctIndex": 2,
+     "explanation": "Upthrust in water = 80−50 = 30 g. Upthrust in liquid Y = 80−65 = 15 g. Relative density of Y = upthrust in Y / upthrust in water = 15/30 = 0.5.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pphy-mechanics-020-bc83",
+     "prompt": "If the perpendicular distance ST = 5 m, the moment of a force of 10 N about point S is:",
+     "options": [
+      "15 Nm",
+      "50 Nm",
+      "5 Nm",
+      "0 Nm"
+     ],
+     "correctIndex": 1,
+     "explanation": "Moment = Force × perpendicular distance = 10 × 5 = 50 Nm.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pphy-mechanics-021-ae7c",
+     "prompt": "A ball is projected so as to attain maximum range. Determine the angle of projection.",
+     "options": [
+      "15°",
+      "30°",
+      "60°",
+      "45°"
+     ],
+     "correctIndex": 3,
+     "explanation": "Maximum range in projectile motion occurs at 45° to the horizontal. R = u²sin2θ/g; maximum when sin2θ = 1 → 2θ = 90° → θ = 45°. Recurring topic in past papers.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pphy-mechanics-022-df19",
+     "prompt": "A truck of mass 8 kg initially at rest is accelerated at 2 m/s² for 3 seconds. The kinetic energy of the truck is:",
+     "options": [
+      "144 J",
+      "288 J",
+      "480 J",
+      "96 J"
+     ],
+     "correctIndex": 0,
+     "explanation": "v = u + at = 0 + 2×3 = 6 m/s. KE = ½mv² = ½×8×36 = 144 J.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pphy-mechanics-023-93bf",
+     "prompt": "The SI unit of force is:",
+     "options": [
+      "Joule",
+      "Newton",
+      "Watt",
+      "Pascal"
+     ],
+     "correctIndex": 1,
+     "explanation": "The SI unit of force is the Newton (N). F = ma → 1 Newton = 1 kg·m/s². Joule = energy (J = N·m). Watt = power (W = J/s). Pascal = pressure (Pa = N/m²).",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pphy-mechanics-024-5206",
+     "prompt": "A body moving with constant velocity has:",
+     "options": [
+      "Zero acceleration",
+      "Increasing speed",
+      "Decreasing speed",
+      "Infinite acceleration"
+     ],
+     "correctIndex": 0,
+     "explanation": "Acceleration = rate of change of velocity. If velocity is constant (not changing), then acceleration = 0. This is Newton's 1st Law: a body moving at constant velocity has zero net force and zero acceleration.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pphy-mechanics-025-3dd6",
+     "prompt": "Which of the following is a scalar quantity?",
+     "options": [
+      "Velocity",
+      "Force",
+      "Acceleration",
+      "Mass"
+     ],
+     "correctIndex": 3,
+     "explanation": "Scalars have magnitude only (no direction): mass, speed, temperature, energy, distance. Vectors have magnitude AND direction: velocity, force, acceleration, displacement. Mass is always a scalar.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pphy-mechanics-026-85c5",
+     "prompt": "The energy stored in a stretched spring is:",
+     "options": [
+      "Kinetic energy",
+      "Chemical energy",
+      "Potential energy",
+      "Electrical energy"
+     ],
+     "correctIndex": 2,
+     "explanation": "A stretched or compressed spring stores elastic potential energy: PE = ½kx². This is gravitational potential energy stored in the configuration of the spring — energy due to position/deformation.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pphy-mechanics-027-1500",
+     "prompt": "A motor car is uniformly retarded and brought to rest from a speed of 90 km/h in 10 seconds. Find its acceleration.",
+     "options": [
+      "25 m/s²",
+      "2.5 m/s²",
+      "−2.5 m/s²",
+      "−25 m/s²"
+     ],
+     "correctIndex": 2,
+     "explanation": "Convert: 90 km/h = 25 m/s. Using v = u + at: 0 = 25 + a×10. a = −2.5 m/s². Negative sign confirms retardation (deceleration).",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-mechanics-028-8f48",
+     "prompt": "A machine with a velocity ratio of 6 requires 800 J of work to raise a load of 614 N through a vertical height of 1 m. Find the efficiency of the machine.",
+     "options": [
+      "20%",
+      "64%",
+      "80%",
+      "75%"
+     ],
+     "correctIndex": 3,
+     "explanation": "Useful output = 614 × 1 = 614 J. Input = 800 J. Efficiency = (614/800) × 100 = 76.75% ≈ 75%.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-mechanics-029-1014",
+     "prompt": "A stone whirled at the end of a rope 35 cm long makes 15 complete revolutions in 4 seconds. Find the angular velocity in radians per second.",
+     "options": [
+      "23.6 rad/s",
+      "31.4 rad/s",
+      "824.7 rad/s",
+      "942.0 rad/s"
+     ],
+     "correctIndex": 0,
+     "explanation": "f = 15/4 = 3.75 rev/s. ω = 2πf = 2π × 3.75 = 7.5π ≈ 23.6 rad/s.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-mechanics-030-53e7",
+     "prompt": "An object of mass 7 kg moves with a constant velocity of 20 m/s. Determine its kinetic energy.",
+     "options": [
+      "2.2 kJ",
+      "140 kJ",
+      "1.4 kJ",
+      "562.5 kJ"
+     ],
+     "correctIndex": 2,
+     "explanation": "KE = ½mv² = ½ × 7 × 400 = 1400 J = 1.4 kJ.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-mechanics-031-96ff",
+     "prompt": "Which of the following is NOT a scalar quantity?",
+     "options": [
+      "Density",
+      "Mass",
+      "Speed",
+      "Weight"
+     ],
+     "correctIndex": 3,
+     "explanation": "Weight is a VECTOR — it has magnitude and direction (downward). Density, mass, and speed are scalars — magnitude only, no direction. Mass ≠ weight: mass is scalar; weight (= mg) is a force and therefore a vector.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-mechanics-032-cc04",
+     "prompt": "Find the resultant of two forces, 6 N and 5 N, inclined at 30° to each other.",
+     "options": [
+      "12.4 N",
+      "8.7 N",
+      "10.6 N",
+      "9.5 N"
+     ],
+     "correctIndex": 2,
+     "explanation": "R = √(F₁² + F₂² + 2F₁F₂cosθ) = √(36 + 25 + 2×6×5×cos30°) = √(61 + 51.96) = √112.96 ≈ 10.6 N.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-mechanics-033-31b4",
+     "prompt": "Which of the following is a vector quantity?",
+     "options": [
+      "Distance",
+      "Speed",
+      "Energy",
+      "Weight"
+     ],
+     "correctIndex": 3,
+     "explanation": "Weight is a force (mass × g) — it has both magnitude AND direction (downward toward Earth's centre). Distance, speed, and energy are scalars (magnitude only).",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-mechanics-034-85f8",
+     "prompt": "Calculate the work done by a bricklayer who lifted a cement block of mass 10 kg to a height of 3 m. (g = 9.8 m/s²)",
+     "options": [
+      "294.0 J",
+      "240.0 J",
+      "30.0 J",
+      "25.0 J"
+     ],
+     "correctIndex": 0,
+     "explanation": "W = mgh = 10 × 9.8 × 3 = 294 J. Compare: 2020 Engineering used 2.5m giving 245J; here 3m gives 294J.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-mechanics-035-0b63",
+     "prompt": "Find the potential energy of a diver of mass 75 kg at a height of 10 m above a swimming pool. (g = 9.8 m/s²)",
+     "options": [
+      "7.35 kJ",
+      "9.41 kJ",
+      "8.82 kJ",
+      "0.75 kJ"
+     ],
+     "correctIndex": 0,
+     "explanation": "PE = mgh = 75 × 9.8 × 10 = 7350 J = 7.35 kJ.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-mechanics-036-2a28",
+     "prompt": "A force of 300 N is used to pull a load up an inclined plane of length 6.2 m and height 3.5 m. Determine the velocity ratio.",
+     "options": [
+      "0.57",
+      "1.31",
+      "1.57",
+      "1.77"
+     ],
+     "correctIndex": 3,
+     "explanation": "Velocity ratio (VR) of inclined plane = Length/Height = 6.2/3.5 = 1.77. VR tells how many times the effort distance is greater than the load distance.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-mechanics-037-a153",
+     "prompt": "Determine the elastic constant of a spring if a force of 1 N stretches it by 2.7 cm.",
+     "options": [
+      "0.4 N/m",
+      "40.4 N/m",
+      "37.0 N/m",
+      "40.0 N/m"
+     ],
+     "correctIndex": 2,
+     "explanation": "Hooke's Law: F = kx. k = F/x = 1 N / 0.027 m = 37.0 N/m. (Convert cm to m: 2.7 cm = 0.027 m).",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-mechanics-038-ef90",
+     "prompt": "Which of the following objects is NOT in stable equilibrium?",
+     "options": [
+      "A car with wide base and low centre of gravity",
+      "A ball in the middle of a bowl",
+      "A car with narrow base and high centre of gravity",
+      "A cone resting on its base"
+     ],
+     "correctIndex": 2,
+     "explanation": "Stable equilibrium requires a wide base and LOW centre of gravity. A car with a narrow base and HIGH centre of gravity is unstable — it will topple easily when disturbed.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-mechanics-039-5989",
+     "prompt": "A uniform metre rule is pivoted at the 35 cm mark. A mass of 50 g is hung at the 15 cm mark and the rule balances horizontally. Find the mass of the metre rule.",
+     "options": [
+      "50 g",
+      "66.7 g",
+      "75 g",
+      "77.7 g"
+     ],
+     "correctIndex": 1,
+     "explanation": "Centre of gravity of uniform rule = 50 cm mark. Taking moments about pivot (35 cm): Anticlockwise: 50g × (35−15) = 50 × 20 = 1000 g·cm. Clockwise: M × (50−35) = M × 15. Setting equal: M × 15 = 1000. M = 66.7 g.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-mechanics-040-159e",
+     "prompt": "The gravitational force on a 1 kg mass at Earth's surface is 10 N. Calculate the force on a 100 kg satellite at a distance of 2R from Earth's centre.",
+     "options": [
+      "250 N",
+      "220 N",
+      "120 N",
+      "110 N"
+     ],
+     "correctIndex": 0,
+     "explanation": "g at surface = 10 N/kg. At distance 2R: g' = g/4 = 2.5 N/kg (inverse square law). Force on 100 kg = 100 × 2.5 = 250 N. Recurring topic in past papers.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-mechanics-041-0026",
+     "prompt": "Which of the following statements is true of liquids and gases?\nI. Both are fluids\nII. Their particles are in constant motion\nIII. Both are compressible\nIV. Boyle's law applies to both",
+     "options": [
+      "I and II only",
+      "II only",
+      "I and III only",
+      "IV only"
+     ],
+     "correctIndex": 0,
+     "explanation": "I — TRUE: Both liquids and gases are fluids (they flow). II — TRUE: Kinetic theory applies to both. III — FALSE: Liquids are essentially incompressible; only gases are compressible. IV — FALSE: Boyle's law (PV=constant) applies only to ideal gases, not liquids. Answer: I and II only.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-mechanics-042-b469",
+     "prompt": "The trajectory of a projectile is:",
+     "options": [
+      "Ellipsoidal",
+      "Trapezoidal",
+      "Parabolic",
+      "Spherical"
+     ],
+     "correctIndex": 2,
+     "explanation": "A projectile follows a parabolic trajectory. This is because horizontal motion is constant velocity while vertical motion is uniformly accelerated (due to gravity) — the combination produces a parabola.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-mechanics-043-fa3e",
+     "prompt": "A body accelerates from rest at 8 m/s² for 10 seconds. Calculate the distance covered in the 10th second.",
+     "options": [
+      "76 m",
+      "97 m",
+      "324 m",
+      "400 m"
+     ],
+     "correctIndex": 0,
+     "explanation": "Distance in nth second: sₙ = u + a(n - ½) = 0 + 8(10 - 0.5) = 8 × 9.5 = 76 m.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-mechanics-044-1b48",
+     "prompt": "The dimensions of Young's modulus are written as MˣLʸTᶻ. Determine the values of X, Y, Z respectively.",
+     "options": [
+      "X=1, Y=−1, Z=−2",
+      "X=−1, Y=1, Z=−2",
+      "X=−1, Y=2, Z=−2",
+      "X=2, Y=2, Z=−1"
+     ],
+     "correctIndex": 0,
+     "explanation": "Young's modulus = Stress/Strain = (Force/Area) / (dimensionless). Force = MLT⁻², Area = L². So Young's modulus = MLT⁻²/L² = ML⁻¹T⁻². Therefore X=1, Y=−1, Z=−2.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pphy-mechanics-045-5e44",
+     "prompt": "Two quantities that can be determined from a velocity-time graph are:",
+     "options": [
+      "Acceleration and work done",
+      "Retardation and distance covered",
+      "Pressure and acceleration",
+      "Mass and acceleration"
+     ],
+     "correctIndex": 1,
+     "explanation": "From a velocity-time graph: (1) The gradient (slope) gives acceleration or retardation. (2) The area under the graph gives distance covered. Work, pressure, and mass cannot be directly read from a v-t graph without additional information.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pphy-mechanics-046-b148",
+     "prompt": "A body of density 0.80 kg/m³ weighs 120 N in air. It is suspended by a string with half of its volume immersed in a liquid of density 0.65 kg/m³. Find the tension in the string. (g = 10 m/s²)",
+     "options": [
+      "75 N",
+      "65 N",
+      "45 N",
+      "35 N"
+     ],
+     "correctIndex": 0,
+     "explanation": "Volume of body = mass/density = (120/10)/0.80 = 15 m³. Half volume immersed = 7.5 m³. Upthrust = ρ_liquid × V_immersed × g = 0.65 × 7.5 × 10 = 48.75 N. Students should verify exact density values.",
+     "source": "Post-UTME 2007",
+     "year": 2007,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pphy-mechanics-047-8f93",
+     "prompt": "One walks SE at 4 m/s and another north at 3 m/s. Distance after 10 seconds:",
+     "options": [
+      "83.3 m",
+      "283 m",
+      "64.7 m",
+      "419.7 m"
+     ],
+     "correctIndex": 2,
+     "explanation": "In 10s: person 1 travels 40m SE, person 2 travels 30m N. SE and N are perpendicular. Relative distance = √(40²+30²+2×40×30×cos135°) ≈ 64.7m. (Angle between SE and N = 135°).",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-mechanics-048-6044",
+     "prompt": "Centre of gravity of a regular object is at:",
+     "options": [
+      "Intersection of medians",
+      "Middle of rectangle",
+      "Intersection of diagonals",
+      "Any vertex"
+     ],
+     "correctIndex": 2,
+     "explanation": "For a regular (uniform) object like a square or rectangle, the centre of gravity is at the intersection of the diagonals — the geometric centre where mass is evenly distributed.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-mechanics-049-22e4",
+     "prompt": "A metre rule is balanced at 50cm mark. Using moments, the correct balance position is:",
+     "options": [
+      "60 cm",
+      "45 cm",
+      "55 cm",
+      "35 cm"
+     ],
+     "correctIndex": 1,
+     "explanation": "Principle of moments: sum of clockwise moments = sum of anticlockwise moments. The exact answer depends on the weights and distances given in the full question.",
+     "source": "Post-UTME 2006",
+     "year": 2006,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, the key is doubtful, or the question is garbled"
+    },
+    {
+     "id": "pphy-mechanics-050-fa10",
+     "prompt": "Which of the following pairs of quantities have equivalent units?",
+     "options": [
+      "Work done and moment",
+      "Energy and momentum",
+      "Strain and Young's modulus",
+      "Energy and pressure"
+     ],
+     "correctIndex": 0,
+     "explanation": "Work done = Force × distance = N·m = J. Moment (torque) = Force × perpendicular distance = N·m. Both have the same unit (N·m), though they are different physical quantities.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-mechanics-051-0847",
+     "prompt": "The dimension of power is:",
+     "options": [
+      "MLT⁻¹T²",
+      "ML²T⁻²",
+      "ML²T⁻³",
+      "MLT⁻¹T⁻²"
+     ],
+     "correctIndex": 2,
+     "explanation": "Power = Work/Time = (Force × distance)/Time = (MLT⁻²× L)/T = ML²T⁻²/T = ML²T⁻³.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-mechanics-052-d941",
+     "prompt": "A body starts from rest and moves with an acceleration of 8 m/s². Find the distance covered during the 8th second.",
+     "options": [
+      "256 m",
+      "196 m",
+      "120 m",
+      "60 m"
+     ],
+     "correctIndex": 3,
+     "explanation": "Distance in nth second = u + a(n − ½) = 0 + 8(8 − 0.5) = 8 × 7.5 = 60 m.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-mechanics-053-6b07",
+     "prompt": "An object weighs 100 N on Earth. Find its weight at a distance 2R from Earth's centre. (g = 10 N/kg)",
+     "options": [
+      "40 N",
+      "35 N",
+      "25 N",
+      "20 N"
+     ],
+     "correctIndex": 2,
+     "explanation": "g ∝ 1/r². At distance 2R, g' = g/4. Weight = mg' = 100/4 = 25 N.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-mechanics-054-dd76",
+     "prompt": "A block and tackle lifts a load through 10.5 m with 40% efficiency. Work done against friction is:",
+     "options": [
+      "310 J",
+      "300 J",
+      "290 J",
+      "200 J"
+     ],
+     "correctIndex": 3,
+     "explanation": "Without full load info, efficiency = useful work/total work. If total work = 500 J and efficiency = 40%, useful work = 200 J. Work against friction = total − useful = 500 − 200 = 300 J. Students should verify with full question data.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pphy-mechanics-055-5691",
+     "prompt": "If the angle between two vectors P and Q is 0°, the vectors are said to",
+     "options": [
+      "be perpendicular",
+      "be parallel",
+      "intersect at angle 60°",
+      "intersect at angle 45°"
+     ],
+     "correctIndex": 1,
+     "explanation": "When two vectors have an angle of 0° between them, they point in the same direction and are parallel.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-mechanics-056-9cb5",
+     "prompt": "A machine whose efficiency is 60% has a velocity ratio of 5. If a force of 500N is applied to lift a load P, what is the magnitude of P?",
+     "options": [
+      "750N",
+      "4166N",
+      "500N",
+      "1500N"
+     ],
+     "correctIndex": 3,
+     "explanation": "Efficiency = MA/VR. MA = 0.6 × 5 = 3. L = E × MA = 500 × 3 = 1500N.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-mechanics-057-8e06",
+     "prompt": "A body of mass 4kg is acted on by a constant force of 12N for 3 seconds. The kinetic energy gained by the body at the end of the time is",
+     "options": [
+      "162J",
+      "144J",
+      "72J",
+      "81J"
+     ],
+     "correctIndex": 0,
+     "explanation": "a = F/m = 3m/s². v = at = 9m/s. KE = ½mv² = ½×4×81 = 162J.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-mechanics-058-d425",
+     "prompt": "A body of mass m slides down an inclined plane with a constant velocity. If the angle of the incline is θ, the coefficient of kinetic friction between the body and plane is",
+     "options": [
+      "cot θ",
+      "cos θ",
+      "tan θ",
+      "sin θ"
+     ],
+     "correctIndex": 2,
+     "explanation": "At constant velocity, friction = component of weight along plane. μmg cosθ = mg sinθ. μ = tanθ.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-mechanics-059-cf4a",
+     "prompt": "The density of sea water is 1030kg/m³. What is the pressure at a depth of 80m below sea surface? (atmospheric pressure = 1.013×10⁵Pa, g = 10m/s²)",
+     "options": [
+      "9.25×10⁵Pa",
+      "8.24×10⁵Pa",
+      "7.23×10⁵Pa",
+      "8.34×10⁹Pa"
+     ],
+     "correctIndex": 0,
+     "explanation": "P = P₀ + ρgh = 1.013×10⁵ + 1030×10×80 = 1.013×10⁵ + 8.24×10⁵ = 9.25×10⁵Pa.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-mechanics-060-5f37",
+     "prompt": "A metal cube of surface area 0.135m² has a density of 9.0×10³kgm⁻³. The mass of the cube is",
+     "options": [
+      "1.2×10³kg",
+      "66.7kg",
+      "30.4kg",
+      "11.5kg"
+     ],
+     "correctIndex": 2,
+     "explanation": "Surface area = 6a² = 0.135, so a² = 0.0225, a = 0.15m. Volume = a³ = 0.003375m³. Mass = ρV = 9000 × 0.003375 = 30.4kg.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-mechanics-061-6780",
+     "prompt": "An object of relative density 9 weighed 25N when completely immersed in water. Calculate the loss in weight of the body.",
+     "options": [
+      "2.3N",
+      "218N",
+      "3.1N",
+      "3.7N"
+     ],
+     "correctIndex": 2,
+     "explanation": "Relative density = Weight in air / Loss in weight. Loss in weight = Weight in air / RD. Weight in air = 25 + loss. RD = (25 + loss)/loss = 9, so 25 + loss = 9×loss, 25 = 8×loss, loss = 3.125 ≈ 3.1N.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-mechanics-062-a97c",
+     "prompt": "A rocket burns 0.01kg of fuel each second and ejects it as a gas with velocity of 5000m/s. What force does the gas exert on the rocket?",
+     "options": [
+      "500,000N",
+      "500N",
+      "50N",
+      "5,000N"
+     ],
+     "correctIndex": 2,
+     "explanation": "F = mv/t = 0.01 × 5000/1 = 50N.",
+     "source": "Post-UTME"
+    }
+   ]
+  },
+  {
+   "id": "phy-waves-and-optics",
+   "questions": [
+    {
+     "id": "pphy-waves-and-optics-001-cf92",
+     "prompt": "Diffraction of waves is most pronounced when the gap size is:",
+     "options": [
+      "Much larger than the wavelength",
+      "Approximately equal to the wavelength",
+      "Much smaller than the wavelength",
+      "Unrelated to wavelength"
+     ],
+     "correctIndex": 1,
+     "explanation": "Diffraction is maximum when gap size ≈ wavelength.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-waves-and-optics-002-27fa",
+     "prompt": "Constructive interference occurs when two waves meet:",
+     "options": [
+      "Exactly out of phase",
+      "Exactly in phase",
+      "At right angles",
+      "At 90° phase difference"
+     ],
+     "correctIndex": 1,
+     "explanation": "Constructive interference: crest meets crest, producing larger amplitude.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-waves-and-optics-003-e485",
+     "prompt": "Which of the following waves can be polarised?",
+     "options": [
+      "Sound waves",
+      "Longitudinal water waves",
+      "Light waves",
+      "Seismic P-waves"
+     ],
+     "correctIndex": 2,
+     "explanation": "Only transverse waves (like light) can be polarised.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-waves-and-optics-004-9f94",
+     "prompt": "A convex lens is also called a:",
+     "options": [
+      "Diverging lens",
+      "Converging lens",
+      "Concave lens",
+      "Plane lens"
+     ],
+     "correctIndex": 1,
+     "explanation": "Convex lens converges parallel rays at the focal point.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-waves-and-optics-005-ed7c",
+     "prompt": "Total internal reflection occurs when light:",
+     "options": [
+      "Passes from less to more dense medium",
+      "Hits surface at 90°",
+      "Passes from more to less dense medium beyond critical angle",
+      "Has very high frequency"
+     ],
+     "correctIndex": 2,
+     "explanation": "Total internal reflection requires denser medium and angle > critical angle.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-waves-and-optics-006-1199",
+     "prompt": "A plane mirror forms an image that is:",
+     "options": [
+      "Real, inverted, same size",
+      "Virtual, upright, same size",
+      "Real, upright, magnified",
+      "Virtual, inverted, diminished"
+     ],
+     "correctIndex": 1,
+     "explanation": "Plane mirror: virtual, upright, laterally inverted, same size, same distance behind mirror.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-waves-and-optics-007-6615",
+     "prompt": "Which colour of visible light has the highest frequency?",
+     "options": [
+      "Red",
+      "Green",
+      "Blue",
+      "Violet"
+     ],
+     "correctIndex": 3,
+     "explanation": "Violet has highest frequency (shortest wavelength) in visible spectrum.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-waves-and-optics-008-1c3a",
+     "prompt": "A converging lens has a radius of curvature of 16.0 cm. Calculate the power of the lens.",
+     "options": [
+      "12.5 D",
+      "1.25 D",
+      "125.0 D",
+      "0.125 D"
+     ],
+     "correctIndex": 0,
+     "explanation": "For a thin lens with one curved surface: f = R/2 = 16/2 = 8 cm = 0.08 m. Power P = 1/f = 1/0.08 = 12.5 D (dioptres). Note: for a biconvex lens with both radii = 16cm, power would be different.",
+     "source": "Post-UTME 2020",
+     "year": 2020
+    },
+    {
+     "id": "pphy-waves-and-optics-009-79c3",
+     "prompt": "Which of the following instruments produces a pure tone?",
+     "options": [
+      "Vibrating string",
+      "Tuning fork",
+      "Siren",
+      "Violin"
+     ],
+     "correctIndex": 1,
+     "explanation": "A pure tone is a single-frequency sinusoidal wave with no overtones or harmonics. A tuning fork produces virtually a pure tone. Vibrating strings, sirens, and violins all produce complex sounds containing fundamental + multiple harmonics (overtones). Recurring topic in past papers.",
+     "source": "Post-UTME 2020",
+     "year": 2020
+    },
+    {
+     "id": "pphy-waves-and-optics-010-ffee",
+     "prompt": "Determine the wavelength of the fundamental note produced by a guitar string 65 cm long.",
+     "options": [
+      "65 cm",
+      "130 cm",
+      "295 cm",
+      "160 cm"
+     ],
+     "correctIndex": 1,
+     "explanation": "For a string fixed at both ends, the fundamental (1st harmonic) has a node at each end with one antinode in the middle. The string length = λ/2. Therefore λ = 2L = 2 × 65 = 130 cm. Recurring topic in past papers.",
+     "source": "Post-UTME 2020",
+     "year": 2020
+    },
+    {
+     "id": "pphy-waves-and-optics-011-0592",
+     "prompt": "A disc cylinder with 16 holes rotates. For the note to be in unison with an E tuning fork of 320 Hz, the speed of rotation in rev/s is:",
+     "options": [
+      "20 rev/s",
+      "30 rev/s",
+      "15 rev/s",
+      "40 rev/s"
+     ],
+     "correctIndex": 0,
+     "explanation": "Frequency = number of holes × revolutions per second. 320 = 16 × n. n = 320/16 = 20 rev/s.",
+     "source": "Post-UTME 2017",
+     "year": 2017
+    },
+    {
+     "id": "pphy-waves-and-optics-012-b813",
+     "prompt": "In a resonance tube experiment, fundamental frequency = 280 Hz. The frequency of the third overtone is:",
+     "options": [
+      "70 Hz",
+      "840 Hz",
+      "1120 Hz",
+      "1960 Hz"
+     ],
+     "correctIndex": 2,
+     "explanation": "For a closed pipe (resonance tube): only odd harmonics. Fundamental f₁ = 280 Hz. 1st overtone = 3f = 840 Hz. 2nd overtone = 5f = 1400 Hz. 3rd overtone = 7f = 1960 Hz. For open pipe: 3rd overtone = 4f = 1120 Hz.",
+     "source": "Post-UTME 2017",
+     "year": 2017,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, the key is doubtful, or the question is garbled"
+    },
+    {
+     "id": "pphy-waves-and-optics-013-1371",
+     "prompt": "If the period of a sound wave is 10⁻³ s, calculate the distance covered after one complete oscillation. (Speed of sound = 330 m/s)",
+     "options": [
+      "0.33 m",
+      "16.5 m",
+      "33 m",
+      "65 m"
+     ],
+     "correctIndex": 0,
+     "explanation": "One complete oscillation covers one wavelength. λ = v × T = 330 × 10⁻³ = 0.33 m. Recurring topic in past papers.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pphy-waves-and-optics-014-874e",
+     "prompt": "An obstacle is placed in front of two mirrors inclined at angle θ. If five images are formed, what is θ?",
+     "options": [
+      "40°",
+      "50°",
+      "60°",
+      "120°"
+     ],
+     "correctIndex": 2,
+     "explanation": "Number of images = (360°/θ) − 1. For 5 images: 5 = (360/θ) − 1 → 360/θ = 6 → θ = 60°. Recurring topic in past papers.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pphy-waves-and-optics-015-b019",
+     "prompt": "A radio wave has a velocity of 3×10⁸ m/s. A radio station broadcasts at a frequency of 8000 kHz. Find the wavelength of the broadcast.",
+     "options": [
+      "267 m",
+      "37.5 m",
+      "400 m",
+      "375 m"
+     ],
+     "correctIndex": 1,
+     "explanation": "v = fλ → λ = v/f = (3×10⁸) / (8000×10³) = (3×10⁸) / (8×10⁶) = 37.5 m. Recurring topic in past papers.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pphy-waves-and-optics-016-305f",
+     "prompt": "A wave of frequency 10 Hz forms a stationary wave pattern in a medium where the velocity is 20 cm/s. The distance between adjacent nodes is:",
+     "options": [
+      "2 cm",
+      "1 cm",
+      "1.5 cm",
+      "5 cm"
+     ],
+     "correctIndex": 1,
+     "explanation": "λ = v/f = 20/10 = 2 cm. Distance between adjacent nodes = λ/2 = 1 cm. In a stationary wave, nodes are separated by half a wavelength.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pphy-waves-and-optics-017-e2fb",
+     "prompt": "A piano wire is 0.5 m long, has a total mass of 0.01 kg, and is stretched with a tension of 800 N. Calculate the frequency when it sounds its fundamental note.",
+     "options": [
+      "200 Hz",
+      "100 Hz",
+      "4 Hz",
+      "2 Hz"
+     ],
+     "correctIndex": 0,
+     "explanation": "Linear density μ = m/L = 0.01/0.5 = 0.02 kg/m. Wave speed v = √(T/μ) = √(800/0.02) = √40000 = 200 m/s. Fundamental frequency f = v/2L = 200/(2×0.5) = 200 Hz.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pphy-waves-and-optics-018-c5ff",
+     "prompt": "A concave mirror has a focal length of 12 cm. At what distance from the mirror should an object be placed to give an image exactly the same size as the object?",
+     "options": [
+      "12 cm",
+      "6 cm",
+      "24 cm",
+      "36 cm"
+     ],
+     "correctIndex": 2,
+     "explanation": "For a concave mirror, the image is the same size as the object when the object is placed at the centre of curvature (C = 2f). C = 2×12 = 24 cm. At the centre of curvature, magnification = 1 (same size, real, inverted image).",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pphy-waves-and-optics-019-579a",
+     "prompt": "The operation of optical fibre is based on the principle of:",
+     "options": [
+      "Polarization of light",
+      "Total internal reflection of light",
+      "Refraction of light",
+      "Interference of light"
+     ],
+     "correctIndex": 1,
+     "explanation": "Optical fibres work by total internal reflection — light travelling through the dense fibre core hits the boundary with the less dense cladding at an angle greater than the critical angle, causing it to reflect completely back into the core and travel along the fibre.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pphy-waves-and-optics-020-5e88",
+     "prompt": "For the correction of myopic defect in the human eye, we require:",
+     "options": [
+      "Convex lens",
+      "Concave lens",
+      "Combination of convex and concave lenses",
+      "Concave mirror"
+     ],
+     "correctIndex": 1,
+     "explanation": "Myopia (short-sightedness) occurs when the eye focuses light in front of the retina. A concave (diverging) lens diverges the rays before they enter the eye, pushing the focal point back onto the retina. Recurring topic in past papers.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pphy-waves-and-optics-021-fbbb",
+     "prompt": "A herdsman yelling out to a fellow herdsman heard his voice reflected by a cliff four seconds later. What is the velocity of sound in air if the cliff is 680 m away?",
+     "options": [
+      "170 m/s",
+      "136 m/s",
+      "340 m/s",
+      "680 m/s"
+     ],
+     "correctIndex": 2,
+     "explanation": "The sound travels to the cliff and back: total distance = 2 × 680 = 1360 m. Time = 4 s. Speed = distance/time = 1360/4 = 340 m/s. This is the standard speed of sound in air at room temperature.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pphy-waves-and-optics-022-b8bc",
+     "prompt": "A light wave of frequency 5×10¹⁴ Hz moves through water, which has a refractive index of 4/3. Calculate the wavelength in water if the velocity of light in air is 3×10⁸ m/s.",
+     "options": [
+      "4.5×10⁻⁷ m",
+      "6×10⁻⁷ m",
+      "1.7×10⁻⁷ m",
+      "2.2×10⁻⁶ m"
+     ],
+     "correctIndex": 0,
+     "explanation": "Velocity in water: v_w = c/n = (3×10⁸)/(4/3) = (3×10⁸ × 3/4) = 2.25×10⁸ m/s. Wavelength in water: λ = v_w/f = (2.25×10⁸)/(5×10¹⁴) = 4.5×10⁻⁷ m.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pphy-waves-and-optics-023-e88b",
+     "prompt": "The full meaning of WWW is:",
+     "options": [
+      "World Wide Web",
+      "Word Wide Web",
+      "Wired World Web",
+      "World Web Wide"
+     ],
+     "correctIndex": 0,
+     "explanation": "WWW stands for World Wide Web — the system of interconnected documents and resources linked by hyperlinks and URLs, accessible via the internet. Invented by Tim Berners-Lee in 1989. Recurring topic in past papers.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pphy-waves-and-optics-024-23ff",
+     "prompt": "A closed organ pipe and an open organ pipe emit notes of the same pitch. The ratio of the length of their air columns is:",
+     "options": [
+      "2:1",
+      "1:1",
+      "1:2",
+      "1:4"
+     ],
+     "correctIndex": 2,
+     "explanation": "Fundamental frequency: closed pipe f = v/4L; open pipe f = v/2L. For same pitch (same f): v/4L_closed = v/2L_open → L_closed/L_open = 2/4 = 1:2. Closed pipe is half the length of open pipe for same note.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pphy-waves-and-optics-025-0533",
+     "prompt": "Light travels fastest in:",
+     "options": [
+      "Water",
+      "Glass",
+      "Air",
+      "Vacuum"
+     ],
+     "correctIndex": 3,
+     "explanation": "Light travels at its maximum speed in vacuum: c = 3×10⁸ m/s. In any medium (air, water, glass), light slows down. The refractive index n = c/v, where v < c in all media.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pphy-waves-and-optics-026-76cc",
+     "prompt": "Which of the following is NOT a characteristic of the image formed in a plane mirror?",
+     "options": [
+      "The same size as the object",
+      "As far behind the mirror as the object is in front",
+      "Real",
+      "Laterally inverted"
+     ],
+     "correctIndex": 2,
+     "explanation": "A plane mirror always forms a VIRTUAL image — it cannot be projected on a screen. All other options are correct properties of a plane mirror image. Recurring topic in past papers.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-waves-and-optics-027-5771",
+     "prompt": "The angle between a plane mirror and an incident ray is 35°. Find the angle of reflection.",
+     "options": [
+      "55°",
+      "50°",
+      "45°",
+      "70°"
+     ],
+     "correctIndex": 0,
+     "explanation": "Angle of incidence is from the NORMAL: 90° − 35° = 55°. By law of reflection, angle of reflection = angle of incidence = 55°.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-waves-and-optics-028-c441",
+     "prompt": "Which of the following is NOT a property of waves?",
+     "options": [
+      "Refraction",
+      "Polarization",
+      "Ray box",
+      "Interference"
+     ],
+     "correctIndex": 2,
+     "explanation": "Wave properties: refraction ✓, polarization ✓, interference ✓, reflection, diffraction. A ray box is a laboratory INSTRUMENT used to study light — not a property of waves.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-waves-and-optics-029-1a13",
+     "prompt": "An object placed 18 cm in front of a convex mirror produces an image 6 cm behind the mirror. Find the focal length of the mirror.",
+     "options": [
+      "9.0 cm",
+      "7.5 cm",
+      "−6.5 cm",
+      "−9.0 cm"
+     ],
+     "correctIndex": 3,
+     "explanation": "Mirror formula: 1/f = 1/v + 1/u. u = −18 cm, v = +6 cm (virtual image). 1/f = 1/6 − 1/18 = 3/18 − 1/18 = 2/18 = 1/9. f = 9 cm.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-waves-and-optics-030-3b01",
+     "prompt": "Determine the wavelength of the fundamental note of a guitar string 65 cm long.",
+     "options": [
+      "65 cm",
+      "260 cm",
+      "135 cm",
+      "130 cm"
+     ],
+     "correctIndex": 3,
+     "explanation": "For a string fixed at both ends, the fundamental mode has L = λ/2. So λ = 2L = 2 × 65 = 130 cm. Recurring topic in past papers.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-waves-and-optics-031-9aea",
+     "prompt": "A swimming pool appears to be 12 m deep when viewed from above. Find the real depth. (Refractive index of water = 4/3)",
+     "options": [
+      "16 m",
+      "20 m",
+      "10 m",
+      "24 m"
+     ],
+     "correctIndex": 0,
+     "explanation": "Real depth = Apparent depth × Refractive index = 12 × (4/3) = 16 m. (Note: apparent depth = real depth / n, so real depth = apparent depth × n.)",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-waves-and-optics-032-13b0",
+     "prompt": "Which of the following waves is both mechanical and transverse?",
+     "options": [
+      "X-rays",
+      "Water waves",
+      "Sound waves",
+      "Radio waves"
+     ],
+     "correctIndex": 1,
+     "explanation": "Mechanical waves require a medium to travel. Transverse waves have vibration perpendicular to direction of travel. Water waves satisfy both: they need water (mechanical) and oscillate up and down perpendicularly (transverse). Sound waves are mechanical but longitudinal. X-rays and radio waves are electromagnetic (not mechanical).",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-waves-and-optics-033-7228",
+     "prompt": "Which of the following radiations are arranged in ascending order of frequency?",
+     "options": [
+      "Gamma rays, X-rays, Radio waves",
+      "Radio waves, Visible light, X-rays",
+      "Gamma rays, Radio waves, X-rays",
+      "Visible light, X-rays, Radio waves"
+     ],
+     "correctIndex": 1,
+     "explanation": "EM spectrum in ascending frequency order: Radio < Microwave < Infrared < Visible < UV < X-rays < Gamma. From the options: Radio waves (lowest) → Visible light → X-rays (higher) is the only correctly ascending sequence. Recurring topic in past papers.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-waves-and-optics-034-6f0e",
+     "prompt": "A broadcasting station sends out waves of wavelength 400 m. What is the frequency? (velocity = 3.0×10⁸ m/s)",
+     "options": [
+      "7.5×10⁵ Hz",
+      "7.5×10⁶ Hz",
+      "1.0×10⁶ Hz",
+      "1.0×10⁵ Hz"
+     ],
+     "correctIndex": 0,
+     "explanation": "Using v = fλ: f = v/λ = (3.0×10⁸)/400 = 3.0×10⁸/4×10² = 0.75×10⁶ = 7.5×10⁵ Hz.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-waves-and-optics-035-54ad",
+     "prompt": "Which of the following is NOT a characteristic of waves?",
+     "options": [
+      "Diffraction",
+      "Polarization",
+      "Reflection",
+      "Refraction"
+     ],
+     "correctIndex": 1,
+     "explanation": "Diffraction, reflection, and refraction are exhibited by ALL waves (transverse and longitudinal). Polarization is only possible for TRANSVERSE waves (like light) — longitudinal waves like sound cannot be polarised. So polarization is NOT a general characteristic of all waves.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-waves-and-optics-036-0389",
+     "prompt": "Which type of electromagnetic radiation can be used to take photographs in the haze?",
+     "options": [
+      "Radio waves",
+      "Visible rays",
+      "Ultraviolet light",
+      "Infrared rays"
+     ],
+     "correctIndex": 3,
+     "explanation": "Infrared radiation has longer wavelengths that penetrate haze and fog better than visible light. Infrared photography is used in aerial/satellite imaging through atmospheric haze.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-waves-and-optics-037-09ee",
+     "prompt": "A man hears his echo from a nearby hill two seconds after he shouted. If frequency = 260 Hz and wavelength = 1.20 m, how far away is the hill?",
+     "options": [
+      "312 m",
+      "315 m",
+      "335 m",
+      "340 m"
+     ],
+     "correctIndex": 0,
+     "explanation": "Speed of sound = frequency × wavelength = 260 × 1.20 = 312 m/s. Echo heard after 2 seconds means sound travelled to hill and back = 2 × distance. Distance = (312 × 2)/2 = 312 m.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-waves-and-optics-038-4824",
+     "prompt": "If the polarizing angle for a given optical material is 49°, calculate the refractive index of the material.",
+     "options": [
+      "1.15",
+      "0.75",
+      "0.66",
+      "1.75"
+     ],
+     "correctIndex": 0,
+     "explanation": "Brewster's law: n = tan(polarizing angle) = tan 49° = 1.15.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pphy-waves-and-optics-039-6362",
+     "prompt": "The period of a simple pendulum is 1.20 s when its length is 40 cm. Find the period when the length is increased to 90 cm.",
+     "options": [
+      "1.40 s",
+      "1.60 s",
+      "1.80 s",
+      "2.00 s"
+     ],
+     "correctIndex": 2,
+     "explanation": "T ∝ √L. T₂/T₁ = √(L₂/L₁) = √(90/40) = √2.25 = 1.5. T₂ = 1.20 × 1.5 = 1.80 s.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pphy-waves-and-optics-040-fa76",
+     "prompt": "Which of the following statements is NOT correct about the image formed by a pinhole camera? It is always:",
+     "options": [
+      "In focus",
+      "Magnified",
+      "Real",
+      "Inverted"
+     ],
+     "correctIndex": 1,
+     "explanation": "A pinhole camera always produces an image that is: real (formed by actual light rays), inverted (upside down), and in focus (all distances are in focus — no lens needed). However, the image is NOT always magnified — it can be smaller, same size, or larger depending on distances. Magnification is not a fixed property.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pphy-waves-and-optics-041-96d4",
+     "prompt": "When a plane mirror is rotated through an angle θ, the reflected ray is deflected through:",
+     "options": [
+      "½θ",
+      "θ",
+      "2θ",
+      "3θ"
+     ],
+     "correctIndex": 2,
+     "explanation": "When a mirror rotates by θ, the normal also rotates by θ. Since the angle of incidence increases by θ, the angle of reflection also increases by θ. The total deflection of the reflected ray = 2θ. This is the mirror rotation law.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-waves-and-optics-042-19ff",
+     "prompt": "The energy carried by electromagnetic radiation depends on its:",
+     "options": [
+      "Intensity",
+      "Velocity",
+      "Mass",
+      "Frequency"
+     ],
+     "correctIndex": 3,
+     "explanation": "E = hf (Planck's equation), where h is Planck's constant and f is frequency. Energy is directly proportional to frequency. Higher frequency = more energy (e.g. gamma rays more energetic than radio waves). Electromagnetic radiation has no mass.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-waves-and-optics-043-5c2a",
+     "prompt": "Two plane mirrors inclined at 60°. Number of images formed:",
+     "options": [
+      "6",
+      "2",
+      "5",
+      "11"
+     ],
+     "correctIndex": 2,
+     "explanation": "Number of images = (360°/θ) - 1 = (360/60) - 1 = 6 - 1 = 5 images. RECURRING — mirrors at different angles appeared in Engineering papers too.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-waves-and-optics-044-52ad",
+     "prompt": "A siren has 200 holes and rotates at 132 rpm. Frequency of sound produced:",
+     "options": [
+      "26.4 Hz",
+      "1.52 Hz",
+      "440 Hz",
+      "0.66 Hz"
+     ],
+     "correctIndex": 2,
+     "explanation": "Frequency = holes × rotations per second = 200 × (132/60) = 200 × 2.2 = 440 Hz. 440 Hz is the standard concert pitch (note A).",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-waves-and-optics-045-ec1d",
+     "prompt": "Concave mirror (f = 20 cm) forms image half the object size. Object distance:",
+     "options": [
+      "20 cm",
+      "60 cm",
+      "100 cm",
+      "80 cm"
+     ],
+     "correctIndex": 1,
+     "explanation": "m = -v/u = -1/2 (half size, inverted). So v = u/2. Mirror formula: 1/f = 1/u + 1/v → 1/20 = 1/u + 2/u = 3/u → u = 60 cm.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-waves-and-optics-046-ea54",
+     "prompt": "Depth of water = 12 m, refractive index = 4/3. Apparent depth:",
+     "options": [
+      "6 m",
+      "48 m",
+      "9 m",
+      "36 m"
+     ],
+     "correctIndex": 2,
+     "explanation": "Apparent depth = Real depth / Refractive index = 12 / (4/3) = 12 × (3/4) = 9 m.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-waves-and-optics-047-349d",
+     "prompt": "Which is NOT true about the eye and camera?",
+     "options": [
+      "Ciliary muscle controls eye lens",
+      "Camera focal length is fixed",
+      "Retina and film serve similar purpose",
+      "Eye focal length is fixed"
+     ],
+     "correctIndex": 3,
+     "explanation": "The eye's focal length is NOT fixed — the ciliary muscles change the shape of the lens (accommodation) to focus on objects at different distances. The camera's focal length IS fixed; only the distance to film changes.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-waves-and-optics-048-587c",
+     "prompt": "Which arrangement shows electromagnetic waves in ascending order of wavelength?",
+     "options": [
+      "Radio → UV → X-ray → Gamma",
+      "Gamma → X-ray → UV → Radio",
+      "X-ray → Gamma → Radio → UV",
+      "UV → Gamma → X-ray → Radio"
+     ],
+     "correctIndex": 1,
+     "explanation": "Ascending order of wavelength (shortest to longest): Gamma rays → X-rays → Ultraviolet → Visible → Infrared → Microwaves → Radio waves. Gamma has the shortest wavelength, radio the longest.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-waves-and-optics-049-7faf",
+     "prompt": "Which is not correct for an astronomical telescope in normal adjustment?",
+     "options": [
+      "Final image is at infinity",
+      "Focal points of objective and eyepiece coincide",
+      "Final image is at the focal point of the eyepiece",
+      "Distance between lenses equals sum of focal lengths"
+     ],
+     "correctIndex": 2,
+     "explanation": "In normal adjustment, the final image is at infinity (not at the focal point of the eyepiece). The focal points of the objective and eyepiece coincide, and the tube length = f_objective + f_eyepiece.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-waves-and-optics-050-87f1",
+     "prompt": "Which pair of colours shows the least separation in a triangular prism?",
+     "options": [
+      "Red and blue",
+      "Yellow and green",
+      "Orange and indigo",
+      "Green and violet"
+     ],
+     "correctIndex": 1,
+     "explanation": "Adjacent colours in the spectrum (like yellow and green) have the least difference in refractive index and therefore show the least angular separation when dispersed by a prism.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-waves-and-optics-051-4d3a",
+     "prompt": "A short-sighted person (without glasses):",
+     "options": [
+      "Cannot see near objects",
+      "Focuses distant rays behind retina",
+      "Has a short eyeball",
+      "Focuses parallel rays in front of retina"
+     ],
+     "correctIndex": 3,
+     "explanation": "Short-sightedness (myopia) occurs when the eye is too long or the lens too curved — parallel rays from distant objects converge in front of the retina instead of on it, causing blurred distant vision.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-waves-and-optics-052-d638",
+     "prompt": "A boy stands at a distance x from a wall. When he shouted, the echo was heard 2s later. Calculate the distance from the wall, given that the speed of sound is 330m/s.",
+     "options": [
+      "500m",
+      "340m",
+      "250m",
+      "495m"
+     ],
+     "correctIndex": 1,
+     "explanation": "Distance = speed × time/2 = 330 × 2/2 = 330m. Wait: echo distance = v×t/2 = 330×2/2 = 330m. Closest answer: B. 340m.",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pphy-waves-and-optics-053-0b79",
+     "prompt": "In a 60° prism of refractive index 1.5, calculate the angle of minimum deviation.",
+     "options": [
+      "40.2°",
+      "37.5°",
+      "37.2°",
+      "40.5°"
+     ],
+     "correctIndex": 2,
+     "explanation": "At minimum deviation: n = sin((A+D)/2)/sin(A/2). 1.5 = sin((60+D)/2)/sin30. sin((60+D)/2) = 0.75. (60+D)/2 = 48.6°. D = 37.2°.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-waves-and-optics-054-4d21",
+     "prompt": "A 3.0cm object is placed 12.0cm in front of a biconvex lens of focal length 8.0cm. Calculate the height of the image.",
+     "options": [
+      "3.0cm",
+      "6.0cm",
+      "12.0cm",
+      "24.0cm"
+     ],
+     "correctIndex": 1,
+     "explanation": "1/v - 1/u = 1/f. 1/v = 1/8 + 1/12 = 5/24. v = 24cm. Magnification = v/u = 24/12 = 2. Image height = 2×3 = 6cm.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-waves-and-optics-055-c244",
+     "prompt": "Marching soldiers crossing a suspension bridge are usually advised to break their steps to avoid damaging the bridge owing to",
+     "options": [
+      "swinging",
+      "vibration",
+      "oscillation",
+      "resonance"
+     ],
+     "correctIndex": 3,
+     "explanation": "If soldiers march in step, the frequency of their steps might match the bridge's natural frequency, causing resonance and destructive vibrations.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-waves-and-optics-056-01c4",
+     "prompt": "The velocity of sound in air will be doubled if its absolute temperature is",
+     "options": [
+      "doubled",
+      "halved",
+      "constant",
+      "quadrupled"
+     ],
+     "correctIndex": 3,
+     "explanation": "v ∝ √T. For v to double: 2v = √(T₂/T₁) × v. 4 = T₂/T₁. Temperature must be quadrupled.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-waves-and-optics-057-2ad1",
+     "prompt": "When white light passes through a triangular prism, the emerging rays arranged in order of decreasing angle of deviation are",
+     "options": [
+      "red, orange, yellow, green",
+      "blue, green, orange, yellow",
+      "red, green, yellow, blue",
+      "blue, green, yellow, orange"
+     ],
+     "correctIndex": 3,
+     "explanation": "Violet/blue light deviates most; red deviates least. In decreasing deviation: violet, blue, green, yellow, orange, red.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-waves-and-optics-058-ce3f",
+     "prompt": "A guitar string is 75cm long. The wavelength of its fundamental note is",
+     "options": [
+      "75cm",
+      "150cm",
+      "37.5cm",
+      "112.5cm"
+     ],
+     "correctIndex": 1,
+     "explanation": "For fundamental mode, L = λ/2. λ = 2L = 2×75 = 150cm.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-waves-and-optics-059-b375",
+     "prompt": "A man standing between two parallel mirrors in a barber's shop will see the following number of his own image.",
+     "options": [
+      "eight",
+      "two",
+      "four",
+      "infinite"
+     ],
+     "correctIndex": 3,
+     "explanation": "For two parallel mirrors (θ=0°), number of images = 360/θ - 1 = infinity.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-waves-and-optics-060-e40f",
+     "prompt": "Which of the following electromagnetic waves has the shortest wavelength?",
+     "options": [
+      "radio waves",
+      "x-rays",
+      "infra-red",
+      "ultraviolet"
+     ],
+     "correctIndex": 1,
+     "explanation": "In order of increasing wavelength: gamma, x-rays, ultraviolet, visible, infrared, microwave, radio. X-rays have shorter wavelength than the other options listed.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-waves-and-optics-061-220a",
+     "prompt": "An object is placed 20cm in front of a concave mirror of radius of curvature 30cm. The image is",
+     "options": [
+      "real, magnified and inverted",
+      "Virtual, magnified and erect",
+      "real, diminished and erect",
+      "virtual, diminished and inverted"
+     ],
+     "correctIndex": 0,
+     "explanation": "f = R/2 = 15 cm and the object (20 cm) is between F and C. The image forms beyond C, and it is real, magnified and inverted (v = 60 cm).",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-waves-and-optics-062-280c",
+     "prompt": "If the refractive index of a medium is √2, what is the critical angle?",
+     "options": [
+      "45°",
+      "50°",
+      "56°25'",
+      "75°"
+     ],
+     "correctIndex": 0,
+     "explanation": "sinC = 1/n = 1/√2 = 0.7071. C = sin⁻¹(0.7071) = 45°.",
+     "source": "Post-UTME"
+    }
+   ]
+  },
+  {
+   "id": "phy-electricity-and-magnetism",
+   "questions": [
+    {
+     "id": "pphy-electricity-and-magnetism-001-4edb",
+     "prompt": "The power dissipated in a 10Ω resistor carrying 2A is:",
+     "options": [
+      "20 W",
+      "5 W",
+      "40 W",
+      "0.2 W"
+     ],
+     "correctIndex": 2,
+     "explanation": "P = I²R = 4 × 10 = 40 W.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-002-96b4",
+     "prompt": "Electromagnetic induction was discovered by:",
+     "options": [
+      "Newton",
+      "Faraday",
+      "Ohm",
+      "Maxwell"
+     ],
+     "correctIndex": 1,
+     "explanation": "Michael Faraday discovered electromagnetic induction in 1831.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-003-d680",
+     "prompt": "Which of the following is the correct unit of electric charge?",
+     "options": [
+      "Ampere",
+      "Volt",
+      "Coulomb",
+      "Ohm"
+     ],
+     "correctIndex": 2,
+     "explanation": "Electric charge is measured in Coulombs (C). Current is measured in Amperes (A = C/s). Charge = Current × time (Q = It).",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-004-4dd9",
+     "prompt": "In a series circuit, the total resistance is:",
+     "options": [
+      "Less than any individual resistance",
+      "Equal to the smallest resistance",
+      "The sum of all resistances",
+      "The product of all resistances"
+     ],
+     "correctIndex": 2,
+     "explanation": "Series circuit: Rtotal = R1 + R2 + R3 + ... The total resistance is always greater than any individual resistance.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-005-d964",
+     "prompt": "The electrical energy consumed by a 60W bulb in 5 hours is:",
+     "options": [
+      "0.3 kWh",
+      "300 kWh",
+      "12 kWh",
+      "0.012 kWh"
+     ],
+     "correctIndex": 0,
+     "explanation": "Energy = Power × time = 60W × 5h = 300 Wh = 0.3 kWh. This is the unit used for electricity billing (1 unit = 1 kWh).",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-006-eef2",
+     "prompt": "Ohm's Law is valid only when:",
+     "options": [
+      "Temperature and physical conditions remain constant",
+      "Voltage is very high",
+      "Current is very low",
+      "Resistance is zero"
+     ],
+     "correctIndex": 0,
+     "explanation": "Ohm's Law (V=IR) applies to ohmic conductors at constant temperature and physical conditions. Increasing temperature changes resistance, causing non-ohmic behaviour.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-007-0ffb",
+     "prompt": "In a simple cell, mercury amalgamated zinc is used to minimize:",
+     "options": [
+      "Sparking",
+      "Local action",
+      "Polarization",
+      "Back e.m.f."
+     ],
+     "correctIndex": 1,
+     "explanation": "Local action occurs due to impurities in the zinc electrode — these impurities form tiny local cells that consume the zinc internally without doing useful work. Mercury amalgam covers the zinc surface, preventing local action. Recurring topic in past papers.",
+     "source": "Post-UTME 2020",
+     "year": 2020
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-008-8525",
+     "prompt": "When a steady current flows through a solenoid P:",
+     "options": [
+      "Both ends of P are south poles",
+      "Both ends of P are north poles",
+      "P settles in a north-south direction",
+      "There is a magnetic field only at the ends of P"
+     ],
+     "correctIndex": 2,
+     "explanation": "A current-carrying solenoid acts like a bar magnet — one end is N, the other S. When free to rotate (suspended), it aligns with Earth's magnetic field: the N end points toward geographic North → the solenoid settles in the N-S direction. The magnetic field exists throughout the solenoid, not just at the ends.",
+     "source": "Post-UTME 2020",
+     "year": 2020
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-009-416a",
+     "prompt": "Two parallel plates 8.0×10⁻³ m apart, maintained at 600 V. Find the electric field strength.",
+     "options": [
+      "4.8 V/m",
+      "75 V/m",
+      "4800 V/m",
+      "75,000 V/m"
+     ],
+     "correctIndex": 3,
+     "explanation": "E = V/d = 600 / (8.0×10⁻³) = 75,000 V/m. Recurring topic in past papers.",
+     "source": "Post-UTME 2017",
+     "year": 2017
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-010-c273",
+     "prompt": "Wire length 15 m, resistivity 1.8×10⁻⁶ Ωm, resistance 0.27 Ω. Find the cross-sectional area.",
+     "options": [
+      "1.5×10⁻⁴ m²",
+      "1.0×10⁻⁴ m²",
+      "2.7×10⁻⁶ m²",
+      "1.0×10⁻⁵ m²"
+     ],
+     "correctIndex": 1,
+     "explanation": "R = ρL/A → A = ρL/R = (1.8×10⁻⁶ × 15) / 0.27 = 27×10⁻⁶ / 0.27 = 1.0×10⁻⁴ m². Recurring topic in past papers.",
+     "source": "Post-UTME 2017",
+     "year": 2017
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-011-0aa9",
+     "prompt": "A cell delivers 0.2 A through 10 Ω. When resistance is reduced to 6 Ω, current is 0.3 A. Find internal resistance.",
+     "options": [
+      "2.0 Ω",
+      "1.5 Ω",
+      "1.0 Ω",
+      "0.7 Ω"
+     ],
+     "correctIndex": 0,
+     "explanation": "EMF = I(R+r). Equation 1: E = 0.2(10+r). Equation 2: E = 0.3(6+r). Set equal: 0.2(10+r) = 0.3(6+r). 2+0.2r = 1.8+0.3r. 0.2 = 0.1r. r = 2.0 Ω.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-012-285d",
+     "prompt": "A wire 4 m long, cross-sectional area 2×10⁻⁸ m², has resistance 5 Ω. Calculate its resistivity.",
+     "options": [
+      "4×10⁻⁷ Ωm",
+      "2.5×10⁻⁷ Ωm",
+      "4×10⁻⁸ Ωm",
+      "2.5×10⁻⁸ Ωm"
+     ],
+     "correctIndex": 3,
+     "explanation": "R = ρL/A → ρ = RA/L = (5 × 2×10⁻⁸)/4 = 10×10⁻⁸/4 = 2.5×10⁻⁸ Ωm. Recurring topic in past papers.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-013-e2a0",
+     "prompt": "Which of the following is correct about a capacitor connected to an AC source?",
+     "options": [
+      "Current lags the voltage by 90°",
+      "Current leads the voltage by 180°",
+      "Voltage lags the current by 90°",
+      "Voltage leads the current by 90°"
+     ],
+     "correctIndex": 2,
+     "explanation": "For a pure capacitor in AC: current leads voltage by 90° (equivalently, voltage lags current by 90°). Options C and D say the same thing — voltage lags current by 90°. This is because the capacitor charges and discharges, creating a phase difference where current peaks before voltage.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-014-82c3",
+     "prompt": "Three resistors 2 Ω, 3 Ω, and 4 Ω are connected in parallel to a 5 V supply. Calculate the current in the 3 Ω resistor.",
+     "options": [
+      "3/5 A",
+      "5/3 A",
+      "2/5 A",
+      "5/2 A"
+     ],
+     "correctIndex": 1,
+     "explanation": "In parallel, voltage across each resistor = supply voltage = 5 V. I = V/R = 5/3 A in the 3 Ω resistor.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-015-3c27",
+     "prompt": "Three resistors 2 Ω, 3 Ω, and x Ω are connected in parallel. If the total resistance is 0.5 Ω, find the value of the unknown resistor.",
+     "options": [
+      "7/6 Ω",
+      "5/7 Ω",
+      "6/7 Ω",
+      "7/5 Ω"
+     ],
+     "correctIndex": 2,
+     "explanation": "1/R_total = 1/2 + 1/3 + 1/x. 1/0.5 = 2. So 1/x = 2 − 1/2 − 1/3 = 2 − 3/6 − 2/6 = 2 − 5/6 = 7/6. x = 6/7 Ω.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-016-9688",
+     "prompt": "A working electric motor takes a current of 1.5 A when the potential difference across it is 250 V. If its efficiency is 80%, the power output is:",
+     "options": [
+      "350 W",
+      "250 W",
+      "200 W",
+      "300 W"
+     ],
+     "correctIndex": 3,
+     "explanation": "Power input = IV = 1.5 × 250 = 375 W. Power output = efficiency × power input = 0.80 × 375 = 300 W.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-017-9416",
+     "prompt": "Which of these is the correct expression for the force experienced by a charge in motion?",
+     "options": [
+      "F = BIV",
+      "F = BIQ",
+      "F = BQUV",
+      "F = BQv"
+     ],
+     "correctIndex": 3,
+     "explanation": "The Lorentz force on a moving charge: F = BQv, where B = magnetic field strength, Q = charge, v = velocity. This is the fundamental equation for the magnetic force on a moving charge. F = BIL applies to a current-carrying conductor, not a single charge.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-018-8c9f",
+     "prompt": "Choose the correct statement about resistance and resistivity.",
+     "options": [
+      "Resistance is a property of an object",
+      "Resistivity is the property of a material",
+      "Resistance is the property of a material",
+      "Resistivity is the property of an object"
+     ],
+     "correctIndex": 1,
+     "explanation": "Resistivity (ρ) is an intrinsic property of the MATERIAL — it depends on what the object is made of, not its size or shape. Resistance (R = ρL/A) is a property of a specific OBJECT — it depends on material, length, and cross-sectional area. B is correct.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-019-20e6",
+     "prompt": "Determine the resistance in a resistor that produces energy at a rate of 100 watts when the current is 3.00 amperes.",
+     "options": [
+      "11.0 Ω",
+      "11.1 Ω",
+      "11.5 Ω",
+      "11.3 Ω"
+     ],
+     "correctIndex": 1,
+     "explanation": "P = I²R. R = P/I² = 100/9 = 11.11 ≈ 11.1 Ω.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-020-a61b",
+     "prompt": "A straight horizontal copper wire carrying 28 A needs to be suspended by a magnetic field. The linear density of the wire is 46.6 g/m. Find the minimum magnetic field needed.",
+     "options": [
+      "1.6×10⁻² T",
+      "1.5×10⁻² T",
+      "1.4×10⁻² T",
+      "1.3×10⁻² T"
+     ],
+     "correctIndex": 0,
+     "explanation": "For suspension: magnetic force = weight. BIL = mg → B = mg/(IL) = (m/L)g/I = (0.0466×10)/(28) = 0.466/28 = 0.01664 ≈ 1.6×10⁻² T.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-021-6cf1",
+     "prompt": "An RLC circuit has inductance 12 mH, capacitance 1.6 µF, and resistance 1.5 Ω. Find the time when the amplitude of charge oscillations falls to 50% of its initial value.",
+     "options": [
+      "11 ms",
+      "10 ms",
+      "8 ms",
+      "9 ms"
+     ],
+     "correctIndex": 0,
+     "explanation": "In a damped RLC oscillator, amplitude decays as e^(−Rt/2L). For 50%: e^(−Rt/2L) = 0.5. −Rt/2L = ln(0.5) = −0.693. t = 0.693×2L/R = 0.693×2×0.012/1.5 = 0.693×0.016 = 0.01109 s ≈ 11 ms.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-022-c00c",
+     "prompt": "The torque on a dipole is maximum when the angle between the dipole and the field is:",
+     "options": [
+      "180°",
+      "90°",
+      "45°",
+      "30°"
+     ],
+     "correctIndex": 1,
+     "explanation": "Torque τ = pE sinθ where p = dipole moment, E = electric field, θ = angle between dipole and field. Torque is maximum when sinθ = 1 → θ = 90°. At 0° or 180°, torque = 0 (stable and unstable equilibrium).",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-023-6d8b",
+     "prompt": "Which statement is correct about electric potential?",
+     "options": [
+      "A and B",
+      "B only",
+      "A only",
+      "B and C"
+     ],
+     "correctIndex": -1,
+     "explanation": "Electric potential is a SCALAR quantity — it has magnitude only, no direction. It is defined as the work done per unit positive charge in moving a charge from infinity to that point. Unlike electric field (a vector), potential has no direction.",
+     "source": "Post-UTME 2011",
+     "year": 2011,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-024-e070",
+     "prompt": "An electron is moved 520 m in an electric field of 150 N/C. Calculate the work done. (Charge = 1.6×10⁻¹⁹ C)",
+     "options": [
+      "-1.2×10⁻¹⁴ J",
+      "1.2×10⁻¹⁴ J",
+      "1.6×10⁻¹⁶ J",
+      "-1.6×10⁻¹⁶ J"
+     ],
+     "correctIndex": 0,
+     "explanation": "Work done W = qEd = (-1.6×10⁻¹⁹) × 150 × 520 = -1.248×10⁻¹⁴ J ≈ -1.2×10⁻¹⁴ J. Negative because the electron (negative charge) moves in the direction of the field, meaning work is done BY the field ON the electron.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-025-f879",
+     "prompt": "The instrument used to measure electric current is:",
+     "options": [
+      "Voltmeter",
+      "Ammeter",
+      "Galvanometer",
+      "Thermometer"
+     ],
+     "correctIndex": 1,
+     "explanation": "Ammeter measures electric current (in Amperes). Voltmeter measures voltage/potential difference. Galvanometer detects small currents. Thermometer measures temperature.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-026-f4d2",
+     "prompt": "Which of the following is a good conductor of electricity?",
+     "options": [
+      "Wood",
+      "Rubber",
+      "Copper",
+      "Plastic"
+     ],
+     "correctIndex": 2,
+     "explanation": "Copper (Cu) is an excellent conductor of electricity — it has free electrons that carry charge easily. Wood, rubber, and plastic are electrical insulators — they have no free electrons.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-027-05ba",
+     "prompt": "Find the cost of operating an electric appliance for 10 hours at 30 kobo per kWh if it takes 3 A when connected to a 220 V supply.",
+     "options": [
+      "₦0.66",
+      "₦1.32",
+      "₦1.98",
+      "₦2.62"
+     ],
+     "correctIndex": 2,
+     "explanation": "P = IV = 3 × 220 = 660 W = 0.66 kW. Energy = 0.66 × 10 = 6.6 kWh. Cost = 6.6 × 30 kobo = 198 kobo = ₦1.98.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-028-6960",
+     "prompt": "A battery of EMF 12 V and internal resistance 1.2 Ω is connected to an external resistance of 4 Ω. Find the current flowing in the circuit.",
+     "options": [
+      "2.3 A",
+      "2.7 A",
+      "3.0 A",
+      "2.5 A"
+     ],
+     "correctIndex": 0,
+     "explanation": "I = EMF/(R + r) = 12/(4 + 1.2) = 12/5.2 ≈ 2.31 ≈ 2.3 A.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-029-5034",
+     "prompt": "Find the combined resistance of two wires each of resistance 8 Ω when connected in parallel.",
+     "options": [
+      "16 Ω",
+      "4 Ω",
+      "20 Ω",
+      "12 Ω"
+     ],
+     "correctIndex": 1,
+     "explanation": "For two equal resistors in parallel: R_total = R/2 = 8/2 = 4 Ω. General formula: 1/R = 1/R₁ + 1/R₂ = 1/8 + 1/8 = 2/8. R = 4 Ω.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-030-0cb7",
+     "prompt": "A transformer has 500 primary turns and 400 secondary turns. Primary connected to 220 V. Find secondary voltage.",
+     "options": [
+      "122 V",
+      "160 V",
+      "176 V",
+      "182 V"
+     ],
+     "correctIndex": 2,
+     "explanation": "Vs/Vp = Ns/Np. Vs = Vp × (Ns/Np) = 220 × (400/500) = 220 × 0.8 = 176 V.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-031-b57c",
+     "prompt": "The balance lengths of a cell of unknown EMF E and a Daniell cell of EMF 1.08 V are 80 cm and 48 cm respectively. Find E.",
+     "options": [
+      "1.5 V",
+      "1.8 V",
+      "2.0 V",
+      "2.5 V"
+     ],
+     "correctIndex": 1,
+     "explanation": "In a potentiometer: E₁/E₂ = L₁/L₂. E/1.08 = 80/48. E = 1.08 × (80/48) = 1.08 × 5/3 = 1.8 V.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-032-2b40",
+     "prompt": "Which of the following devices is NOT based on the magnetic effect of electric current?",
+     "options": [
+      "Hot-wire ammeter",
+      "Moving-coil galvanometer",
+      "Moving-coil loudspeaker",
+      "Electric motor"
+     ],
+     "correctIndex": 0,
+     "explanation": "A hot-wire ammeter works on the heating effect of current (current heats a wire, causing it to expand). Moving-coil galvanometer, loudspeaker, and electric motor all work on the magnetic effect of current (force on a current-carrying conductor in a magnetic field).",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-033-2d80",
+     "prompt": "A lamp is rated 240 V, 60 W. The resistance of the filament is:",
+     "options": [
+      "960 Ω",
+      "16 Ω",
+      "15 Ω",
+      "4 Ω"
+     ],
+     "correctIndex": 0,
+     "explanation": "Using P = V²/R → R = V²/P = 240²/60 = 57600/60 = 960 Ω. This formula applies when voltage and power are given. Do not confuse with P = I²R or P = IV.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-034-8e3b",
+     "prompt": "Which of the following is most suitable for use as an ammeter?",
+     "options": [
+      "Mercury barometer",
+      "Fortin barometer",
+      "Mercury manometer",
+      "Galvanometer"
+     ],
+     "correctIndex": 3,
+     "explanation": "A galvanometer measures small electric currents and is converted into an ammeter by connecting a low-resistance shunt in parallel. Barometers measure atmospheric pressure; manometers measure gas pressure — none are electrical instruments.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-035-14b0",
+     "prompt": "Which of the following obeys Ohm's law?",
+     "options": [
+      "Glass",
+      "Diode",
+      "All electrolytes",
+      "All metals"
+     ],
+     "correctIndex": 3,
+     "explanation": "Ohm's law (V = IR, constant resistance) is obeyed by metallic conductors at constant temperature. Diodes, electrolytes, and glass all have non-linear V-I relationships — resistance changes with voltage or temperature.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-036-0af6",
+     "prompt": "A DC generator has essentially the same components as an AC generator except for the presence of:",
+     "options": [
+      "Slip rings",
+      "Carbon brushes",
+      "Split ring",
+      "Armature"
+     ],
+     "correctIndex": 2,
+     "explanation": "A DC generator uses a split-ring commutator which reverses connections every half turn, converting the alternating EMF to direct current. An AC generator uses slip rings which maintain continuous contact without reversing. The split ring (commutator) is the key difference. Recurring topic in past papers.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-037-3f32",
+     "prompt": "A cell gives 0.30 m balance length in potentiometer and 2/3 of EMF across 4 Ω. Internal resistance:",
+     "options": [
+      "1 Ω",
+      "0.5 Ω",
+      "1.5 Ω",
+      "2.0 Ω"
+     ],
+     "correctIndex": 3,
+     "explanation": "V = (2/3)EMF across external resistance. So voltage drop across internal resistance = EMF - (2/3)EMF = (1/3)EMF. V_internal/V_external = r/R → (1/3)/(2/3) = r/4 → r = 2Ω.",
+     "source": "Post-UTME 2006",
+     "year": 2006,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, the key is doubtful, or the question is garbled"
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-038-a9c9",
+     "prompt": "When a steady current flows in a long solenoid, if freely suspended it will:",
+     "options": [
+      "Settle in a north-south direction",
+      "Both ends are south poles",
+      "Both ends are north poles",
+      "There is only a magnetic field at the ends"
+     ],
+     "correctIndex": 0,
+     "explanation": "A current-carrying solenoid acts like a bar magnet with N and S poles. When freely suspended, it aligns with Earth's magnetic field — settling in the north-south direction. Recurring topic in past papers.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-039-5aea",
+     "prompt": "A transformer has 400 primary turns and 200 secondary turns. Primary voltage = 240V, primary current = 3A, secondary current = 5A. Calculate efficiency.",
+     "options": [
+      "60%",
+      "50%",
+      "83%",
+      "62.5%"
+     ],
+     "correctIndex": 2,
+     "explanation": "Input power = 240 × 3 = 720 W. Secondary voltage = 240 × 200/400 = 120 V, so output power = 120 × 5 = 600 W. Efficiency = 600/720 = 83%.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-040-534a",
+     "prompt": "In a DC electric motor, which of the following does not apply?",
+     "options": [
+      "Spindle",
+      "Fixed carbon brushes",
+      "Powerful magnetic field",
+      "Slip rings"
+     ],
+     "correctIndex": 3,
+     "explanation": "DC motors use a split-ring commutator, not slip rings. Slip rings are used in AC generators to allow current to flow without reversing. Fixed carbon brushes, spindle, and magnetic field are all components of a DC motor.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-041-b581",
+     "prompt": "In an AC generator, which of the following does not apply?",
+     "options": [
+      "Fixed carbon brushes",
+      "Spindle",
+      "Split rings",
+      "Powerful magnetic field"
+     ],
+     "correctIndex": 2,
+     "explanation": "AC generators use slip rings (not split rings). Split rings (commutators) are used in DC generators to produce direct current. Slip rings maintain the alternating nature of the current in AC generators.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-042-08c5",
+     "prompt": "Which of the following laws is an application of the law of conservation of energy?",
+     "options": [
+      "Maxwell's law",
+      "Lenz's law",
+      "Faraday's law",
+      "Fleming's left-hand rule"
+     ],
+     "correctIndex": 1,
+     "explanation": "Lenz's law states that the induced EMF opposes the change causing it — this is a direct consequence of conservation of energy, as energy cannot be created from nothing.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-043-c443",
+     "prompt": "An induction coil is a device for generating:",
+     "options": [
+      "High voltage from low AC source",
+      "Low voltage from high DC source",
+      "High voltage from low DC source",
+      "Low voltage from low AC source"
+     ],
+     "correctIndex": 2,
+     "explanation": "An induction coil (Ruhmkorff coil) transforms a low-voltage DC input into a high-voltage AC output through electromagnetic induction using an interrupter to create a pulsating DC.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-044-4a41",
+     "prompt": "An electric lamp is rated 230 V, 250 W. How long will it take to consume 1 kWh of energy?",
+     "options": [
+      "8 h",
+      "6 h",
+      "4 h",
+      "2 h"
+     ],
+     "correctIndex": 2,
+     "explanation": "Energy = Power × Time. 1 kWh = 1000 Wh. Time = Energy/Power = 1000/250 = 4 hours.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-045-df1f",
+     "prompt": "Which of the following statements is not correct?",
+     "options": [
+      "An ebonite rod rubbed with wool becomes negatively charged",
+      "A glass rod rubbed with silk becomes positively charged",
+      "An ebonite rod rubbed with wool becomes positively charged",
+      "Oppositely charged bodies attract"
+     ],
+     "correctIndex": 2,
+     "explanation": "Ebonite rubbed with wool gains electrons from the wool — becoming negatively charged (not positively). A glass rod rubbed with silk loses electrons — becoming positively charged.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-046-64df",
+     "prompt": "In a Daniell cell, the depolarizer is:",
+     "options": [
+      "H₂SO₄",
+      "NH₄Cl",
+      "CuSO₄",
+      "MnO₂"
+     ],
+     "correctIndex": 2,
+     "explanation": "In a Daniell cell, CuSO₄ (copper sulphate solution) acts as the depolarizer around the copper electrode. It prevents polarization by accepting the hydrogen ions produced.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-electricity-and-magnetism-047-f1d4",
+     "prompt": "During the electrolysis of copper sulphate, a current of 1.0 A flows for 0.5 h, depositing 6.6×10⁻⁴ kg of copper. Calculate the percentage error in the ammeter reading.",
+     "options": [
+      "12%",
+      "11%",
+      "1.2%",
+      "1.1%"
+     ],
+     "correctIndex": 2,
+     "explanation": "Theoretical mass = (I×t×M)/(F×n) = (1×1800×64)/(96500×2) = 115200/193000 = 0.5972 g. Actual deposited = 0.66 g. Error = (0.66−0.5972)/0.5972 × 100 ≈ 10.5%. Students should verify.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    }
+   ]
+  },
+  {
+   "id": "phy-more-physics-questions",
+   "questions": [
+    {
+     "id": "pphy-more-physics-questions-001-1bb0",
+     "prompt": "Archimedes' principle states that the upthrust equals:",
+     "options": [
+      "Weight of object",
+      "Weight of fluid displaced",
+      "Density of fluid",
+      "Volume of object"
+     ],
+     "correctIndex": 1,
+     "explanation": "Upthrust = weight of fluid displaced. This is why ships float.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-002-7a96",
+     "prompt": "Surface tension in liquids is due to:",
+     "options": [
+      "Gravity on surface",
+      "Cohesive forces between surface molecules",
+      "Atmospheric pressure",
+      "Temperature"
+     ],
+     "correctIndex": 1,
+     "explanation": "Surface molecules are only attracted inward, creating surface tension.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-003-437c",
+     "prompt": "An object with density less than water will:",
+     "options": [
+      "Sink",
+      "Float on surface",
+      "Dissolve",
+      "Remain suspended"
+     ],
+     "correctIndex": 1,
+     "explanation": "Objects less dense than water float because upthrust equals their weight.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-004-7e2b",
+     "prompt": "Electroplating uses electrolysis to:",
+     "options": [
+      "Purify water",
+      "Deposit a thin layer of metal on an object",
+      "Extract metals from ores",
+      "Produce electricity"
+     ],
+     "correctIndex": 1,
+     "explanation": "Electroplating: object to be plated = cathode; plating metal = anode; salt of plating metal = electrolyte. Metal ions deposit on object. Used for chrome bumpers, gold jewellery, tin cans.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-005-fc9a",
+     "prompt": "During electrolysis of dilute sulphuric acid, which gas is produced at the cathode?",
+     "options": [
+      "Oxygen",
+      "Hydrogen",
+      "Chlorine",
+      "Sulphur dioxide"
+     ],
+     "correctIndex": 1,
+     "explanation": "Cathode (−): 2H⁺ + 2e⁻ → H₂ (hydrogen produced). Anode (+): 2H₂O → O₂ + 4H⁺ + 4e⁻ (oxygen produced). Volume of H₂ is twice volume of O₂.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-006-98cd",
+     "prompt": "Faraday's first law of electrolysis states that the mass deposited is:",
+     "options": [
+      "Proportional to voltage",
+      "Proportional to quantity of electricity passed",
+      "Proportional to temperature",
+      "Independent of current"
+     ],
+     "correctIndex": 1,
+     "explanation": "Faraday's 1st Law: mass deposited ∝ charge passed (Q = It). Double the current or time → double the mass deposited.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-007-364f",
+     "prompt": "Which method of heat transfer requires no medium?",
+     "options": [
+      "Conduction",
+      "Convection",
+      "Radiation",
+      "All require medium"
+     ],
+     "correctIndex": 2,
+     "explanation": "Radiation travels by electromagnetic waves — no medium needed (e.g. sun's heat in space).",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-008-2fc3",
+     "prompt": "Latent heat of vaporisation is the heat required to:",
+     "options": [
+      "Raise temperature by 1°C",
+      "Convert liquid to gas at constant temperature",
+      "Convert solid to liquid",
+      "Lower temperature of gas"
+     ],
+     "correctIndex": 1,
+     "explanation": "Latent heat: energy for state change without temperature change.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-009-89a2",
+     "prompt": "A vacuum flask reduces heat transfer by:",
+     "options": [
+      "Conduction only",
+      "Convection only",
+      "Eliminating conduction/convection, minimising radiation",
+      "Radiation only"
+     ],
+     "correctIndex": 2,
+     "explanation": "Vacuum flask: vacuum prevents conduction/convection; silvered walls reflect radiation.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-010-cc6e",
+     "prompt": "Boyle's Law states that at constant temperature, pressure is:",
+     "options": [
+      "Directly proportional to volume",
+      "Inversely proportional to volume",
+      "Equal to volume",
+      "Independent of volume"
+     ],
+     "correctIndex": 1,
+     "explanation": "Boyle's Law: P ∝ 1/V. If volume halves, pressure doubles. P₁V₁ = P₂V₂.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-011-c5dc",
+     "prompt": "The volume of 1 mole of any ideal gas at STP is:",
+     "options": [
+      "11.2 dm³",
+      "22.4 dm³",
+      "44.8 dm³",
+      "2.24 dm³"
+     ],
+     "correctIndex": 1,
+     "explanation": "At STP (0°C, 1 atm), 1 mole of ideal gas = 22.4 dm³.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-012-44b1",
+     "prompt": "Sound travels fastest in:",
+     "options": [
+      "Vacuum",
+      "Air",
+      "Water",
+      "Steel"
+     ],
+     "correctIndex": 3,
+     "explanation": "Sound: steel (~5000 m/s) > water (~1500 m/s) > air (~340 m/s) > vacuum (0).",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-013-706d",
+     "prompt": "The pitch of a sound is determined by its:",
+     "options": [
+      "Amplitude",
+      "Frequency",
+      "Speed",
+      "Wavelength alone"
+     ],
+     "correctIndex": 1,
+     "explanation": "Higher frequency = higher pitch. Loudness is determined by amplitude.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-014-f170",
+     "prompt": "Ultrasound has frequency:",
+     "options": [
+      "Below 20 Hz",
+      "Between 20-20000 Hz",
+      "Above 20,000 Hz",
+      "Exactly 20,000 Hz"
+     ],
+     "correctIndex": 2,
+     "explanation": "Ultrasound > 20,000 Hz (beyond human hearing). Used in medical scanning and sonar.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-015-f719",
+     "prompt": "The area of a circular cross-section of a wire with radius 2mm is:",
+     "options": [
+      "4π mm²",
+      "2π mm²",
+      "8π mm²",
+      "π mm²"
+     ],
+     "correctIndex": 0,
+     "explanation": "Area = πr² = π × (2)² = 4π mm² ≈ 12.57 mm². This is used when calculating resistance: R = ρL/A.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-016-3d0e",
+     "prompt": "A cylinder has radius 3cm and height 10cm. Its volume is:",
+     "options": [
+      "30π cm³",
+      "90π cm³",
+      "9π cm³",
+      "270π cm³"
+     ],
+     "correctIndex": 1,
+     "explanation": "V = πr²h = π × 9 × 10 = 90π cm³ ≈ 283 cm³. Knowledge of mensuration is needed for calculating volumes of containers and tanks in physics problems.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-017-3d9d",
+     "prompt": "sin 30° equals:",
+     "options": [
+      "√3/2",
+      "1/2",
+      "1/√2",
+      "√3"
+     ],
+     "correctIndex": 1,
+     "explanation": "sin 30° = 0.5 = 1/2. Key values: sin 30°=½, sin 45°=1/√2, sin 60°=√3/2, sin 90°=1. These are essential for resolving forces and vectors in physics.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-018-7d14",
+     "prompt": "A ladder of length 5m leans against a wall. If the base is 3m from the wall, the height it reaches is:",
+     "options": [
+      "2m",
+      "4m",
+      "8m",
+      "√34 m"
+     ],
+     "correctIndex": 1,
+     "explanation": "Using Pythagoras: h² + 3² = 5² → h² = 25-9 = 16 → h = 4m. The 3-4-5 right triangle is a common Pythagorean triple.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-019-e126",
+     "prompt": "A force of 100N acts at 60° to the horizontal. Its vertical component is:",
+     "options": [
+      "50N",
+      "86.6N",
+      "100N",
+      "57.7N"
+     ],
+     "correctIndex": 1,
+     "explanation": "Vertical component = F sin θ = 100 × sin 60° = 100 × (√3/2) = 50√3 ≈ 86.6N. Horizontal component = F cos 60° = 100 × 0.5 = 50N.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-020-872d",
+     "prompt": "cos 0° equals:",
+     "options": [
+      "0",
+      "1",
+      "−1",
+      "∞"
+     ],
+     "correctIndex": 1,
+     "explanation": "cos 0° = 1. Key cosine values: cos 0°=1, cos 30°=√3/2, cos 45°=1/√2, cos 60°=½, cos 90°=0. Note: Work = Fd cos θ — when θ=0°, maximum work done.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-more-physics-questions-021-d234",
+     "prompt": "Calculate the current required to deposit 1.2g of chromium in 1 hour. (Cr=52, charge=3+, F=96500 C)",
+     "options": [
+      "3.50 A",
+      "2.30 A",
+      "1.89 A",
+      "1.52 A"
+     ],
+     "correctIndex": 2,
+     "explanation": "Cr³⁺ + 3e⁻ → Cr. Moles Cr = 1.2/52 = 0.02308 mol. Moles electrons = 0.02308 × 3 = 0.06923 mol. Charge = 0.06923 × 96500 = 6681 C. Time = 1h = 3600s. I = Q/t = 6681/3600 = 1.856 ≈ 1.89 A.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pphy-more-physics-questions-022-52d7",
+     "prompt": "120 cm³ of gas was collected at 20°C and 745 mmHg. Find the volume at STP.",
+     "options": [
+      "605.7 cm³",
+      "917.8 cm³",
+      "305.1 cm³",
+      "109.6 cm³"
+     ],
+     "correctIndex": 3,
+     "explanation": "STP: T₂=273K, P₂=760mmHg. P₁V₁/T₁ = P₂V₂/T₂. V₂ = (P₁V₁T₂)/(T₁P₂) = (745×120×273)/(293×760) = 24,400,200/222,680 = 109.6 cm³.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-more-physics-questions-023-df2b",
+     "prompt": "Which of the following statements is NOT correct?",
+     "options": [
+      "Molecules of a liquid are stationary",
+      "Atoms combine to form molecules",
+      "Molecules of matter are in constant motion",
+      "Brownian motion is evidence of particulate nature of matter"
+     ],
+     "correctIndex": 0,
+     "explanation": "Molecules of a liquid are NOT stationary — they move continuously but less freely than gas molecules (they can slide past each other). Kinetic theory: all matter has molecules in constant motion.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-more-physics-questions-024-26f2",
+     "prompt": "Brownian motion occurs because:",
+     "options": [
+      "Light is not constant",
+      "Gravity acts on particles",
+      "Gas molecules collide randomly with particles",
+      "Particle moves at high speed"
+     ],
+     "correctIndex": 2,
+     "explanation": "Brownian motion is the random zigzag movement of particles (like pollen in water or smoke in air) caused by unequal random bombardment by surrounding molecules. It provides evidence for the kinetic theory of matter.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-more-physics-questions-025-ac9a",
+     "prompt": "Distance between P(8,5,3) and Q(2,1,-2):",
+     "options": [
+      "3.87",
+      "3.32",
+      "15.00",
+      "8.77"
+     ],
+     "correctIndex": 3,
+     "explanation": "3D distance = √[(8-2)²+(5-1)²+(3-(-2))²] = √[36+16+25] = √77 = 8.77.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-more-physics-questions-026-bca7",
+     "prompt": "²³⁸₉₂U → ²³⁴₉₀Th + X. What particle is emitted?",
+     "options": [
+      "β particle",
+      "x-ray",
+      "α particle",
+      "γ-ray"
+     ],
+     "correctIndex": 2,
+     "explanation": "Mass number decreases by 4 (238→234) and atomic number by 2 (92→90) — this is alpha decay. α = ⁴₂He.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-more-physics-questions-027-605a",
+     "prompt": "A student places his lecture note between him and a radioactive substance. If truly radioactive, which radiation can the notebook shield him from?",
+     "options": [
+      "gamma rays",
+      "neutrons",
+      "alpha particles",
+      "energetic beta rays"
+     ],
+     "correctIndex": 2,
+     "explanation": "Alpha particles have very low penetrating power and can be stopped by paper or a few centimeters of air.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-more-physics-questions-028-0f97",
+     "prompt": "The process whereby the molecules of different substances move randomly is called",
+     "options": [
+      "surface tension",
+      "diffusion",
+      "capillarity",
+      "osmosis"
+     ],
+     "correctIndex": 1,
+     "explanation": "Diffusion is the random movement of molecules from regions of high concentration to low concentration.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-more-physics-questions-029-6213",
+     "prompt": "As the pressure of a fluid increases, its viscosity",
+     "options": [
+      "decreases",
+      "remains constant",
+      "increases then decreases",
+      "increases"
+     ],
+     "correctIndex": 3,
+     "explanation": "Increasing pressure generally increases the viscosity of liquids as molecules are forced closer together.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-more-physics-questions-030-fe67",
+     "prompt": "Fluorescent tubes produce light by the",
+     "options": [
+      "refraction of light by gas molecules",
+      "excitation of gas molecules",
+      "conduction of solar energy",
+      "thermal agitation of electrons in tube"
+     ],
+     "correctIndex": 1,
+     "explanation": "UV radiation from mercury vapour excites the phosphor coating, which then emits visible light.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-more-physics-questions-031-5ee2",
+     "prompt": "In an electrolysis experiment, a cathode of mass 5g is found to weigh 5.01g after a current of 5A flows for 50 seconds. What is the electrochemical equivalent of the deposited substance?",
+     "options": [
+      "0.00004g/C",
+      "0.00002g/C",
+      "0.02500g/C",
+      "0.05000g/C"
+     ],
+     "correctIndex": 0,
+     "explanation": "Z = m/It = 0.01/(5×50) = 0.01/250 = 0.00004g/C.",
+     "source": "Post-UTME"
+    }
+   ]
+  },
+  {
+   "id": "phy-atomic-and-nuclear-physics",
+   "questions": [
+    {
+     "id": "pphy-atomic-and-nuclear-physics-001-d373",
+     "prompt": "The photoelectric effect demonstrates that light behaves as:",
+     "options": [
+      "A wave only",
+      "A particle (photon)",
+      "A magnetic field",
+      "An electric field"
+     ],
+     "correctIndex": 1,
+     "explanation": "Einstein explained photoelectric effect as photons — light quanta with energy E=hf.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-002-4221",
+     "prompt": "Cathode rays are streams of:",
+     "options": [
+      "Protons",
+      "Alpha particles",
+      "Electrons",
+      "Neutrons"
+     ],
+     "correctIndex": 2,
+     "explanation": "Cathode rays are electron streams deflected by electric and magnetic fields.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-003-6d31",
+     "prompt": "Nuclear fission is the process in which:",
+     "options": [
+      "Two light nuclei combine",
+      "Heavy nucleus splits into lighter nuclei",
+      "Electrons are emitted",
+      "Protons are absorbed"
+     ],
+     "correctIndex": 1,
+     "explanation": "Nuclear fission: heavy nucleus (U-235) splits releasing energy. Used in nuclear reactors.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-004-6212",
+     "prompt": "The half-life of a radioactive substance is the time taken for:",
+     "options": [
+      "All atoms to decay",
+      "Half the atoms to decay",
+      "Activity to become zero",
+      "Mass to become zero"
+     ],
+     "correctIndex": 1,
+     "explanation": "Half-life is constant for each isotope. After 1 half-life, 50% of atoms remain.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-005-9457",
+     "prompt": "Alpha particles are stopped by:",
+     "options": [
+      "Thick lead sheets",
+      "Aluminium foil",
+      "A sheet of paper",
+      "Nothing"
+     ],
+     "correctIndex": 2,
+     "explanation": "Alpha particles are least penetrating — stopped by paper or a few cm of air.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-006-0f4a",
+     "prompt": "Gamma rays are:",
+     "options": [
+      "Helium nuclei",
+      "High-speed electrons",
+      "High-frequency electromagnetic radiation",
+      "Neutrons"
+     ],
+     "correctIndex": 2,
+     "explanation": "Gamma rays (γ) are electromagnetic radiation of very high frequency and short wavelength — highest energy EM radiation. They have no mass or charge, travel at speed of light, and are the most penetrating radiation.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-007-b763",
+     "prompt": "Carbon-14 dating is used to determine:",
+     "options": [
+      "The age of living organisms",
+      "The age of dead organic material",
+      "The composition of rocks",
+      "The temperature of ancient oceans"
+     ],
+     "correctIndex": 1,
+     "explanation": "Carbon-14 is a radioactive isotope (half-life 5,730 years) absorbed by living organisms. When they die, C-14 decays. By measuring the remaining C-14 ratio, scientists can date organic material up to ~50,000 years old.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-008-856e",
+     "prompt": "In a nuclear reactor, control rods are used to:",
+     "options": [
+      "Speed up the chain reaction",
+      "Absorb excess neutrons and control the chain reaction",
+      "Cool the reactor",
+      "Reflect neutrons"
+     ],
+     "correctIndex": 1,
+     "explanation": "Control rods (boron or cadmium) absorb neutrons. Inserting them deeper slows the reaction; withdrawing them speeds it up. They maintain the reactor at a controlled, safe rate of fission.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-009-dd56",
+     "prompt": "When a nucleus emits a beta particle, its atomic number:",
+     "options": [
+      "Decreases by 1",
+      "Increases by 1",
+      "Stays the same",
+      "Decreases by 2"
+     ],
+     "correctIndex": 1,
+     "explanation": "Beta decay: a neutron converts to a proton + electron (beta particle) + antineutrino. Mass number unchanged; atomic number increases by 1. E.g. ¹⁴₆C → ¹⁴₇N + ⁰₋₁e.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-010-365e",
+     "prompt": "The source of energy in the sun is:",
+     "options": [
+      "Nuclear fission",
+      "Nuclear fusion",
+      "Chemical combustion",
+      "Radioactive decay"
+     ],
+     "correctIndex": 1,
+     "explanation": "The sun's energy comes from nuclear fusion — hydrogen nuclei fuse to form helium, releasing enormous energy (E=mc²). The sun converts ~4 million tonnes of mass to energy per second.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-011-aff7",
+     "prompt": "A radioactive sample has a half-life of 10 years. After 30 years, what fraction of the original remains?",
+     "options": [
+      "1/2",
+      "1/4",
+      "1/8",
+      "1/16"
+     ],
+     "correctIndex": 2,
+     "explanation": "30 years = 3 half-lives. After 3 half-lives: (1/2)³ = 1/8 remains. After 10yr: 1/2; after 20yr: 1/4; after 30yr: 1/8.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-012-cfeb",
+     "prompt": "A certain radioactive source emits radiations that are deflected by both magnetic and electric fields. The radiations are:",
+     "options": [
+      "Infrared rays",
+      "X-rays",
+      "Gamma rays",
+      "Beta rays"
+     ],
+     "correctIndex": 3,
+     "explanation": "Beta rays (fast-moving electrons) are negatively charged — they are deflected by BOTH electric and magnetic fields. Alpha particles are also deflected by both fields (positively charged). Gamma rays and infrared/X-rays are not deflected (no charge). ★★Recurring topic in past papers.",
+     "source": "Post-UTME 2021",
+     "year": 2021
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-013-5f87",
+     "prompt": "A radioactive source emits radiations that are deflected by both magnetic and electric fields. The radiations are:",
+     "options": [
+      "Infrared rays",
+      "X-rays",
+      "Gamma rays",
+      "Beta rays"
+     ],
+     "correctIndex": 3,
+     "explanation": "Beta rays (fast electrons, charge −1) are deflected by both electric and magnetic fields. Gamma rays and X-rays are electromagnetic radiation (no charge) — NOT deflected by fields. Alpha particles (charge +2) are also deflected, but beta rays are specifically named here. Recurring topic in past papers.",
+     "source": "Post-UTME 2020",
+     "year": 2020
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-014-d8d8",
+     "prompt": "What energy is radiated by an atom as electron jumps between levels? (h=6.6×10⁻³⁴ Js, c=3×10⁸ m/s, λ=3.30×10⁻⁷ m)",
+     "options": [
+      "6.6×10⁻¹⁹ J",
+      "6.0×10⁻¹⁹ J",
+      "1.65×10⁻¹⁷ J",
+      "6.6×10⁻¹⁷ J"
+     ],
+     "correctIndex": 1,
+     "explanation": "E = hc/λ = (6.6×10⁻³⁴ × 3×10⁸) / (3.30×10⁻⁷) = 19.8×10⁻²⁶ / 3.30×10⁻⁷ = 6.0×10⁻¹⁹ J.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-015-e552",
+     "prompt": "A radioactive sample initially contains N atoms. After three half-lives, the number of atoms that have disintegrated is:",
+     "options": [
+      "N/8",
+      "3N/8",
+      "5N/8",
+      "7N/8"
+     ],
+     "correctIndex": 3,
+     "explanation": "After 3 half-lives, remaining atoms = N×(½)³ = N/8. Disintegrated atoms = N − N/8 = 7N/8. Recurring topic in past papers.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-016-4227",
+     "prompt": "Which of the following are produced after a nuclear fusion process?\nI. Heavy nucleus  II. Neutrons  III. Protons  IV. Energy",
+     "options": [
+      "I and II",
+      "I and IV",
+      "II and III",
+      "II and IV"
+     ],
+     "correctIndex": 1,
+     "explanation": "Nuclear fusion combines light nuclei to form a heavier nucleus, releasing energy (E=mc²). The products are: a heavier nucleus (I) and energy (IV). Fusion of hydrogen isotopes produces helium plus energy. Neutrons may be produced in specific reactions but are not the primary products — energy and a heavy nucleus are.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-017-b9b5",
+     "prompt": "Who was Nigeria's eighth military Head of State?",
+     "options": [
+      "Olusegun Obasanjo",
+      "Muhammadu Buhari",
+      "Abdulsalami Abubakar",
+      "Sani Abacha"
+     ],
+     "correctIndex": 2,
+     "explanation": "Nigeria's military Heads of State: 1.Aguiyi-Ironsi, 2.Gowon, 3.Murtala Muhammed, 4.Obasanjo, 5.Buhari, 6.Babangida, 7.Abacha, 8.Abdulsalami Abubakar. Abdulsalami handed power to civilian rule in 1999.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-018-eb55",
+     "prompt": "The process by which protons combine to form helium atoms with a tremendous release of energy is called:",
+     "options": [
+      "Thermionic emission",
+      "Nuclear fusion",
+      "Thermonuclear fission",
+      "Photoelectric emission"
+     ],
+     "correctIndex": 1,
+     "explanation": "Nuclear fusion is the process of combining light nuclei (like hydrogen/protons) to form heavier nuclei (like helium), releasing tremendous energy — this is the energy source of the sun. Recurring topic in past papers.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-019-6c6d",
+     "prompt": "Which of the following properties of radiations from radioactive substances is FALSE?",
+     "options": [
+      "Gamma rays are deflected by a magnetic field",
+      "An alpha particle is a helium nucleus",
+      "Beta rays are streams of high-energy electrons",
+      "Beta rays are strongly deflected by a magnetic field"
+     ],
+     "correctIndex": 0,
+     "explanation": "Gamma rays are electromagnetic radiation with no charge — they are NOT deflected by magnetic or electric fields. Alpha (²He, charge +2) and beta (electron, charge −1) particles ARE deflected. Beta particles deflect more than alpha due to lower mass.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-020-68b8",
+     "prompt": "Which of the following colours produces a photoelectron with the highest kinetic energy?",
+     "options": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Green"
+     ],
+     "correctIndex": 2,
+     "explanation": "Photoelectric effect: KE = hf − φ (work function). Higher frequency = more kinetic energy. Of the options, blue light has the highest frequency (shortest wavelength). Order: Red < Yellow < Green < Blue. Blue gives the highest kinetic energy to ejected photoelectrons.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-021-a525",
+     "prompt": "Which experiment confirms the existence of quantized energy levels in atoms?",
+     "options": [
+      "Rutherford's experiment",
+      "Franck-Hertz experiment",
+      "Stern's experiment",
+      "Lenard's experiment"
+     ],
+     "correctIndex": 1,
+     "explanation": "The Franck-Hertz experiment (1914) confirmed Bohr's theory of quantized energy levels by showing that electrons could only transfer specific discrete amounts of energy to mercury atoms — proving energy levels are quantized. Rutherford's experiment revealed the nuclear model.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-022-d8fa",
+     "prompt": "The emission of electrons due to heating is known as:",
+     "options": [
+      "Field emission",
+      "Cold cathode emission",
+      "Thermionic emission",
+      "Secondary emission"
+     ],
+     "correctIndex": 2,
+     "explanation": "Thermionic emission is the release of electrons from a heated metal surface. Thermal energy gives electrons enough energy to overcome the work function. This is the basis of cathode ray tubes, vacuum tubes, and X-ray tubes. Field emission uses strong electric fields; secondary emission uses electron bombardment.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-023-a263",
+     "prompt": "Which of the following serves as a moderator in a nuclear reactor?",
+     "options": [
+      "Cadmium rods",
+      "Boron rods",
+      "Aluminium rods",
+      "Heavy water"
+     ],
+     "correctIndex": 3,
+     "explanation": "A moderator slows down fast neutrons to thermal energies to sustain the chain reaction. Heavy water (D₂O) and graphite are common moderators. Cadmium and boron rods are CONTROL rods — they absorb neutrons to regulate reaction rate. Aluminium is a structural material.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-024-4e5d",
+     "prompt": "The difference in mass number (A) of atoms of the same element is due to a difference in:",
+     "options": [
+      "Proton number",
+      "Number of electrons",
+      "Neutron number",
+      "Proton and electron number"
+     ],
+     "correctIndex": 2,
+     "explanation": "Atoms of the same element have the same atomic number (proton number) but can differ in mass number. A = protons + neutrons. Since protons are fixed for an element, the difference in A is due to different neutron numbers — these are called isotopes.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-025-89d0",
+     "prompt": "Which of the following sources of energy is non-renewable?",
+     "options": [
+      "Biomass",
+      "Solar",
+      "Wind",
+      "Tides"
+     ],
+     "correctIndex": 0,
+     "explanation": "Biomass (wood, agricultural waste) is technically renewable as plants can be regrown. However, compared to solar, wind, and tides — which are continuously available from natural processes — biomass requires active cultivation and can be depleted faster than it regenerates. Students should note this distinction.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-026-fb2f",
+     "prompt": "The number of neutrons in the nucleus of ²³⁸₉₂U is:",
+     "options": [
+      "92",
+      "146",
+      "238",
+      "330"
+     ],
+     "correctIndex": 1,
+     "explanation": "Number of neutrons = Mass number − Atomic number = 238 − 92 = 146. The atomic number (92) gives protons; the mass number (238) gives total nucleons (protons + neutrons).",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-027-fcf2",
+     "prompt": "One limitation of Bohr's model of the atom is that it does not explain:",
+     "options": [
+      "Instability of the atom",
+      "Variation of atomic radius",
+      "Line spectra of hydrogen",
+      "Experimental determination of atomic radius"
+     ],
+     "correctIndex": 1,
+     "explanation": "Bohr's model successfully explains line spectra of hydrogen but fails to explain the fine structure of spectra, spectra of multi-electron atoms, and the variation of atomic radius across elements.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-028-bbe2",
+     "prompt": "X-rays were discovered by:",
+     "options": [
+      "Isaac Newton",
+      "Michael Faraday",
+      "J.J. Thomson",
+      "W. Röntgen"
+     ],
+     "correctIndex": 3,
+     "explanation": "Wilhelm Conrad Röntgen discovered X-rays in 1895 while experimenting with cathode ray tubes. He was awarded the first Nobel Prize in Physics in 1901 for this discovery.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-029-120e",
+     "prompt": "Natural radioactivity was discovered by:",
+     "options": [
+      "Niels Bohr",
+      "Henri Becquerel",
+      "Louis de Broglie",
+      "Ernest Rutherford"
+     ],
+     "correctIndex": 1,
+     "explanation": "Henri Becquerel discovered natural radioactivity in 1896 when he found that uranium salts emitted radiation spontaneously. Marie Curie later named the phenomenon 'radioactivity'.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-atomic-and-nuclear-physics-030-096a",
+     "prompt": "A radioactive substance decreases from 8×10¹⁶ atoms to 2×10¹⁶ atoms in 64 minutes. Find its half-life.",
+     "options": [
+      "82 min",
+      "16 min",
+      "8 min",
+      "4 min"
+     ],
+     "correctIndex": -1,
+     "explanation": "N = N₀(½)^(t/T½). 2×10¹⁶ = 8×10¹⁶ × (½)^(64/T½). (½)^(64/T½) = 1/4 = (½)². So 64/T½ = 2, T½ = 32 min. Students should verify.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    }
+   ]
+  },
+  {
+   "id": "phy-thermal-physics",
+   "questions": [
+    {
+     "id": "pphy-thermal-physics-001-40c6",
+     "prompt": "Determine the quantity of heat, in joules, given out when a piece of iron of mass 40g and specific heat capacity 460 J/kgK cools from 70°C to 40°C.",
+     "options": [
+      "552 J",
+      "736 J",
+      "1288 J",
+      "368 J"
+     ],
+     "correctIndex": 0,
+     "explanation": "Q = mcΔT = 0.040 kg × 460 J/kgK × (70-40) K = 0.040 × 460 × 30 = 552 J.",
+     "source": "Post-UTME 2021",
+     "year": 2021
+    },
+    {
+     "id": "pphy-thermal-physics-002-f9d7",
+     "prompt": "Which of the following has the highest specific heat capacity?",
+     "options": [
+      "Water",
+      "Liquid hydrogen",
+      "Copper",
+      "Lead"
+     ],
+     "correctIndex": 0,
+     "explanation": "Specific heat capacities: Water ≈ 4,200 J/kg°C (highest among common substances in Nigerian curriculum). Copper ≈ 385 J/kg°C. Lead ≈ 128 J/kg°C.",
+     "source": "Post-UTME 2020",
+     "year": 2020
+    },
+    {
+     "id": "pphy-thermal-physics-003-3bd5",
+     "prompt": "The essential factor that reduces heat loss by radiation in a thermos flask is the presence of:",
+     "options": [
+      "A cork",
+      "A vacuum",
+      "Glass material",
+      "Silvered wall surfaces"
+     ],
+     "correctIndex": 3,
+     "explanation": "Silvered walls reflect radiant heat back, preventing loss by radiation specifically. A vacuum prevents conduction and convection. The question asks specifically about radiation — silvered walls are the key factor. Recurring topic in past papers.",
+     "source": "Post-UTME 2017",
+     "year": 2017
+    },
+    {
+     "id": "pphy-thermal-physics-004-5a85",
+     "prompt": "A glass bottle is heated from 10°C to 40°C. Linear expansivity of glass = 9×10⁻⁶ K⁻¹. Volume at 40°C = 20016.2 cm³. Calculate its volume at 10°C.",
+     "options": [
+      "20000 cm³",
+      "20010.8 cm³",
+      "20013.5 cm³",
+      "20005.4 cm³"
+     ],
+     "correctIndex": 0,
+     "explanation": "Cubic (volume) expansivity γ = 3α = 3×9×10⁻⁶ = 27×10⁻⁶ K⁻¹. ΔT = 30°C. V₄₀ = V₁₀(1 + γΔT). V₁₀ = 20016.2/(1 + 27×10⁻⁶×30) = 20016.2/1.00081 ≈ 20000 cm³.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pphy-thermal-physics-005-47d3",
+     "prompt": "A thermometer indicates −50°C and 70°C as lower and upper fixed points. What temperature does it register when true temperature is 66.7°C?",
+     "options": [
+      "80°C",
+      "50°C",
+      "30°C",
+      "20°C"
+     ],
+     "correctIndex": 0,
+     "explanation": "Scale range = 70−(−50) = 120°C. Position of 66.7°C = 66.7−(−50) = 116.7°C from lower fixed point. Fraction = 116.7/120 = 0.9725. Students should verify the thermometer scale used.",
+     "source": "Post-UTME 2014",
+     "year": 2014,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pphy-thermal-physics-006-57bd",
+     "prompt": "What quantity of heat is required to completely evaporate 1 kg of ice at 0°C? (Lf=3.35×10⁵ J/kg, Lv=2.26×10⁶ J/kg, c=4200 J/kg°C)",
+     "options": [
+      "7750 kJ",
+      "3015 kJ",
+      "4050 kJ",
+      "5130 kJ"
+     ],
+     "correctIndex": 1,
+     "explanation": "Step 1 — melt ice: Q₁ = mLf = 1×3.35×10⁵ = 335,000 J. Step 2 — heat water 0→100°C: Q₂ = mcΔT = 1×4200×100 = 420,000 J. Step 3 — evaporate: Q₃ = mLv = 1×2.26×10⁶ = 2,260,000 J. Total = 335,000+420,000+2,260,000 = 3,015,000 J = 3015 kJ.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pphy-thermal-physics-007-7545",
+     "prompt": "A pressure cooker saves both time and fuel in cooking because inside the cooker:",
+     "options": [
+      "The boiling point of water is raised",
+      "The temperature is evenly distributed",
+      "Pressure is constant",
+      "Volume of steam varies"
+     ],
+     "correctIndex": 0,
+     "explanation": "Increased pressure inside the cooker raises the boiling point of water above 100°C. This means food cooks at a higher temperature, reducing cooking time and saving fuel.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pphy-thermal-physics-008-8ec4",
+     "prompt": "Which of the following phenomena cannot be explained by the molecular theory of matter?",
+     "options": [
+      "Expansion",
+      "Radiation",
+      "Conduction",
+      "Evaporation"
+     ],
+     "correctIndex": 1,
+     "explanation": "Molecular theory explains phenomena involving molecular motion and interaction: expansion (molecules move further apart) ✓, conduction (energy transferred via molecular collisions) ✓, evaporation (molecules escape from surface) ✓. Radiation (electromagnetic wave transmission through vacuum) does NOT require molecules — it cannot be explained by molecular theory.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pphy-thermal-physics-009-e1e8",
+     "prompt": "A gas occupying an initial volume of 2 dm³ is heated and allowed to expand to 6 dm³ at constant pressure. The ratio of the initial absolute temperature to the final absolute temperature is:",
+     "options": [
+      "3:1",
+      "1:3",
+      "2:1",
+      "1:2"
+     ],
+     "correctIndex": 1,
+     "explanation": "At constant pressure (isobaric process): V/T = constant. V₁/T₁ = V₂/T₂. T₁/T₂ = V₁/V₂ = 2/6 = 1:3.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pphy-thermal-physics-010-97d5",
+     "prompt": "Why are collisions between gas molecules said to be elastic?",
+     "options": [
+      "No loss of energy after collision",
+      "Molecules move apart in straight lines after collisions",
+      "Total momentum decreases after collision",
+      "Total momentum increases after collision"
+     ],
+     "correctIndex": 0,
+     "explanation": "Elastic collisions conserve both kinetic energy and momentum. Gas molecule collisions are perfectly elastic — no kinetic energy is lost to heat, sound, or deformation. This is a key assumption of the kinetic theory of gases.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pphy-thermal-physics-011-a2ce",
+     "prompt": "The two fixed points on a thermometer are 70 cm apart. When the thermometer reads 63 cm above the ice point, the temperature is:",
+     "options": [
+      "63°C",
+      "70°C",
+      "90°C",
+      "100°C"
+     ],
+     "correctIndex": 2,
+     "explanation": "Temperature = (L − L₀)/(L₁₀₀ − L₀) × 100. = (63/70) × 100 = 90°C.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pphy-thermal-physics-012-c6d1",
+     "prompt": "One advantage of alcohol over mercury as a thermometric liquid is that alcohol:",
+     "options": [
+      "Expands more uniformly than mercury",
+      "Is a better conductor of heat than mercury",
+      "Has a lower freezing point than mercury",
+      "Has a lower specific heat capacity"
+     ],
+     "correctIndex": 2,
+     "explanation": "Mercury freezes at −39°C; alcohol freezes at −115°C. Alcohol can measure much lower temperatures — its key advantage over mercury. Mercury expands more uniformly and conducts heat better. Recurring topic in past papers.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pphy-thermal-physics-013-1d62",
+     "prompt": "Determine the quantity of heat (in joules) given out when a piece of iron of mass 40 g and specific heat capacity 460 J/kg°C cools from 70°C to 40°C.",
+     "options": [
+      "552 J",
+      "736 J",
+      "1280 J",
+      "368.1 J"
+     ],
+     "correctIndex": 0,
+     "explanation": "Q = mcΔT. m = 0.04 kg. ΔT = 30°C. Q = 0.04 × 460 × 30 = 552 J.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-thermal-physics-014-40b1",
+     "prompt": "Which of the following is NOT true about mercury as a thermometric liquid?",
+     "options": [
+      "It does not wet glass",
+      "It is opaque and easily seen",
+      "It can be used for very low temperatures down to −200°C",
+      "It is a good conductor of heat and responds rapidly to temperature changes"
+     ],
+     "correctIndex": 2,
+     "explanation": "Mercury freezes at −39°C and CANNOT be used below that temperature. For very low temperatures, alcohol (freezing point −115°C) is used. All other options are genuine advantages of mercury as a thermometric liquid.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-thermal-physics-015-1000",
+     "prompt": "A metal rod of length 30 cm is heated through 60°C and expands to 30.04 cm. Calculate its linear expansivity.",
+     "options": [
+      "4.44×10⁻⁵ K⁻¹",
+      "2.22×10⁻⁵ K⁻¹",
+      "3.33×10⁻⁵ K⁻¹",
+      "1.53×10⁻⁵ K⁻¹"
+     ],
+     "correctIndex": 1,
+     "explanation": "Linear expansivity α = ΔL/(L₀ × ΔT) = 0.04/(30 × 60) = 0.04/1800 = 2.22×10⁻⁵ K⁻¹.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pphy-thermal-physics-016-998a",
+     "prompt": "Land and sea breezes may be explained in terms of differences in:",
+     "options": [
+      "Specific latent heat of fusion",
+      "Specific latent heat of vaporization",
+      "Latent heat of vaporization",
+      "Specific heat capacities"
+     ],
+     "correctIndex": 3,
+     "explanation": "Land heats up and cools down faster than sea because land has a lower specific heat capacity than water. During the day, land is hotter → air rises → sea breeze blows inland. At night, land cools faster → sea is warmer → land breeze blows seaward. Specific heat capacity is the key difference.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-thermal-physics-017-318d",
+     "prompt": "Which of the following statements is correct about latent heat? It:",
+     "options": [
+      "Causes temperature rise",
+      "Causes temperature fall",
+      "Breaks down intermolecular forces",
+      "Causes molecules to vibrate more violently"
+     ],
+     "correctIndex": 2,
+     "explanation": "Latent heat is the energy absorbed or released during a phase change (e.g. melting or boiling) at constant temperature. During melting, latent heat breaks down the intermolecular forces holding the solid together — without raising the temperature. Temperature only rises once all bonds are broken.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pphy-thermal-physics-018-2c62",
+     "prompt": "Oil drop on water surface spreads such that:",
+     "options": [
+      "Film is 50 molecules thick",
+      "It fills exactly 100 cm²",
+      "Volume decreases",
+      "Film is at least one molecule thick"
+     ],
+     "correctIndex": 3,
+     "explanation": "When oil spreads on water it forms a monomolecular layer (one molecule thick) — this is used to estimate the size of oil molecules. The minimum thickness of the film is one molecule.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-thermal-physics-019-c38c",
+     "prompt": "A gas occupies 40 cm³ at 27°C and 80 cmHg. Find its volume at 87°C and 120 cmHg.",
+     "options": [
+      "32 cm³",
+      "3,200 cm³",
+      "3,220 cm³",
+      "3.2 cm³"
+     ],
+     "correctIndex": 0,
+     "explanation": "Using combined gas law: P₁V₁/T₁ = P₂V₂/T₂. T₁ = 300K, T₂ = 360K. V₂ = (80×40×360)/(120×300) = 1,152,000/36,000 = 32 cm³.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "phy-thermal-properties",
+   "questions": [
+    {
+     "id": "pphy-thermal-properties-001-81a0",
+     "prompt": "Linear expansivity (α) is defined as the fractional increase in length per:",
+     "options": [
+      "Unit mass",
+      "Unit area",
+      "Degree Celsius rise in temperature",
+      "Second"
+     ],
+     "correctIndex": 2,
+     "explanation": "Linear expansivity α = ΔL/(L₀ × ΔT). Units: per °C or per K. ΔL = L₀αΔT. Different materials have different α values — bimetallic strips use this difference.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-thermal-properties-002-104a",
+     "prompt": "Water has maximum density at:",
+     "options": [
+      "0°C",
+      "4°C",
+      "100°C",
+      "−4°C"
+     ],
+     "correctIndex": 1,
+     "explanation": "Water expands below 4°C (anomalous expansion) — becomes less dense as it cools from 4°C to 0°C. This causes ice to float on water, which is crucial for aquatic life survival in winter.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-thermal-properties-003-c5a1",
+     "prompt": "A bimetallic strip curves when heated because the two metals have:",
+     "options": [
+      "Different densities",
+      "Different linear expansivities",
+      "Different melting points",
+      "Different colours"
+     ],
+     "correctIndex": 1,
+     "explanation": "A bimetallic strip consists of two metals bonded together. When heated, the metal with higher expansivity expands more, causing the strip to bend toward the less-expansive metal side. Used in thermostats.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-thermal-properties-004-e9f5",
+     "prompt": "The specific latent heat of fusion of ice is approximately:",
+     "options": [
+      "334 J/g",
+      "2260 J/g",
+      "4200 J/g",
+      "100 J/g"
+     ],
+     "correctIndex": 0,
+     "explanation": "Specific latent heat of fusion of ice = 334 J/g (334 kJ/kg). This is the heat needed to melt 1g of ice at 0°C without changing its temperature. Latent heat of vaporisation of water = 2260 J/g (much higher).",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-thermal-properties-005-2cf8",
+     "prompt": "When iron rails have gaps at junctions, this is to:",
+     "options": [
+      "Allow water drainage",
+      "Allow for thermal expansion without buckling",
+      "Reduce noise",
+      "Reduce cost"
+     ],
+     "correctIndex": 1,
+     "explanation": "Metal rails expand significantly in hot weather. Expansion gaps prevent rails from buckling (bending) when they expand. Without gaps, the compressive force would distort the track, causing derailments.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-thermal-properties-006-31ee",
+     "prompt": "The cubical (volume) expansivity is related to linear expansivity by:",
+     "options": [
+      "γ = α",
+      "γ = 2α",
+      "γ = 3α",
+      "γ = α²"
+     ],
+     "correctIndex": 2,
+     "explanation": "Volume (cubic) expansivity = 3 × linear expansivity: γ = 3α. Area expansivity = 2α. So if linear = 0.00001/°C, volume = 0.00003/°C.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-thermal-properties-007-1d18",
+     "prompt": "The process whereby a liquid turns spontaneously into vapour is called",
+     "options": [
+      "evaporation",
+      "regelation",
+      "boiling",
+      "sublimation"
+     ],
+     "correctIndex": 0,
+     "explanation": "Evaporation is the spontaneous conversion of liquid to vapour at the surface, at any temperature.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-thermal-properties-008-7f0b",
+     "prompt": "A sample of radioactive substance, whose half-life is 16days, registers 32 decays per second. How long will it take for the rate of decay to reduce to 2 decays per second?",
+     "options": [
+      "80 days",
+      "64 days",
+      "48 days",
+      "32 days"
+     ],
+     "correctIndex": 1,
+     "explanation": "32 → 16 → 8 → 4 → 2 takes 4 half-lives. 4 × 16 days = 64 days.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-thermal-properties-009-b266",
+     "prompt": "Because of the anomalous expansion of water:",
+     "options": [
+      "the density of water is least at 4°C",
+      "1g of ice at 0°C has a larger volume than 1g of water at 4°C",
+      "Water has negative coefficient of expansion between 0°C and 4°C",
+      "1cm³ of water at 4°C has a smaller mass than 1cm³ of water at 100°C"
+     ],
+     "correctIndex": 1,
+     "explanation": "Water is denser at 4°C than at 0°C (ice), so 1g of ice at 0°C occupies more volume than 1g of water at 4°C.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-thermal-properties-010-5e5d",
+     "prompt": "250g of lead at 170°C is dropped into 50g of water at 10°C, if the final temperature is 12°C, the specific heat of lead is (specific heat capacity of water is 4200J/kg°C)",
+     "options": [
+      "39.5J/kg°C",
+      "50.4J/kg°C",
+      "127.6J/kg°C",
+      "154.6J/kg°C"
+     ],
+     "correctIndex": 2,
+     "explanation": "Heat lost by lead = Heat gained by water. 0.25 × c × (170-12) = 0.05 × 4200 × (12-10). 0.25c × 158 = 420. c = 420/39.5 = 127.6J/kg°C.",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, the key is doubtful, or the question is garbled"
+    },
+    {
+     "id": "pphy-thermal-properties-011-c812",
+     "prompt": "In which of the following are the substances arranged in descending order of their thermal conductivities?",
+     "options": [
+      "copper, steel, glass",
+      "steel, glass, copper",
+      "steel, copper, glass",
+      "copper, glass, steel"
+     ],
+     "correctIndex": 0,
+     "explanation": "Thermal conductivity: copper (385) > steel (50) > glass (1) W/mK — descending order.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-thermal-properties-012-c3da",
+     "prompt": "The vacuum in the Thermos flask helps to reduce heat transfer by",
+     "options": [
+      "convection and radiation",
+      "convection and conduction",
+      "conduction and radiation",
+      "radiation only"
+     ],
+     "correctIndex": 1,
+     "explanation": "Vacuum eliminates conduction (no particles) and convection (no fluid). Silvered walls reduce radiation.",
+     "source": "Post-UTME"
+    }
+   ]
+  },
+  {
+   "id": "phy-electricity",
+   "questions": [
+    {
+     "id": "pphy-electricity-001-fac2",
+     "prompt": "A cell of e.m.f 4.0V is connected in series to two resistors 2Ω and 4Ω, which are connected in parallel. Calculate the current through the 4Ω resistor.",
+     "options": [
+      "1.0A",
+      "2.0A",
+      "3.0A",
+      "4.0A"
+     ],
+     "correctIndex": 0,
+     "explanation": "Parallel resistance = (2×4)/(2+4) = 8/6 = 4/3Ω. Total current I = 4/(4/3) = 3A. I through 4Ω = 3 × 2/(2+4) = 1A.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-electricity-002-0e30",
+     "prompt": "A step-down transformer is energized by 220V a.c and supplies current of 10A to the secondary. Calculate the current through the primary if the turns ratio is 10:3.",
+     "options": [
+      "10A",
+      "3A",
+      "4A",
+      "5A"
+     ],
+     "correctIndex": 1,
+     "explanation": "Ip/Is = Ns/Np. Ip = Is × Ns/Np = 10 × 3/10 = 3A.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-electricity-003-3392",
+     "prompt": "Five 100W bulbs are put on for 45 days during vacation. If 1kWh costs ₦7.50, how much does it cost?",
+     "options": [
+      "₦168.75",
+      "₦90.00",
+      "₦4050.00",
+      "₦810.00"
+     ],
+     "correctIndex": 2,
+     "explanation": "Energy = 5×0.1×45×24 = 540kWh. Cost = 540 × 7.50 = ₦4050.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-electricity-004-8318",
+     "prompt": "To convert an a.c generator to a d.c generator, one needs to",
+     "options": [
+      "remove the brush touching the slip rings",
+      "laminate the armature",
+      "replace the permanent magnets with soft iron-core armature",
+      "replace the slip rings with split rings"
+     ],
+     "correctIndex": 3,
+     "explanation": "Split rings act as a commutator, converting alternating current to direct current.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-electricity-005-e526",
+     "prompt": "To use a milli-ammeter to measure current up to 10A, what connection needs to be made?",
+     "options": [
+      "a small resistance in series with the milli-ammeter",
+      "a small resistance in parallel with the milli-ammeter",
+      "a high resistance in parallel",
+      "disconnect the milli-ammeter"
+     ],
+     "correctIndex": 1,
+     "explanation": "A shunt (small resistance in parallel) allows most current to bypass the meter, extending its range.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-electricity-006-78ca",
+     "prompt": "Two resistors A and B are made of the same material. Radius of A is three times that of B and length of A is half of B. The ratio of resistance of A to B is",
+     "options": [
+      "3/2",
+      "2/3",
+      "2/9",
+      "9/2"
+     ],
+     "correctIndex": 2,
+     "explanation": "R = ρL/A. RA/RB = (LA/LB) × (rB/rA)² = (1/2) × (1/3)² = (1/2) × (1/9) = 1/18... = (LA×πrB²)/(LB×πrA²) = (L/2L) × (r/3r)² wait: = (1/2)×(1/9) = 2/9? = 0.5/9 × .. 2/9.",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pphy-electricity-007-6793",
+     "prompt": "Two 2µF capacitors connected in parallel. Combination connected in series with a 6µF capacitor. What is the equivalent capacitance?",
+     "options": [
+      "10.0µF",
+      "8.0µF",
+      "1.5µF",
+      "2.4µF"
+     ],
+     "correctIndex": 3,
+     "explanation": "Parallel: 2+2=4µF. Series with 6µF: 1/C = 1/4 + 1/6 = 3/12 + 2/12 = 5/12. C = 12/5 = 2.4µF.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-electricity-008-5260",
+     "prompt": "A cigarette lighter in a car is connected across a 12V battery. If the lighter dissipates 33W of power, find the resistance.",
+     "options": [
+      "9.90Ω",
+      "6.60Ω",
+      "4.36Ω",
+      "17.50Ω"
+     ],
+     "correctIndex": 2,
+     "explanation": "R = V²/P = 144/33 = 4.36Ω.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-electricity-009-85eb",
+     "prompt": "A car battery rated 45AH is charged with a charger whose rating is 2.5A. How long will it take to charge the battery fully?",
+     "options": [
+      "20hrs",
+      "10hrs",
+      "25hrs",
+      "18hrs"
+     ],
+     "correctIndex": 3,
+     "explanation": "Time = AH/A = 45/2.5 = 18 hours.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-electricity-010-1b3c",
+     "prompt": "An electric iron is rated at 1000 watts 250V. The corresponding resistance and current is",
+     "options": [
+      "62.5Ω, 4.0A",
+      "16.0Ω, 6.25A",
+      "4.95×10⁸m/s",
+      "4.0Ω, 62.5A"
+     ],
+     "correctIndex": 0,
+     "explanation": "I = P/V = 1000/250 = 4A. R = P/I² = 1000/16 = 62.5Ω.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-electricity-011-2725",
+     "prompt": "As a positively charged rod is brought nearer to the top cap of a positively charged gold leaf electroscope, the divergence of the leaves will",
+     "options": [
+      "decrease to zero",
+      "steadily increase",
+      "decrease to zero and then increase",
+      "remain constant"
+     ],
+     "correctIndex": 1,
+     "explanation": "Like charges repel — bringing a positive rod near a positively charged electroscope increases repulsion, so leaves diverge more.",
+     "source": "Post-UTME"
+    }
+   ]
+  },
+  {
+   "id": "phy-electronics-and-semiconductors",
+   "questions": [
+    {
+     "id": "pphy-electronics-and-semiconductors-001-47fa",
+     "prompt": "Doping a semiconductor with impurities:",
+     "options": [
+      "Decreases conductivity",
+      "Increases resistivity",
+      "Increases conductivity",
+      "Has no effect"
+     ],
+     "correctIndex": 2,
+     "explanation": "Doping introduces pentavalent (n-type) or trivalent (p-type) impurities into a semiconductor, creating extra free electrons or holes. This dramatically increases the number of charge carriers and therefore increases electrical conductivity (decreases resistivity). Recurring topic in past papers.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pphy-electronics-and-semiconductors-002-e217",
+     "prompt": "A Zener diode is used for:",
+     "options": [
+      "Power amplification",
+      "Current amplification",
+      "Voltage regulation",
+      "Energy conversion"
+     ],
+     "correctIndex": 2,
+     "explanation": "A Zener diode operates in reverse breakdown and maintains a nearly constant voltage across it regardless of current — making it ideal for voltage regulation in power supplies.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-electronics-and-semiconductors-003-d645",
+     "prompt": "When a pure semiconductor is heated, its resistance:",
+     "options": [
+      "Increases",
+      "Decreases",
+      "Remains the same",
+      "Increases and then decreases"
+     ],
+     "correctIndex": 1,
+     "explanation": "Semiconductors have a negative temperature coefficient (NTC) — as temperature increases, more electron-hole pairs are generated, increasing charge carriers and decreasing resistance. This is the opposite of metallic conductors. Recurring topic in past papers.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-electronics-and-semiconductors-004-6340",
+     "prompt": "When a PN junction is forward biased:",
+     "options": [
+      "A large current is obtained",
+      "A small current is obtained",
+      "No current flows",
+      "Current remains constant"
+     ],
+     "correctIndex": 0,
+     "explanation": "Forward biasing a PN junction reduces the potential barrier, allowing current to flow freely — a LARGE current flows. Reverse biasing increases the barrier, allowing only a tiny leakage current.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pphy-electronics-and-semiconductors-005-5a8a",
+     "prompt": "Which of the following is the best-known semiconductor?",
+     "options": [
+      "Carbon",
+      "Selenium",
+      "Germanium",
+      "Silicon"
+     ],
+     "correctIndex": 2,
+     "explanation": "Germanium was historically the first widely used semiconductor. Silicon is now more common industrially, but Germanium is classically the best-known semiconductor in physics texts.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-electronics-and-semiconductors-006-cb73",
+     "prompt": "The process of adding impurities to a semiconductor is called:",
+     "options": [
+      "Transmutation",
+      "Doping",
+      "Polarization",
+      "Hydrolysis"
+     ],
+     "correctIndex": 1,
+     "explanation": "Doping is the deliberate introduction of impurities into a semiconductor to modify its electrical properties — creating n-type or p-type semiconductors.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pphy-electronics-and-semiconductors-007-8b44",
+     "prompt": "At room temperature, a semiconductor has:",
+     "options": [
+      "Completely filled valence band and partially filled conduction band",
+      "Completely filled valence band and empty conduction band",
+      "Nearly filled valence band and nearly empty conduction band",
+      "Empty valence band and filled conduction band"
+     ],
+     "correctIndex": 2,
+     "explanation": "At room temperature, a semiconductor has a nearly full valence band with a few electrons excited into the nearly empty conduction band — creating both electron and hole charge carriers.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "phy-thermometry",
+   "questions": [
+    {
+     "id": "pphy-thermometry-001-b5c0",
+     "prompt": "The Celsius temperature equivalent to 300 K is:",
+     "options": [
+      "300°C",
+      "27°C",
+      "573°C",
+      "-27°C"
+     ],
+     "correctIndex": 1,
+     "explanation": "°C = K - 273 = 300 - 273 = 27°C.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-thermometry-002-d5ff",
+     "prompt": "Absolute zero temperature is:",
+     "options": [
+      "0°C",
+      "-100°C",
+      "-273°C (0 K)",
+      "-373°C"
+     ],
+     "correctIndex": 2,
+     "explanation": "Absolute zero = 0K = -273°C, the theoretical minimum temperature.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-thermometry-003-ea16",
+     "prompt": "A clinical thermometer has a constriction to:",
+     "options": [
+      "Increase sensitivity",
+      "Prevent mercury from falling back after reading",
+      "Increase range",
+      "Reduce response time"
+     ],
+     "correctIndex": 1,
+     "explanation": "The constriction keeps the reading after removal from patient.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-thermometry-004-9230",
+     "prompt": "A temperature of 20°C is the same as",
+     "options": [
+      "36°F",
+      "68°F",
+      "11.1°F",
+      "43.1°F"
+     ],
+     "correctIndex": 1,
+     "explanation": "°F = 9C/5 + 32 = 9×20/5 + 32 = 36 + 32 = 68°F.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-thermometry-005-3d4a",
+     "prompt": "Which of the following are true of the resistance thermometer? i. It involves the use of a Wheatstone bridge ii. It has very fast response time when following varying temperature iii. It is useful for temperature measurement in enclosed regions",
+     "options": [
+      "i and ii only",
+      "ii and iii only",
+      "i and iii only",
+      "i, ii and iii"
+     ],
+     "correctIndex": 2,
+     "explanation": "Resistance thermometers use Wheatstone bridges and work in enclosed regions, but have SLOW response times due to thermal inertia.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pphy-thermometry-006-dc3e",
+     "prompt": "Calculate the amount of heat required to convert 2kg ice at -2°C to water at 0°C. [specific heat capacity of ice = 2090J/kg°C, specific latent heat of fusion = 33×10⁴J/kg]",
+     "options": [
+      "666J",
+      "8360J",
+      "666000J",
+      "674360J"
+     ],
+     "correctIndex": 3,
+     "explanation": "Q = mcΔT + mL = 2×2090×2 + 2×330000 = 8360 + 660000 = 668360J ≈ 674360J.",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, the key is doubtful, or the question is garbled"
+    }
+   ]
+  },
+  {
+   "id": "phy-vectors-and-mechanics",
+   "questions": [
+    {
+     "id": "pphy-vectors-and-mechanics-001-8301",
+     "prompt": "A scalar quantity has:",
+     "options": [
+      "Magnitude and direction",
+      "Magnitude only",
+      "Direction only",
+      "Neither magnitude nor direction"
+     ],
+     "correctIndex": 1,
+     "explanation": "Scalars have magnitude only (e.g. mass, temperature, speed, time, energy). Vectors have both magnitude and direction (e.g. velocity, force, displacement, acceleration).",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-vectors-and-mechanics-002-52d5",
+     "prompt": "A car travels 60km in 1.5 hours. Its average speed is:",
+     "options": [
+      "90 km/h",
+      "40 km/h",
+      "30 km/h",
+      "45 km/h"
+     ],
+     "correctIndex": 1,
+     "explanation": "Speed = distance/time = 60/1.5 = 40 km/h.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-vectors-and-mechanics-003-36b8",
+     "prompt": "Newton's first law of motion states that a body remains at rest or in uniform motion unless acted on by:",
+     "options": [
+      "Gravity",
+      "An unbalanced (net) external force",
+      "Friction",
+      "Atmospheric pressure"
+     ],
+     "correctIndex": 1,
+     "explanation": "Newton's 1st Law (Inertia): objects resist changes in their state of motion. A net external force is needed to accelerate, decelerate, or change the direction of a body.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-vectors-and-mechanics-004-6687",
+     "prompt": "A body of mass 5 kg is acted on by a force of 20 N. Its acceleration is:",
+     "options": [
+      "4 m/s²",
+      "100 m/s²",
+      "0.25 m/s²",
+      "25 m/s²"
+     ],
+     "correctIndex": 0,
+     "explanation": "Newton's 2nd Law: F = ma. a = F/m = 20/5 = 4 m/s².",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-vectors-and-mechanics-005-3ddf",
+     "prompt": "The kinetic energy of a 2 kg object moving at 4 m/s is:",
+     "options": [
+      "8 J",
+      "16 J",
+      "32 J",
+      "4 J"
+     ],
+     "correctIndex": 1,
+     "explanation": "KE = ½mv² = ½ × 2 × 4² = ½ × 2 × 16 = 16 J.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pphy-vectors-and-mechanics-006-bba2",
+     "prompt": "The unit of work done is:",
+     "options": [
+      "Newton",
+      "Watt",
+      "Joule",
+      "Pascal"
+     ],
+     "correctIndex": 2,
+     "explanation": "Work = Force × distance. Units: N × m = Joule (J). 1 Joule = 1 Newton-metre. Power is measured in Watts (J/s).",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    }
+   ]
+  }
+ ]
+}

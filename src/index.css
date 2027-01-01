@@ -17,12 +17,20 @@ html {
 }
 
 body {
-  background-image: radial-gradient(60rem 28rem at 110% -8%, rgba(91,61,245,0.14), transparent 60%), radial-gradient(44rem 24rem at -20% 8%, rgba(203,243,60,0.20), transparent 60%);
-  background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   padding-bottom: env(safe-area-inset-bottom);
 }
+/* The page colour slowly drifts lavender, mint, peach and sky. It is one oversized layer that slides sideways,
+   so it costs almost nothing on a phone. Cards stay white, so text is always easy to read. */
+body::before {
+  content: ''; position: fixed; top: 0; left: 0; height: 100%; width: 320%; z-index: -1; pointer-events: none;
+  background: linear-gradient(100deg, #D9CFFF 0%, #C9F3DC 22%, #FFDCC8 44%, #CFE3FF 66%, #E3D2FF 82%, #D9CFFF 100%);
+  animation: page-drift 26s ease-in-out infinite alternate; will-change: transform;
+}
+@keyframes page-drift { from { transform: translateX(0); } to { transform: translateX(-68%); } }
+@media (prefers-reduced-motion: reduce) { body::before { animation: none; } }
+@media print { body::before { display: none; } }
 
 ::selection { background: #5B3DF5; color: #fff; }
 

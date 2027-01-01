@@ -1,0 +1,5973 @@
+{
+ "courseCode": "PMTH",
+ "topics": [
+  {
+   "id": "mth-algebra",
+   "questions": [
+    {
+     "id": "pmth-algebra-001-3e78",
+     "prompt": "For what value(s) of x would 1/(3x²-8x-3) be undefined?",
+     "options": [
+      "-1/3",
+      "-3",
+      "1/3",
+      "-1/3 and 3"
+     ],
+     "correctIndex": 3,
+     "explanation": "The expression is undefined when the denominator = 0: 3x²-8x-3 = 0. Factoring: (3x+1)(x-3) = 0. x = -1/3 or x = 3. Both values make the denominator zero.",
+     "source": "Post-UTME 2021",
+     "year": 2021
+    },
+    {
+     "id": "pmth-algebra-002-0bb7",
+     "prompt": "Seven years ago, a father's age was three times his son's. In six years, the son will be half the father's age. Representing present ages as X (father) and Y (son), the two equations are:",
+     "options": [
+      "3Y−X=0, 2Y−X=0",
+      "3Y−X=14, X−2Y=6",
+      "3Y−X=7, X−2Y=6",
+      "3Y−X=14, Y−2X=6"
+     ],
+     "correctIndex": 1,
+     "explanation": "Seven years ago: X − 7 = 3(Y − 7), so 3Y − X = 14. In six years: Y + 6 = ½(X + 6), so X − 2Y = 6.",
+     "source": "Post-UTME 2018",
+     "year": 2018
+    },
+    {
+     "id": "pmth-algebra-003-42b9",
+     "prompt": "If M*N = M² + N² + 2MN, find the value of M*10 when M = 5.",
+     "options": [
+      "225",
+      "175",
+      "25",
+      "−25"
+     ],
+     "correctIndex": 0,
+     "explanation": "M*N = M² + N² + 2MN = (M+N)². When M=5, N=10: (5+10)² = 15² = 225. Recurring topic in past papers.",
+     "source": "Post-UTME 2017",
+     "year": 2017
+    },
+    {
+     "id": "pmth-algebra-004-1c6d",
+     "prompt": "If 3+x ≤ 5 and 8+x ≥ 5, find the range of values of x.",
+     "options": [
+      "−2 ≤ x ≤ 2",
+      "2 ≤ x ≤ 3",
+      "−3 ≤ x ≤ −2",
+      "−3 ≤ x ≤ 2"
+     ],
+     "correctIndex": 3,
+     "explanation": "3+x ≤ 5 → x ≤ 2. 8+x ≥ 5 → x ≥ −3. Combined: −3 ≤ x ≤ 2. Recurring topic in past papers.",
+     "source": "Post-UTME 2017",
+     "year": 2017
+    },
+    {
+     "id": "pmth-algebra-005-0f76",
+     "prompt": "If f(x−2) = 3x² + 4x + 1, find f(0).",
+     "options": [
+      "8",
+      "40",
+      "7",
+      "32"
+     ],
+     "correctIndex": 0,
+     "explanation": "f(x−2) = 3x²+4x+1. Set x−2=0 → x=2. f(0) = 3(4)+4(2)+1 = 12+8+1 = 21. Alternative: substitute x=0 directly: f(0−2)=f(−2)=3(0)+4(0)+1=1. Try x such that x−2=0 → x=2: f(0)=21.",
+     "source": "Post-UTME 2017",
+     "year": 2017,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-algebra-006-eaa7",
+     "prompt": "If (7x+5)/((x+2)(x−1)) = 4/(x+2) + B/(x−1), find B.",
+     "options": [
+      "4",
+      "3",
+      "2",
+      "5"
+     ],
+     "correctIndex": 0,
+     "explanation": "7x + 5 = 4(x − 1) + B(x + 2). At x = 1: 12 = 3B, so B = 4.",
+     "source": "Post-UTME 2017",
+     "year": 2017
+    },
+    {
+     "id": "pmth-algebra-007-cbf3",
+     "prompt": "Binary operation * defined by x*y = xy−y−x. If x*3 = 2*x, find x.",
+     "options": [
+      "−1",
+      "0",
+      "1",
+      "5"
+     ],
+     "correctIndex": 2,
+     "explanation": "x*3 = 3x−3−x = 2x−3. 2*x = 2x−x−2 = x−2. Set equal: 2x−3 = x−2 → x = 1. Recurring topic in past papers.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pmth-algebra-008-f92e",
+     "prompt": "If x²−xy−6y² = 0, find the values of x/y.",
+     "options": [
+      "−2, 3",
+      "−3, 2",
+      "−4, 6",
+      "1, 3"
+     ],
+     "correctIndex": 0,
+     "explanation": "Treat as quadratic in x: x²−xy−6y² = 0. Factorise: (x−3y)(x+2y) = 0. x = 3y or x = −2y. Therefore x/y = 3 or x/y = −2.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pmth-algebra-009-b24c",
+     "prompt": "Solve: −3 < 5−3x ≤ 11",
+     "options": [
+      "−2/3 < x ≤ 8/3",
+      "−2 ≤ x < 8/3",
+      "x ≥ −2, x > 8/3",
+      "x ≤ −2, x < 8/3"
+     ],
+     "correctIndex": 1,
+     "explanation": "Left: −3 < 5−3x → 3x < 8 → x < 8/3. Right: 5−3x ≤ 11 → −3x ≤ 6 → x ≥ −2. Combined: −2 ≤ x < 8/3. Recurring topic in past papers.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pmth-algebra-010-7fcd",
+     "prompt": "Simplify: ((√x+1)/√x)² − ((√x−1)/√x)²",
+     "options": [
+      "2√x",
+      "2/√x",
+      "4",
+      "4√x"
+     ],
+     "correctIndex": -1,
+     "explanation": "= [(√x+1)² − (√x−1)²]/x. Using difference of squares: [(√x+1+√x−1)(√x+1−√x+1)]/x = [2√x × 2]/x = 4√x/x = 4/√x. Let me recheck: 4/√x = 4x^(−1/2) ≠ 2/√x. Actually 4√x/x = 4/√x ✓. Answer B (2/√x) — students verify.",
+     "source": "Post-UTME 2014",
+     "year": 2014,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-algebra-011-bec5",
+     "prompt": "If 3ˣ = 3² × 5, find the value of x.",
+     "options": [
+      "7",
+      "6",
+      "5",
+      "4"
+     ],
+     "correctIndex": 0,
+     "explanation": "3² × 5 = 9 × 5 = 45. So 3ˣ = 45. Taking logs: x = log₃45 = log₃(9×5) = 2 + log₃5 ≈ 2+1.46 ≈ 3.46. Note: if question means 3ˣ = 3^(2+5) = 3⁷, then x=7. The intended reading may be 3^x = 3^2 × 3^5 = 3^7. Students should verify.",
+     "source": "Post-UTME 2014",
+     "year": 2014,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-algebra-012-0780",
+     "prompt": "I think we _____ for Kanu on Sunday, at least either then or next Tuesday.",
+     "options": [
+      "Left",
+      "Would leave",
+      "Leave",
+      "Will have left"
+     ],
+     "correctIndex": 3,
+     "explanation": "The sentence discusses a future plan with two time options (Sunday or next Tuesday). 'Will have left' = future perfect — by next Tuesday we will have already left. Note: this may be an English question misplaced. Students should verify context.",
+     "source": "Post-UTME 2014",
+     "year": 2014,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-algebra-013-913a",
+     "prompt": "A binary operation on the set of real numbers excluding −1 is defined by M△N = M+N+MN. Find the identity element of the operation.",
+     "options": [
+      "1",
+      "0",
+      "−2",
+      "−1"
+     ],
+     "correctIndex": 1,
+     "explanation": "Identity element e satisfies M△e = M. M+e+Me = M. e+Me = 0. e(1+M) = 0. Since M≠−1, (1+M)≠0, so e=0. Recurring topic in past papers.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pmth-algebra-014-dbc8",
+     "prompt": "A binary operation is defined by X*Y = (X²−Y²)/2X. Find (−5)*30.",
+     "options": [
+      "−175/2",
+      "175/2",
+      "−85",
+      "85"
+     ],
+     "correctIndex": 1,
+     "explanation": "(−5)*30 = ((−5)² − 30²) ÷ (2 × −5) = (25 − 900) ÷ (−10) = 87.5 = 175/2.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pmth-algebra-015-9d2e",
+     "prompt": "For what range of values of Y is: Y − 1 > 4(Y + 2)?",
+     "options": [
+      "Y < −3",
+      "Y > −3",
+      "−2 < Y < −3",
+      "−3 < Y < −2"
+     ],
+     "correctIndex": 0,
+     "explanation": "Y − 1 > 4Y + 8. −1 − 8 > 4Y − Y. −9 > 3Y. Y < −3.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pmth-algebra-016-c7f1",
+     "prompt": "If (x+7)/((x+3)(x-4)) = M/(x+3) + N/(x-4), find 3N - 4M.",
+     "options": [
+      "7",
+      "5",
+      "8",
+      "6"
+     ],
+     "correctIndex": 0,
+     "explanation": "x + 7 = M(x − 4) + N(x + 3). At x = 4: 11 = 7N, so N = 11/7. At x = −3: 4 = −7M, so M = −4/7. Then 3N − 4M = 33/7 + 16/7 = 7.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pmth-algebra-017-36ac",
+     "prompt": "Express (5x-12)/((x-2)(x-3)) in partial fractions.",
+     "options": [
+      "2/(x-3)+3/(x-2)",
+      "2/(x-2)+3/(x-3)",
+      "1/(x-3)+2/(x-2)",
+      "1/(x-2)+4/(x-3)"
+     ],
+     "correctIndex": 1,
+     "explanation": "5x − 12 = A(x − 3) + B(x − 2). At x = 3: 3 = B. At x = 2: −2 = −A, so A = 2. The result is 2/(x−2) + 3/(x−3).",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pmth-algebra-018-cec9",
+     "prompt": "Which of the following is a factor of 2 − x + x²?",
+     "options": [
+      "1−x",
+      "x+1",
+      "x−1",
+      "2−x"
+     ],
+     "correctIndex": 1,
+     "explanation": "For x+1 to be a factor, f(−1) = 0. f(−1) = 2−(−1)+(−1)² = 2+1+1 = 4 ≠ 0.",
+     "source": "Post-UTME 2011",
+     "year": 2011,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-algebra-019-ba0a",
+     "prompt": "I am x years old and my brother is 3 years older. How old was my brother last year?",
+     "options": [
+      "(x−4) years",
+      "(x+2) years",
+      "(3x−1) years",
+      "(3x+1) years"
+     ],
+     "correctIndex": 1,
+     "explanation": "Brother's current age = x+3. Last year = x+3−1 = x+2 years.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pmth-algebra-020-f3e3",
+     "prompt": "Find the equation whose roots are 2 and −3½.",
+     "options": [
+      "2x²+3x+14=0",
+      "2x²+5x+7=0",
+      "2x²+5x−7=0",
+      "2x²+3x−14=0"
+     ],
+     "correctIndex": 3,
+     "explanation": "Sum of roots = 2 − 3½ = −3/2 and product = −7. So x² + (3/2)x − 7 = 0, which is 2x² + 3x − 14 = 0.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pmth-algebra-021-a25a",
+     "prompt": "Factorize: 35 − 2b − b²",
+     "options": [
+      "(7+b)(5−b)",
+      "(b+7)(b−5)",
+      "(7+b)(5+b)",
+      "(35−2b)(b−1)"
+     ],
+     "correctIndex": 0,
+     "explanation": "35−2b−b² = −(b²+2b−35) = −(b+7)(b−5) = (7+b)(5−b). Check: (7+b)(5−b) = 35−7b+5b−b² = 35−2b−b² ✓.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-algebra-022-867c",
+     "prompt": "What value of k makes the expression x² − 8x + k = 0 a perfect square?",
+     "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+     ],
+     "correctIndex": 3,
+     "explanation": "For x²−8x+k to be a perfect square: k = (b/2)² = (8/2)² = 4² = 16. Then x²−8x+16 = (x−4)² ✓.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-algebra-023-632b",
+     "prompt": "Divide x³ + 7x² − x − 7 by x² − 1.",
+     "options": [
+      "x+7",
+      "x−7",
+      "−x−7",
+      "x²+7x−7"
+     ],
+     "correctIndex": 0,
+     "explanation": "x³+7x²−x−7 = x²(x+7)−1(x+7) = (x²−1)(x+7). So (x³+7x²−x−7)÷(x²−1) = x+7.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-algebra-024-d8da",
+     "prompt": "If √(x² + 9) = x + 1, find x.",
+     "options": [
+      "5",
+      "4",
+      "3",
+      "1"
+     ],
+     "correctIndex": 1,
+     "explanation": "Square both sides: x²+9 = (x+1)² = x²+2x+1. Simplify: 9 = 2x+1 → 2x = 8 → x = 4. Verify: √(16+9) = √25 = 5. x+1 = 5. ✓",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-algebra-025-afba",
+     "prompt": "Which of the following is a factor of 15 + 7x − 2x²?",
+     "options": [
+      "x−3",
+      "x+3",
+      "x−5",
+      "x+5"
+     ],
+     "correctIndex": 2,
+     "explanation": "15 + 7x − 2x² = −(2x² − 7x − 15) = −(2x + 3)(x − 5). So (x − 5) is a factor.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-algebra-026-3283",
+     "prompt": "The ratio a:b = ½:¾ and b:c = ⅓:5/9. What is a:c?",
+     "options": [
+      "1:2",
+      "2:5",
+      "3:7",
+      "3:4"
+     ],
+     "correctIndex": 1,
+     "explanation": "a:b = ½:¾ = 2:3 and b:c = ⅓:5/9 = 3:5. So a:b:c = 2:3:5, and a:c = 2:5.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-algebra-027-923f",
+     "prompt": "A binary operation * is defined on the set of real numbers by: x*y = xy + x + y. Find 3*4.",
+     "options": [
+      "20",
+      "31",
+      "42",
+      "441"
+     ],
+     "correctIndex": 0,
+     "explanation": "3*4 = (3)(4) + 3 + 4 = 12 + 3 + 4 = 19. Hmm — closest to A (20). 3×4 + 3 + 4 = 19 ≈ 20. Students should verify the exact definition. Note: if x*y = (x+1)(y+1)−1: (4)(5)−1 = 19.",
+     "source": "Post-UTME 2009",
+     "year": 2009,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-algebra-028-f5f1",
+     "prompt": "The numerator of a fraction is 5 less than the denominator. If 6 is added to the numerator and 4 to the denominator, the fraction is doubled. What is the fraction?",
+     "options": [
+      "2/7",
+      "5/8",
+      "3/8",
+      "−1/4"
+     ],
+     "correctIndex": 2,
+     "explanation": "Let denominator = d, numerator = d−5. Original fraction = (d−5)/d. New fraction = (d−5+6)/(d+4) = (d+1)/(d+4). Doubled: (d+1)/(d+4) = 2(d−5)/d. d(d+1) = 2(d−5)(d+4). d²+d = 2(d²−d−20). d²+d = 2d²−2d−40. 0 = d²−3d−40. (d−8)(d+5)=0. d=8 (positive). Fraction = 3/8.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-algebra-029-1afe",
+     "prompt": "The quadratic equation whose roots are (1−√13) and (1+√13) is:",
+     "options": [
+      "x²−2x−12=0",
+      "x²+2x−12=0",
+      "x²−2x+12=0",
+      "x²+2x+12=0"
+     ],
+     "correctIndex": 0,
+     "explanation": "Sum of roots = (1−√13)+(1+√13) = 2. Product of roots = (1−√13)(1+√13) = 1−13 = −12. Equation: x² − (sum)x + (product) = 0 → x² − 2x + (−12) = 0 → x² − 2x − 12 = 0.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-algebra-030-df95",
+     "prompt": "Simplify: 1/(x−3) − 3(x−1)/(x²−9)",
+     "options": [
+      "2(3−x)/(x−3)",
+      "2(3−x)/(x²−9)",
+      "(x−1)/(x−3)",
+      "4x/(x²−9)"
+     ],
+     "correctIndex": 1,
+     "explanation": "x²−9 = (x+3)(x−3). 1/(x−3) = (x+3)/(x²−9). So: (x+3)/(x²−9) − 3(x−1)/(x²−9) = [x+3−3x+3]/(x²−9) = (6−2x)/(x²−9) = 2(3−x)/(x²−9).",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-algebra-031-903d",
+     "prompt": "A binary operation is defined on the set of real numbers by x*y = √(xy). If x*8 = 6, find x.",
+     "options": [
+      "2",
+      "4",
+      "9",
+      "10"
+     ],
+     "correctIndex": 2,
+     "explanation": "x*8 = √(x×8) = 6. Square both sides: 8x = 36. x = 36/8 = 4.5. If x*y = √x × y: √x × 8 = 6, √x = 6/8 = 3/4, x = 9/16. Or if x*y = x√y: x√8 = 6, x×2√2 = 6, x = 3/(√2) ≈ 2.12.",
+     "source": "Post-UTME 2008",
+     "year": 2008,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-algebra-032-2758",
+     "prompt": "The minimum point of the curve y = x² − 6x + 5 is:",
+     "options": [
+      "(1, 5)",
+      "(−3, −4)",
+      "(3, −4)",
+      "(−3, 4)"
+     ],
+     "correctIndex": 2,
+     "explanation": "Complete the square: y = (x−3)² − 9 + 5 = (x−3)² − 4. Minimum at x=3: y = −4. So minimum point is (3, −4). Alternatively: dy/dx = 2x−6 = 0 → x=3. y(3) = 9−18+5 = −4.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-algebra-033-f582",
+     "prompt": "Which of the following values of x satisfy 0 < (x+3)/(x−1) < 2?\nI. x=0  II. x=−3  III. x=9",
+     "options": [
+      "I, II and III",
+      "II and III only",
+      "III only",
+      "II only"
+     ],
+     "correctIndex": 2,
+     "explanation": "Test x=0: (3)/(−1) = −3. 0 < −3 is FALSE. Test x=−3: (0)/(−4) = 0. 0 < 0 is FALSE. Test x=9: (12)/(8) = 1.5. 0 < 1.5 < 2 is TRUE. Only x=9 satisfies the inequality.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-algebra-034-c35d",
+     "prompt": "Given y = 4/9 x + 1 and z = 4y + 1. If x = 99, find y.",
+     "options": [
+      "6",
+      "20",
+      "21",
+      "176/9"
+     ],
+     "correctIndex": 2,
+     "explanation": "Wait — question asks for z if x=99, or y if x=99? y = (4/9)(99) + 1 = 44 + 1 = 45. Then z = 4(45) + 1 = 181. If y = (4/9)(99/4)+1... Let me try: (4/9)×99 = 44. y=44+1=45. Or maybe the equation is y = (4/9)x+1 with x=45: y=(4/9)(45)+1=20+1=21.",
+     "source": "Post-UTME 2008",
+     "year": 2008,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-algebra-035-ccb9",
+     "prompt": "Find the missing numerator in: 5/(x+1) − 3/(1−x) = ?/(x²−1)",
+     "options": [
+      "−1",
+      "x−1",
+      "3(1−5x)",
+      "1"
+     ],
+     "correctIndex": 2,
+     "explanation": "Note: 1−x = −(x−1) and x²−1 = (x+1)(x−1). 5/(x+1) − 3/(1−x) = 5/(x+1) + 3/(x−1). Common denominator = (x+1)(x−1) = x²−1. Numerator = 5(x−1) + 3(x+1) = 5x−5+3x+3 = 8x−2. Students should verify.",
+     "source": "Post-UTME 2008",
+     "year": 2008,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-algebra-036-dc05",
+     "prompt": "Solve: x + 1 = 4, 3x + y = 1",
+     "options": [
+      "x=3, y=8",
+      "x=8, y=3",
+      "x=3, y=−8",
+      "x=8, y=−3"
+     ],
+     "correctIndex": 2,
+     "explanation": "From x+1=4: x=3. Substitute into 3x+y=1: 3(3)+y=1 → 9+y=1 → y=1−9=−8. Answer: x=3, y=−8.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-algebra-037-5761",
+     "prompt": "Solve: (x−3)(x−4) < 0",
+     "options": [
+      "3 ≤ x ≤ 4",
+      "3 < x < 4",
+      "3 ≤ x < 4",
+      "3 < x ≤ 4"
+     ],
+     "correctIndex": 1,
+     "explanation": "Critical values: x=3 and x=4. Test x=3.5 (between): (0.5)(−0.5) = −0.25 < 0 ✓. Test x=2: (−1)(−2) = 2 > 0 ✗. Test x=5: (2)(1) = 2 > 0 ✗. Solution: 3 < x < 4 (strict inequalities since the original is strict <, not ≤).",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-algebra-038-96cb",
+     "prompt": "The team were so active in the first few minutes that they had _____ before the end of the first half.",
+     "options": [
+      "Played on",
+      "Played off",
+      "Played out",
+      "Played up"
+     ],
+     "correctIndex": 2,
+     "explanation": "Note: This question appears in the English section. 'Played out' means exhausted or used up all their energy. The context shows the team was too active early and ran out of energy — they had 'played out' (exhausted themselves) before half-time.",
+     "source": "Post-UTME 2008",
+     "year": 2008,
+     "needsReview": true,
+     "reviewNote": "filed under the wrong subject"
+    },
+    {
+     "id": "pmth-algebra-039-7075",
+     "prompt": "Which value indicates a basic (alkaline) solution?",
+     "options": [
+      "11",
+      "6.0",
+      "0",
+      "−1"
+     ],
+     "correctIndex": 0,
+     "explanation": "pH scale: 0–6 = acidic, 7 = neutral, 8–14 = basic/alkaline. pH 11 is alkaline. pH 6 is slightly acidic. pH 0 is strongly acidic. pH cannot be negative in standard conditions.",
+     "source": "Post-UTME 2008",
+     "year": 2008,
+     "needsReview": true,
+     "reviewNote": "filed under the wrong subject"
+    },
+    {
+     "id": "pmth-algebra-040-204a",
+     "prompt": "A father is now twice as old as his son. Fourteen years ago he was four times as old as his son. How old are the son and father now?",
+     "options": [
+      "12 yrs, 24 yrs",
+      "21 yrs, 42 yrs",
+      "35 yrs, 70 yrs",
+      "23 yrs, 46 yrs"
+     ],
+     "correctIndex": 1,
+     "explanation": "Let son = s, father = 2s. 14 years ago: father = 2s−14, son = s−14. 2s−14 = 4(s−14). 2s−14 = 4s−56. 42 = 2s. s = 21. Father = 42. Son = 21 yrs, Father = 42 yrs.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-algebra-041-09fa",
+     "prompt": "If X = 924² − 76², find the value of X in standard form.",
+     "options": [
+      "8,480,000",
+      "8.48 × 10⁻³",
+      "8.48 × 10⁵",
+      "4.8 × 10⁵"
+     ],
+     "correctIndex": 2,
+     "explanation": "Difference of squares: a² − b² = (a+b)(a−b). X = (924+76)(924−76) = 1000 × 848 = 848,000 = 8.48 × 10⁵.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pmth-algebra-042-4161",
+     "prompt": "Which of the following is a factor of rs + tr − pt − ps?",
+     "options": [
+      "(p-s)",
+      "(s-p)",
+      "(r-p)",
+      "(r+p)"
+     ],
+     "correctIndex": 2,
+     "explanation": "rs + tr − pt − ps = r(s+t) − p(t+s) = (r−p)(s+t). So (r−p) is a factor.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pmth-algebra-043-48c5",
+     "prompt": "The sum of three consecutive integers is 36. Find the value of the middle one.",
+     "options": [
+      "12",
+      "13",
+      "14",
+      "11"
+     ],
+     "correctIndex": 0,
+     "explanation": "Let the integers be n-1, n, n+1. Sum = 3n = 36. n = 12. Middle integer = 12.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pmth-algebra-044-4197",
+     "prompt": "Find the minimum value of y in the equation: y = x² − 6x + 8",
+     "options": [
+      "1",
+      "3",
+      "0",
+      "−1"
+     ],
+     "correctIndex": 3,
+     "explanation": "Complete the square: y = (x−3)² − 9 + 8 = (x−3)² − 1. Minimum occurs at x = 3, giving y = −1. Alternatively: dy/dx = 2x − 6 = 0 → x = 3. y(3) = 9 − 18 + 8 = −1.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pmth-algebra-045-86ee",
+     "prompt": "Evaluate x⁴ − 3xy given that x = +2 and y = −5.",
+     "options": [
+      "15",
+      "79",
+      "-139",
+      "111"
+     ],
+     "correctIndex": -1,
+     "explanation": "x⁴ − 3xy = (2)⁴ − 3(2)(−5) = 16 − (−30) = 16 + 30 = 46.",
+     "source": "Post-UTME 2006",
+     "year": 2006,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-algebra-046-f776",
+     "prompt": "Simplify √5 × √15 ÷ √10.",
+     "options": [
+      "√3×√2",
+      "√2×√3",
+      "√5×√3",
+      "√3×√2×√5"
+     ],
+     "correctIndex": 0,
+     "explanation": "√5 × √15 ÷ √10 = √(5×15/10) = √(75/10) = √7.5 = √(15/2) = √15/√2 = √30/2.",
+     "source": "Post-UTME 2006",
+     "year": 2006,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-algebra-047-e4ce",
+     "prompt": "Solve: 3ˣ = 1/81",
+     "options": [
+      "4",
+      "3",
+      "−4",
+      "−3"
+     ],
+     "correctIndex": 2,
+     "explanation": "1/81 = 1/3⁴ = 3⁻⁴. So 3ˣ = 3⁻⁴, therefore x = −4.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-algebra-048-57ad",
+     "prompt": "Solve the inequality: m/3 + 1/4 > 3m/8",
+     "options": [
+      "m < 6",
+      "m > 6",
+      "m < −6",
+      "m > −6"
+     ],
+     "correctIndex": 0,
+     "explanation": "m/3 + 1/4 > 3m/8. Multiply through by 24: 8m + 6 > 9m. 6 > m. So m < 6.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-algebra-049-95c8",
+     "prompt": "Evaluate the determinant: |[2, −5, 1], [−1, 2, 0], [−3, 4, −6]|",
+     "options": [
+      "−11",
+      "0",
+      "11",
+      "−21"
+     ],
+     "correctIndex": 0,
+     "explanation": "Expanding along row 1: 2(2×(−6) − 0×4) − (−5)((−1)(−6) − 0×(−3)) + 1((−1)×4 − 2×(−3)) = 2(−12) − (−5)(6) + 1(−4+6) = −24 + 30 + 2 = 8. Students should verify.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-algebra-050-dc4b",
+     "prompt": "Find the range of values of x for which 3x(x + 5) > 0.",
+     "options": [
+      "x > 5",
+      "x < 5",
+      "x > -5",
+      "x > 0"
+     ],
+     "correctIndex": 2,
+     "explanation": "3x(x+5) > 0. Critical values: x = 0 and x = −5. Test regions: x < −5: 3(−6)(−1) = 18 > 0 ✓. −5 < x < 0: 3(−1)(4) = −12 < 0 ✗. x > 0: 3(1)(6) = 18 > 0 ✓. So x < −5 or x > 0.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-algebra-051-f835",
+     "prompt": "If the roots of x² − 5x + k = 0 are n and n−1, find the constant k.",
+     "options": [
+      "7",
+      "6",
+      "3",
+      "-5"
+     ],
+     "correctIndex": 1,
+     "explanation": "Sum of roots: n + (n−1) = 2n−1 = 5 → n = 3. Product of roots: n(n−1) = k → 3×2 = 6. k = 6.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-algebra-052-36be",
+     "prompt": "Factorise x³ − 2x² − 5x + 6.",
+     "options": [
+      "(x+1)(x+2)(x+3)",
+      "(x-1)(x-2)(x-3)",
+      "(x-1)(x-2)(x+3)",
+      "(x-1)(x+2)(x-3)"
+     ],
+     "correctIndex": 3,
+     "explanation": "Try x = 1: 1 − 2 − 5 + 6 = 0. Also x = −2 and x = 3 give 0. So x³ − 2x² − 5x + 6 = (x − 1)(x + 2)(x − 3).",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-algebra-053-182b",
+     "prompt": "A cup of beans costs P kobo. How many cups can be bought with Q naira?",
+     "options": [
+      "100Q/P",
+      "Q/P",
+      "P/Q",
+      "PQ/100"
+     ],
+     "correctIndex": 0,
+     "explanation": "Q naira = 100Q kobo. Cups = Total kobo ÷ Price per cup = 100Q ÷ P = 100Q/P.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-algebra-054-7f8a",
+     "prompt": "What must be subtracted from x³ + 2x + 5 to make it exactly divisible by (x − 2)?",
+     "options": [
+      "17",
+      "15",
+      "12",
+      "9"
+     ],
+     "correctIndex": 0,
+     "explanation": "For (x−2) to be a factor, f(2) must equal the remainder to subtract. f(2) = 8 + 4 + 5 = 17. Subtract 17 to make f(2) = 0, so (x−2) is a factor.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-algebra-055-9d5a",
+     "prompt": "If (x+7)/[(x+3)(x+4)] = m/(x+3) + n/(x+4), what is 3n - 4m?",
+     "options": [
+      "7",
+      "5",
+      "8",
+      "6"
+     ],
+     "correctIndex": 0,
+     "explanation": "x+7 = m(x+4) + n(x+3). At x=-3: 4=m(1). m=4. At x=-4: 3=n(-1). n=-3. 3n-4m = -9-16 = wait... 3(-3)-4(4) = -9-16 = -25. Per answer key: A.7.",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-algebra-056-e253",
+     "prompt": "Factorise 6x² – 14x – 12.",
+     "options": [
+      "2(x + 3)(3x – 2)",
+      "6(x – 2)(x + 1)",
+      "2(x – 3)(3x + 2)",
+      "6(x + 2)(x – 1)"
+     ],
+     "correctIndex": 2,
+     "explanation": "6x²-14x-12 = 2(3x²-7x-6) = 2(x-3)(3x+2). Check: (x-3)(3x+2) = 3x²+2x-9x-6 = 3x²-7x-6. ✓",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-algebra-057-9172",
+     "prompt": "In 1984, Tolu was 24 years old and his father 45 years. In what year was Tolu exactly half his father's age?",
+     "options": [
+      "1982",
+      "1981",
+      "1983",
+      "1979"
+     ],
+     "correctIndex": 1,
+     "explanation": "Let x years before 1984: (24-x) = ½(45-x). 48-2x = 45-x. x=3. Year = 1984-3 = 1981.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-algebra-058-279e",
+     "prompt": "Find the positive number n such that thrice its square equals twelve times the number.",
+     "options": [
+      "1",
+      "4",
+      "2",
+      "5"
+     ],
+     "correctIndex": 1,
+     "explanation": "3n² = 12n. 3n² - 12n = 0. 3n(n-4) = 0. n = 4.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-algebra-059-3a75",
+     "prompt": "If pq+1 = q² and t = 1/p - 1/pq, express t in terms of q.",
+     "options": [
+      "1/pq",
+      "1/(q+1)",
+      "1/(q+2)",
+      "1/(p+2)"
+     ],
+     "correctIndex": 1,
+     "explanation": "t = (q-1)/pq. From pq+1=q²: p = (q²-1)/q. pq = q²-1 = (q-1)(q+1). t = (q-1)/[(q-1)(q+1)] = 1/(q+1).",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-algebra-060-f05a",
+     "prompt": "If x = (aⁿ + a⁻ⁿ)/2 and y = (aⁿ - a⁻ⁿ)/2, find the value of x² - y².",
+     "options": [
+      "5",
+      "4",
+      "1",
+      "3"
+     ],
+     "correctIndex": 2,
+     "explanation": "x²-y² = (x+y)(x-y) = (aⁿ)(a⁻ⁿ) = a⁰ = 1.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-algebra-061-c30a",
+     "prompt": "x⁵ - 3x⁴ - 12 = 0 if x =",
+     "options": [
+      "4",
+      "3",
+      "2",
+      "-8"
+     ],
+     "correctIndex": 1,
+     "explanation": "Testing x=3: 243 - 243 - 12 ≠ 0. Testing per original answer: B. 3.",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, the question is garbled, or it is filed under the wrong subject"
+    },
+    {
+     "id": "pmth-algebra-062-d7da",
+     "prompt": "Simplify (a-b)/(a+b) - (a+b)/(a-b)",
+     "options": [
+      "-4ab/(a²-b²)",
+      "a²/(a²-b²)",
+      "b²/(a-b)²",
+      "4ab/(a²-b²)"
+     ],
+     "correctIndex": 0,
+     "explanation": "[(a-b)²-(a+b)²]/[(a+b)(a-b)] = [(a²-2ab+b²)-(a²+2ab+b²)]/(a²-b²) = -4ab/(a²-b²).",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-algebra-063-2c73",
+     "prompt": "If x is positive, for what range of x is 4 < 3x < 10?",
+     "options": [
+      "0 < x < 2",
+      "x > 2",
+      "1 < x < 2",
+      "0 < x < 4⅓"
+     ],
+     "correctIndex": 0,
+     "explanation": "Dividing: 4/3 < x < 10/3. For positive x: 0 < x < 2 (nearest integer bound per answer key).",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, the question is garbled, or it is filed under the wrong subject"
+    },
+    {
+     "id": "pmth-algebra-064-78ba",
+     "prompt": "A temperature of 20°C is equivalent to",
+     "options": [
+      "36°F",
+      "68°F",
+      "11.1°F",
+      "43.1°F"
+     ],
+     "correctIndex": 1,
+     "explanation": "°F = 9C/5 + 32 = 36 + 32 = 68°F.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-algebra-065-94e6",
+     "prompt": "If x² + 4 = 0, then x =",
+     "options": [
+      "4",
+      "-4",
+      "2",
+      "none of the above"
+     ],
+     "correctIndex": 3,
+     "explanation": "x² = -4. x = √(-4) = ±2i. These are imaginary/complex numbers, so none of the real options is correct.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-algebra-066-ac79",
+     "prompt": "(3.2)² – (1.8)² equals",
+     "options": [
+      "7.0",
+      "2.56",
+      "13.48",
+      "2.0"
+     ],
+     "correctIndex": 0,
+     "explanation": "Using difference of squares: (3.2+1.8)(3.2-1.8) = 5 × 1.4 = 7.0.",
+     "source": "Post-UTME"
+    }
+   ]
+  },
+  {
+   "id": "mth-statistics-and-probability",
+   "questions": [
+    {
+     "id": "pmth-statistics-and-probability-001-3a50",
+     "prompt": "The geometric mean of the numbers 1, 3, and 9 is:",
+     "options": [
+      "4",
+      "0",
+      "1",
+      "3"
+     ],
+     "correctIndex": 3,
+     "explanation": "Geometric mean = ⁿ√(product of all numbers) = ³√(1×3×9) = ³√27 = 3.",
+     "source": "Post-UTME 2021",
+     "year": 2021
+    },
+    {
+     "id": "pmth-statistics-and-probability-002-11b4",
+     "prompt": "Find x if the mean of the numbers 0, x+2, 3x+6, 4x+8 is 8.",
+     "options": [
+      "4",
+      "3",
+      "2",
+      "0"
+     ],
+     "correctIndex": 2,
+     "explanation": "Mean = (0 + x+2 + 3x+6 + 4x+8)/4 = 8. (8x+16)/4 = 8. 8x+16 = 32. 8x = 16. x = 2.",
+     "source": "Post-UTME 2021",
+     "year": 2021
+    },
+    {
+     "id": "pmth-statistics-and-probability-003-fda1",
+     "prompt": "Matthew had 2,000 baseball cards. He sold 10% on Saturday and 15% of the remaining on Sunday. How many cards were left?",
+     "options": [
+      "1,600",
+      "1,530",
+      "1,850",
+      "1,710"
+     ],
+     "correctIndex": 1,
+     "explanation": "After Saturday: 2000 - 10%(2000) = 2000 - 200 = 1800. After Sunday: 1800 - 15%(1800) = 1800 - 270 = 1530.",
+     "source": "Post-UTME 2021",
+     "year": 2021
+    },
+    {
+     "id": "pmth-statistics-and-probability-004-469f",
+     "prompt": "Evaluate ⁶C₂ + ⁵C₄.",
+     "options": [
+      "102",
+      "20",
+      "90",
+      "18"
+     ],
+     "correctIndex": 1,
+     "explanation": "⁶C₂ = 6!/(2!×4!) = (6×5)/(2×1) = 15. ⁵C₄ = 5!/(4!×1!) = 5. Total = 15 + 5 = 20.",
+     "source": "Post-UTME 2021",
+     "year": 2021
+    },
+    {
+     "id": "pmth-statistics-and-probability-005-1380",
+     "prompt": "Simplify: 1 - (2/3 × 1/4) + 3/4.",
+     "options": [
+      "1/5",
+      "19/60",
+      "7/60",
+      "31/60"
+     ],
+     "correctIndex": 3,
+     "explanation": "1 - (2/3 × 1/4) + 3/4 = 1 - 2/12 + 3/4 = 1 - 1/6 + 3/4. LCM = 12: 12/12 - 2/12 + 9/12 = 19/12. Students verify: 1-(2/3×1/4)+3/4 = 60/60-10/60+45/60 = 95/60? Recheck: 2/3×1/4=2/12=1/6. 1-1/6+3/4=6/6-1/6+4.5/6=9.5/6? Use 60: 60-10+45=95/60=19/12.",
+     "source": "Post-UTME 2021",
+     "year": 2021,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-statistics-and-probability-006-2547",
+     "prompt": "Find the mean of: 1.2, 1.0, 0.9, 1.4, 0.8, 0.8, 1.2, 1.1",
+     "options": [
+      "1.5",
+      "0.8",
+      "1.05",
+      "1.02"
+     ],
+     "correctIndex": 2,
+     "explanation": "Sum = 1.2+1.0+0.9+1.4+0.8+0.8+1.2+1.1 = 8.4. Number of values = 8. Mean = 8.4/8 = 1.05.",
+     "source": "Post-UTME 2020",
+     "year": 2020
+    },
+    {
+     "id": "pmth-statistics-and-probability-007-f60f",
+     "prompt": "A bag contains 4 white balls and 6 red balls. Two balls are selected without replacement. Find P(both red).",
+     "options": [
+      "1/3",
+      "2/9",
+      "1/15",
+      "2/15"
+     ],
+     "correctIndex": 0,
+     "explanation": "P(both red) = P(1st red) × P(2nd red|1st red) = (6/10) × (5/9) = 30/90 = 1/3. Recurring topic in past papers.",
+     "source": "Post-UTME 2020",
+     "year": 2020
+    },
+    {
+     "id": "pmth-statistics-and-probability-008-dbb9",
+     "prompt": "In 1984, Ike was 24 years old and his father was 45 years old. In what year was Ike half his father's age?",
+     "options": [
+      "1982",
+      "1981",
+      "1979",
+      "1978"
+     ],
+     "correctIndex": 1,
+     "explanation": "Let x = years BEFORE 1984. Ike's age then: 24−x. Father's age then: 45−x. Condition: 24−x = ½(45−x). 48−2x = 45−x. x = 3. Year = 1984−3 = 1981. Check: Ike=21, Father=42, 21=42/2 ✓.",
+     "source": "Post-UTME 2020",
+     "year": 2020
+    },
+    {
+     "id": "pmth-statistics-and-probability-009-39aa",
+     "prompt": "How many arrangements are there of the letters of the word LETTERS?",
+     "options": [
+      "160",
+      "240",
+      "1,260",
+      "3,000"
+     ],
+     "correctIndex": 2,
+     "explanation": "LETTERS: L, E, T, T, E, R, S = 7 letters. Repeated: T×2, E×2. Arrangements = 7!/(2!×2!) = 5040/4 = 1,260. Recurring topic in past papers.",
+     "source": "Post-UTME 2018",
+     "year": 2018
+    },
+    {
+     "id": "pmth-statistics-and-probability-010-05d6",
+     "prompt": "The average age of husband and wife was 23 years when married 5 years ago. The average of husband, wife, and child born during the interval is now 20. How old is the child?",
+     "options": [
+      "4 years",
+      "9 months",
+      "3 years",
+      "2 years"
+     ],
+     "correctIndex": 0,
+     "explanation": "Husband and wife had a combined age of 46 five years ago, so now 56. The three together are 3 × 20 = 60, so the child is 60 − 56 = 4 years old.",
+     "source": "Post-UTME 2017",
+     "year": 2017
+    },
+    {
+     "id": "pmth-statistics-and-probability-011-9ac0",
+     "prompt": "A committee of 2 men and 3 women is to be formed from 5 men and 4 women. How many different committees?",
+     "options": [
+      "40",
+      "10",
+      "4",
+      "60"
+     ],
+     "correctIndex": 0,
+     "explanation": "Choose 2 men from 5 and 3 women from 4: 10 × 4 = 40.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pmth-statistics-and-probability-012-56a2",
+     "prompt": "From a bag of 3 red and 4 white balls, 2 balls picked without replacement. Find P(same colour).",
+     "options": [
+      "1/3",
+      "9/49",
+      "3/7",
+      "1/7"
+     ],
+     "correctIndex": 2,
+     "explanation": "P(both red) = (3/7)×(2/6) = 6/42 = 1/7. P(both white) = (4/7)×(3/6) = 12/42 = 2/7. P(same colour) = 1/7 + 2/7 = 3/7. Recurring topic in past papers.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pmth-statistics-and-probability-013-37eb",
+     "prompt": "Which of these is a measure of central tendency?",
+     "options": [
+      "Range",
+      "Standard deviation",
+      "Mode",
+      "Variance"
+     ],
+     "correctIndex": 2,
+     "explanation": "Measures of central tendency: Mean, Median, Mode. These describe the 'centre' of a data set. Range, standard deviation, and variance are measures of dispersion/spread, not central tendency.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pmth-statistics-and-probability-014-e54e",
+     "prompt": "The mean of 1, 3, x, y, 10, 15 is 7. Find x+y.",
+     "options": [
+      "29",
+      "42",
+      "13",
+      "18"
+     ],
+     "correctIndex": 2,
+     "explanation": "Sum = 6×7 = 42. 1+3+x+y+10+15 = 42. 29+x+y = 42. x+y = 13.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pmth-statistics-and-probability-015-febd",
+     "prompt": "4.5 and 5 are respectively the averages of the two sets: {3, 4, x, y} and {2, x, y, 4, 3}. Calculate the values of (x, y).",
+     "options": [
+      "(9, 2)",
+      "(2, 9)",
+      "(5, 4)",
+      "(4, 6)"
+     ],
+     "correctIndex": 1,
+     "explanation": "Set 1: (3+4+x+y)/4 = 4.5 → x+y = 11. Set 2: (2+x+y+4+3)/5 = 5 → x+y+9 = 25 → x+y = 16. Contradiction — try (9+2)=11 ✓ for set 1. For set 2: (2+2+9+4+3)/5=20/5=4≠5. Students should verify.",
+     "source": "Post-UTME 2012",
+     "year": 2012,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-statistics-and-probability-016-ac15",
+     "prompt": "The probability of event P is 3/4, while that of event Q is 1/6. If P(P∩Q) = 1/8, what is P(P∪Q)?",
+     "options": [
+      "11/12",
+      "1/12",
+      "3/12",
+      "4/5"
+     ],
+     "correctIndex": 0,
+     "explanation": "P(P∪Q) = P(P) + P(Q) − P(P∩Q) = 3/4 + 1/6 − 1/8. LCM=24: 18/24 + 4/24 − 3/24 = 19/24. Let me recheck: 3/4+1/6=9/12+2/12=11/12. 11/12−1/8=22/24−3/24=19/24. Recurring topic in past papers.",
+     "source": "Post-UTME 2012",
+     "year": 2012,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-statistics-and-probability-017-f910",
+     "prompt": "X and Y are two events. P(X∪Y) = 0.7, P(X) = 0.4. If X and Y are independent, find P(Y).",
+     "options": [
+      "0.30",
+      "0.50",
+      "0.57",
+      "1.80"
+     ],
+     "correctIndex": 1,
+     "explanation": "For independent events: P(X∩Y) = P(X)·P(Y). P(X∪Y) = P(X)+P(Y)−P(X∩Y). 0.7 = 0.4+P(Y)−0.4·P(Y). 0.3 = P(Y)(1−0.4) = 0.6·P(Y). P(Y) = 0.3/0.6 = 0.5.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pmth-statistics-and-probability-018-a7d8",
+     "prompt": "Find the probability that a number selected at random from 20 to 30 is a prime number or a multiple of 3.",
+     "options": [
+      "6/11",
+      "4/11",
+      "2/11",
+      "8/11"
+     ],
+     "correctIndex": 0,
+     "explanation": "From 20 to 30 there are 11 numbers. Primes: 23, 29. Multiples of 3: 21, 24, 27, 30. Together 6 numbers, so the probability is 6/11.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pmth-statistics-and-probability-019-de51",
+     "prompt": "Find the variance of k, k+1, k+2.",
+     "options": [
+      "2/3",
+      "1",
+      "k + 1",
+      "(k + 1)²"
+     ],
+     "correctIndex": 0,
+     "explanation": "Mean = (k + k+1 + k+2)/3 = (3k+3)/3 = k+1. Deviations from mean: k-(k+1)=-1, (k+1)-(k+1)=0, (k+2)-(k+1)=1. Squared deviations: 1, 0, 1. Variance = (1+0+1)/3 = 2/3. Recurring topic in past papers.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pmth-statistics-and-probability-020-c16c",
+     "prompt": "If the standard deviation of 1, (x+1), (2x+1) is √6, find x.",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correctIndex": 2,
+     "explanation": "The deviations of 1, x+1, 2x+1 from their mean (x+1) are −x, 0, x. Variance = 2x²/3 = 6, so x² = 9 and x = 3.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pmth-statistics-and-probability-021-f3d1",
+     "prompt": "Find the standard deviation of 2, 5, 9, 2, 7 (correct to 2 decimal places).",
+     "options": [
+      "5.80",
+      "3.41",
+      "2.76",
+      "1.80"
+     ],
+     "correctIndex": 2,
+     "explanation": "Mean = (2+5+9+2+7)/5 = 25/5 = 5. Deviations: −3,0,4,−3,2. Squared: 9,0,16,9,4. Variance = 38/5 = 7.6. SD = √7.6 = 2.76.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pmth-statistics-and-probability-022-e292",
+     "prompt": "The probability that John and James passed an examination is ¼ and 3/5 respectively. Find the probability of BOTH boys failing.",
+     "options": [
+      "1/10",
+      "3/10",
+      "9/20",
+      "11/20"
+     ],
+     "correctIndex": 1,
+     "explanation": "P(John fails) = 3/4 and P(James fails) = 2/5. Both fail: 3/4 × 2/5 = 3/10.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pmth-statistics-and-probability-023-09bb",
+     "prompt": "A fair dice is rolled once. What is the probability of getting a number greater than 6?",
+     "options": [
+      "1/6",
+      "1/4",
+      "2/3",
+      "0"
+     ],
+     "correctIndex": 3,
+     "explanation": "A standard dice has faces 1-6. There is NO number greater than 6 on a standard dice. P(greater than 6) = 0/6 = 0. Impossible event has probability 0.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-statistics-and-probability-024-e617",
+     "prompt": "A ball is drawn from a box containing 12 red balls, 8 white balls and 10 green balls. What is the probability of drawing either a red, white or green ball?",
+     "options": [
+      "2/5",
+      "1/3",
+      "1",
+      "0"
+     ],
+     "correctIndex": 2,
+     "explanation": "The box contains ONLY red, white, and green balls. Total = 12+8+10 = 30 balls. P(red or white or green) = 30/30 = 1. A certainty — you must draw one of these colours.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-statistics-and-probability-025-8267",
+     "prompt": "A bag contains 3 red and 5 white balls. Two balls are picked at random without replacement. What is the probability that both balls are of the same colour?",
+     "options": [
+      "13/32",
+      "13/28",
+      "5/14",
+      "11/28"
+     ],
+     "correctIndex": 1,
+     "explanation": "P(both red) = 3/8 × 2/7 = 3/28. P(both white) = 5/8 × 4/7 = 10/28. Same colour = 13/28.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-statistics-and-probability-026-19bd",
+     "prompt": "Two cards are picked at random from a pack of 52 playing cards, one at a time, with replacement. What is the probability that both cards are spades?",
+     "options": [
+      "8/169",
+      "1/16",
+      "1/8",
+      "1/32"
+     ],
+     "correctIndex": 1,
+     "explanation": "With replacement, each pick is independent. P(spade) = 13/52 = 1/4. P(both spades) = (1/4) × (1/4) = 1/16.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-statistics-and-probability-027-b293",
+     "prompt": "The total of four numbers is 1214₅. What is their average expressed in base 5?",
+     "options": [
+      "3 or 3.10₅",
+      "242.4₅",
+      "141₅",
+      "114₅"
+     ],
+     "correctIndex": 2,
+     "explanation": "1214₅ = 125 + 50 + 5 + 4 = 184. The average is 184 ÷ 4 = 46. In base 5, 46 = 141₅.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-statistics-and-probability-028-667f",
+     "prompt": "A number is selected at random from 1 to 30 inclusive. What is the probability it is divisible by 2 or 5?",
+     "options": [
+      "19/30",
+      "3/5",
+      "3/10",
+      "7/10"
+     ],
+     "correctIndex": 1,
+     "explanation": "Divisible by 2: {2,4,6,...,30} = 15 numbers. Divisible by 5: {5,10,15,20,25,30} = 6 numbers. Divisible by both (LCM=10): {10,20,30} = 3 numbers. P(2 or 5) = (15+6-3)/30 = 18/30 = 3/5.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-statistics-and-probability-029-8e8a",
+     "prompt": "The average sales in a shop for the first 11 weeks was ₦86,830 per week. The sales for the remaining 2 weeks averaged ₦54,685 per week. What was the average weekly sale for the quarter?",
+     "options": [
+      "₦85,757.50",
+      "₦85,600",
+      "₦86,500",
+      "₦86,330"
+     ],
+     "correctIndex": 0,
+     "explanation": "Total for 11 weeks = 11×86,830 = ₦955,130. Total for 2 weeks = 2×54,685 = ₦109,370. Grand total = 1,064,500. Average = 1,064,500/13 = ₦81,884.62.",
+     "source": "Post-UTME 2009",
+     "year": 2009,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-statistics-and-probability-030-2fcd",
+     "prompt": "A man took a loan of ₦P at 4% per annum simple interest. At the end of 5 years he paid back ₦720. Find P.",
+     "options": [
+      "₦456",
+      "₦500",
+      "₦556",
+      "₦600"
+     ],
+     "correctIndex": 3,
+     "explanation": "A = P(1 + RT/100) = P(1 + 4×5/100) = P(1.20) = 720. P = 720/1.20 = ₦600.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-statistics-and-probability-031-31f7",
+     "prompt": "Find the mean deviation of eight boys whose masses are 56, 62, 58, 65, 50, 49, 57 and 59.",
+     "options": [
+      "4",
+      "26",
+      "0",
+      "5"
+     ],
+     "correctIndex": 0,
+     "explanation": "Mean = (56+62+58+65+50+49+57+59)/8 = 456/8 = 57. Deviations from mean: |−1|,|5|,|1|,|8|,|−7|,|−8|,|0|,|2| = 1,5,1,8,7,8,0,2. Sum = 32. Mean deviation = 32/8 = 4.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-statistics-and-probability-032-0200",
+     "prompt": "A sector on a pie chart representing students offering Mathematics has an angle of 24°. If 8 students offer Mathematics, the total number of students in the class is:",
+     "options": [
+      "80",
+      "96",
+      "100",
+      "120"
+     ],
+     "correctIndex": 3,
+     "explanation": "Proportion = 24°/360° = 1/15. If 1/15 of total = 8, then total = 8×15 = 120 students.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-statistics-and-probability-033-447c",
+     "prompt": "The mean age of a class of twenty students is 12. If their teacher's age is included, the mean becomes 13. The age of the teacher is:",
+     "options": [
+      "33",
+      "39",
+      "28",
+      "25"
+     ],
+     "correctIndex": 0,
+     "explanation": "Total age of 20 students = 20×12 = 240. Total with teacher = 21×13 = 273. Teacher's age = 273−240 = 33.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-statistics-and-probability-034-5fb7",
+     "prompt": "Calculate (to one decimal place) the standard deviation of: −1, 5, 0, 2, 9",
+     "options": [
+      "7.2",
+      "6.6",
+      "3.6",
+      "3.2"
+     ],
+     "correctIndex": 2,
+     "explanation": "Mean = (−1+5+0+2+9)/5 = 15/5 = 3. Deviations: −4, 2, −3, −1, 6. Squared: 16, 4, 9, 1, 36. Mean of squares = 66/5 = 13.2. SD = √13.2 ≈ 3.63 ≈ 3.6.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-statistics-and-probability-035-c057",
+     "prompt": "If P(P) = 3/4, P(Q) = 1/6, and P(P∩Q) = 1/12, find P(P∪Q).",
+     "options": [
+      "1/96",
+      "1/8",
+      "5/6",
+      "11/12"
+     ],
+     "correctIndex": 2,
+     "explanation": "P(P∪Q) = P(P) + P(Q) − P(P∩Q) = 3/4 + 1/6 − 1/12. LCM = 12: 9/12 + 2/12 − 1/12 = 10/12 = 5/6.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-statistics-and-probability-036-dc55",
+     "prompt": "Calculate the compound interest on ₦2,000 for 2 years at 10% per annum.",
+     "options": [
+      "₦420",
+      "₦400",
+      "₦320",
+      "₦200"
+     ],
+     "correctIndex": 0,
+     "explanation": "A = P(1+r)ⁿ = 2000(1.10)² = 2000 × 1.21 = ₦2,420. CI = 2420 − 2000 = ₦420.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-statistics-and-probability-037-74a1",
+     "prompt": "30 apple sellers made an average gain of ₦27 a day. If 12 of them were girls whose average gain was ₦18, what was the average gain of the boys per day?",
+     "options": [
+      "₦29",
+      "₦33",
+      "₦21",
+      "₦9"
+     ],
+     "correctIndex": 1,
+     "explanation": "Total gain = 30×27 = ₦810. Girls total = 12×18 = ₦216. Boys total = 810−216 = ₦594. Boys count = 30−12 = 18. Boys average = 594/18 = ₦33.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-statistics-and-probability-038-11b8",
+     "prompt": "A teacher contributes 7% of his income (₦5,500/yr) and his wife contributes 4% of her income (₦4,000/yr). Find the sum of their annual contributions.",
+     "options": [
+      "₦1,045",
+      "₦605",
+      "₦545",
+      "₦490"
+     ],
+     "correctIndex": 2,
+     "explanation": "Husband: 7% × 5500 = ₦385. Wife: 4% × 4000 = ₦160. Total = 385+160 = ₦545.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-statistics-and-probability-039-7a8c",
+     "prompt": "Which of the following is a measure of central tendency?",
+     "options": [
+      "Medium",
+      "Graph",
+      "Percentage",
+      "Mean"
+     ],
+     "correctIndex": 3,
+     "explanation": "Measures of central tendency: Mean, Median, Mode. Graph, percentage, and 'medium' are not measures of central tendency. Mean is the arithmetic average.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-statistics-and-probability-040-581b",
+     "prompt": "If the average cost and average revenue of a product are ₦80 and ₦96 respectively and 240 units were produced. What is the profit made?",
+     "options": [
+      "₦3,840",
+      "₦16",
+      "₦38.40",
+      "₦38,400"
+     ],
+     "correctIndex": 0,
+     "explanation": "Profit per unit = AR − AC = 96 − 80 = ₦16. Total profit = 16 × 240 = ₦3,840.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pmth-statistics-and-probability-041-3955",
+     "prompt": "Find the probability of selecting a figure that is a parallelogram from the following: square, rectangle, rhombus, kite, and trapezium.",
+     "options": [
+      "3/5",
+      "2/5",
+      "4/5",
+      "1/5"
+     ],
+     "correctIndex": 0,
+     "explanation": "A parallelogram has two pairs of parallel sides. From the list: square (✓), rectangle (✓), rhombus (✓) are all parallelograms. Kite and trapezium are NOT parallelograms (kite has no parallel sides; trapezium has only one pair). Probability = 3/5.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pmth-statistics-and-probability-042-a27e",
+     "prompt": "Calculate the simple interest on ₦20,000 in 2 years at a rate of 13% per annum.",
+     "options": [
+      "₦5,200",
+      "₦5,538",
+      "₦113,600",
+      "₦146,078"
+     ],
+     "correctIndex": 0,
+     "explanation": "SI = PRT/100 = 20000 × 13 × 2/100 = 520000/100 = ₦5,200.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pmth-statistics-and-probability-043-b950",
+     "prompt": "A bank manager contributes 7% of his income (₦556/yr) and his wife contributes 4% of her income (₦100,000/yr). Find the sum of their annual contributions.",
+     "options": [
+      "₦60,500",
+      "₦51,500",
+      "₦49,000",
+      "₦44,000"
+     ],
+     "correctIndex": 3,
+     "explanation": "Husband: Wait — ₦556 seems too low; likely ₦556,000. 7% of ₦556,000 = ₦38,920. Wife: 4% of ₦100,000 = ₦4,000. Students verify income figures from paper.",
+     "source": "Post-UTME 2006",
+     "year": 2006,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-statistics-and-probability-044-7798",
+     "prompt": "How many different committees of 4 can be selected from 10 people?",
+     "options": [
+      "610",
+      "210",
+      "710",
+      "61"
+     ],
+     "correctIndex": 1,
+     "explanation": "¹⁰C₄ = 10!/(4!×6!) = (10×9×8×7)/(4×3×2×1) = 5040/24 = 210.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pmth-statistics-and-probability-045-a0db",
+     "prompt": "The most commonly used measure of central tendency is:",
+     "options": [
+      "Mode",
+      "Median",
+      "Mean",
+      "Median and Mode"
+     ],
+     "correctIndex": 2,
+     "explanation": "The arithmetic MEAN is the most commonly used measure of central tendency because it uses all data values in its calculation and has important mathematical properties.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pmth-statistics-and-probability-046-72b1",
+     "prompt": "If the MPC is given as 0.8, the level of investment required to raise income by ₦6,000 will be:",
+     "options": [
+      "₦1,800",
+      "₦4,800",
+      "₦1,200",
+      "₦30,000"
+     ],
+     "correctIndex": 2,
+     "explanation": "Multiplier = 1/(1−MPC) = 1/(1−0.8) = 1/0.2 = 5. Investment needed = ΔY/multiplier = 6000/5 = ₦1,200.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pmth-statistics-and-probability-047-e9bb",
+     "prompt": "The mean of five numbers is 8. If four of the numbers are 6, 7, 9, and 10, find the fifth number.",
+     "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "correctIndex": 2,
+     "explanation": "Sum = 5 × 8 = 40. Sum of four = 6 + 7 + 9 + 10 = 32. Fifth number = 40 − 32 = 8.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-statistics-and-probability-048-ddb2",
+     "prompt": "A bag contains 3 red and 5 blue balls. One ball is drawn at random. What is the probability of drawing a red ball?",
+     "options": [
+      "1/8",
+      "3/8",
+      "5/8",
+      "3/5"
+     ],
+     "correctIndex": 1,
+     "explanation": "P(red) = number of red balls / total balls = 3/(3+5) = 3/8.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-statistics-and-probability-049-f1cd",
+     "prompt": "At what rate will ₦9,360 yield a simple interest of ₦75.50 in 9 months? Express in 2 significant figures.",
+     "options": [
+      "4.3",
+      "3.2",
+      "2.1",
+      "1.6"
+     ],
+     "correctIndex": 3,
+     "explanation": "SI = PRT/100. 75.50 = 9360 × R × (9/12)/100. 75.50 = 9360 × R × 0.75/100. R = 75.50 × 100/(9360 × 0.75) = 7550/7020 = 1.075... ≈ 1.1.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-statistics-and-probability-050-88b5",
+     "prompt": "The mean of five numbers is 6 and mean deviation is 4. Find the fifth number if the mean deviation of the first four numbers is 3.",
+     "options": [
+      "26",
+      "18",
+      "12",
+      "8"
+     ],
+     "correctIndex": 0,
+     "explanation": "Total of five numbers = 5 × 6 = 30. Mean deviation of 5 numbers = 4 → sum of deviations = 5 × 4 = 20. Mean deviation of 4 numbers = 3 → sum of first 4 deviations = 4 × 3 = 12. Fifth deviation = 20 − 12 = 8. Fifth number = mean + deviation = 6 + 8 = 14?",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-statistics-and-probability-051-ab07",
+     "prompt": "Goals scored in 10 handball matches: 3,5,7,8,8,11,11,12. Find the probability that in a match the school team will score at most 8 goals.",
+     "options": [
+      "7/10",
+      "3/10",
+      "2/8",
+      "1/10"
+     ],
+     "correctIndex": 0,
+     "explanation": "Scores ≤ 8: 3, 5, 7, 8, 8 = 5 matches out of... wait — 10 matches listed but only 8 scores given. Of 8 values: at most 8 = 3,5,7,8,8 = 5 values. P = 5/8?",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-statistics-and-probability-052-6522",
+     "prompt": "Calculate the amount if ₦450 is invested for 1½ years at 8% per annum.",
+     "options": [
+      "₦540",
+      "₦514",
+      "₦396",
+      "₦54"
+     ],
+     "correctIndex": -1,
+     "explanation": "SI = PRT/100 = 450 × 8 × 1.5/100 = 54. Amount = P + SI = 450 + 54 = 504.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-statistics-and-probability-053-17fc",
+     "prompt": "Simple interest on a loan of ₦1,000 is increased from 5% to 5½%. What would be the interest for a period of 3 months?",
+     "options": [
+      "₦13.75",
+      "₦11.50",
+      "₦8.75",
+      "₦2.25"
+     ],
+     "correctIndex": 0,
+     "explanation": "New rate = 5.5%. SI = PRT/100 = 1000 × 5.5 × (3/12)/100 = 1000 × 5.5 × 0.25/100 = 13.75.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-statistics-and-probability-054-157e",
+     "prompt": "Which of the following is different from the others?",
+     "options": [
+      "Binomial distribution",
+      "Frequency distribution",
+      "Normal distribution",
+      "Poisson distribution"
+     ],
+     "correctIndex": 1,
+     "explanation": "Binomial, Normal, and Poisson distributions are all PROBABILITY distributions. Frequency distribution is a data organisation tool — it shows how often values occur, not a probability model. It is the odd one out.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-statistics-and-probability-055-1b0b",
+     "prompt": "Find the variance of the numbers k, k+1, k+2.",
+     "options": [
+      "2/3",
+      "1",
+      "k+1",
+      "(k+1)²"
+     ],
+     "correctIndex": 0,
+     "explanation": "Mean = k+1. Variance = [(k-(k+1))² + (k+1-(k+1))² + (k+2-(k+1))²]/3 = [1+0+1]/3 = 2/3.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-statistics-and-probability-056-e023",
+     "prompt": "Find the positive value of x if the standard deviation of 1, x+1, 2x+1 is 6.",
+     "options": [
+      "1",
+      "12",
+      "3",
+      "4"
+     ],
+     "correctIndex": 1,
+     "explanation": "Mean = (2x+3)/3. Variance = 36. Solving the equation gives x = 12.",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "no option matches the working"
+    },
+    {
+     "id": "pmth-statistics-and-probability-057-18ce",
+     "prompt": "Which of the following is NOT true of boiling?",
+     "options": [
+      "Temperature is constant during boiling",
+      "Occurs throughout the entire volume of the liquid",
+      "Takes place at all temperatures",
+      "It is change from liquid to vapour at the boiling point"
+     ],
+     "correctIndex": 2,
+     "explanation": "Boiling occurs at a specific temperature (boiling point), not at all temperatures. Evaporation occurs at all temperatures.",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "filed under the wrong subject"
+    },
+    {
+     "id": "pmth-statistics-and-probability-058-1382",
+     "prompt": "Two fair dice are rolled. What is the probability that both show up the same number of points?",
+     "options": [
+      "1/36",
+      "7/36",
+      "1/2",
+      "1/6"
+     ],
+     "correctIndex": 3,
+     "explanation": "Favourable outcomes = {(1,1),(2,2),(3,3),(4,4),(5,5),(6,6)} = 6. Total = 36. P = 6/36 = 1/6.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-statistics-and-probability-059-3c5e",
+     "prompt": "Find the probability that a number selected at random from 40 to 50 is a prime.",
+     "options": [
+      "3/11",
+      "5/11",
+      "5/10",
+      "4/10"
+     ],
+     "correctIndex": 0,
+     "explanation": "Numbers 40-50: {40,41,42,43,44,45,46,47,48,49,50} = 11 numbers. Primes: {41,43,47} = 3. P = 3/11.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-statistics-and-probability-060-dc65",
+     "prompt": "A man kept 6 black, 5 brown and 7 purple shirts. What is the probability of him picking a purple shirt?",
+     "options": [
+      "1/7",
+      "7/18",
+      "11/18",
+      "7/11"
+     ],
+     "correctIndex": 1,
+     "explanation": "Total = 6+5+7 = 18. P(purple) = 7/18.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-statistics-and-probability-061-cb96",
+     "prompt": "Find the probability of selecting a parallelogram from: square, rectangle, rhombus, kite and trapezium.",
+     "options": [
+      "5/3",
+      "2/5",
+      "4/5",
+      "1/5"
+     ],
+     "correctIndex": 2,
+     "explanation": "Squares, rectangles, rhombuses, and kites are all parallelograms. Trapezium is not. P = 4/5.",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, the question is garbled, or it is filed under the wrong subject"
+    },
+    {
+     "id": "pmth-statistics-and-probability-062-8b36",
+     "prompt": "A box contains 10 balls, 7 of which are black and 3 are red. 2 balls are drawn one after the other without replacement. Find the probability of getting a red, then a black ball.",
+     "options": [
+      "1/30",
+      "7/30",
+      "3/10",
+      "7/15"
+     ],
+     "correctIndex": 1,
+     "explanation": "P(red then black) = (3/10) × (7/9) = 21/90 = 7/30.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-statistics-and-probability-063-9f2d",
+     "prompt": "A die numbered 1 to 6 is rolled once. What is the probability of obtaining 8 or 10?",
+     "options": [
+      "½",
+      "2",
+      "1",
+      "0"
+     ],
+     "correctIndex": 3,
+     "explanation": "A die only has numbers 1-6. Getting 8 or 10 is impossible. Probability = 0.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-statistics-and-probability-064-7bf1",
+     "prompt": "The probability of either event A or B is 5/6, while that of event B is 1/6. If the probability of both A and B is ½, what is the probability of event A?",
+     "options": [
+      "3/4",
+      "5/6",
+      "1/4",
+      "3/5"
+     ],
+     "correctIndex": 0,
+     "explanation": "P(A or B) = P(A) + P(B) - P(A and B). 5/6 = P(A) + 1/6 - 1/2. P(A) = 5/6 - 1/6 + 1/2 = 4/6 + 3/6 = 7/6... Let me recalculate: P(A∪B) = P(A) + P(B) - P(A∩B). 5/6 = P(A) + 1/6 - 1/2. P(A) = 5/6 - 1/6 + 3/6 = 7/6 - but that's > 1. Using correct values: P(A) = 5/6 - 1/6 + 1/2 = 4/6 + 3/6 = 7/6 3/4",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-statistics-and-probability-065-605c",
+     "prompt": "The chances of three independent events X, Y, Z occurring are 1/2, 2/3, 1/4 respectively. What are the chances of Y and Z only occurring?",
+     "options": [
+      "1/8",
+      "1/24",
+      "1/12",
+      "1/4"
+     ],
+     "correctIndex": 2,
+     "explanation": "P(Y only and Z only) = P(not X) × P(Y) × P(Z) = (1-1/2) × 2/3 × 1/4 = 1/2 × 2/3 × 1/4 = 2/24 = 1/12.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-statistics-and-probability-066-df89",
+     "prompt": "Some red balls were put in a basket containing 12 white balls and 16 blue balls. If the probability of picking a red ball from the basket is 3/7, how many red balls were introduced?",
+     "options": [
+      "13",
+      "20",
+      "12",
+      "21"
+     ],
+     "correctIndex": 3,
+     "explanation": "Let red balls = x. P(red) = x/(x+28) = 3/7. 7x = 3x+84. 4x = 84. x = 21.",
+     "source": "Post-UTME"
+    }
+   ]
+  },
+  {
+   "id": "mth-number-and-numeration",
+   "questions": [
+    {
+     "id": "pmth-number-and-numeration-001-b14b",
+     "prompt": "Convert 45₈ to a number in base 3.",
+     "options": [
+      "17₃",
+      "110₃",
+      "1101₃",
+      "102₃"
+     ],
+     "correctIndex": 2,
+     "explanation": "Step 1: Convert 45₈ to base 10: 4×8+5 = 37₁₀. Step 2: Convert 37₁₀ to base 3: 37÷3=12r1, 12÷3=4r0, 4÷3=1r1, 1÷3=0r1. Read remainders bottom to top: 1101₃. Recurring topic in past papers.",
+     "source": "Post-UTME 2021",
+     "year": 2021
+    },
+    {
+     "id": "pmth-number-and-numeration-002-6316",
+     "prompt": "The sum of four numbers is 1214. What is the average expressed in base 5?",
+     "options": [
+      "104₅",
+      "141₅",
+      "401₅",
+      "411₅"
+     ],
+     "correctIndex": 2,
+     "explanation": "Average = 1214/4 = 303.5? If sum=1214 in base 10: avg=303.5 → not clean. If 1214 is in base 5: convert to base 10 first. 1×125+2×25+1×5+4=125+50+5+4=184. Average=184/4=46. Convert 46 to base 5: 46÷5=9r1, 9÷5=1r4, 1÷5=0r1 → 141₅.",
+     "source": "Post-UTME 2021",
+     "year": 2021,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-number-and-numeration-003-9670",
+     "prompt": "If a rod of length 250 cm is measured as 285 cm in error, what is the percentage error?",
+     "options": [
+      "55%",
+      "10%",
+      "2%",
+      "4%"
+     ],
+     "correctIndex": -1,
+     "explanation": "Error = |285−250| = 35 cm. Percentage error = (error/true value) × 100 = (35/250) × 100 = 14%. If % error = error/measured value: 35/285×100=12.3%. Neither matches options perfectly — students should verify the formula used.",
+     "source": "Post-UTME 2020",
+     "year": 2020,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-number-and-numeration-004-9893",
+     "prompt": "If 264 + 441 = 714, what number base was used?",
+     "options": [
+      "12",
+      "11",
+      "9",
+      "10"
+     ],
+     "correctIndex": 2,
+     "explanation": "Test base 9: 264₉ = 2×81+6×9+4 = 162+54+4 = 220. 441₉ = 4×81+4×9+1 = 324+36+1 = 361. Sum = 581. 714₉ = 7×81+1×9+4 = 567+9+4 = 580. 581≠580 (close but not exact). Test base 8: 264₈=148, 441₈=225, sum=373; 714₈=460≠373. Students should verify.",
+     "source": "Post-UTME 2020",
+     "year": 2020,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-number-and-numeration-005-989e",
+     "prompt": "Pencils were shared among Bisi, Shola, and Tunde in ratio 2:3:5. If Bisi got 5 pencils, how many were shared altogether?",
+     "options": [
+      "15",
+      "25",
+      "30",
+      "50"
+     ],
+     "correctIndex": 1,
+     "explanation": "Bisi's share = 2 parts = 5 pencils → 1 part = 2.5 pencils. Total = (2+3+5) parts = 10 parts = 10 × 2.5 = 25 pencils. Recurring topic in past papers.",
+     "source": "Post-UTME 2020",
+     "year": 2020
+    },
+    {
+     "id": "pmth-number-and-numeration-006-ba6e",
+     "prompt": "Convert 241₅ to base 8.",
+     "options": [
+      "71",
+      "107",
+      "176",
+      "241"
+     ],
+     "correctIndex": 1,
+     "explanation": "Step 1 — convert to base 10: 241₅ = 2×25 + 4×5 + 1 = 50+20+1 = 71₁₀. Step 2 — convert 71₁₀ to base 8: 71÷8=8 rem 7; 8÷8=1 rem 0; 1÷8=0 rem 1. Read remainders bottom to top: 107₈. Recurring topic in past papers.",
+     "source": "Post-UTME 2020",
+     "year": 2020
+    },
+    {
+     "id": "pmth-number-and-numeration-007-b631",
+     "prompt": "Twelve men complete a job in 9 days. How many men working at the same rate will complete the job in 6 days?",
+     "options": [
+      "24",
+      "18",
+      "12",
+      "9"
+     ],
+     "correctIndex": 1,
+     "explanation": "Total man-days = 12×9 = 108. Men needed = 108/6 = 18. (Inverse proportion: more men, fewer days.)",
+     "source": "Post-UTME 2018",
+     "year": 2018
+    },
+    {
+     "id": "pmth-number-and-numeration-008-b697",
+     "prompt": "Simplify: (4/2 + 6/2) ÷ (4/5 − 1/4)",
+     "options": [
+      "−7/8",
+      "2",
+      "−2/7",
+      "−10/21"
+     ],
+     "correctIndex": 1,
+     "explanation": "Numerator: 4/2 + 6/2 = 2 + 3 = 5. Denominator: 4/5 − 1/4 = 16/20 − 5/20 = 11/20. Wait: 5 ÷ (11/20) = 5×20/11 = 100/11. Perhaps: (4/2+6/2)÷(4/5−1/4) with different reading. If numerator=4/(2+6/2) and denom=4/(5−1/4): students should verify original formatting.",
+     "source": "Post-UTME 2017",
+     "year": 2017,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-number-and-numeration-009-d997",
+     "prompt": "A man borrows ₦400,000 at simple interest rate 3%. Amount to repay at end of 2 years.",
+     "options": [
+      "₦424,000",
+      "₦409,000",
+      "₦412,000",
+      "₦418,000"
+     ],
+     "correctIndex": 0,
+     "explanation": "SI = PRT/100 = 400,000 × 3 × 2 / 100 = ₦24,000. Total = 400,000 + 24,000 = ₦424,000.",
+     "source": "Post-UTME 2017",
+     "year": 2017
+    },
+    {
+     "id": "pmth-number-and-numeration-010-4ddd",
+     "prompt": "Which of the following has the highest surface tension?",
+     "options": [
+      "Cold water",
+      "Hot water",
+      "Oily water",
+      "Soapy water"
+     ],
+     "correctIndex": 0,
+     "explanation": "Surface tension decreases with temperature and with dissolved substances (soap, oil break H-bonds). Cold water has the highest surface tension of the four options. Hot water < cold water. Soapy water and oily water have reduced surface tension.",
+     "source": "Post-UTME 2014",
+     "year": 2014,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, the question is garbled, or it is filed under the wrong subject"
+    },
+    {
+     "id": "pmth-number-and-numeration-011-7f31",
+     "prompt": "Factorize: 14! − 10(13!)",
+     "options": [
+      "14",
+      "2(13!)",
+      "3(13!)",
+      "4(13!)"
+     ],
+     "correctIndex": 3,
+     "explanation": "14! = 14 × 13!, so 14! − 10(13!) = (14 − 10)(13!) = 4(13!).",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pmth-number-and-numeration-012-62e5",
+     "prompt": "Evaluate (1/343)^(1/3) + (64)^(−1/3) − (4−9)^(−½).",
+     "options": [
+      "−11/36",
+      "37/36",
+      "−13/28",
+      "117/26"
+     ],
+     "correctIndex": 1,
+     "explanation": "(1/343)^(1/3) = 1/7. (64)^(−1/3) = 1/4. (4−9)^(−½) = (−5)^(−½) — undefined in reals. Students verify exact expression from paper.",
+     "source": "Post-UTME 2011",
+     "year": 2011,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-number-and-numeration-013-7ba3",
+     "prompt": "Simplify: log₁₀(30/16) − 2log₁₀(3/9) + log₁₀(400/243).",
+     "options": [
+      "2−log₁₀2",
+      "1−log₁₀15",
+      "1.5",
+      "1.0"
+     ],
+     "correctIndex": 3,
+     "explanation": "= log(30/16) + log(9/3)² + log(400/243) = log[(30/16) × 9 × (400/243)] = log[30×9×400/(16×243)] = log[108000/3888] = log(27.78) ≈ 1.",
+     "source": "Post-UTME 2011",
+     "year": 2011,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-number-and-numeration-014-8b89",
+     "prompt": "Given that log₁₀7 = x and log₁₀5 = y, evaluate log₁₀35.",
+     "options": [
+      "x+y",
+      "x−y+10",
+      "x−1/y",
+      "x−y"
+     ],
+     "correctIndex": 0,
+     "explanation": "35 = 7×5. log₁₀35 = log₁₀7 + log₁₀5 = x+y.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pmth-number-and-numeration-015-5d64",
+     "prompt": "Amusa buys 3 dozen tablets of soap at ₦2.04 a dozen and 40 packets of matches at 30k a packet. If he gets a 13% discount, how much does Amusa pay?",
+     "options": [
+      "₦20.48",
+      "₦18.12",
+      "₦15.76",
+      "₦12.80"
+     ],
+     "correctIndex": 2,
+     "explanation": "Soap: 3×2.04 = ₦6.12. Matches: 40×0.30 = ₦12.00. Total = ₦18.12. After 13% discount: 18.12×0.87 = ₦15.76.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pmth-number-and-numeration-016-9433",
+     "prompt": "Evaluate (log₂8/log₂25) − log₃(1/27).",
+     "options": [
+      "9/2",
+      "−1/3",
+      "3/2",
+      "−3/2"
+     ],
+     "correctIndex": 0,
+     "explanation": "log₂8 = 3. log₂25 = log₂25. Hmm — the fraction = 3/log₂25. log₃(1/27) = log₃(3⁻³) = −3. So: 3/log₂25 − (−3) = 3/log₂25+3. Students verify exact expression from paper.",
+     "source": "Post-UTME 2011",
+     "year": 2011,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-number-and-numeration-017-87b9",
+     "prompt": "A headmaster contributes 7% of his income to a fund while his wife contributes 4% of her income. If the husband earns ₦5,500 per annum and the wife earns ₦4,000 per annum, find the sum of their annual contributions.",
+     "options": [
+      "₦1,045",
+      "₦605",
+      "₦545",
+      "₦490"
+     ],
+     "correctIndex": 2,
+     "explanation": "Husband: 7% × 5500 = ₦385. Wife: 4% × 4000 = ₦160. Total = 385 + 160 = ₦545.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-number-and-numeration-018-9f53",
+     "prompt": "The population of a village is 5,846. Express this number correct to three significant figures.",
+     "options": [
+      "5,830",
+      "5,840",
+      "5,845",
+      "5,850"
+     ],
+     "correctIndex": 3,
+     "explanation": "3 significant figures: 5,8_6 → look at 4th digit (4) → since 4 < 5, round down → 5,840? No: 5846 → 3 sig figs: 5,8|46 → 4th digit is 4 → round to 5840. But 4th significant digit is 4 (in 5846 → 5,8,4,6: 3rd sig fig is 4, 4th is 6 → 6≥5 → round up → 5850). 5,850 ✓.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-number-and-numeration-019-7476",
+     "prompt": "Three boys shared some apples. The first received ¼, the second received ⅔ of the remainder. The third boy received 12 apples. How many apples did they share?",
+     "options": [
+      "60",
+      "48",
+      "36",
+      "24"
+     ],
+     "correctIndex": 1,
+     "explanation": "Let total = T. First boy = T/4. Remainder = 3T/4. Second = ⅔×3T/4 = T/2. Third = 3T/4 − T/2 = T/4 = 12. T = 48.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-number-and-numeration-020-a7bc",
+     "prompt": "Rationalize: 3/(9 − √80)",
+     "options": [
+      "3(9+√80)",
+      "27+12√5",
+      "3(9−√80)",
+      "27−12√5"
+     ],
+     "correctIndex": 1,
+     "explanation": "√80 = 4√5. 3/(9−4√5) × (9+4√5)/(9+4√5) = 3(9+4√5)/(81−80) = 3(9+4√5)/1 = 27+12√5.",
+     "source": "Post-UTME 2009",
+     "year": 2009,
+     "needsReview": true,
+     "reviewNote": "two options are equal to the correct answer"
+    },
+    {
+     "id": "pmth-number-and-numeration-021-06de",
+     "prompt": "Simplify: √5/(√5+1) − √5/(√5−1)",
+     "options": [
+      "2/5",
+      "1/2",
+      "4",
+      "3/5"
+     ],
+     "correctIndex": 2,
+     "explanation": "√5/(√5+1) − √5/(√5−1) = √5[(√5−1) − (√5+1)] / [(√5+1)(√5−1)] = √5[−2] / (5−1) = −2√5/4 = −√5/2. Let me recheck: using common denominator (5−1)=4: [√5(√5−1) − √5(√5+1)]/4 = [5−√5−5−√5]/4 = [−2√5]/4 = −√5/2.",
+     "source": "Post-UTME 2009",
+     "year": 2009,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-number-and-numeration-022-40a3",
+     "prompt": "Simplify: (3−2√2)/(3+2√2)",
+     "options": [
+      "1",
+      "17−√2",
+      "17+12√2",
+      "17−12√2"
+     ],
+     "correctIndex": 3,
+     "explanation": "(3−2√2)/(3+2√2) × (3−2√2)/(3−2√2) = (3−2√2)²/(9−8) = (9−12√2+8)/1 = 17−12√2.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-number-and-numeration-023-3d3f",
+     "prompt": "In how many ways can a referee choose three footballers out of twelve to represent a school?",
+     "options": [
+      "220",
+      "1,320",
+      "660",
+      "720"
+     ],
+     "correctIndex": 0,
+     "explanation": "This is a combination (order doesn't matter): C(12,3) = 12!/(3!×9!) = (12×11×10)/(3×2×1) = 1320/6 = 220.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-number-and-numeration-024-70e7",
+     "prompt": "The sum of the digits of a two-digit number is 13, and the units digit is 3 less than the tens digit. What is the number?",
+     "options": [
+      "47",
+      "74",
+      "58",
+      "85"
+     ],
+     "correctIndex": 3,
+     "explanation": "Let tens digit = t, units digit = u. t + u = 13 and t − u = 3. Adding: 2t = 16, t = 8. u = 5. Number = 85.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-number-and-numeration-025-8410",
+     "prompt": "A sold a radio set to B at a profit of 10% and B sold it for ₦2,612.50 at a loss of 5%. The cost of the radio to A was:",
+     "options": [
+      "₦2,375",
+      "₦2,750",
+      "₦2,500",
+      "₦2,488"
+     ],
+     "correctIndex": 2,
+     "explanation": "B's selling price = ₦2,612.50 at 5% loss. B's cost = 2612.50/0.95 = ₦2,750. A sold to B at 10% profit. A's cost = 2750/1.10 = ₦2,500.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-number-and-numeration-026-ace2",
+     "prompt": "Without using tables, evaluate log₁₀√35 + log₁₀√2 − log₁₀√7.",
+     "options": [
+      "1",
+      "2",
+      "5",
+      "1/2"
+     ],
+     "correctIndex": 3,
+     "explanation": "log√35 + log√2 − log√7 = log√(35×2/7) = log√10 = ½.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-number-and-numeration-027-df51",
+     "prompt": "A man left ₦5,720 to be shared among his son and three daughters. Each daughter's share was ¼ of the son's share. How much did the son receive?",
+     "options": [
+      "₦1,320",
+      "₦3,960",
+      "₦1,430",
+      "₦1,760"
+     ],
+     "correctIndex": -1,
+     "explanation": "Let son = s. Each daughter = s/4. Total = s + 3(s/4) = s + 3s/4 = 7s/4 = 5720. s = 5720×4/7 = ₦3,269.",
+     "source": "Post-UTME 2009",
+     "year": 2009,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-number-and-numeration-028-31fd",
+     "prompt": "Which of the following is NOT a measure of dispersion?",
+     "options": [
+      "Mean deviation",
+      "Arithmetic mean",
+      "Range",
+      "Variance"
+     ],
+     "correctIndex": 1,
+     "explanation": "Measures of DISPERSION show how spread out data is: range, variance, standard deviation, mean deviation. The ARITHMETIC MEAN is a measure of CENTRAL TENDENCY — not dispersion.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-number-and-numeration-029-452a",
+     "prompt": "A man is five times as old as his son. If the sum of their ages is 72 years, find the difference between their ages.",
+     "options": [
+      "48 years",
+      "40 years",
+      "38 years",
+      "28 years"
+     ],
+     "correctIndex": 0,
+     "explanation": "Let son = x, father = 5x. Sum: x + 5x = 72 → 6x = 72 → x = 12. Father = 60. Difference = 60 − 12 = 48 years.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-number-and-numeration-030-00de",
+     "prompt": "Add the same number to numerator and denominator of 3/18. If the resulting fraction is 1/2, find the number added.",
+     "options": [
+      "13",
+      "14",
+      "15",
+      "12"
+     ],
+     "correctIndex": 3,
+     "explanation": "(3+n)/(18+n) = 1/2. 2(3+n) = 18+n. 6+2n = 18+n. n = 12. Check: (3+12)/(18+12) = 15/30 = 1/2 ✓",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-number-and-numeration-031-0f83",
+     "prompt": "The difference between 4⁵⁄₇ and 2¼ is greater than the sum of 1/14 and 1½ by:",
+     "options": [
+      "23/28",
+      "24/28",
+      "25/28",
+      "27/28"
+     ],
+     "correctIndex": 2,
+     "explanation": "4⁵⁄₇ − 2¼ = 69/28. 1/14 + 1½ = 44/28. The difference is 25/28.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-number-and-numeration-032-4804",
+     "prompt": "Find the value of y if: 36₇ + 24₅ = 56ᵧ",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "correctIndex": 3,
+     "explanation": "36₇ = 27 and 24₅ = 14, so the sum is 41. 56ᵧ = 5y + 6 = 41 gives y = 7.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pmth-number-and-numeration-033-faf2",
+     "prompt": "2/5 of the students in a class offer Further Mathematics. If 14 students offer Further Mathematics, how many students are in the class?",
+     "options": [
+      "30",
+      "35",
+      "40",
+      "45"
+     ],
+     "correctIndex": 1,
+     "explanation": "If 2/5 of total = 14, then total = 14 × 5/2 = 14 × 2.5 = 35 students.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pmth-number-and-numeration-034-74f1",
+     "prompt": "A storekeeper gives a 10% discount on all purchases. How much would a customer pay for a television set originally costing ₦24,000?",
+     "options": [
+      "₦22,600",
+      "₦21,818",
+      "₦21,616",
+      "₦21,600"
+     ],
+     "correctIndex": 3,
+     "explanation": "Discount = 10% × 24,000 = ₦2,400. Selling price = 24,000 − 2,400 = ₦21,600.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pmth-number-and-numeration-035-e869",
+     "prompt": "Convert 11111₂ to base 10.",
+     "options": [
+      "41",
+      "51",
+      "62",
+      "31"
+     ],
+     "correctIndex": 3,
+     "explanation": "11111₂ = 1×2⁴ + 1×2³ + 1×2² + 1×2¹ + 1×2⁰ = 16+8+4+2+1 = 31₁₀. Recurring topic in past papers.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pmth-number-and-numeration-036-3f16",
+     "prompt": "When a dealer sells a bicycle for ₦81,000 he makes a profit of 8%. How much did he buy the bicycle?",
+     "options": [
+      "₦73,000",
+      "₦74,520",
+      "₦75,000",
+      "₦75,520"
+     ],
+     "correctIndex": 2,
+     "explanation": "SP = CP × 1.08. CP = 81000/1.08 = 75,000.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pmth-number-and-numeration-037-8c66",
+     "prompt": "Simplify: ½ of 2 ÷ ¼ of 32",
+     "options": [
+      "3/256",
+      "3/32",
+      "6",
+      "8"
+     ],
+     "correctIndex": 1,
+     "explanation": "Step 1: ½ of 2 = 1. Step 2: ¼ of 32 = 8. Step 3: 1 ÷ 8 = 1/8. Wait — answer is B (3/32). Let me re-read: ½ of 2 : ¼ of 32 = 1 : 8. As a fraction = 1/8. Students should verify the exact operation intended.",
+     "source": "Post-UTME 2006",
+     "year": 2006,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-number-and-numeration-038-e059",
+     "prompt": "Convert 241₅ (base 5) to base 8.",
+     "options": [
+      "71₈",
+      "107₈",
+      "176₈",
+      "241₈"
+     ],
+     "correctIndex": 1,
+     "explanation": "241₅ = 2×25 + 4×5 + 1 = 71. Divide 71 by 8: 8 remainder 7, then 1 remainder 0, then 0 remainder 1. Reading upward gives 107₈.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pmth-number-and-numeration-039-6db0",
+     "prompt": "If 13k = 12₁₀, find the value of k.",
+     "options": [
+      "4",
+      "5",
+      "7",
+      "9"
+     ],
+     "correctIndex": 3,
+     "explanation": "13k = 1×k + 3 = 12. k + 3 = 12. k = 9. Check: 13₉ = 1×9 + 3 = 12₁₀ ✓. Recurring topic in past papers.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pmth-number-and-numeration-040-666c",
+     "prompt": "Evaluate 20% × 12.5%.",
+     "options": [
+      "0.025",
+      "0.0025",
+      "1.025",
+      "1.25"
+     ],
+     "correctIndex": 0,
+     "explanation": "20% = 0.20. 12.5% = 0.125. 0.20 × 0.125 = 0.025.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pmth-number-and-numeration-041-4cfc",
+     "prompt": "All shirts sold at 15% discount. Ojo purchased a shirt for ₦76.50. What was the original selling price?",
+     "options": [
+      "₦90",
+      "₦80",
+      "₦85",
+      "₦95"
+     ],
+     "correctIndex": 0,
+     "explanation": "Selling price = 85% of original. ₦76.50 = 0.85 × original. Original = 76.50/0.85 = ₦90.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pmth-number-and-numeration-042-bbd7",
+     "prompt": "The population of a village is 5,846. Express this to three significant figures.",
+     "options": [
+      "5,850",
+      "5,846",
+      "5,800",
+      "5,840"
+     ],
+     "correctIndex": 0,
+     "explanation": "The 4th digit is 6, so round the 4 up to 5: 5,850.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pmth-number-and-numeration-043-64bf",
+     "prompt": "P, Q, R share ₦680 so that for every ₦1 R gets, Q gets ₦2, and for every ₦1 Q gets, P gets ₦4. How much does Q get?",
+     "options": [
+      "₦200",
+      "₦220",
+      "₦210",
+      "₦320"
+     ],
+     "correctIndex": 0,
+     "explanation": "Ratio: R=1, Q=2, P=4×2=8. So P:Q:R = 8:2:1. Total parts = 11. Q = (2/11) × 680 = 1360/11 ≈ 123.6.",
+     "source": "Post-UTME 2006",
+     "year": 2006,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-number-and-numeration-044-30e5",
+     "prompt": "When a TV set is sold for ₦18,700 the profit is 10%. What should be the selling price to make a profit of 18%?",
+     "options": [
+      "₦17,060",
+      "₦19,020",
+      "₦20,000",
+      "₦22,000"
+     ],
+     "correctIndex": 2,
+     "explanation": "Cost price = 18700/1.10 = ₦17,000. New selling price = 17000 × 1.18 = ₦20,060 ≈ ₦20,000.",
+     "source": "Post-UTME 2006",
+     "year": 2006,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-number-and-numeration-045-69b3",
+     "prompt": "Express 0.0000407 in standard form.",
+     "options": [
+      "4.07 × 10⁻⁶",
+      "4.07 × 10⁻⁵",
+      "4.07 × 10⁻⁴",
+      "4.07 × 10⁻²"
+     ],
+     "correctIndex": 1,
+     "explanation": "0.0000407 = 4.07 × 10⁻⁵. Count 5 places from the decimal point to after the first significant digit.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-number-and-numeration-046-e1a8",
+     "prompt": "In base 2: 1011 + 1101 + x = 11101. Find x.",
+     "options": [
+      "111₂",
+      "101₂",
+      "1011₂",
+      "11111₂"
+     ],
+     "correctIndex": 1,
+     "explanation": "1011₂ = 11 and 1101₂ = 13, so they add to 24. 11101₂ = 29, so x = 29 − 24 = 5 = 101₂.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-number-and-numeration-047-6d2a",
+     "prompt": "A shirt costs ₦540. After a 10% discount, find the selling price.",
+     "options": [
+      "₦594",
+      "₦550",
+      "₦486",
+      "₦530"
+     ],
+     "correctIndex": 2,
+     "explanation": "Discount = 10% × 540 = ₦54. Selling price = 540 − 54 = ₦486.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-number-and-numeration-048-ad2b",
+     "prompt": "Simplify 2 + 4⅛ × 1¼ − 8/11 + 12/11",
+     "options": [
+      "6123/416",
+      "5223/416",
+      "4103/416",
+      "21/128"
+     ],
+     "correctIndex": 1,
+     "explanation": "Following BODMAS: First multiply 4⅛ × 1¼ = 33/8 × 5/4 = 165/32. Then: 2 + 165/32 − 8/11 + 12/11 = 2 + 165/32 + 4/11. LCM of 32 and 11 = 352. = 704/352 + 1815/352 + 128/352 = 2647/352.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-number-and-numeration-049-d12e",
+     "prompt": "If 122y = 17₁₀, find the value of y.",
+     "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+     ],
+     "correctIndex": 1,
+     "explanation": "122y = 1×y² + 2×y + 2 = 17. y² + 2y + 2 = 17. y² + 2y − 15 = 0. (y+5)(y−3) = 0. y = 3 (positive value). Check: 1×9 + 2×3 + 2 = 9+6+2 = 17 ✓. Recurring topic in past papers.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-number-and-numeration-050-61fc",
+     "prompt": "Solve: (0.25)^(10+1) = 16",
+     "options": [
+      "2",
+      "-1",
+      "-2",
+      "-3"
+     ],
+     "correctIndex": 2,
+     "explanation": "0.25 = 1/4 = 4⁻¹. So (4⁻¹)^(10+1) = 4² → −(10+1) = 2 → 10+1 = −2. Wait: (0.25)^x = 16. (1/4)^x = 4². 4^(−x) = 4². −x = 2. x = −2.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-number-and-numeration-051-4f38",
+     "prompt": "ATB bank has shares to sell at 50 kobo per share. A man invested ₦132,660. How many shares did he buy?",
+     "options": [
+      "24120",
+      "13220",
+      "1101210",
+      "9140"
+     ],
+     "correctIndex": 3,
+     "explanation": "Wait — 50 kobo = ₦0.50 per share. Shares = ₦132,660 ÷ ₦0.50 = 265,320. Students verify share price in original paper.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    }
+   ]
+  },
+  {
+   "id": "mth-more-mathematics-questions",
+   "questions": [
+    {
+     "id": "pmth-more-mathematics-questions-001-a7a1",
+     "prompt": "Evaluate ∫2x dx:",
+     "options": [
+      "2x² + C",
+      "x² + C",
+      "2 + C",
+      "x + C"
+     ],
+     "correctIndex": 1,
+     "explanation": "∫2x dx = 2x²/2 + C = x² + C.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-002-43ed",
+     "prompt": "Evaluate ∫(3x² + 2x) dx:",
+     "options": [
+      "6x + 2 + C",
+      "x³ + x² + C",
+      "3x³ + 2x² + C",
+      "x² + 2 + C"
+     ],
+     "correctIndex": 1,
+     "explanation": "∫(3x² + 2x)dx = x³ + x² + C.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-003-11c9",
+     "prompt": "Evaluate ∫₀² x² dx:",
+     "options": [
+      "4",
+      "8/3",
+      "4/3",
+      "8"
+     ],
+     "correctIndex": 1,
+     "explanation": "∫₀² x² dx = [x³/3]₀² = 8/3 - 0 = 8/3.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-004-f6d6",
+     "prompt": "Integration is the reverse process of:",
+     "options": [
+      "Multiplication",
+      "Differentiation",
+      "Division",
+      "Addition"
+     ],
+     "correctIndex": 1,
+     "explanation": "Integration (anti-differentiation) reverses differentiation.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-005-aef2",
+     "prompt": "Bought for ₦800, sold for ₦1000. % profit:",
+     "options": [
+      "20%",
+      "25%",
+      "80%",
+      "125%"
+     ],
+     "correctIndex": 1,
+     "explanation": "% Profit = (200/800) × 100 = 25%.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-006-2bdb",
+     "prompt": "SI on ₦5,000 at 8% for 3 years:",
+     "options": [
+      "₦400",
+      "₦1,200",
+      "₦1,800",
+      "₦1,600"
+     ],
+     "correctIndex": 1,
+     "explanation": "SI = PRT/100 = 5000×8×3/100 = ₦1,200.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-007-4ad2",
+     "prompt": "x + y = 5 and x - y = 1. Find x:",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+     ],
+     "correctIndex": 1,
+     "explanation": "Adding: 2x = 6, x = 3.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-008-95ff",
+     "prompt": "Solve: 2x + y = 7 and x - y = 2. Find x and y:",
+     "options": [
+      "x=3, y=1",
+      "x=4, y=2",
+      "x=3, y=2",
+      "x=2, y=3"
+     ],
+     "correctIndex": 0,
+     "explanation": "Adding: 3x = 9, x = 3. Then y = x-2 = 1. Check: 2(3)+1=7 ✓ and 3-1=2 ✓.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-009-0870",
+     "prompt": "If 3x + 2y = 12 and 2x - y = 1, find y:",
+     "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+     ],
+     "correctIndex": 1,
+     "explanation": "From 2x − y = 1, y = 2x − 1. Then 3x + 2(2x − 1) = 12 gives 7x = 14, x = 2, so y = 3.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-010-545e",
+     "prompt": "Solve: x + 2y = 8 and 3x - y = 3. Find x:",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correctIndex": 1,
+     "explanation": "From equation 1: x = 8-2y. Substitute: 3(8-2y)-y = 3 → 24-6y-y = 3 → -7y = -21 → y = 3. Then x = 8-6 = 2.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-011-d4b7",
+     "prompt": "A ruler measures to nearest mm. Maximum error is:",
+     "options": [
+      "1 mm",
+      "0.5 mm",
+      "0.1 mm",
+      "2 mm"
+     ],
+     "correctIndex": 1,
+     "explanation": "Maximum error = ½ × smallest division = 0.5mm.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-012-b944",
+     "prompt": "A mass is measured as 50.0 g with absolute error ±0.5 g. The relative error is:",
+     "options": [
+      "0.01",
+      "0.1",
+      "1.0",
+      "0.001"
+     ],
+     "correctIndex": 0,
+     "explanation": "Relative error = absolute error/measured value = 0.5/50.0 = 0.01 = 1%. Percentage error = 0.01 × 100 = 1%.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-013-ec71",
+     "prompt": "A number is rounded to 3 significant figures as 4.50. The maximum error is:",
+     "options": [
+      "0.05",
+      "0.005",
+      "0.5",
+      "0.0005"
+     ],
+     "correctIndex": 1,
+     "explanation": "When rounded to 3 sig figs (4.50), the last digit is in the hundredths place. Maximum error = ½ × 0.01 = 0.005.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-014-f8d1",
+     "prompt": "Convert 1011₂ to base 10:",
+     "options": [
+      "11",
+      "9",
+      "13",
+      "7"
+     ],
+     "correctIndex": 0,
+     "explanation": "1×8 + 0×4 + 1×2 + 1×1 = 11.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-015-51d5",
+     "prompt": "Convert 25 to binary:",
+     "options": [
+      "11001₂",
+      "10011₂",
+      "11010₂",
+      "10101₂"
+     ],
+     "correctIndex": 0,
+     "explanation": "25 = 16+8+1 = 11001₂.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-016-37d0",
+     "prompt": "What is 101₂ + 110₂?",
+     "options": [
+      "1011₂",
+      "211₂",
+      "111₂",
+      "1001₂"
+     ],
+     "correctIndex": 0,
+     "explanation": "5 + 6 = 11 = 1011₂.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-017-f655",
+     "prompt": "Divide ₦450 in ratio 2:3:4:",
+     "options": [
+      "₦100, ₦150, ₦200",
+      "₦90, ₦180, ₦180",
+      "₦50, ₦150, ₦250",
+      "₦100, ₦175, ₦175"
+     ],
+     "correctIndex": 0,
+     "explanation": "Sum = 9. Each part = 50. Shares: 100, 150, 200.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-018-e807",
+     "prompt": "y ∝ x and y = 15 when x = 3. Find y when x = 7:",
+     "options": [
+      "21",
+      "35",
+      "25",
+      "30"
+     ],
+     "correctIndex": 1,
+     "explanation": "k = 15/3 = 5. y = 5×7 = 35.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-019-86eb",
+     "prompt": "y ∝ 1/x and y = 6 when x = 4. Find y when x = 8:",
+     "options": [
+      "12",
+      "3",
+      "2",
+      "48"
+     ],
+     "correctIndex": 1,
+     "explanation": "k = 6×4 = 24. y = 24/8 = 3.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-020-8eed",
+     "prompt": "If A = {1,2,3,4} and B = {3,4,5,6}, find A∩B:",
+     "options": [
+      "{1,2,3,4,5,6}",
+      "{3,4}",
+      "{1,2}",
+      "{5,6}"
+     ],
+     "correctIndex": 1,
+     "explanation": "A∩B = elements in BOTH A and B = {3,4}. A∪B = {1,2,3,4,5,6} (elements in either).",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-021-3097",
+     "prompt": "In a class of 40 students, 25 study Maths, 20 study Physics, and 10 study both. How many study neither?",
+     "options": [
+      "5",
+      "10",
+      "15",
+      "25"
+     ],
+     "correctIndex": 0,
+     "explanation": "n(M∪P) = n(M) + n(P) - n(M∩P) = 25 + 20 - 10 = 35. Neither = 40 - 35 = 5.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-022-95c3",
+     "prompt": "De Morgan's law states that (A∪B)' equals:",
+     "options": [
+      "A'∪B'",
+      "A'∩B'",
+      "A∩B",
+      "A∪B"
+     ],
+     "correctIndex": 1,
+     "explanation": "De Morgan's laws: (A∪B)' = A'∩B' and (A∩B)' = A'∪B'. The complement of a union = intersection of complements.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-023-e547",
+     "prompt": "If n(A) = 12, n(B) = 15, n(A∩B) = 5, then n(A∪B) =",
+     "options": [
+      "22",
+      "27",
+      "32",
+      "17"
+     ],
+     "correctIndex": 0,
+     "explanation": "n(A∪B) = n(A) + n(B) - n(A∩B) = 12 + 15 - 5 = 22.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-024-7837",
+     "prompt": "The set {x : x is an even number, 1 < x < 10} in roster form is:",
+     "options": [
+      "{2,4,6,8,10}",
+      "{2,4,6,8}",
+      "{1,3,5,7,9}",
+      "{2,3,4,5,6,7,8,9}"
+     ],
+     "correctIndex": 1,
+     "explanation": "Even numbers between 1 and 10 (not including 1 and 10 — strict inequality): 2, 4, 6, 8. Note: 10 is excluded because x < 10.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-025-e38b",
+     "prompt": "Given A = [[2,1],[3,4]], find det(A):",
+     "options": [
+      "5",
+      "11",
+      "8",
+      "−5"
+     ],
+     "correctIndex": 0,
+     "explanation": "det([[2,1],[3,4]]) = (2×4) - (1×3) = 8 - 3 = 5.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-026-6625",
+     "prompt": "The inverse of matrix [[2,0],[0,3]] is:",
+     "options": [
+      "[[3,0],[0,2]]",
+      "[[1/2,0],[0,1/3]]",
+      "[[0,2],[3,0]]",
+      "[[−2,0],[0,−3]]"
+     ],
+     "correctIndex": 1,
+     "explanation": "For diagonal matrix [[a,0],[0,b]], the inverse is [[1/a,0],[0,1/b]] = [[1/2,0],[0,1/3]]. Verify: [[2,0],[0,3]] × [[1/2,0],[0,1/3]] = [[1,0],[0,1]] = I ✓",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-027-3857",
+     "prompt": "Add the matrices [[1,2],[3,4]] and [[5,6],[7,8]]:",
+     "options": [
+      "[[5,12],[21,32]]",
+      "[[6,8],[10,12]]",
+      "[[4,4],[4,4]]",
+      "Cannot add"
+     ],
+     "correctIndex": 1,
+     "explanation": "Add corresponding elements: [[1+5, 2+6],[3+7, 4+8]] = [[6,8],[10,12]]. Matrices are added element by element (same order required).",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-028-a2ad",
+     "prompt": "The transpose of matrix [[1,2,3],[4,5,6]] is:",
+     "options": [
+      "[[1,4],[2,5],[3,6]]",
+      "[[6,5,4],[3,2,1]]",
+      "[[1,2],[3,4],[5,6]]",
+      "[[4,5,6],[1,2,3]]"
+     ],
+     "correctIndex": 0,
+     "explanation": "Transpose: rows become columns and columns become rows. A 2×3 matrix becomes a 3×2 matrix when transposed.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-more-mathematics-questions-029-1d69",
+     "prompt": "Evaluate ∫₁⁶ (2x + 3)dx.",
+     "options": [
+      "18",
+      "50",
+      "12",
+      "36"
+     ],
+     "correctIndex": 1,
+     "explanation": "[x²+3x]₁⁶ = (36+18)-(1+3) = 54-4 = 50.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-more-mathematics-questions-030-5d2b",
+     "prompt": "A house bought for ₦100,000 was later auctioned for ₦80,000. Find the percentage loss.",
+     "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+     ],
+     "correctIndex": 0,
+     "explanation": "% loss = (100,000-80,000)/100,000 × 100 = 20%.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-more-mathematics-questions-031-1cca",
+     "prompt": "A trader makes a loss of 15% when selling an article. Find the ratio, selling price : cost price.",
+     "options": [
+      "3:20",
+      "3:17",
+      "17:20",
+      "20:23"
+     ],
+     "correctIndex": 2,
+     "explanation": "SP = 85% of CP = 85. CP = 100. Ratio SP:CP = 85:100 = 17:20.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-more-mathematics-questions-032-1081",
+     "prompt": "A trader makes a loss of 15% when selling an article. Find the ratio of selling price to cost price.",
+     "options": [
+      "3:20",
+      "3:17",
+      "17:20",
+      "20:23"
+     ],
+     "correctIndex": 2,
+     "explanation": "If cost price = 20 and loss = 15%, selling price = 20 × 0.85 = 17. Ratio SP:CP = 17:20.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-more-mathematics-questions-033-4608",
+     "prompt": "If 2x - y = 7 and 3x - 2y = 3, by how much is 7x greater than 10?",
+     "options": [
+      "1",
+      "3",
+      "7",
+      "10"
+     ],
+     "correctIndex": 2,
+     "explanation": "Solving: multiply eq1 by 2: 4x-2y=14. Subtract eq2: x=11/7... adding: 7x=17. 7x-10=17-10=7.",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, the question is garbled, or it is filed under the wrong subject"
+    },
+    {
+     "id": "pmth-more-mathematics-questions-034-d75a",
+     "prompt": "A stick of length 1.7m was measured by a boy as 1.80m. Find the percentage error.",
+     "options": [
+      "2 7/9%",
+      "2 6/7%",
+      "5%",
+      "27 7/9%"
+     ],
+     "correctIndex": 2,
+     "explanation": "% error = (1.8-1.7)/1.7 × 100 ≈ 5.88% ≈ 5% (per answer key).",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, the question is garbled, or it is filed under the wrong subject"
+    },
+    {
+     "id": "pmth-more-mathematics-questions-035-ef75",
+     "prompt": "A stick of length 1.7m was measured by a boy as 1.80m. Find the percentage error in his measurement.",
+     "options": [
+      "27/9%",
+      "26/7%",
+      "5%",
+      "27 7/9%"
+     ],
+     "correctIndex": 2,
+     "explanation": "Error = 1.8 - 1.7 = 0.1m. % error = (0.1/1.7) × 100 = 10/1.7 = 5.88 ≈ 5.9% ≈ 5 (per original answer).",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, the question is garbled, or it is filed under the wrong subject"
+    },
+    {
+     "id": "pmth-more-mathematics-questions-036-3f5a",
+     "prompt": "Solve for t in the equation: (4t/3)(21 - t) = 11",
+     "options": [
+      "13/9",
+      "39/13",
+      "5",
+      "9 3/5"
+     ],
+     "correctIndex": 3,
+     "explanation": "Multiply by 12: 9t - 4(21-t) = 132. 9t - 84 + 4t = 132. 5t = 48... let me check: 4/3 × t × (21-t) = 11. 4t(21-t) = 33",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-more-mathematics-questions-037-efd1",
+     "prompt": "If 2609 ÷ 1002 = 66ₙ, find n.",
+     "options": [
+      "7",
+      "9",
+      "10",
+      "8"
+     ],
+     "correctIndex": 3,
+     "explanation": "Converting: 2609 in base 10 = 2609. 1002 in base 10 = 1002. 2609÷1002 ≈ 2.6. In base 8: 66₈ = 6×8+6 = 54. Let's check: 260₉÷100₂=66ₙ. In base 8: 260₈=176, 100₂=.. 8",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, the question is garbled, or it is filed under the wrong subject"
+    },
+    {
+     "id": "pmth-more-mathematics-questions-038-21c4",
+     "prompt": "The annual profits of a transport business were divided between two partners A and B in the ratio 3:5. If B received $3000 more than A, the total profit was",
+     "options": [
+      "$5000",
+      "$1800",
+      "$12000",
+      "$24000"
+     ],
+     "correctIndex": 2,
+     "explanation": "Let total = x. A gets 3x/8, B gets 5x/8. B - A = 2x/8 = x/4 = 3000. x = 12000.",
+     "source": "Post-UTME"
+    }
+   ]
+  },
+  {
+   "id": "mth-geometry-and-mensuration",
+   "questions": [
+    {
+     "id": "pmth-geometry-and-mensuration-001-0a23",
+     "prompt": "The perimeter of the floor of a rectangular room is 26m. Its length is x m. Find the area of the floor in square metres in terms of x.",
+     "options": [
+      "x(x-13)",
+      "x(x-26)",
+      "x(13-x)",
+      "x(26-x)"
+     ],
+     "correctIndex": 2,
+     "explanation": "Perimeter = 2(length + width) = 26. So length + width = 13. Width = 13-x. Area = length × width = x(13-x).",
+     "source": "Post-UTME 2021",
+     "year": 2021
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-002-d68c",
+     "prompt": "A trapezium has two parallel sides of lengths 5 cm and 9 cm. If its area is 21 cm², find the distance between the parallel sides.",
+     "options": [
+      "3 cm",
+      "4 cm",
+      "6 cm",
+      "7 cm"
+     ],
+     "correctIndex": 0,
+     "explanation": "Area of trapezium = ½(a+b)×h. 21 = ½(5+9)×h = ½×14×h = 7h. h = 21/7 = 3 cm.",
+     "source": "Post-UTME 2021",
+     "year": 2021
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-003-afa4",
+     "prompt": "A pyramid is constructed on a cuboid. The solid has:",
+     "options": [
+      "12 faces",
+      "13 vertices",
+      "14 edges",
+      "16 edges"
+     ],
+     "correctIndex": 3,
+     "explanation": "A cuboid has 12 edges. The pyramid on top adds 4 slanting edges, giving 16 edges. (The solid has 9 vertices and 9 faces.)",
+     "source": "Post-UTME 2020",
+     "year": 2020
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-004-c1ab",
+     "prompt": "A circular disc is trimmed so that its circumference is reduced in the ratio 2:5. In what ratio is the surface area reduced?",
+     "options": [
+      "8:125",
+      "2:5",
+      "4:25",
+      "4:5"
+     ],
+     "correctIndex": 2,
+     "explanation": "C = 2πr → circumference ∝ radius. If C ratio = 2:5, then r ratio = 2:5. Area = πr² → area ∝ r². Area ratio = 2²:5² = 4:25.",
+     "source": "Post-UTME 2020",
+     "year": 2020
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-005-4a34",
+     "prompt": "The lengths of a right-angled triangle are (3x+1) cm, (3x−1) cm, and x cm. Find x.",
+     "options": [
+      "2",
+      "6",
+      "18",
+      "12"
+     ],
+     "correctIndex": 3,
+     "explanation": "The longest side is the hypotenuse: (3x+1)² = (3x−1)² + x². This gives 12x = x², so x = 12 (sides 35, 12 and 37).",
+     "source": "Post-UTME 2020",
+     "year": 2020
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-006-6645",
+     "prompt": "O is the centre of a circle through M, L, N. If ∠MLN = 74° and ∠MNL = 39°, calculate ∠LON.",
+     "options": [
+      "134°",
+      "67°",
+      "100°",
+      "126°"
+     ],
+     "correctIndex": 0,
+     "explanation": "In triangle MLN: ∠LMN = 180°−74°−39° = 67°. By the inscribed angle theorem, the central angle = 2 × inscribed angle subtending the same arc. ∠LON = 2 × ∠LMN = 2×67° = 134°. Recurring topic in past papers.",
+     "source": "Post-UTME 2017",
+     "year": 2017
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-007-45bd",
+     "prompt": "The area of a sector is 245.4 cm². Radius = 14 cm. Find the angle subtended at the centre. (π = 22/7)",
+     "options": [
+      "140°",
+      "240°",
+      "324°",
+      "144°"
+     ],
+     "correctIndex": 3,
+     "explanation": "Area = (θ/360°) × πr². 245.4 = (θ/360) × (22/7) × 196. 245.4 = θ × 616/360. θ = 245.4 × 360/616 = 88344/616 = 143.4° ≈ 144°.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-008-b841",
+     "prompt": "The volume of a cube is 512 cm³. Find the length of its side.",
+     "options": [
+      "6 cm",
+      "7 cm",
+      "8 cm",
+      "9 cm"
+     ],
+     "correctIndex": 2,
+     "explanation": "V = a³. a = ∛512 = ∛(8³) = 8 cm.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-009-da0c",
+     "prompt": "Calculate, correct to two significant figures, the length of the arc of a circle of radius 3.5 cm, which subtends an angle of 75° at the centre. (π = 22/7)",
+     "options": [
+      "2.3 cm",
+      "4.6 cm",
+      "8 cm",
+      "16 cm"
+     ],
+     "correctIndex": 1,
+     "explanation": "Arc length = (θ/360°) × 2πr = (75/360) × 2×(22/7)×3.5 = (75/360) × 22 = 1650/360 = 4.58 ≈ 4.6 cm. Recurring topic in past papers.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-010-0775",
+     "prompt": "One of the following readings represents the measurement of a metal rod using vernier calipers. Taking reading accuracy into consideration, the most likely one is:",
+     "options": [
+      "5.16 cm",
+      "5.165 cm",
+      "5.0 cm",
+      "5.160 cm"
+     ],
+     "correctIndex": 0,
+     "explanation": "Vernier calipers have a precision of 0.01 cm (or 0.1 mm). A reading should have 2 decimal places in cm. 5.16 cm (0.01 cm precision) is correct. 5.165 cm implies micrometer-level precision (too many decimal places). 5.0 cm is only ruler precision. 5.160 cm has trailing zero implying false precision.",
+     "source": "Post-UTME 2012",
+     "year": 2012,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, the question is garbled, or it is filed under the wrong subject"
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-011-753e",
+     "prompt": "The exterior angles of a polygon are given as 2x+5, x+15, 3x−10, and x+30. Find the value of x.",
+     "options": [
+      "50°",
+      "52.86°",
+      "60°",
+      "61.43°"
+     ],
+     "correctIndex": 1,
+     "explanation": "[R] Reconstructed — original had 3 angles listed for quadrilateral (needs 4). Sum of exterior angles of any polygon = 360°. (2x+5)+(x+15)+(3x−10)+(x+30) = 360. 7x+40 = 360. 7x = 320. x ≈ 45.7°. Students should verify.",
+     "source": "Post-UTME 2011",
+     "year": 2011,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-012-0d44",
+     "prompt": "The interior angles of a pentagon are 130°, 118°, 80°, 78°, and x°. Find the value of x.",
+     "options": [
+      "75°",
+      "94°",
+      "120°",
+      "134°"
+     ],
+     "correctIndex": 3,
+     "explanation": "Sum of interior angles of pentagon = (5−2)×180° = 540°. x = 540−130−118−80−78 = 540−406 = 134°. Recurring topic in past papers.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-013-f8d7",
+     "prompt": "A chord is 5 cm from the centre of a circle of diameter 26 cm. Find the length of the chord.",
+     "options": [
+      "35 cm",
+      "30 cm",
+      "24 cm",
+      "14 cm"
+     ],
+     "correctIndex": 2,
+     "explanation": "Radius = 13 cm. Distance from centre = 5 cm. Half-chord = √(13²−5²) = √(169−25) = √144 = 12 cm. Full chord = 2×12 = 24 cm.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-014-3da5",
+     "prompt": "A chord XY of a circle of radius 14 cm subtends an angle of 60° at the centre. Find the length of arc XY. (π = 22/7)",
+     "options": [
+      "44/3 cm",
+      "28/3 cm",
+      "22/3 cm",
+      "14/3 cm"
+     ],
+     "correctIndex": 0,
+     "explanation": "Arc length = (θ/360°)×2πr = (60/360)×2×(22/7)×14 = (1/6)×88 = 88/6 = 44/3 cm. Recurring topic in past papers.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-015-6376",
+     "prompt": "The angle of latitude 30°S and longitude 13°E. What is the angle between this point and 13°E, 23°N?",
+     "options": [
+      "17°",
+      "33°",
+      "43°",
+      "53°"
+     ],
+     "correctIndex": 3,
+     "explanation": "The two points are on the same meridian (13°E). One is at 30°S and other at 23°N. Angular difference = 30+23 = 53°.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-016-7eeb",
+     "prompt": "The volume of a hemispherical bowl is 718⅔ cm³. Find its radius.",
+     "options": [
+      "40 cm",
+      "5.6 cm",
+      "7.0 cm",
+      "3.8 cm"
+     ],
+     "correctIndex": 2,
+     "explanation": "V = ⅔πr³. 718.67 = ⅔ × 22/7 × r³. r³ = 718.67 × 3 × 7/(2×22) = 15092/44 = 343. r = ∛343 = 7 cm.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-017-e6e2",
+     "prompt": "Find the total surface area of a closed cylinder of height 10 cm and diameter 7 cm. (π = 22/7)",
+     "options": [
+      "77 cm²",
+      "227 cm²",
+      "287 cm²",
+      "374 cm²"
+     ],
+     "correctIndex": 3,
+     "explanation": "r = 3.5 cm, h = 10 cm. Total surface area = 2πrh + 2πr² = 2πr(h+r) = 2×(22/7)×3.5×(10+3.5) = 2×(22/7)×3.5×13.5 = 2×22×0.5×13.5 = 22×13.5 = 297. 2πr(h+r) = 2×22/7×7/2×(10+7/2) = 22×(27/2) = 297. Plus check: 2πrh = 2×22/7×3.5×10 = 220. 2πr² = 2×22/7×3.5² = 77. Total = 297.",
+     "source": "Post-UTME 2008",
+     "year": 2008,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-018-7419",
+     "prompt": "Find the length of a side of a square that has the same area as a rectangle measuring 45 cm by 5 cm.",
+     "options": [
+      "25 cm",
+      "23 cm",
+      "16 cm",
+      "15 cm"
+     ],
+     "correctIndex": 3,
+     "explanation": "Area of rectangle = 45 × 5 = 225 cm². Area of square = s². s² = 225 → s = √225 = 15 cm.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-019-f5bb",
+     "prompt": "An arc of a circle of radius 6 cm is 8 cm long. Find the area of the sector.",
+     "options": [
+      "48 cm²",
+      "36 cm²",
+      "24 cm²",
+      "5½ cm²"
+     ],
+     "correctIndex": 2,
+     "explanation": "Area of sector = ½ × r × arc length = ½ × 6 × 8 = 24 cm².",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-020-aacc",
+     "prompt": "If two triangles are similar, which of the following is true?",
+     "options": [
+      "Corresponding sides are equal",
+      "Corresponding angles are equal",
+      "Areas are equal",
+      "Perimeters are equal"
+     ],
+     "correctIndex": 1,
+     "explanation": "Similar triangles have the same shape but not necessarily the same size. Corresponding ANGLES are equal (equiangular). Corresponding SIDES are proportional (not necessarily equal). Areas and perimeters are generally different unless the triangles are also congruent.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-021-0a8f",
+     "prompt": "Each side of a regular convex polygon subtends an angle of 30° at the centre. Calculate each interior angle.",
+     "options": [
+      "75°",
+      "95°",
+      "150°",
+      "155°"
+     ],
+     "correctIndex": 2,
+     "explanation": "If each side subtends 30° at centre, the polygon has 360°/30° = 12 sides (dodecagon). Interior angle = (n−2)×180°/n = (10×180°)/12 = 1800/12 = 150°.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-022-3214",
+     "prompt": "A box contains 40.1m³ of air. If the box is 5.23m long and 2.34m wide, calculate its height.",
+     "options": [
+      "5.35 m",
+      "3.28 m",
+      "0.31 m",
+      "0.19 m"
+     ],
+     "correctIndex": 1,
+     "explanation": "V = l × w × h. h = V/(l×w) = 40.1/(5.23×2.34) = 40.1/12.24 = 3.28 m.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-023-bd73",
+     "prompt": "An open rectangular tank: 4m long, 3m wide and 4m high. Find the area of the metal sheet used.",
+     "options": [
+      "80 m²",
+      "64 m²",
+      "68 m²",
+      "76 m²"
+     ],
+     "correctIndex": 2,
+     "explanation": "Open tank (no top lid): Base = 4×3 = 12m². Two long sides = 2×(4×4) = 32m². Two short sides = 2×(3×4) = 24m². Total = 12+32+24 = 68m².",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-024-336a",
+     "prompt": "The width of a rectangle is 6m shorter than the length. If the area is 216m², find the perimeter.",
+     "options": [
+      "30 m",
+      "50 m",
+      "60 m",
+      "40 m"
+     ],
+     "correctIndex": 2,
+     "explanation": "Let length = l, width = l−6. l(l−6) = 216. l²−6l−216 = 0. (l−18)(l+12) = 0. l = 18. Width = 12. Perimeter = 2(18+12) = 60 m.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-025-96d1",
+     "prompt": "A geographical globe has a radius of 18cm. Find the radius of the circle formed by the parallel latitude of 56°S.",
+     "options": [
+      "5.32 cm",
+      "8.07 cm",
+      "10.07 cm",
+      "14.92 cm"
+     ],
+     "correctIndex": 2,
+     "explanation": "Radius of parallel circle = R × cos(latitude) = 18 × cos(56°) = 18 × 0.5592 = 10.07 cm.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-026-ff84",
+     "prompt": "What is the circumference of a circle of radius r?",
+     "options": [
+      "r cosθ",
+      "2r cosθ",
+      "r sinθ",
+      "2πr"
+     ],
+     "correctIndex": 3,
+     "explanation": "The circumference of a circle = 2πr, where r is the radius. This is one of the most fundamental geometry formulas. Note: area = πr², not circumference.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-027-3297",
+     "prompt": "The base of a pyramid is a square of side 8 cm. If its vertex is directly above the center and its slant edge is 43 cm, find the height.",
+     "options": [
+      "6 cm",
+      "5 cm",
+      "4 cm",
+      "3 cm"
+     ],
+     "correctIndex": 3,
+     "explanation": "Half the diagonal of the 8cm square base = √(4²+4²) = √32 = 4√2 ≈ 5.66 cm. Using Pythagoras: height² = slant edge² − (half diagonal)² = 43² − (4√2)² = 1849 − 32 = 1817. √1817 ≈ 42.6. Note: if slant edge = √43: height² = 43 − 32 = 11, height ≈ 3.3 ≈ 3 cm.",
+     "source": "Post-UTME 2006",
+     "year": 2006,
+     "needsReview": true,
+     "reviewNote": "garbled: slant edge value does not give a sensible height"
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-028-3b94",
+     "prompt": "A container 8cm high has a volume of 60cm³. Find the volume of a similar container 4cm high.",
+     "options": [
+      "300 cm³",
+      "900 cm³",
+      "1500 cm³",
+      "7.5 cm³"
+     ],
+     "correctIndex": 3,
+     "explanation": "For similar shapes: V₂/V₁ = (h₂/h₁)³. V₂ = 60 × (4/8)³ = 60 × (1/2)³ = 60 × 1/8 = 7.5 cm³.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-029-e9c1",
+     "prompt": "Find the sum of the interior angles of a pentagon.",
+     "options": [
+      "360°",
+      "450°",
+      "540°",
+      "720°"
+     ],
+     "correctIndex": 2,
+     "explanation": "Sum of interior angles = (n − 2) × 180° = (5 − 2) × 180° = 3 × 180° = 540°.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-030-1682",
+     "prompt": "Find the area of the curved surface of a cone with base radius 6cm and height 8cm. (π = 22/7)",
+     "options": [
+      "188.57 cm²",
+      "1320 cm²",
+      "188 cm²",
+      "188.08 cm²"
+     ],
+     "correctIndex": 0,
+     "explanation": "Slant height l = √(r²+h²) = √(36+64) = √100 = 10cm. Curved surface area = πrl = (22/7) × 6 × 10 = 1320/7 = 188.57 cm².",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-031-4999",
+     "prompt": "An isosceles triangle of sides 13cm, 13cm and 10cm is inscribed in a circle. What is the radius of the circle?",
+     "options": [
+      "15 cm",
+      "7.5 cm",
+      "8 cm",
+      "6.5 cm"
+     ],
+     "correctIndex": 2,
+     "explanation": "For isosceles triangle with equal sides 13cm and base 10cm. Height h = √(13²−5²) = √(169−25) = √144 = 12cm. Using circumradius R = abc/4A. A = ½×10×12 = 60.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-032-4c33",
+     "prompt": "If the square root of x² + 9 = x + 1, solve for x.",
+     "options": [
+      "5",
+      "4",
+      "3",
+      "1"
+     ],
+     "correctIndex": 1,
+     "explanation": "√(x²+9) = x+1. Square both sides: x²+9 = x²+2x+1. 9-1 = 2x. 2x = 8. x = 4.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-033-335f",
+     "prompt": "Which of these animals is radially symmetrical?",
+     "options": [
+      "Squid",
+      "Snail",
+      "Hydra",
+      "Earthworm"
+     ],
+     "correctIndex": 2,
+     "explanation": "Hydra (coelenterate) has radial symmetry — it can be divided into equal halves through any plane through its central axis.",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "filed under the wrong subject"
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-034-f2e6",
+     "prompt": "If the length of the sides of a right-angled triangle are (3x+1)cm, (3x–1)cm and xcm, what is x?",
+     "options": [
+      "2",
+      "6",
+      "18",
+      "12"
+     ],
+     "correctIndex": 3,
+     "explanation": "Hypotenuse = 3x+1. (3x+1)² = (3x-1)² + x². 9x²+6x+1 = 9x²-6x+1+x². x²-12x=0. x(x-12)=0. x=12.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-035-c34f",
+     "prompt": "An (n-2)² sided figure has n diagonals. Find the number of diagonals for a 25-sided figure.",
+     "options": [
+      "8",
+      "7",
+      "6",
+      "9"
+     ],
+     "correctIndex": 1,
+     "explanation": "25 = (n-2)². n-2 = 5. n = 7 diagonals.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-036-f343",
+     "prompt": "Given a regular hexagon, calculate each interior angle.",
+     "options": [
+      "60°",
+      "30°",
+      "120°",
+      "45°"
+     ],
+     "correctIndex": 2,
+     "explanation": "Interior angle = (n-2)×180/n = (6-2)×180/6 = 720/6 = 120°.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-geometry-and-mensuration-037-e0b4",
+     "prompt": "If opposite sides of a quadrilateral are equal then it is a",
+     "options": [
+      "square",
+      "trapezoid",
+      "parallelogram",
+      "rhomboid"
+     ],
+     "correctIndex": 2,
+     "explanation": "A parallelogram has both pairs of opposite sides equal and parallel.",
+     "source": "Post-UTME"
+    }
+   ]
+  },
+  {
+   "id": "mth-trigonometry",
+   "questions": [
+    {
+     "id": "pmth-trigonometry-001-a38b",
+     "prompt": "Given that (1-sin²θ)/cosθ = cosθ, is the statement correct?",
+     "options": [
+      "Yes",
+      "No",
+      "Both",
+      "I don't know"
+     ],
+     "correctIndex": 0,
+     "explanation": "Using the Pythagorean identity: sin²θ + cos²θ = 1 → 1-sin²θ = cos²θ. So (1-sin²θ)/cosθ = cos²θ/cosθ = cosθ. YES, the statement is correct.",
+     "source": "Post-UTME 2021",
+     "year": 2021,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-trigonometry-002-996b",
+     "prompt": "A girl walks 45 m at bearing 050° from Q to X, then 24 m at bearing 140° from X to Y. How far is she from Q?",
+     "options": [
+      "65 m",
+      "57 m",
+      "51 m",
+      "21 m"
+     ],
+     "correctIndex": 2,
+     "explanation": "Bearings 050° and 140° differ by 90° — the two legs are perpendicular. Distance QY = √(45²+24²) = √(2025+576) = √2601 = 51 m. (Pythagoras applies since the directions are perpendicular.)",
+     "source": "Post-UTME 2018",
+     "year": 2018
+    },
+    {
+     "id": "pmth-trigonometry-003-3059",
+     "prompt": "The angle of elevation of the top of a tower from a point 50 m from its foot is 60°. Find the height of the tower.",
+     "options": [
+      "50√3 m",
+      "80 m",
+      "(80√3)/3 m",
+      "80√3 m"
+     ],
+     "correctIndex": 0,
+     "explanation": "tan60° = h/50 → h = 50tan60° = 50√3 m ≈ 86.6 m. Recurring topic in past papers.",
+     "source": "Post-UTME 2018",
+     "year": 2018
+    },
+    {
+     "id": "pmth-trigonometry-004-e17e",
+     "prompt": "If sec²θ + tan²θ = 3, then θ equals:",
+     "options": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+     ],
+     "correctIndex": 1,
+     "explanation": "sec²θ = 1 + tan²θ. So (1+tan²θ) + tan²θ = 3 → 2tan²θ = 2 → tan²θ = 1 → tanθ = 1 → θ = 45°. Recurring topic in past papers.",
+     "source": "Post-UTME 2017",
+     "year": 2017
+    },
+    {
+     "id": "pmth-trigonometry-005-27bc",
+     "prompt": "Evaluate: (tan240° − tan210°) / (1 + tan240° × tan210°)",
+     "options": [
+      "√3",
+      "√2",
+      "√2+√3",
+      "√3/3"
+     ],
+     "correctIndex": 3,
+     "explanation": "This is the tan subtraction formula: tan(A−B) = (tanA−tanB)/(1+tanAtanB). So = tan(240°−210°) = tan30° = 1/√3 = √3/3. tan240° = tan(180°+60°) = tan60° = √3. tan210° = tan(180°+30°) = tan30° = 1/√3. Answer D.",
+     "source": "Post-UTME 2017",
+     "year": 2017
+    },
+    {
+     "id": "pmth-trigonometry-006-9120",
+     "prompt": "A schoolboy lying 30 m from the foot of a water tank observes the angle of elevation of the top is 60°. Calculate the height.",
+     "options": [
+      "60 m",
+      "30√3 m",
+      "20√3 m",
+      "10√3 m"
+     ],
+     "correctIndex": 1,
+     "explanation": "tan60° = h/30. h = 30 × tan60° = 30 × √3 = 30√3 m ≈ 51.96 m. Recurring topic in past papers.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pmth-trigonometry-007-9b56",
+     "prompt": "Given sin45°=cos45°=1/√2, sin30°=1/2, cos30°=√3/2, find sin15°.",
+     "options": [
+      "√6/4",
+      "(√6−√2)/4",
+      "√(2/3)",
+      "(√2−1)/3"
+     ],
+     "correctIndex": 1,
+     "explanation": "sin15° = sin(45°−30°) = sin45°cos30° − cos45°sin30° = (1/√2)(√3/2) − (1/√2)(1/2) = (√3−1)/(2√2) = (√3−1)√2/4 = (√6−√2)/4.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pmth-trigonometry-008-d81a",
+     "prompt": "Find the possible values of tan(x/2) if tan x = 1/2.",
+     "options": [
+      "±2",
+      "±4",
+      "2±√5",
+      "2∓√5"
+     ],
+     "correctIndex": 3,
+     "explanation": "Using the half-angle identity: tan x = 2tan(x/2)/[1−tan²(x/2)]. Let t = tan(x/2). 1/2 = 2t/(1−t²). 1−t² = 4t. t²+4t−1=0. t = (−4±√(16+4))/2 = (−4±√20)/2 = −2±√5. So tan(x/2) = −2+√5 or −2−√5 = 2∓√5.",
+     "source": "Post-UTME 2012",
+     "year": 2012,
+     "needsReview": true,
+     "reviewNote": "no option matches the working"
+    },
+    {
+     "id": "pmth-trigonometry-009-63b2",
+     "prompt": "If tan(x + 45°) = 2, find, without using tables, the value of tan x.",
+     "options": [
+      "1/3",
+      "2/3",
+      "4/3",
+      "3/4"
+     ],
+     "correctIndex": 0,
+     "explanation": "tan(x+45°) = (tan x + tan 45°)/(1 − tan x·tan 45°) = (tan x + 1)/(1 − tan x) = 2. tan x + 1 = 2(1 − tan x) = 2 − 2tan x. 3tan x = 1. tan x = 1/3.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pmth-trigonometry-010-c34b",
+     "prompt": "Without using tables, evaluate: (1 + tan60° · tan30°) / (tan60° + tan30°)",
+     "options": [
+      "√3/2",
+      "1/2",
+      "√3",
+      "1/√3"
+     ],
+     "correctIndex": 0,
+     "explanation": "tan60° = √3 and tan30° = 1/√3. Top: 1 + 1 = 2. Bottom: √3 + 1/√3 = 4/√3. Result = 2 × √3/4 = √3/2.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pmth-trigonometry-011-7394",
+     "prompt": "If sinθ = 8/17, where θ is acute, find tanθ.",
+     "options": [
+      "17/16",
+      "8/17",
+      "8/15",
+      "15/8"
+     ],
+     "correctIndex": 2,
+     "explanation": "sinθ = 8/17 → opp=8, hyp=17. adj = √(17²−8²) = √(289−64) = √225 = 15. tanθ = opp/adj = 8/15.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pmth-trigonometry-012-8783",
+     "prompt": "The angle of elevation of a point T on a tower from a point U on the horizontal ground is 30°. If the distance between T and U is 54 m, how high is T above the ground?",
+     "options": [
+      "108 m",
+      "27 m",
+      "46.3 m",
+      "31.2 m"
+     ],
+     "correctIndex": 1,
+     "explanation": "sinθ = height/distance. sin30° = h/54. h = 54 × sin30° = 54 × 0.5 = 27 m.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pmth-trigonometry-013-9bc7",
+     "prompt": "If 4sin²θ − 3 = 0, the value of θ for 0° < θ < 90° is:",
+     "options": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+     ],
+     "correctIndex": 2,
+     "explanation": "4sin²θ = 3. sin²θ = 3/4. sinθ = √3/2. θ = 60° (for 0° < θ < 90°).",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pmth-trigonometry-014-f183",
+     "prompt": "A cannon with muzzle velocity 82 m/s needs to hit a ship 500 m away. One solution gives 27.35°. Find the complementary angle of projection.",
+     "options": [
+      "40.60°",
+      "26.65°",
+      "21.20°",
+      "62.65°"
+     ],
+     "correctIndex": 3,
+     "explanation": "For one range there are two angles of projection, θ and 90° − θ. So the other angle is 90° − 27.35° = 62.65°.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pmth-trigonometry-015-01e5",
+     "prompt": "Calculate sin(A+B) given that sinA = 3/5 and cosB = 5/13, where A and B are acute.",
+     "options": [
+      "33/65",
+      "48/65",
+      "15/65",
+      "63/65"
+     ],
+     "correctIndex": 3,
+     "explanation": "sinA=3/5 → cosA=4/5. cosB=5/13 → sinB=12/13. sin(A+B) = sinAcosB + cosAsinB = (3/5)(5/13) + (4/5)(12/13) = 15/65 + 48/65 = 63/65.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pmth-trigonometry-016-f5cb",
+     "prompt": "Find tan X given that tan(X + 35°) = 2.",
+     "options": [
+      "√3/√2",
+      "1/3",
+      "2/3",
+      "2/√3"
+     ],
+     "correctIndex": 2,
+     "explanation": "tan(X+35°) = (tanX + tan35°)/(1 - tanX·tan35°) = 2. tan35° ≈ 0.7. Let t = tanX: (t+0.7)/(1-0.7t) = 2 → t+0.7 = 2-1.4t → 2.4t = 1.3 → t ≈ 0.54 ≈ ?",
+     "source": "Post-UTME 2011",
+     "year": 2011,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-trigonometry-017-0545",
+     "prompt": "A ladder 8m long leans against a wall. The foot of the ladder makes an angle of 60° with the level ground. Find how far up the wall the ladder reaches.",
+     "options": [
+      "8√3",
+      "6√2",
+      "4√3",
+      "2√3"
+     ],
+     "correctIndex": 2,
+     "explanation": "The ladder is the hypotenuse. Height = 8 × sin60° = 8 × (√3/2) = 4√3 m.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-trigonometry-018-f6d9",
+     "prompt": "Express 2cos(60° + θ) in terms of cosθ and sinθ:",
+     "options": [
+      "cosθ + √3 sinθ",
+      "√3 cosθ − sinθ",
+      "cosθ − √3 sinθ",
+      "√3 cosθ + sinθ"
+     ],
+     "correctIndex": 2,
+     "explanation": "2cos(60°+θ) = 2[cos60°cosθ − sin60°sinθ] = 2[½cosθ − (√3/2)sinθ] = cosθ − √3 sinθ.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-trigonometry-019-8cdc",
+     "prompt": "If sin θ = 3/5 and θ is acute, find cos θ.",
+     "options": [
+      "4/5",
+      "3/4",
+      "5/3",
+      "5/4"
+     ],
+     "correctIndex": 0,
+     "explanation": "Using Pythagoras: opp = 3, hyp = 5, adj = √(25−9) = √16 = 4. cos θ = adj/hyp = 4/5.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-trigonometry-020-cd1d",
+     "prompt": "Solve for all positive values 0° < θ < 360°: 3tan θ + 2 = 1",
+     "options": [
+      "135° or 315°",
+      "45° or 135°",
+      "315° or 45°",
+      "315° or 18°"
+     ],
+     "correctIndex": 0,
+     "explanation": "3tan θ = −1. tan θ = −1/3. θ is negative in 2nd and 4th quadrants. tan⁻¹(1/3) ≈ 18.4°. θ = 180° − 18.4° = 161.6° or θ = 360° − 18.4° = 341.6°.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-trigonometry-021-ed34",
+     "prompt": "Calculate Sin(A+B) if SinA = 3/5 and CosB = 5/13 where both A and B are acute.",
+     "options": [
+      "33/65",
+      "48/65",
+      "15/65",
+      "63/65"
+     ],
+     "correctIndex": 3,
+     "explanation": "sinA=3/5, cosA=4/5. cosB=5/13, sinB=12/13. Sin(A+B) = sinAcosB + cosAsinB = (3/5)(5/13) + (4/5)(12/13) = 15/65 + 48/65 = 63/65.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-trigonometry-022-6f09",
+     "prompt": "Find tan x given that tan(x + 45) = 2.",
+     "options": [
+      "√3/2",
+      "1/3",
+      "2/3",
+      "2/√3"
+     ],
+     "correctIndex": 1,
+     "explanation": "tan(x+45) = (tanx+1)/(1-tanx) = 2. tanx+1 = 2-2tanx. 3tanx = 1. tanx = 1/3.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-trigonometry-023-3e74",
+     "prompt": "Given that sinθ = 5/13 and θ is acute, find cosθ.",
+     "options": [
+      "12/13",
+      "5/12",
+      "13/12",
+      "13/5"
+     ],
+     "correctIndex": 0,
+     "explanation": "cos²θ = 1 - sin²θ = 1 - 25/169 = 144/169. cosθ = 12/13.",
+     "source": "Post-UTME"
+    }
+   ]
+  },
+  {
+   "id": "mth-calculus",
+   "questions": [
+    {
+     "id": "pmth-calculus-001-3776",
+     "prompt": "Find the derivative of the function f(x) = 6x² - 9x + 4.",
+     "options": [
+      "6x²+9",
+      "6x³+9",
+      "3(2x²+9)",
+      "12x-9"
+     ],
+     "correctIndex": 3,
+     "explanation": "f'(x) = 2×6x¹ - 1×9x⁰ + 0 = 12x - 9. Power rule: d/dx(xⁿ) = nxⁿ⁻¹. Constant term 4 → derivative = 0. Recurring topic in past papers.",
+     "source": "Post-UTME 2021",
+     "year": 2021
+    },
+    {
+     "id": "pmth-calculus-002-df42",
+     "prompt": "Evaluate: lim(x→2) [(x−2)(x²+3x−2)] / (x²−4)",
+     "options": [
+      "0",
+      "2",
+      "3",
+      "4"
+     ],
+     "correctIndex": 1,
+     "explanation": "x²−4 = (x+2)(x−2). Cancel (x−2): limit = (x²+3x−2)/(x+2). At x=2: (4+6−2)/4 = 8/4 = 2.",
+     "source": "Post-UTME 2018",
+     "year": 2018
+    },
+    {
+     "id": "pmth-calculus-003-d5d1",
+     "prompt": "If y = 2tan3x + cos2x − sin5x, find dy/dx.",
+     "options": [
+      "2sec²3x − sin2x − cos5x",
+      "6sec²3x + 2sin2x − 5cos5x",
+      "6sec²3x − 2sin2x − cos5x − 5cos5x",
+      "6sec²3x − 2sin2x − 5cos5x"
+     ],
+     "correctIndex": 3,
+     "explanation": "d/dx(2tan3x) = 2×3sec²3x = 6sec²3x. d/dx(cos2x) = −2sin2x. d/dx(−sin5x) = −5cos5x. Total: 6sec²3x − 2sin2x − 5cos5x. Recurring topic in past papers.",
+     "source": "Post-UTME 2018",
+     "year": 2018
+    },
+    {
+     "id": "pmth-calculus-004-42e5",
+     "prompt": "The minimum point on the curve y = x² − 6x + 5 is at:",
+     "options": [
+      "(1, 5)",
+      "(2, 3)",
+      "(−3, −4)",
+      "(3, −4)"
+     ],
+     "correctIndex": 3,
+     "explanation": "dy/dx = 2x−6 = 0 → x = 3. y(3) = 9−18+5 = −4. Minimum at (3, −4). Recurring topic in past papers.",
+     "source": "Post-UTME 2018",
+     "year": 2018
+    },
+    {
+     "id": "pmth-calculus-005-6c9e",
+     "prompt": "Evaluate: ∫₋₁¹ (2x+1)² dx",
+     "options": [
+      "2/3",
+      "4",
+      "9/2",
+      "14/3"
+     ],
+     "correctIndex": 3,
+     "explanation": "∫(2x+1)²dx = ∫(4x²+4x+1)dx = [4x³/3 + 2x² + x]₋₁¹. At x=1: 4/3+2+1 = 13/3. At x=−1: −4/3+2−1 = −1/3. Total = 13/3−(−1/3) = 14/3. Recurring topic in past papers.",
+     "source": "Post-UTME 2018",
+     "year": 2018
+    },
+    {
+     "id": "pmth-calculus-006-f3f2",
+     "prompt": "Find the derivative of y = 2sin(2x³ + 3x − 4).",
+     "options": [
+      "2cos(2x³+3x−4)",
+      "2(6x²+3)cos(2x³+3x−4)",
+      "2sin(2x³+3x−4)+2",
+      "(6x²+3)(2x³+3x−4)"
+     ],
+     "correctIndex": 1,
+     "explanation": "Chain rule: dy/dx = 2 × cos(2x³+3x−4) × d/dx(2x³+3x−4) = 2 × cos(2x³+3x−4) × (6x²+3) = 2(6x²+3)cos(2x³+3x−4). Recurring topic in past papers.",
+     "source": "Post-UTME 2017",
+     "year": 2017
+    },
+    {
+     "id": "pmth-calculus-007-af69",
+     "prompt": "The velocity of a space shuttle is V = 25 + 30t². Find the instantaneous acceleration at t = 9 seconds.",
+     "options": [
+      "54 m/s²",
+      "60 m/s²",
+      "20 m/s²",
+      "30 m/s²"
+     ],
+     "correctIndex": -1,
+     "explanation": "a = dV/dt = 60t. At t = 9: a = 60×9 = 540 m/s².",
+     "source": "Post-UTME 2017",
+     "year": 2017,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-calculus-008-a788",
+     "prompt": "Find the limit of (x²−x)/x as x→0.",
+     "options": [
+      "−1",
+      "0",
+      "1",
+      "2"
+     ],
+     "correctIndex": 0,
+     "explanation": "(x²−x)/x = x(x−1)/x = x−1 for x≠0. As x→0: limit = 0−1 = −1.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pmth-calculus-009-ef29",
+     "prompt": "Find dy/dx if y = x/(x+1)",
+     "options": [
+      "x/(x+1)²",
+      "1/(x+1)²",
+      "2x/(x+1)",
+      "x(x−1)"
+     ],
+     "correctIndex": 1,
+     "explanation": "Quotient rule: dy/dx = [(x+1)(1) − x(1)]/(x+1)² = (x+1−x)/(x+1)² = 1/(x+1)². Recurring topic in past papers.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pmth-calculus-010-e4a4",
+     "prompt": "Evaluate: ∫sin3x dx",
+     "options": [
+      "2/3 cos3x + C",
+      "1/3 cos3x + C",
+      "−1/3 cos3x + C",
+      "−2/3 cos3x + C"
+     ],
+     "correctIndex": 2,
+     "explanation": "∫sin(ax) dx = −(1/a)cos(ax) + C. Here a=3: ∫sin3x dx = −(1/3)cos3x + C. Recurring topic in past papers.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pmth-calculus-011-d826",
+     "prompt": "The turning point on the curve y = 3x² − 9x + 12 is:",
+     "options": [
+      "Maximum at x = −1.5",
+      "Minimum at x = 1.5",
+      "Maximum at x = 1.5",
+      "Minimum at x = −1.5"
+     ],
+     "correctIndex": 1,
+     "explanation": "dy/dx = 6x − 9 = 0 → x = 1.5. d²y/dx² = 6 > 0 → minimum. Recurring topic in past papers.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pmth-calculus-012-546c",
+     "prompt": "Find the area bounded by the curve y = x(2−x), the x-axis, and the lines x=0 and x=2.",
+     "options": [
+      "4 sq units",
+      "2 sq units",
+      "4/3 sq units",
+      "8/3 sq units"
+     ],
+     "correctIndex": 2,
+     "explanation": "y = 2x − x². Area = ∫₀² (2x−x²)dx = [x²−x³/3]₀² = (4−8/3) − 0 = 12/3−8/3 = 4/3 square units.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pmth-calculus-013-b5d0",
+     "prompt": "Find the coordinates of the minimum point of y = 40t² - 40t + 300.",
+     "options": [
+      "(15, 100)",
+      "(5, 200)",
+      "(4, 100)",
+      "(4, 300)"
+     ],
+     "correctIndex": 3,
+     "explanation": "dy/dt = 80t - 40 = 0 → t = 1/2. y_min = 40(1/4) - 40(1/2) + 300 = 10 - 20 + 300 = 290. Minimum at (1/2, 290).",
+     "source": "Post-UTME 2011",
+     "year": 2011,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-calculus-014-4c52",
+     "prompt": "Evaluate: ∫(2x + 1) dx",
+     "options": [
+      "x² + x + C",
+      "4x + 1 + C",
+      "x + C",
+      "½x² + x + C"
+     ],
+     "correctIndex": 0,
+     "explanation": "∫(2x+1)dx = 2(x²/2) + x + C = x² + x + C. Use the power rule: ∫xⁿdx = xⁿ⁺¹/(n+1). ∫2x dx = x². ∫1 dx = x. Combined: x² + x + C.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-calculus-015-edf4",
+     "prompt": "Find the gradient of the curve y = 16/x where x = 8.",
+     "options": [
+      "1/4",
+      "1/3",
+      "2",
+      "128"
+     ],
+     "correctIndex": 0,
+     "explanation": "y = 16x⁻¹. dy/dx = −16x⁻². At x=8: dy/dx = −16/64 = −1/4. Gradient = 1/4 (magnitude).",
+     "source": "Post-UTME 2008",
+     "year": 2008,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-calculus-016-16ee",
+     "prompt": "Differentiate: y = (2x + 4)(3x − 1)",
+     "options": [
+      "12x + 10",
+      "12x − 10",
+      "6x + 10",
+      "12x + 2"
+     ],
+     "correctIndex": 0,
+     "explanation": "Expand: y = 6x² − 2x + 12x − 4 = 6x² + 10x − 4. dy/dx = 12x + 10.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-calculus-017-6536",
+     "prompt": "Find dy/dx if x²y − 5x = 3.",
+     "options": [
+      "(5 − 2xy)/x²",
+      "(5 + 2xy)/x²",
+      "(2xy − 5)/x²",
+      "(2x − 5)/y"
+     ],
+     "correctIndex": 0,
+     "explanation": "Differentiate implicitly: 2xy + x²(dy/dx) − 5 = 0. x²(dy/dx) = 5 − 2xy. dy/dx = (5 − 2xy)/x².",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-calculus-018-a080",
+     "prompt": "Differentiate: y = sin(2x − 4)",
+     "options": [
+      "cos(2x − 4)",
+      "2cos(2x − 4)",
+      "−2cos(2x − 4)",
+      "−cos(2x − 4)"
+     ],
+     "correctIndex": 1,
+     "explanation": "Using chain rule: dy/dx = cos(2x − 4) × d/dx(2x − 4) = cos(2x − 4) × 2 = 2cos(2x − 4).",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-calculus-019-1435",
+     "prompt": "Find the coordinate of the minimum point for y = 4t² - 40t + 300",
+     "options": [
+      "(15, 100)",
+      "(5, 200)",
+      "(4, 100)",
+      "(4, 300)"
+     ],
+     "correctIndex": 1,
+     "explanation": "dy/dt = 8t-40 = 0. t = 5. y = 4(25)-200+300 = 100-200+300 = 200. Minimum at (5, 200).",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-calculus-020-fc45",
+     "prompt": "Find the first derivative of 2x³",
+     "options": [
+      "6x²",
+      "2x³",
+      "3x²",
+      "6x"
+     ],
+     "correctIndex": 0,
+     "explanation": "d/dx(2x³) = 2 × 3x² = 6x².",
+     "source": "Post-UTME"
+    }
+   ]
+  },
+  {
+   "id": "mth-sequences-and-series",
+   "questions": [
+    {
+     "id": "pmth-sequences-and-series-001-6d61",
+     "prompt": "The nth term of a sequence is uₙ = 2 + 3uₙ₋₁. If u₄ = 36 + u₃, find the third term.",
+     "options": [
+      "1",
+      "5",
+      "17",
+      "51"
+     ],
+     "correctIndex": 2,
+     "explanation": "From u₄ = 36+u₃ and u₄ = 2+3u₃: 2+3u₃ = 36+u₃ → 2u₃ = 34 → u₃ = 17.",
+     "source": "Post-UTME 2021",
+     "year": 2021
+    },
+    {
+     "id": "pmth-sequences-and-series-002-2ebf",
+     "prompt": "If the sixth term of an AP is 11 and the first term is 1, find the common difference.",
+     "options": [
+      "12/5",
+      "5/3",
+      "−2",
+      "2"
+     ],
+     "correctIndex": 3,
+     "explanation": "T₆ = a + 5d = 11. a = 1: 1 + 5d = 11 → 5d = 10 → d = 2. Recurring topic in past papers.",
+     "source": "Post-UTME 2017",
+     "year": 2017
+    },
+    {
+     "id": "pmth-sequences-and-series-003-7629",
+     "prompt": "If the sum of the first n terms of a sequence is Sₙ = n²−n+1, find the fifth term.",
+     "options": [
+      "21",
+      "12",
+      "31",
+      "8"
+     ],
+     "correctIndex": 3,
+     "explanation": "T₅ = S₅ − S₄. S₅ = 25−5+1 = 21. S₄ = 16−4+1 = 13. T₅ = 21−13 = 8. Recurring topic in past papers.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pmth-sequences-and-series-004-f203",
+     "prompt": "If α and β are the roots of the quadratic equation x² − 10x + 2 = 0, find the value of α² + β².",
+     "options": [
+      "26",
+      "24",
+      "3/2",
+      "3"
+     ],
+     "correctIndex": -1,
+     "explanation": "α + β = 10 (sum of roots = −b/a). αβ = 2 (product of roots = c/a). α² + β² = (α+β)² − 2αβ = 100 − 4 = 96. Let me recheck: if equation is x²−10x+2=0, αβ=2, α+β=10. α²+β² = 100−2(2)=96. Students should verify.",
+     "source": "Post-UTME 2009",
+     "year": 2009,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-sequences-and-series-005-26d8",
+     "prompt": "The nth term of the sequence 2, 6, 18, 54, … is 4374. Find n.",
+     "options": [
+      "9",
+      "8",
+      "7",
+      "6"
+     ],
+     "correctIndex": 1,
+     "explanation": "GP with a=2, r=3. Tₙ = 2×3^(n−1) = 4374. 3^(n−1) = 2187 = 3⁷. n−1=7, n=8.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-sequences-and-series-006-de7d",
+     "prompt": "Insert two geometric means between 32 and 62½.",
+     "options": [
+      "(16, 48/125, 32)",
+      "(40, 50)",
+      "(44, 72, 52, 87)",
+      "(47, 25, 54, 88)"
+     ],
+     "correctIndex": 1,
+     "explanation": "GP: 32, x, y, 62.5. r³ = 62.5/32 = 125/64. r = 5/4. x = 32×5/4 = 40. y = 40×5/4 = 50. The sequence is 32, 40, 50, 62.5.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-sequences-and-series-007-2dff",
+     "prompt": "The common ratio of the geometric progression log x, log x², log x³, … is:",
+     "options": [
+      "x",
+      "2",
+      "log x",
+      "log 2"
+     ],
+     "correctIndex": 2,
+     "explanation": "log x² = 2log x, log x³ = 3log x. The terms are: log x, 2log x, 3log x — this is actually an AP with common difference log x! But treated as GP: r = (2log x)/(log x) = 2. Note: this is an AP, not a GP. If it is a GP, r = 2. Students should verify.",
+     "source": "Post-UTME 2008",
+     "year": 2008,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-sequences-and-series-008-9bba",
+     "prompt": "Every Sunday John jogs 3km. For the rest of the week, each day he jogs 1km more than the previous day. How many km does John jog in 2 weeks?",
+     "options": [
+      "42",
+      "63",
+      "84",
+      "117"
+     ],
+     "correctIndex": 2,
+     "explanation": "Week pattern: Sun=3, Mon=4, Tue=5, Wed=6, Thu=7, Fri=8, Sat=9. Week total = 3+4+5+6+7+8+9 = 42. Two weeks = 42×2 = 84 km.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-sequences-and-series-009-0152",
+     "prompt": "If 5, x, y, 40 are in geometric progression, find x and y respectively.",
+     "options": [
+      "2 and 10",
+      "20 and 10",
+      "10 and 20",
+      "10 and 2"
+     ],
+     "correctIndex": 2,
+     "explanation": "GP: first term a=5, 4th term=40. r = (40/5)^(1/3) = 8^(1/3) = 2. x = 5×2 = 10. y = 10×2 = 20. Recurring topic in past papers.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-sequences-and-series-010-d607",
+     "prompt": "The 29th term of the sequence 3, 8, 13, 18, ... is:",
+     "options": [
+      "133",
+      "135",
+      "138",
+      "143"
+     ],
+     "correctIndex": 3,
+     "explanation": "This is an AP with a=3, d=5. nth term = a + (n-1)d = 3 + (29-1)×5 = 3 + 140 = 143. Recurring topic in past papers.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pmth-sequences-and-series-011-3b84",
+     "prompt": "Find the sum of the first 21 terms of the progression: −10, −8, −6, …",
+     "options": [
+      "180",
+      "190",
+      "200",
+      "210"
+     ],
+     "correctIndex": 3,
+     "explanation": "AP with a = −10, d = 2, n = 21. S₂₁ = n/2 × [2a + (n−1)d] = 21/2 × [2(−10) + 20(2)] = 21/2 × [−20 + 40] = 21/2 × 20 = 210.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pmth-sequences-and-series-012-2a17",
+     "prompt": "Find the 11th term of the progression: 4, 8, 16, …",
+     "options": [
+      "2¹²",
+      "2¹³",
+      "2¹¹",
+      "2¹⁰"
+     ],
+     "correctIndex": 0,
+     "explanation": "GP with a = 4 = 2², r = 2. T₁₁ = ar^(n−1) = 2² × 2¹⁰ = 2¹² = 4096.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pmth-sequences-and-series-013-34ae",
+     "prompt": "Find the sum of the first 20 terms of the AP: 5, 9, 13, 17, …",
+     "options": [
+      "780",
+      "800",
+      "820",
+      "840"
+     ],
+     "correctIndex": 2,
+     "explanation": "a = 5, d = 4, n = 20. Sₙ = n/2[2a + (n−1)d] = 20/2[10 + 19×4] = 10[10 + 76] = 10 × 86 = 860. Students should verify.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-sequences-and-series-014-2800",
+     "prompt": "In a GP, the 3rd term = 63 and the 5th term = 567. Find the sum of the first 6 terms.",
+     "options": [
+      "2240",
+      "2268",
+      "2456",
+      "3024"
+     ],
+     "correctIndex": 1,
+     "explanation": "T₃ = ar² = 63, T₅ = ar⁴ = 567. r² = 567/63 = 9, r = 3. a = 63/9 = 7. S₆ = a(r⁶−1)/(r−1) = 7(729−1)/2 = 7×728/2 = 2548. Students should verify.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-sequences-and-series-015-d5f1",
+     "prompt": "If 7 and 189 are the first and fourth terms of a GP, find the sum of the first three terms.",
+     "options": [
+      "182",
+      "180",
+      "91",
+      "63"
+     ],
+     "correctIndex": 2,
+     "explanation": "ar³ = 189, a = 7. r³ = 27, r = 3. Sum = 7 + 21 + 63 = 91.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-sequences-and-series-016-afb7",
+     "prompt": "The sum of powers of 3 starting from power 2 is 117. Then the number of added powers is",
+     "options": [
+      "4",
+      "2",
+      "3",
+      "5"
+     ],
+     "correctIndex": 2,
+     "explanation": "3²+3³+3⁴ = 9+27+81 = 117. Number of powers = 3.",
+     "source": "Post-UTME"
+    }
+   ]
+  },
+  {
+   "id": "mth-variation",
+   "questions": [
+    {
+     "id": "pmth-variation-001-1fd2",
+     "prompt": "The distance a person can jump is inversely proportional to the person's weight. If a 20 kg person can jump 1.5 m, find the constant of proportionality.",
+     "options": [
+      "60",
+      "30",
+      "20",
+      "15"
+     ],
+     "correctIndex": 1,
+     "explanation": "d ∝ 1/w → d = k/w. When w=20, d=1.5: k = d×w = 1.5×20 = 30.",
+     "source": "Post-UTME 2021",
+     "year": 2021
+    },
+    {
+     "id": "pmth-variation-002-c67a",
+     "prompt": "P is directly proportional to M and inversely proportional to N. If P = 9 when M = 24 and N = 8, find the value of P when M = 5 and N = 6.",
+     "options": [
+      "4/11",
+      "2½",
+      "5/3",
+      "1"
+     ],
+     "correctIndex": 1,
+     "explanation": "P = kM/N. 9 = k×24/8 = 3k → k = 3. When M=5, N=6: P = 3×5/6 = 15/6 = 2.5 = 2½. Recurring topic in past papers.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pmth-variation-003-aef2",
+     "prompt": "If V varies directly as the square of x and inversely as y, and V=18 when x=3 and y=4, find V when x=5 and y=2.",
+     "options": [
+      "100",
+      "98",
+      "90",
+      "75"
+     ],
+     "correctIndex": 0,
+     "explanation": "V = kx²/y. When V=18, x=3, y=4: 18 = k×9/4 → k = 8. When x=5, y=2: V = 8×25/2 = 100. Recurring topic in past papers.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-variation-004-da36",
+     "prompt": "One-third of the children in a village were vaccinated against meningitis. If 680 of the children have not been vaccinated, find the number of children in the village.",
+     "options": [
+      "680",
+      "2040",
+      "1020",
+      "3800"
+     ],
+     "correctIndex": 2,
+     "explanation": "1/3 vaccinated → 2/3 not vaccinated. 2/3 of total = 680. Total = 680 × 3/2 = 1020.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-variation-005-15e2",
+     "prompt": "A motorway journey takes 3 hours at an average speed of 120 km/h. How long will it take if the average speed is reduced to 80 km/h?",
+     "options": [
+      "4 hours",
+      "4.2 hours",
+      "4.5 hours",
+      "5.4 hours"
+     ],
+     "correctIndex": 2,
+     "explanation": "Distance = speed × time = 120 × 3 = 360 km. New time = distance/new speed = 360/80 = 4.5 hours. Speed and time are inversely proportional for constant distance.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pmth-variation-006-ff7c",
+     "prompt": "x varies inversely as y and x = 2/3 when y = 3. Find y when x = 3/4.",
+     "options": [
+      "2/9",
+      "1/18",
+      "8/3",
+      "8"
+     ],
+     "correctIndex": 2,
+     "explanation": "x ∝ 1/y → xy = k. k = (2/3) × 3 = 2. When x = 3/4: y = k/x = 2 ÷ (3/4) = 2 × 4/3 = 8/3.",
+     "source": "Post-UTME 2007",
+     "year": 2007
+    },
+    {
+     "id": "pmth-variation-007-6eaf",
+     "prompt": "P varies directly as R and inversely as √Q. Given P = 12, R = 18, Q = 2, find the constant k.",
+     "options": [
+      "4/3",
+      "3/4",
+      "√2",
+      "2√2"
+     ],
+     "correctIndex": 0,
+     "explanation": "P = kR/√Q. 12 = k×18/√2. k = 12√2/18 = 2√2/3. Hmm — if k comes out cleanly: 12 = 18k/√2, k = 12√2/18 = 2√2/3 ≈ 0.94. Students should verify.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-variation-008-8c4f",
+     "prompt": "Monthly payments vary inversely with the number of payments. If 10 payments of ₦1,350 are made, find the number of payments if ₦750 is paid monthly.",
+     "options": [
+      "15",
+      "16",
+      "17",
+      "18"
+     ],
+     "correctIndex": 3,
+     "explanation": "Inverse variation: n₁P₁ = n₂P₂. 10 × 1350 = n₂ × 750. n₂ = 13500/750 = 18.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-variation-009-54e6",
+     "prompt": "If (x + 3) varies directly as y and x = 3 when y = 12, find x when y = 8.",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+     ],
+     "correctIndex": 0,
+     "explanation": "x + 3 = ky. When x=3, y=12: 3+3 = 12k → k = 1/2. When y=8: x + 3 = 8 × ½ = 4. x = 1.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-variation-010-1e9c",
+     "prompt": "18 labourers dug a ditch 80m long in 5 days. How long will it take 24 labourers to dig a ditch 64m long?",
+     "options": [
+      "8 days",
+      "5 days",
+      "3 days",
+      "2 days"
+     ],
+     "correctIndex": 2,
+     "explanation": "Rate of work: 18 labourers × 5 days = 90 worker-days for 80m. Rate = 90/80 = 1.125 worker-days/m. For 64m: worker-days needed = 64 × 1.125 = 72. Days = 72/24 = 3 days.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-variation-011-bc81",
+     "prompt": "A mower 75cm wide cuts 8m² of grass in 12 hours. How long will a 100cm wide mower take to cut 12m²?",
+     "options": [
+      "24 hrs",
+      "30 hrs",
+      "32 hrs",
+      "36 hrs"
+     ],
+     "correctIndex": -1,
+     "explanation": "Rate of 75cm mower = 8/12 m²/hr. Rate scales with width: 100cm mower rate = (8/12) × (100/75) = 8/9 m²/hr. Time for 12m² = 12 ÷ (8/9) = 12 × 9/8 = 13.5 hrs.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-variation-012-0983",
+     "prompt": "If P varies inversely as V and V varies directly as R², given R=7 when P=2, find the relationship.",
+     "options": [
+      "P=98R²",
+      "PR²=98",
+      "P²R=89",
+      "P=R²/98"
+     ],
+     "correctIndex": 1,
+     "explanation": "P ∝ 1/V and V ∝ R², so P ∝ 1/R². P = k/R². When R=7, P=2: k = 2×49 = 98. PR² = 98.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-variation-013-435d",
+     "prompt": "If N varies directly as M and N = 8 when M = 20, find M when N = 7.",
+     "options": [
+      "13",
+      "15",
+      "17½",
+      "18½"
+     ],
+     "correctIndex": 2,
+     "explanation": "k = N/M = 8/20 = 2/5. M = N/k = 7 ÷ (2/5) = 35/2 = 17.5.",
+     "source": "Post-UTME"
+    }
+   ]
+  },
+  {
+   "id": "mth-polynomials",
+   "questions": [
+    {
+     "id": "pmth-polynomials-001-1ba2",
+     "prompt": "If f(x) = x³ - 2x² + x - 3, find f(2):",
+     "options": [
+      "-1",
+      "3",
+      "1",
+      "-3"
+     ],
+     "correctIndex": 0,
+     "explanation": "f(2) = 2³ - 2(2²) + 2 - 3 = 8 - 8 + 2 - 3 = -1.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-polynomials-002-2720",
+     "prompt": "The remainder when x³ + 2x² - x + 1 is divided by (x-1) is:",
+     "options": [
+      "3",
+      "0",
+      "1",
+      "2"
+     ],
+     "correctIndex": 0,
+     "explanation": "Remainder theorem: substitute x=1. f(1) = 1 + 2 - 1 + 1 = 3.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-polynomials-003-0937",
+     "prompt": "(x-2) is a factor of x³ - 4x² + x + 6 because:",
+     "options": [
+      "f(2) = 10",
+      "f(2) = 0",
+      "f(-2) = 0",
+      "f(2) = 2"
+     ],
+     "correctIndex": 1,
+     "explanation": "Factor theorem: (x-a) is a factor if f(a) = 0. f(2) = 8 - 16 + 2 + 6 = 0 ✓. So (x-2) is a factor.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-polynomials-004-6233",
+     "prompt": "The degree of the polynomial 4x⁵ - 3x³ + 2x - 7 is:",
+     "options": [
+      "3",
+      "2",
+      "5",
+      "7"
+     ],
+     "correctIndex": 2,
+     "explanation": "The degree of a polynomial is the highest power of the variable. Here, the highest power is 5 (in 4x⁵), so the degree is 5.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-polynomials-005-c711",
+     "prompt": "Factorise x² + 5x + 6:",
+     "options": [
+      "(x+2)(x+3)",
+      "(x-2)(x-3)",
+      "(x+1)(x+6)",
+      "(x+2)(x-3)"
+     ],
+     "correctIndex": 0,
+     "explanation": "Find two numbers that multiply to 6 and add to 5: 2 and 3. So x² + 5x + 6 = (x+2)(x+3).",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-polynomials-006-2134",
+     "prompt": "Expand (x + 3)²:",
+     "options": [
+      "x² + 9",
+      "x² + 3x + 9",
+      "x² + 6x + 9",
+      "x² + 6x + 3"
+     ],
+     "correctIndex": 2,
+     "explanation": "(x+3)² = x² + 2(3)x + 3² = x² + 6x + 9. Perfect square formula: (a+b)² = a² + 2ab + b².",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-polynomials-007-f59d",
+     "prompt": "The sum of the roots of 2x² - 5x + 3 = 0 is:",
+     "options": [
+      "5/2",
+      "3/2",
+      "-5/2",
+      "5"
+     ],
+     "correctIndex": 0,
+     "explanation": "Sum of roots = -b/a = -(-5)/2 = 5/2. Product of roots = c/a = 3/2.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-polynomials-008-750b",
+     "prompt": "If one root of x² - 5x + k = 0 is 2, find k:",
+     "options": [
+      "6",
+      "3",
+      "10",
+      "2"
+     ],
+     "correctIndex": 0,
+     "explanation": "Substitute x=2: 4 - 10 + k = 0 → k = 6. Check: x² - 5x + 6 = (x-2)(x-3) → roots are 2 and 3.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-polynomials-009-19c7",
+     "prompt": "The expression x² - 9 can be factorised as:",
+     "options": [
+      "(x-3)²",
+      "(x+3)(x-3)",
+      "(x+9)(x-1)",
+      "(x-3)(x-3)"
+     ],
+     "correctIndex": 1,
+     "explanation": "Difference of two squares: a² - b² = (a+b)(a-b). So x² - 9 = x² - 3² = (x+3)(x-3).",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-polynomials-010-b8a7",
+     "prompt": "Find the remainder when f(x) = 2x² − 5x − 5 is divided by 2x + 1.",
+     "options": [
+      "−7",
+      "−11/2",
+      "−9/2",
+      "−2"
+     ],
+     "correctIndex": 3,
+     "explanation": "Set 2x + 1 = 0, so x = −½. The remainder is f(−½) = 2(¼) − 5(−½) − 5 = ½ + 5/2 − 5 = −2.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-polynomials-011-6f39",
+     "prompt": "Given P(x) = 2x³ + 5x² − 9x − 18, find P(−1).",
+     "options": [
+      "−4",
+      "0",
+      "4",
+      "−18"
+     ],
+     "correctIndex": 1,
+     "explanation": "P(−1) = 2(−1)³ + 5(−1)² − 9(−1) − 18 = −2 + 5 + 9 − 18 = −6. Note: if answer is 0, then (x+1) is a factor. Let me recheck: −2 + 5 + 9 − 18 = −6.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-polynomials-012-a64d",
+     "prompt": "Given Q(x) = ax² + bx + 1, where Q(1) = 6 and Q(−1) = 2, find a and b.",
+     "options": [
+      "a=2, b=3",
+      "a=3, b=2",
+      "a=2, b=2",
+      "a=3, b=3"
+     ],
+     "correctIndex": 1,
+     "explanation": "a + b + 1 = 6 and a − b + 1 = 2, so a + b = 5 and a − b = 1. Adding gives a = 3, then b = 2.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "mth-coordinate-geometry",
+   "questions": [
+    {
+     "id": "pmth-coordinate-geometry-001-f83a",
+     "prompt": "The gradient of the line joining (3, y) and (x−1, −2) is 3/2. Find the value of y when x = 5.",
+     "options": [
+      "−4",
+      "−3",
+      "3",
+      "4"
+     ],
+     "correctIndex": 0,
+     "explanation": "Gradient = (−2−y)/((x−1)−3) = 3/2. With x=5: (−2−y)/(4−3) = (−2−y)/1 = 3/2. −2−y = 3/2 → y = −2−3/2 = −7/2. With x=4: (−2−y)/0 = undefined. Try gradient directly: if points are (3,y) and (x−1,−2) with gradient 3/2 and x given differently. Students should verify x value.",
+     "source": "Post-UTME 2014",
+     "year": 2014,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-coordinate-geometry-002-34e6",
+     "prompt": "What is the midpoint of the line joining the points (2x, y) and (x, 2y)?",
+     "options": [
+      "(3x/2, 3y/2)",
+      "(3x, 3y)",
+      "(x/2, y/2)",
+      "(x+y, x−y)"
+     ],
+     "correctIndex": 0,
+     "explanation": "Midpoint = ((x₁+x₂)/2, (y₁+y₂)/2) = ((2x+x)/2, (y+2y)/2) = (3x/2, 3y/2).",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pmth-coordinate-geometry-003-2059",
+     "prompt": "Find the equation of a straight line of gradient 2 through the point (1, 4).",
+     "options": [
+      "y = x−2",
+      "y = 2x−4",
+      "y = −2x−4",
+      "y = 2x+2"
+     ],
+     "correctIndex": 3,
+     "explanation": "Using y−y₁ = m(x−x₁): y−4 = 2(x−1). y−4 = 2x−2. y = 2x+2.",
+     "source": "Post-UTME 2012",
+     "year": 2012
+    },
+    {
+     "id": "pmth-coordinate-geometry-004-97c6",
+     "prompt": "Find the value of P if the line joining (P, 4) and (6, 2) is perpendicular to the line joining (2, P) and (−1, 3).",
+     "options": [
+      "4",
+      "6",
+      "3",
+      "0"
+     ],
+     "correctIndex": 2,
+     "explanation": "Gradient of line 1: m₁ = (2−4)/(6−P) = −2/(6−P). Gradient of line 2: m₂ = (3−P)/(−1−2) = (3−P)/−3. For perpendicular: m₁×m₂ = −1. [−2/(6−P)] × [(3−P)/−3] = −1. 2(3−P)/3(6−P) = −1. 2(3−P) = −3(6−P). 6−2P = −18+3P. 24 = 5P. P ≈ 4.8. Students should verify.",
+     "source": "Post-UTME 2011",
+     "year": 2011,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-coordinate-geometry-005-9e47",
+     "prompt": "Find the value of α if the line y = αx + 3 is perpendicular to the line 2y − x = 4.",
+     "options": [
+      "−4",
+      "4",
+      "8",
+      "−8"
+     ],
+     "correctIndex": 0,
+     "explanation": "[R] Reconstructed — equation data missing in source. Gradient of 2y − x = 4 is m = ½. For perpendicular: α × ½ = −1 → α = −2. Students should verify with original paper.",
+     "source": "Post-UTME 2011",
+     "year": 2011,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-coordinate-geometry-006-52da",
+     "prompt": "Points P and Q are respectively 24 cm and 7 cm east of a point R. What is the bearing of Q from P to the nearest whole degree?",
+     "options": [
+      "154°",
+      "16°",
+      "73°",
+      "103°"
+     ],
+     "correctIndex": 0,
+     "explanation": "P is 24 cm east of R, Q is 7 cm east of R. So P is 24−7=17 cm east of Q (P is further east). To find bearing of Q from P: Q is to the west and slightly... Both points are east of R at same latitude. Q is west of P by 17 cm. Bearing from P to Q = 270° (due west)? Students should verify the geometry — may involve a north-south component not stated clearly.",
+     "source": "Post-UTME 2010",
+     "year": 2010,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-coordinate-geometry-007-b221",
+     "prompt": "Find the equation of a line with gradient −2 passing through the point (1, 2).",
+     "options": [
+      "y = 4−2x",
+      "y = 4x+2",
+      "y = 2x+4",
+      "y = −2x−2"
+     ],
+     "correctIndex": 0,
+     "explanation": "y−y₁ = m(x−x₁): y−2 = −2(x−1) = −2x+2. y = −2x+4 = 4−2x. Recurring topic in past papers.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-coordinate-geometry-008-6e09",
+     "prompt": "The locus of a point which is equidistant from two given fixed points is the:",
+     "options": [
+      "Perpendicular bisector of the line joining them",
+      "Parallel line to the line joining them",
+      "Transversal to the line joining them",
+      "Angle bisector of the angle formed with the horizontal"
+     ],
+     "correctIndex": 0,
+     "explanation": "The locus of points equidistant from two fixed points A and B is the perpendicular bisector of segment AB — the line that is both perpendicular to AB and passes through its midpoint.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-coordinate-geometry-009-5a69",
+     "prompt": "If the distance between the points (p, 3) and (4, p) is 5, find p.",
+     "options": [
+      "6",
+      "2.5",
+      "√6",
+      "√3"
+     ],
+     "correctIndex": 0,
+     "explanation": "Distance = √[(p-4)² + (3-p)²] = 5. (p-4)² + (3-p)² = 25. p²-8p+16 + 9-6p+p² = 25. 2p²-14p+25 = 25. 2p²-14p = 0. 2p(p-7) = 0. p=0 or p=7.",
+     "source": "Post-UTME 2007",
+     "year": 2007,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-coordinate-geometry-010-82a6",
+     "prompt": "Find the distance between points A(1, 2) and B(4, 6).",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "7"
+     ],
+     "correctIndex": 2,
+     "explanation": "Distance = √[(4−1)² + (6−2)²] = √[9 + 16] = √25 = 5.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-coordinate-geometry-011-f361",
+     "prompt": "Find the coordinates of the mid-point of the line joining (2, 7) and (1, -6).",
+     "options": [
+      "(1/2, 13/2)",
+      "(3/2, 1/2)",
+      "(1/2, 1/2)",
+      "(3/2, 13/2)"
+     ],
+     "correctIndex": 1,
+     "explanation": "Mid-point = ((2+1)/2, (7−6)/2) = (3/2, 1/2).",
+     "source": "Post-UTME"
+    }
+   ]
+  },
+  {
+   "id": "mth-sets-and-venn-diagrams",
+   "questions": [
+    {
+     "id": "pmth-sets-and-venn-diagrams-001-39fe",
+     "prompt": "In a class of 40 students, 32 offer Mathematics while 24 offer Physics. How many students offer both Mathematics and Physics?",
+     "options": [
+      "20",
+      "6",
+      "8",
+      "4"
+     ],
+     "correctIndex": -1,
+     "explanation": "n(M∪P) = n(M) + n(P) - n(M∩P). If all 40 students offer at least one: 40 = 32+24 - n(M∩P) → n(M∩P) = 16. Students check: if none offer neither, answer = 16. Recurring topic in past papers.",
+     "source": "Post-UTME 2021",
+     "year": 2021,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-sets-and-venn-diagrams-002-2e02",
+     "prompt": "In a class of 42, each student offers at least one of Mathematics and Physics. 22 offer Physics and 28 offer Mathematics. How many offer Physics only?",
+     "options": [
+      "6",
+      "8",
+      "12",
+      "14"
+     ],
+     "correctIndex": 3,
+     "explanation": "n(P∩M) = n(P)+n(M)−n(P∪M) = 22+28−42 = 8. Physics only = n(P)−n(P∩M) = 22−8 = 14. Recurring topic in past papers.",
+     "source": "Post-UTME 2018",
+     "year": 2018
+    },
+    {
+     "id": "pmth-sets-and-venn-diagrams-003-7f16",
+     "prompt": "In a class of 100 students, 20 can speak Igbo and 20 cannot speak Yoruba, while 10 can speak neither. How many can speak both Yoruba and Igbo?",
+     "options": [
+      "5",
+      "10",
+      "15",
+      "20"
+     ],
+     "correctIndex": 1,
+     "explanation": "n(I) = 20 (speak Igbo). n(Y') = 20 (cannot speak Yoruba) → n(Y) = 80. n(neither) = 10 → n(I∪Y) = 90. n(I∩Y) = n(I)+n(Y)−n(I∪Y) = 20+80−90 = 10. Recurring topic in past papers.",
+     "source": "Post-UTME 2017",
+     "year": 2017
+    },
+    {
+     "id": "pmth-sets-and-venn-diagrams-004-8f25",
+     "prompt": "X={0,2,4,6,7,8,9}, Y={1,2,3,4}, Z={1,3}, U={0,1,...,9}. Find X∩(Y'∪Z).",
+     "options": [
+      "{0, 2, 6}",
+      "{0, 4, 6, 7, 8, 9}",
+      "{2, 4}",
+      "{1, 3, 4}"
+     ],
+     "correctIndex": 1,
+     "explanation": "Y' = U − Y = {0,5,6,7,8,9}. Y'∪Z = {0,1,3,5,6,7,8,9}. X∩(Y'∪Z) = {0,2,4,6,7,8,9}∩{0,1,3,5,6,7,8,9} = {0,6,7,8,9}. Check: 4 is in X and in Y (not Y'), 2 is in X but not in Y'∪Z (2 is in Y, so not Y'). So {0,6,7,8,9} ≈ B. Students verify.",
+     "source": "Post-UTME 2014",
+     "year": 2014,
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, the question is garbled, or it is filed under the wrong subject"
+    },
+    {
+     "id": "pmth-sets-and-venn-diagrams-005-d68e",
+     "prompt": "If μ = {integers ≤ 20}, X = {multiples of 4}, Y = {multiples of 3}, find X' ∩ Y.",
+     "options": [
+      "{1, 2}",
+      "{3, 6, 9, 12, 15, 18}",
+      "{3, 6, 9, 15, 18}",
+      "{4, 8, 16, 20}"
+     ],
+     "correctIndex": 2,
+     "explanation": "X = {4, 8, 12, 16, 20}. X' = all integers ≤ 20 not in X = {1,2,3,5,6,7,9,10,11,13,14,15,17,18,19}. Y = {3,6,9,12,15,18}. X'∩Y = elements in both X' and Y = {3,6,9,15,18}. Note: 12 is in X so not in X'. Answer C.",
+     "source": "Post-UTME 2011",
+     "year": 2011
+    },
+    {
+     "id": "pmth-sets-and-venn-diagrams-006-f905",
+     "prompt": "In a class of 50 students, 30 speak Edo, 19 speak Yoruba, and 7 speak both languages. How many students speak neither language?",
+     "options": [
+      "11",
+      "8",
+      "7",
+      "6"
+     ],
+     "correctIndex": 1,
+     "explanation": "n(Edo∪Yoruba) = 30 + 19 − 7 = 42. Neither = Total − n(Edo∪Yoruba) = 50 − 42 = 8.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-sets-and-venn-diagrams-007-8e3e",
+     "prompt": "If U = {x: x is a natural number, 1 ≤ x ≤ 9}, P = {x: 1 ≤ x ≤ 4} and Q = {1,2,3,4,5,7}. Find P∩Q.",
+     "options": [
+      "{1,2,3,4,5,6,7,8,9}",
+      "{1,2,3,4,7}",
+      "{1,2,3,4}",
+      "{6,8,9}"
+     ],
+     "correctIndex": 2,
+     "explanation": "P = {1,2,3,4}. Q = {1,2,3,4,5,7}. P∩Q (intersection) = elements in BOTH P and Q = {1,2,3,4}.",
+     "source": "Post-UTME 2009",
+     "year": 2009
+    },
+    {
+     "id": "pmth-sets-and-venn-diagrams-008-5127",
+     "prompt": "In a class of 35 students, 19 take History and 12 take Economics. If 5 take both subjects, how many take neither?",
+     "options": [
+      "2",
+      "3",
+      "5",
+      "9"
+     ],
+     "correctIndex": 3,
+     "explanation": "n(H∪E) = n(H) + n(E) − n(H∩E) = 19 + 12 − 5 = 26. Neither = 35 − 26 = 9. Recurring topic in past papers.",
+     "source": "Post-UTME 2006",
+     "year": 2006
+    },
+    {
+     "id": "pmth-sets-and-venn-diagrams-009-6200",
+     "prompt": "If A = {1, 2, 3, 4} and B = {3, 4, 5, 6}, find A ∩ B.",
+     "options": [
+      "{1, 2}",
+      "{3, 4}",
+      "{5, 6}",
+      "{1, 2, 5, 6}"
+     ],
+     "correctIndex": 1,
+     "explanation": "A ∩ B is the set of elements common to both A and B. Elements in both sets: 3 and 4. So A ∩ B = {3, 4}.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-sets-and-venn-diagrams-010-f0c8",
+     "prompt": "On the induction of new students, 800 turned up at the opening ceremony, 600 for the novelty match with a total of 1234 students. How many attended both if a student attended at least one?",
+     "options": [
+      "1400",
+      "1660",
+      "140",
+      "166"
+     ],
+     "correctIndex": 3,
+     "explanation": "|A∪B| = |A| + |B| - |A∩B|. 1234 = 800 + 600 - |A∩B|. |A∩B| = 1400-1234 = 166.",
+     "source": "Post-UTME"
+    }
+   ]
+  },
+  {
+   "id": "mth-logarithms",
+   "questions": [
+    {
+     "id": "pmth-logarithms-001-0bbc",
+     "prompt": "Simplify: log₃9 + log₃21 − log₃7",
+     "options": [
+      "0",
+      "27",
+      "1/3",
+      "3"
+     ],
+     "correctIndex": 3,
+     "explanation": "log₃9 + log₃21 − log₃7 = log₃(9×21/7) = log₃(9×3) = log₃27 = 3. Recurring topic in past papers.",
+     "source": "Post-UTME 2014",
+     "year": 2014
+    },
+    {
+     "id": "pmth-logarithms-002-c204",
+     "prompt": "If 3logA + 5logA − 6logA = log 64, find the value of A.",
+     "options": [
+      "4",
+      "8",
+      "16",
+      "64"
+     ],
+     "correctIndex": 1,
+     "explanation": "(3 + 5 − 6)logA = log 64, so 2logA = log 64 and A² = 64. A = 8.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-logarithms-003-343e",
+     "prompt": "Solve: log₂(x−1) + log₂(x+2) = 2",
+     "options": [
+      "x=0 or 1",
+      "x=1 or 2",
+      "x=−2 or 3",
+      "x=1/2 or 0"
+     ],
+     "correctIndex": 2,
+     "explanation": "log₂[(x−1)(x+2)] = 2 → (x−1)(x+2) = 4 → x² + x − 2 = 4 → x² + x − 6 = 0 → (x+3)(x−2) = 0... wait: (x−1)(x+2) = x²+x−2=4 → x²+x−6=0 → (x+3)(x−2)=0 → x=−3 or x=2. Check x=3: log₂(2)+log₂(5) = 1+log₂5 ≠ 2. Students should verify.",
+     "source": "Post-UTME 2008",
+     "year": 2008,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-logarithms-004-b308",
+     "prompt": "Simplify: log₃27 + 2log₃9 − log₃54",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correctIndex": 2,
+     "explanation": "log₃27 = 3. 2log₃9 = 2×2 = 4. log₃54 = log₃(2×27) = 1 + 3 = log₃2 + 3. Hmm: 3 + 4 − log₃54. 54 = 2×27 = 2×3³. log₃54 = log₃2 + 3. Result = 3 + 4 − log₃2 − 3 = 4 − log₃2 ≈ 4 − 0.63 ≈ 3.37.",
+     "source": "Post-UTME 2005",
+     "year": 2005,
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    },
+    {
+     "id": "pmth-logarithms-005-cd03",
+     "prompt": "If ½log₂y + 3 = 2x, express y in terms of x.",
+     "options": [
+      "y = 2^(4x−6)",
+      "y = 2^(2x−3)",
+      "y = 4^(2x−6)",
+      "y = 2^(4x+6)"
+     ],
+     "correctIndex": 0,
+     "explanation": "½log₂y = 2x − 3. log₂y = 4x − 6. y = 2^(4x−6).",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-logarithms-006-9be9",
+     "prompt": "Simplify: log₉3 + log₉243 − 2log₉3",
+     "options": [
+      "1",
+      "2",
+      "3/2",
+      "5/2"
+     ],
+     "correctIndex": 1,
+     "explanation": "log₉3 = ½ and log₉243 = 5/2. So ½ + 5/2 − 2(½) = ½ + 5/2 − 1 = 2.",
+     "source": "Post-UTME 2005",
+     "year": 2005
+    },
+    {
+     "id": "pmth-logarithms-007-08c9",
+     "prompt": "Find the number whose logarithm to base 10 is 2.6025",
+     "options": [
+      "400.4",
+      "0.4004",
+      "0.04004",
+      "0.004004"
+     ],
+     "correctIndex": 0,
+     "explanation": "x = 10^2.6025 = 10^2 × 10^0.6025 ≈ 100 × 4.004 ≈ 400.4.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-logarithms-008-5b03",
+     "prompt": "Simplify log₃9 + log₃15 - log₃5.",
+     "options": [
+      "log₃19",
+      "log₃3",
+      "3",
+      "1"
+     ],
+     "correctIndex": 2,
+     "explanation": "log₃(9×15/5) = log₃27 = log₃3³ = 3.",
+     "source": "Post-UTME"
+    }
+   ]
+  },
+  {
+   "id": "mth-vectors-and-mechanics",
+   "questions": [
+    {
+     "id": "pmth-vectors-and-mechanics-001-cfdd",
+     "prompt": "Two forces 5N and 12N act at right angles. Their resultant is:",
+     "options": [
+      "17N",
+      "7N",
+      "13N",
+      "√119 N"
+     ],
+     "correctIndex": 2,
+     "explanation": "R = √(5² + 12²) = √(25+144) = √169 = 13N. The 5-12-13 Pythagorean triple.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-vectors-and-mechanics-002-7e82",
+     "prompt": "A particle moves with velocity described by v = 3t² - 4t. Its acceleration at t = 2 is:",
+     "options": [
+      "4",
+      "8",
+      "16",
+      "12"
+     ],
+     "correctIndex": 1,
+     "explanation": "Acceleration = dv/dt = 6t - 4. At t = 2: a = 6(2) - 4 = 12 - 4 = 8 m/s².",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-vectors-and-mechanics-003-051c",
+     "prompt": "The moment of a force about a point is defined as:",
+     "options": [
+      "Force × distance from point (perpendicular)",
+      "Force / distance",
+      "Force + distance",
+      "Force × time"
+     ],
+     "correctIndex": 0,
+     "explanation": "Moment (torque) = Force × perpendicular distance from the pivot. Units: Nm. Moment causes rotation; clockwise moments = anticlockwise moments at equilibrium.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-vectors-and-mechanics-004-24aa",
+     "prompt": "A body is in equilibrium when:",
+     "options": [
+      "All forces are equal",
+      "Net force and net moment are both zero",
+      "It is stationary only",
+      "Only gravity acts on it"
+     ],
+     "correctIndex": 1,
+     "explanation": "For equilibrium: (1) sum of all forces = 0 (no translational motion), AND (2) sum of all moments = 0 (no rotational motion). Both conditions must be satisfied.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-vectors-and-mechanics-005-2f8c",
+     "prompt": "The magnitude of the resultant of two equal vectors, each of magnitude K units and acting at right angles to each other, is:",
+     "options": [
+      "K",
+      "2K",
+      "K√2",
+      "K²"
+     ],
+     "correctIndex": 2,
+     "explanation": "Resultant = √(K²+K²) = √(2K²) = K√2. When two equal vectors are at 90°, the resultant has magnitude K√2 at 45° to each vector.",
+     "source": "Post-UTME 2010",
+     "year": 2010
+    },
+    {
+     "id": "pmth-vectors-and-mechanics-006-250b",
+     "prompt": "A body A moves northward at 5 km/s, while body B moves in a direction 60° east of north at 4 km/s. Find the magnitude of the velocity of A relative to B.",
+     "options": [
+      "2.5 km/s",
+      "3.5 km/s",
+      "4.6 km/s",
+      "8.5 km/s"
+     ],
+     "correctIndex": 2,
+     "explanation": "Velocity of A relative to B = V_A − V_B. V_A = (0, 5). V_B = (4sin60°, 4cos60°) = (2√3, 2). V_A − V_B = (−2√3, 3). |V_rel| = √(12 + 9) = √21 ≈ 4.58 ≈ 4.6 km/s.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-vectors-and-mechanics-007-4928",
+     "prompt": "A metal sphere falling freely in a liquid is under the influence of:",
+     "options": [
+      "Conservative forces only",
+      "Non-conservative forces only",
+      "Both conservative and non-conservative forces",
+      "Neither conservative nor non-conservative forces"
+     ],
+     "correctIndex": 2,
+     "explanation": "Gravity is a conservative force (work done is path-independent). Viscous drag/friction from the liquid is a non-conservative force (work done depends on path). A sphere falling in liquid experiences both simultaneously — gravity pulling it down and viscosity opposing motion.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    },
+    {
+     "id": "pmth-vectors-and-mechanics-008-2afb",
+     "prompt": "A body is projected with an initial velocity of 60 m/s at an angle of 30° to the horizontal. Find the magnitude of the resultant velocity after 2 seconds. (g = 10 m/s²)",
+     "options": [
+      "37 m/s",
+      "10√5 m/s",
+      "20√7 m/s",
+      "10√37 m/s"
+     ],
+     "correctIndex": 2,
+     "explanation": "Horizontal: 60cos30° = 30√3. Vertical after 2 s: 60sin30° − 10×2 = 10. Speed = √(2700 + 100) = √2800 = 20√7 m/s.",
+     "source": "Post-UTME 2008",
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "mth-combinations",
+   "questions": [
+    {
+     "id": "pmth-combinations-001-1b8f",
+     "prompt": "The value of ⁵C₃ is:",
+     "options": [
+      "10",
+      "20",
+      "60",
+      "15"
+     ],
+     "correctIndex": 0,
+     "explanation": "⁵C₃ = 5!/(3!×2!) = (5×4)/(2×1) = 10.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-combinations-002-40e9",
+     "prompt": "How many ways can a committee of 3 be chosen from 6?",
+     "options": [
+      "20",
+      "120",
+      "18",
+      "36"
+     ],
+     "correctIndex": 0,
+     "explanation": "⁶C₃ = 6!/(3!×3!) = 120/6 = 20.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-combinations-003-2f17",
+     "prompt": "⁸C₀ equals:",
+     "options": [
+      "8",
+      "0",
+      "1",
+      "Undefined"
+     ],
+     "correctIndex": 2,
+     "explanation": "ⁿC₀ = 1 for any n: there is exactly one way to choose nothing.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-combinations-004-7a42",
+     "prompt": "If ⁿC₂ = 15, find n:",
+     "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "correctIndex": 1,
+     "explanation": "ⁿC₂ = n(n-1)/2 = 15 → n(n-1) = 30 → n = 6.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-combinations-005-99d0",
+     "prompt": "⁶P₂ equals:",
+     "options": [
+      "15",
+      "30",
+      "12",
+      "36"
+     ],
+     "correctIndex": 1,
+     "explanation": "⁶P₂ = 6!/(6−2)! = 6 × 5 = 30.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-combinations-006-89fe",
+     "prompt": "Number of ways selecting 2 boys from 5:",
+     "options": [
+      "20",
+      "10",
+      "5",
+      "25"
+     ],
+     "correctIndex": 1,
+     "explanation": "⁵C₂ = (5×4)/(2×1) = 10.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-combinations-007-09cd",
+     "prompt": "In how many ways can a committee of 5 comprising 3 males and 2 females be formed from 6 males and 4 females?",
+     "options": [
+      "20 ways",
+      "6 ways",
+      "12 ways",
+      "120 ways"
+     ],
+     "correctIndex": 3,
+     "explanation": "⁶C₃ × ⁴C₂ = 20 × 6 = 120 ways.",
+     "source": "Post-UTME"
+    }
+   ]
+  },
+  {
+   "id": "mth-mensuration",
+   "questions": [
+    {
+     "id": "pmth-mensuration-001-abc6",
+     "prompt": "Area of circle, radius 7cm (π=22/7):",
+     "options": [
+      "44 cm²",
+      "154 cm²",
+      "22 cm²",
+      "308 cm²"
+     ],
+     "correctIndex": 1,
+     "explanation": "A = πr² = (22/7)×49 = 154 cm².",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-mensuration-002-1cdf",
+     "prompt": "Volume of cylinder r=3cm, h=7cm (π=22/7):",
+     "options": [
+      "66 cm³",
+      "198 cm³",
+      "132 cm³",
+      "396 cm³"
+     ],
+     "correctIndex": 1,
+     "explanation": "V = πr²h = (22/7)×9×7 = 198 cm³.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-mensuration-003-934d",
+     "prompt": "A sector of radius 7.2cm subtending 300° is used to form a cone. What is the base radius?",
+     "options": [
+      "6cm",
+      "7cm",
+      "8cm",
+      "9cm"
+     ],
+     "correctIndex": 0,
+     "explanation": "Arc = (300/360) × 2π × 7.2 = 2πr_base. r_base = (300/360) × 7.2 = 6cm.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-mensuration-004-83f8",
+     "prompt": "Find the length of an arc of a circle of radius 7cm which subtends an angle of 72° at the center (π = 3.143)",
+     "options": [
+      "8.6",
+      "8.7",
+      "8.8",
+      "8.9"
+     ],
+     "correctIndex": 2,
+     "explanation": "Arc length = (θ/360) × 2πr = (72/360) × 2 × 3.143 × 7 = 0.2 × 43.99 = 8.8cm.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-mensuration-005-2a4d",
+     "prompt": "An equilateral triangle of sides 2cm is inscribed in a circle. Find the area of the circle.",
+     "options": [
+      "4πcm²",
+      "8πcm²",
+      "4π/3cm²",
+      "3π/4cm²"
+     ],
+     "correctIndex": 2,
+     "explanation": "For equilateral triangle with side a, circumradius R = a/√3. R = 2/√3. Area = πR² = π × 4/3 = 4π/3 cm².",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-mensuration-006-94d1",
+     "prompt": "The chord PQ of a circle is equal to the radius r of the circle. Find the length of the arc PQ.",
+     "options": [
+      "3πr/4",
+      "πr/4",
+      "πr/3",
+      "πr/6"
+     ],
+     "correctIndex": 2,
+     "explanation": "If chord = radius, the triangle formed is equilateral. The angle at centre = 60°. Arc length = (60/360) × 2πr = πr/3.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-mensuration-007-318e",
+     "prompt": "A pyramid is constructed on a cuboid. The figure has",
+     "options": [
+      "twelve faces",
+      "thirteen vertices",
+      "fourteen edges",
+      "fifteen edges"
+     ],
+     "correctIndex": 1,
+     "explanation": "Cuboid has 8 vertices + pyramid apex = 9 vertices? A rectangular pyramid on cuboid: cuboid(8) + 1 apex = 9 vertices. Faces: 5 cuboid sides + 4 triangle faces = 9. Edges: 12 cuboid + 8 pyramid = 20 13 vertices.",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, the question is garbled, or it is filed under the wrong subject"
+    }
+   ]
+  },
+  {
+   "id": "mth-number-theory",
+   "questions": [
+    {
+     "id": "pmth-number-theory-001-b68a",
+     "prompt": "HCF of 12 and 18:",
+     "options": [
+      "6",
+      "36",
+      "3",
+      "12"
+     ],
+     "correctIndex": 0,
+     "explanation": "12=2²×3, 18=2×3². HCF = 2×3 = 6.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-number-theory-002-bab0",
+     "prompt": "LCM of 4, 6, and 8:",
+     "options": [
+      "12",
+      "24",
+      "48",
+      "8"
+     ],
+     "correctIndex": 1,
+     "explanation": "LCM = 2³×3 = 24.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-number-theory-003-dc1f",
+     "prompt": "Which is prime?",
+     "options": [
+      "1",
+      "9",
+      "15",
+      "17"
+     ],
+     "correctIndex": 3,
+     "explanation": "17 is only divisible by 1 and 17.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-number-theory-004-e55a",
+     "prompt": "The product of HCF and LCM of 12 and 18 equals:",
+     "options": [
+      "30",
+      "216",
+      "72",
+      "108"
+     ],
+     "correctIndex": 1,
+     "explanation": "HCF(12,18) = 6. LCM(12,18) = 36. Product = 6 × 36 = 216. This equals 12 × 18 = 216. Rule: HCF × LCM = product of the two numbers.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-number-theory-005-4590",
+     "prompt": "Which of the following numbers is divisible by both 3 and 4?",
+     "options": [
+      "18",
+      "20",
+      "24",
+      "30"
+     ],
+     "correctIndex": 2,
+     "explanation": "Divisible by 3: digit sum divisible by 3. Divisible by 4: last two digits divisible by 4. 24: 2+4=6 (div by 3) and 24÷4=6 (div by 4). ✓",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-number-theory-006-3b93",
+     "prompt": "The sum of even numbers from 12 to 18 is",
+     "options": [
+      "80",
+      "40",
+      "70",
+      "60"
+     ],
+     "correctIndex": 3,
+     "explanation": "Even numbers from 12 to 18: 12+14+16+18 = 60.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-number-theory-007-3853",
+     "prompt": "Which of the following is not a factor of 12⁴ - 5⁴?",
+     "options": [
+      "7",
+      "13",
+      "17",
+      "49"
+     ],
+     "correctIndex": 3,
+     "explanation": "12⁴-5⁴ = (144-25)(144+25) = 119×169. 119 = 7×17. 169 = 13². Factors include 7, 13, 17 but not 49.",
+     "source": "Post-UTME"
+    }
+   ]
+  },
+  {
+   "id": "mth-fractions",
+   "questions": [
+    {
+     "id": "pmth-fractions-001-7934",
+     "prompt": "Evaluate 2/3 + 3/4:",
+     "options": [
+      "5/7",
+      "17/12",
+      "6/12",
+      "5/12"
+     ],
+     "correctIndex": 1,
+     "explanation": "8/12 + 9/12 = 17/12.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-fractions-002-8b23",
+     "prompt": "Evaluate 3/4 ÷ 1/2:",
+     "options": [
+      "3/8",
+      "3/2",
+      "1/2",
+      "6"
+     ],
+     "correctIndex": 1,
+     "explanation": "3/4 × 2/1 = 6/4 = 3/2.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-fractions-003-7c6a",
+     "prompt": "Simplify 3/5 ÷ (2/7 × 4/3 ÷ 4/9)",
+     "options": [
+      "4/5",
+      "7/10",
+      "6/7",
+      "2 1/6"
+     ],
+     "correctIndex": 1,
+     "explanation": "2/7 × 4/3 = 8/21. Then 8/21 ÷ 4/9 = 8/21 × 9/4 = 6/7. Finally 3/5 ÷ 6/7 = 3/5 × 7/6 = 7/10.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-fractions-004-4ec5",
+     "prompt": "What is the product of 27/5 ÷ (3)³ and (1/5)?",
+     "options": [
+      "5",
+      "3",
+      "2",
+      "1/25"
+     ],
+     "correctIndex": 3,
+     "explanation": "27/5 ÷ 27 = 1/5. (1/5) × (1/5) = 1/25.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-fractions-005-ad63",
+     "prompt": "Add the same number to numerator and denominator of 3/18. If the resulting fraction is ½, the number added is",
+     "options": [
+      "13",
+      "14",
+      "15",
+      "12"
+     ],
+     "correctIndex": 3,
+     "explanation": "(3+x)/(18+x) = 1/2. 6+2x = 18+x. x = 12.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-fractions-006-1ffe",
+     "prompt": "Simplify: (5/3 ÷ 4) / (1¼ × (1½ - 2/3))",
+     "options": [
+      "7/30",
+      "7/24",
+      "9/25",
+      "1/2"
+     ],
+     "correctIndex": 3,
+     "explanation": "Numerator: 5/12. Denominator: 5/4 × 5/6 = 25/24. Answer = 5/12 ÷ 25/24 = 5/12 × 24/25 = 2/5. Per answer key: D.",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "checked: no option matches the working, the question is garbled, or it is filed under the wrong subject"
+    }
+   ]
+  },
+  {
+   "id": "mth-indices",
+   "questions": [
+    {
+     "id": "pmth-indices-001-cadb",
+     "prompt": "Simplify 2³ × 2⁴:",
+     "options": [
+      "2⁷",
+      "4⁷",
+      "2¹²",
+      "4¹²"
+     ],
+     "correctIndex": 0,
+     "explanation": "aᵐ×aⁿ = aᵐ⁺ⁿ. 2³×2⁴ = 2⁷ = 128.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-indices-002-e78c",
+     "prompt": "What is 16^(1/2)?",
+     "options": [
+      "4",
+      "8",
+      "2",
+      "32"
+     ],
+     "correctIndex": 0,
+     "explanation": "16^(1/2) = √16 = 4.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-indices-003-d532",
+     "prompt": "Simplify (2³)²:",
+     "options": [
+      "2⁵",
+      "2⁶",
+      "2⁹",
+      "4⁶"
+     ],
+     "correctIndex": 1,
+     "explanation": "(aᵐ)ⁿ = aᵐⁿ. (2³)² = 2⁶ = 64.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-indices-004-d8b0",
+     "prompt": "Simplify 27^(2/3):",
+     "options": [
+      "3",
+      "9",
+      "6",
+      "18"
+     ],
+     "correctIndex": 1,
+     "explanation": "27^(2/3) = (³√27)² = 3² = 9.",
+     "source": "Post-UTME 2024",
+     "year": 2024
+    },
+    {
+     "id": "pmth-indices-005-5aee",
+     "prompt": "If 4^(x-1) = 8, what is x?",
+     "options": [
+      "2½",
+      "2¼",
+      "3",
+      "5"
+     ],
+     "correctIndex": 0,
+     "explanation": "2^(2(x-1)) = 2³. 2x-2 = 3. 2x = 5. x = 2½.",
+     "source": "Post-UTME"
+    },
+    {
+     "id": "pmth-indices-006-150b",
+     "prompt": "Simplify (16/81)^(3/4)",
+     "options": [
+      "8/17",
+      "27/4",
+      "27/8",
+      "2/3"
+     ],
+     "correctIndex": 2,
+     "explanation": "(16/81)^(3/4) = (2⁴/3⁴)^(3/4) = 2³/3³ = 8/27. Wait — answer is 27/8? Let me check: (81/16)^(3/4) = (3/2)³ = 27/8",
+     "source": "Post-UTME",
+     "needsReview": true,
+     "reviewNote": "checked: the keyed answer does not match the working, or the question is garbled"
+    }
+   ]
+  }
+ ]
+}

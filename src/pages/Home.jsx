@@ -86,7 +86,7 @@ export default function Home() {
       {/* Real numbers */}
       <section className="bg-gradient-to-r from-cobalt-deep via-cobalt to-[#8B5CFF] text-white px-5 sm:px-7 py-9" data-testid="stats-strip">
         <div className="max-w-[1120px] mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-          <Stat value={jambCourses.length} label="JAMB subjects" />
+          <Stat value={jambCourses.filter((c) => c.code.startsWith('J')).length} label="JAMB subjects" />
           <Stat value={jambQuestions} label="JAMB and Post-UTME questions" format />
           <Stat value={jambLessons} label="JAMB topic lessons" />
           <Stat value="400" label="mock exam score scale" />

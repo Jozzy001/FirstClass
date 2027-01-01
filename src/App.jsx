@@ -44,6 +44,12 @@ import JambMock from './pages/JambMock.jsx'
 import JambSubject from './pages/JambSubject.jsx'
 import Jamb from './pages/Jamb.jsx'
 import PostUtme from './pages/PostUtme.jsx'
+import PostUtmeDrill from './pages/PostUtmeDrill.jsx'
+import PostUtmeProgress from './pages/PostUtmeProgress.jsx'
+import CbtMode from './pages/CbtMode.jsx'
+import JambPast from './pages/JambPast.jsx'
+import JambPastYear from './pages/JambPastYear.jsx'
+import PostUtmeFresh from './pages/PostUtmeFresh.jsx'
 import { previewingAsStudent } from './data/plans.js'
 import { TopicGate, TestGate, ExamGate } from './components/Gates.jsx'
 import AppHeader from './components/AppHeader.jsx'
@@ -151,6 +157,15 @@ export default function App() {
       <Route path="/add-courses" element={<RequireAuth><AddCourses /></RequireAuth>} />
       <Route path="/jamb" element={<RequireAuth><Jamb /></RequireAuth>} />
       <Route path="/postutme" element={<RequireAuth><PostUtme /></RequireAuth>} />
+      <Route path="/postutme/cbt" element={<RequireAuth><CbtMode track="postutme" /></RequireAuth>} />
+      <Route path="/postutme/fresh" element={<RequireAuth><PostUtmeFresh /></RequireAuth>} />
+      <Route path="/postutme/progress" element={<RequireAuth><PostUtmeProgress /></RequireAuth>} />
+      <Route path="/postutme/drill/:code/:topicId" element={<RequireAuth><PostUtmeDrill /></RequireAuth>} />
+      <Route path="/jamb/cbt" element={<RequireAuth><CbtMode track="jamb" /></RequireAuth>} />
+      <Route path="/jamb/progress" element={<RequireAuth><PostUtmeProgress track="jamb" /></RequireAuth>} />
+      <Route path="/jamb/past" element={<RequireAuth><JambPast /></RequireAuth>} />
+      <Route path="/jamb/past/:code" element={<RequireAuth><JambPast /></RequireAuth>} />
+      <Route path="/jamb/past/:code/:year" element={<RequireAuth><JambPastYear /></RequireAuth>} />
       <Route path="/jamb/subject/:code" element={<RequireAuth><JambSubject /></RequireAuth>} />
       <Route path="/jamb/mock" element={<RequireAuth><JambMock /></RequireAuth>} />
       <Route path="/course/:code" element={<RequireAuth><CourseTopics /></RequireAuth>} />

@@ -191,6 +191,89 @@
        "explanation": "The digit after the second decimal place is 6, so round the 5 up to 6."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts (1 of 3)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ If a rod of length 250cm is measured as 255cm in error, what is the percentage error in measurement? → **2** — Percentage error = (|255-250|/250) × 100 = (5/250) × 100 = 2%.",
+      "▸ Without using tables, find the numerical value of log₇49 + log₇(1/7). → **1** — log₇49 = log₇(7²) = 2. log₇(1/7) = -1. Sum = 2 + (-1) = 1.",
+      "▸ P sold his bicycle to Q at a profit of 10%. Q sold it to R for ₦209 at a loss of 5%. How much did the bicycle cost P? → **₦200** — Let P's cost = x. Q's cost = 1.10x. R's price = 0.95 × 1.10x = 1.045x = 209 → x = 200.",
+      "▸ A man invested a total of ₦50,000 in two companies. If these companies pay dividends of 6% and 8% respectively, how much did he invest at 8% if the total yield is ₦3,700? → **₦35,000** — Let x = amount at 8%. 0.08x + 0.06(50000−x) = 3700 → 0.02x = 700 → x = 35,000.",
+      "▸ Arrange the following numbers in ascending order of magnitude: 6/7, 13/15, 0.865 → **6/7 < 0.865 < 13/15** — 6/7 ≈ 0.8571, 0.865, and 13/15 ≈ 0.8667. In ascending order: 6/7 < 0.865 < 13/15.",
+      "▸ In the equation below, solve for x if all the numbers are in base 2: 11/x = 1000/(x + 101) → **11** — In base 10: 11₂ = 3, 1000₂ = 8, 101₂ = 5. So 3/x = 8/(x+5), giving 3x + 15 = 8x, so x = 3, which is 11 in base 2.",
+      "▸ Without using tables, evaluate: log₂4 + log₄2 - log₂₅5 → **2** — log₂4 = 2, log₄2 = ½, log₂₅5 = ½. Sum = 2 + ½ - ½ = 2.",
+      "▸ 22½% of the Nigerian Naira is equal to 17 1/10% of a foreign currency M. What is the conversion rate of M to the Naira? → **1M = 1 18/57 N** — 22.5% of N = 17.1% of M, so 1M = (22.5/17.1) N = 225/171 N = 25/19 N = 1 6/19 N = 1 18/57 N.",
+      "▸ Evaluate (212)₃ - (121)₃ + (222)₃ → **(1020)₃** — In base 10: 212₃ = 2×9 + 1×3 + 2 = 23, 121₃ = 9 + 6 + 1 = 16, 222₃ = 18 + 6 + 2 = 26. So 23 - 16 + 26 = 33. In base 3, 33 = 1×27 + 0×9 + 2×3 + 0, which is 1020₃.",
+      "▸ If Musa scored 75 in Biology instead of 57, his average mark in four subjects would have been 60. What was his total mark? → **222** — With 75, the total would be 60 × 4 = 240. His actual total, with 57 instead of 75, is 240 - (75 - 57) = 240 - 18 = 222.",
+      "▸ Find the smallest number by which 252 can be multiplied to obtain a perfect square. → **7** — 252 = 2² × 3² × 7. Only the factor 7 has an odd power, so multiplying by 7 makes every power even and gives a perfect square.",
+      "▸ Find the reciprocal of: (2/3) ÷ (1/2 + 1/3) → **5/4** — 1/2 + 1/3 = 5/6. Then (2/3) ÷ (5/6) = (2/3) × (6/5) = 4/5. The reciprocal of 4/5 is 5/4.",
+      "▸ Find the least length of a rod which can be cut into exactly equal strips, each of either 40cm or 48cm in length. → **240cm** — This is the LCM of 40 and 48. 40 = 2³ × 5 and 48 = 2⁴ × 3, so the LCM = 2⁴ × 3 × 5 = 240cm.",
+      "▸ A rectangular lawn has an area of 1815 square yards. If its length is 50 metres, find its width in metres. (Given that 1 metre = 1.1 yards.) → **30.00** — Length in yards = 50 × 1.1 = 55 yards. Width in yards = 1815/55 = 33 yards. Width in metres = 33/1.1 = 30 metres.",
+      "▸ A train moves from P to Q at an average speed of 90km/hr and immediately returns from Q to P through the same route at an average speed of 45km/h. Find the average speed for the entire journey. → **60.00km/hr** — For a round trip, average speed = 2v₁v₂/(v₁ + v₂) = 2 × 90 × 45/135 = 8100/135 = 60km/hr.",
+      "▸ Peter's weekly wages are ₦20.00 for the first 20 weeks and ₦36.00 for the next 24 weeks. Find his average weekly wage for the remaining 8 weeks of the year, if his average weekly wage for the whole year is ₦30.00. → **₦37.00** — Total for the year = 30 × 52 = 1,560. The first 44 weeks earn 20 × 20 + 36 × 24 = 400 + 864 = 1,264. The remaining 8 weeks earn 1,560 - 1,264 = 296. Average = 296/8 = 37.",
+      "▸ By selling 20 oranges for ₦1.35 a trader makes a profit of 8%. What is his percentage gain or loss if he sells the same 20 oranges for ₦1.10? → **12%** — Cost price = 1.35/1.08 = 1.25. Selling at 1.10 gives (1.10 - 1.25)/1.25 × 100 = -12%, which is a 12% loss.",
+      "▸ Simplify without using tables: (log₂6 - log₂3) / (log₂8 - 2log₂(1/2)) → **1/5** — log₂6 - log₂3 = log₂2 = 1. In the denominator, log₂8 = 3 and 2log₂(1/2) = -2, so it is 3 - (-2) = 5. The result is 1/5."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
+    },
+    {
+     "id": "past-facts-2",
+     "title": "Past-question facts (2 of 3)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ A 5.0g of salt was weighed by Tunde as 5.1g. What is the percentage error? → **2** — Percentage error = (0.1/5.0) × 100 = 2%.",
+      "▸ A taxpayer is allowed 1/8th of his income tax free, and pays 20% on the remainder. If he pays ₦490.00 tax, what is his income? → **₦2,800.00** — Taxable income = 7I/8. Tax = 0.2 × 7I/8 = 7I/40 = 490, so I = 490 × 40/7 = 2,800.",
+      "▸ If a = -3, b = 2, c = 4, calculate (a³ - b³ - c^(1/2)) / (b + 1 - c) → **37** — a³ = -27, b³ = 8 and √c = 2. The numerator is -27 - 8 - 2 = -37. The denominator is 2 + 1 - 4 = -1. The result is -37/-1 = 37.",
+      "▸ Which of the following is in descending order? → **9/10, 4/5, 3/4, 7/10** — Converting to decimals: 9/10 = 0.9, 4/5 = 0.8, 3/4 = 0.75 and 7/10 = 0.7. These values steadily decrease, so the first list is in descending order.",
+      "▸ If a:b = 5:8 and x:y = 25:16, evaluate a/x : b/y → **2:5** — a/x = 5/25 = 1/5 and b/y = 8/16 = 1/2. Therefore (1/5):(1/2) = 2:5.",
+      "▸ At what rate would a sum of ₦100.00 deposited for 5 years raise an interest of ₦7.50? → **1½%** — I = PRT/100, so 7.5 = 100 × R × 5/100 = 5R. So R = 1.5%.",
+      "▸ Factory P produces 20,000 bags of cement per day while factory Q produces 15,000 bags per day. If P reduces production by 5% and Q increases production by 5%, determine the effective loss in the number of bags produced per day by the two factories. → **250** — P's new output is 19,000 (a loss of 1,000). Q's new output is 15,750 (a gain of 750). The net change is -1,000 + 750 = -250, a net loss of 250 bags.",
+      "▸ Musa borrows ₦10.00 at 2% per month interest and repays ₦8.00 after 4 months. How much does he still owe? → **₦2.80** — Interest for 4 months = 10 × 0.02 × 4 = 0.80, so he owes 10.80 in total. After repaying 8.00, he still owes 10.80 - 8.00 = ₦2.80.",
+      "▸ If 3 gallons of spirit containing 20% water are added to 5 gallons of another spirit containing 15% water, what percentage of the mixture is water? → **16 7/8%** — Water = 3 × 0.2 + 5 × 0.15 = 0.6 + 0.75 = 1.35 gallons, out of 8 gallons in all. The percentage = 1.35/8 × 100 = 16.875% = 16 7/8%.",
+      "▸ Simplify: 2log(2/5) - log(72/125) + log9 → **1 - 2log2** — Combine: log[(4/25) × (125/72) × 9] = log(5/2) = log 5 - log 2. In base 10, log 5 = 1 - log 2, so the result is 1 - 2 log 2.",
+      "▸ Find the base n if the number 34 in base n is equal to 10011₂ → **5** — 10011₂ = 16 + 2 + 1 = 19 in base 10. Also 34 in base n is 3n + 4. So 3n + 4 = 19, which gives 3n = 15 and n = 5.",
+      "▸ Change 71 (base 10) to base 8. → **107 (base 8)** — Divide 71 by 8 successively: 71 ÷ 8 = 8 remainder 7; 8 ÷ 8 = 1 remainder 0; 1 ÷ 8 = 0 remainder 1. Reading the remainders upwards gives 107 (base 8).",
+      "▸ Evaluate: 1/3 ÷ [5/7 (9/10 - 1 + 3/4)] → **28/39**",
+      "▸ The length of a notebook, 15 cm, was measured as 16.8 cm. Calculate the percentage error to 2 significant figures. → **12.00%** — Error = 16.8 - 15 = 1.8 cm. Percentage error = (1.8/15) × 100 = 12%. To 2 significant figures, this is 12%.",
+      "▸ A trader bought 100 oranges at 5 for ₦1.20. 20 oranges got spoilt and the remaining were sold at 4 for ₦1.50. Find the percentage gain or loss. → **25% gain**",
+      "▸ Divide 2434_5 by 42_5, expressing the quotient in base 5. → **31_5** — 2434_5 = 369_10 and 42_5 = 22_10. Dividing gives 369 = 22 × 16 + 17. The quotient 16_10 is 31_5. Therefore the quotient is 31_5, with remainder 17_10 = 32_5.",
+      "▸ If the population of a town was 240,000 in January 1998 and it increased by 2% each year, what would be the population of the town in January 2000? → **249,696** — Population in January 1999 = 240,000 × 1.02 = 244,800. Population in January 2000 = 244,800 × 1.02 = 249,696.",
+      "▸ Audu bought an article for ₦50,000 and sold it to Femi at a loss of x%. Femi later sold the article to Oche at a profit of 40%. If Femi made a profit of ₦10,000, find the value of x. → **50**"
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
+    },
+    {
+     "id": "past-facts-3",
+     "title": "Past-question facts (3 of 3)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ A car dealer bought a second-hand car for ₦250,000.00 and spent ₦70,000.00 refurbishing it. He then sold the car for ₦400,000.00. What is the percentage gain? → **25%** — Total cost price = ₦250,000 + ₦70,000 = ₦320,000. Profit = ₦400,000 - ₦320,000 = ₦80,000. Percentage gain = (₦80,000 / ₦320,000) × 100% = 25%.",
+      "▸ A trader bought goats for ₦4,000 each. He sold them for ₦180,000 at a loss of 25%. How many goats did he buy? → **60** — A loss of 25% means the selling price is 75% of the cost price. Therefore total cost price = ₦180,000 / 0.75 = ₦240,000. Number of goats = ₦240,000 / ₦4,000 = 60.",
+      "▸ A student measures a piece of rope and finds that it is 1.26 m long. If the actual length of the rope is 1.25 m, what is the percentage error in the measurement? → **0.80%** — Error = 1.26 − 1.25 = 0.01 m. Percentage error = 0.01/1.25 × 100 = 0.8%.",
+      "▸ Express the product of 0.00043 and 2000 in standard form. → **8.6 × 10⁻¹** — 0.00043 × 2000 = 0.86. Standard form needs one non-zero digit before the point: 0.86 = 8.6 × 10⁻¹.",
+      "▸ Some strips of sticks of lengths 7 cm, 9 cm and 27 cm were cut, each kind exactly, from a single stem of a tree without a remainder. Find the shortest possible length of that stem. → **189 cm** — The stem must be a common multiple of 7, 9 and 27. LCM = 7 × 27 = 189 cm.",
+      "▸ Evaluate 5⅓ × 7¼ ÷ 116/27 → **9** — Convert to improper fractions: 5⅓ = 16/3, 7¼ = 29/4. Then 16/3 × 29/4 = 116/3. Dividing by 116/27 means multiplying by 27/116: 116/3 × 27/116 = 27/3 = 9.",
+      "▸ Express the product of 0.000128 and 0.00125 in standard form. → **1.6 × 10⁻⁷** — Write each in standard form: 1.28 × 10⁻⁴ and 1.25 × 10⁻³. Multiply the numbers (1.28 × 1.25 = 1.6) and add the powers (−4 + −3 = −7): 1.6 × 10⁻⁷.",
+      "▸ Express 0.375 as a fraction in its simplest form. → **3/8** — 0.375 = 375/1000. Divide top and bottom by 125 to get 3/8.",
+      "▸ Evaluate (2/5) ÷ (4/7). → **7/10** — To divide by a fraction, multiply by its reciprocal: 2/5 × 7/4 = 14/20 = 7/10.",
+      "▸ A cinema hall contains a certain number of people. If 22½% are children, 47½% are men and 84 are women, find the number of men in the hall. → **133** — Women are 100% − 22½% − 47½% = 30% of the people. So the total = 84/0.30 = 280, and the number of men = 0.475 × 280 = 133.",
+      "▸ Three teachers shared a packet of chalk. The first teacher got 2/5 of the chalk and the second teacher received 2/15 of the remainder. What fraction did the third teacher receive? → **13/25** — The remainder after the first teacher is 3/5. The second teacher gets (2/15)(3/5) = 2/25. The third teacher gets 3/5 − 2/25 = 15/25 − 2/25 = 13/25."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -377,6 +460,117 @@
        "explanation": "Divide by 4: 2ˣ = 16 = 2⁴. So x = 4."
       }
      ]
+    },
+    {
+     "id": "exam-facts",
+     "title": "Indices, standard form and approximation: methods the exam keeps asking",
+     "body": [
+      "**Laws:** aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ; a^(1/n) = ⁿ√a. **Standard form:** A × 10ⁿ with 1 ≤ A < 10. Examples: 0.0014 × 0.011 = **1.54 × 10⁻⁵**; (0.00275 × 0.00640)/(0.025 × 0.08) = **8.8 × 10⁻³**; 241.34 × (3 × 10⁻³)² = 241.34 × 9 × 10⁻⁶ = 0.002172 (4 s.f.). **Significant figures vs decimal places:** count s.f. from the first non-zero digit; d.p. after the point: 35/6 = 5.8333… → **5.83 (3 s.f.)** vs **5.833 (3 d.p.)**. **Sequences with indices:** GP term Tₙ = arⁿ⁻¹ (4, 8, 16, … → T₁₁ = 4 × 2¹⁰ = **2¹²**); sum Sₙ = a(rⁿ − 1)/(r − 1) (3, 6, 12, … S₁₈ = **3(2¹⁸ − 1)**). **Factorising:** a³ + b³ = (a + b)(a² − ab + b²); a³ − b³ = (a − b)(a² + ab + b²): 8a + 125ax³ = a(8 + 125x³) = **a(2 + 5x)(4 − 10x + 25x²)**. **Prime factors of 2,520** = 2³ × 3² × 5 × 7 → **2, 3, 5, 7**. **Variation:** x ∝ 1/∛y with x = 1 at y = 8 gives k = 2, so x = 3 gives ∛y = 2/3 and **y = 8/27**."
+     ],
+     "keyPoints": [
+      "Same base: add exponents when multiplying.",
+      "Standard form: one non-zero digit before the point.",
+      "GP: Tₙ = arⁿ⁻¹; Sₙ = a(rⁿ − 1)/(r − 1).",
+      "Sum/difference of cubes factorise."
+     ],
+     "exercises": [
+      {
+       "prompt": "0.0014 × 0.011 in standard form is",
+       "options": [
+        "1.54 × 10⁻⁵",
+        "1.54 × 10⁻⁴",
+        "15.4 × 10⁻⁶",
+        "1.54 × 10⁻⁶"
+       ],
+       "correctIndex": 0,
+       "explanation": "14 × 11 = 154."
+      },
+      {
+       "prompt": "The eleventh term of 4, 8, 16, … is",
+       "options": [
+        "2¹²",
+        "2¹¹",
+        "2¹⁰",
+        "4¹¹"
+       ],
+       "correctIndex": 0,
+       "explanation": "4 × 2¹⁰."
+      },
+      {
+       "prompt": "The distinct prime factors of 2,520 are",
+       "options": [
+        "2, 3, 5, 7",
+        "2, 3, 5",
+        "2, 3, 7",
+        "3, 5, 7"
+       ],
+       "correctIndex": 0,
+       "explanation": "2³×3²×5×7."
+      },
+      {
+       "prompt": "a³ + b³ factorises as",
+       "options": [
+        "(a + b)(a² − ab + b²)",
+        "(a + b)(a² + ab + b²)",
+        "(a − b)(a² + ab + b²)",
+        "(a + b)³"
+       ],
+       "correctIndex": 0,
+       "explanation": "Sum of cubes."
+      }
+     ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts (1 of 2)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ Simplify: (9^(1/3) × 27^(-1/2)) / (3^(-1/6) × 3^(-2/3)) → **1** — 9^(1/3) = 3^(2/3) and 27^(-1/2) = 3^(-3/2). The numerator is 3^(2/3 - 3/2) = 3^(-5/6). The denominator is 3^(-1/6 - 2/3) = 3^(-5/6). The ratio is 3^(0) = 1.",
+      "▸ Find the eleventh term of the progression 4, 8, 16, ... → **2¹²** — This is a GP with a = 4 = 2² and r = 2. Term n = 2² × 2^(n-1) = 2^(n+1). Term 11 = 2¹².",
+      "▸ The thickness of an 800-paged book is 18mm. Calculate the thickness of one leaf of the book, giving your answer in metres and in standard form. → **4.50 × 10^(-5) m** — A leaf has a page on each side, so 800 pages = 400 leaves. Thickness of one leaf = 18mm/400 = 0.045mm = 0.045 × 10^(-3) m = 4.50 × 10^(-5) m.",
+      "▸ If x varies inversely as the cube root of y and x = 1 when y = 8, find y when x = 3 → **8/27** — x = k/y^(1/3). From 1 = k/8^(1/3) = k/2, k = 2. When x = 3: 3 = 2/y^(1/3), so y^(1/3) = 2/3 and y = (2/3)³ = 8/27.",
+      "▸ Evaluate: 2,700,000 × 0.03 ÷ 18,000 → **4.5 × 10^0** — 2,700,000 × 0.03 = 81,000. Then 81,000 ÷ 18,000 = 4.5 = 4.5 × 10^0.",
+      "▸ A cylindrical metal pipe 1m long has an outer diameter of 7.2cm and an inner diameter of 2.8cm. Find the volume of metal used for the cylinder. → **1,100πcm^3** — Outer radius = 3.6cm, inner radius = 1.4cm and length = 100cm. Volume = π(3.6^2 - 1.4^2) × 100 = π(12.96 - 1.96) × 100 = 1,100πcm^3.",
+      "▸ Simplify and express in standard form: (0.00275 × 0.00640) / (0.025 × 0.08) → **8.8 × 10^(-3)** — Numerator = 1.76 × 10^(-5). Denominator = 2 × 10^(-3). The result is 0.88 × 10^(-2) = 8.8 × 10^(-3).",
+      "▸ Simplify: 3log₆9 + log₆12 + log₆64 - log₆72 → **5** — The expression = log₆(9³ × 12 × 64/72) = log₆(7776). Since 6^(5) = 7776, this equals 5.",
+      "▸ Find the sum of the first 18 terms of the progression 3, 6, 12, ... → **3(2^(18)-1)** — This is a GP with a = 3 and r = 2. The sum = a(r^(n) - 1)/(r - 1) = 3(2^(18) - 1)/1 = 3(2^(18) - 1).",
+      "▸ Simplify: [(1.25 × 10^(4)) × (2.0 × 10^(-1))] / (6.25 × 10^(5)) → **4.0 × 10^(-3)** — The numerator = 2.5 × 10^(3). Dividing by 6.25 × 10^(5) gives (2.5/6.25) × 10^(-2) = 0.4 × 10^(-2) = 4.0 × 10^(-3).",
+      "▸ If U = {0,2,3,6,7,8,9,10} is the universal set, E = {0,4,6,8} and F = {x: x² ≤ 2^(6), x is odd}, find the complement of the intersection of E and F. → **U**",
+      "▸ Express the product of 0.0014 and 0.011 in standard form. → **1.54 × 10^(-5)** — 0.0014 = 1.4 × 10^(-3) and 0.011 = 1.1 × 10^(-2). Therefore their product is 1.54 × 10^(-5).",
+      "▸ Evaluate: [81^(3/4) - 27^(1/3)]/(3 × 2^3) → **1** — 81^(3/4) = (3^4)^(3/4) = 27 and 27^(1/3) = 3. Thus the numerator is 24. The denominator is 3 × 8 = 24, so the value is 1.",
+      "▸ Simplify: log₂ 96 - 2 log₂ 6 → **3 - log₂ 3** — Apply log laws: log₂ 96 - log₂(6^2) = log₂ 96 - log₂ 36 = log₂(96/36) = log₂(8/3) = log₂ 8 - log₂ 3 = 3 - log₂ 3.",
+      "▸ The nth term of a sequence is given by 3^(1 - n). Find the sum of the first three terms of the sequence. → **13/9** — T_1 = 3^(1 - 1) = 3^0 = 1. T_2 = 3^(1 - 2) = 3^(-1) = 1/3. T_3 = 3^(1 - 3) = 3^(-2) = 1/9. Sum = 1 + 1/3 + 1/9 = 13/9.",
+      "▸ A market woman sells oils in cylindrical tins 10 cm deep and 6 cm in diameter at ₦15.00 each. If she bought a full cylindrical jug 18 cm deep and 10 cm in diameter for ₦50.00, how much did she make by selling all the oil? → **₦25.00**",
+      "▸ Simplify: [3(2^(n+1)) - 4(2^(n-1))] / [2^(n+1) - 2^n] → **4** — Factor 2^(n-1) from the numerator: 2^(n-1)[3(4) - 4] = 8 × 2^(n-1). Factor 2^(n-1) from the denominator: 2^(n-1)[4 - 2] = 2 × 2^(n-1). Therefore the value is 8/2 = 4.",
+      "▸ Simplify: 213_4 × 23_4, leaving your answer in base 4. → **12231_4** — 213_4 = 2(4^2) + 1(4) + 3 = 39. Also, 23_4 = 2(4) + 3 = 11. Thus 39 × 11 = 429. Converting 429 to base 4 gives 12231_4."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
+    },
+    {
+     "id": "past-facts-2",
+     "title": "Past-question facts (2 of 2)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ The sum of four numbers is 1214_5. What is the average of the numbers expressed in base 5? → **141_5** — 1214_5 = 1(5^3) + 2(5^2) + 1(5) + 4 = 184. The average is 184/4 = 46. Converting 46 to base 5 gives 141_5.",
+      "▸ The length L of a simple pendulum varies directly as the square of its period T. If a pendulum with a period of 4 seconds is 64cm long, find the length of a pendulum whose period is 9 seconds. → **324cm** — Since L is directly proportional to T^2, L = kT^2. From 64 = k(4^2), k = 4. Therefore when T = 9, L = 4(9^2) = 324cm.",
+      "▸ Evaluate (81/16)^(−¼) × 2⁻¹ → **1/3** — (81/16)^(−¼) = (16/81)^¼ = 2/3. 2/3 × ½ = 1/3.",
+      "▸ Simplify (16/81)^¼ × (9/16)^½ → **1/2** — (16/81)^¼ = 2/3 and (9/16)^½ = 3/4. 2/3 × 3/4 = 1/2.",
+      "▸ Simplify (3^(−5n)/9^(1−n)) × 27^(n+1) → **3** — = 3^(−5n) ÷ 3^(2−2n) × 3^(3n+3) = 3^(−5n − 2 + 2n + 3n + 3) = 3¹ = 3.",
+      "▸ If yˣ = 81 and y = 3ˣ, find the positive value of x. → **2** — (3ˣ)ˣ = 3^(x²) = 81 = 3⁴, so x² = 4 and x = 2.",
+      "▸ Evaluate (5⁻³ × 5⁻⁴)/(5⁻⁶ × 5⁻²) → **5** — Same base, so add powers in each bracket: top 5⁻⁷, bottom 5⁻⁸. Subtract powers: −7 − (−8) = 1, so the answer is 5¹ = 5.",
+      "▸ Evaluate without using tables (0.008)^(1/3) × (0.16)^(3/2). → **8/625** — (0.008)^(1/3) = 0.2 = 2/10 and (0.16)^(3/2) = (0.4)³ = 64/1000. Product = 128/10000 = 8/625.",
+      "▸ Simplify 125^(−1/3) × 49^(−1/2) × 10⁰. → **1/35** — 125^(−1/3) = 1/5, 49^(−1/2) = 1/7 and 10⁰ = 1. Product = 1/35.",
+      "▸ Simplify ¼(2ⁿ − 2ⁿ⁺²). → **2ⁿ⁻² − 2ⁿ** — Expand: ¼ × 2ⁿ = 2ⁿ⁻² (since ¼ = 2⁻²), and ¼ × 2ⁿ⁺² = 2ⁿ. So ¼(2ⁿ − 2ⁿ⁺²) = 2ⁿ⁻² − 2ⁿ."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -507,6 +701,34 @@
        "explanation": "Use base 2: log₂ 8 = 3 and log₂ 4 = 2, so log₄ 8 = 3/2."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ Find, without using logarithm tables, the value of (log₃27 − log_(1/4)64) / log₃(1/81) → **-3/2** — log₃27 = 3. log_(1/4)64: (1/4)^x = 64 = 4³, so x = -3, giving log_(1/4)64 = -3. Numerator = 3-(-3) = 6. log₃(1/81) = log₃(3⁻⁴) = -4. Result = 6/(-4) = -3/2.",
+      "▸ If log₁₀2 = 0.3010 and log₁₀3 = 0.4771, evaluate, without using logarithm tables, log₁₀4.5 → **0.6532** — 4.5 = 3²/2. So log 4.5 = 2 log 3 - log 2 = 2(0.4771) - 0.3010 = 0.9542 - 0.3010 = 0.6532.",
+      "▸ Solve without using mathematical tables: log_5 62.5 - log_5 0.5. → **3** — Apply the quotient law: log_5(62.5/0.5) = log_5 125 = log_5(5^3) = 3.",
+      "▸ Evaluate: (log_3 18 - log_3 2)/log_5 0.04 → **-1** — The numerator is log_3(18/2) = log_3 9 = 2. Also, 0.04 = 1/25 = 5^(-2), so log_5 0.04 = -2. Therefore the value is 2/(-2) = -1.",
+      "▸ Evaluate: log_(√2) 4 + log_(1/2) 16 - log_4 32 → **-2.5** — log_(√2) 4 = 4, log_(1/2) 16 = -4, and log_4 32 = 5/2. Therefore 4 - 4 - 5/2 = -2.5.",
+      "▸ Given that log 2 = 0.3010 and log 7 = 0.8451, evaluate log 112. → **2.0491** — 112 = 2⁴ × 7, so log 112 = 4(0.3010) + 0.8451 = 1.2040 + 0.8451 = 2.0491.",
+      "▸ If log₁₀4 = 0.6021, evaluate log₁₀(4^⅓). → **0.2007** — Use log(aᵖ) = p log a: log₁₀(4^⅓) = ⅓ × 0.6021 = 0.2007.",
+      "▸ If log 7.5 = 0.8751, evaluate 2 log 75 + log 750. → **6.6253** — log 75 = 1.8751 and log 750 = 2.8751. 2(1.8751) + 2.8751 = 6.6253.",
+      "▸ Evaluate log₂8 + log₂16 − log₂4. → **5** — log₂8 = 3, log₂16 = 4, log₂4 = 2. So 3 + 4 − 2 = 5.",
+      "▸ Simplify log₄256 − log₄4 + 2. → **5** — log₄256 = 4 and log₄4 = 1, so 4 − 1 + 2 = 5.",
+      "▸ Simplify log 6 + log 2 − log 12. → **0** — Combine: log(6 × 2 ÷ 12) = log 1 = 0.",
+      "▸ Make x the subject of the relation y = 3 − ln x. → **x = e^(3 − y)** — y = 3 − ln x, so ln x = 3 − y. Raise e to both sides: x = e^(3 − y).",
+      "▸ Evaluate log₂8 − log₃(1/9). → **5** — log₂8 = 3 and log₃(1/9) = −2, so 3 − (−2) = 5.",
+      "▸ If log₈ 10 = x, evaluate log₈ 5 in terms of x. → **x − ⅓** — log₈ 5 = log₈ 10 − log₈ 2 = x − 1/3, since 8^(1/3) = 2.",
+      "▸ Evaluate 5^(−3 log₅ 2) × 2^(2 log₂ 3). → **1⅛** — 5^(−3 log₅ 2) = 2⁻³ = 1/8, and 2^(2 log₂ 3) = 3² = 9. The product is 9/8 = 1⅛.",
+      "▸ Evaluate log_√2 4 + log_(1/2) 16 − log₄ 32. → **−2.5** — log_√2 4 = 4 (since (√2)⁴ = 4). log_(1/2) 16 = −4. log₄ 32 = 5/2. The sum is 4 − 4 − 2.5 = −2.5."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -632,6 +854,23 @@
        "explanation": "Multiply by (3 + √2)/(3 + √2). The bottom is 9 − 2 = 7 and the top is 18 + 6√2."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ Rationalize: (2√3 + 3√2) / (3√2 - 2√3) → **5 + 2√6**",
+      "▸ If √(x² + 9) = x + 1, solve for x. → **4** — Square both sides: x² + 9 = x² + 2x + 1, so 2x = 8 and x = 4.",
+      "▸ Evaluate (2√3 − 4)(2√3 + 4). → **−4** — This is (a − b)(a + b) = a² − b² with a = 2√3 and b = 4: (2√3)² − 4² = 12 − 16 = −4.",
+      "▸ Solve √(x + 9) = 5. → **16** — Square both sides: x + 9 = 25, so x = 16. Check: √(16 + 9) = √25 = 5.",
+      "▸ Given that p = 1 + √2 and q = 1 − √2, evaluate (p² − q²)/2pq. → **−2√2** — p² − q² = (p − q)(p + q) = (2√2)(2) = 4√2. Also pq = 1 − 2 = −1, so 2pq = −2. The result is 4√2/(−2) = −2√2."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -759,6 +998,145 @@
        "explanation": "α + β = 5 and αβ = 4. α² + β² = 25 − 2(4) = 17."
       }
      ]
+    },
+    {
+     "id": "diagram-parabola",
+     "title": "Reading the graph of a quadratic",
+     "body": [
+      "The graph of y = ax² + bx + c is a **parabola**: **∪-shaped (minimum) when a > 0** and **∩-shaped (maximum) when a < 0**.",
+      "**The roots of ax² + bx + c = 0 are the x-values where the curve meets the x-axis.** For y = x² − 3x + 2, (x − 1)(x − 2) = 0 gives x = 1 and x = 2.",
+      "**The y-intercept is c** (here 2). **The axis of symmetry is x = −b/2a** (here 1.5), and the turning point lies on it: y = 1.5² − 3(1.5) + 2 = **−0.25**. To solve a different equation by graph, draw the second line (such as y = 2x + 1) and read the x-values where it meets the curve."
+     ],
+     "keyPoints": [
+      "Roots = x-intercepts.",
+      "Axis of symmetry x = −b/2a.",
+      "y-intercept = c."
+     ],
+     "exercises": [
+      {
+       "prompt": "The curve y = x² − 3x + 2 crosses the x-axis at",
+       "options": [
+        "x = 1 and x = 2",
+        "x = −1 and x = −2",
+        "x = 3 and x = 2",
+        "x = 0 and x = 3"
+       ],
+       "correctIndex": 0,
+       "explanation": "(x − 1)(x − 2) = 0."
+      },
+      {
+       "prompt": "The line of symmetry of y = x² − 3x + 2 is",
+       "options": [
+        "x = 1.5",
+        "x = −1.5",
+        "x = 3",
+        "x = 2"
+       ],
+       "correctIndex": 0,
+       "explanation": "−b/2a = 3/2."
+      },
+      {
+       "prompt": "The y-intercept of y = x² − 3x + 2 is",
+       "options": [
+        "2",
+        "−3",
+        "1",
+        "0"
+       ],
+       "correctIndex": 0,
+       "explanation": "The constant term."
+      }
+     ],
+     "figure": {
+      "file": "jmth-parabola.svg",
+      "alt": "The U-shaped graph of y = x² − 3x + 2 crossing the x-axis at 1 and 2.",
+      "caption": "Roots are where the curve cuts the x-axis."
+     }
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts (1 of 3)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ y varies partly as the square of x and partly as the inverse of the square root of x. Write down the expression for y if y = 2 when x = 1 and y = 6 when x = 4. → **y = 10x²/31 + 52/(31√x)** — Let y = ax² + b/√x. At x=1: a+b=2. At x=4: 16a + b/2 = 6. Solving: a = 10/31, b = 52/31, so y = (10/31)x² + (52/31)/√x.",
+      "▸ Simplify: [(x − 7)/(x² − 9)] × [(x² − 3x)/(x² − 49)] → **x/[(x+3)(x+7)]** — x²−9=(x−3)(x+3), x²−3x=x(x−3), x²−49=(x−7)(x+7). The product becomes [x(x−3)(x−7)] / [(x−3)(x+3)(x−7)(x+7)]; cancelling (x−3) and (x−7) leaves x/[(x+3)(x+7)].",
+      "▸ The lengths of the sides of a right-angled triangle are (3x + 1)cm, (3x − 1)cm and x cm. Find x. → **12** — Taking (3x+1) as the hypotenuse: (3x+1)² = (3x−1)² + x² → 9x²+6x+1 = 9x²−6x+1+x² → 12x = x² → x = 12 (x ≠ 0).",
+      "▸ Tunde and Shola can do a piece of work in 18 days. Tunde can do it alone in x days, whilst Shola takes 15 days longer to do it alone. Which of the following equations is satisfied by x? → **x² − 21x − 270 = 0** — 1/x + 1/(x+15) = 1/18. Multiplying through: 18(x+15) + 18x = x(x+15) → 36x + 270 = x² + 15x → x² − 21x − 270 = 0.",
+      "▸ If (x − 2) and (x + 1) are factors of the expression x³ + px² + qx + 1, what is the sum of p and q? → **-3** — Plugging x=2: 8+4p+2q+1=0 → 2p+q=-4.5. Plugging x=-1: -1+p-q+1=0 → p=q. Solving: p=q=-1.5. Sum p+q = -3.",
+      "▸ The factors of 9 - (x² - 3x - 1)² are → **-(x-4)(x+1)(x-1)(x-2)** — Difference of two squares: 9 - (x²-3x-1)² = [3 - (x²-3x-1)][3 + (x²-3x-1)] = (-x²+3x+4)(x²-3x+2) = -(x-4)(x+1)(x-1)(x-2).",
+      "▸ Factorize: abx² + 8y - 4bx - 2axy → **(ax-4)(bx-2y)** — Rearrange: abx² - 2axy - 4bx + 8y = ax(bx - 2y) - 4(bx - 2y) = (ax - 4)(bx - 2y).",
+      "▸ At what real value of x do the curves whose equations are y = x³ + x and y = x² + 1 intersect? → **1** — Set x³ + x = x² + 1, so x³ - x² + x - 1 = 0, so x²(x - 1) + (x - 1) = 0, so (x - 1)(x² + 1) = 0. The only real solution is x = 1.",
+      "▸ Factorize: x² + 2a + ax + 2x → **(x+2)(x+a)** — Rearrange: x² + 2x + ax + 2a = x(x + 2) + a(x + 2) = (x + 2)(x + a).",
+      "▸ Simplify: 1/(x-2) + 1/(x+2) + 2x/(x²-4) → **4x/(x²-4)** — Over the common denominator x² - 4: [(x + 2) + (x - 2) + 2x]/(x² - 4) = 4x/(x² - 4).",
+      "▸ Find two values of y which satisfy the simultaneous equations: x + y = 5, x² - 2y² = 1 → **-12, 2** — x = 5 - y. Substitute: (5 - y)² - 2y² = 1, so -y² - 10y + 24 = 0, so y² + 10y - 24 = 0, so (y + 12)(y - 2) = 0. So y = -12 or y = 2.",
+      "▸ Simplify: (x² - y²) / (2x² + xy - y²) → **(x-y)/(2x-y)** — Numerator = (x - y)(x + y). Denominator = (2x - y)(x + y). Cancel (x + y) to get (x - y)/(2x - y).",
+      "▸ Simplify: (x+2)/(x+1) - (x-2)/(x+2) → **(5x+6)/[(x+1)(x+2)]** — Over the common denominator (x+1)(x+2): [(x+2)² - (x-2)(x+1)]/[(x+1)(x+2)] = [(x² + 4x + 4) - (x² - x - 2)]/[(x+1)(x+2)] = (5x + 6)/[(x+1)(x+2)].",
+      "▸ Simplify: 1/(x²+5x+6) + 1/(x²+3x+2) → **2/[(x+1)(x+3)]**",
+      "▸ If cot q = x/y, find cosec q → **√(x²+y²)/y** — If cot q = x/y, a right triangle has adjacent side x, opposite side y and hypotenuse √(x² + y²). So cosec q = hypotenuse/opposite = √(x² + y²)/y.",
+      "▸ Simplify: (324 - 4x^2) / (2x + 18) → **-2(x - 9)** — 324 - 4x^2 = 4(81 - x^2) = 4(9 - x)(9 + x). The denominator is 2(x + 9). Therefore the expression simplifies to 2(9 - x) = -2(x - 9).",
+      "▸ What are K and L respectively if 1/2(3y - 4x)^2 = 8x^2 + Kxy + Ly^2? → **-12, 9/2** — 1/2(3y - 4x)^2 = 1/2(16x^2 - 24xy + 9y^2) = 8x^2 - 12xy + 9/2y^2. Therefore K = -12 and L = 9/2.",
+      "▸ What value of Q will make the expression 4x^2 + 5x + Q a complete square? → **25/16** — Complete the square: 4x^2 + 5x + Q = (2x + 5/4)^2 when Q = (5/4)^2 = 25/16."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
+    },
+    {
+     "id": "past-facts-2",
+     "title": "Past-question facts (2 of 3)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ OXYZW is a pyramid with a square base such that OX = OY = OZ = OW = 5cm and XY = XW = YZ = WZ = 6cm. Find the height OT, where T is the centre of the base. → **√7** — The half-diagonal of the square base is (6√2)/2 = 3√2. In right triangle OTX, OT^2 = OX^2 - XT^2 = 25 - 18 = 7. Therefore OT = √7cm.",
+      "▸ Y varies inversely as X², and X varies directly as Z. Find the relationship between Y and Z, if C is a constant. → **Z²Y = C** — Y = k/X² and X = mZ, so Y = k/(mZ)² = K/Z² (combining the constants). So YZ² = C, a constant.",
+      "▸ Divide x³ - 2x² - 5x + 6 by (x-1) → **x² - x - 6** — Dividing gives x³ - 2x² - 5x + 6 = (x - 1)(x² - x - 6).",
+      "▸ What must be added to 4x² - 4 to make it a perfect square (of the form (2x-1/x)²)? → **1/x²** — (2x - 1/x)² = 4x² - 4 + 1/x². So 1/x² must be added to 4x² - 4 to make this perfect square.",
+      "▸ The lengths of the sides of a right-angled triangle are x cm, (3x-1)cm and (3x+1)cm. Find x. → **12** — The longest side (3x + 1) is the hypotenuse: (3x + 1)² = x² + (3x - 1)². So 9x² + 6x + 1 = 10x² - 6x + 1, so x² - 12x = 0, so x = 12 (the sides are 12, 35 and 37).",
+      "▸ Simplify: x/(x+y) + y/(x-y) - x²/(x²-y²) → **y²/(x²-y²)** — Over the common denominator (x² - y²): [x(x - y) + y(x + y) - x²]/(x² - y²) = [x² - xy + xy + y² - x²]/(x² - y²) = y²/(x² - y²).",
+      "▸ Given that x² + y² + z² = 194, calculate z if x = 7 and √y = 3 → **8** — √y = 3 means y = 9, so y² = 81. Also x² = 49. So z² = 194 - 49 - 81 = 64, and z = 8.",
+      "▸ Multiply (x² - 3x + 1) by (x - a) → **x³-(3+a)x²+(1+3a)x-a** — Expand: x³ - ax² - 3x² + 3ax + x - a = x³ - (3 + a)x² + (1 + 3a)x - a.",
+      "▸ Evaluate (xy² - x²y)/(x² - xy) when x = -2 and y = 3 → **-3**",
+      "▸ Find the two values of y which satisfy the simultaneous equations: 3x + y = 8, x² + xy = 6 → **-1 and 5** — y = 8 - 3x. Substitute: x² + x(8 - 3x) = 6, so -2x² + 8x - 6 = 0, so x² - 4x + 3 = 0, so x = 1 or x = 3. Then y = 5 or y = -1.",
+      "▸ Simplify: x²(x²-1)^(-1/2) - (x²-1)^(1/2) → **(x²-1)^(-1/2)** — Factor out (x² - 1)^(-1/2): [x² - (x² - 1)] × (x² - 1)^(-1/2) = 1 × (x² - 1)^(-1/2).",
+      "▸ If y = x sin x, find d²y/dx² → **2cosx - xsinx** — y' = sin x + x cos x. Then y'' = cos x + (cos x - x sin x) = 2 cos x - x sin x.",
+      "▸ Which of the following is a factor of 15 + 7x - 2x^2? → **x - 5** — 15 + 7x - 2x^2 = (2x + 3)(5 - x) = -(2x + 3)(x - 5). Thus x - 5 is a factor.",
+      "▸ If the function f is defined by f(x + 2) = 2x^2 + 7x - 5, find f(-1). → **-8** — For f(-1), set x + 2 = -1, giving x = -3. Then f(-1) = 2(-3)^2 + 7(-3) - 5 = 18 - 21 - 5 = -8.",
+      "▸ Divide the expression x^3 + 7x^2 - x - 7 by -1 + x^2. → **x + 7** — Factorize the numerator by grouping: x^2(x + 7) - 1(x + 7) = (x^2 - 1)(x + 7). Dividing by x^2 - 1 leaves x + 7.",
+      "▸ Find the values of p and q such that (x - 1) and (x - 3) are factors of px^3 + qx^2 + 11x - 6. → **1, -6**",
+      "▸ If S = {x : x^2 = 9, x > 4}, then S is equal to → **empty set** — x^2 = 9 gives x = 3 or x = -3. Neither value is greater than 4. Therefore S has no elements and is the empty set.",
+      "▸ If x - 1 and x + 1 are both factors of the equation x^3 + px^2 + qx + 6 = 0, evaluate p and q. → **-6, -1** — For x = 1, 1 + p + q + 6 = 0, so p + q = -7. For x = -1, -1 + p - q + 6 = 0, so p - q = -5. Adding gives 2p = -12, so p = -6 and q = -1."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
+    },
+    {
+     "id": "past-facts-3",
+     "title": "Past-question facts (3 of 3)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ Factorize completely the expression: abx^2 + 6y - 3ax - 2byx. → **(ax - 2y)(bx - 3)** — Group the terms: abx^2 - 3ax - 2byx + 6y = ax(bx - 3) - 2y(bx - 3). Therefore the expression factorizes to (ax - 2y)(bx - 3).",
+      "▸ Simplify: (x^2 - 1)/(x^3 + 2x^2 - x - 2) → **1/(x + 2)** — The denominator factors as x^2(x + 2) - 1(x + 2) = (x^2 - 1)(x + 2). Cancelling x^2 - 1 gives 1/(x + 2), subject to the original restrictions x ≠ 1, -1, -2.",
+      "▸ Factorize completely: x^2 + 2a + ax + 2x. → **(x + 2)(x + a)** — Group the terms: x^2 + ax + 2x + 2a = x(x + a) + 2(x + a) = (x + 2)(x + a).",
+      "▸ Simplify: 1/(x - 2) + 1/(x + 2) + 2x/(x^2 - 4) → **4x / (x^2 - 4)** — The first two terms combine to 2x/(x^2 - 4). Adding the third term gives 4x/(x^2 - 4).",
+      "▸ If the function f(x) = x^3 + 2x^2 + qx - 6 is divisible by (x + 1), find q. → **-5**",
+      "▸ What value of g will make the expression 4x^2 - 18xy + g a perfect square? → **81y^2/4** — For 4x^2 - 18xy + g to be a perfect square, complete the square: (2x - 9y/2)^2 = 4x^2 - 18xy + 81y^2/4. Therefore g = 81y^2/4.",
+      "▸ Divide 4x^3 - 3x + 1 by 2x - 1. → **2x^2 + x - 1** — Polynomial division gives 4x^3 - 3x + 1 = (2x - 1)(2x^2 + x - 1), so the quotient is 2x^2 + x - 1.",
+      "▸ Factorize completely: x^2 + 2xy + y^2 + 3x + 3y - 18 → **(x + y + 6)(x + y - 3)** — Let u = x + y. The expression becomes u^2 + 3u - 18 = (u + 6)(u - 3). Therefore the factorization is (x + y + 6)(x + y - 3).",
+      "▸ A trader realizes 10x - x^2 naira profit from the sale of x bags of corn. How many bags will give him the maximum profit? → **5** — For P(x) = -x^2 + 10x, the vertex occurs at x = -b/(2a) = -10/[2(-1)] = 5. Therefore 5 bags give the maximum profit.",
+      "▸ If y/2 = x, evaluate: (x^3 / y^3 + 1/2) ÷ (1/2 - x^2 / y^2). → **5/2** — From y/2 = x, x/y = 1/2. Therefore the numerator is (1/2)^3 + 1/2 = 5/8, and the denominator is 1/2 - (1/2)^2 = 1/4. Hence the value is (5/8) ÷ (1/4) = 5/2.",
+      "▸ Find the remainder when 3x^3 + 5x^2 - 11x + 4 is divided by x + 3. → **1** — By the Remainder Theorem, substitute x = -3. The remainder is 3(-3)^3 + 5(-3)^2 - 11(-3) + 4 = -81 + 45 + 33 + 4 = 1.",
+      "▸ A fence of 36 m is to be built to make three sides of a rectangular compound, the fourth side being a building. Find the possible lengths of the shorter sides of the compound if the area enclosed is 160 m². → **10 m, 8 m** — With width w and length 36 − 2w: w(36 − 2w) = 160, so w² − 18w + 80 = 0 and w = 10 or 8.",
+      "▸ What value of g will make the expression 4x² − 18xy + g a perfect square? → **81y²/4** — 4x² − 18xy + g = (2x − 9y/2)² when g = (9y/2)² = 81y²/4."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -897,6 +1275,29 @@
        "explanation": "T₄ ÷ T₂ = r² = 54 ÷ 6 = 9, so r = 3."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ Find the sum of the first twenty terms of the arithmetic progression: log a, log a², log a³, ... → **log a^(210)** — The nth term is n × log a. The sum of the first 20 terms = log a × (1 + 2 + ... + 20) = 210 log a = log a^(210).",
+      "▸ Evaluate the infinite geometric series: (1/2 - 1/4 + 1/8 - 1/16 + ...) - 1. → **-2/3** — The series has first term 1/2 and common ratio -1/2. Its sum to infinity is (1/2)/(1 + 1/2) = 1/3. Therefore 1/3 - 1 = -2/3.",
+      "▸ The sixth term of an arithmetic progression is half of its twelfth term. The first term is equal to → **the common difference**",
+      "▸ The second term of a geometric series is 4 while the fourth term is 16. Find the sum of the first five terms (common ratio positive). → **62** — ar = 4 and ar³ = 16 give r² = 4, r = 2, a = 2. S₅ = 2(2⁵ − 1)/(2 − 1) = 62.",
+      "▸ The sixth term of an A.P. is 3 times the second term. If the first term is 2, find the common difference. → **2** — a + 5d = 3(a + d) gives 2d = 2a, so d = a = 2.",
+      "▸ The third term of a G.P. is 4 while the sixth term is 32. Find its common ratio. → **2** — ar² = 4 and ar⁵ = 32. Divide: r³ = 8, so r = 2.",
+      "▸ Find the common difference of an A.P. whose 4th term is 24 and 11th term is 52. → **4** — a + 3d = 24 and a + 10d = 52. Subtract: 7d = 28, so d = 4.",
+      "▸ Three times the second term plus the seventh term of an A.P. is equal to the twelfth term. Find the relationship between the first term a and the common difference d. → **3a − 2d = 0** — 3(a + d) + (a + 6d) = a + 11d, so 3a − 2d = 0.",
+      "▸ A man's initial salary is ₦540.00 a month, and it increases after every period of six months by ₦36.00 a month. Find his salary in the eighth month of the third year. → **₦720.00** — The eighth month of the third year is month 32. Rises come after months 6, 12, 18, 24 and 30 — five rises: 540 + 5 × 36 = ₦720.",
+      "▸ The 3rd term of a G.P. is 60 and the 5th term is 540. Find the common ratio (taking it positive). → **3** — ar² = 60 and ar⁴ = 540. Divide: r² = 9, so r = 3 (positive).",
+      "▸ A man’s initial salary is ₦540.00 a month and increases after each period of six months by ₦36.00 a month. Find his salary in the eighth month of the third year. → **₦720.00** — The eighth month of the third year is month 32. Five six-month periods have passed (at 6, 12, 18, 24 and 30 months), so the salary is 540 + 5 × 36 = ₦720."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -1022,6 +1423,83 @@
        "explanation": "52₇ = 37 and 34₇ = 25. 37 − 25 = 12 = 1×7 + 5, so 15₇."
       }
      ]
+    },
+    {
+     "id": "exam-facts",
+     "title": "Number bases: methods the exam keeps asking",
+     "body": [
+      "**To base 10:** multiply each digit by a power of the base, e.g. 213₄ = 2×16 + 1×4 + 3 = **39**; 101₃ = 9 + 0 + 1 = **10**; 23₅ = **13**. **From base 10:** divide repeatedly by the new base and read the remainders **upwards** (23 ÷ 2 → 10111₂). **Binary ↔ octal:** group **binary digits in threes from the right** (101 100 011 → 5 4 3, so 101100011₂ = **543₈**); octal → binary: write each digit as 3 bits. **Addition/subtraction in base n:** work column by column, carrying/borrowing **n** (not 10): 54₈ + 67₈ = 44 + 55 = 99 = **143₈**; 23₅ + 101₃ = 13 + 10 = 23 = **10111₂**. **Multiplication:** 213₄ × 23₄ = 39 × 11 = 429 = **12231₄**. **Average in base n:** convert, divide, convert back — if the sum is 1214₅ (= 184), the mean of four numbers = 46 = **141₅**. **Check any answer** by converting to base 10."
+     ],
+     "keyPoints": [
+      "Convert to base 10 to calculate, then convert back.",
+      "Binary→octal: groups of three bits.",
+      "Carry or borrow the base value.",
+      "Read remainders upwards."
+     ],
+     "exercises": [
+      {
+       "prompt": "101100011₂ in base eight is",
+       "options": [
+        "543₈",
+        "453₈",
+        "531₈",
+        "354₈"
+       ],
+       "correctIndex": 0,
+       "explanation": "Groups 101 100 011."
+      },
+      {
+       "prompt": "54₈ + 67₈ =",
+       "options": [
+        "143₈",
+        "153₈",
+        "133₈",
+        "121₈"
+       ],
+       "correctIndex": 0,
+       "explanation": "44 + 55 = 99."
+      },
+      {
+       "prompt": "213₄ × 23₄ =",
+       "options": [
+        "12231₄",
+        "12321₄",
+        "13221₄",
+        "11231₄"
+       ],
+       "correctIndex": 0,
+       "explanation": "39 × 11 = 429."
+      },
+      {
+       "prompt": "23₅ in base ten is",
+       "options": [
+        "13",
+        "23",
+        "11",
+        "15"
+       ],
+       "correctIndex": 0,
+       "explanation": "2×5 + 3."
+      }
+     ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ A trader in a country where their currency 'MONT' (M) is in base five bought 103₍₅₎ oranges at M14₍₅₎ each. If he sold the oranges at M24₍₅₎ each, what will be his gain? → **M1030₍₅₎** — 103₅ = 28, 14₅ = 9, 24₅ = 14 (base 10). Cost = 28×9 = 252. Revenue = 28×14 = 392. Gain = 140, which converts back to base 5 as 1030₅.",
+      "▸ Add 54₈ and 67₈, giving your answer in base eight. → **143₈** — 54₈ = 44 and 67₈ = 55. 44 + 55 = 99 = 1 × 64 + 4 × 8 + 3 = 143₈.",
+      "▸ If y = 23₅ + 101₃, find y, leaving your answer in base two. → **10111₂** — 23₅ = 13 and 101₃ = 10. 13 + 10 = 23 = 10111₂.",
+      "▸ In the base-five subtraction 4243₅ − 13x4₅ = y344₅, find x and y respectively. → **4, 2** — Working column by column with borrowing in base 5: the second column needs 8 − x = 4, so x = 4; the last column gives 3 − 1 = 2, so y = 2.",
+      "▸ Simplify 213₄ × 23₄. → **12231₄** — 213₄ = 39 and 23₄ = 11 in base ten, and 39 × 11 = 429. In base four, 429 = 1(256) + 2(64) + 2(16) + 3(4) + 1 = 12231₄.",
+      "▸ Find x and y respectively in the subtraction carried out in base 5: 4243 − 13x4 = y344. → **4, 2**"
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -1138,6 +1616,30 @@
        "explanation": "1.1² = 1.21, so y increases by 21%."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ If x is jointly proportional to the cube of y and the fourth power of z, in what ratio is x increased or decreased when y is halved and z is doubled? → **2:1 increase** — x = k y³z⁴. With y→y/2 and z→2z: x' = k(y/2)³(2z)⁴ = k(y³/8)(16z⁴) = 2ky³z⁴ = 2x. So x increases in the ratio 2:1.",
+      "▸ In a restaurant, the cost of providing a particular type of food is partly constant and partly inversely proportional to the number of people. If the cost per head for 100 people is 30k and the cost per head for 40 people is 60k, find the cost per head for 50 people. → **50k** — Let cost per head c = a + b/n. Then a + b/100 = 30 and a + b/40 = 60. Subtracting gives b = 2000, so a = 10. At n = 50: c = 10 + 2000/50 = 50k.",
+      "▸ If the surface area of a sphere is increased by 44%, find the percentage increase in its diameter. → **20**",
+      "▸ The cost of dinner for a group of students is partly constant and partly varies directly as the number of students. If the cost is ₦74.00 when the number of students is 20, and ₦96.00 when the number is 30, find the cost when there are 15 students. → **₦63.00** — Let cost = a + bn. Then 74 = a + 20b and 96 = a + 30b. Subtracting gives 22 = 10b, so b = 2.2. Hence a = 30. For 15 students, cost = 30 + 2.2 × 15 = ₦63.",
+      "▸ If w varies inversely as uv/(u+v) and is equal to 8 when u = 2, v = 6, find a relationship between u, v, w. → **uvw = 12(u+v)** — w = k(u + v)/(uv). When u = 2 and v = 6, 8 = k(8)/12, so k = 12. So w = 12(u + v)/(uv), which is uvw = 12(u + v).",
+      "▸ The radius of a circle is given as 5cm subject to an error of 0.1cm. What is the percentage error in the area of the circle? → **4** — The area is proportional to r², so its percentage error is about 2 times the percentage error in the radius: 2 × (0.1/5 × 100) = 2 × 2% = 4%.",
+      "▸ The time taken to do a piece of work is inversely proportional to the number of men employed. If it takes 45 men to do a piece of work in 5 days, how long will it take 25 men? → **9 days** — Since time is inversely proportional to the number of men, T × M is constant. Thus 5 × 45 = 225. For 25 men, T = 225/25 = 9 days.",
+      "▸ The length a person can jump is inversely proportional to his weight. If a 20kg person can jump 1.5m, find the constant of proportionality. → **30** — If J is inversely proportional to W, then J = k/W. Hence k = JW = 1.5 × 20 = 30.",
+      "▸ The length L of a simple pendulum varies directly as the square root of its period T. If a pendulum with period 4 s is 64 cm long, find the length of a pendulum whose period is 9 s. → **96 cm** — L = k√T: 64 = 2k, so k = 32. L = 32 × √9 = 96 cm.",
+      "▸ The cost of renovating a 5 m square room is ₦500. What is the cost of renovating a 10 m square room (at the same rate per square metre)? → **₦2,000** — The area is 4 times larger (100 m² vs 25 m²), so the cost is 4 × 500 = ₦2,000.",
+      "▸ The time taken to do a piece of work is inversely proportional to the number of men employed. If it takes 45 men to do a piece of work in 5 days, how long will 25 men take? → **9 days** — Time × men is constant: 45 × 5 = 225. So 25 men take 225/25 = 9 days.",
+      "▸ The length L of a simple pendulum varies directly as the square of its period T. If a pendulum with period 4 s is 64 cm long, find the length of a pendulum whose period is 9 s. → **324 cm** — L = kT². From 64 = k × 16, k = 4. When T = 9, L = 4 × 81 = 324 cm."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -1258,6 +1760,85 @@
        "explanation": "n(A ∩ B) = 12 + 9 − 17 = 4."
       }
      ]
+    },
+    {
+     "id": "exam-facts",
+     "title": "Sets: methods the exam keeps asking",
+     "body": [
+      "**Key formula:** **n(A ∪ B) = n(A) + n(B) − n(A ∩ B)**. **“Neither”:** n(U) − n(A ∪ B). **Examples:** if 20 read newspapers, 35 read novels and 40 read either, then both = 20 + 35 − 40 = **15**. In a class of 40 with 6 playing no game, 34 play at least one; football 24 + volleyball 18 − 34 = **8 play both**. If 180 offer Maths or Physics, with 125 Maths and 105 Physics, both = 125 + 105 − 180 = **50**. If all candidates offer at least one subject (52% French, 65% English), both = 52 + 65 − 100 = **17%**. **Prime factors:** 44 = 2²×11 → {2, 11}; 60 = 2²×3×5 → {2, 3, 5}; union {2, 3, 5, 11}, intersection {2}. **Set notation:** P − Q = elements in P but not Q; **P′** = complement; ∩ = and; ∪ = or. Factors of 18 = {1, 2, 3, 6, 9, 18}. Always **list sets with braces and no repeats**. Venn regions: fill the **intersection first** and work outwards."
+     ],
+     "keyPoints": [
+      "n(A∪B) = n(A) + n(B) − n(A∩B).",
+      "Fill Venn diagrams from the intersection outwards.",
+      "Prime factors: list distinct primes only.",
+      "P − Q removes Q’s elements from P."
+     ],
+     "exercises": [
+      {
+       "prompt": "If n(A) = 20, n(B) = 35 and n(A∪B) = 40, then n(A∩B) =",
+       "options": [
+        "15",
+        "55",
+        "5",
+        "25"
+       ],
+       "correctIndex": 0,
+       "explanation": "20 + 35 − 40."
+      },
+      {
+       "prompt": "The distinct prime factors of 60 are",
+       "options": [
+        "{2, 3, 5}",
+        "{2, 3, 5, 6}",
+        "{1, 2, 3, 5}",
+        "{2, 5}"
+       ],
+       "correctIndex": 0,
+       "explanation": "60 = 2²×3×5."
+      },
+      {
+       "prompt": "In a class of 40, 24 football, 18 volleyball, 6 neither: both =",
+       "options": [
+        "8",
+        "12",
+        "6",
+        "10"
+       ],
+       "correctIndex": 0,
+       "explanation": "34 play something."
+      },
+      {
+       "prompt": "The prime factors of 30 and the factors of 18 below 10 share",
+       "options": [
+        "{2, 3}",
+        "{2, 3, 5}",
+        "{1, 2, 3}",
+        "{3, 5}"
+       ],
+       "correctIndex": 0,
+       "explanation": "P ∩ Q."
+      }
+     ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ A group of market women sell at least one of yam, plantain and maize. 12 of them sell maize, 10 sell yam and 14 sell plantain. 5 sell plantain and maize, 4 sell yam and maize, 2 sell yam and plantain only while 3 sell all the three items. How many women are in the group? → **25**",
+      "▸ Let P = {1, 2, u, v, w, x}, Q = {2, 3, u, v, w, 5, 6, y} and R = {2, 3, 4, v, x, y}. Determine (P - Q) intersect R. → **{x}** — P - Q = {1, x}. Intersecting this with R gives {1, x} intersect {2, 3, 4, v, x, y} = {x}.",
+      "▸ In a survey of 50 newspaper readers, 40 read the Champion and 30 read the Guardian. How many read both papers (if every reader reads at least one)? → **20** — n(C ∪ G) = n(C) + n(G) − n(C ∩ G): 50 = 40 + 30 − x, so x = 20.",
+      "▸ Given U = {even numbers between 0 and 30}, P = {multiples of 6 between 0 and 30} and Q = {multiples of 4 between 0 and 30}, find (P ∪ Q)′. → **{2, 10, 14, 22, 26}** — U = {2, 4, …, 28}; P ∪ Q = {4, 6, 8, 12, 16, 18, 20, 24, 28}. What is left: {2, 10, 14, 22, 26}.",
+      "▸ Given U = {x : x is a positive integer from 1 to 20}, P = {x : x is a factor of 18} and R = {x : x is an even number}. Then R ∩ P is → **{2, 6, 18}** — P = {1, 2, 3, 6, 9, 18}. The even ones are {2, 6, 18}.",
+      "▸ A group of market women sell at least one of yam, plantain and maize. 12 of them sell maize, 10 sell yam and 14 sell plantain. 5 sell plantain and maize, 4 sell yam and maize, and 2 sell yam and plantain only, while 3 sell all three items. How many women are in the group? → **25** — Yam and plantain together = 2 + 3 = 5. Total = 12 + 10 + 14 − 5 − 4 − 5 + 3 = 25.",
+      "▸ Given U = {x : x is a positive integer less than 15} and P = {x : x is an even number from 1 to 14}, find the complement of P. → **{1, 3, 5, 7, 9, 11, 13}** — U = {1, …, 14}. Removing the even numbers leaves {1, 3, 5, 7, 9, 11, 13}.",
+      "▸ Four members of a school first eleven cricket team are also members of the first fourteen rugby team. How many boys play for at least one of the two teams? → **21** — Use n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 11 + 14 − 4 = 21. The 4 boys who play both are counted only once."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -1386,6 +1967,109 @@
        "explanation": "4 − 3(2)(−1) = 4 + 6 = 10."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts (1 of 4)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ Find the missing value in the following table for y = x³ − x + 3, given: x = -2,-1,0,1,2,3 and corresponding y = ?, 3, 3, 3, 9, 27. → **-3** — At x = -2: y = (-2)³ − (-2) + 3 = -8 + 2 + 3 = -3. (Check: the other listed values all satisfy y = x³ − x + 3.)",
+      "▸ Factorize completely: 81a⁴ − 16b⁴ → **(3a − 2b)(3a + 2b)(9a² + 4b²)** — 81a⁴ − 16b⁴ = (9a²)² − (4b²)² = (9a² − 4b²)(9a² + 4b²). Then 9a² − 4b² = (3a − 2b)(3a + 2b), so the full factorisation is (3a − 2b)(3a + 2b)(9a² + 4b²).",
+      "▸ A man drove for 4 hours at a certain speed, he then doubled his speed and drove for another 3 hours. Altogether he covered 600km. At what speed did he drive for the last 3 hours? → **120km/hr** — Let the first speed be s. Distance = 4s + 3(2s) = 10s = 600, so s = 60km/hr. The last 3 hours were driven at 2s = 120km/hr.",
+      "▸ If the price of oranges was raised by ½k per orange, the number of oranges a customer can buy for ₦2.40 will be less by 16. What is the present price of an orange? → **2½k** — Let price = p kobo; originally 240/p oranges are bought. At price p+0.5, 240/(p+0.5) = 240/p − 16. Solving 2p²+p−15=0 gives p = 2.5 (rejecting the negative root).",
+      "▸ If a = 2x/(1-x) and b = (1+x)/(1-x), then a² − b² in its simplest form is → **(3x+1)/(x-1)** — a²-b²=(a-b)(a+b). a-b = [2x-(1+x)]/(1-x) = (x-1)/(1-x) = -1. a+b = (3x+1)/(1-x). Product = -(3x+1)/(1-x) = (3x+1)/(x-1).",
+      "▸ Find the larger value of y for which (y − 1)² = 4y − 7 → **4** — Expanding: y²-2y+1 = 4y-7 → y²-6y+8=0 → (y-2)(y-4)=0. The larger value is y=4.",
+      "▸ John gives one third of his money to Janet who has ₦105.00. He then finds that his money is reduced to one-fourth of what Janet now has. Find how much money John had at first. → **₦45.00** — Let x = John's money. Janet now has 105 + x/3. John has 2x/3 left. So 2x/3 = ¼(105 + x/3). Multiply by 12: 8x = 315 + x, so x = 45.",
+      "▸ Write h in terms of a, b, c, d given: a = b(1 - ch)/(1 - dh) → **h = (a-b)/(ad-bc)** — a(1 - dh) = b(1 - ch), so a - adh = b - bch. Then bch - adh = b - a, so h(bc - ad) = b - a, giving h = (b-a)/(bc-ad) = (a-b)/(ad-bc).",
+      "▸ Three boys shared some oranges. The first received 1/3 of the oranges, the second received 2/3 of the remainder, and the third boy received the remaining 12 oranges. How many oranges did they share? → **54** — Let the total be T. The first gets T/3, leaving 2T/3. The second gets (2/3)(2T/3) = 4T/9. What is left is 2T/3 - 4T/9 = 2T/9 = 12, so T = 54.",
+      "▸ The ages of Tosan and Isa differ by 6 and the product of their ages is 187. Write their ages in the form (x, y), where x > y. → **(17, 11)** — Let the ages be x and y. Then x - y = 6 and xy = 187. Hence x = y + 6, so y^2 + 6y - 187 = 0 = (y + 17)(y - 11). Since age is positive, y = 11 and x = 17.",
+      "▸ In 1984, Ike was 24 years old and his father was 45 years old. In what year was Ike exactly half his father's age? → **1981** — Let n be the number of years after 1984. Then 24 + n = (45 + n)/2, so 48 + 2n = 45 + n, so n = -3. The year is 1984 - 3 = 1981 (Ike 21, father 42).",
+      "▸ Factorize: (4a+3)² - (3a-2)² → **(a+5)(7a+1)** — Difference of two squares: [(4a+3) - (3a-2)][(4a+3) + (3a-2)] = (a + 5)(7a + 1).",
+      "▸ If a = U² - 3V² and b = 2UV + V², evaluate |(2a-b)(a²-b³)| when U = 1 and V = -1 → **15** — a = 1 - 3 = -2 and b = -2 + 1 = -1. Then 2a - b = -4 + 1 = -3, and a² - b³ = 4 - (-1) = 5. The magnitude of the product is |-3 × 5| = 15.",
+      "▸ The formula Q = 15 + 0.5n gives the cost Q (in Naira) of feeding n people for a week. Find, in kobo, the extra cost of feeding one additional person. → **50k** — The coefficient of n is 0.5 Naira, which is 50 kobo. This is the extra cost per additional person.",
+      "▸ Factorize completely: y^3 - 4xy + xy^3 - 4y → **y(1 + x)(y + 2)(y - 2)** — Rearranging gives y^3 + xy^3 - 4xy - 4y = y^3(1 + x) - 4y(x + 1) = (1 + x)(y^3 - 4y) = y(1 + x)(y - 2)(y + 2).",
+      "▸ Factorize: 4a^2 + 12ab - c^2 + 9b^2 → **(2a + 3b - c)(2a + 3b + c)** — 4a^2 + 12ab + 9b^2 - c^2 = (2a + 3b)^2 - c^2. Therefore the factorization is (2a + 3b - c)(2a + 3b + c).",
+      "▸ Express: 1/(x + 1) - 1/(x - 2) → **3/[(x + 1)(2 - x)]** — Combining the fractions gives [(x - 2) - (x + 1)]/[(x + 1)(x - 2)] = -3/[(x + 1)(x - 2)] = 3/[(x + 1)(2 - x)].",
+      "▸ Three children shared a basket of mangoes in such a way that the first child took ¼ of the mangoes and the second took ¾ of the remainder. What fraction of the mangoes did the third child take? → **3/16** — The first takes 1/4, leaving 3/4. The second takes 3/4 of that, which is 9/16. What remains is 3/4 - 9/16 = 3/16."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
+    },
+    {
+     "id": "past-facts-2",
+     "title": "Past-question facts (2 of 4)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ Three brothers in a business deal share the profit at the end of a contract. The first received 1/3 of the profit and the second 2/3 of the remainder. If the third received the remaining ₦12,000.00, how much profit did they share (in total)? → **₦54,000.00**",
+      "▸ If a = 2, b = -2 and c = -1/2, evaluate (ab² - bc²)(abc - a²c) → **34** — ab² = 8 and bc² = -0.5, so ab² - bc² = 8.5. abc = 2 and a²c = -2, so abc - a²c = 4. The product is 8.5 × 4 = 34.",
+      "▸ Factorize: 9(x+y)² - 4(x-y)² → **(x+5y)(5x+y)** — This is a difference of two squares: [3(x+y)]² - [2(x-y)]² = [3(x+y) - 2(x-y)][3(x+y) + 2(x-y)] = (x + 5y)(5x + y).",
+      "▸ If a² + b² = 16 and 2ab = 7, find all the possible values of (a-b) → **3, -3** — (a - b)² = a² + b² - 2ab = 16 - 7 = 9, so a - b = 3 or -3.",
+      "▸ A carpenter charges ₦40.00 per day for himself and ₦10.00 per day for his assistant. If a fleet of cars was painted for ₦2,000.00 and the carpenter worked 10 days more than his assistant, how much did the assistant receive? → **₦320.00** — Let the assistant work d days, so the carpenter works d + 10 days. Then 40(d + 10) + 10d = 2,000, so 50d = 1,600 and d = 32. The assistant receives 10 × 32 = ₦320.00.",
+      "▸ A car travels from Calabar to Enugu, a distance of p km, with an average speed of u km per hour and continues to Benin, a distance of q km, with an average speed of w km per hour. Find its average speed from Calabar to Benin. → **uw(p+q)/(wp+uq)** — Total distance = p + q. Total time = p/u + q/w = (pw + qu)/(uw). Average speed = (p + q) × uw/(pw + qu).",
+      "▸ Factorize: 1 - (a-b)² → **(1-a+b)(1+a-b)** — Difference of two squares: 1 - (a - b)² = [1 - (a - b)][1 + (a - b)] = (1 - a + b)(1 + a - b).",
+      "▸ Which of the following is a factor of rs + tr - pt - ps? → **(r-p)** — Regroup: r(s + t) - p(t + s) = (s + t)(r - p). So (r - p) is a factor.",
+      "▸ Find the positive number n, such that thrice its square is equal to twelve times the number. → **4** — 3n² = 12n, so 3n(n - 4) = 0. So n = 4 (n = 0 is not positive).",
+      "▸ Factorize: 9p² - q² + 6qr - 9r² → **(3p-q+3r)(3p+q-3r)** — 9p² - (q² - 6qr + 9r²) = (3p)² - (q - 3r)² = [3p - (q - 3r)][3p + (q - 3r)] = (3p - q + 3r)(3p + q - 3r).",
+      "▸ In a science class of 42 students, each offers at least one of Mathematics and Physics. If 22 students offer Physics and 28 students offer Mathematics, find how many students offer Physics only. → **14** — Let x be the number offering both subjects. By inclusion-exclusion, 42 = 22 + 28 - x, so x = 8. Therefore the number offering Physics only is 22 - 8 = 14.",
+      "▸ Factorize completely: a^2x - b^2y - b^2x + a^2y → **(x + y)(a - b)(a + b)** — Group the terms: x(a^2 - b^2) + y(a^2 - b^2) = (x + y)(a^2 - b^2). Using the difference of two squares gives (x + y)(a - b)(a + b).",
+      "▸ Find the range of values of x for which 1/x > 2 is true. → **0 < x < 1/2** — Since 1/x > 2 > 0, x must be positive. Multiplying by positive x gives 1 > 2x, so x < 1/2. Therefore 0 < x < 1/2.",
+      "▸ If a * b = +√(ab), evaluate 2 * (12 * 27). → **6** — First, 12 * 27 = √(12 × 27) = √324 = 18. Then 2 * 18 = √(2 × 18) = √36 = 6.",
+      "▸ Factorize completely: (4a + 3)^2 - (3a - 2)^2. → **(a + 5)(7a + 1)** — Using A^2 - B^2 = (A - B)(A + B), the factors are [(4a + 3) - (3a - 2)] and [(4a + 3) + (3a - 2)], giving (a + 5)(7a + 1).",
+      "▸ A survey of 100 students in an institution shows that 80 students speak Hausa and 20 students speak Igbo, while only 9 students speak both languages. How many students speak neither Hausa nor Igbo? → **9** — The number who speak at least one language is 80 + 20 - 9 = 91. Therefore the number who speak neither is 100 - 91 = 9.",
+      "▸ A man is paid r naira per hour for normal work and double rate for overtime. If he does a 35-hour week which includes q hours of overtime, what is his weekly earning in naira? → **r(35 + q)** — Normal hours = 35 - q, so normal earnings = r(35 - q). Overtime earnings = 2rq. Therefore total weekly earnings = r(35 - q) + 2rq = 35r + rq = r(35 + q).",
+      "▸ Factorize completely: r^2 - r(2p + q) + 2pq → **(r - q)(r - 2p)** — Expand the middle term: r^2 - 2pr - qr + 2pq. Grouping gives r(r - 2p) - q(r - 2p) = (r - q)(r - 2p)."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
+    },
+    {
+     "id": "past-facts-3",
+     "title": "Past-question facts (3 of 4)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ If m * n = m/n - n/m for real numbers m and n, evaluate -3 * 4. → **7/12** — (-3) * 4 = (-3)/4 - 4/(-3) = -3/4 + 4/3 = 7/12.",
+      "▸ Three consecutive positive integers k, l and m are such that l^2 = 3(k + m). Find the value of m. → **7** — Let k = l - 1 and m = l + 1. Then l^2 = 3[(l - 1) + (l + 1)] = 6l. Since l is positive, l = 6, so m = 7.",
+      "▸ In a youth club with 94 members, 60 like modern music and 50 like traditional music. The number of members who like both traditional and modern music is three times those who do not like any type of music. How many members like only one type of music? → **62**",
+      "▸ Given that p = 1 + √2 and q = 1 - √2, evaluate (p^2 - q^2) / 2pq. → **-2√2** — p^2 - q^2 = (p - q)(p + q) = (2√2)(2) = 4√2. Also, 2pq = 2(1 + √2)(1 - √2) = -2. Hence the value is 4√2 / (-2) = -2√2.",
+      "▸ In a school, 220 students offer Biology or Mathematics or both. 125 offer Biology and 110 Mathematics. How many offer Biology but not Mathematics? → **110** — Using n(B ∪ M) = n(B) + n(M) - n(B ∩ M): 220 = 125 + 110 - n(B ∩ M), so n(B ∩ M) = 15. Therefore Biology but not Mathematics = 125 - 15 = 110.",
+      "▸ Find the value of k if the line 2y - kx + 4 = 0 is perpendicular to the line y + 1/4x - 7 = 0. → **8** — The first line has slope k/2. The second line has slope -1/4. For perpendicular lines, (k/2)(-1/4) = -1, so k = 8.",
+      "▸ The inverse of the function f(x) = 3x + 4 is → **1/3(x - 4)** — Let y = 3x + 4. Interchanging x and y gives x = 3y + 4, so y = (x - 4)/3 = 1/3(x - 4).",
+      "▸ In a class of 40 students, 32 offer Mathematics, 24 offer Physics, and 4 offer neither Mathematics nor Physics. How many students offer both Mathematics and Physics? → **20** — Students offering at least one subject = 40 - 4 = 36. Therefore n(M ∩ P) = 32 + 24 - 36 = 20.",
+      "▸ Factorize completely: 4abx - 2axy - 12b^2x + 6bxy → **2x(a - 3b)(2b - y)** — Group the terms: 2ax(2b - y) - 6b^2x(2b - y). Factor out 2x(2b - y): 2x(2b - y)(a - 3b) = 2x(a - 3b)(2b - y).",
+      "▸ Find the values of x and y respectively if 3x - 5y + 5 = 0 and 4x - 7y + 8 = 0. → **5, 4** — The equations are 3x - 5y = -5 and 4x - 7y = -8. Eliminating y gives x = 5, and substituting back gives y = 4.",
+      "▸ In a class of 40 students, each student offers at least one of Physics and Chemistry. If the number of students that offer Physics is three times the number that offer both subjects, and the number that offer Chemistry is twice the number that offer Physics, find the number of students that offer Physics only. → **10**",
+      "▸ Factorize completely: ac - 2bc - a^2 + 4b^2 → **(a - 2b)(c - a - 2b)** — Group the terms: c(a - 2b) - (a^2 - 4b^2). Since a^2 - 4b^2 = (a - 2b)(a + 2b), the expression becomes (a - 2b)[c - (a + 2b)] = (a - 2b)(c - a - 2b).",
+      "▸ If p and q are two non-zero numbers and 18(p + q) = (18 + p)q, which of the following must be true? → **q = 18** — 18p + 18q = 18q + pq, so 18p = pq. Since p ≠ 0, q = 18.",
+      "▸ When x = 4, y = −4 and m = −¼, evaluate (x²y − y²m)(mx − mxy). → **300** — x²y − y²m = −64 + 4 = −60. mx − mxy = −1 − 4 = −5. Product = 300.",
+      "▸ If x = 3 and y = 2, evaluate 2x² + 3y. → **24** — Substitute: 2(3²) + 3(2) = 2 × 9 + 6 = 18 + 6 = 24.",
+      "▸ Evaluate (x + 1/x)² − (x − 1/x)². → **4** — The difference of two squares gives (2x)(2/x) = 4.",
+      "▸ Divide 2x³ + 11x² + 17x + 6 by 2x + 1. → **x² + 5x + 6** — (2x + 1)(x² + 5x + 6) = 2x³ + 10x² + 12x + x² + 5x + 6 = 2x³ + 11x² + 17x + 6.",
+      "▸ Factorize completely 4abx − 2axy − 12b²x + 6bxy. → **2x(a − 3b)(2b − y)** — Take out 2x: 2x(2ab − ay − 6b² + 3by). Group: a(2b − y) − 3b(2b − y) = (a − 3b)(2b − y). So the result is 2x(a − 3b)(2b − y)."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
+    },
+    {
+     "id": "past-facts-4",
+     "title": "Past-question facts (4 of 4)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ Factorize completely ac − 2bc − a² + 4b². → **(a − 2b)(c − a − 2b)** — ac − 2bc = c(a − 2b), and −a² + 4b² = −(a − 2b)(a + 2b). So the expression = (a − 2b)(c − a − 2b)."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -1613,6 +2297,26 @@
        "explanation": "(x − 3)(x + 2) > 0 with roots −2 and 3. It is positive outside the roots."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ In a racing competition, Musa covered a distance of 5x km in the first hour and (x+10)km in the next hour. He was second to Ngozi who covered a total distance of 118km in the two hours. Which of the following inequalities is correct? → **0 < x < 18** — Musa's total distance = 5x + (x+10) = 6x+10. Since Musa finished behind Ngozi, 6x+10 < 118 → x < 18. Combined with x > 0, this gives 0 < x < 18.",
+      "▸ Find the integral values of x which satisfy the inequalities -3 < 2 - 5x < 12 → **-1, 0** — -3 < 2-5x gives x < 1. 2-5x < 12 gives x > -2. So -2 < x < 1, and the integers satisfying this are -1 and 0.",
+      "▸ List all integers satisfying the inequality -2 ≤ 2x - 6 < 4 → **2,3,4** — Add 6: 4 ≤ 2x < 10. Divide by 2: 2 ≤ x < 5. The integers are 2, 3, 4.",
+      "▸ List the integral values of x which satisfy the inequality 1 ≤ 5 - 2x ≤ 7 → **-1,0,1,2** — 1 ≤ 5 - 2x gives x ≤ 2, and 5 - 2x ≤ 7 gives x ≥ -1. So -1 ≤ x ≤ 2, and the integers are -1, 0, 1, 2.",
+      "▸ Find the range of values of r which satisfies the inequality r/a + r/b + r/c > 1, where a, b and c are positive. → **r > abc/(bc + ac + ab)** — r(1/a + 1/b + 1/c) > 1. Combining the fractions gives r(bc + ac + ab)/abc > 1. Since a, b and c are positive, r > abc/(bc + ac + ab).",
+      "▸ What are the integral values of x which satisfy the inequality: -1 < 3 - 2x ≤ 5? → **-1, 0, 1** — From -1 < 3 - 2x, we get x < 2. From 3 - 2x ≤ 5, we get x ≥ -1. Thus -1 ≤ x < 2. The integral values are -1, 0 and 1.",
+      "▸ Twice a number x is added to 5, and the result is at least 11. What is the range of values of x? → **x ≥ 3** — “At least 11” means ≥ 11. So 2x + 5 ≥ 11, 2x ≥ 6, x ≥ 3.",
+      "▸ Find the integral values of x and y satisfying the inequality 3y + 5x ≤ 15, given that y > 0, y < 3 and x > 0. → **(1, 1), (1, 2), (2, 1)** — For y = 1: 5x ≤ 12, so x = 1 or 2. For y = 2: 5x ≤ 9, so x = 1. The solutions (x, y) are (1, 1), (2, 1) and (1, 2)."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -1719,6 +2423,21 @@
        "explanation": "The degree is the highest power of x, which is 4."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ Evaluate (x³ − 6x² + 11x − 6)/(x − 1). → **x² − 5x + 6** — Long division gives x² − 5x + 6 (check: (x − 1)(x² − 5x + 6) = x³ − 6x² + 11x − 6).",
+      "▸ A polynomial in x whose zeroes are 2, 1 and −3 is → **x³ − 7x + 6 = 0** — (x − 2)(x − 1)(x + 3) = (x² − 3x + 2)(x + 3) = x³ − 7x + 6.",
+      "▸ Solve for x in the equation x³ − 5x² − x + 5 = 0. → **1, −1 or 5** — Factorise by grouping: x²(x − 5) − (x − 5) = (x − 5)(x² − 1) = (x − 5)(x − 1)(x + 1). So x = 5, 1 or −1."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -1834,6 +2553,30 @@
        "explanation": "(4 − 1)! = 3! = 6."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ A student has 5 courses to take from Mathematics and Physics. There are 4 courses in Mathematics and 3 in Physics which he can choose from at will. In how many ways can he choose his courses so that he takes exactly two courses in Physics? → **12** — He needs 2 of the 3 Physics courses and 3 of the 4 Mathematics courses. The number of ways = C(3,2) × C(4,3) = 3 × 4 = 12.",
+      "▸ Raila has 7 different posters. She plans to hang exactly one poster in each of her bedroom, living room and kitchen. How many choices does she have? → **210** — Order matters (different rooms): ⁷P₃ = 7 × 6 × 5 = 210.",
+      "▸ Evaluate ⁿ⁺¹Cₙ₋₂ if n = 15. → **560** — With n = 15, ⁿ⁺¹Cₙ₋₂ = ¹⁶C₁₃ = ¹⁶C₃ = (16 × 15 × 14)/(3 × 2 × 1) = 560.",
+      "▸ In how many ways can three students each select 2 subjects from 5 subjects? (Number of ways to choose 2 subjects from 5.) → **5!/(2!3!)** — Choosing 2 subjects from 5 (order does not matter): ⁵C₂ = 5!/(2!3!).",
+      "▸ In how many ways can three seats be occupied if 5 people are willing to sit? → **60** — Seats are filled in order, so it is a permutation: ⁵P₃ = 5 × 4 × 3 = 60.",
+      "▸ In how many ways can 7 directors sit round a table? → **720** — Circular arrangements: (7 − 1)! = 6! = 720.",
+      "▸ A company is to select three different handsets from five different types of Nokia and two different types of Samsung. In how many ways can the company choose the handsets so as to include at least one Samsung? → **25** — All choices ⁷C₃ = 35, minus all-Nokia choices ⁵C₃ = 10, gives 25.",
+      "▸ In how many ways can a delegation of 3 be chosen from among 5 men and 3 women, if at least one man and at least one woman must be included? → **45** — Total ways = ⁸C₃ = 56. Subtract all-men ⁵C₃ = 10 and all-women ³C₃ = 1. So 56 − 10 − 1 = 45.",
+      "▸ Find the number of ways of selecting 8 subjects from 12 subjects for an examination. → **495** — ¹²C₈ = ¹²C₄ = (12 × 11 × 10 × 9)/(4 × 3 × 2 × 1) = 495.",
+      "▸ How many three-digit numbers can be formed from 32564 without any digit being repeated? → **60** — The number of arrangements of 3 digits from 5 distinct digits is ⁵P₃ = 5 × 4 × 3 = 60.",
+      "▸ Find the number of committees of three that can be formed consisting of two men and one woman from four men and three women. → **18** — Choose 2 men from 4: ⁴C₂ = 6. Choose 1 woman from 3: ³C₁ = 3. Multiply: 6 × 3 = 18.",
+      "▸ In how many ways can 2 students be selected from a group of 5 students in a debating competition? → **10 ways** — Order does not matter: ⁵C₂ = (5 × 4)/(2 × 1) = 10 ways."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -1961,6 +2704,86 @@
        "explanation": "P(RB) + P(BR) = 3/10 + 3/10 = 3/5."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts (1 of 3)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ The letters of the word MATRICULATION are cut and put into a box. One letter is drawn at random from the box. Find the probability of drawing a vowel. → **6/13** — MATRICULATION has 13 letters, of which 6 are vowels (A, I, U, A, I, O). P(vowel) = 6/13.",
+      "▸ Bola chooses at random a number between 1 and 300. What is the probability that the number is divisible by 4? → **¼** — There are 75 multiples of 4 between 1 and 300. P = 75/300 = 1/4.",
+      "▸ Two fair dice are rolled. What is the probability that both show up the same number of points? → **1/6** — There are 6 favourable outcomes (doubles) out of 36 total outcomes. P = 6/36 = 1/6.",
+      "▸ What is the probability that a number chosen at random from the integers between 1 and 10 inclusive is either a prime or a multiple of 3? → **3/5** — Primes: {2, 3, 5, 7} (4 numbers). Multiples of 3: {3, 6, 9} (3 numbers). Overlap: {3}. Together: 4 + 3 - 1 = 6 numbers. P = 6/10 = 3/5.",
+      "▸ Find the probability that a number selected at random from 40 to 50 is a prime → **3/11** — The numbers 40 to 50 inclusive are 11 numbers, and 3 of them are prime: 41, 43 and 47. So P = 3/11.",
+      "▸ A man kept 6 black, 5 brown and 7 purple shirts in a drawer. What is the probability of his picking a purple shirt with his eyes closed? → **7/18** — Total shirts = 6 + 5 + 7 = 18. P(purple) = 7/18.",
+      "▸ If two dice are thrown together, what is the probability of obtaining at least a score of 10? → **1/6** — A total of 10, 11 or 12 can occur in 3 + 2 + 1 = 6 of the 36 outcomes. So P = 6/36 = 1/6.",
+      "▸ Two numbers are chosen at random from three numbers 1, 3, 6. Find the probability that the sum of the two is not odd. → **1/3**",
+      "▸ Two numbers are removed at random from the numbers 1, 2, 3 and 4. What is the probability that the sum of the numbers removed is even? → **1/3** — There are 6 possible pairs. Only (1,3) and (2,4) give an even sum, so P = 2/6 = 1/3.",
+      "▸ Find the probability that a number selected at random from 41 to 55 is a multiple of 9 → **2/15** — The numbers 41 to 55 inclusive are 15 numbers, and 2 of them are multiples of 9: 45 and 54. So P = 2/15.",
+      "▸ A crate of soft drinks contains 10 bottles of Coca-cola, 8 of Fanta and 6 of Sprite. If one bottle is selected at random, what is the probability that it is NOT a Coca-cola bottle? → **7/12** — There are 24 bottles in all. P(not Coca-cola) = 1 - 10/24 = 14/24 = 7/12.",
+      "▸ Two perfect dice are thrown together. Determine the probability of obtaining a total score of 8 → **5/36** — The ways to make 8 are (2,6), (3,5), (4,4), (5,3) and (6,2), which is 5 ways out of 36. So P = 5/36.",
+      "▸ Two dice are thrown together. What is the probability that the sum of the numbers is divisible by 3? → **1/3**",
+      "▸ Find the probability that a number picked at random from the set {43, 44, 45, …, 60} is a prime number. → **2/9** — There are 18 numbers; the primes are 43, 47, 53 and 59. P = 4/18 = 2/9.",
+      "▸ In a class of 60 students, 30 offer physics and 40 offer chemistry, and every student offers at least one of them. If a student is picked at random from the class, what is the probability that the student offers both physics and chemistry? → **1/6** — Both = 30 + 40 − 60 = 10 students. P = 10/60 = 1/6.",
+      "▸ The probability that a student passes a physics test is 2/3. If he takes three physics tests, what is the probability that he passes exactly two of the tests? → **4/9** — ³C₂ × (2/3)² × (1/3) = 3 × 4/9 × 1/3 = 4/9.",
+      "▸ The probabilities that a man and his wife live for 80 years are 2/3 and 3/5 respectively. Find the probability that at least one of them will live up to 80 years. → **13/15** — P(neither) = (1/3)(2/5) = 2/15, so P(at least one) = 1 − 2/15 = 13/15.",
+      "▸ What is the probability that an integer x (1 ≤ x ≤ 25) chosen at random is divisible by both 2 and 3? → **4/25** — Multiples of 6 up to 25: 6, 12, 18, 24 — four numbers. P = 4/25."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
+    },
+    {
+     "id": "past-facts-2",
+     "title": "Past-question facts (2 of 3)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ A basket contains 9 apples, 8 bananas and 7 oranges. A fruit is picked from the basket; find the probability that it is neither an apple nor an orange. → **1/3** — Total fruit = 9 + 8 + 7 = 24. Neither apple nor orange means banana: 8/24 = 1/3.",
+      "▸ A die is thrown 100 times with the results: 1 → 18, 2 → 22, 3 → 20, 4 → 16, 5 → 10, 6 → 14. What is the probability of obtaining at least a 4? → **2/5** — At least 4 means 4, 5 or 6: 16 + 10 + 14 = 40. P = 40/100 = 2/5.",
+      "▸ A number is chosen at random from 10 to 30 inclusive. What is the probability that the number is divisible by 3? → **1/3** — There are 21 numbers. Multiples of 3: 12, 15, 18, 21, 24, 27, 30 — seven of them. P = 7/21 = 1/3.",
+      "▸ A bag contains 10 black balls and 15 white balls. If a ball is picked at random, what is the probability of picking a white ball? → **3/5** — Total balls = 10 + 15 = 25. P(white) = 15/25 = 3/5.",
+      "▸ A box contains 10 black, 4 green and 6 yellow pens. What is the probability of picking a yellow pen with eyes closed? → **3/10** — Total pens = 10 + 4 + 6 = 20. P(yellow) = 6/20 = 3/10.",
+      "▸ A man kept 6 black, 5 brown and 7 purple shirts in a drawer. What is the probability of his picking a purple shirt with eyes closed? → **7/18** — Total shirts = 6 + 5 + 7 = 18. P(purple) = 7/18.",
+      "▸ A crate of 24 soft drinks contains 10 bottles of Coca-Cola. If one bottle is picked at random, what is the probability that it is NOT a Coca-Cola bottle? → **7/12** — 14 of the 24 bottles are not Coca-Cola: 14/24 = 7/12.",
+      "▸ If two dice are thrown together, what is the probability of obtaining a total score of at least 10? → **1/6** — Totals 10, 11, 12 come from (4,6), (6,4), (5,5), (5,6), (6,5), (6,6): 6 of 36 outcomes = 1/6.",
+      "▸ A petrol attendant recorded the vehicles that bought petrol from him in 3 hours: 12 cars and 27 buses. What is the probability that the next vehicle will be a bus? → **9/13** — 27 buses out of 39 vehicles: 27/39 = 9/13.",
+      "▸ The probabilities that John and James pass an examination are 3/4 and 3/5 respectively. Find the probability of both boys failing the examination. → **1/10** — P(both fail) = (1 − 3/4)(1 − 3/5) = 1/4 × 2/5 = 1/10.",
+      "▸ A number is selected at random between 20 and 30, both numbers inclusive. Find the probability that the number is a prime. → **2/11** — The numbers 20 to 30 are 11 in all. The primes are 23 and 29, so the probability is 2/11.",
+      "▸ The chances of three independent events X, Y and Z occurring are 1/2, 2/3 and 1/4 respectively. What is the chance of Y and Z only occurring? → **1/12** — X must not occur, which has probability 1/2. So P = 1/2 × 2/3 × 1/4 = 1/12.",
+      "▸ The table shows the number of pupils in each age group in a class: 10 years: 6; 11 years: 27; 12 years: 7. What is the probability that a pupil chosen at random is at least 11 years old? → **17/20** — There are 40 pupils, and 27 + 7 = 34 are at least 11. The probability is 34/40 = 17/20.",
+      "▸ A die has four of its faces coloured white and the remaining two coloured black. What is the probability that when the die is thrown two consecutive times, the top face will be white in both cases? → **4/9** — P(white) = 4/6 = 2/3 each time, so P(both) = 2/3 × 2/3 = 4/9.",
+      "▸ In a basket of fruits, there are 6 grapes, 11 bananas and 13 oranges. If one fruit is chosen at random, what is the probability that the fruit is either a grape or a banana? → **17/30** — There are 30 fruits, and 6 + 11 = 17 are grapes or bananas, so the probability is 17/30.",
+      "▸ A number is selected at random between 10 and 20, both numbers inclusive. Find the probability that the number is an even number. → **6/11** — The numbers 10 to 20 are 11 in all. The even ones are 10, 12, 14, 16, 18 and 20, which is 6. So the probability is 6/11.",
+      "▸ A bag contains 16 red balls and 20 blue balls only. How many white balls must be added to the bag so that the probability of randomly picking a red ball is equal to 2/5? → **4** — 16/(36 + w) = 2/5 gives 36 + w = 40, so w = 4.",
+      "▸ In a zonal championship involving 10 teams, teams X and Y were given probabilities 2/5 and 1/3 respectively of winning the gold in the football event. What is the probability that either team will win the gold? → **11/15** — Only one team can win the gold, so the events are mutually exclusive: 2/5 + 1/3 = 11/15."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
+    },
+    {
+     "id": "past-facts-3",
+     "title": "Past-question facts (3 of 3)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ Three boys play a game of luck in which their respective chances of winning are 1/2, 1/3 and 1/4. What is the probability that one and only one of the boys wins the game? → **11/24** — P = (1/2)(2/3)(3/4) + (1/2)(1/3)(3/4) + (1/2)(2/3)(1/4) = 6/24 + 3/24 + 2/24 = 11/24.",
+      "▸ A number is selected at random from 0 to 20. What is the probability that the number is an odd prime? → **1/3** — The numbers 0 to 20 are 21 in all. The odd primes are 3, 5, 7, 11, 13, 17 and 19, which is 7. So the probability is 7/21 = 1/3.",
+      "▸ U = {x : x is an integer and 1 ≤ x ≤ 20}, E₁ = {x : x is a multiple of 3} and E₂ = {x : x is a multiple of 4}. If an integer is picked at random from U, find the probability that it is not in E₂. → **3/4** — E₂ = {4, 8, 12, 16, 20}, which has 5 elements. So P(not in E₂) = 15/20 = 3/4.",
+      "▸ The distribution of colours of beads in a bowl is: Blue 1, Black 2, Yellow 4, White 5, Brown 3. What is the probability that a bead selected at random will be blue or white? → **2/5** — There are 1 + 2 + 4 + 5 + 3 = 15 beads. Blue or white is 1 + 5 = 6, so the probability is 6/15 = 2/5.",
+      "▸ The probability of a student passing any examination is 2/3. If the student takes three examinations, what is the probability that he will not pass any of them? → **1/27** — The probability of failing one examination is 1/3. For three independent examinations, (1/3)³ = 1/27.",
+      "▸ Two dice are thrown. What is the probability that the sum of the numbers is divisible by 3? → **1/3** — The sums 3, 6, 9 and 12 occur in 2 + 5 + 4 + 1 = 12 of the 36 outcomes. So P = 12/36 = 1/3.",
+      "▸ Some white balls were put in a basket containing twelve red balls and sixteen black balls. If the probability of picking a white ball from the basket is 3/7, how many white balls were introduced? → **21** — Let w be the number of white balls. w/(28 + w) = 3/7, so 7w = 84 + 3w and w = 21.",
+      "▸ A container has 30 gold medals, 22 silver medals and 18 bronze medals. If one medal is selected at random from the container, what is the probability that it is not a gold medal? → **4/7** — There are 70 medals in all, and 40 are not gold. So P = 40/70 = 4/7."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -2150,6 +2973,80 @@
        "explanation": "The reference angle is 30°. Sine is positive in the 1st and 2nd quadrants."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts (1 of 3)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ A right circular cone has a base radius r cm and a vertical (apex) angle 2y°. Find the height of the cone. → **r cot y°cm** — Half the vertical angle is y°. In the right triangle formed by the radius, height and slant, tan(y°) = r/height, so height = r/tan(y°) = r cot(y°).",
+      "▸ XYZ is a triangle in which XW is perpendicular to YZ, with W on YZ. If XZ = 5cm, WZ = 4cm and YZ = 10cm, calculate XY. → **3√5cm** — In right triangle XWZ: XW = √(XZ²-WZ²) = √(25-16) = 3cm. YW = YZ-WZ = 10-4 = 6cm. In right triangle XWY: XY = √(XW²+YW²) = √(9+36) = √45 = 3√5cm.",
+      "▸ Without using tables, calculate the value of 1 + sec²30° → **2 1/3** — sec 30° = 2/√3, so sec²30° = 4/3. Then 1 + 4/3 = 7/3 = 2 1/3.",
+      "▸ If cos q = √3/2 and 0 < q < 90°, calculate cot(90° - q) / sin²q → **4√3/3** — cos q = √3/2 gives q = 30°. cot(90° - q) = tan q = tan 30° = 1/√3. sin²30° = ¼. So the expression = (1/√3) ÷ ¼ = 4/√3 = 4√3/3.",
+      "▸ Two points X and Y both on latitude 60°S have longitudes 147°E and 153°W respectively. Find, to the nearest kilometre, the distance between X and Y measured along the parallel of latitude (take the earth's circumference 2πR = 4×10⁴km). → **3,333km** — The shorter longitude difference is 360° - (147° + 153°) = 60°. Circumference at latitude 60° = 4×10⁴ × cos 60° = 2×10⁴km. Distance = (60/360) × 2×10⁴ ≈ 3,333km.",
+      "▸ Two radii of a circle with centre O and radius 3cm meet at an angle of 120°. Find the area of the segment cut off by the chord joining the ends of the two radii. → **3(π - 3√3/4)** — Sector area = (120/360) × π × 3² = 3π. Triangle area = ½ × 3 × 3 × sin 120° = 9√3/4. Segment = 3π - 9√3/4 = 3(π - 3√3/4).",
+      "▸ The angle of elevation of the top of a vertical tower 50 metres high from a point X on the ground is 30°. From a point Y on the opposite side of the tower, the angle of elevation of the top of the tower is 60°. Find the distance between the points X and Y. → **115.47m** — Distance from the base to X = 50/tan 30° ≈ 86.60m. Distance from the base to Y = 50/tan 60° ≈ 28.87m. X and Y are on opposite sides, so XY ≈ 86.60 + 28.87 = 115.47m.",
+      "▸ A girl walks 45 metres in the direction 050° from a point Q to a point X. She then walks 24 metres in the direction 140° from X to a point Y. How far is she then from Q? → **51m** — The two directions, 050° and 140°, differ by 90°, so the angle at X is a right angle. Then QY = √(45² + 24²) = √(2025 + 576) = √2601 = 51m.",
+      "▸ The sine, cosine and tangent of 210° are respectively → **-1/2, -√3/2, √3/3** — 210° = 180° + 30°. So sin 210° = -sin 30° = -1/2, cos 210° = -cos 30° = -√3/2, and tan 210° = tan 30° = √3/3.",
+      "▸ From two points X and Y, 8m apart and in line with a pole, the angles of elevation of the top of the pole are 30° and 60° respectively. Find the height of the pole, assuming that X, Y and the foot of the pole are on the same horizontal plane. → **4√3m**",
+      "▸ A room is 12m long, 9m wide and 8m high. Find the cosine of the angle which a diagonal of the room makes with the floor of the room. → **15/17** — The floor diagonal = √(12² + 9²) = 15m. The space diagonal of the room = √(15² + 8²) = 17m. cos(angle) = floor diagonal / space diagonal = 15/17.",
+      "▸ From a point 14√3 metres away from a tree, a man discovers that the angle of elevation of the top of the tree is 30°. If the man measures this angle of elevation from a point 2 metres above the ground, how high is the tree? → **16m** — From eye level (2m up), tan 30° = (h - 2)/(14√3). So h - 2 = 14√3 × (1/√3) = 14, and h = 16m.",
+      "▸ PQR is a triangle in which PQ = 10cm and angle QPR = 60°. S is a point equidistant from P and Q, and also equidistant from PQ and PR. If U is the foot of the perpendicular from S on PR, find the length SU in cm to one decimal place. → **2.9**",
+      "▸ The pilot of an aeroplane, flying 10km above the ground in the direction of a landmark, views the landmark to have angles of depression of 35° and 55° from two points along the flight path. Find the distance between the two points of observation. → **10(cot35° - cot55°)**",
+      "▸ A flagstaff stands on the top of a vertical tower. A man standing 60m away from the tower observes that the angles of elevation of the top and bottom of the flagstaff are 64° and 62° respectively. Find the length of the flagstaff. → **60(tan64°-tan62°)** — The tower height = 60 tan 62°. The total height (tower and flagstaff) = 60 tan 64°. So the flagstaff = 60(tan 64° - tan 62°).",
+      "▸ Simplify: cos²x(sec²x + sec²x tan²x) → **sec²x** — cos²x × sec²x = 1. So cos²x × sec²x(1 + tan²x) = 1 × sec²x = sec²x.",
+      "▸ If cos x = √(a/b), find cosec x. → **√b/√(b-a)** — cos²x = a/b, so sin²x = (b - a)/b and sin x = √(b-a)/√b. So cosec x = 1/sin x = √b/√(b-a).",
+      "▸ From a point Z, 60m north of X, a man walks 60√3m eastwards to another point Y. Find the bearing of Y from X. → **060°** — Y is 60√3m east and 60m north of X. So tan(bearing) = 60√3/60 = √3, and the bearing is 060°."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
+    },
+    {
+     "id": "past-facts-2",
+     "title": "Past-question facts (2 of 3)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ A surveyor walks 500m up a hill which slopes at an angle of 30°. Calculate the vertical height through which he rises. → **250m** — Height = 500 × sin 30° = 500 × 0.5 = 250m.",
+      "▸ Determine the distance on the earth's surface between two towns P(Lat. 60°N, Long. 20°E) and Q(Lat. 60°N, Long. 25°W), measured along the parallel of latitude, taking the earth's radius as 6400km. → **800πkm** — The longitude difference is 20° + 25° = 45°. Distance = (45/360) × 2πR cos 60° = (1/8) × 2π × 6400 × ½ = 800π km.",
+      "▸ X is a point due east of point Y on a coast. Z is another point on the coast but 6.3km due south of Y. If the distance ZX is 12.6km, calculate the bearing of Z from X. → **240°** — In the right triangle XYZ, sin(angle ZXY) = ZY/ZX = 6.3/12.6 = ½, so angle ZXY = 30°. Z lies south-west of X, so the bearing of Z from X is 270° - 30° = 240°.",
+      "▸ Given that q is an acute angle and sin q = m/n, find cot q. → **√[(n+m)(n-m)]/m** — sin q = m/n, so the adjacent side = √(n² - m²). Then cot q = adjacent/opposite = √(n² - m²)/m = √[(n+m)(n-m)]/m.",
+      "▸ Evaluate the integral of cos(2x) dx from x = 0 to x = π/4 → **½** — The integral of cos 2x is ½ sin 2x. At x = π/4 this is ½ sin(π/2) = ½, and at x = 0 it is 0. So the value is ½.",
+      "▸ If tan θ = 4/3, calculate sin^2 θ - cos^2 θ. → **7/25** — With opposite = 4 and adjacent = 3, the hypotenuse is 5. Thus sin θ = 4/5 and cos θ = 3/5. Therefore sin^2 θ - cos^2 θ = 16/25 - 9/25 = 7/25.",
+      "▸ The shadow of a vertical pole 5√3 meters high is 5m long. Find the angle of elevation of the sun. → **60°** — tan θ = opposite/adjacent = 5√3/5 = √3. Since tan 60° = √3, θ = 60°.",
+      "▸ Find the length XZ in the triangle shown. → **√7 m** — Cosine rule: XZ² = 2² + 1² − 2(2)(1)cos 120° = 5 + 2 = 7, so XZ = √7 m.",
+      "▸ If sin x = cos x, what is x in radians (0 < x < π/2)? → **π/4** — sin x = cos x means tan x = 1. For an acute angle that is 45°, which is π/4 radians.",
+      "▸ A ladder resting on a vertical wall makes an angle whose tangent is 2.4 with the ground. If the distance between the foot of the ladder and the wall is 50 cm, what is the length of the ladder? → **1.3 m** — tan θ = 2.4 = 12/5, so cos θ = 5/13. Ladder = 50 ÷ 5/13 = 130 cm = 1.3 m.",
+      "▸ tan θ is positive and sin θ is negative. In what quadrant does θ lie? → **Third only** — tan θ > 0 in the 1st and 3rd quadrants; sin θ < 0 in the 3rd and 4th. Both hold only in the third.",
+      "▸ Convert 120° to radians (π = 3.14). → **2.09** — Radians = degrees × π/180 = 120 × 3.14/180 = 376.8/180 ≈ 2.09.",
+      "▸ QRS is a triangle with QS = 12 m, ∠RQS = 30° and ∠QRS = 45°. Calculate the length of RS. → **6√2 m** — By the sine rule, RS/sin 30° = QS/sin 45°. So RS = 12 × (1/2)/(√2/2) = 12/√2 = 6√2 m.",
+      "▸ In a triangle XYZ, if ∠XYZ is 60°, XY = 3 cm and YZ = 4 cm, calculate the length of the side XZ. → **√13 cm** — XZ² = 3² + 4² − 2(3)(4) cos 60° = 9 + 16 − 12 = 13, so XZ = √13 cm.",
+      "▸ In triangle XYZ, XY = 5 cm and XZ = 2 cm. XZ is produced to E, making ∠YZE = 150°. If ∠XYZ = θ, calculate the value of sin θ. → **1/5** — ∠XZY = 180° − 150° = 30°. By the sine rule, sin θ/XZ = sin 30°/XY, so sin θ = 2 × 0.5/5 = 1/5.",
+      "▸ Solve the equation cos x + sin x = 1/(cos x − sin x) for values of x such that 0 ≤ x < 2π. → **0, π** — (cos x + sin x)(cos x − sin x) = 1 gives cos² x − sin² x = cos 2x = 1. So 2x = 0 or 2π, and x = 0 or π.",
+      "▸ For what value of x does 6 sin (2x − 25)° attain its maximum value in the range 0° ≤ x ≤ 180°? → **57½°** — The maximum occurs when 2x − 25 = 90, so x = 57½°. The next maximum, 2x − 25 = 450, gives x = 237½°, which is out of range.",
+      "▸ If tan θ = 4/3, calculate sin² θ − cos² θ. → **7/25** — The hypotenuse is 5, so sin θ = 4/5 and cos θ = 3/5. Then sin² θ − cos² θ = 16/25 − 9/25 = 7/25."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
+    },
+    {
+     "id": "past-facts-3",
+     "title": "Past-question facts (3 of 3)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ If π/2 ≤ θ ≤ 2π, find the maximum value of f(θ) = 4/(6 + 2 cos θ). → **1** — f is greatest when the denominator is least, which is when cos θ = −1 (at θ = π, which is in the range). Then f = 4/(6 − 2) = 1.",
+      "▸ In the triangle shown, the angles at the base are 45° and 60°, and the side from the 45° vertex to the apex is 15 cm. Find x, the side from the 60° vertex to the apex. → **5√6** — The side of length 15 is opposite the 60° angle, and x is opposite the 45° angle. By the sine rule, x/sin 45° = 15/sin 60°, so x = 15 × (√2/2)/(√3/2) = 15√2/√3 = 5√6."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -2315,6 +3212,27 @@
        "explanation": "Compound 2 100 − simple 2 000 = 100."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ A man invested a sum of ₦280.00 partly at 5% and partly at 4%. If the total interest is ₦12.80 per annum, find the amount invested at 5%. → **₦160.00** — Let x be the amount at 5%. Then 0.05x + 0.04(280 - x) = 12.80, so 0.01x + 11.20 = 12.80, so x = 160.",
+      "▸ A worker's present salary is ₦24,000 per annum. His annual increment is 10% of his basic salary. What would be his annual salary at the beginning of the third year? → **₦28,800**",
+      "▸ Calculate the time taken for ₦3,000 to earn ₦600 if invested at 8% simple interest. → **2½ years** — T = 100I/(PR) = 100 × 600/(3000 × 8) = 2.5 years.",
+      "▸ A woman bought a grinder for ₦60,000. She sold it at a loss of 15%. How much did she sell it for? → **₦51,000** — Loss = 15% of 60,000 = ₦9,000. Selling price = 60,000 − 9,000 = ₦51,000.",
+      "▸ A car dealer bought a second-hand car for ₦250,000.00 and spent ₦70,000.00 refurbishing it. He then sold the car for ₦400,000.00. What is the percentage gain? → **25%** — Cost = ₦320,000. Gain = ₦80,000 = 80,000/320,000 = 25%.",
+      "▸ If the population of a town was 240,000 in January 1998 and it increased by 2% each year, what would be the population of the town in January 2000? → **249,696** — Two years of 2% growth: 240,000 × 1.02² = 240,000 × 1.0404 = 249,696.",
+      "▸ A machine valued at ₦20,000 depreciates by 10% every year. What will be the value of the machine at the end of two years? → **₦16,200** — Depreciation of 10% a year multiplies by 0.9 each year: 20,000 × 0.9² = 20,000 × 0.81 = ₦16,200.",
+      "▸ A car dealer bought a second-hand car for ₦250,000 and spent ₦70,000 on refurbishing it. He then sold the car for ₦400,000. What is the percentage gain? → **25%** — The cost is 250,000 + 70,000 = ₦320,000. The gain is 400,000 − 320,000 = ₦80,000. The percentage gain is 80,000/320,000 × 100 = 25%.",
+      "▸ A woman buys 270 oranges for ₦1,800 and sells at 5 for ₦40. What is her profit? → **₦360** — She sells 270/5 = 54 lots at ₦40 each = ₦2,160. Profit = 2,160 − 1,800 = ₦360."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -2448,6 +3366,19 @@
        "explanation": "Divide by 2π and square: T²/(4π²) = l/g. Multiply by g."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ Make y the subject of the formula Z = x² + 1/y³ → **y = 1/(Z-x²)^(1/3)** — 1/y³ = Z - x², so y³ = 1/(Z - x²). Taking the cube root: y = 1/(Z - x²)^(1/3)."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -2553,6 +3484,109 @@
        "explanation": "1.1 × 0.9 = 0.99, which is a 1% decrease."
       }
      ]
+    },
+    {
+     "id": "exam-facts",
+     "title": "Ratio and proportion: methods the exam keeps asking",
+     "body": [
+      "**Sharing in a ratio:** add the parts, divide the total, multiply. If pencils are shared 2:3:5 and Bisi (2 parts) gets 5, one part = 2.5 and the total = **25**. **Reverse:** known part ÷ its ratio share × total shares. If green:black:blue = 5:2:1 and blue = 10, one part = 10 and the total = **80**. **Percent parts:** children 22½% + men 47½% = 70%, so women = 30% = 84 → total = **280**. **Similar triangles:** if HK ∥ QR with PH:HQ = 4:3, then PK:PR = 4:7 and **KR:PR = 3:7**; areas of similar figures are in the **square** of the ratio of sides (2:3 → 4:9). **If a/b = c/d = k:** a = kb and c = kd, so (3a² − ac + c²)/(3b² − bd + d²) = **k²**. **Right triangle 5:12 with hypotenuse 52:** 13 units = 52, so sides **20 and 48**, perimeter **120**. **Profit:** 270 oranges for ₦1,800; sold 5 for ₦40 gives 54 × 40 = ₦2,160, so **profit ₦360**. **Percent change:** +20% and −20% of the sides give a new area ratio 120×80 : 100×100 = **24 : 25**."
+     ],
+     "keyPoints": [
+      "Total parts first, then one part.",
+      "Areas of similar figures: square of the length ratio.",
+      "a/b = c/d = k means a = kb, c = kd.",
+      "Convert percentages to parts."
+     ],
+     "exercises": [
+      {
+       "prompt": "Pencils are shared 2:3:5 and Bisi’s share is 5. The total is",
+       "options": [
+        "25",
+        "10",
+        "50",
+        "20"
+       ],
+       "correctIndex": 0,
+       "explanation": "One part is 2.5."
+      },
+      {
+       "prompt": "If HK ∥ QR with PH = 4 and HQ = 3, then KR:PR is",
+       "options": [
+        "3:7",
+        "4:7",
+        "3:4",
+        "4:3"
+       ],
+       "correctIndex": 0,
+       "explanation": "Similar triangles."
+      },
+      {
+       "prompt": "A 5:12 right triangle with hypotenuse 52 cm has perimeter",
+       "options": [
+        "120 cm",
+        "60 cm",
+        "104 cm",
+        "156 cm"
+       ],
+       "correctIndex": 0,
+       "explanation": "Sides 20, 48, 52."
+      },
+      {
+       "prompt": "Blue is 10 balls in 5:2:1 (green:black:blue). The total is",
+       "options": [
+        "80",
+        "8",
+        "40",
+        "160"
+       ],
+       "correctIndex": 0,
+       "explanation": "1 part = 10."
+      }
+     ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts (1 of 2)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ A construction company is owned by two partners X and Y and it is agreed that their profit will be divided in the ratio 4:5 at the end of the year. Y received ₦5,000 more than X. What is the total profit of the company for the year? → **₦45,000.00** — Let X's share = 4k, Y's share = 5k. Y − X = k = ₦5,000. Total profit = 9k = 9 × 5,000 = ₦45,000.",
+      "▸ If a/b = c/d = k, find the value of (3a² - ac + c²)/(3b² - bd + d²) in terms of k → **k²** — With a = bk and c = dk: 3a² - ac + c² = k²(3b² - bd + d²). So the ratio is k².",
+      "▸ If the length of a square is increased by 20% while its width is decreased by 20% to form a rectangle, what is the ratio of the area of the rectangle to the area of the square? → **24:25** — If the side of the square is s, the new area = 1.2s × 0.8s = 0.96s², and the original area = s². The ratio is 0.96 = 24/25, which is 24:25.",
+      "▸ Two brothers invested a total of ₦5,000.00 on a farm project. The farm yield was sold for ₦15,000.00 at the end of the season. If the profit was shared in the ratio 2:3, what is the difference in the amount of profit received by the brothers? → **₦2,000.00** — Profit = 15,000 - 5,000 = 10,000. Split 2:3 (5 parts), each part = 2,000. The brothers get 4,000 and 6,000, so the difference is 2,000.",
+      "▸ Simplify without using tables: (2√14 × 3√21) / (7√24 × 2√98) → **3√2/28** — Numerator = 6√294 = 6 × 7√6 = 42√6. Denominator = 14√2352 = 14 × 28√3 = 392√3. The ratio is 42√6/(392√3) = (3/28)√2.",
+      "▸ Two sisters, Taiwo and Kehinde, own a store. The ratio of Taiwo's share to Kehinde's is 11:9. Later Kehinde sells 2/3 of her share to Taiwo for ₦720.00. Find the value of the store. → **₦2,400.00** — Let the total be 20k (Taiwo 11k, Kehinde 9k). Kehinde sells 2/3 of 9k = 6k for ₦720, so k = 120. The value of the store is 20k = ₦2,400.",
+      "▸ A basket contains green, black and blue balls in the ratio 5:2:1. If there are 10 blue balls, find the corresponding new ratio when 10 green and 10 black balls are removed from the basket. → **4:1:1** — 1 part = 10 blue balls, so there are 50 green, 20 black and 10 blue. After removing 10 green and 10 black: 40 green, 10 black, 10 blue. The ratio is 4:1:1.",
+      "▸ A cinema hall contains a certain number of people. If 22 1/2% are children, 47 1/2% are men and 84 are women, find the number of men in the hall. → **133**",
+      "▸ A farmer planted 5,000 grains of maize and harvested 5,000 cobs, each bearing 500 grains. What is the ratio of the number of grains sowed to the number harvested? → **1:500** — Number of grains sowed = 5,000. Total grains harvested = 5,000 × 500 = 2,500,000. Ratio = 5,000 : 2,500,000 = 1 : 500.",
+      "▸ A man earns ₦3,500 per month, out of which he spends 15% on his children's education. If he spends an additional ₦1,950 on food, how much does he have left? → **₦1,025** — Education = 15% of 3500 = ₦525. Total spent = 525 + 1950 = ₦2,475. Left = 3500 − 2475 = ₦1,025.",
+      "▸ Three girls share a number of apples in the ratio 5 : 3 : 2. If the highest share is 40 apples, find the smallest share. → **16** — 5 parts = 40, so 1 part = 8. The smallest share is 2 parts = 16 apples.",
+      "▸ A man donates 10% of his monthly net earnings to his church. If it amounts to ₦4,500, what is his monthly net income? → **₦45,000** — 10% = ₦4,500, so 100% = ₦45,000.",
+      "▸ If a : b = 5 : 8 and x : y = 25 : 16, evaluate a/x : b/y. → **2 : 5** — a/x = 5/25 = 1/5 and b/y = 8/16 = 1/2. 1/5 : 1/2 = 2 : 5.",
+      "▸ A polygamist decided to give 20% of his monthly income to his three wives as their monthly allowance. The eldest wife got 45% of the allowance and the youngest got 25%. How much was the man's monthly income if the second wife got ₦3,000.00? → **₦50,000.00** — The second wife got 30% of the allowance = 30% × 20% = 6% of his income. 6% = ₦3,000, so the income = ₦50,000.",
+      "▸ A boy walks 800 m in 20 minutes. Calculate his average speed in km/h. → **2.4** — 0.8 km in ⅓ h gives 0.8 × 3 = 2.4 km/h.",
+      "▸ A car uses one litre of petrol for every 14 km. If one litre of petrol costs ₦63.00, how far can the car go with ₦900.00 worth of petrol? → **200 km** — ₦900 buys 900/63 = 14.29 litres; × 14 km = 200 km.",
+      "▸ Two sisters, Taiwo and Kehinde, own a store. The ratio of Taiwo's share to Kehinde's is 11 : 9. Later, Kehinde sells 2/3 of her shares to Taiwo for ₦720.00. Find the total value of the shares. → **₦2,400.00** — Kehinde owns 9/20 of the value P. 2/3 × 9/20 × P = 3P/10 = 720, so P = ₦2,400.",
+      "▸ A number of petals were shared among Bisi, Bola and Tunde in the ratio 2 : 3 : 5 respectively. If Bisi got 5, how many were shared out? → **25** — 2 parts = 5, so 1 part = 2.5 and 10 parts = 25."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
+    },
+    {
+     "id": "past-facts-2",
+     "title": "Past-question facts (2 of 2)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ A train moves at 90 km/h. How long does it take to cover 180 km? → **2 hours** — Time = 180 ÷ 90 = 2 hours.",
+      "▸ The mean age of a group of students is 15 years. When the age of a teacher, 45 years old, is added to the ages of the students, the mean of their ages becomes 18 years. Find the number of students in the group. → **9** — Let there be n students. (15n + 45)/(n + 1) = 18, so 15n + 45 = 18n + 18 and 3n = 27, so n = 9."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -2658,6 +3692,22 @@
        "explanation": "x(5 − x) = 6 gives x² − 5x + 6 = 0. The roots are 2 and 3, and 2 + 3 = 5."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ The sum of four consecutive integers is 34. Find the least of the numbers. → **7** — y + (y + 1) + (y + 2) + (y + 3) = 34, so 4y + 6 = 34 and y = 7 (7 + 8 + 9 + 10 = 34).",
+      "▸ In 1984, Ojo was 24 years old and his father was 45 years old. In what year was Ojo exactly half his father's age? → **1981** — x years earlier: 24 − x = ½(45 − x), so 48 − 2x = 45 − x and x = 3. 1984 − 3 = 1981.",
+      "▸ Three consecutive positive integers k, l and m are such that l² = 3(k + m). Find the value of m. → **7** — k + m = 2l, so l² = 6l and l = 6. Hence m = 7.",
+      "▸ Find the point of intersection of the lines 2x + 3y − 21 = 0 and x − 2y − 7 = 0. → **(9, 1)** — x = 7 + 2y. Then 14 + 4y + 3y = 21, so y = 1 and x = 9."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -2787,6 +3837,21 @@
        "explanation": "[x; y] = [1 −1; −1 2] × [5; 3] = [5 − 3; −5 + 6] = [2; 1]."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ Given that Q = [6 0; 4 5] and Q + P = [7 −2; 6 8], evaluate |Q + 2P|. → **120** — P = [1 −2; 2 3]. Q + 2P = [8 −4; 8 11], whose determinant is 88 + 32 = 120.",
+      "▸ Determine x + y if [2 −3 / −1 4] [x / y] = [−1 / 8]. → **7** — 2x − 3y = −1 and −x + 4y = 8. From the second, x = 4y − 8, so 8y − 16 − 3y = −1, y = 3 and x = 4. So x + y = 7.",
+      "▸ Find the non-zero positive value of x which satisfies the equation |x 1 0 / 1 x 1 / 0 1 x| = 0 (the determinant of the matrix whose rows are x 1 0, 1 x 1 and 0 1 x). → **√2** — The determinant is x(x² − 1) − 1(x − 0) = x³ − 2x = x(x² − 2). So x = √2 for the non-zero positive value."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -2890,6 +3955,20 @@
        "explanation": "Divide by x²: (2 + 1/x²)/(1 − 3/x²), which approaches 2."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ Evaluate the limit, as x tends to 2, of [(x-2)(x²+3x-2)] / (x²-4) → **2** — x² - 4 = (x - 2)(x + 2). Cancel (x - 2) to get (x² + 3x - 2)/(x + 2). At x = 2 this is (4 + 6 - 2)/4 = 2.",
+      "▸ Evaluate lim (x → 2) of (x² − 1)/(x + 1). → **1** — (x² − 1)/(x + 1) = x − 1, which equals 1 at x = 2."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -3027,6 +4106,32 @@
        "explanation": "dy/dx = 2x − 4 = 0 gives x = 2. Then y = 4 − 8 + 7 = 3, and the second derivative is 2 > 0 so it is a minimum."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ Obtain a maximum value of the function f(x) = x³ - 12x + 11 → **27** — f'(x) = 3x² - 12 = 0 gives x = ±2. f''(x) = 6x, which is negative at x = -2, so that is a maximum. f(-2) = -8 + 24 + 11 = 27.",
+      "▸ Find the derivative of the linear algebraic function (2 + 3x)(1 - x) with respect to x. → **1 - 6x** — Expand: y = (2 + 3x)(1 - x) = 2 + x - 3x^2. Therefore dy/dx = 1 - 6x.",
+      "▸ At what value of x does the function y = −3 − 2x + x² attain a minimum value? → **1** — dy/dx = −2 + 2x = 0 gives x = 1, and d²y/dx² = 2 > 0, so it is a minimum.",
+      "▸ Find the derivative of sin θ/cos θ. → **sec²θ** — sin θ/cos θ = tan θ, and d(tan θ)/dθ = sec²θ.",
+      "▸ A trader realises 10x − x² naira profit from the sale of x bags of corn. How many bags will give him the maximum profit? → **5** — dP/dx = 10 − 2x = 0 gives x = 5.",
+      "▸ A student dropped an object from a building 100 m high. If the height of the object above the ground after t seconds is (100 − 4.9t²) m, how fast is it falling 3 seconds after it is dropped? → **29.4 m/s** — dh/dt = −9.8t, so its speed after 3 s is 29.4 m/s.",
+      "▸ Find the rate of change of the total surface area S of a sphere with respect to its radius r when r = 2. → **16π** — S = 4πr², so dS/dr = 8πr = 16π when r = 2.",
+      "▸ A trader realises 10y − y² naira profit from the sale of y bags of corn. How many bags will give him the maximum profit? → **5** — d/dy(10y − y²) = 10 − 2y = 0 gives y = 5.",
+      "▸ The derivative of cosec x is → **−cot x cosec x** — d/dx (cosec x) = −cosec x cot x.",
+      "▸ Differentiate x/cos x with respect to x. → **sec x + x sec x tan x** — x/cos x = x sec x. By the product rule, d/dx = sec x + x sec x tan x.",
+      "▸ The expression ax² + bx + c equals 5 at x = 1. If its derivative is 2x + 1, what are the values of a, b, c respectively? → **1, 1, 3** — The derivative 2ax + b = 2x + 1 gives a = 1 and b = 1. Then a + b + c = 5 gives c = 3.",
+      "▸ Find the rate of change of the volume V of a sphere with respect to its radius r when r = 1. → **4π** — V = (4/3)πr³, so dV/dr = 4πr². At r = 1, this is 4π.",
+      "▸ Find the dimensions of the rectangle of greatest area which has a fixed perimeter p. → **Square of sides p/4** — Let the sides be x and p/2 − x. Area = x(p/2 − x), which is greatest when x = p/4. Then both sides are p/4, so it is a square of side p/4.",
+      "▸ What is the rate of change of the volume V of a hemisphere with respect to its radius r when r = 2? → **8π** — V = (2/3)πr³, so dV/dr = 2πr². At r = 2, this is 8π."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -3142,6 +4247,50 @@
        "explanation": "[x²] from 1 to 2 = 4 − 1 = 3."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts (1 of 2)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ Ice forms on a refrigerator ice-box at the rate of (4-0.6t)g per minute after t minutes. If initially there are 2g of ice in the box, find the total mass of ice in the box after 5 minutes. → **14.5** — The ice added is found by integrating (4 - 0.6t) from t = 0 to t = 5: [4t - 0.3t²] = 20 - 7.5 = 12.5g. The total mass is 2 + 12.5 = 14.5g.",
+      "▸ Evaluate ∫₀² (x³ + x²) dx → **6⅔** — [x⁴/4 + x³/3]₀² = 4 + 8/3 = 6⅔.",
+      "▸ Evaluate ∫₀¹ (3 − 2x) dx → **2** — Integrate: ∫(3 − 2x)dx = 3x − x². At x = 1: 3 − 1 = 2. At x = 0: 0. So the value is 2 − 0 = 2.",
+      "▸ Evaluate ∫₁² (x² − 4x) dx → **−11/3** — [x³/3 − 2x²]₁² = (8/3 − 8) − (1/3 − 2) = −16/3 + 5/3 = −11/3.",
+      "▸ Evaluate ∫₀^(π/4) sec²θ dθ → **1** — ∫sec²θ dθ = tan θ, so the value is tan(π/4) − tan 0 = 1.",
+      "▸ Evaluate ∫₀^(π/2) sin x dx → **1** — [−cos x]₀^(π/2) = −0 + 1 = 1.",
+      "▸ Evaluate ∫sin 2x dx. → **−½ cos 2x + k** — ∫sin ax dx = −(1/a) cos ax + k, so ∫sin 2x dx = −½ cos 2x + k.",
+      "▸ Evaluate ∫(2x + 3)^½ dx. → **⅓(2x + 3)^(3/2) + k** — ∫(2x + 3)^½ dx = (2x + 3)^(3/2)/((3/2) × 2) + k = ⅓(2x + 3)^(3/2) + k.",
+      "▸ Evaluate ∫(cos 4x + sin 3x) dx. → **¼ sin 4x − ⅓ cos 3x + k** — ∫cos 4x dx = ¼ sin 4x and ∫sin 3x dx = −⅓ cos 3x.",
+      "▸ Evaluate ∫(sin x − 5x²) dx. → **−cos x − 5x³/3 + k** — ∫sin x dx = −cos x and ∫5x² dx = 5x³/3.",
+      "▸ Evaluate ∫ from −2 to 1 of (x − 1)² dx. → **9** — [(x − 1)³/3] from −2 to 1 = 0 − (−27/3) = 9.",
+      "▸ Evaluate ∫ from −1 to 1 of (2x + 1)² dx. → **4⅔** — ∫(2x + 1)² dx = (2x + 1)³/6. From −1 to 1: (27 − (−1))/6 = 28/6 = 4⅔.",
+      "▸ Two variables x and y are such that dy/dx = 4x − 3 and y = 5 when x = 2. Find y in terms of x. → **2x² − 3x + 3** — y = 2x² − 3x + c. When x = 2, 8 − 6 + c = 5, so c = 3.",
+      "▸ If y = x(x⁴ + x² + 1), evaluate ∫ from −1 to 1 of y dx. → **0** — y = x⁵ + x³ + x is an odd function, so its integral from −1 to 1 is 0.",
+      "▸ Find the volume of the solid generated when the area enclosed by y = 0, y = 2x and x = 3 is rotated about the x-axis. → **36π cubic units** — V = π∫ from 0 to 3 of (2x)² dx = 4π × [x³/3] from 0 to 3 = 4π × 9 = 36π.",
+      "▸ A bowl is designed by revolving completely the area enclosed by y = x² − 1, y = 0, y = 3 and x ≥ 0 around the y-axis. What is the volume of this bowl? → **15π/2 cubic units** — x² = y + 1, so V = π∫ from 0 to 3 of (y + 1) dy = π[y²/2 + y] from 0 to 3 = π(4.5 + 3) = 15π/2.",
+      "▸ Evaluate ∫ 2(2x − 3)^(2/3) dx. → **(3/5)(2x − 3)^(5/3) + k** — ∫ 2(2x − 3)^(2/3) dx = 2 × (2x − 3)^(5/3)/[(5/3) × 2] + k = (3/5)(2x − 3)^(5/3) + k.",
+      "▸ Evaluate ∫ sin 3x dx. → **−(1/3) cos 3x + c** — ∫ sin 3x dx = −(1/3) cos 3x + c."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
+    },
+    {
+     "id": "past-facts-2",
+     "title": "Past-question facts (2 of 2)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ If dy/dx = 2x − 3 and y = 3 when x = 0, find y in terms of x. → **x² − 3x + 3** — y = x² − 3x + c. When x = 0, y = 3, so c = 3. Hence y = x² − 3x + 3.",
+      "▸ Evaluate ∫ from 2 to 3 of (x² − 2x) dx. → **4/3** — ∫(x² − 2x) dx = x³/3 − x². At 3: 9 − 9 = 0. At 2: 8/3 − 4 = −4/3. The result is 0 − (−4/3) = 4/3."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -3260,6 +4409,204 @@
        "explanation": "(9.5 + 19.5)/2 = 14.5 (or (10 + 19)/2 = 14.5)."
       }
      ]
+    },
+    {
+     "id": "diagram-ogive",
+     "title": "Cumulative frequency curve (ogive)",
+     "body": [
+      "A **cumulative frequency curve (ogive)** is drawn by **plotting the running total against the upper class boundary** of each class, then joining the points with a smooth curve.",
+      "**Median**: read across from **n/2** to the curve, then down to the axis. **Lower quartile Q1** is at **n/4** and **upper quartile Q3** at **3n/4**. With n = 50 these are at 12.5, 25 and 37.5, giving Q1 = 17.5, median = 25 and Q3 = 32.5.",
+      "**Interquartile range = Q3 − Q1** = 15. For a frequency table without a graph, use the median position (n + 1)/2."
+     ],
+     "keyPoints": [
+      "Plot at the upper class boundary.",
+      "Median at n/2; quartiles at n/4 and 3n/4.",
+      "IQR = Q3 − Q1."
+     ],
+     "exercises": [
+      {
+       "prompt": "For n = 50 the median is read from the cumulative frequency at",
+       "options": [
+        "25",
+        "50",
+        "12.5",
+        "37.5"
+       ],
+       "correctIndex": 0,
+       "explanation": "n/2."
+      },
+      {
+       "prompt": "A cumulative frequency curve is plotted against the",
+       "options": [
+        "upper class boundary",
+        "class mark",
+        "lower class boundary",
+        "frequency"
+       ],
+       "correctIndex": 0,
+       "explanation": "Running totals."
+      },
+      {
+       "prompt": "If Q1 = 17.5 and Q3 = 32.5 the interquartile range is",
+       "options": [
+        "15",
+        "50",
+        "25",
+        "5"
+       ],
+       "correctIndex": 0,
+       "explanation": "32.5 − 17.5."
+      }
+     ],
+     "figure": {
+      "file": "jmth-ogive.svg",
+      "alt": "An S-shaped cumulative frequency curve with the median and quartiles read off by dashed lines.",
+      "caption": "Plot at the upper class boundary."
+     }
+    },
+    {
+     "id": "exam-facts",
+     "title": "Statistics: methods the exam keeps asking",
+     "body": [
+      "**Mean** = Σx ÷ n (grouped data: Σfx ÷ Σf); **median** = middle value of the **ordered** data (for an even n, the **mean of the two middle values**); **mode** = most frequent; **range** = highest − lowest. **Combined mean:** if 30 boys average 6 and x girls average 8, the overall mean = (180 + 8x)/(30 + x). **Removing an item:** new total = old total − item; e.g. a family of 21 with mean age 14 has total age 294 — subtract the grandfather’s age and divide by 20. **Pie chart:** angle = (part ÷ total) × 360° (18 of 120 students = 54°; cutlet: 75g rice of 240g total = 112.5°). **Frequency tables:** use Σf as the number of items; the median position is (Σf + 1)/2. **Cumulative frequency (ogive):** plot against the **upper class boundary**; read the median at n/2. **Histogram:** the mode is near the tallest bar. **Sum of scores** = Σfx. Always check Σf equals the stated total."
+     ],
+     "keyPoints": [
+      "Mean = Σfx/Σf.",
+      "Median of an even set = average of the middle two.",
+      "Pie angle = fraction × 360°.",
+      "Combined mean: total of totals ÷ total number."
+     ],
+     "exercises": [
+      {
+       "prompt": "The pie-chart angle for 18 of 120 students is",
+       "options": [
+        "54°",
+        "18°",
+        "36°",
+        "60°"
+       ],
+       "correctIndex": 0,
+       "explanation": "18/120 × 360."
+      },
+      {
+       "prompt": "The median of 11, 12, 13, 14, 15, 16 is",
+       "options": [
+        "13.5",
+        "13",
+        "14",
+        "12.5"
+       ],
+       "correctIndex": 0,
+       "explanation": "Middle two: 13 and 14."
+      },
+      {
+       "prompt": "The mean of a frequency table is",
+       "options": [
+        "Σfx ÷ Σf",
+        "Σf ÷ Σfx",
+        "Σx ÷ Σf",
+        "Σf × Σx"
+       ],
+       "correctIndex": 0,
+       "explanation": "Standard formula."
+      },
+      {
+       "prompt": "Ogives are plotted against the",
+       "options": [
+        "upper class boundary",
+        "class mark",
+        "lower boundary",
+        "frequency"
+       ],
+       "correctIndex": 0,
+       "explanation": "Cumulative frequency."
+      }
+     ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts (1 of 3)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ In a sample survey of a university community, the following table shows the distribution of the number of members per household. No. of members: 1,2,3,4,5,6,7,8; Number of households: 3,12,15,28,21,10,7,4 (Total 100). Find the modal number of members per household. → **4** — The highest frequency (28 households) corresponds to 4 members per household, so the mode is 4.",
+      "▸ The cost of production of an article is made up as follows: Labour ₦70, Power ₦15, Materials ₦30, Miscellaneous ₦5. Find the angle of the sector representing labour in a pie chart. → **210°** — Total cost = 70+15+30+5 = 120. Labour's angle = (70/120)×360° = 210°.",
+      "▸ Measurements of the diameters (in centimeters) of 20 copper spheres are distributed as shown: Class boundary (cm): 3.35-3.45, 3.45-3.55, 3.55-3.65, 3.65-3.75; Frequency: 3, 6, 7, 4. What is the mean diameter of the copper spheres? → **3.56cm** — Using midpoints 3.40, 3.50, 3.60, 3.70: Σfx = 3(3.40)+6(3.50)+7(3.60)+4(3.70) = 71.2. Mean = 71.2/20 = 3.56cm.",
+      "▸ Of the nine hundred students admitted in a university in 1979, the distribution by state was: Anambra 185, Imo 135, Kaduna 90, Kwara 110, Ondo 155, Oyo 225. In a pie chart drawn to represent this distribution, the angle subtended at the centre by Anambra is → **74°** — Angle = (185/900) × 360° = 74°.",
+      "▸ The goals scored by 40 football teams from three league divisions are recorded below. Number of goals: 0, 1, 2, 3, 4, 5, 6. Frequency: 4, 3, 15, 16, 1, 0, 1. What is the total number of goals scored by all the teams? → **91** — Total goals = Σ(goals × frequency) = 0 + 3 + 30 + 48 + 4 + 0 + 6 = 91.",
+      "▸ If x and y represent the mean and the median respectively of the following set of numbers: 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, find x/y correct to one decimal place. → **1.0** — The sum is 156, so the mean x = 15.6. The median y is the average of the 5th and 6th values: (15 + 16)/2 = 15.5. So x/y = 15.6/15.5 ≈ 1.0.",
+      "▸ In preparing rice cutlets, a cook used 75g of rice, 40g of margarine, 105g of meat and 20g of bread crumbs. Find the angle of the sector which represents meat in a pie chart. → **157.5°** — Total mass = 75 + 40 + 105 + 20 = 240g. Meat represents 105/240 of the total. Sector angle = (105/240) × 360° = 157.5°.",
+      "▸ In a family of 21 people, the average age is 14 years. If the age of the grandfather is not counted, the average age drops to 12 years. What is the age of the grandfather? → **54years** — Total age of 21 people = 21 × 14 = 294 years. Total age of the remaining 20 people = 20 × 12 = 240 years. Grandfather's age = 294 - 240 = 54 years.",
+      "▸ 3% of a family's income is spent on electricity, 9% on food, 20% on transport, 11% on education and 7% on extended family. The angles subtended at the centre of a pie chart under education and food are respectively → **39.6° and 32.4°** — Education: (11/100) × 360° = 39.6°. Food: (9/100) × 360° = 32.4°.",
+      "▸ Fifty boxes each of 50 balls were inspected for the number which were defective. Number of defective balls per box: 4, 5, 6, 7, 8, 9. Number of boxes: 2, 7, 17, 10, 8, 6. The mean and the median of the distribution are respectively → **6.7,6**",
+      "▸ Fifty boxes each of 50 balls were inspected for the number which were defective. Number of defective balls per box: 4, 5, 6, 7, 8, 9. Number of boxes: 2, 7, 17, 10, 8, 6. Find the percentage of boxes containing at least 5 defective balls each. → **96** — Boxes with at least 5 defective balls = 7 + 17 + 10 + 8 + 6 = 48. The percentage = 48/50 × 100 = 96%.",
+      "▸ The table shows the number of children in a group of families. Number of children: 0, 1, 2, 3, 4, 5, 6. Number of families: 7, 11, 6, 7, 7, 5, 3. Find the mode and median respectively of the distribution. → **1,2**",
+      "▸ Sample variance can be defined as S² = (1/n) × Σ(x - mean)² and also as S² = [1/(n-1)] × Σ(x - mean)², where each sum is over all the observations and n is the number of sample observations. There is practically no difference between the two definitions when → **n>35** — As n gets large, 1/n and 1/(n-1) become nearly equal, so the two definitions agree for large samples (n greater than 35).",
+      "▸ Five people are to be arranged in a row for a group photograph. How many arrangements are there if a married couple in the group insist on sitting next to each other? → **48** — Treat the couple as one unit. The 4 units can be arranged in 4! = 24 ways, and the couple can swap places in 2 ways. The total is 24 × 2 = 48.",
+      "▸ The mean age of a group of students is 15 years. When the age of a teacher, 45 years old, is added to the ages of the students, the mean of their ages becomes 18 years. Find the initial number of students in the group. → **9**",
+      "▸ The weights of 10 pupils in a class are 15kg, 16kg, 17kg, 18kg, 16kg, 17kg, 17kg, 17kg, 18kg, and 16kg. What is the range of this distribution? → **3** — Range = maximum value - minimum value = 18 - 15 = 3.",
+      "▸ The mean of seven numbers is 96. If an eighth number is added, the mean becomes 112. Find the eighth number. → **224** — Sum of 7 = 672; sum of 8 = 896. Eighth number = 896 − 672 = 224.",
+      "▸ The bar chart shows the time (in minutes) allotted per week to selected subjects in a school (Biology 80, English 160, Maths 200, Geography 80, Chemistry 120, Physics 80). What is the total time allocated to the six subjects per week? → **720 mins** — 80 + 160 + 200 + 80 + 120 + 80 = 720 minutes."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
+    },
+    {
+     "id": "past-facts-2",
+     "title": "Past-question facts (2 of 3)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ The mean of seven numbers is 10. If six of the numbers are 2, 4, 8, 14, 16 and 18, find the mode. → **8** — Total = 70; the six numbers add up to 62, so the seventh is 8. Now 8 appears twice, so the mode is 8.",
+      "▸ Calculate the median age of the frequency distribution: Age 20, 25, 30, 35, 40, 45; Number of people 3, 5, 1, 1, 2, 5. → **30** — 17 people, so the median is the 9th. Cumulative: 3, 8, 9 … so the 9th person is aged 30.",
+      "▸ The pie chart shows the monthly distribution of a man's salary on food items. If he spent ₦8,000 on rice, how much did he spend on yam? → **₦16,000** — Yam = 360 − (70 + 80 + 50) = 160°. 80° ↔ ₦8,000, so 160° ↔ ₦16,000.",
+      "▸ The pie chart shows the distribution of subjects offered by 80 students in SSS 3. What is the size of the angle of the sector for Economics? → **32°** — x = 360 − (120 + 90 + 28 + 54 + 36) = 360 − 328 = 32°.",
+      "▸ A histogram shows the number of participants at a meeting from Monday to Friday: Monday 25, Tuesday 15, Wednesday 20, Thursday 10, Friday 15. How many participated on Monday, Wednesday and Thursday? → **55** — Add the three days: Monday 25 + Wednesday 20 + Thursday 10 = 55.",
+      "▸ A distribution has x = 21, 22, 23, 24, 25, 26, 27 with frequencies 3, 4, 2, 6, 1, 3, 3. Find the mode of the distribution. → **24** — 24 has the highest frequency (6).",
+      "▸ A bar chart shows a candidate's scores in UTME 2014: Physics 75, Maths 45, Chemistry 60, English 30. Find his total score. → **210** — Total = 75 + 45 + 60 + 30 = 210.",
+      "▸ If Johnson had scored 75 in Biology instead of 57, his average mark in four subjects would have been 60. What was his total mark? → **222** — With 75 the total would be 4 × 60 = 240. With 57 it is 18 less: 222.",
+      "▸ The goals scored by 40 football teams are recorded: Number of goals 0, 1, 2, 3, 4, 5, 6 with frequencies 4, 3, 15, 16, 1, 0, 1. What is the total number of goals scored by all the teams? → **91** — Σfx = 0 + 3 + 30 + 48 + 4 + 0 + 6 = 91.",
+      "▸ The results of tossing a fair die 120 times are: Number 1, 2, 3, 4, 5, 6 with frequencies 12, 20, x, 21, x − 1, 28. Find the value of x. → **20** — 12 + 20 + x + 21 + x − 1 + 28 = 120, so 2x + 80 = 120 and x = 20.",
+      "▸ Calculate the mean of 6, 8, 10, 12, 14. → **10** — Mean = sum ÷ number of values = (6 + 8 + 10 + 12 + 14) ÷ 5 = 50 ÷ 5 = 10.",
+      "▸ Quantities in the proportions 1, 4, 6, 7 are to be represented in a pie chart. Calculate the angle of the sector with proportion 7. → **140°** — The total is 18, so the angle is 7/18 × 360° = 140°.",
+      "▸ The table shows the weights of coconuts: 0–10 g: 10 coconuts, 10–20 g: 27, 20–30 g: 19, 30–40 g: 6, 40–50 g: 2. Estimate the mode of the frequency distribution. → **16.8 g** — The modal class is 10–20. Mode = 10 + [(27 − 10)/((27 − 10) + (27 − 19))] × 10 = 10 + 6.8 = 16.8 g.",
+      "▸ The mean of the ages of ten secondary school pupils is 16, but when the age of their teacher is added to it, the mean becomes 19. Find the age of the teacher. → **49** — The total age of the pupils is 160. With the teacher, the total is 11 × 19 = 209. Teacher = 209 − 160 = 49.",
+      "▸ The grades A1, A2, A3, C4 and F earned by students in a course are shown in a pie chart. The angles are A1 = 144°, A2 = 72°, C4 = 43.2° and F = 64.8°, with A3 taking the rest. What percentage of the students obtained a C4 grade? → **12.0** — The percentage is 43.2/360 × 100 = 12%.",
+      "▸ The mean of twelve positive numbers is 3. When another number is added, the mean becomes 5. Find the thirteenth number. → **29** — The first twelve total 36. All thirteen total 13 × 5 = 65. The thirteenth number is 65 − 36 = 29.",
+      "▸ The frequency distribution shows the ages of students in a secondary school: 13 years: 3; 14: 10; 15: 30; 16: 42; 17: 15. In a pie chart constructed to represent the data, the angle corresponding to the 15 year-olds is → **108°** — There are 100 students. The angle is 30/100 × 360° = 108°.",
+      "▸ The pie chart shows the income of a civil servant in a month: housing 69°, transport 60°, meal 61°, others 50°, and basic salary the rest. If his monthly income is ₦6,000, find his basic salary. → **₦2,000** — The angle for basic salary is 360° − (69° + 60° + 61° + 50°) = 120°. So basic salary = 120/360 × 6000 = ₦2,000."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
+    },
+    {
+     "id": "past-facts-3",
+     "title": "Past-question facts (3 of 3)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ If m and n are the mean and median respectively of the set of numbers 2, 3, 9, 7, 6, 7, 8, 5, find m + 2n to the nearest whole number. → **19**",
+      "▸ Estimate the mode of the frequency distribution: Average hourly earnings (₦) 5–9: 17 workers; 10–14: 32; 15–19: 25; 20–24: 24. → **12.9** — The modal class is 10–14 (boundaries 9.5–14.5). Mode = 9.5 + [(32 − 17)/((32 − 17) + (32 − 25))] × 5 = 9.5 + 15/22 × 5 ≈ 12.9.",
+      "▸ The pie chart shows the monthly expenditure of a public servant: food 120° and transport 90° (a right angle), with the rest shared between housing and school fees. The monthly expenditure on housing is twice that on school fees. How much does the worker spend on housing if his monthly income is ₦7,200? → **₦2,000** — Housing and school fees share 360° − 210° = 150°. Housing is twice school fees, so housing is 100° and school fees 50°. Housing = 100/360 × 7200 = ₦2,000.",
+      "▸ A student calculated the mean of 5 numbers as 45.3. While rechecking his working, he discovered that his total was short by 20.5. What is the correct mean of the 5 numbers? → **49.4** — The wrong total was 5 × 45.3 = 226.5. The correct total is 226.5 + 20.5 = 247, so the mean is 247/5 = 49.4.",
+      "▸ The sectorial allocations to various ministries in a state budget are: Agriculture ₦25,000,000; Education ₦20,000,000; Women Affairs ₦35,000,000; Commerce and Industries ₦20,000,000. In a pie chart representing this information, the corresponding angle for agriculture is → **90°** — The total is ₦100,000,000, so agriculture is 25% and the angle is 25/100 × 360° = 90°.",
+      "▸ A dice is rolled 240 times and the results are: score 1 → 30 times, 2 → 43, 3 → 54, 4 → 40, 5 → 41, 6 → 32. If a pie chart is constructed to represent the data, the angle corresponding to 4 is → **60°** — The angle is 40/240 × 360° = 60°.",
+      "▸ The ages (in years) of pupils in a certain secondary school are grouped as follows: 10–12: 6 pupils; 13–15: 14; 16–18: 15; 19–20: 10; 21–23: 5. What percentage of the total number of pupils is over 15 years but less than 21 years? → **50%** — The total is 50 pupils. Those over 15 but under 21 are in the 16–18 and 19–20 groups: 15 + 10 = 25. So 25/50 = 50%.",
+      "▸ The bar chart shows the different colours of cars passing a particular point of a certain street in two minutes (Yellow 3, White 4, Red 8, Green 2, Blue 6, Black 2). What fraction of the total number of cars is yellow? → **3/25** — The total is 3 + 4 + 8 + 2 + 6 + 2 = 25 cars. Yellow cars are 3, so the fraction is 3/25.",
+      "▸ The histogram shows the distribution of passengers in taxis of a certain motor park (class boundaries 0.5, 2.5, 4.5, 6.5, 8.5, 10.5, 12.5, with 3, 4, 7, 5, 4 and 1 taxis respectively). How many taxis have more than 4 passengers? → **17** — Taxis with more than 4 passengers are in the classes from 4.5 upwards: 7 + 5 + 4 + 1 = 17.",
+      "▸ The number of days a group of 260 students were absent from school in a particular term is: 1 day: 20 students; 2 days: x; 3 days: 50; 4 days: 40; 5 days: 2x; 6 days: 60. How many students were absent for at least four days in the term? → **160** — The total is 20 + x + 50 + 40 + 2x + 60 = 170 + 3x = 260, so x = 30. At least four days: 40 + 2x + 60 = 40 + 60 + 60 = 160.",
+      "▸ The acres for rice, yam, cassava, cocoa and palm oil in a certain district are given respectively as 2, 5, 3, 11 and 9. What is the angle of the sector for cassava in a pie chart? → **36°** — The total is 2 + 5 + 3 + 11 + 9 = 30. The cassava angle is 3/30 × 360° = 36°.",
+      "▸ The histogram shows the ages of the victims of a pollution (class intervals 0–10, 10–20, 20–30, 30–40 and 40–50, with 3, 4, 5, 6 and 2 people respectively). How many people were involved in the pollution? → **20** — The total is 3 + 4 + 5 + 6 + 2 = 20.",
+      "▸ A fair die is tossed 120 times with these results: 1 → 12 times, 2 → 20, 3 → x, 4 → 21, 5 → x − 1, 6 → 28. Find the value of x. → **20** — The frequencies add up to 120: 12 + 20 + x + 21 + (x − 1) + 28 = 80 + 2x = 120, so x = 20."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -3396,6 +4743,29 @@
        "explanation": "The exterior angle is 360°/8 = 45°, so the interior angle is 180° − 45° = 135°."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ PQRSTW is a regular hexagon (vertices in order). Diagonal QS intersects diagonal RT at V. Calculate angle TVS. → **60°**",
+      "▸ Find the area of a regular hexagon inscribed in a circle of radius 8cm. → **96√3cm²** — The hexagon is made of 6 equilateral triangles of side 8cm. Area = 6 × (√3/4) × 8² = 96√3cm².",
+      "▸ PQ and PR are tangents from an external point P to a circle with centre O, touching the circle at Q and R. If angle QRP = 34°, find the angle QOR. → **68°**",
+      "▸ PQRS is a rhombus. If PR^2 + QS^2 = kPQ^2, determine k. → **4** — The diagonals of a rhombus bisect each other at right angles. Therefore (PR/2)^2 + (QS/2)^2 = PQ^2. Multiplying by 4 gives PR^2 + QS^2 = 4PQ^2, so k = 4.",
+      "▸ In triangle PQR, the bisector of angle QPR meets QR at S. The line PQ is produced to V and the bisector of angle VQS meets PS produced at T. If angle QPR = 46° and angle QST = 75°, calculate angle QTS. → **41°**",
+      "▸ Find the length of a side of a rhombus whose diagonals are 6cm and 8cm. → **5cm** — The diagonals bisect each other at right angles, so each side = √[(6/2)² + (8/2)²] = √(9 + 16) = 5cm.",
+      "▸ In a regular pentagon PQRST, PR intersects QS at O. Calculate angle RQS. → **36°** — Each interior angle of a regular pentagon is 108°. Triangle QRS is isosceles with QR = RS and angle QRS = 108°, so angle RQS = (180° - 108°)/2 = 36°.",
+      "▸ One angle of a rhombus is 60°. The shorter of the two diagonals is 8cm long. Find the length of the longer one. → **8√3** — For a rhombus with side s and an angle of 60°, the diagonals are s and s√3. The shorter diagonal s is 8cm, so the longer one is 8√3cm.",
+      "▸ The angles of a pentagon are x, 2x, 3x, 4x and 5x respectively. Find the value of x. → **36°** — The angles of a pentagon add up to 540°: 15x = 540, so x = 36°.",
+      "▸ In one and a half hours, the minute hand of a clock rotates through an angle of → **540°** — The minute hand turns 360° each hour. In 1½ hours: 1.5 × 360° = 540°.",
+      "▸ In a triangle XYZ, ∠YXZ = 44° and ∠XYZ = 112°. Calculate the acute angle between the internal bisectors of ∠XYZ and ∠XZY. → **68°**"
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -3535,6 +4905,66 @@
        "explanation": "The volume ratio is (3/1)³ = 27."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts (1 of 2)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ The ratio of the lengths of two similar rectangular blocks is 2:3. If the volume of the larger block is 351cm³, then the volume of the other block is → **104.00cm³** — Volume ratio = (2/3)³ = 8/27. Smaller volume = 351 × 8/27 = 104cm³.",
+      "▸ In triangle XYZ, K is a point on YZ such that XK is perpendicular to YZ (angle XKZ = 90°). XK = 15cm, XZ = 25cm, and YK = 8cm. Find the area of triangle XYZ. → **210sq.cm** — In right triangle XKZ: KZ = √(25² - 15²) = √400 = 20cm. YZ = 8 + 20 = 28cm. Area = ½ × YZ × XK = ½ × 28 × 15 = 210sq.cm.",
+      "▸ A solid sphere of radius 4cm has mass 64kg. What will be the mass of a shell of the same metal whose internal and external radii are 2cm and 3cm respectively? → **19kg** — Density = 64 ÷ [(4/3)π(4³)] = 3/(4π). Shell volume = (4/3)π(3³ - 2³) = 76π/3. Mass = [3/(4π)] × [76π/3] = 19kg.",
+      "▸ An open rectangular box externally measures 4m × 3m × 4m (length × breadth × height). Find the total cost of painting the box externally if it costs ₦2.00 to paint one square metre. → **₦136.00** — With no top, the area is the base plus 4 sides: (4 × 3) + 2(4 × 4) + 2(3 × 4) = 12 + 32 + 24 = 68 sq.m. Cost = 68 × 2 = ₦136.00.",
+      "▸ In a triangle XYZ, angle XYZ = 90°, and T is the foot of the perpendicular from Y to XZ (so angle YTZ = 90°). If XT = 9cm and TZ = 16cm, find YZ. → **20cm** — XZ = 9 + 16 = 25cm. In a right triangle with an altitude to the hypotenuse, YZ² = TZ × XZ = 16 × 25 = 400. So YZ = 20cm.",
+      "▸ What is the circumference of the circle of latitude q° on a sphere (such as the earth) of radius R? → **2πR cos q** — At latitude q°, the radius of the circle of latitude is R cos q, so its circumference is 2πR cos q.",
+      "▸ Arcs of equal radius are drawn from the two ends of a line segment so that they cross above and below the segment, and the two crossing points are joined by a straight line. This is the construction of a → **perpendicular bisector to a given straight line**",
+      "▸ Taking the period of daylight on a certain day to be from 5.30a.m to 7.00p.m, calculate in degrees the period of daylight and of darkness on that day (24 hours = 360°). → **202°30' and 157°30'** — Daylight = 13.5 hours = 13.5 × 15° = 202.5° = 202°30'. Darkness = 10.5 hours = 157.5° = 157°30'.",
+      "▸ If a metal pipe 10cm long has an external diameter of 12cm and a thickness of 1cm, find the volume of the metal used in making the pipe. → **110πcm³** — The external radius is 6cm and the internal radius is 5cm. Volume = π(R² - r²) × length = π(36 - 25) × 10 = 110π cm³.",
+      "▸ In a circle, PQ is parallel to RS and QS bisects angle PQR. If angle PQR is 60°, find x (angle QSR). → **30°** — QS bisects the 60° angle PQR, giving 30° on each side. Since PQ is parallel to RS, alternate angles formed by QS are equal. Therefore angle QSR = 30°.",
+      "▸ A square tile has side 30cm. How many of these tiles cover a rectangular floor of length 7.2m and width 4.2m? → **336** — Floor area = 7.2 × 4.2 = 30.24m^2 = 302,400cm^2. Tile area = 30 × 30 = 900cm^2. Number of tiles = 302,400/900 = 336.",
+      "▸ The perimeter of a rectangular lawn is 24m. If the area of the lawn is 35m², how wide is the lawn? (The width is the shorter side.) → **5m** — l + w = 12 and lw = 35, so the sides are the roots of t² - 12t + 35 = 0, which are 5 and 7. The width, the shorter side, is 5m.",
+      "▸ A cylindrical pipe made of metal is 3cm thick. If the internal radius of the pipe is 10cm, find the volume of metal used in making 3m of the pipe. → **20,700πcm³** — The external radius = 13cm, the internal radius = 10cm and the length = 300cm. Volume = π(13² - 10²) × 300 = π(69)(300) = 20,700π cm³.",
+      "▸ The area of a square is 144sq.cm. Find the length of its diagonal. → **12√2cm** — The side = √144 = 12cm, so the diagonal = 12√2cm.",
+      "▸ PMN and PQR are two secants of a circle, and PT is a tangent. If PM = 5cm, PN = 12cm and PQ = 4.8cm, calculate the respective lengths of PR and PT (in centimeters). → **12.5,7.7** — PT² = PM × PN = 5 × 12 = 60, so PT = √60 ≈ 7.7cm. Also PQ × PR = PT² = 60, so PR = 60/4.8 = 12.5cm.",
+      "▸ Q, R and T lie on a straight line. S is a point such that PQ = PR = PS, and angle SRT = 68°. Find angle QPS. → **136°** — Since PQ = PR = PS, P is the centre of a circle through Q, R and S. Angle SRQ = 180° - 68° = 112°. The angle at the centre QPS is 2 × (180° - 112°) = 136°.",
+      "▸ A student blows a balloon and its volume increases at a rate of π(20-t²) cm³ per second after t seconds. If the initial volume is 0cm³, find the volume of the balloon after 2 seconds. → **37.33π** — Volume = π[20t - t³/3] from t = 0 to t = 2 = π(40 - 8/3) = π(112/3), which is about 37.33π.",
+      "▸ A cylindrical tank has a capacity of 3080 cubic meters. What is the depth of the tank if the diameter of its base is 14m? → **20m** — Radius r = 14/2 = 7m. Using V = πr^2h with π = 22/7: 3080 = (22/7) × 49 × h = 154h. Therefore h = 20m."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
+    },
+    {
+     "id": "past-facts-2",
+     "title": "Past-question facts (2 of 2)",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ An arc subtends an angle of 50° at the centre of a circle of radius 6 cm. Calculate the area of the sector formed. (π = 22/7) → **110/7 cm²** — Area = (50/360) × (22/7) × 36 = 110/7 cm².",
+      "▸ A solid metal cube of side 3 cm is placed in a rectangular tank of dimensions 3 cm, 4 cm and 5 cm. What volume of water can the tank now hold? → **33 cm³** — Tank volume = 60 cm³ and the cube takes 27 cm³, leaving 33 cm³.",
+      "▸ A circular arc subtends an angle of 150° at the centre of a circle of radius 12 cm. Calculate the area of the sector of the arc. → **60π cm²** — Sector area = (θ/360) × πr² = (150/360) × π × 12² = (5/12) × 144π = 60π cm².",
+      "▸ A square tile has side 30 cm. How many of these tiles will cover a rectangular floor of length 7.2 m and width 4.2 m? → **336** — Along the length: 720/30 = 24 tiles; along the width: 420/30 = 14 tiles. 24 × 14 = 336.",
+      "▸ A chord of a circle subtends an angle of 120° at the centre of a circle of diameter 4√3 cm. Calculate the area of the major sector. → **8π cm²** — r = 2√3, so r² = 12. The major sector angle is 240°: (240/360) × π × 12 = 8π cm².",
+      "▸ A cylindrical tank has a capacity of 6160 m³. What is the depth of the tank if the radius of its base is 28 m? (π = 22/7) → **2.5 m** — h = V/(πr²) = 6160/(22/7 × 784) = 6160/2464 = 2.5 m.",
+      "▸ A chord PQ of a circle of radius 6 cm subtends an angle of 42° at the centre O. Find the area of the minor sector POQ. (π = 22/7) → **13.2 cm²** — Sector area = (42/360) × (22/7) × 6² = (7/60) × (22/7) × 36 = 13.2 cm².",
+      "▸ What is the circumference of latitude θ°S if R is the radius of the earth? → **2πR cos θ** — The radius of the circle of latitude θ is R cos θ, so its circumference is 2πR cos θ.",
+      "▸ The angle between latitudes 30°S and 13°N is → **43°** — They are on opposite sides of the equator, so the angles add: 30 + 13 = 43°.",
+      "▸ A market woman sells oil in cylindrical tins 10 cm deep and 6 cm in diameter at ₦15.00 each. If she bought a full cylindrical jug 18 cm deep and 10 cm in diameter for ₦50.00, how much did she make (as profit) after selling all the oil? → **₦25.00** — Jug = π × 25 × 18 = 450π; tin = π × 9 × 10 = 90π. That fills 5 tins: 5 × ₦15 = ₦75. Profit = 75 − 50 = ₦25.",
+      "▸ What is the radius of the parallel of latitude 55°N on a globe whose radius is 18 m, correct to the nearest whole number? → **10 m** — r = R cos 55° = 18 × 0.5736 ≈ 10.3 ≈ 10 m.",
+      "▸ A cylindrical drum of diameter 56 cm contains 123.2 litres of oil when full. Find the height of the drum in centimetres. (π = 22/7) → **50.0** — 123.2 litres = 123,200 cm³. h = 123,200/(22/7 × 28²) = 123,200/2464 = 50 cm.",
+      "▸ Calculate the area of an equilateral triangle of side 8 cm. → **16√3 cm²** — Height = √(8² − 4²) = 4√3. Area = ½ × 8 × 4√3 = 16√3 cm².",
+      "▸ Calculate the total surface area of a cuboid which measures 12 cm by 10 cm by 8 cm. → **592 cm²** — 2(12 × 10 + 12 × 8 + 10 × 8) = 2(120 + 96 + 80) = 592 cm².",
+      "▸ A frustum of a pyramid with a square base has its upper and lower sections as squares of sizes 2 m and 5 m respectively, and the distance between them is 6 m. Find the height of the pyramid from which the frustum was obtained. → **10.0 m**",
+      "▸ A cylindrical tank has a capacity of 3080 m³. What is the depth of the tank if the diameter of its base is 14 m? → **20 m** — The radius is 7 m. Volume = πr²h gives 3080 = (22/7)(49)h = 154h, so h = 20 m.",
+      "▸ A bucket is 12 cm in diameter at the top, 8 cm in diameter at the bottom and 4 cm deep. Calculate its volume. → **304π/3 cm³** — The bucket is a frustum with R = 6, r = 4 and h = 4. V = (πh/3)(R² + Rr + r²) = (4π/3)(36 + 24 + 16) = 304π/3 cm³.",
+      "▸ A hunter 1.6 m tall views a bird on top of a tree at an angle of elevation of 45°. If the distance between the hunter and the tree is 10.4 m, find the height of the tree. → **12.0 m** — At 45°, the height of the bird above eye level equals the horizontal distance, 10.4 m. So the tree is 10.4 + 1.6 = 12.0 m high."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -3657,6 +5087,24 @@
        "explanation": "The two legs are at a right angle: √(25 + 144) = 13."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ The bearing of a bird on a tree from a hunter on the ground is N72°E. What is the bearing of the hunter from the bird? → **S72°W** — The reverse bearing is the opposite direction. N72°E is 072°, and 072° + 180° = 252°, which is S72°W.",
+      "▸ A man walks 2 km due east and then 4 km due south. Find, correct to the nearest degree, his bearing from his original position. → **153°** — tan θ = 4/2 = 2, so θ ≈ 63.4° below the east direction. Bearing = 90° + 63.4° ≈ 153°.",
+      "▸ A boy leaves station X on a bearing of 035° to station Y, which is 21 km away. He then travels to another station Z on a bearing of 125°. If Z is directly east of X, what is the distance from X to his present position Z? → **36.61 km** — The turn at Y is 90°, and ∠YXZ = 90 − 35 = 55°. XZ = 21/cos 55° = 21/0.5736 ≈ 36.61 km.",
+      "▸ If the bearing of Lagos from Abuja is 199.9°, what is the bearing of Abuja from Lagos? → **19.9°** — The back bearing differs by 180°. Since 199.9° is more than 180°, subtract: 199.9° − 180° = 19.9°.",
+      "▸ The bearings of P and Q from a common point N are 020° and 300° respectively. If P and Q are also equidistant from N, find the bearing of P from Q. → **070°**",
+      "▸ An aeroplane flies due north from airport P to Q and then flies due east to R. If Q is equidistant from P and R, find the bearing of P from R. → **225°** — PQ = QR with a right angle at Q, so ∠QPR = 45° and the bearing of R from P is 045°. The bearing of P from R is 045° + 180° = 225°."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -3775,6 +5223,20 @@
        "explanation": "The height is 10 sin 60° = 10 × √3/2 = 5√3 m."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ A girl on top of a storey building 36 m high dropped a ₦10.00 note on the ground below. If the angle of depression of the note is 35°, how far is the money from the girl (along her line of sight)? → **62.76 m** — sin 35° = 36/d, so d = 36/0.5736 ≈ 62.76 m.",
+      "▸ A man standing on top of a tower 10 m high viewed the top of a building at an angle of elevation of 60°. If the tower and the building are 15√3 m apart, how high is the building? → **55 m** — Rise above the man = 15√3 × tan 60° = 15√3 × √3 = 45 m. Building = 45 + 10 = 55 m."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -3899,6 +5361,27 @@
        "explanation": "Complete the square: (x − 2)² + (y + 3)² = 25."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ If the end points of one side of a square RSTU are R(−1, −1) and S(3, 1), find the area of the square. → **20 square units** — RS² = (3 + 1)² + (1 + 1)² = 16 + 4 = 20. The area of a square is side², so 20 square units.",
+      "▸ If M(4, q) is the mid-point of the line joining L(p, −2) and N(q, p), find the values of p and q. → **p = 6, q = 2** — 4 = (p + q)/2 gives p + q = 8, and q = (−2 + p)/2 gives p = 2q + 2. So 3q + 2 = 8, q = 2 and p = 6.",
+      "▸ The angle between the positive horizontal axis and a given line is 135°. Find the equation of the line if it passes through the point (2, 3). → **x + y = 5** — The gradient is tan 135° = −1. So y − 3 = −(x − 2), which gives x + y = 5.",
+      "▸ The mid-point of the segment of the line y = 4x + 3 which lies between the x-axis and the y-axis is → **(−3/8, 3/2)** — The line meets the axes at (−3/4, 0) and (0, 3). The midpoint is (−3/8, 3/2).",
+      "▸ Find the tangent of the acute angle between the lines 2x + y = 3 and 3x − 2y = 5. → **7/4** — The gradients are −2 and 3/2. tan θ = |(m₁ − m₂)/(1 + m₁m₂)| = |(−2 − 3/2)/(1 − 3)| = (7/2)/2 = 7/4.",
+      "▸ A straight line makes an angle of 30° with the positive x-axis and cuts the y-axis at y = 5. Find the equation of the straight line. → **√3y = x + 5√3** — The gradient is tan 30° = 1/√3 and the y-intercept is 5. So y = x/√3 + 5, and multiplying by √3 gives √3y = x + 5√3.",
+      "▸ P(−6, 1) and Q(6, 6) are the two ends of the diameter of a given circle. Calculate the radius. → **6.5 units** — PQ = √[(6 + 6)² + (6 − 1)²] = √(144 + 25) = 13, so the radius is 13/2 = 6.5 units.",
+      "▸ Find the value of p if the line joining (p, 4) and (6, −2) is perpendicular to the line joining (2, p) and (−1, 3). → **4** — The gradients are −6/(6 − p) and (3 − p)/(−3) = (p − 3)/3. Their product is −1, so −6(p − 3)/[3(6 − p)] = −1, which gives 2(p − 3) = 6 − p, so 3p = 12 and p = 4.",
+      "▸ A triangle has vertices P(−1, 6), Q(−3, −4) and R(1, −4). Find the midpoints of PQ and QR respectively. → **(−2, 1) and (−1, −4)** — Midpoint of PQ = ((−1 − 3)/2, (6 − 4)/2) = (−2, 1). Midpoint of QR = ((−3 + 1)/2, (−4 − 4)/2) = (−1, −4)."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -4024,6 +5507,21 @@
        "explanation": "The alternate segment theorem says these two angles are equal."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ The angle of a sector of a circle, radius 10.5cm, is 48°. Calculate the perimeter of the sector. (Take π = 22/7.) → **29.8cm** — The circumference = 2 × 22/7 × 10.5 = 66cm. The arc length = (48/360) × 66 = 8.8cm. The perimeter = arc + 2 radii = 8.8 + 21 = 29.8cm.",
+      "▸ Each of the base angles of an isosceles triangle is 58° and all the vertices of the triangle lie on a circle. Determine the angle which the base of the triangle subtends at the centre of the circle. → **128°** — The angle at the apex is 180° − 116° = 64°. The angle at the centre is twice the angle at the circumference, so 128°.",
+      "▸ PQRSTV is a regular polygon of side 7 cm inscribed in a circle. Find the circumference of the circle PQRSTV. → **44 cm** — A regular hexagon has a side equal to the radius of its circumscribed circle, so r = 7 cm. The circumference is 2 × (22/7) × 7 = 44 cm."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   },
@@ -4134,6 +5632,19 @@
        "explanation": "The midpoint is always half the length (3 m) from the corner of the wall and floor."
       }
      ]
+    },
+    {
+     "id": "past-facts-1",
+     "title": "Past-question facts",
+     "body": [
+      "Read each line as **question → answer**. Make sure you understand why the answer is right, then test yourself in Practice.",
+      "▸ The point of intersection of the perpendicular bisectors of the sides of a triangle is called the → **circumcentre** — The perpendicular bisectors meet at the circumcentre, the centre of the circle through all three vertices."
+     ],
+     "keyPoints": [
+      "Cover the answer and try to recall it.",
+      "Come back to any line you could not recall."
+     ],
+     "exercises": []
     }
    ]
   }

@@ -15,7 +15,7 @@ export default function SignUp() {
   const [refCode, setRefCode] = useState(() => tidyCode(fromLink) || linkCode())
   const [refState, setRefState] = useState('empty')
   const [showRef, setShowRef] = useState(() => !!(tidyCode(fromLink) || linkCode()))
-  const [form, setForm] = useState({ username: '', phoneNumber: '', email: '', password: '' })
+  const [form, setForm] = useState({ username: '', phoneNumber: '', email: '', password: '', confirm: '' })
   const [error, setError] = useState(null)
   const [loading, setLoading] = useState(false)
 
@@ -28,6 +28,7 @@ export default function SignUp() {
     setError(null)
     if (refState === 'invalid') return setError('That referral code is not valid. Fix it, or clear the box to sign up without one.')
     if (refState === 'checking' || refState === 'typing') return setError('Finish typing the referral code, or clear the box to sign up without one.')
+    if (form.password !== form.confirm) return setError('The two passwords are not the same. Type the same password in both boxes.')
     setLoading(true)
     try {
       await signUp(form)
@@ -85,7 +86,18 @@ export default function SignUp() {
             type="password"
             value={form.password}
             onChange={update('password')}
+            autoComplete="new-password"
             required
+          />
+          <Field
+            label="Confirm password"
+            type="password"
+            value={form.confirm}
+            onChange={update('confirm')}
+            autoComplete="new-password"
+            required
+            data-testid="confirm-password"
+            hint={form.confirm && form.confirm !== form.password ? 'Not the same yet' : form.confirm ? 'Matches' : undefined}
           />
 
           {error && <div className="text-rose text-sm">{error}</div>}
