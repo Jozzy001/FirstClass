@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { getLessonAnswers, markStudied, recordExercise } from '../lib/store.js'
 import Confetti from './Confetti.jsx'
 import TopicBanner from './TopicBanner.jsx'
+import ListenBar from './ListenBar.jsx'
 import { QuestionBox, SolutionBox } from './QA.jsx'
 
 // **bold** inside lesson text
@@ -40,6 +41,31 @@ function groupBody(body) {
   return out.map((b) => (b.table && b.table.length < 2 ? { text: b.table[0].join(' | ') } : b))
 }
 
+// What the audio reads for one part: the title, each paragraph, tables row by row, the key points and the worked example.
+function speakUnits(section, lesson, idx, sectionCount) {
+  const units = []
+  const plain = (c) => String(c).replace(/\*\*/g, '')
+  if (idx === 0 && lesson.intro) units.push({ id: 'intro', text: lesson.intro, pause: 600 })
+  units.push({ id: 'title', text: section.title, kind: 'heading' })
+  groupBody(section.body).forEach((b, i) => {
+    if (b.table) {
+      const head = b.table[0].map((c) => plain(stripBold(c)))
+      const rows = b.table.slice(1).map((row) => row.map((c, j) => `${head[j] || ''}: ${plain(c)}`).join('. '))
+      units.push({ id: `b${i}`, text: `Here is a table. ${rows.join('. ')}` })
+    } else units.push({ id: `b${i}`, text: b.text })
+  })
+  if (section.keyPoints?.length) units.push({ id: 'kp', kind: 'points', text: `Remember. ${section.keyPoints.map(plain).join('. ')}` })
+  if (section.example) {
+    const e = section.example
+    units.push({ id: 'ex', kind: 'example', text: `Worked example. Question. ${e.problem}. Solution. ${e.steps.map((st, i) => `Step ${i + 1}. ${st}`).join('. ')}. The answer is ${e.answer}.` })
+  }
+  if (section.exercises?.length) {
+    const more = idx < sectionCount - 1
+    units.push({ id: 'exercises', kind: 'closing', text: `That is the end of this part. Now answer the ${section.exercises.length === 1 ? 'question' : section.exercises.length + ' questions'} below to test yourself${more ? ' and unlock the next part' : ''}.` })
+  }
+  return units
+}
+
 const LETTERS = 'ABCDE'
 
 export default function LessonReader({ course, topic, lesson, prevTopic, nextTopic }) {
@@ -61,6 +87,7 @@ export default function LessonReader({ course, topic, lesson, prevTopic, nextTop
   const goTo = (n) => { setDir(n > idx ? 'next' : 'prev'); setIdx(n) }
   const [hints, setHints] = useState({})
   const section = sections[idx]
+  const units = useMemo(() => speakUnits(section, lesson, idx, sections.length), [section, lesson, idx, sections.length])
   const done = isDone(section)
   const allDone = sections.every((s) => isDone(s))
   const rec = answers[key(section)] || {}
@@ -115,15 +142,17 @@ export default function LessonReader({ course, topic, lesson, prevTopic, nextTop
 
         <div key={idx} className={`px-5 sm:px-10 py-8 sm:py-10 ${dir === 'next' ? 'slide-next' : 'slide-prev'}`}>
           {idx === 0 && lesson.intro && (
-            <p className="text-[14.5px] text-graphite/60 italic mb-6 leading-relaxed"><Rich text={lesson.intro} /></p>
+            <p data-speak="intro" className="speak text-[14.5px] text-graphite/60 italic mb-6 leading-relaxed"><Rich text={lesson.intro} /></p>
           )}
-          <h1 className="font-display text-xl sm:text-2xl font-semibold mb-5 -tracking-wide">{section.title}</h1>
+          <h1 data-speak="title" className="speak font-display text-xl sm:text-2xl font-semibold mb-5 -tracking-wide">{section.title}</h1>
+
+          <ListenBar units={units} resetKey={section.id} />
 
           <TopicBanner code={course.code} title={section.title} figure={section.figure} index={idx} />
 
           {groupBody(section.body).map((b, i) =>
             b.table ? (
-              <div key={i} className="overflow-x-auto mb-5 rounded-lg border border-line" data-testid="lesson-table">
+              <div key={i} data-speak={`b${i}`} className="speak overflow-x-auto mb-5 rounded-lg border border-line" data-testid="lesson-table">
                 <table className="w-full text-[12px] sm:text-[13.5px] leading-snug">
                   <thead>
                     <tr className="bg-paper-2 text-left">
@@ -140,12 +169,12 @@ export default function LessonReader({ course, topic, lesson, prevTopic, nextTop
                 </table>
               </div>
             ) : (
-              <p key={i} className="text-[15.5px] leading-[1.75] text-graphite mb-4"><Rich text={b.text} /></p>
+              <p key={i} data-speak={`b${i}`} className="speak text-[15.5px] leading-[1.75] text-graphite mb-4"><Rich text={b.text} /></p>
             )
           )}
 
           {section.keyPoints?.length > 0 && (
-            <div className="bg-cobalt-pale border border-cobalt/15 rounded-lg px-5 py-4 my-6">
+            <div data-speak="kp" className="speak bg-cobalt-pale border border-cobalt/15 rounded-lg px-5 py-4 my-6">
               <div className="font-mono text-[11px] text-cobalt-deep uppercase tracking-wide mb-2">Remember</div>
               <ul className="space-y-1.5">
                 {section.keyPoints.map((k, i) => (
@@ -156,7 +185,7 @@ export default function LessonReader({ course, topic, lesson, prevTopic, nextTop
           )}
 
           {section.example && (
-            <div className="my-6" data-testid="worked-example">
+            <div data-speak="ex" className="speak my-6" data-testid="worked-example">
               <div className="font-mono text-[11px] text-flame uppercase tracking-wide mb-2">Worked example</div>
               <QuestionBox label="Question"><Rich text={section.example.problem} /></QuestionBox>
               <SolutionBox answer={section.example.answer} testId="example-solution">
@@ -173,7 +202,7 @@ export default function LessonReader({ course, topic, lesson, prevTopic, nextTop
           )}
 
           {/* exercises */}
-          <div className="mt-8 pt-6 border-t border-line" data-testid="exercises">
+          <div data-speak="exercises" className="speak mt-8 pt-6 border-t border-line" data-testid="exercises">
             <div className="font-mono text-[11px] text-cobalt uppercase tracking-wide mb-1">Try it yourself</div>
             <p className="text-xs text-graphite/55 mb-5">Answer each one to unlock the next part. You will see the full solution after you answer.</p>
 

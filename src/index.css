@@ -177,3 +177,8 @@ html[data-motion="full"] .solution-in { animation: feedback-in 0.4s var(--ease-o
 html[data-motion="full"] .step-in { animation: step-in 0.4s var(--ease-out) backwards; animation-delay: calc(var(--i, 0) * 90ms + 120ms); }
 @keyframes sheet-up { from { transform: translateY(40px); opacity: 0; } to { transform: none; opacity: 1; } }
 html[data-motion="full"] .sheet-up { animation: sheet-up 0.4s var(--ease-out) both; }
+.speak { transition: background-color .3s, box-shadow .3s; border-radius: 10px; }
+.speaking-now { background-color: rgba(91, 61, 245, 0.10); box-shadow: 0 0 0 6px rgba(91, 61, 245, 0.10); }
+@keyframes eq-bar { 0%,100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+.eq-bar { transform-origin: bottom; animation: eq-bar 0.9s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .eq-bar { animation: none; transform: scaleY(0.7); } }
