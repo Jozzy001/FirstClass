@@ -78,6 +78,7 @@ const COURSE_CATALOG = [
   { code: 'ACS104', title: 'Elements of Actuarial Statistics', faculty: 'Management Sciences', dept: 'Actuarial Science · 1st semester' },
   { code: 'AMS103', title: 'Introduction to Computing', faculty: 'Management Sciences', dept: 'Accounting, Actuarial Science · 2nd semester', units: 2 },
   { code: 'AMS104', title: 'Principles of Project Management', faculty: 'Management Sciences', dept: 'Accounting, Actuarial Science · 2nd semester', units: 2 },
+  { code: 'AMS201', title: 'Project Analysis and Evaluation', faculty: 'Management Sciences', dept: 'Accounting · code to be confirmed', units: 2 },
   { code: 'ACC102', title: 'Introduction to Financial Accounting II', faculty: 'Management Sciences', dept: 'Accounting, Actuarial Science · 2nd semester', units: 3 },
   { code: 'ACC104', title: 'Descriptive Statistics', faculty: 'Management Sciences', dept: 'Accounting · 2nd semester', units: 3 },
   { code: 'BUA102', title: 'Introduction to Business II', faculty: 'Management Sciences', dept: 'Accounting · 2nd semester', units: 2 },

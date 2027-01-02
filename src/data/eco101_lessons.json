@@ -1,0 +1,1809 @@
+{
+ "courseCode": "ECO101",
+ "topics": [
+  {
+   "id": "scarcity",
+   "intro": "This topic explains scarcity, choice, opportunity cost, the factors of production and the production possibilities frontier.",
+   "sections": [
+    {
+     "id": "scarcity-choice",
+     "title": "Scarcity, choice and opportunity cost",
+     "body": [
+      "**In simple words:** We have unlimited wants but limited resources, so we must choose. What you give up is the opportunity cost: if you spend your N5,000 on data, you cannot spend it on food.",
+      "Economics is the study of how society uses scarce resources to produce goods and services and distribute them to satisfy unlimited wants. Human wants are unlimited but resources are limited, so scarcity forces choice.",
+      "Resources (factors of production): land (natural resources), labour (physical and mental effort), capital (machines, factories, tools) and entrepreneurship (organising the other factors and bearing risk). Their rewards are rent, wages, interest and profit. Goods are physical items, services are tasks that give value; \"bads\" reduce satisfaction.",
+      "Three parts of economics: production (creating goods and services), distribution (sharing output) and consumption (using it).",
+      "**Quick recap**",
+      "**Scarcity:** unlimited wants, limited resources.",
+      "**Factors of production:** land, labour, capital, entrepreneurship (rewards: rent, wages, interest, profit).",
+      "**Opportunity cost:** the next best alternative given up."
+     ],
+     "keyPoints": [
+      "Scarcity is the basic economic problem.",
+      "Every choice has an opportunity cost."
+     ],
+     "exercises": [
+      {
+       "prompt": "The basic economic problem is",
+       "options": [
+        "inflation",
+        "unemployment",
+        "taxation",
+        "scarcity"
+       ],
+       "correctIndex": 3,
+       "explanation": "Wants are unlimited but resources are limited."
+      },
+      {
+       "prompt": "The reward for land is",
+       "options": [
+        "wages",
+        "interest",
+        "rent",
+        "profit"
+       ],
+       "correctIndex": 2,
+       "explanation": "Labour earns wages, capital earns interest, entrepreneurship earns profit."
+      },
+      {
+       "prompt": "You spend your last ₦500 on a movie instead of data. The opportunity cost is",
+       "options": [
+        "₦500 only",
+        "the data you gave up",
+        "nothing",
+        "the movie"
+       ],
+       "correctIndex": 1,
+       "explanation": "It is the best alternative forgone."
+      }
+     ]
+    },
+    {
+     "id": "ppf",
+     "title": "The production possibilities frontier",
+     "body": [
+      "Opportunity cost is the value of the best alternative given up when a choice is made. If you spend ₦1,000 on food, you cannot use it for airtime. Every choice has an opportunity cost.",
+      "Production possibilities frontier (PPF): a curve showing the maximum combinations of two goods that can be produced with all resources fully and efficiently used. Points on the curve are efficient; points inside it mean unemployed or wasted resources; points outside are unattainable now. The PPF is bowed outward because of increasing opportunity cost. It shifts outward with economic growth (more resources or better technology).",
+      "**Quick recap**",
+      "A point **on** the PPF is efficient; **inside** is wasteful; **outside** is unattainable.",
+      "It is **bowed outward** because of increasing opportunity cost.",
+      "It **shifts outward** with growth.",
+      "**Exam trap:** Opportunity cost is the next best alternative given up, not all alternatives and not the money price."
+     ],
+     "keyPoints": [
+      "Growth shifts the whole curve outward.",
+      "Unemployment means a point inside the curve."
+     ],
+     "exercises": [
+      {
+       "prompt": "A point inside the PPF indicates",
+       "options": [
+        "full efficiency",
+        "unemployed or wasted resources",
+        "unattainable output",
+        "economic growth"
+       ],
+       "correctIndex": 1,
+       "explanation": "Resources are not fully used."
+      },
+      {
+       "prompt": "Economic growth causes the PPF to",
+       "options": [
+        "shift outward",
+        "shift inward",
+        "become a straight line",
+        "disappear"
+       ],
+       "correctIndex": 0,
+       "explanation": "More resources or better technology increase capacity."
+      },
+      {
+       "prompt": "A point outside the PPF is",
+       "options": [
+        "efficient",
+        "inefficient",
+        "a sign of unemployment",
+        "unattainable with current resources"
+       ],
+       "correctIndex": 3,
+       "explanation": "The economy cannot produce it now."
+      }
+     ],
+     "figure": {
+      "file": "eco101-scarcity.png",
+      "alt": "Production possibilities curve",
+      "caption": "Production possibilities curve: points on the curve are efficient, points inside waste resources, points outside cannot be reached yet."
+     }
+    }
+   ],
+   "keyFormula": "Opportunity cost = the value of the next best alternative given up;  PPF shows the maximum combinations of two goods"
+  },
+  {
+   "id": "scope",
+   "intro": "This topic explains what microeconomics studies, how economists reason, and the difference between positive and normative statements.",
+   "sections": [
+    {
+     "id": "micro-macro",
+     "title": "Micro versus macro; positive versus normative",
+     "body": [
+      "**In simple words:** Microeconomics studies single markets, firms and households, while macroeconomics studies the whole economy. Economists use simple models and the phrase ceteris paribus, meaning all other things stay the same.",
+      "Microeconomics studies the economic behaviour of individual decision-making units: households (consumers), firms (producers) and individual markets. Macroeconomics studies the whole economy (national income, inflation, unemployment, growth).",
+      "Scope: consumer behaviour (demand), producer behaviour (supply, costs, output), how prices are determined in markets, factor pricing (wages, rent, interest, profit) and welfare and market failure.",
+      "Methods: positive economics describes and explains what is, and its statements can be tested with facts (\"A rise in the price of garri reduces quantity demanded\"). Normative economics gives value judgements about what ought to be (\"The minimum wage should be raised\"). Economists build theories and models using assumptions, including ceteris paribus (all other things being equal), so the effect of one variable can be isolated.",
+      "Tools: graphs, tables, equations and models. Common fallacies in reasoning: the fallacy of composition (what is true for a part is assumed true for the whole), post hoc (assuming that because B followed A, A caused B) and confusing correlation with causation.",
+      "**Quick recap**",
+      "**Micro:** households, firms and markets. **Macro:** the whole economy.",
+      "**Positive:** what **is**, testable. **Normative:** what **ought** to be, a value judgement.",
+      "**Ceteris paribus:** all other things equal.",
+      "**Exam trap:** Positive statements can be tested (the price of rice rose); normative statements contain opinions (the price of rice should fall)."
+     ],
+     "keyPoints": [
+      "Words like 'should' and 'ought' signal normative statements.",
+      "Correlation is not causation."
+     ],
+     "exercises": [
+      {
+       "prompt": "'Unemployment is 33%' is",
+       "options": [
+        "a normative statement",
+        "a fallacy",
+        "an opinion",
+        "a positive statement"
+       ],
+       "correctIndex": 3,
+       "explanation": "It can be tested against data."
+      },
+      {
+       "prompt": "'The government should reduce taxes' is",
+       "options": [
+        "a positive statement",
+        "a fact",
+        "a theory",
+        "a normative statement"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is a value judgement."
+      },
+      {
+       "prompt": "Studying the demand for garri by households is",
+       "options": [
+        "macroeconomics",
+        "econometrics only",
+        "microeconomics",
+        "accounting"
+       ],
+       "correctIndex": 2,
+       "explanation": "It concerns an individual market."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Positive = what is (testable);  Normative = what ought to be (value judgement)"
+  },
+  {
+   "id": "systems",
+   "intro": "This topic covers the three basic questions every economy must answer, the main economic systems and how the market system allocates resources.",
+   "sections": [
+    {
+     "id": "questions-systems",
+     "title": "The three questions and the four systems",
+     "body": [
+      "**In simple words:** Every economy must decide what to produce, how, and for whom. Market economies let prices decide, command economies let government decide, and mixed economies, like Nigeria, use both.",
+      "Because resources are scarce, every society must answer three questions: what goods and services to produce and in what quantities; how to produce them (which techniques and combination of resources); and for whom (how output is shared among people).",
+      "Economic systems: (1) Traditional economy, where custom decides. (2) Market (capitalist) economy, where private ownership and the price system decide, with little government role. (3) Command (planned, socialist) economy, where the state owns resources and plans output. (4) Mixed economy, a blend of market and government; Nigeria is a mixed economy.",
+      "The market system allocates resources through prices. Consumers vote with their money (consumer sovereignty), producers seek profit, and prices signal scarcity. Features: private property, freedom of enterprise and choice, competition, and limited government. Strengths: efficiency, choice, innovation. Weaknesses: inequality, market failure (public goods, externalities), unemployment and instability. Command economies can reduce inequality but face inefficiency, lack of incentives and limited choice.",
+      "**Quick recap**",
+      "**What, How, For whom** to produce.",
+      "**Traditional:** custom. **Market:** prices and private ownership. **Command:** state planning. **Mixed:** both.",
+      "Nigeria is a **mixed economy**.",
+      "**Exam trap:** Nigeria is a mixed economy. Do not describe it as purely capitalist or purely socialist."
+     ],
+     "keyPoints": [
+      "Prices are signals in a market system.",
+      "Command economies are planned by the state."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which system relies on custom and tradition?",
+       "options": [
+        "Market economy",
+        "Traditional economy",
+        "Command economy",
+        "Mixed economy"
+       ],
+       "correctIndex": 1,
+       "explanation": "Decisions follow what was done before."
+      },
+      {
+       "prompt": "In a command economy, resources are allocated by",
+       "options": [
+        "the state",
+        "prices",
+        "custom",
+        "consumers"
+       ],
+       "correctIndex": 0,
+       "explanation": "Central planners decide."
+      },
+      {
+       "prompt": "An economy with both private enterprise and government involvement is",
+       "options": [
+        "mixed",
+        "traditional",
+        "command",
+        "barter"
+       ],
+       "correctIndex": 0,
+       "explanation": "Most modern economies are mixed."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "What to produce? How to produce? For whom to produce?"
+  },
+  {
+   "id": "demand",
+   "intro": "This topic covers the law of demand, the law of supply, the determinants of each, and how equilibrium price and quantity are found.",
+   "sections": [
+    {
+     "id": "demand-supply-laws",
+     "title": "The laws of demand and supply",
+     "body": [
+      "**In simple words:** When the price of a good goes up, people buy less; when it goes down, they buy more. That is the law of demand. Suppliers do the opposite. The price where buyers and sellers agree is the equilibrium price.",
+      "Demand is the quantity of a good consumers are willing and able to buy at each price in a given period. Law of demand: other things equal, when price rises quantity demanded falls, and when price falls quantity demanded rises (a downward-sloping demand curve). It works through the substitution effect (cheaper goods replace dearer ones) and the income effect (a fall in price raises real income).",
+      "Determinants of demand (shift the curve): consumers' income, prices of related goods (substitutes and complements), tastes and preferences, population, expectations and advertising. A change in the good's own price causes a movement along the curve (a change in quantity demanded); a change in any other determinant shifts the curve (a change in demand).",
+      "**Quick recap**",
+      "**Law of demand:** price ↑ → quantity demanded ↓.",
+      "**Law of supply:** price ↑ → quantity supplied ↑.",
+      "**Own price** change = **movement along** the curve; other determinants **shift** it."
+     ],
+     "keyPoints": [
+      "Income, tastes, related goods, population and expectations shift demand.",
+      "Costs, technology, taxes and subsidies shift supply."
+     ],
+     "exercises": [
+      {
+       "prompt": "A rise in the price of a good causes",
+       "options": [
+        "a fall in quantity demanded, a movement along the demand curve",
+        "a leftward shift of demand",
+        "a rightward shift of demand",
+        "a rise in supply"
+       ],
+       "correctIndex": 0,
+       "explanation": "Own-price changes move along the curve."
+      },
+      {
+       "prompt": "A rise in consumers' incomes for a normal good shifts demand",
+       "options": [
+        "to the left",
+        "along the curve",
+        "nowhere",
+        "to the right"
+       ],
+       "correctIndex": 3,
+       "explanation": "More is demanded at every price."
+      },
+      {
+       "prompt": "An improvement in technology shifts supply",
+       "options": [
+        "to the left",
+        "along the curve",
+        "to the right",
+        "nowhere"
+       ],
+       "correctIndex": 2,
+       "explanation": "Costs fall so more is supplied at each price."
+      }
+     ]
+    },
+    {
+     "id": "equilibrium",
+     "title": "Equilibrium, surplus and shortage",
+     "body": [
+      "Supply is the quantity producers are willing and able to sell at each price. Law of supply: as price rises, quantity supplied rises (an upward-sloping supply curve). Determinants of supply: cost of production (input prices), technology, taxes and subsidies, prices of related goods, number of sellers, expectations and weather.",
+      "Equilibrium is where quantity demanded equals quantity supplied. Above the equilibrium price there is a surplus (excess supply) and price falls; below it there is a shortage (excess demand) and price rises. Example: Qd = 100 − 2P and Qs = 20 + 3P. Set equal: 100 − 2P = 20 + 3P gives P = 16 and Q = 68. At P = 10: Qd = 80, Qs = 50, a shortage of 30.",
+      "**Quick recap**",
+      "**Equilibrium:** Qd = Qs.",
+      "**Above** equilibrium price: **surplus**; **below**: **shortage**.",
+      "Solve by setting the Qd and Qs equations equal.",
+      "**Exam trap:** Above the equilibrium price you get a surplus; below it, a shortage. Students often swap these."
+     ],
+     "keyPoints": [
+      "A price ceiling below equilibrium creates a shortage.",
+      "A price floor above equilibrium creates a surplus."
+     ],
+     "exercises": [
+      {
+       "prompt": "If Qd = 100 − 2P and Qs = 20 + 3P, equilibrium price is",
+       "options": [
+        "10",
+        "16",
+        "20",
+        "68"
+       ],
+       "correctIndex": 1,
+       "explanation": "100 − 2P = 20 + 3P gives P = 16."
+      },
+      {
+       "prompt": "At the equilibrium above, quantity is",
+       "options": [
+        "16",
+        "68",
+        "100",
+        "20"
+       ],
+       "correctIndex": 1,
+       "explanation": "100 − 2(16) = 68."
+      },
+      {
+       "prompt": "At P = 10 in that market there is",
+       "options": [
+        "a shortage of 30",
+        "a surplus of 30",
+        "equilibrium",
+        "a shortage of 80"
+       ],
+       "correctIndex": 0,
+       "explanation": "Qd = 80 and Qs = 50."
+      }
+     ],
+     "example": {
+      "problem": "Qd = 60 − P and Qs = 2P. Find the equilibrium price and quantity.",
+      "steps": [
+       "Set Qd = Qs: 60 − P = 2P.",
+       "3P = 60, so P = 20.",
+       "Q = 2(20) = 40."
+      ],
+      "answer": "P = 20 and Q = 40"
+     },
+     "figure": {
+      "file": "eco101-demand.png",
+      "alt": "Demand and supply meet at the equilibrium price and quantity",
+      "caption": "Demand and supply meet at the equilibrium price and quantity; above it there is a surplus, below it a shortage."
+     }
+    }
+   ],
+   "keyFormula": "Qd falls as P rises;  Qs rises as P rises;  equilibrium where Qd = Qs"
+  },
+  {
+   "id": "changes",
+   "intro": "This topic shows how equilibrium price and quantity change when demand or supply shifts, and covers the exceptions to the laws of demand and supply.",
+   "sections": [
+    {
+     "id": "shifts",
+     "title": "Shifts and their effects",
+     "body": [
+      "**In simple words:** A price change moves you along the same curve. Anything else, like income, tastes or cost of production, shifts the whole curve. If demand shifts right, price and quantity both rise.",
+      "When demand increases (shifts right) with supply unchanged, equilibrium price and quantity both rise. When demand decreases, both fall. When supply increases (shifts right), equilibrium price falls and quantity rises. When supply decreases, price rises and quantity falls.",
+      "If both shift at once, one of price or quantity is certain and the other depends on the size of the shifts. Demand and supply both rising: quantity rises, price uncertain. Demand rising and supply falling: price rises, quantity uncertain.",
+      "Supply shocks: sudden events such as a fuel shortage, floods or a ban on imports shift supply and change prices sharply.",
+      "Exceptions to the law of demand: Giffen goods (a very inferior staple whose demand rises when price rises because people cannot afford better alternatives), Veblen or prestige goods (demand rises with price because high price signals status), and speculative or expectation-driven demand (people buy more when prices rise, expecting further rises). Exception to the law of supply: the backward-bending supply of labour at very high wages.",
+      "**Quick recap**",
+      "**D↑:** P↑, Q↑. **D↓:** P↓, Q↓.",
+      "**S↑:** P↓, Q↑. **S↓:** P↑, Q↓.",
+      "**Exceptions:** Giffen goods, Veblen (prestige) goods, speculative demand.",
+      "**Exam trap:** Own price changes cause movements along the curve, not shifts. Write the words carefully: a change in quantity demanded versus a change in demand."
+     ],
+     "keyPoints": [
+      "A shift in demand moves price and quantity in the same direction.",
+      "A shift in supply moves them in opposite directions."
+     ],
+     "exercises": [
+      {
+       "prompt": "An increase in demand with fixed supply leads to",
+       "options": [
+        "lower price and higher quantity",
+        "higher price and lower quantity",
+        "lower price and lower quantity",
+        "higher price and higher quantity"
+       ],
+       "correctIndex": 3,
+       "explanation": "The equilibrium moves up the supply curve."
+      },
+      {
+       "prompt": "A fall in supply with fixed demand leads to",
+       "options": [
+        "lower price and higher quantity",
+        "higher price and higher quantity",
+        "no change",
+        "higher price and lower quantity"
+       ],
+       "correctIndex": 3,
+       "explanation": "Less is available so price rises."
+      },
+      {
+       "prompt": "A good whose demand rises when its price rises because it signals status is a",
+       "options": [
+        "Giffen good",
+        "substitute",
+        "Veblen good",
+        "complement"
+       ],
+       "correctIndex": 2,
+       "explanation": "Prestige goods break the law of demand."
+      }
+     ],
+     "figure": {
+      "file": "eco101-changes.png",
+      "alt": "A shift of demand or supply moves the equilibrium price and quantity.",
+      "caption": "A shift of demand or supply moves the equilibrium price and quantity."
+     }
+    }
+   ],
+   "keyFormula": "Demand ↑ → P ↑ and Q ↑;  Supply ↑ → P ↓ and Q ↑"
+  },
+  {
+   "id": "elasticity",
+   "intro": "This topic covers price, income and cross-price elasticity of demand, how to calculate them, and how price elasticity affects total revenue.",
+   "sections": [
+    {
+     "id": "ped",
+     "title": "Price elasticity and total revenue",
+     "body": [
+      "**In simple words:** Elasticity measures how strongly buyers react to a price change. Salt is inelastic because people buy it anyway; a luxury like a big television is elastic because people can delay buying it.",
+      "Elasticity measures how responsive quantity demanded is to a change in a determinant.",
+      "Price elasticity of demand (PED) = percentage change in quantity demanded ÷ percentage change in price. Ignore the minus sign when judging size. |PED| > 1: elastic (quantity reacts strongly). |PED| < 1: inelastic. |PED| = 1: unit elastic. PED = 0: perfectly inelastic (vertical curve). PED = infinity: perfectly elastic (horizontal curve). Example: price rises from 10 to 12 (+20%) and quantity falls from 100 to 80 (−20%), so |PED| = 1 (unit elastic).",
+      "Determinants: availability of substitutes (more substitutes means more elastic), necessity or luxury, share of income spent on the good, time period (longer means more elastic) and the breadth of the market definition.",
+      "Total revenue test: if demand is elastic, a price fall raises total revenue and a price rise lowers it. If demand is inelastic, a price rise raises total revenue. If unit elastic, total revenue does not change.",
+      "**Quick recap**",
+      "**PED = %ΔQd ÷ %ΔP.** >1 elastic; <1 inelastic; =1 unit elastic.",
+      "**Elastic:** cut price → revenue rises. **Inelastic:** raise price → revenue rises.",
+      "More **substitutes** means **more elastic**."
+     ],
+     "keyPoints": [
+      "Necessities tend to be inelastic; luxuries elastic.",
+      "Demand is more elastic in the long run."
+     ],
+     "exercises": [
+      {
+       "prompt": "Price rises 10% and quantity demanded falls 20%. PED (ignoring sign) is",
+       "options": [
+        "0.5, inelastic",
+        "2, elastic",
+        "1, unit elastic",
+        "10, inelastic"
+       ],
+       "correctIndex": 1,
+       "explanation": "20 ÷ 10 = 2."
+      },
+      {
+       "prompt": "If demand is inelastic, a price increase will",
+       "options": [
+        "raise total revenue",
+        "reduce total revenue",
+        "leave revenue unchanged",
+        "make demand zero"
+       ],
+       "correctIndex": 0,
+       "explanation": "Quantity falls by a smaller percentage than price rises."
+      },
+      {
+       "prompt": "Qd = 100 − 2P. At P = 10, point elasticity is",
+       "options": [
+        "−0.25, inelastic",
+        "−2.5, elastic",
+        "−1, unit elastic",
+        "−0.8, inelastic"
+       ],
+       "correctIndex": 0,
+       "explanation": "−2 × 10/80 = −0.25."
+      }
+     ],
+     "figure": {
+      "file": "eco101-elasticity.png",
+      "alt": "Steep curves are inelastic, flat curves are elastic",
+      "caption": "Steep curves are inelastic, flat curves are elastic; the unit elastic curve is in between."
+     }
+    },
+    {
+     "id": "yed-xed",
+     "title": "Income and cross-price elasticity",
+     "body": [
+      "Point elasticity = (dQ/dP) × (P/Q). For Qd = 100 − 2P at P = 10: Q = 80 and PED = −2 × 10/80 = −0.25 (inelastic).",
+      "Income elasticity (YED) = %ΔQd ÷ %ΔIncome. Positive: normal good; greater than 1: luxury; between 0 and 1: necessity; negative: inferior good.",
+      "Cross-price elasticity (XED) = %ΔQ of good X ÷ %ΔPrice of good Y. Positive: substitutes. Negative: complements. Zero: unrelated. Example: tea price +10% raises coffee quantity by 5%, so XED = +0.5 (substitutes).",
+      "**Quick recap**",
+      "**YED > 0** normal; **> 1** luxury; **< 0** inferior.",
+      "**XED > 0** substitutes; **< 0** complements.",
+      "**Exam trap:** If demand is elastic, a price rise reduces total revenue; if inelastic, it raises revenue. Do not reverse this."
+     ],
+     "keyPoints": [
+      "Sign tells the type of good; size tells responsiveness.",
+      "Butter and margarine are substitutes (positive XED)."
+     ],
+     "exercises": [
+      {
+       "prompt": "YED = −0.4 means the good is",
+       "options": [
+        "a luxury",
+        "a necessity",
+        "a substitute",
+        "inferior"
+       ],
+       "correctIndex": 3,
+       "explanation": "Demand falls as income rises."
+      },
+      {
+       "prompt": "XED = −1.2 means the goods are",
+       "options": [
+        "substitutes",
+        "unrelated",
+        "complements",
+        "inferior"
+       ],
+       "correctIndex": 2,
+       "explanation": "A negative sign means complements."
+      },
+      {
+       "prompt": "Income rises 10% and quantity demanded rises 20%. YED =",
+       "options": [
+        "0.5, a necessity",
+        "2, a luxury",
+        "−2, inferior",
+        "1, unit"
+       ],
+       "correctIndex": 1,
+       "explanation": "20 ÷ 10 = 2."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "PED = %ΔQd ÷ %ΔP;  YED = %ΔQd ÷ %ΔIncome;  XED = %ΔQx ÷ %ΔPy"
+  },
+  {
+   "id": "supplyelast",
+   "intro": "This topic covers price elasticity of supply, what affects it, and how elasticity helps explain tax incidence, price controls and farm incomes.",
+   "sections": [
+    {
+     "id": "pes",
+     "title": "Price elasticity of supply and applications",
+     "body": [
+      "**In simple words:** Supply elasticity shows how quickly producers can increase output when price rises. Tomatoes take months to grow, so their supply is inelastic in the short run; manufactured goods can often respond faster.",
+      "Price elasticity of supply (PES) = percentage change in quantity supplied ÷ percentage change in price. It is positive because supply slopes upward. If PES > 1, supply is elastic; if PES < 1, inelastic; if PES = 1, unit elastic; PES = 0 is a vertical supply curve (fixed supply, such as land or a hotel room in the short run); PES = infinity is horizontal.",
+      "Determinants: the time period (supply is more inelastic in the short run because firms cannot change capacity quickly; agricultural goods have a long production period), availability of spare capacity and stocks, ease of switching production, and the mobility of factors of production.",
+      "Applications:",
+      "Tax incidence: the burden of a tax falls more heavily on the side of the market that is less elastic. If demand is inelastic and supply is elastic, consumers bear most of the tax.",
+      "Farm incomes: farm products have inelastic demand, so a bumper harvest (supply increase) lowers price a lot and can reduce farmers' total revenue.",
+      "Price controls: a price ceiling causes larger shortages when supply and demand are elastic.",
+      "Example: price rises 10% and quantity supplied rises 15%, so PES = 1.5 (elastic).",
+      "**Quick recap**",
+      "**PES = %ΔQs ÷ %ΔP.**",
+      "Supply is **more inelastic in the short run**.",
+      "A **tax** burden falls more on the **less elastic** side.",
+      "**Bumper harvests** can **cut farmers' income** because food demand is inelastic.",
+      "**Exam trap:** Time is the key: supply is always more elastic in the long run than in the short run."
+     ],
+     "keyPoints": [
+      "Vertical supply: PES = 0.",
+      "Spare capacity makes supply more elastic."
+     ],
+     "exercises": [
+      {
+       "prompt": "Price rises 10% and quantity supplied rises 15%. PES =",
+       "options": [
+        "0.67",
+        "25",
+        "1.5",
+        "150"
+       ],
+       "correctIndex": 2,
+       "explanation": "15 ÷ 10."
+      },
+      {
+       "prompt": "If demand is inelastic and supply is elastic, a tax is borne mostly by",
+       "options": [
+        "producers",
+        "consumers",
+        "the government",
+        "nobody"
+       ],
+       "correctIndex": 1,
+       "explanation": "The less elastic side pays more."
+      },
+      {
+       "prompt": "A bumper harvest of an inelastic-demand crop will usually",
+       "options": [
+        "reduce farmers' total revenue",
+        "raise farmers' total revenue",
+        "leave it unchanged",
+        "raise the price"
+       ],
+       "correctIndex": 0,
+       "explanation": "Price falls by more than quantity rises."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "PES = %ΔQs ÷ %ΔP"
+  },
+  {
+   "id": "cardinal",
+   "intro": "This topic explains total and marginal utility, diminishing marginal utility, and consumer equilibrium using the equimarginal principle.",
+   "sections": [
+    {
+     "id": "tu-mu",
+     "title": "Total and marginal utility",
+     "body": [
+      "**In simple words:** Utility means satisfaction. The first plate of jollof rice gives great satisfaction, the second less, the third even less. That falling extra satisfaction is diminishing marginal utility.",
+      "Utility is the satisfaction a consumer gets from consuming a good. Cardinal theory assumes utility can be measured in units called 'utils'. Total utility (TU) is the overall satisfaction from all units consumed. Marginal utility (MU) is the extra utility from one more unit: MU = ΔTU ÷ ΔQ.",
+      "Law of diminishing marginal utility: as a consumer consumes more units of a good, the marginal utility from each additional unit falls. Example TU: 0, 10, 18, 24, 28, 30 gives MU: 10, 8, 6, 4, 2. TU rises at a decreasing rate while MU is positive; TU is maximum when MU = 0; TU falls when MU is negative (disutility).",
+      "**Quick recap**",
+      "**MU = ΔTU ÷ ΔQ.**",
+      "**Diminishing MU:** each extra unit adds less satisfaction.",
+      "**TU is maximum when MU = 0.**"
+     ],
+     "keyPoints": [
+      "TU rises while MU is positive.",
+      "Negative MU means TU is falling."
+     ],
+     "exercises": [
+      {
+       "prompt": "TU is 0, 10, 18, 24 for 0 to 3 units. The MU of the third unit is",
+       "options": [
+        "24",
+        "8",
+        "18",
+        "6"
+       ],
+       "correctIndex": 3,
+       "explanation": "24 − 18 = 6."
+      },
+      {
+       "prompt": "Total utility is at its maximum when",
+       "options": [
+        "marginal utility is highest",
+        "price is zero",
+        "marginal utility is zero",
+        "marginal utility is negative"
+       ],
+       "correctIndex": 2,
+       "explanation": "More consumption would reduce TU."
+      },
+      {
+       "prompt": "The law of diminishing marginal utility says that",
+       "options": [
+        "TU falls immediately",
+        "each extra unit gives less additional satisfaction",
+        "MU rises",
+        "price falls"
+       ],
+       "correctIndex": 1,
+       "explanation": "Satisfaction from the last unit declines."
+      }
+     ],
+     "figure": {
+      "file": "eco101-cardinal.png",
+      "alt": "Total utility rises at a falling rate while marginal utility falls",
+      "caption": "Total utility rises at a falling rate while marginal utility falls; total utility is highest where MU = 0."
+     }
+    },
+    {
+     "id": "cardinal-eq",
+     "title": "Consumer equilibrium",
+     "body": [
+      "Consumer equilibrium for one good: the consumer buys up to the point where MU = price (in money terms). For two goods with a budget: MUx/Px = MUy/Py, the equimarginal principle (the last naira spent on each good gives equal utility). If MUx/Px > MUy/Py, buy more X and less Y. Example: MUx = 20, Px = 4 gives 5; MUy = 30, Py = 10 gives 3; so buy more X.",
+      "Consumer surplus is the difference between what a consumer is willing to pay and what is actually paid. The diamond-water paradox is explained by marginal, not total, utility.",
+      "**Quick recap**",
+      "**Equimarginal principle:** MUx/Px = MUy/Py.",
+      "If MUx/Px > MUy/Py, **buy more X, less Y**.",
+      "**Consumer surplus** = willingness to pay − price paid.",
+      "**Exam trap:** A consumer is in equilibrium when MU per naira is equal across goods, not when MU is equal."
+     ],
+     "keyPoints": [
+      "Equalise MU per naira.",
+      "Single good equilibrium: MU = price."
+     ],
+     "exercises": [
+      {
+       "prompt": "MUx = 20, Px = 4, MUy = 30, Py = 10. The consumer should",
+       "options": [
+        "buy more Y",
+        "buy more X",
+        "stay where he is",
+        "buy nothing"
+       ],
+       "correctIndex": 1,
+       "explanation": "5 > 3 per naira."
+      },
+      {
+       "prompt": "A consumer is willing to pay 100 but pays 70. Consumer surplus is",
+       "options": [
+        "30",
+        "170",
+        "70",
+        "100"
+       ],
+       "correctIndex": 0,
+       "explanation": "100 − 70."
+      },
+      {
+       "prompt": "At equilibrium for two goods,",
+       "options": [
+        "MU of X equals MU of Y",
+        "prices are equal",
+        "TU is zero",
+        "MU per naira is equal on both"
+       ],
+       "correctIndex": 3,
+       "explanation": "MUx/Px = MUy/Py."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "MU = ΔTU ÷ ΔQ;  equilibrium: MUx/Px = MUy/Py"
+  },
+  {
+   "id": "ordinal",
+   "intro": "This topic covers indifference curves, the marginal rate of substitution, the budget line and consumer equilibrium, and the income and substitution effects.",
+   "sections": [
+    {
+     "id": "ic-budget",
+     "title": "Indifference curves and the budget line",
+     "body": [
+      "**In simple words:** Instead of measuring satisfaction in numbers, we rank baskets of goods. An indifference curve joins baskets that give the same satisfaction. The budget line shows what income can buy.",
+      "Ordinal theory says utility cannot be measured in units but consumers can rank bundles of goods (prefer A to B).",
+      "An indifference curve shows all combinations of two goods giving the consumer the same satisfaction. Properties: (1) it slopes downward; (2) it is convex to the origin (diminishing marginal rate of substitution); (3) indifference curves never intersect; (4) a higher curve shows a higher level of satisfaction. An indifference map is a set of curves.",
+      "Marginal rate of substitution (MRS) is the rate at which the consumer will give up one good to get one more unit of the other while staying equally satisfied: MRS = −ΔY/ΔX = MUx/MUy. It diminishes along the curve.",
+      "**Quick recap**",
+      "Indifference curves **slope down**, are **convex**, **never cross**, and higher means **better**.",
+      "**MRS = MUx/MUy** and it falls along the curve.",
+      "**Budget line slope = −Px/Py.**"
+     ],
+     "keyPoints": [
+      "Income 100, Px = 10, Py = 20 gives intercepts 10 and 5.",
+      "A rise in income shifts the budget line outward in parallel."
+     ],
+     "exercises": [
+      {
+       "prompt": "Two indifference curves of the same consumer",
+       "options": [
+        "always intersect",
+        "are parallel lines",
+        "can never intersect",
+        "are vertical"
+       ],
+       "correctIndex": 2,
+       "explanation": "Intersection would contradict transitivity of preferences."
+      },
+      {
+       "prompt": "Income = 100, Px = 10, Py = 20. The maximum quantity of Y is",
+       "options": [
+        "10",
+        "5",
+        "20",
+        "2"
+       ],
+       "correctIndex": 1,
+       "explanation": "100 ÷ 20."
+      },
+      {
+       "prompt": "The slope of the budget line is",
+       "options": [
+        "−Px/Py",
+        "Px/Py",
+        "MUx/MUy",
+        "−Py/Px"
+       ],
+       "correctIndex": 0,
+       "explanation": "It shows the market rate of exchange between the goods."
+      }
+     ]
+    },
+    {
+     "id": "ic-equilibrium",
+     "title": "Equilibrium and the income and substitution effects",
+     "body": [
+      "The budget line shows all combinations of two goods a consumer can afford: PxX + PyY = M. Its slope is −Px/Py. Example: income 100, Px = 10 and Py = 20: maximum X = 10, maximum Y = 5. A rise in income shifts the budget line outward in parallel; a fall in the price of X rotates it outward on the X axis.",
+      "Consumer equilibrium: the consumer reaches the highest possible indifference curve where it is tangent to the budget line, so MRS = Px/Py (same as MUx/Px = MUy/Py).",
+      "A price fall has two effects: the substitution effect (consumer switches to the cheaper good) and the income effect (purchasing power rises). For a normal good both raise quantity demanded. For an inferior good the income effect works the other way. For a Giffen good the income effect outweighs the substitution effect.",
+      "**Quick recap**",
+      "**Equilibrium:** indifference curve tangent to budget line; **MRS = Px/Py.**",
+      "A price fall has a **substitution effect** and an **income effect**.",
+      "**Giffen:** income effect outweighs substitution effect.",
+      "**Exam trap:** Indifference curves never cross, they slope downward, and higher curves mean more satisfaction."
+     ],
+     "keyPoints": [
+      "A higher indifference curve means more satisfaction.",
+      "For a normal good both effects raise quantity demanded."
+     ],
+     "exercises": [
+      {
+       "prompt": "At consumer equilibrium,",
+       "options": [
+        "MRS equals one",
+        "Px equals Py",
+        "income is zero",
+        "MRS equals the price ratio Px/Py"
+       ],
+       "correctIndex": 3,
+       "explanation": "The tangency condition."
+      },
+      {
+       "prompt": "The substitution effect of a price fall causes the consumer to",
+       "options": [
+        "buy less of it",
+        "buy none",
+        "buy the same",
+        "buy more of the cheaper good"
+       ],
+       "correctIndex": 3,
+       "explanation": "The good is relatively cheaper."
+      },
+      {
+       "prompt": "For an inferior good the income effect of a price fall",
+       "options": [
+        "raises quantity demanded",
+        "is zero always",
+        "reduces quantity demanded",
+        "doubles demand"
+       ],
+       "correctIndex": 2,
+       "explanation": "Real income rises and the consumer buys less of the inferior good."
+      }
+     ],
+     "figure": {
+      "file": "eco101-ordinal.png",
+      "alt": "The consumer maximises satisfaction where the budget line touches the highest reachable indifference curve.",
+      "caption": "The consumer maximises satisfaction where the budget line touches the highest reachable indifference curve."
+     }
+    }
+   ],
+   "keyFormula": "Budget line: PxX + PyY = M;  equilibrium: MRS = Px/Py"
+  },
+  {
+   "id": "production",
+   "intro": "This topic covers the short run and long run, total, average and marginal product, the law of diminishing returns, isoquants and returns to scale.",
+   "sections": [
+    {
+     "id": "short-run",
+     "title": "Short-run production and diminishing returns",
+     "body": [
+      "**In simple words:** Production turns inputs into output. In the short run at least one input, such as land, is fixed. Adding more workers to the same land eventually gives smaller and smaller extra output: diminishing returns.",
+      "Production is the creation of goods and services using inputs. The short run is a period in which at least one input (such as capital) is fixed; the long run is a period in which all inputs are variable.",
+      "Product concepts: total product (TP) is total output; average product (AP) = TP ÷ L; marginal product (MP) = ΔTP ÷ ΔL, the extra output from one more unit of the variable input.",
+      "Law of diminishing returns (variable proportions): when more units of a variable input are added to a fixed input, beyond some point the marginal product of the variable input falls. Example: with TP = 10, 30, 60, 80, 90 for 1 to 5 workers, MP = 10, 20, 30, 20, 10, so diminishing returns begin after the third worker. The MP curve cuts the AP curve at the maximum of AP. TP is maximum when MP = 0.",
+      "**Quick recap**",
+      "**Short run:** one input fixed. **Long run:** all inputs variable.",
+      "**AP = TP ÷ L; MP = ΔTP ÷ ΔL.**",
+      "**Diminishing returns:** MP falls after a point.",
+      "**MP cuts AP at AP's maximum.**"
+     ],
+     "keyPoints": [
+      "TP is maximum when MP = 0.",
+      "Rational firms operate in Stage II."
+     ],
+     "exercises": [
+      {
+       "prompt": "TP = 10, 30, 60, 80, 90 for 1 to 5 workers. The MP of the 4th worker is",
+       "options": [
+        "80",
+        "30",
+        "10",
+        "20"
+       ],
+       "correctIndex": 3,
+       "explanation": "80 − 60 = 20."
+      },
+      {
+       "prompt": "The law of diminishing returns applies in",
+       "options": [
+        "the long run",
+        "the very long run only",
+        "the short run",
+        "never"
+       ],
+       "correctIndex": 2,
+       "explanation": "It needs a fixed input."
+      },
+      {
+       "prompt": "TP is at its maximum when",
+       "options": [
+        "AP is highest",
+        "MP = 0",
+        "MP is highest",
+        "AP = 0"
+       ],
+       "correctIndex": 1,
+       "explanation": "Extra workers add nothing."
+      }
+     ],
+     "figure": {
+      "file": "eco101-production.png",
+      "alt": "When marginal product falls below average product, average product falls",
+      "caption": "When marginal product falls below average product, average product falls; MP cuts AP at AP's maximum."
+     }
+    },
+    {
+     "id": "long-run",
+     "title": "Long-run production",
+     "body": [
+      "Stages of production: Stage I (AP rising), Stage II (AP falling, MP positive; the rational stage) and Stage III (MP negative).",
+      "Long run: an isoquant shows combinations of two inputs that produce the same output. An isocost line shows the combinations of inputs that cost the same total. The firm minimises cost where the isoquant is tangent to the isocost line.",
+      "Returns to scale: if all inputs double and output more than doubles, increasing returns; exactly doubles, constant returns; less than doubles, decreasing returns.",
+      "**Quick recap**",
+      "**Isoquant:** inputs giving the same output. **Isocost:** inputs costing the same.",
+      "**Returns to scale:** output rises by more, equal, or less than inputs.",
+      "Cost-minimising point: **isoquant tangent to isocost**.",
+      "**Exam trap:** Do not confuse diminishing returns (a short-run idea) with decreasing returns to scale (a long-run idea)."
+     ],
+     "keyPoints": [
+      "Increasing returns mean output more than doubles when inputs double.",
+      "Isoquants do not intersect."
+     ],
+     "exercises": [
+      {
+       "prompt": "If doubling all inputs triples output, there are",
+       "options": [
+        "constant returns",
+        "increasing returns to scale",
+        "decreasing returns",
+        "diminishing returns"
+       ],
+       "correctIndex": 1,
+       "explanation": "Output grew more than proportionately."
+      },
+      {
+       "prompt": "An isoquant shows",
+       "options": [
+        "combinations of inputs giving the same output",
+        "inputs with the same cost",
+        "outputs with the same price",
+        "equal profits"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is the firm's version of an indifference curve."
+      },
+      {
+       "prompt": "A firm minimises cost where",
+       "options": [
+        "the isoquant crosses the isocost",
+        "output is zero",
+        "the isocost is vertical",
+        "the isoquant is tangent to the isocost line"
+       ],
+       "correctIndex": 3,
+       "explanation": "That is the least-cost input mix."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "AP = TP ÷ L;  MP = ΔTP ÷ ΔL;  MP cuts AP at its maximum"
+  },
+  {
+   "id": "costs",
+   "intro": "This topic covers fixed and variable costs, average and marginal cost, the shapes of cost curves, and economies and diseconomies of scale.",
+   "sections": [
+    {
+     "id": "sr-costs",
+     "title": "Short-run cost concepts",
+     "body": [
+      "**In simple words:** Costs are split into fixed costs (rent, paid whatever you produce) and variable costs (raw materials). Marginal cost is the cost of one more unit. ATC is a U shape because of spreading fixed costs, then diminishing returns.",
+      "Explicit costs are actual payments to outsiders (wages, rent); implicit costs are the opportunity costs of resources the owner supplies (the owner's time). Economic cost = explicit + implicit cost. Normal profit is the minimum return needed to keep the firm in business, counted as an implicit cost; abnormal (supernormal) profit is profit above normal profit.",
+      "Short-run costs: total fixed cost (TFC) does not change with output; total variable cost (TVC) rises with output; total cost TC = TFC + TVC. Per-unit: AFC = TFC ÷ Q, AVC = TVC ÷ Q, ATC = TC ÷ Q = AFC + AVC, and MC = ΔTC ÷ ΔQ (= ΔTVC ÷ ΔQ). Example: TFC = 100 and TVC at Q = 10 is 200, so TC = 300, ATC = 30, AVC = 20, AFC = 10. If TC at Q = 11 is 312, MC = 12.",
+      "**Quick recap**",
+      "**TC = TFC + TVC; ATC = AFC + AVC; MC = ΔTC ÷ ΔQ.**",
+      "**AFC always falls** as output rises.",
+      "**MC cuts AVC and ATC at their minimum points.**",
+      "**Economic cost = explicit + implicit.**"
+     ],
+     "keyPoints": [
+      "Fixed costs exist even at zero output.",
+      "Normal profit is an implicit cost."
+     ],
+     "exercises": [
+      {
+       "prompt": "TFC = 100 and TVC = 200 at Q = 10. TC and ATC are",
+       "options": [
+        "300 and 30",
+        "200 and 20",
+        "300 and 20",
+        "100 and 10"
+       ],
+       "correctIndex": 0,
+       "explanation": "TC = 300 and ATC = 300 ÷ 10 = 30."
+      },
+      {
+       "prompt": "If TC rises from 300 to 312 when Q rises from 10 to 11, MC is",
+       "options": [
+        "312",
+        "30",
+        "1",
+        "12"
+       ],
+       "correctIndex": 3,
+       "explanation": "ΔTC ÷ ΔQ = 12."
+      },
+      {
+       "prompt": "AFC = TFC ÷ Q. With TFC = 100 and Q = 20, AFC is",
+       "options": [
+        "2,000",
+        "0.2",
+        "20",
+        "5"
+       ],
+       "correctIndex": 3,
+       "explanation": "100 ÷ 20."
+      }
+     ],
+     "figure": {
+      "file": "eco101-costs.png",
+      "alt": "MC cuts ATC and AVC at their lowest points",
+      "caption": "MC cuts ATC and AVC at their lowest points; AFC keeps falling as output rises."
+     }
+    },
+    {
+     "id": "lr-costs",
+     "title": "Long-run costs and scale",
+     "body": [
+      "Curve shapes: AFC falls continuously; AVC, ATC and MC are U-shaped because of diminishing returns. MC cuts AVC and ATC at their minimum points. MC rises when MP falls.",
+      "Long-run costs: the long-run average cost (LRAC) curve is the envelope of short-run ATC curves. Economies of scale (falling LRAC) come from specialisation, bulk buying, and financial and technical advantages. Diseconomies of scale (rising LRAC) come from management difficulties and poor coordination. Minimum efficient scale is the output where LRAC is lowest.",
+      "**Quick recap**",
+      "**Economies of scale:** LRAC falls (specialisation, bulk buying).",
+      "**Diseconomies of scale:** LRAC rises (management problems).",
+      "**LRAC** is the envelope of short-run ATC curves.",
+      "**Exam trap:** MC cuts both ATC and AVC at their minimum points. A drawing that misses this loses marks."
+     ],
+     "keyPoints": [
+      "Minimum efficient scale is where LRAC is lowest.",
+      "Economies of scale are a long-run idea."
+     ],
+     "exercises": [
+      {
+       "prompt": "A firm gets lower unit costs by buying raw materials in bulk. This is",
+       "options": [
+        "a diseconomy of scale",
+        "diminishing returns",
+        "an economy of scale",
+        "a fixed cost"
+       ],
+       "correctIndex": 2,
+       "explanation": "Bulk buying lowers average cost."
+      },
+      {
+       "prompt": "Poor coordination in a very large firm that raises unit cost is",
+       "options": [
+        "an economy of scale",
+        "a diseconomy of scale",
+        "an implicit cost",
+        "normal profit"
+       ],
+       "correctIndex": 1,
+       "explanation": "Management becomes difficult."
+      },
+      {
+       "prompt": "The LRAC curve is the envelope of",
+       "options": [
+        "short-run ATC curves",
+        "MC curves",
+        "AFC curves",
+        "demand curves"
+       ],
+       "correctIndex": 0,
+       "explanation": "It shows the lowest cost for each output level."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "TC = TFC + TVC;  ATC = AFC + AVC;  MC = ΔTC ÷ ΔQ"
+  },
+  {
+   "id": "revenue",
+   "intro": "This topic covers total, average and marginal revenue, the profit-maximising rule, break-even and shutdown points, and the link between elasticity and revenue.",
+   "sections": [
+    {
+     "id": "revenue-concepts",
+     "title": "Revenue concepts and profit maximisation",
+     "body": [
+      "**In simple words:** Revenue is what you earn: price times quantity. Profit is revenue minus cost. The best output is where the last unit adds exactly as much to revenue as to cost: MR = MC.",
+      "Total revenue TR = P × Q. Average revenue AR = TR ÷ Q, which equals price, so the AR curve is the demand curve. Marginal revenue MR = ΔTR ÷ ΔQ. Profit = TR − TC.",
+      "Profit maximisation: a firm maximises profit where MR = MC with MC rising (the second-order condition). If MR > MC, produce more; if MR < MC, produce less. The firm will still produce at a loss in the short run if price covers average variable cost.",
+      "**Quick recap**",
+      "**TR = P × Q; AR = P; MR = ΔTR ÷ ΔQ.**",
+      "**Profit is maximum where MR = MC** (MC rising).",
+      "**MR < AR** when the demand curve slopes down.",
+      "**MR = 0** when TR is maximum (unit elastic demand)."
+     ],
+     "keyPoints": [
+      "Profit = TR − TC.",
+      "In perfect competition P = AR = MR."
+     ],
+     "exercises": [
+      {
+       "prompt": "Price 20 and quantity 100 give total revenue of",
+       "options": [
+        "120",
+        "5",
+        "20",
+        "2,000"
+       ],
+       "correctIndex": 3,
+       "explanation": "20 × 100."
+      },
+      {
+       "prompt": "A firm should increase output when",
+       "options": [
+        "MR is less than MC",
+        "MC is zero",
+        "MR exceeds MC",
+        "AR equals MC"
+       ],
+       "correctIndex": 2,
+       "explanation": "Extra output adds more revenue than cost."
+      },
+      {
+       "prompt": "For P = 100 − Q, marginal revenue is",
+       "options": [
+        "100 − Q",
+        "100",
+        "100 − 2Q",
+        "50 − Q"
+       ],
+       "correctIndex": 2,
+       "explanation": "TR = 100Q − Q², MR = 100 − 2Q."
+      }
+     ]
+    },
+    {
+     "id": "break-even-shutdown",
+     "title": "Break-even and shutdown points",
+     "body": [
+      "Revenue and elasticity: when demand is elastic, MR is positive and TR rises as price falls; when demand is unit elastic, MR = 0 and TR is maximum; when demand is inelastic, MR is negative. A downward-sloping demand curve means MR < AR; for a straight-line demand P = a − bQ, MR = a − 2bQ (twice as steep). In perfect competition AR = MR = P.",
+      "Break-even point: where TR = TC (profit is zero), equivalently where P = ATC. The shutdown point is where price equals minimum AVC; below this the firm minimises loss by shutting down in the short run because it cannot even cover variable costs. Between minimum AVC and ATC the firm makes a loss but should continue to produce as it covers variable costs and part of fixed costs.",
+      "**Quick recap**",
+      "**Break-even:** TR = TC (P = ATC).",
+      "**Shutdown point:** P = minimum AVC.",
+      "If P < AVC, **shut down**; if AVC < P < ATC, **produce at a loss** in the short run.",
+      "**Exam trap:** Profit is maximised where MR = MC, not where revenue is highest and not where cost is lowest."
+     ],
+     "keyPoints": [
+      "A firm covers variable cost and part of fixed cost if P > AVC.",
+      "Break-even gives normal profit only."
+     ],
+     "exercises": [
+      {
+       "prompt": "P = 20, Q = 100 and ATC = 15. Profit is",
+       "options": [
+        "2,000",
+        "500",
+        "1,500",
+        "5"
+       ],
+       "correctIndex": 1,
+       "explanation": "(20 − 15) × 100."
+      },
+      {
+       "prompt": "If price is below minimum AVC, the firm should",
+       "options": [
+        "shut down in the short run",
+        "expand output",
+        "continue at a loss",
+        "raise fixed costs"
+       ],
+       "correctIndex": 0,
+       "explanation": "It cannot cover variable costs."
+      },
+      {
+       "prompt": "At the break-even point the firm earns",
+       "options": [
+        "abnormal profit",
+        "a loss",
+        "negative revenue",
+        "normal profit"
+       ],
+       "correctIndex": 3,
+       "explanation": "TR = TC."
+      }
+     ],
+     "figure": {
+      "file": "eco101-revenue.png",
+      "alt": "A firm maximises profit where MR = MC",
+      "caption": "A firm maximises profit where MR = MC; the shaded box is supernormal profit (price minus ATC, times output)."
+     }
+    }
+   ],
+   "keyFormula": "TR = P × Q;  AR = TR ÷ Q;  MR = ΔTR ÷ ΔQ;  profit max: MR = MC"
+  },
+  {
+   "id": "perfect",
+   "intro": "This topic covers the features of perfect competition and how a competitive firm chooses output in the short run and long run.",
+   "sections": [
+    {
+     "id": "pc-features",
+     "title": "Features and short-run equilibrium",
+     "body": [
+      "**In simple words:** Think of a market with thousands of sellers of the same product, like tomatoes in a big market. No seller can change the price alone, so each is a price taker.",
+      "Market structures are classified by the number of firms, product type, ease of entry and control over price: perfect competition, monopoly, monopolistic competition and oligopoly.",
+      "Features of perfect competition: (1) many buyers and sellers, each too small to affect price; (2) identical (homogeneous) products; (3) free entry and exit; (4) perfect knowledge; (5) perfect mobility of factors. Each firm is a price taker, so it faces a horizontal (perfectly elastic) demand curve at the market price: P = AR = MR.",
+      "Short-run equilibrium: the firm maximises profit by producing where MR = MC, i.e. P = MC, on the rising part of MC. Three possible outcomes: abnormal profit (P > ATC), normal profit (P = ATC) or a loss (P < ATC). The firm's short-run supply curve is the part of the MC curve above minimum AVC. The industry supply curve is the horizontal sum of the firms' supply curves.",
+      "**Quick recap**",
+      "**Many sellers, identical product, free entry, perfect knowledge.**",
+      "**Price taker:** horizontal demand, **P = AR = MR.**",
+      "**Equilibrium: MR = MC** (so P = MC).",
+      "**Short-run supply = MC above minimum AVC.**"
+     ],
+     "keyPoints": [
+      "P > ATC gives abnormal profit; P < ATC gives a loss.",
+      "Competitive firms are too small to influence price."
+     ],
+     "exercises": [
+      {
+       "prompt": "A perfectly competitive firm faces a demand curve that is",
+       "options": [
+        "horizontal",
+        "vertical",
+        "downward-sloping",
+        "upward-sloping"
+       ],
+       "correctIndex": 0,
+       "explanation": "It can sell any amount at the market price."
+      },
+      {
+       "prompt": "A competitive firm's profit-maximising output is where",
+       "options": [
+        "P = 0",
+        "MC = ATC",
+        "TR = 0",
+        "P = MC"
+       ],
+       "correctIndex": 3,
+       "explanation": "Since MR = P."
+      },
+      {
+       "prompt": "P = 20, ATC = 15 and Q = 100. Abnormal profit is",
+       "options": [
+        "2,000",
+        "1,500",
+        "500",
+        "100"
+       ],
+       "correctIndex": 2,
+       "explanation": "(20 − 15) × 100."
+      }
+     ],
+     "figure": {
+      "file": "eco101-perfect.png",
+      "alt": "The market sets the price",
+      "caption": "The market sets the price; each firm is a price taker facing a horizontal demand curve."
+     }
+    },
+    {
+     "id": "pc-long-run",
+     "title": "Long-run equilibrium and efficiency",
+     "body": [
+      "Long-run equilibrium: abnormal profits attract new firms, supply rises and price falls; losses cause firms to leave, supply falls and price rises. In the long run each firm earns normal profit only, with P = MR = MC = minimum ATC. This gives productive efficiency (output at minimum ATC) and allocative efficiency (P = MC).",
+      "Example: P = 20, MC = 20 at Q = 100 and ATC = 15 gives abnormal profit of (20 − 15) × 100 = 500.",
+      "**Quick recap**",
+      "**Abnormal profit → entry → price falls.** **Losses → exit → price rises.**",
+      "**Long run: normal profit; P = min ATC.**",
+      "Perfect competition is **productively** and **allocatively efficient**.",
+      "**Exam trap:** In perfect competition, long-run profit is normal (zero supernormal) because new firms enter when there is supernormal profit."
+     ],
+     "keyPoints": [
+      "Long-run supply is the outcome of entry and exit.",
+      "Allocative efficiency means P = MC."
+     ],
+     "exercises": [
+      {
+       "prompt": "In the long run a perfectly competitive firm earns",
+       "options": [
+        "abnormal profit",
+        "normal profit",
+        "a permanent loss",
+        "no revenue"
+       ],
+       "correctIndex": 1,
+       "explanation": "Entry and exit remove abnormal profit and losses."
+      },
+      {
+       "prompt": "Abnormal profits in a competitive industry will lead to",
+       "options": [
+        "exit of firms",
+        "entry of new firms",
+        "higher barriers",
+        "price rises"
+       ],
+       "correctIndex": 1,
+       "explanation": "Supply rises and price falls."
+      },
+      {
+       "prompt": "Allocative efficiency occurs when",
+       "options": [
+        "P = MC",
+        "P = ATC",
+        "MC = 0",
+        "AR = 0"
+       ],
+       "correctIndex": 0,
+       "explanation": "Price reflects the marginal cost of resources."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Price taker: P = AR = MR;  short run: produce where MR = MC (P = MC);  long run: P = min ATC"
+  },
+  {
+   "id": "monopoly",
+   "intro": "This topic explains monopoly, its sources, how a monopolist sets price and output, price discrimination and how monopoly compares with perfect competition.",
+   "sections": [
+    {
+     "id": "monopoly-equilibrium",
+     "title": "Monopoly equilibrium",
+     "body": [
+      "**In simple words:** A monopolist is the only seller, such as a single electricity distributor in an area. It can choose its price, but to sell more it must lower the price for all customers.",
+      "A monopoly is a market with a single seller of a product with no close substitutes, protected by barriers to entry. Sources of monopoly power: control of essential raw materials; patents and copyrights; government licences or franchises (public utilities); economies of scale leading to a natural monopoly (one firm can supply the whole market at lowest cost, e.g. electricity distribution); and brand or technological dominance.",
+      "The monopolist is a price maker and faces the whole downward-sloping market demand curve, so AR = P is above MR (MR < P). To maximise profit it produces where MR = MC and charges the price on the demand curve at that output. Example: demand P = 100 − Q gives TR = 100Q − Q², MR = 100 − 2Q. With MC = 20: 100 − 2Q = 20 gives Q = 40 and P = 60. If ATC = 30, profit = (60 − 30) × 40 = 1,200. A monopolist never operates on the inelastic part of demand (where MR < 0).",
+      "**Quick recap**",
+      "**Single seller, no close substitutes, barriers to entry.**",
+      "**Price maker:** MR < P.",
+      "**Produce where MR = MC; charge the price on the demand curve.**",
+      "**P > MC:** inefficient; deadweight loss."
+     ],
+     "keyPoints": [
+      "A natural monopoly arises from economies of scale.",
+      "Barriers to entry let abnormal profit persist."
+     ],
+     "exercises": [
+      {
+       "prompt": "Demand P = 100 − Q and MC = 20. The profit-maximising quantity is",
+       "options": [
+        "80",
+        "40",
+        "20",
+        "60"
+       ],
+       "correctIndex": 1,
+       "explanation": "MR = 100 − 2Q = 20, so Q = 40."
+      },
+      {
+       "prompt": "At that output the monopolist's price is",
+       "options": [
+        "60",
+        "20",
+        "40",
+        "100"
+       ],
+       "correctIndex": 0,
+       "explanation": "P = 100 − 40."
+      },
+      {
+       "prompt": "If ATC is 30 at that output, profit is",
+       "options": [
+        "2,400",
+        "800",
+        "40",
+        "1,200"
+       ],
+       "correctIndex": 3,
+       "explanation": "(60 − 30) × 40."
+      }
+     ],
+     "example": {
+      "problem": "A monopolist faces P = 100 − Q with MC = 20 and ATC = 30. Find output, price and profit.",
+      "steps": [
+       "TR = 100Q − Q², so MR = 100 − 2Q.",
+       "Set MR = MC: 100 − 2Q = 20, so Q = 40.",
+       "P = 100 − 40 = 60.",
+       "Profit = (60 − 30) × 40."
+      ],
+      "answer": "Q = 40, P = 60, profit = 1,200"
+     },
+     "figure": {
+      "file": "eco101-monopoly.png",
+      "alt": "The monopolist produces where MR = MC and charges the price read off the demand curve.",
+      "caption": "The monopolist produces where MR = MC and charges the price read off the demand curve."
+     }
+    },
+    {
+     "id": "price-discrim",
+     "title": "Price discrimination and monopoly compared",
+     "body": [
+      "Compared with perfect competition, a monopolist charges a higher price and produces less (P > MC), so it is allocatively inefficient, causes a deadweight loss and may not produce at minimum ATC. Abnormal profit can persist in the long run because of barriers to entry. Possible advantages: economies of scale, funds for research and development.",
+      "Price discrimination means charging different prices for the same product to different customers for reasons not related to cost. Conditions: market power, the ability to separate markets, and different elasticities of demand (and no resale). Charge a higher price in the market with inelastic demand and a lower price where demand is elastic. Types: by time (peak and off-peak), by age or status (student discounts), by place, and by income. Regulation of monopoly: price controls, taxes, nationalisation, breaking up firms, and competition policy.",
+      "**Quick recap**",
+      "**Price discrimination:** different prices for the same good, not based on cost.",
+      "**Needs:** market power, separable markets, different elasticities.",
+      "**Higher price where demand is inelastic.**",
+      "**Exam trap:** A monopolist's MR is below its demand curve, and it produces where MR = MC but charges the price from the demand curve."
+     ],
+     "keyPoints": [
+      "Student discounts and peak/off-peak fares are examples.",
+      "A monopolist produces less and charges more than a competitive industry."
+     ],
+     "exercises": [
+      {
+       "prompt": "Charging students a lower price for the same service is",
+       "options": [
+        "a tax",
+        "a subsidy",
+        "predatory pricing",
+        "price discrimination"
+       ],
+       "correctIndex": 3,
+       "explanation": "Different prices are charged to groups with different elasticity."
+      },
+      {
+       "prompt": "Compared with perfect competition, a monopolist tends to",
+       "options": [
+        "charge a lower price and produce more",
+        "charge the same price",
+        "charge a higher price and produce less",
+        "produce at minimum ATC"
+       ],
+       "correctIndex": 2,
+       "explanation": "P > MC."
+      },
+      {
+       "prompt": "An essential condition for price discrimination is",
+       "options": [
+        "perfect competition",
+        "that the seller can prevent resale",
+        "zero costs",
+        "identical elasticities"
+       ],
+       "correctIndex": 1,
+       "explanation": "Otherwise buyers would resell."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Monopolist: MR < P;  profit max: MR = MC, then read the price off the demand curve"
+  },
+  {
+   "id": "imperfect",
+   "intro": "This topic covers the characteristics of monopolistic competition and oligopoly, the kinked demand curve, collusion and game theory.",
+   "sections": [
+    {
+     "id": "mon-comp",
+     "title": "Monopolistic competition",
+     "body": [
+      "**In simple words:** Monopolistic competition has many firms selling slightly different products, like many barbing salons. Oligopoly has a few big firms that watch each other, like the telecom companies MTN, Airtel and Glo.",
+      "Monopolistic competition: many firms, differentiated products (branding, quality, location), relatively free entry and exit, and some control over price because each firm's product is a little different. Examples: restaurants, hair salons, clothing brands, phone accessories in Nigerian markets. Each firm faces a downward-sloping but fairly elastic demand curve. Short run: firms can earn abnormal profit (MR = MC). Long run: entry of new firms shifts demand for each firm left until only normal profit is earned, where demand is tangent to ATC. The result is excess capacity (output below the minimum-ATC level) and P > MC. Non-price competition (advertising, branding, service) is important.",
+      "Oligopoly: a few large firms dominate; products may be homogeneous (cement, steel) or differentiated (telecoms, soft drinks, banks); barriers to entry are high; firms are interdependent, because one firm's decision affects the others. Because of interdependence, firms may collude, formally as a cartel (like OPEC) or informally through price leadership. Collusion tends to be unstable because each member is tempted to cheat. Competitive behaviour includes advertising, product differentiation and non-price competition.",
+      "**Quick recap**",
+      "**Many firms, differentiated products, free entry.**",
+      "**Downward-sloping demand; some price control.**",
+      "**Long run: normal profit;** excess capacity.",
+      "**Non-price competition:** advertising and branding."
+     ],
+     "keyPoints": [
+      "Product differentiation gives market power.",
+      "Entry removes abnormal profit."
+     ],
+     "exercises": [
+      {
+       "prompt": "The key difference between perfect and monopolistic competition is",
+       "options": [
+        "product differentiation",
+        "the number of sellers",
+        "free entry",
+        "profit maximisation"
+       ],
+       "correctIndex": 0,
+       "explanation": "Perfect competition sells identical goods."
+      },
+      {
+       "prompt": "In the long run a monopolistically competitive firm earns",
+       "options": [
+        "abnormal profit",
+        "a permanent loss",
+        "zero cost",
+        "normal profit"
+       ],
+       "correctIndex": 3,
+       "explanation": "Entry erodes abnormal profit."
+      },
+      {
+       "prompt": "Advertising in monopolistic competition is an example of",
+       "options": [
+        "price competition",
+        "collusion",
+        "non-price competition",
+        "a cartel"
+       ],
+       "correctIndex": 2,
+       "explanation": "Firms compete on product features."
+      }
+     ]
+    },
+    {
+     "id": "oligopoly-sec",
+     "title": "Oligopoly, cartels and game theory",
+     "body": [
+      "Kinked demand curve: firms think rivals will match a price cut but not a price rise, so demand is elastic above the current price and inelastic below it, giving a kink. The MR curve has a vertical gap, so price tends to stay stable (price rigidity).",
+      "Game theory (prisoner's dilemma): two firms each choose between keeping the agreed high price (cooperate) and cutting price (defect). Each firm's best reply is to cut price, even though both would earn more if they both cooperated, so both end worse off.",
+      "**Quick recap**",
+      "**Few large firms; interdependence; high barriers.**",
+      "**Cartel:** firms collude on price or output (e.g. OPEC).",
+      "**Kinked demand:** price rigidity.",
+      "**Prisoner's dilemma:** both cut price and end up worse off.",
+      "**Exam trap:** In oligopoly firms depend on each other. Do not treat them as independent price takers."
+     ],
+     "keyPoints": [
+      "Collusion is often unstable because members cheat.",
+      "Telecoms in Nigeria are an oligopoly."
+     ],
+     "exercises": [
+      {
+       "prompt": "The main feature of oligopoly is",
+       "options": [
+        "a single seller",
+        "many small sellers",
+        "interdependence among a few firms",
+        "free entry"
+       ],
+       "correctIndex": 2,
+       "explanation": "Each firm's decisions affect its rivals."
+      },
+      {
+       "prompt": "A formal agreement among firms on price or output is a",
+       "options": [
+        "merger",
+        "cartel",
+        "franchise",
+        "subsidy"
+       ],
+       "correctIndex": 1,
+       "explanation": "OPEC is a well-known example."
+      },
+      {
+       "prompt": "The kinked demand curve explains",
+       "options": [
+        "price stability in oligopoly",
+        "price wars",
+        "price discrimination",
+        "perfect competition"
+       ],
+       "correctIndex": 0,
+       "explanation": "Rivals follow a price cut but not a price rise."
+      }
+     ],
+     "figure": {
+      "file": "eco101-imperfect.png",
+      "alt": "In oligopoly, firms fear that rivals will copy price cuts but ignore price rises, creating a kink.",
+      "caption": "In oligopoly, firms fear that rivals will copy price cuts but ignore price rises, creating a kink."
+     }
+    }
+   ],
+   "keyFormula": "Monopolistic competition: many firms, differentiated products, free entry;  Oligopoly: few firms, interdependence"
+  },
+  {
+   "id": "factor",
+   "intro": "This topic covers how wages are determined through the demand for and supply of labour, marginal revenue product, and the effects of minimum wages and trade unions.",
+   "sections": [
+    {
+     "id": "mrp",
+     "title": "Demand for labour and wage determination",
+     "body": [
+      "**In simple words:** Workers are paid according to how much extra revenue they bring, MRP, and how many workers are available. A minimum wage set above the market wage can cause unemployment.",
+      "Factor markets determine the prices of factors: wages for labour, rent for land, interest for capital and profit for entrepreneurship. The demand for a factor is a derived demand: it depends on the demand for the product the factor helps make.",
+      "A firm's demand for labour is based on marginal revenue product: MRP = marginal product × marginal revenue (MP × MR). In perfect competition MR = P so MRP = MP × P (also called value of marginal product). The profit-maximising firm hires labour until MRP = the wage (MRP = MC of labour). The MRP curve is the firm's demand curve for labour and slopes downward because of diminishing marginal returns.",
+      "Supply of labour: an individual's supply depends on wages and leisure; it may bend backwards at very high wages because of the income effect. Market supply of labour slopes upward because higher wages attract more workers. Determinants: population, skills and training, working conditions, the non-wage attractiveness of jobs.",
+      "**Quick recap**",
+      "**Derived demand:** depends on demand for the product.",
+      "**MRP = MP × MR;** hire until **MRP = wage**.",
+      "**Equilibrium wage:** labour demand = labour supply."
+     ],
+     "keyPoints": [
+      "MRP is the firm's labour demand curve.",
+      "A higher skill level raises MRP and wages."
+     ],
+     "exercises": [
+      {
+       "prompt": "Labour demand is a derived demand because",
+       "options": [
+        "workers demand wages",
+        "it depends on the demand for the product labour produces",
+        "it is illegal",
+        "it is fixed"
+       ],
+       "correctIndex": 1,
+       "explanation": "Firms hire workers to make goods."
+      },
+      {
+       "prompt": "A firm hires workers until",
+       "options": [
+        "MRP = wage",
+        "MP = 0",
+        "wage = 0",
+        "MR = 0"
+       ],
+       "correctIndex": 0,
+       "explanation": "Additional workers add more to cost than revenue beyond that point."
+      },
+      {
+       "prompt": "MP = 10 units and MR = ₦50. MRP is",
+       "options": [
+        "₦500",
+        "₦5",
+        "₦60",
+        "₦40"
+       ],
+       "correctIndex": 0,
+       "explanation": "10 × 50."
+      }
+     ],
+     "figure": {
+      "file": "eco101-factor.png",
+      "alt": "The wage is set where demand for labour (MRP) meets supply",
+      "caption": "The wage is set where demand for labour (MRP) meets supply; a minimum wage above it causes unemployment."
+     }
+    },
+    {
+     "id": "min-wage",
+     "title": "Minimum wages, unions and monopsony",
+     "body": [
+      "In a competitive labour market, the equilibrium wage is where labour demand equals labour supply. Wage differences arise from differences in skills, education, risk, experience and market power (compensating differences).",
+      "Minimum wage: a legal floor above the equilibrium wage may reduce employment (unemployment) but raise incomes of those who keep jobs. Trade unions raise wages through collective bargaining, but may reduce employment in the unionised sector. A monopsony is a single buyer of labour (such as a big employer in a small town) that pays less than the competitive wage and hires fewer workers.",
+      "**Quick recap**",
+      "**Minimum wage above equilibrium** can cause unemployment.",
+      "**Unions** raise wages by collective bargaining.",
+      "**Monopsony:** a single buyer of labour pays less and hires fewer.",
+      "**Exam trap:** The wage is set where MRP (demand) meets supply of labour. Do not say a minimum wage always helps workers; it depends."
+     ],
+     "keyPoints": [
+      "Compensating wage differences reflect risk and skills.",
+      "Backward-bending labour supply: income effect outweighs substitution effect."
+     ],
+     "exercises": [
+      {
+       "prompt": "A minimum wage set above the equilibrium wage may",
+       "options": [
+        "raise employment",
+        "lower wages for all",
+        "remove unions",
+        "cause unemployment"
+       ],
+       "correctIndex": 3,
+       "explanation": "Labour supplied exceeds labour demanded."
+      },
+      {
+       "prompt": "A single employer dominating the labour market is a",
+       "options": [
+        "monopolist",
+        "oligopolist",
+        "monopsonist",
+        "cartel"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is a monopsony."
+      },
+      {
+       "prompt": "Jobs that carry high risk tend to pay more. This is a",
+       "options": [
+        "price ceiling",
+        "compensating wage differential",
+        "subsidy",
+        "tax"
+       ],
+       "correctIndex": 1,
+       "explanation": "Extra pay compensates for danger."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "MRP = MP × MR;  hire labour until MRP = wage;  wage set where labour demand = supply"
+  },
+  {
+   "id": "failure",
+   "intro": "This topic covers public goods, externalities, imperfect information and monopoly as sources of market failure, and the government's tools to correct them.",
+   "sections": [
+    {
+     "id": "public-externalities",
+     "title": "Public goods and externalities",
+     "body": [
+      "**In simple words:** Sometimes markets do not give the best result: pollution from a factory harms neighbours who did not agree to it. Governments can respond with taxes, subsidies, laws or by providing the goods themselves.",
+      "Market failure occurs when the market alone does not allocate resources efficiently. Main causes:",
+      "1. Public goods: goods that are non-rival (one person's use does not reduce availability to others) and non-excludable (people cannot be prevented from using them), for example street lighting, national defence and lighthouses. Because of the free-rider problem, private firms will not supply them, so government provides them through taxation.",
+      "2. Externalities: costs or benefits imposed on third parties who are not part of the transaction. A negative externality (pollution) means social cost is greater than private cost, so the market over-produces. A positive externality (education, vaccination) means social benefit exceeds private benefit, so the market under-produces.",
+      "3. Imperfect information and asymmetric information: buyers or sellers lack key facts (quality, health and safety), which can cause adverse selection and moral hazard.",
+      "**Quick recap**",
+      "**Public good:** non-rival and non-excludable; **free-rider problem**.",
+      "**Negative externality:** social cost > private cost → **over-production**.",
+      "**Positive externality:** social benefit > private benefit → **under-production**."
+     ],
+     "keyPoints": [
+      "Street lighting is a public good.",
+      "Pollution is a negative externality; education a positive one."
+     ],
+     "exercises": [
+      {
+       "prompt": "A good that is non-rival and non-excludable is a",
+       "options": [
+        "private good",
+        "merit good",
+        "public good",
+        "demerit good"
+       ],
+       "correctIndex": 2,
+       "explanation": "Street lighting is an example."
+      },
+      {
+       "prompt": "The free-rider problem arises because",
+       "options": [
+        "goods are too expensive",
+        "people can benefit without paying",
+        "supply is too high",
+        "taxes are zero"
+       ],
+       "correctIndex": 1,
+       "explanation": "Nobody has an incentive to pay."
+      },
+      {
+       "prompt": "A factory pollutes a river, harming fishermen. This is a",
+       "options": [
+        "negative externality",
+        "positive externality",
+        "public good",
+        "merit good"
+       ],
+       "correctIndex": 0,
+       "explanation": "A third party bears a cost."
+      }
+     ],
+     "figure": {
+      "file": "eco101-failure.png",
+      "alt": "With a negative externality the market produces too much",
+      "caption": "With a negative externality the market produces too much; the socially best output is lower."
+     }
+    },
+    {
+     "id": "gov-tools",
+     "title": "Government intervention and its limits",
+     "body": [
+      "4. Market power: monopolies restrict output and raise prices.",
+      "5. Inequality and the lack of merit goods: some goods like health and education are under-consumed, while demerit goods (cigarettes, alcohol) are over-consumed.",
+      "Government tools: taxes (corrective or Pigouvian taxes on negative externalities), subsidies (for positive externalities), regulation and laws (environmental standards, safety rules, price controls), public provision of goods and services, property rights and tradable permits, and competition policy. Structural incentives and transfer payments influence the distribution of resources.",
+      "Government failure: intervention can also go wrong because of poor information, high administrative costs, corruption, rent seeking and unintended consequences. The best approach is usually an optimal mix of market and government allocation.",
+      "**Quick recap**",
+      "**Tools:** taxes, subsidies, regulation, public provision, permits, competition policy.",
+      "**Corrective (Pigouvian) tax** on a negative externality.",
+      "**Subsidy** for a positive externality.",
+      "**Government failure** is also possible.",
+      "**Exam trap:** Public goods are non-rival and non-excludable. That is why private firms will not supply them and free-riders appear."
+     ],
+     "keyPoints": [
+      "A tax shifts supply left; a subsidy shifts it right.",
+      "Intervention has costs: administration, corruption, poor information."
+     ],
+     "exercises": [
+      {
+       "prompt": "A tax on cigarettes is meant to reduce",
+       "options": [
+        "a public good's supply",
+        "a merit good's use",
+        "an export",
+        "a demerit good's consumption"
+       ],
+       "correctIndex": 3,
+       "explanation": "Cigarettes are over-consumed."
+      },
+      {
+       "prompt": "A subsidy on vaccination aims to",
+       "options": [
+        "reduce pollution",
+        "reduce supply",
+        "restrict entry",
+        "raise consumption of a good with positive externalities"
+       ],
+       "correctIndex": 3,
+       "explanation": "Social benefit exceeds private benefit."
+      },
+      {
+       "prompt": "Government failure means that",
+       "options": [
+        "markets always work",
+        "governments never err",
+        "government intervention may itself lead to inefficiency",
+        "taxes are zero"
+       ],
+       "correctIndex": 2,
+       "explanation": "Causes include poor information and corruption."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Externality = cost or benefit to a third party;  Public good = non-rival and non-excludable"
+  }
+ ]
+}

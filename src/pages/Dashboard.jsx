@@ -186,7 +186,17 @@ export default function Dashboard() {
     <div className="max-w-[1120px] mx-auto px-4 sm:px-7 py-8 sm:py-12">
       {/* Greeting */}
       <div className="mb-7 rise" style={{ '--i': 0 }}>
-        <div className="font-mono text-xs tracking-wider text-flame uppercase mb-2">{dateLabel}</div>
+        <div className="flex flex-wrap items-center gap-2 mb-3" data-testid="date-chip">
+          <span className="inline-flex items-center gap-2 rounded-full bg-cobalt text-white text-[13px] font-semibold px-3.5 py-1.5 shadow-sm">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="3" /><path d="M3 9.5h18M8 2.5v4M16 2.5v4" /></svg>
+            {dateLabel}
+          </span>
+          {streak > 0 && (
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-flame-pale text-flame text-[13px] font-semibold px-3 py-1.5">
+              <span aria-hidden="true">🔥</span>{streak}-day streak
+            </span>
+          )}
+        </div>
         <h1 className="font-display text-[30px] sm:text-4xl font-extrabold">
           {greeting()}, {name} <span className="inline-block float" aria-hidden="true">👋</span>
         </h1>
@@ -223,6 +233,15 @@ export default function Dashboard() {
         </div>
       {/* Headline stats */}
       <section className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-[1.3fr_1fr_1fr] mb-4">
+        {tested.length === 0 ? (
+        <div className="col-span-2 md:col-span-1 hero-glow text-white rounded-3xl p-4 sm:p-5 rise sheen shadow-pop flex items-center gap-4" style={{ '--i': 1 }} data-testid="cgpa-card">
+          <span className="w-11 h-11 rounded-2xl bg-white/15 flex items-center justify-center text-2xl shrink-0" aria-hidden="true">🎓</span>
+          <span className="min-w-0">
+            <span className="block font-display text-base font-bold leading-tight">Unlock your CGPA</span>
+            <span className="block text-[13px] text-white/75 mt-0.5">Take your first course test and your CGPA appears here.</span>
+          </span>
+        </div>
+        ) : (
         <div className="col-span-2 md:col-span-1 hero-glow text-white rounded-3xl p-5 sm:p-7 rise sheen shadow-pop" style={{ '--i': 1 }} data-testid="cgpa-card">
           <div className="font-mono text-[11px] text-white/60 uppercase tracking-wide mb-2">Your CGPA</div>
           <div className="font-display text-[44px] sm:text-6xl font-bold leading-none">
@@ -247,6 +266,7 @@ export default function Dashboard() {
             Full result slip
           </Link>
         </div>
+        )}
 
         <div className="bg-white border border-line rounded-2xl p-4 sm:p-6 rise" style={{ '--i': 2 }} data-testid="goal-card">
           <div className="font-mono text-[11px] text-graphite/50 uppercase tracking-wide mb-3">Today's goal</div>

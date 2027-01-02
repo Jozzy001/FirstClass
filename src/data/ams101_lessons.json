@@ -1,0 +1,1179 @@
+{
+ "courseCode": "AMS101",
+ "topics": [
+  {
+   "id": "nature",
+   "intro": "This topic covers what management is, why it is needed, the difference between management and administration, the functions, roles and skills of managers and the levels of management.",
+   "sections": [
+    {
+     "id": "nat1",
+     "title": "Management, managers and their work",
+     "body": [
+      "**In simple words:** Management is getting things done through other people. Managers plan, organise, lead and control. Think of a head teacher: sets goals, arranges staff, motivates them and checks results.",
+      "Management is the process of planning, organising, directing and controlling the resources of an organisation to achieve its goals efficiently and effectively. Common definitions: 'responsibility for the work of other people' and 'getting things done through (and with) others'. Efficiency means doing things right (the best use of inputs); effectiveness means doing the right things (achieving goals).",
+      "Purpose of management: to achieve organisational objectives, to use scarce resources (men, money, materials, machines, methods) well, to coordinate activities, to balance the interests of stakeholders (owners, employees, customers, government, community), and to make the organisation survive, grow and profit.",
+      "Management and administration: administration is often seen as determining objectives and major policy (top level), while management is carrying out policy; in practice the two overlap and many writers use them interchangeably. Fayol and others treat administration as the wider term; Americans use management for both.",
+      "Managers and levels: top-level managers (board, chief executive, directors) set strategy; middle managers (departmental or divisional heads) translate it into plans; first-line or supervisory managers oversee operatives. Managers are distinguished from operatives by responsibility for the work of others.",
+      "Functions (Fayol's and later versions): planning, organising, staffing, directing (leading), coordinating and controlling. Mintzberg's ten managerial roles: interpersonal (figurehead, leader, liaison), informational (monitor, disseminator, spokesperson) and decisional (entrepreneur, disturbance handler, resource allocator, negotiator).",
+      "Skills (Katz): technical (specialised knowledge), human (working with people) and conceptual (seeing the organisation as a whole). Conceptual skills matter most at the top; technical skills matter most at the first-line level; human skills matter at all levels.",
+      "Management is both a science (organised knowledge, principles) and an art (skill in applying it); it is also widely regarded as a profession and a process. Management is needed wherever people work together in organisations, not only in business.",
+      "**Quick recap**",
+      "**Management:** planning, organising, directing, controlling to reach goals.",
+      "**Efficiency = doing things right; effectiveness = doing the right things.**",
+      "**Katz:** technical, human and conceptual skills.",
+      "**Exam trap:** The four functions are planning, organising, leading and controlling. Learn them in that order and be ready to give one example of each."
+     ],
+     "keyPoints": [
+      "Levels: top, middle, first-line.",
+      "Mintzberg's roles: interpersonal, informational, decisional."
+     ],
+     "exercises": [
+      {
+       "prompt": "Doing the right things is",
+       "options": [
+        "efficiency",
+        "administration",
+        "delegation",
+        "effectiveness"
+       ],
+       "correctIndex": 3,
+       "explanation": "Effectiveness is about achieving goals."
+      },
+      {
+       "prompt": "Conceptual skill is most important for",
+       "options": [
+        "first-line supervisors",
+        "clerks",
+        "top managers",
+        "operatives"
+       ],
+       "correctIndex": 2,
+       "explanation": "They see the organisation as a whole."
+      },
+      {
+       "prompt": "Mintzberg's role of 'figurehead' is in the",
+       "options": [
+        "informational category",
+        "interpersonal category",
+        "decisional category",
+        "technical category"
+       ],
+       "correctIndex": 1,
+       "explanation": "A ceremonial role."
+      }
+     ],
+     "figure": {
+      "file": "ams101-nature.png",
+      "alt": "The four functions of management form a continuing cycle.",
+      "caption": "The four functions of management form a continuing cycle."
+     }
+    }
+   ],
+   "keyFormula": "Management = getting things done through and with people to achieve organisational goals"
+  },
+  {
+   "id": "history",
+   "intro": "This topic traces management thinking from early practice through the classical, behavioural and modern schools, and the main contributors.",
+   "sections": [
+    {
+     "id": "his1",
+     "title": "Schools of management thought",
+     "body": [
+      "**In simple words:** Management ideas grew in stages: scientific management (Taylor) studied work, administrative theory (Fayol) studied the whole organisation, human relations (Mayo) studied people, and systems thinking sees everything as connected.",
+      "Management practice is ancient (Egyptian pyramids, Roman armies, the Catholic Church, African kingdoms), but systematic study began with the Industrial Revolution and the growth of factories.",
+      "Classical school: (1) Scientific management (F. W. Taylor): find the 'one best way' using time and motion study, scientifically select and train workers, pay piece-rate incentives, and separate planning from doing. Frank and Lillian Gilbreth studied motion; Henry Gantt devised the Gantt chart and task-and-bonus pay. (2) Administrative (classical) theory (Henri Fayol): the five functions (planning, organising, commanding, coordinating, controlling) and 14 principles, including division of work, authority and responsibility, discipline, unity of command, unity of direction, subordination of individual interest, remuneration, centralisation, scalar chain, order, equity, stability of tenure, initiative and esprit de corps. (3) Bureaucracy (Max Weber): a rational organisation with a clear hierarchy, written rules, specialisation, impersonality and promotion on merit.",
+      "Human relations/behavioural school: Elton Mayo and the Hawthorne studies (Western Electric) showed that social factors, attention, group norms and informal groups affect productivity (the Hawthorne effect). Followers include Maslow, McGregor, Herzberg and Likert.",
+      "Quantitative (management science) school: uses mathematics, statistics and computers for decisions (operations research, linear programming). Systems approach: the organisation is an open system of interrelated parts that interacts with its environment (inputs, process, outputs, feedback). Contingency approach: there is no one best way; the best approach depends on the situation.",
+      "Modern developments: total quality management (Deming), management by objectives (Drucker), Japanese management (Theory Z), business process re-engineering, the learning organisation and strategic management.",
+      "Evolution in Nigeria: traditional African institutions and communal organisation; colonial administration; public enterprises after independence; the influence of foreign (Western) management models, and the need to adapt them to Nigerian culture.",
+      "**Quick recap**",
+      "**Taylor:** scientific management. **Fayol:** administrative principles. **Weber:** bureaucracy.",
+      "**Mayo:** human relations (Hawthorne studies).",
+      "**Contingency:** it depends on the situation.",
+      "**Exam trap:** Match each writer to the right idea: Taylor (scientific), Fayol (administrative principles), Weber (bureaucracy), Mayo (human relations)."
+     ],
+     "keyPoints": [
+      "Fayol's functions: plan, organise, command, coordinate, control.",
+      "Systems approach: the organisation as an open system."
+     ],
+     "exercises": [
+      {
+       "prompt": "The father of scientific management is",
+       "options": [
+        "Henri Fayol",
+        "Max Weber",
+        "F. W. Taylor",
+        "Elton Mayo"
+       ],
+       "correctIndex": 2,
+       "explanation": "He developed time and motion study."
+      },
+      {
+       "prompt": "The Hawthorne studies highlighted the importance of",
+       "options": [
+        "machines only",
+        "social and human factors at work",
+        "pay only",
+        "weather"
+       ],
+       "correctIndex": 1,
+       "explanation": "Attention and groups affect output."
+      },
+      {
+       "prompt": "The contingency approach says that",
+       "options": [
+        "the best approach depends on the situation",
+        "one best way exists",
+        "management is irrelevant",
+        "only structure matters"
+       ],
+       "correctIndex": 0,
+       "explanation": "There is no universal solution."
+      }
+     ],
+     "figure": {
+      "file": "ams101-history.png",
+      "alt": "Management thought developed in stages, from scientific management to systems and contingency ideas.",
+      "caption": "Management thought developed in stages, from scientific management to systems and contingency ideas."
+     }
+    }
+   ],
+   "keyFormula": "Classical → Behavioural → Quantitative/Systems → Contingency"
+  },
+  {
+   "id": "theories",
+   "intro": "This topic covers Theory X and Theory Y, Theory Z, the contingency approach and the evidence of their use in Nigeria.",
+   "sections": [
+    {
+     "id": "the1",
+     "title": "Theory X, Theory Y and contingency",
+     "body": [
+      "**In simple words:** A theory is a tested explanation of what works. Good managers use principles as guides, not as rigid rules, because every situation is a little different.",
+      "Management theories try to explain what makes organisations effective and provide principles to guide managers.",
+      "McGregor's Theory X and Theory Y: Theory X assumes that the average person dislikes work, avoids responsibility, must be coerced, controlled and threatened with punishment, and wants security. Managers who hold it use close supervision and tight control. Theory Y assumes that work is natural, people can exercise self-direction and self-control, seek responsibility under the right conditions, and are creative; managers who hold it use participation, delegation and commitment to objectives. Neither is universally right; the appropriate style depends on people and situations.",
+      "Theory Z (Ouchi): combines Japanese and American practice: long-term employment, consensus decision-making, moderate specialisation, slow promotion, concern for the whole person, and collective responsibility.",
+      "Likert's systems: System 1 (exploitative authoritative), System 2 (benevolent authoritative), System 3 (consultative) and System 4 (participative). Blake and Mouton's Managerial Grid plots concern for production and concern for people; 9,9 is team management.",
+      "Contingency theory: no single best way; management depends on the environment, technology, size, people and tasks. Fiedler's contingency model of leadership matches leadership style with situational favourableness (leader-member relations, task structure and position power).",
+      "Management principles are guidelines, not rigid laws; they should be adapted. Evidence in Nigeria: studies show a mixture of authoritarian and paternalistic styles, strong influence of ethnicity, family and religion, centralised decision-making, personalised relationships, and the difficulty of transplanting Western techniques without adapting them to local culture, infrastructure and employee expectations.",
+      "**Quick recap**",
+      "**Theory X:** people dislike work, need control. **Theory Y:** people are capable of self-direction.",
+      "**Theory Z:** long-term employment and consensus.",
+      "**Contingency:** depends on the situation.",
+      "**Exam trap:** State the theory, its main idea, an example and one weakness for full marks."
+     ],
+     "keyPoints": [
+      "Blake and Mouton's grid: concern for production and for people.",
+      "Western models need adapting in Nigeria."
+     ],
+     "exercises": [
+      {
+       "prompt": "A manager who believes workers dislike work and must be closely controlled holds",
+       "options": [
+        "Theory X",
+        "Theory Y",
+        "Theory Z",
+        "Contingency theory"
+       ],
+       "correctIndex": 0,
+       "explanation": "McGregor's traditional assumption."
+      },
+      {
+       "prompt": "Theory Y encourages managers to",
+       "options": [
+        "delegate and allow participation",
+        "punish workers",
+        "avoid responsibility",
+        "reduce trust"
+       ],
+       "correctIndex": 0,
+       "explanation": "People can be self-directed."
+      },
+      {
+       "prompt": "The managerial grid has dimensions of",
+       "options": [
+        "price and quantity",
+        "cost and revenue",
+        "age and sex",
+        "concern for production and concern for people"
+       ],
+       "correctIndex": 3,
+       "explanation": "Blake and Mouton."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Theory X: people dislike work;  Theory Y: people can be self-directed"
+  },
+  {
+   "id": "environment",
+   "intro": "This topic covers the internal and external environment of organisations, the economic, political, legal, socio-cultural and technological factors and their effect on Nigerian business.",
+   "sections": [
+    {
+     "id": "env1",
+     "title": "External and internal environment",
+     "body": [
+      "**In simple words:** A business lives inside an environment it cannot fully control: customers, competitors, government, the economy and technology. Good managers scan the environment and adapt.",
+      "The environment of a business consists of all the forces outside and inside the organisation that affect its performance. Organisations are open systems; they must adapt to their environment to survive.",
+      "Internal environment: owners, board, management style, employees, organisational culture, resources, structure and technology.",
+      "External environment: (1) Task (micro) environment: customers, suppliers, competitors, regulators, financial institutions and labour unions; direct contact. (2) General (macro) environment: economic (inflation, interest rates, exchange rates, income, the oil economy), political and legal (government stability, policy, regulation, corruption, company law, labour law, tax), socio-cultural (population, culture, religion, attitudes, education), technological (ICT, automation, mobile money) and natural/environmental factors (climate, pollution, resources).",
+      "PEST or PESTEL analysis is a tool to scan these factors. SWOT analysis combines the internal (strengths and weaknesses) and external (opportunities and threats) view.",
+      "Nigerian context: unstable power supply and poor infrastructure raise costs; exchange rate volatility and inflation affect imports; insecurity; multiple taxes; bureaucracy and corruption; large population and market; youth population; informal sector; regulatory agencies (CAC, SEC, CBN, NAFDAC, SON). Businesses respond through strategy: environmental scanning, forecasting, flexibility, lobbying and social responsibility.",
+      "Social responsibility and ethics: businesses owe duties to employees, customers, community and the environment; examples are fair pay, safe products, community projects and honest advertising. The social contract and stakeholder views argue that business should consider all stakeholders, not only shareholders.",
+      "**Quick recap**",
+      "**Internal:** owners, management, employees, culture, resources.",
+      "**External:** task (customers, suppliers, competitors) and general (PEST).",
+      "**SWOT:** strengths, weaknesses, opportunities, threats.",
+      "**Exam trap:** Separate the internal environment (staff, culture) from the external environment (customers, government)."
+     ],
+     "keyPoints": [
+      "Organisations are open systems.",
+      "Nigerian firms face power, exchange-rate and security challenges."
+     ],
+     "exercises": [
+      {
+       "prompt": "Customers, suppliers and competitors form the",
+       "options": [
+        "macro environment",
+        "task (micro) environment",
+        "internal environment",
+        "natural environment"
+       ],
+       "correctIndex": 1,
+       "explanation": "Direct contact with the firm."
+      },
+      {
+       "prompt": "A change in company tax law belongs to the",
+       "options": [
+        "political and legal environment",
+        "technological environment",
+        "socio-cultural environment",
+        "internal environment"
+       ],
+       "correctIndex": 0,
+       "explanation": "Government regulation."
+      },
+      {
+       "prompt": "Weaknesses in SWOT are",
+       "options": [
+        "external factors",
+        "economic factors only",
+        "political factors only",
+        "internal factors"
+       ],
+       "correctIndex": 3,
+       "explanation": "They exist within the firm."
+      }
+     ],
+     "figure": {
+      "file": "ams101-environment.png",
+      "alt": "An organisation is shaped by its internal, task and general external environments.",
+      "caption": "An organisation is shaped by its internal, task and general external environments."
+     }
+    }
+   ],
+   "keyFormula": "PEST analysis: political, economic, socio-cultural, technological (plus legal and environmental)"
+  },
+  {
+   "id": "workorg",
+   "intro": "This topic covers features of Nigerian work organisations, the influence of culture, the public and private sectors, and the challenges of management in Nigeria.",
+   "sections": [
+    {
+     "id": "wor1",
+     "title": "Features and problems of Nigerian work organisations",
+     "body": [
+      "**In simple words:** Nigerian organisations are shaped by our culture: respect for elders, family and community ties, and the way authority is used. Good managers understand these and still run the business fairly.",
+      "A work organisation is a group of people with common goals, structure and a division of labour. Types in Nigeria: public (federal, state and local government, parastatals and state-owned enterprises), private (sole proprietorships, partnerships, limited companies, multinationals) and non-profit (NGOs, religious and community bodies).",
+      "Features of the Nigerian work organisation: a hierarchical structure with respect for age and seniority; a tendency towards centralised decision-making; the importance of personal relationships, family and ethnic ties (nepotism and 'godfatherism' are criticised); a strong role of religion; collectivist orientation; the importance of status and titles; and the informal sector, which employs a large share of workers.",
+      "Influence of culture: Hofstede's dimensions (power distance, individualism vs collectivism, masculinity, uncertainty avoidance) help explain behaviour. Nigerians are often described as high in power distance and collectivist. The colonial heritage of the civil service, the influence of foreign multinationals and the indigenous business traditions (for example Igbo apprenticeship, Yoruba trading networks, Hausa trading networks) shape management practice.",
+      "Problems of work organisations: corruption and poor accountability; poor infrastructure (power, transport); low productivity; weak reward and motivation; poor maintenance culture; political interference in public enterprises; inadequate training; conflict between traditional and modern values; ghost workers; lateness and absenteeism.",
+      "Improving performance: merit-based recruitment and promotion, training and development, performance-related pay, sound corporate governance, ethical leadership, adapting foreign techniques to local conditions, and investing in infrastructure.",
+      "**Quick recap**",
+      "**Types:** public, private, non-profit.",
+      "**Features:** hierarchy, respect for seniority, personal ties, collectivism.",
+      "**Problems:** corruption, poor infrastructure, low productivity, political interference.",
+      "**Exam trap:** Give Nigerian examples, and mention both strengths (community spirit) and weaknesses (favouritism) where asked."
+     ],
+     "keyPoints": [
+      "Hofstede's dimensions explain cultural differences.",
+      "Merit-based promotion and training improve performance."
+     ],
+     "exercises": [
+      {
+       "prompt": "A society in which people accept unequal power easily is",
+       "options": [
+        "low in power distance",
+        "individualist",
+        "feminine",
+        "high in power distance"
+       ],
+       "correctIndex": 3,
+       "explanation": "Hofstede dimension."
+      },
+      {
+       "prompt": "Ghost workers are",
+       "options": [
+        "night-shift workers",
+        "contract staff",
+        "new recruits",
+        "non-existent employees on the payroll"
+       ],
+       "correctIndex": 3,
+       "explanation": "A payroll fraud problem."
+      },
+      {
+       "prompt": "Promotion based on ability rather than connections is",
+       "options": [
+        "nepotism",
+        "favouritism",
+        "merit-based promotion",
+        "seniority only"
+       ],
+       "correctIndex": 2,
+       "explanation": "It improves performance."
+      }
+     ],
+     "figure": {
+      "file": "ams101-workorg.png",
+      "alt": "A functional organisation chart shows who reports to whom.",
+      "caption": "A functional organisation chart shows who reports to whom."
+     }
+    }
+   ],
+   "keyFormula": "Organisations operate within a culture: values, beliefs and norms shape behaviour"
+  },
+  {
+   "id": "vision",
+   "intro": "This topic explains vision and mission statements, their components, how they differ, and their role in strategy and organisational culture.",
+   "sections": [
+    {
+     "id": "vis1",
+     "title": "Vision, mission and objectives",
+     "body": [
+      "**In simple words:** A vision says where the organisation wants to be in the future. A mission says why it exists and what it does today. Think of a school: vision is to be the best in the state; mission is to educate students.",
+      "A vision statement describes the future the organisation wants to create: its long-term aspiration. It is inspiring, concise, ambitious and forward-looking, for example 'to be the leading bank in Africa'. It answers 'Where do we want to go?'.",
+      "A mission statement states the organisation's purpose, what it does, for whom and how, and its values. It is shorter term, practical and guides daily decisions. It answers 'Why do we exist and what do we do?'. Typical components: customers, products or services, markets, technology, concern for survival, growth and profit, philosophy and values, self-concept (distinctive competence), concern for public image and concern for employees.",
+      "Vision versus mission: vision is the destination; mission is the road and reason for the journey. Objectives are specific targets that translate the mission into measurable results; goals are broader; strategies are the means.",
+      "Importance: gives direction and focus; motivates employees; aids consistent decision-making; helps allocate resources; communicates identity to stakeholders; basis for planning and evaluating performance.",
+      "Characteristics of good statements: clear and simple, realistic and achievable, specific enough to guide, inspiring, unique, current and widely communicated. Common faults: vague or generic wording, too long, unrealistic, not known by staff, not reflected in practice.",
+      "Formulating: involve top management and staff, scan the environment, identify stakeholders, draft, test against the core values, communicate and review periodically.",
+      "**Quick recap**",
+      "**Vision:** the desired future. **Mission:** purpose and activities.",
+      "**Objectives:** specific, measurable targets.",
+      "A good statement is **clear, realistic and inspiring**.",
+      "**Exam trap:** Vision is the future picture; mission is the present purpose. Students often reverse them."
+     ],
+     "keyPoints": [
+      "Mission components include customers, products, markets and values.",
+      "Statements should be reviewed periodically."
+     ],
+     "exercises": [
+      {
+       "prompt": "'To be the leading bank in Africa' is a",
+       "options": [
+        "vision statement",
+        "mission statement",
+        "budget",
+        "rule"
+       ],
+       "correctIndex": 0,
+       "explanation": "It describes the future."
+      },
+      {
+       "prompt": "A statement of why the organisation exists and what it does is a",
+       "options": [
+        "vision statement",
+        "objective",
+        "policy",
+        "mission statement"
+       ],
+       "correctIndex": 3,
+       "explanation": "It defines purpose."
+      },
+      {
+       "prompt": "A mission statement helps an organisation by",
+       "options": [
+        "hiding goals",
+        "adding confusion",
+        "guiding decisions and giving direction",
+        "reducing focus"
+       ],
+       "correctIndex": 2,
+       "explanation": "It gives a reference point."
+      }
+     ],
+     "figure": {
+      "file": "ams101-vision.png",
+      "alt": "Vision, mission, goals, objectives and plans become more specific at each level.",
+      "caption": "Vision, mission, goals, objectives and plans become more specific at each level."
+     }
+    }
+   ],
+   "keyFormula": "Vision = where we want to be;  Mission = why we exist and what we do"
+  },
+  {
+   "id": "planning",
+   "intro": "This topic covers the meaning, importance, types and process of planning, the problems of planning, and planning tools such as objectives, policies, procedures, rules and management by objectives.",
+   "sections": [
+    {
+     "id": "pla1",
+     "title": "Types and process of planning",
+     "body": [
+      "**In simple words:** Planning is deciding in advance what to do, how and when. Without a plan a manager is driving without a map. Plans can be long-term (strategic) or short-term (operational).",
+      "Planning is the process of deciding in advance what is to be done, how, when and by whom. It bridges where we are and where we want to be, and is the first management function, because organising, directing and controlling depend on it.",
+      "Importance: gives direction; reduces uncertainty; reduces waste and overlapping; sets standards for control; encourages coordination and teamwork; improves decisions; helps use resources efficiently; prepares for change; and improves competitiveness.",
+      "Types: by time: long-term (strategic, 5+ years), medium-term and short-term (operational, a year or less); by level: strategic (top management), tactical (middle), operational (first line); by use: single-use (programmes, projects, budgets) and standing plans (policies, procedures, rules, methods). Contingency plans prepare for unexpected events.",
+      "Planning elements: objectives (end results), strategies (general programme of action), policies (general guides for decisions), procedures (step-by-step sequence), rules (specific required actions), programmes, and budgets.",
+      "Planning process: (1) be aware of opportunities and collect information (environmental scan, SWOT); (2) set objectives; (3) establish planning premises (assumptions and forecasts); (4) identify alternatives; (5) evaluate alternatives; (6) select the best; (7) formulate supporting plans; (8) implement; (9) monitor and revise.",
+      "Management by objectives (MBO): superiors and subordinates jointly set objectives, define responsibilities, use the objectives as standards for evaluation, and review progress. Good objectives are SMART: specific, measurable, achievable, realistic and time-bound.",
+      "Problems of planning: inaccurate data and forecasts; rapid environmental change; cost and time; resistance to change; inflexibility; lack of skills; lack of commitment; political instability and policy changes; poor implementation and the gap between plans and action. In Nigeria, planning is also hampered by weak statistics and unpredictable policy.",
+      "**Quick recap**",
+      "**Planning** = deciding in advance what, how, when and who.",
+      "**Strategic / tactical / operational** plans.",
+      "**SMART objectives.**",
+      "**Exam trap:** Strategic plans are top management and long-term; operational plans are lower management and short-term."
+     ],
+     "keyPoints": [
+      "Policies guide decisions; procedures give steps; rules are specific.",
+      "MBO: joint goal setting."
+     ],
+     "exercises": [
+      {
+       "prompt": "Plans covering a period of five years or more are",
+       "options": [
+        "long-term (strategic)",
+        "short-term",
+        "operational",
+        "contingency"
+       ],
+       "correctIndex": 0,
+       "explanation": "They set broad direction."
+      },
+      {
+       "prompt": "A step-by-step sequence for doing a task is a",
+       "options": [
+        "policy",
+        "rule",
+        "strategy",
+        "procedure"
+       ],
+       "correctIndex": 3,
+       "explanation": "It specifies the order of steps."
+      },
+      {
+       "prompt": "SMART stands for",
+       "options": [
+        "simple, moral, active, ready, true",
+        "strong, modern, able, rich, trained",
+        "specific, measurable, achievable, realistic, time-bound",
+        "sales, market, asset, risk, tax"
+       ],
+       "correctIndex": 2,
+       "explanation": "Criteria for objectives."
+      }
+     ],
+     "figure": {
+      "file": "ams101-planning.png",
+      "alt": "The planning process runs from objectives to monitoring, with feedback to revise the plan.",
+      "caption": "The planning process runs from objectives to monitoring, with feedback to revise the plan."
+     }
+    }
+   ],
+   "keyFormula": "Planning = deciding in advance what to do, how to do it, when and who will do it"
+  },
+  {
+   "id": "decision",
+   "intro": "This topic covers the decision-making process, types of decision, the rational, bounded rationality and behavioural models, and group decision techniques.",
+   "sections": [
+    {
+     "id": "dec1",
+     "title": "Process and models of decision-making",
+     "body": [
+      "**In simple words:** A decision is a choice between options. The rational way: find the problem, list options, compare them, choose, act and check. In real life managers are often rushed and use judgment.",
+      "A decision is a choice among alternatives. Decision-making is the process of identifying a problem or opportunity, generating alternatives, and selecting the best. It is central to every management function.",
+      "Types: programmed decisions (routine, repetitive, handled by rules and procedures) vs non-programmed decisions (new, complex, unstructured, need judgement); strategic, tactical and operational decisions; decisions under certainty, risk (probabilities known) and uncertainty (probabilities unknown); individual and group decisions.",
+      "Rational decision-making process: (1) recognise and define the problem; (2) identify decision criteria; (3) develop alternatives; (4) analyse and evaluate alternatives; (5) select the best; (6) implement; (7) monitor and evaluate results (feedback).",
+      "Theories/models: (1) Classical (rational-economic) model: the decision maker has complete information, lists all alternatives and selects the optimum ('economic man'). (2) Administrative model (Herbert Simon): bounded rationality; people have limited information and ability, so they satisfice, selecting the first satisfactory alternative rather than the best. (3) Behavioural model: decisions are influenced by psychology, emotions, power and coalitions. (4) Incremental ('muddling through', Lindblom): small changes to existing policy. (5) Garbage can model: decisions emerge from a mix of problems, solutions, participants and choice opportunities. (6) Intuitive decision-making, based on experience.",
+      "Group decision-making: advantages (more information, creativity, acceptance and commitment); disadvantages (slower, costly, groupthink, domination by a few, compromise). Techniques: brainstorming, nominal group technique, the Delphi technique, devil's advocate and consensus.",
+      "Decision aids: decision trees, payoff matrices, cost-benefit analysis, expected value, linear programming, and simulation. Barriers to good decisions: time pressure, lack of information, bias, fear of risk, and organisational politics.",
+      "**Quick recap**",
+      "**Rational process:** define → alternatives → evaluate → select → implement → monitor.",
+      "**Bounded rationality (Simon):** satisfice.",
+      "**Programmed** (routine) vs **non-programmed** (new) decisions.",
+      "**Exam trap:** Programmed decisions are routine and non-programmed decisions are new and unusual. Do not mix them up."
+     ],
+     "keyPoints": [
+      "Groupthink is a danger of group decisions.",
+      "Brainstorming generates ideas; Delphi uses expert rounds."
+     ],
+     "exercises": [
+      {
+       "prompt": "Choosing the first satisfactory alternative is",
+       "options": [
+        "maximising",
+        "optimising",
+        "delegating",
+        "satisficing"
+       ],
+       "correctIndex": 3,
+       "explanation": "Simon's term."
+      },
+      {
+       "prompt": "A routine, repetitive decision is",
+       "options": [
+        "non-programmed",
+        "strategic only",
+        "programmed",
+        "intuitive only"
+       ],
+       "correctIndex": 2,
+       "explanation": "Rules and procedures cover it."
+      },
+      {
+       "prompt": "The danger of conformity pressure in a group is",
+       "options": [
+        "brainstorming",
+        "groupthink",
+        "delegation",
+        "negotiation"
+       ],
+       "correctIndex": 1,
+       "explanation": "Members suppress dissent."
+      }
+     ],
+     "figure": {
+      "file": "ams101-decision.png",
+      "alt": "The rational decision-making process has seven steps.",
+      "caption": "The rational decision-making process has seven steps."
+     }
+    }
+   ],
+   "keyFormula": "Rational process: identify problem → develop alternatives → evaluate → choose → implement → follow up"
+  },
+  {
+   "id": "organizing",
+   "intro": "This topic covers the organising process, principles and structures of organisation, departmentation, span of control, line and staff authority, and centralisation.",
+   "sections": [
+    {
+     "id": "org1",
+     "title": "Structures, span and authority",
+     "body": [
+      "**In simple words:** Organising arranges people and resources to achieve the plan: who does what and who reports to whom. Span of control is the number of people one manager supervises.",
+      "Organising is the process of arranging tasks, authority and resources so that people work together to achieve objectives. It involves dividing work (division of labour), grouping activities (departmentation), assigning authority and responsibility, and coordinating.",
+      "Principles: division of work and specialisation; unity of command; unity of direction; scalar chain; span of control; authority matched with responsibility; delegation; balance; flexibility; and clear objectives.",
+      "Organisation structures: (1) Line organisation: a direct vertical chain of command; simple and clear but depends on one-person ability. (2) Line and staff: line managers have authority to decide and direct; staff specialists advise and support (for example legal, HR, research). (3) Functional structure: groups by function (production, marketing, finance). (4) Divisional structure: by product, geography or customer. (5) Matrix: dual reporting to a functional manager and a project manager. (6) Committees and project teams.",
+      "Departmentation bases: function, product, territory, customer and process.",
+      "Authority is the right to give orders and make decisions. Responsibility is the obligation to perform assigned duties. Accountability is being answerable for results. Power is the ability to influence. Line authority flows down the chain; staff authority is advisory; functional authority is the right of a specialist to command in their specialty.",
+      "Span of control: a narrow span yields a tall structure with close supervision but more levels; a wide span yields a flat structure with faster communication but less supervision. The right span depends on task complexity, ability, similarity of work and technology. Graicunas showed the number of relationships grows rapidly with subordinates.",
+      "Centralisation concentrates decision-making at the top; decentralisation spreads authority to lower levels. Formal organisations have a deliberate structure; the informal organisation arises from social relationships and can help or hinder.",
+      "**Quick recap**",
+      "**Line:** direct chain. **Staff:** advisory.",
+      "**Narrow span → tall structure; wide span → flat.**",
+      "**Authority ↔ responsibility ↔ accountability.**",
+      "**Exam trap:** A narrow span gives a tall structure; a wide span gives a flat structure."
+     ],
+     "keyPoints": [
+      "Matrix structure = dual reporting.",
+      "Decentralisation spreads decision-making."
+     ],
+     "exercises": [
+      {
+       "prompt": "Specialists who advise line managers have",
+       "options": [
+        "line authority",
+        "staff authority",
+        "functional authority only",
+        "no authority"
+       ],
+       "correctIndex": 1,
+       "explanation": "They advise and support."
+      },
+      {
+       "prompt": "A narrow span of control produces",
+       "options": [
+        "a flat structure",
+        "a tall structure",
+        "a matrix",
+        "no structure"
+       ],
+       "correctIndex": 1,
+       "explanation": "More levels are needed."
+      },
+      {
+       "prompt": "Being answerable for results is",
+       "options": [
+        "accountability",
+        "authority",
+        "power",
+        "delegation"
+       ],
+       "correctIndex": 0,
+       "explanation": "It cannot be delegated away."
+      }
+     ],
+     "figure": {
+      "file": "ams101-organizing.png",
+      "alt": "Tall structures have many levels and narrow spans",
+      "caption": "Tall structures have many levels and narrow spans; flat ones have few levels and wide spans."
+     }
+    }
+   ],
+   "keyFormula": "Span of control = number of subordinates reporting directly to one manager"
+  },
+  {
+   "id": "delegation",
+   "intro": "This topic covers what delegation is, why managers delegate, the process, barriers and ways to delegate effectively.",
+   "sections": [
+    {
+     "id": "del1",
+     "title": "Delegation and its barriers",
+     "body": [
+      "**In simple words:** Delegation means passing work and the power to do it to someone else, for example a principal asking a vice-principal to run exams. You give responsibility and authority, but you stay accountable.",
+      "Delegation is the process by which a manager assigns part of their work, together with the authority to carry it out, to a subordinate, while remaining accountable for results. The three elements are: assigning responsibility (duty to perform), granting authority (right to act), and creating accountability (obligation to report back). Responsibility and authority may be delegated; ultimate accountability is not.",
+      "Why delegate: frees managers for higher-level work; develops subordinates' skills; speeds decisions; improves motivation and morale; uses specialists' knowledge; prepares successors; and is necessary because no manager can do everything.",
+      "Process: determine the task and expected results; choose a suitable person; explain the task and objectives; grant the necessary authority and resources; agree on standards and deadlines; establish feedback and control; review and recognise results.",
+      "Barriers: on the manager's side — fear of losing power or being exposed, lack of trust, perfectionism ('I can do it better'), fear of mistakes, poor ability to direct; on the subordinate's side — fear of failure or criticism, lack of confidence or competence, overload, lack of incentives; organisational barriers — poor culture, unclear roles, authority not matched with responsibility.",
+      "Types: general or specific, written or oral, formal or informal, and temporary or permanent. Delegation differs from decentralisation: delegation is between individuals; decentralisation is an organisation-wide policy of dispersing authority.",
+      "Principles: delegate results, not methods; match authority to responsibility; maintain open communication; keep control through feedback; delegate to the lowest competent level; accept that mistakes will occur and teach from them; don't delegate core duties such as setting objectives, discipline and motivation of direct reports, or crises affecting the whole organisation.",
+      "**Quick recap**",
+      "**Delegation:** assign duty + authority; **accountability stays.**",
+      "**Benefits:** frees time, develops staff, speeds decisions.",
+      "**Barriers:** fear of losing power, lack of trust, perfectionism.",
+      "**Exam trap:** You can delegate authority and responsibility but not ultimate accountability."
+     ],
+     "keyPoints": [
+      "Delegate results, not methods.",
+      "Delegation ≠ decentralisation."
+     ],
+     "exercises": [
+      {
+       "prompt": "In delegation, the manager retains",
+       "options": [
+        "ultimate accountability",
+        "authority only",
+        "no duty",
+        "nothing"
+       ],
+       "correctIndex": 0,
+       "explanation": "Accountability cannot be passed on fully."
+      },
+      {
+       "prompt": "A manager who refuses to delegate because 'I can do it better' shows",
+       "options": [
+        "trust",
+        "decentralisation",
+        "empowerment",
+        "perfectionism"
+       ],
+       "correctIndex": 3,
+       "explanation": "A common barrier."
+      },
+      {
+       "prompt": "An organisation-wide policy of dispersing authority is",
+       "options": [
+        "delegation",
+        "centralisation",
+        "accountability",
+        "decentralisation"
+       ],
+       "correctIndex": 3,
+       "explanation": "Delegation is individual."
+      }
+     ],
+     "figure": {
+      "file": "ams101-delegation.png",
+      "alt": "Responsibility, authority and accountability must be delegated together.",
+      "caption": "Responsibility, authority and accountability must be delegated together."
+     }
+    }
+   ],
+   "keyFormula": "Delegation = assigning authority and responsibility to subordinates while retaining accountability"
+  },
+  {
+   "id": "communication",
+   "intro": "This topic covers the communication process, channels and networks, barriers to communication and ways to improve it.",
+   "sections": [
+    {
+     "id": "com1",
+     "title": "Process, types and barriers",
+     "body": [
+      "**In simple words:** Communication is passing a message so it is understood. It needs a sender, a message, a channel and a receiver, plus feedback. Barriers like noise, language and bad attitudes block it.",
+      "Communication is the transfer and understanding of information between people. It is essential for planning, directing, coordinating and controlling. Effective communication means the receiver understands the message as the sender intended.",
+      "Process: sender (source) has an idea; encodes it into a message; transmits it through a channel (medium); the receiver decodes it and gives feedback; noise (interference) can distort the message at any stage.",
+      "Types: verbal (oral and written) and non-verbal (body language, gestures, tone, dress). Formal communication follows the organisation chart: downward (instructions, policies), upward (reports, suggestions), horizontal/lateral (between peers). Informal communication (the grapevine) spreads quickly and is partly inaccurate but can carry useful information.",
+      "Channels and media: face-to-face, telephone, email, memo, letters, reports, notice boards, meetings, social media, mobile messages. Rich media (face-to-face) suit complex or sensitive issues; lean media (memos) suit routine data.",
+      "Networks: chain, wheel, Y, circle and all-channel (star). The all-channel network is best for complex problems and satisfaction but slow; the wheel is fast for simple tasks.",
+      "Barriers: physical (noise, distance), semantic (jargon, ambiguity, language differences), psychological (bias, emotion, attitude, status differences, poor listening), organisational (long chains, rigid structure, information overload), technological failures, and cultural barriers, such as respect for seniority that discourages upward feedback.",
+      "Improving: use simple clear language; know the audience; seek feedback; listen actively; choose the right channel; use multiple channels for important messages; be consistent; reduce the number of levels; follow up; and build trust. The seven Cs of communication: clear, concise, concrete, correct, coherent, complete, courteous.",
+      "**Quick recap**",
+      "**Process:** sender → encode → channel → decode → feedback.",
+      "**Formal:** downward, upward, horizontal. **Informal:** grapevine.",
+      "**Barriers:** noise, jargon, bias, status, overload.",
+      "**Exam trap:** Communication is complete only when the receiver understands; simply sending the message is not enough."
+     ],
+     "keyPoints": [
+      "Feedback completes the loop.",
+      "Rich media for complex issues."
+     ],
+     "exercises": [
+      {
+       "prompt": "Interpreting a message is",
+       "options": [
+        "decoding",
+        "encoding",
+        "feedback",
+        "noise"
+       ],
+       "correctIndex": 0,
+       "explanation": "The receiver translates it."
+      },
+      {
+       "prompt": "Jargon is a",
+       "options": [
+        "semantic barrier",
+        "physical barrier",
+        "organisational barrier",
+        "technological barrier"
+       ],
+       "correctIndex": 0,
+       "explanation": "Words are not understood."
+      },
+      {
+       "prompt": "Instructions passed from manager to subordinates are",
+       "options": [
+        "upward communication",
+        "horizontal communication",
+        "grapevine",
+        "downward communication"
+       ],
+       "correctIndex": 3,
+       "explanation": "Top-down flow."
+      }
+     ],
+     "figure": {
+      "file": "ams101-communication.png",
+      "alt": "Communication is complete only when feedback confirms the message was understood.",
+      "caption": "Communication is complete only when feedback confirms the message was understood."
+     }
+    }
+   ],
+   "keyFormula": "Sender → message (encoding) → channel → receiver (decoding) → feedback"
+  },
+  {
+   "id": "conflict",
+   "intro": "This topic covers the nature, causes, types and effects of conflict in organisations and the strategies for managing it.",
+   "sections": [
+    {
+     "id": "con1",
+     "title": "Causes and resolution of conflict",
+     "body": [
+      "**In simple words:** Conflict is a clash of interests or views. It is not always bad; it can produce new ideas. Managers can avoid, accommodate, compete, compromise or collaborate, depending on the case.",
+      "Conflict is a process in which one party perceives that another has frustrated, or is about to frustrate, its interests. It can occur in organisations between individuals, groups and departments.",
+      "Views of conflict: traditional (conflict is bad and should be avoided), human relations (conflict is natural and inevitable), and the interactionist view (some conflict is necessary to keep a group viable, self-critical and creative). Functional conflict supports goals and improves performance; dysfunctional conflict hinders performance.",
+      "Types: intrapersonal (within an individual: role conflict, goal conflict), interpersonal, intragroup, intergroup, and interorganisational. Also: task conflict, relationship conflict and process conflict.",
+      "Causes: limited resources; differences in goals (for example production vs marketing); interdependence of tasks; communication problems; differences in values, perceptions and personalities; unclear authority or responsibility; competition for promotion; organisational change; poor leadership; cultural, ethnic and religious differences.",
+      "Effects: negative — stress, lower morale, absenteeism, reduced productivity, hostility; positive — new ideas, stronger solutions, clarification of issues, team cohesion in the face of an external competitor.",
+      "Conflict process (Pondy): latent conflict, perceived, felt, manifest and aftermath.",
+      "Management strategies: (Thomas and Kilmann) competing (win-lose, for urgent decisions), collaborating (win-win, problem solving), compromising (split the difference), avoiding (withdraw), accommodating (yield to the other). Other methods: superordinate goals, negotiation, mediation and arbitration, restructuring, rotation of staff, clarifying roles, increasing resources, improving communication and a fair grievance procedure. Mediation uses a neutral third party who helps but does not impose a decision; arbitration gives a binding decision by a third party. Collective bargaining and industrial relations involve management and unions.",
+      "**Quick recap**",
+      "**Causes:** limited resources, differing goals, communication problems, unclear roles.",
+      "**Modes:** competing, collaborating, compromising, avoiding, accommodating.",
+      "**Mediation** helps; **arbitration** imposes a decision.",
+      "**Exam trap:** Collaboration (win-win) is not always best: in an emergency a competing style may be right."
+     ],
+     "keyPoints": [
+      "Some conflict is functional.",
+      "Superordinate goals unite parties."
+     ],
+     "exercises": [
+      {
+       "prompt": "A win-win approach to conflict is",
+       "options": [
+        "competing",
+        "avoiding",
+        "accommodating",
+        "collaborating"
+       ],
+       "correctIndex": 3,
+       "explanation": "Both sides' interests are met."
+      },
+      {
+       "prompt": "A neutral third party who imposes a binding decision is",
+       "options": [
+        "a mediator",
+        "a supervisor",
+        "an arbitrator",
+        "a negotiator"
+       ],
+       "correctIndex": 2,
+       "explanation": "The decision is binding."
+      },
+      {
+       "prompt": "Conflict that helps performance is",
+       "options": [
+        "dysfunctional conflict",
+        "latent only",
+        "functional conflict",
+        "personal only"
+       ],
+       "correctIndex": 2,
+       "explanation": "It improves decisions."
+      }
+     ],
+     "figure": {
+      "file": "ams101-conflict.png",
+      "alt": "The five conflict-handling styles depend on concern for self and concern for others.",
+      "caption": "The five conflict-handling styles depend on concern for self and concern for others."
+     }
+    }
+   ],
+   "keyFormula": "Conflict modes (Thomas-Kilmann): competing, collaborating, compromising, avoiding, accommodating"
+  },
+  {
+   "id": "leadership",
+   "intro": "This topic covers the nature of leadership, theories of leadership (trait, behavioural, contingency and modern), leadership styles and the sources of power.",
+   "sections": [
+    {
+     "id": "lea1",
+     "title": "Leadership theories and styles",
+     "body": [
+      "**In simple words:** A leader influences people to work toward a goal. Styles include autocratic (leader decides), democratic (group shares) and laissez-faire (leader steps back). The best style depends on the situation.",
+      "Leadership is the process of influencing others to work willingly toward the achievement of organisational goals. A leader need not be a manager; a manager is appointed with formal authority, while a leader may emerge informally. Effective managers also lead.",
+      "Sources of power (French and Raven): legitimate (position), reward, coercive, expert and referent (personal admiration).",
+      "Theories: (1) Trait theories: leaders have distinctive qualities (intelligence, self-confidence, integrity, drive, communication); 'great man' theory. (2) Behavioural theories: Ohio State studies (initiating structure and consideration), Michigan studies (job-centred and employee-centred), Blake and Mouton's Managerial Grid. (3) Contingency/situational theories: Fiedler's contingency model (task-oriented vs relationship-oriented leaders; situation favourability from leader-member relations, task structure and position power), Hersey and Blanchard's situational leadership (style depends on follower maturity: telling, selling, participating, delegating), House's path-goal theory (leader clears the path to goals: directive, supportive, participative, achievement-oriented), and Vroom-Yetton decision model. (4) Modern: transformational leadership (inspires change through vision, charisma and intellectual stimulation) vs transactional leadership (exchange of rewards for performance); servant leadership; ethical leadership.",
+      "Styles (Lewin): autocratic (leader decides alone), democratic (participative, group shares decisions) and laissez-faire (free rein). Autocratic is fast but can demotivate; democratic increases commitment but is slower; laissez-faire suits highly skilled, motivated staff.",
+      "Tannenbaum and Schmidt's continuum: from boss-centred to subordinate-centred leadership.",
+      "Leadership in Nigeria: paternalistic and authoritarian traditions; the role of patronage; the need for ethical, accountable and transformational leaders.",
+      "Qualities: vision, integrity, courage, emotional intelligence, decisiveness, communication, ability to inspire and build teams.",
+      "**Quick recap**",
+      "**Styles:** autocratic, democratic, laissez-faire.",
+      "**Fiedler:** match style to situation; **Hersey-Blanchard:** follower maturity.",
+      "**Transformational:** vision and inspiration; **transactional:** reward for performance.",
+      "**Exam trap:** A manager is not automatically a leader. Leadership is influence, while management is the formal role."
+     ],
+     "keyPoints": [
+      "Power bases: legitimate, reward, coercive, expert, referent.",
+      "Trait theory looks at personal qualities."
+     ],
+     "exercises": [
+      {
+       "prompt": "A leader who makes decisions alone is",
+       "options": [
+        "democratic",
+        "laissez-faire",
+        "autocratic",
+        "transformational"
+       ],
+       "correctIndex": 2,
+       "explanation": "Lewin's style."
+      },
+      {
+       "prompt": "Power from being admired by others is",
+       "options": [
+        "coercive power",
+        "referent power",
+        "legitimate power",
+        "expert power"
+       ],
+       "correctIndex": 1,
+       "explanation": "Personal appeal."
+      },
+      {
+       "prompt": "A leader who inspires change through vision is",
+       "options": [
+        "transformational",
+        "transactional",
+        "autocratic",
+        "laissez-faire"
+       ],
+       "correctIndex": 0,
+       "explanation": "Motivates beyond self-interest."
+      }
+     ],
+     "figure": {
+      "file": "ams101-leadership.png",
+      "alt": "The Managerial Grid rates leaders on concern for production and concern for people.",
+      "caption": "The Managerial Grid rates leaders on concern for production and concern for people."
+     }
+    }
+   ],
+   "keyFormula": "Leadership = influencing people to work willingly toward group goals"
+  },
+  {
+   "id": "motivation",
+   "intro": "This topic covers the meaning of motivation and the content and process theories of motivation, and the practical ways of motivating employees.",
+   "sections": [
+    {
+     "id": "mot1",
+     "title": "Content and process theories",
+     "body": [
+      "**In simple words:** Motivation is the reason a person works hard. Maslow says we climb needs from food to safety to belonging to respect to self-fulfilment. Herzberg says pay only prevents anger; achievement and recognition truly motivate.",
+      "Motivation is the inner drive that makes people act in a certain way to satisfy needs and achieve goals. It is the willingness to exert high effort toward organisational goals. Performance = ability × motivation. Motivation differs from satisfaction (feeling about the job) and morale.",
+      "Content theories: (1) Maslow's hierarchy of needs: physiological, safety, social (belonging), esteem and self-actualisation; a satisfied need no longer motivates; move up the hierarchy. (2) Alderfer's ERG theory: existence, relatedness and growth. (3) Herzberg's two-factor theory: hygiene factors (salary, working conditions, company policy, supervision, job security) prevent dissatisfaction but do not motivate; motivators (achievement, recognition, responsibility, the work itself, advancement, growth) create satisfaction and motivation. (4) McClelland's needs theory: need for achievement, power and affiliation. (5) McGregor's Theory X and Y.",
+      "Process theories: (1) Vroom's expectancy theory: motivation = expectancy (effort leads to performance) × instrumentality (performance leads to reward) × valence (value of the reward). (2) Adams' equity theory: people compare their input-outcome ratio with others; perceived inequity reduces motivation. (3) Locke's goal-setting theory: specific and difficult goals with feedback raise performance. (4) Skinner's reinforcement theory: behaviour followed by positive consequences is repeated.",
+      "Practice: fair pay and benefits; job enrichment (adding responsibility and variety; vertical loading); job enlargement (adding similar tasks; horizontal); job rotation; participation; recognition and praise; promotion and career development; good working conditions; MBO; performance-related pay and bonuses; training; and fair treatment. Money motivates but is not the only motivator.",
+      "Motivation in Nigeria: low pay, delayed salaries, poor working conditions and lack of recognition reduce motivation in many organisations; basic needs often dominate, so pay and job security are important, though achievement and recognition matter too.",
+      "**Quick recap**",
+      "**Maslow:** physiological → safety → social → esteem → self-actualisation.",
+      "**Herzberg:** hygiene factors vs motivators.",
+      "**Vroom:** motivation = expectancy × instrumentality × valence.",
+      "**Exam trap:** Herzberg's hygiene factors prevent dissatisfaction but do not motivate. Only motivators do."
+     ],
+     "keyPoints": [
+      "Adams' equity theory: fairness of input-output ratio.",
+      "Job enrichment adds responsibility."
+     ],
+     "exercises": [
+      {
+       "prompt": "The highest need in Maslow's hierarchy is",
+       "options": [
+        "safety",
+        "self-actualisation",
+        "esteem",
+        "social"
+       ],
+       "correctIndex": 1,
+       "explanation": "Reaching one's full potential."
+      },
+      {
+       "prompt": "Salary and working conditions are, in Herzberg's theory,",
+       "options": [
+        "hygiene factors",
+        "motivators",
+        "valences",
+        "instrumentalities"
+       ],
+       "correctIndex": 0,
+       "explanation": "They prevent dissatisfaction."
+      },
+      {
+       "prompt": "Adding responsibility and variety to a job is",
+       "options": [
+        "job enlargement",
+        "job rotation",
+        "job evaluation",
+        "job enrichment"
+       ],
+       "correctIndex": 3,
+       "explanation": "Vertical loading."
+      }
+     ],
+     "figure": {
+      "file": "ams101-motivation.png",
+      "alt": "Maslow",
+      "caption": "Maslow: people move up the hierarchy as lower needs are met."
+     }
+    }
+   ],
+   "keyFormula": "Motivation = willingness to exert high effort to reach goals, conditioned by need satisfaction"
+  },
+  {
+   "id": "budgeting",
+   "intro": "This topic covers the meaning and purposes of budgets, types of budget, the budgeting process, and budgeting methods such as incremental, zero-based and flexible budgets.",
+   "sections": [
+    {
+     "id": "bud1",
+     "title": "Types and process of budgeting",
+     "body": [
+      "**In simple words:** A budget is a plan in numbers. It shows expected income and spending and lets managers compare what happened with what was planned. It is like a household budget for a month.",
+      "A budget is a quantitative plan, expressed in money or other units, for a future period. Budgeting is the process of preparing budgets. It links planning and control: the budget is the plan, and comparing actual performance with it is control.",
+      "Purposes: planning; coordination of departments; communication of targets; motivation (when participation is used); control (variance analysis); authorisation of spending; performance evaluation; resource allocation.",
+      "Types: by function: sales budget, production budget, materials budget, labour budget, overhead budget, cash budget, capital budget, and a master budget (combined summary: budgeted profit and loss, balance sheet and cash flow); by flexibility: fixed (static) budget and flexible budget (adjusts to activity level); by time: short-term and long-term; by approach: incremental (last year's figures plus or minus a percentage), zero-based (every item justified from zero each period), programme/performance budgeting (by outputs) and rolling (continuous) budgets. Government budgets: recurrent and capital; in Nigeria the appropriation is passed by the National Assembly.",
+      "Process: identify the principal budget factor (the limiting factor, often sales); set the budget period; the budget committee issues guidelines; departments prepare budgets; coordinate and negotiate; compile the master budget; approve; implement; monitor; review and revise. Participative (bottom-up) budgeting increases commitment; top-down is faster but less accepted.",
+      "Variance = actual − budget (or budget − actual for revenue): a favourable variance increases profit; an adverse variance decreases it. Example: budgeted sales ₦500,000 and actual ₦540,000 give a favourable variance of ₦40,000; budgeted costs of ₦300,000 and actual ₦330,000 give an adverse variance of ₦30,000.",
+      "Problems: time and cost; rigidity; game-playing (padding the budget, 'use it or lose it'); unrealistic targets; inaccurate forecasts; inflation and exchange-rate changes; lack of participation.",
+      "**Quick recap**",
+      "**Budget** = plan in numbers; **variance** = actual − budget.",
+      "**Zero-based:** justify everything from zero.",
+      "**Flexible budget** adjusts to activity.",
+      "**Exam trap:** A budget is a plan and a control tool. The difference between actual and budget is a variance."
+     ],
+     "keyPoints": [
+      "Principal budget factor = limiting factor.",
+      "Master budget combines all budgets."
+     ],
+     "exercises": [
+      {
+       "prompt": "Budgeted sales ₦500,000 and actual ₦540,000. The variance is",
+       "options": [
+        "₦40,000 adverse",
+        "₦1,040,000",
+        "₦0",
+        "₦40,000 favourable"
+       ],
+       "correctIndex": 3,
+       "explanation": "Actual sales exceeded the budget."
+      },
+      {
+       "prompt": "A budget that requires every item to be justified from scratch is",
+       "options": [
+        "incremental",
+        "flexible",
+        "zero-based",
+        "rolling"
+       ],
+       "correctIndex": 2,
+       "explanation": "No automatic carry-over."
+      },
+      {
+       "prompt": "The budget that summarises all other budgets is the",
+       "options": [
+        "cash budget",
+        "master budget",
+        "sales budget",
+        "capital budget"
+       ],
+       "correctIndex": 1,
+       "explanation": "It combines all functional budgets."
+      }
+     ],
+     "figure": {
+      "file": "ams101-budgeting.png",
+      "alt": "The budgeting cycle runs from setting goals to variance review.",
+      "caption": "The budgeting cycle runs from setting goals to variance review."
+     }
+    }
+   ],
+   "keyFormula": "Budget = a plan expressed in numbers; variance = actual − budget"
+  },
+  {
+   "id": "negotiation",
+   "intro": "This topic covers the nature of negotiation, types, stages and strategies, the skills of a good negotiator and how to handle bargaining in organisations.",
+   "sections": [
+    {
+     "id": "neg1",
+     "title": "Types and stages of negotiation",
+     "body": [
+      "**In simple words:** Negotiation is talking to reach an agreement both sides can accept. Prepare, know your limits, listen, trade concessions and close the deal. The best deals leave both sides better off.",
+      "Negotiation is a process in which two or more parties with both shared and opposing interests communicate to reach a mutually acceptable agreement. It is used in labour relations, contracts, sales, conflict resolution and international relations.",
+      "Types: distributive (win-lose): a fixed pie, each gain is the other's loss (for example price haggling); integrative (win-win): parties seek mutual gains by expanding options and focusing on interests, not positions. Other forms: collective bargaining (management and unions), individual and group negotiations, and third-party (mediation, arbitration).",
+      "Stages: (1) preparation and planning: define objectives, know your BATNA (best alternative to a negotiated agreement), your target point, resistance point and the other side's; gather information; (2) opening: establish rapport and state positions; (3) exchange of information and bargaining: make offers, counter-offers and concessions; (4) closing: reach agreement and confirm details; (5) implementation and follow-up.",
+      "Concepts: the bargaining zone (overlap between the parties' reservation points); positions versus interests; concessions; anchoring (the first offer influences the outcome); reciprocity; deadlocks; and ethical behaviour.",
+      "Skills of a good negotiator: thorough preparation, active listening, clear communication, patience, emotional control, creativity in generating options, integrity, ability to read non-verbal signals, flexibility and knowing when to walk away.",
+      "Strategies: competitive, collaborative, compromising, avoiding and accommodating; the principled approach (Fisher and Ury): separate people from the problem, focus on interests, generate options for mutual gain, use objective criteria.",
+      "Collective bargaining: unions and employers negotiate wages, conditions and job security; outcomes are collective agreements. In Nigeria, disputes may go to the Industrial Arbitration Panel and the National Industrial Court.",
+      "**Quick recap**",
+      "**Distributive:** win-lose. **Integrative:** win-win.",
+      "**BATNA:** best alternative to a negotiated agreement.",
+      "**Stages:** prepare → open → bargain → close → follow up.",
+      "**Exam trap:** Distributive negotiation is win-lose over a fixed amount; integrative negotiation is win-win."
+     ],
+     "keyPoints": [
+      "Focus on interests, not positions.",
+      "Collective bargaining covers wages and conditions."
+     ],
+     "exercises": [
+      {
+       "prompt": "A win-win negotiation is",
+       "options": [
+        "distributive",
+        "integrative",
+        "competitive only",
+        "avoiding"
+       ],
+       "correctIndex": 1,
+       "explanation": "Both parties gain."
+      },
+      {
+       "prompt": "Your best fallback if no agreement is reached is your",
+       "options": [
+        "target point",
+        "BATNA",
+        "opening offer",
+        "anchor"
+       ],
+       "correctIndex": 1,
+       "explanation": "It sets your walk-away power."
+      },
+      {
+       "prompt": "Bargaining between unions and employers is",
+       "options": [
+        "collective bargaining",
+        "arbitration only",
+        "mediation only",
+        "conciliation only"
+       ],
+       "correctIndex": 0,
+       "explanation": "Wages and conditions."
+      }
+     ],
+     "figure": {
+      "file": "ams101-negotiation.png",
+      "alt": "A deal is possible only when the buyer's maximum is at or above the seller's minimum.",
+      "caption": "A deal is possible only when the buyer's maximum is at or above the seller's minimum."
+     }
+    }
+   ],
+   "keyFormula": "Negotiation = a process of reaching agreement when parties have both common and conflicting interests"
+  },
+  {
+   "id": "controlling",
+   "intro": "This topic covers the meaning and steps of the control process, types and techniques of control, characteristics of effective control and the problems of control in organisations.",
+   "sections": [
+    {
+     "id": "cont1",
+     "title": "The control process and types of control",
+     "body": [
+      "**In simple words:** Controlling checks that results match plans. Set a standard, measure performance, compare and correct. It is like a teacher marking a test and then reteaching the weak areas.",
+      "Controlling is the management function of monitoring activities to ensure they are accomplished as planned and correcting any significant deviations. Planning sets the standards; controlling checks results against them. Control and planning are inseparable: plans give control its yardstick, control reveals whether plans are working.",
+      "Importance: keeps the organisation on course; detects and corrects errors; reduces waste and cost; ensures quality; protects assets (prevents fraud and theft); promotes accountability; helps adapt to change; and supports coordination and delegation.",
+      "Control process: (1) establish standards (targets, budgets, quality levels, time limits); (2) measure actual performance; (3) compare performance with standards (find variances); (4) analyse deviations; (5) take corrective action (or revise the standard if it was unrealistic); and follow up.",
+      "Types: feedforward (preventive) control acts before the activity (for example screening inputs, training); concurrent (steering) control acts during the activity (supervision); feedback (post-action) control acts after the activity (audits, variance reports). Other classifications: strategic, tactical and operational control; financial, operational, quality and human-resource control.",
+      "Techniques: budgetary control (variance analysis), financial statements and ratio analysis, break-even analysis, internal and external audit, standard costing, quality control (statistical process control, TQM), inventory control, network techniques (PERT/CPM), Gantt charts, management information systems, performance appraisal, Management by Exception (focus attention on significant deviations) and the balanced scorecard (financial, customer, internal process, learning and growth perspectives).",
+      "Characteristics of effective control: linked to plans; timely; accurate; economical; flexible; understandable; accepted by staff; focuses on critical points; suggests corrective action; positive rather than purely punitive.",
+      "Problems: resistance by employees; too much or too little control; cost; difficulty measuring qualitative performance; delays in information; short-term focus; unrealistic standards; fraud and corruption; and weak accountability in public organisations. Remedies: participation, clear standards, sound information systems, internal audit and ethical culture.",
+      "**Quick recap**",
+      "**Steps:** set standards → measure → compare → correct.",
+      "**Feedforward** (before), **concurrent** (during), **feedback** (after).",
+      "**Management by exception:** focus on significant deviations.",
+      "**Exam trap:** Controlling links back to planning; you cannot control without standards. Remember feedback control acts after the event."
+     ],
+     "keyPoints": [
+      "Controls must be timely, accurate and economical.",
+      "Budgetary control uses variance analysis."
+     ],
+     "exercises": [
+      {
+       "prompt": "Comparing actual performance with standards identifies",
+       "options": [
+        "variances",
+        "plans",
+        "policies",
+        "delegations"
+       ],
+       "correctIndex": 0,
+       "explanation": "The gap between actual and standard."
+      },
+      {
+       "prompt": "Screening raw materials before production is",
+       "options": [
+        "feedback control",
+        "concurrent control",
+        "no control",
+        "feedforward control"
+       ],
+       "correctIndex": 3,
+       "explanation": "It acts before the activity."
+      },
+      {
+       "prompt": "Focusing attention only on significant deviations is",
+       "options": [
+        "management by objectives",
+        "zero-based budgeting",
+        "delegation",
+        "management by exception"
+       ],
+       "correctIndex": 3,
+       "explanation": "It saves managers' time."
+      }
+     ],
+     "figure": {
+      "file": "ams101-controlling.png",
+      "alt": "Control compares actual results with standards and corrects the difference.",
+      "caption": "Control compares actual results with standards and corrects the difference."
+     }
+    }
+   ],
+   "keyFormula": "Control process: set standards → measure performance → compare → take corrective action"
+  }
+ ]
+}

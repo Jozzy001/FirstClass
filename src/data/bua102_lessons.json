@@ -1,0 +1,1778 @@
+{
+ "courseCode": "BUA102",
+ "topics": [
+  {
+   "id": "operations",
+   "intro": "This topic explains what operations management is, the operations system (input, transformation, output and control), its objectives, the difference between manufacturing and service operations, types of operations processes and the functions of the operations manager.",
+   "sections": [
+    {
+     "id": "ope1",
+     "title": "The operations system and objectives",
+     "body": [
+      "**In simple words:** Operations management is how a business turns inputs (materials, labour, machines) into outputs (goods and services), like flour, workers and ovens turning into bread.",
+      "Operations management is the management of the activities that convert inputs into goods and services. Every organisation, whether it makes bread, teaches students or repairs cars, has operations. The operations manager is responsible for making sure the firm produces the right goods or services, of the right quality, in the right quantity, at the right time and at the lowest reasonable cost.",
+      "The operations system has three stages and a control unit. The input stage brings together resources: materials, labour, capital, energy, information and customers (in services). The transformation stage changes the inputs into outputs through processes such as shaping, assembling, storing, transporting, treating or advising; in a bakery, flour, yeast and labour are transformed into bread. The output stage delivers finished goods or services to customers; outputs include not only products but also waste and by-products. The control unit compares actual output with standards (for quality, quantity, cost and time) and feeds the information back to correct the inputs or the process.",
+      "Objectives of operations management include meeting customer demand with the required quality, keeping costs low, achieving a good return on investment (ROI), raising productivity, delivering on time, remaining flexible to change in demand and protecting the environment and the safety of workers.",
+      "**Quick recap**",
+      "**Stages:** input, transformation, output; control unit gives feedback.",
+      "**Inputs:** materials, labour, capital, energy, information.",
+      "**Objectives:** quality, low cost, ROI, productivity, on-time delivery, flexibility."
+     ],
+     "keyPoints": [
+      "Every organisation has operations.",
+      "Control compares actual with standard."
+     ],
+     "exercises": [
+      {
+       "prompt": "In a bakery, turning flour and yeast into bread is the",
+       "options": [
+        "input stage only",
+        "output stage",
+        "control stage",
+        "transformation stage"
+       ],
+       "correctIndex": 3,
+       "explanation": "Inputs are converted."
+      },
+      {
+       "prompt": "The part of the system that compares actual output with standards is the",
+       "options": [
+        "input",
+        "output",
+        "control unit",
+        "customer"
+       ],
+       "correctIndex": 2,
+       "explanation": "It gives feedback."
+      },
+      {
+       "prompt": "Which is an input to operations?",
+       "options": [
+        "Finished bread",
+        "Raw materials and labour",
+        "Customer complaints only",
+        "Sales receipts"
+       ],
+       "correctIndex": 1,
+       "explanation": "Resources enter first."
+      }
+     ],
+     "figure": {
+      "file": "bua102-operations.png",
+      "alt": "Operations turn inputs into outputs, with feedback used to control the process.",
+      "caption": "Operations turn inputs into outputs, with feedback used to control the process."
+     }
+    },
+    {
+     "id": "ope2",
+     "title": "Manufacturing versus services; types of process",
+     "body": [
+      "Manufacturing and service operations differ. In manufacturing the output is a tangible physical good that can be stored in stock, customer contact is low, output is uniform and quality is easy to measure, and capital content is high. In services the output is intangible and cannot be stored, the customer is often present and takes part in the process, the output varies from customer to customer, labour content is high and quality is more difficult to measure. Many firms combine both, such as a restaurant.",
+      "Operations can be classified by the type of process. Continuous operations run non-stop with standard output, such as oil refining, cement, water supply and soft-drink bottling. Intermittent operations produce in batches (batch production, such as bakery products) or to individual order (job production, such as tailoring and printing). One-time operations or projects produce a single large output, such as building a bridge or a stadium.",
+      "Functions of the operations manager include product and service design, capacity planning, layout, work design, plant location, production planning and scheduling, inventory management, plant maintenance, quality control and solving queuing problems. These are the subjects of the next topics.",
+      "**Quick recap**",
+      "**Manufacturing:** tangible, storable, low contact, uniform.",
+      "**Services:** intangible, not storable, high contact, varied.",
+      "**Continuous, intermittent (batch/job), one-time (project).**",
+      "**Exam trap:** Remember the system: inputs, transformation process, outputs, with feedback. Services also have operations, not only factories."
+     ],
+     "keyPoints": [
+      "A restaurant combines goods and service.",
+      "A bridge is a project operation."
+     ],
+     "exercises": [
+      {
+       "prompt": "A product that cannot be stored is",
+       "options": [
+        "a tangible good",
+        "a service",
+        "a raw material",
+        "finished stock"
+       ],
+       "correctIndex": 1,
+       "explanation": "Services are used when produced."
+      },
+      {
+       "prompt": "Oil refining and cement making are examples of",
+       "options": [
+        "continuous operations",
+        "job production",
+        "one-time projects",
+        "batch operations only"
+       ],
+       "correctIndex": 0,
+       "explanation": "They run non-stop."
+      },
+      {
+       "prompt": "Making a one-off stadium is",
+       "options": [
+        "continuous operation",
+        "batch production",
+        "mass service",
+        "a project (one-time) operation"
+       ],
+       "correctIndex": 3,
+       "explanation": "A single large output."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Operations system = inputs → transformation → outputs, with a control unit giving feedback"
+  },
+  {
+   "id": "design",
+   "intro": "This topic covers product and service design, research and development versus imitation, capacity and its measurement, types of layout and the design of work systems and the workplace.",
+   "sections": [
+    {
+     "id": "des1",
+     "title": "Product design and capacity",
+     "body": [
+      "**In simple words:** Design means planning what to make and how to arrange the work. The three basic layouts are the product line (step by step), the process layout (similar machines together) and the fixed position (the work stays, people come to it).",
+      "Product and service design is the process of deciding what to make and how it should look and work. Good design matches customer needs, can be made at reasonable cost and is safe. Designers should consider customers' needs, cost, quality, standardisation, simplification, reliability, ease of maintenance and the environment. Computer-aided design (CAD) uses computer graphics to create and test designs quickly on screen and to store and change them easily.",
+      "A firm can obtain new products through research and development (R&D), which is costly and risky but may give a lasting advantage, or by imitation of successful competitors' products, which is cheaper and safer but usually gives no lead and may raise legal issues about patents. Many small firms in developing countries adapt and improve imported designs.",
+      "Capacity is the maximum output a facility can produce in a given time. Design capacity is the maximum output under ideal conditions. Effective capacity is the maximum output given real conditions such as product mix, maintenance, scheduling and quality problems. Actual output is the rate actually achieved, which is usually below effective capacity because of breakdowns, absenteeism and shortages. Utilisation is actual output divided by design capacity; efficiency is actual output divided by effective capacity. Determinants of effective capacity include facilities, products and services, processes, human factors, operational factors and external factors such as power supply and regulations. Capacity planning is important because too little capacity loses customers and too much wastes money.",
+      "**Quick recap**",
+      "**CAD:** computer-aided design; faster and cheaper design changes.",
+      "**R&D vs imitation:** R&D is costly but can lead; imitation is cheaper but follows.",
+      "**Capacity:** design, effective, actual. Utilisation = actual ÷ design; efficiency = actual ÷ effective."
+     ],
+     "keyPoints": [
+      "Actual output is usually below effective capacity.",
+      "Too little capacity loses customers."
+     ],
+     "exercises": [
+      {
+       "prompt": "If design capacity is 200 units and actual output is 150 units, utilisation is",
+       "options": [
+        "133%",
+        "50%",
+        "75%",
+        "25%"
+       ],
+       "correctIndex": 2,
+       "explanation": "150 ÷ 200 = 75%."
+      },
+      {
+       "prompt": "Maximum output under ideal conditions is",
+       "options": [
+        "actual output",
+        "design capacity",
+        "effective capacity",
+        "demand"
+       ],
+       "correctIndex": 1,
+       "explanation": "Design capacity is the ideal."
+      },
+      {
+       "prompt": "Copying a competitor's successful product is",
+       "options": [
+        "R&D",
+        "imitation",
+        "CAD",
+        "ergonomics"
+       ],
+       "correctIndex": 1,
+       "explanation": "Imitation is cheaper but follows the leader."
+      }
+     ],
+     "figure": {
+      "file": "bua102-layouts.png",
+      "alt": "Three basic layouts",
+      "caption": "Three basic layouts: product (line), process (functional) and fixed-position."
+     }
+    },
+    {
+     "id": "des2",
+     "title": "Layout and work design",
+     "body": [
+      "Layout is the arrangement of departments, work centres and equipment. The four main types are: product layout, where equipment is arranged in the sequence of operations for a standard product, as on an assembly line (high volume, low variety); process (functional) layout, where similar machines or activities are grouped together, as in a hospital or workshop (low volume, high variety); fixed-position layout, where the product stays in one place and workers and equipment come to it, as in building or shipbuilding; and cellular (group technology) layout, which groups machines to make families of similar parts.",
+      "Work design covers methods study (finding the best way to do a job), work measurement (finding the time needed) and the design of the workplace. Ergonomics fits the job to the worker. Good workplace design controls noise, vibration, lighting, temperature and ventilation, and protects safety and health, because poor conditions reduce productivity and cause accidents.",
+      "**Quick recap**",
+      "**Layouts:** product, process, fixed-position, cellular.",
+      "**Work design:** methods study, work measurement, ergonomics.",
+      "**Workplace:** control noise, light, heat and safety.",
+      "**Exam trap:** Match layout to use: assembly lines for mass production, process layout for varied jobs, fixed position for ships and bridges."
+     ],
+     "keyPoints": [
+      "An assembly line uses a product layout.",
+      "Building a house uses a fixed-position layout."
+     ],
+     "exercises": [
+      {
+       "prompt": "An assembly line for cars uses a",
+       "options": [
+        "product layout",
+        "process layout",
+        "fixed-position layout",
+        "cellular layout"
+       ],
+       "correctIndex": 0,
+       "explanation": "Equipment follows the sequence of work."
+      },
+      {
+       "prompt": "Constructing a building uses a",
+       "options": [
+        "product layout",
+        "process layout",
+        "none",
+        "fixed-position layout"
+       ],
+       "correctIndex": 3,
+       "explanation": "The product stays in place."
+      },
+      {
+       "prompt": "Ergonomics means",
+       "options": [
+        "fitting the worker to the job",
+        "reducing wages",
+        "fitting the job to the worker",
+        "increasing noise"
+       ],
+       "correctIndex": 2,
+       "explanation": "It improves comfort and safety."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Capacity utilisation = actual output ÷ design capacity; efficiency = actual output ÷ effective capacity"
+  },
+  {
+   "id": "location",
+   "intro": "This topic covers the factors in choosing a plant location, methods for comparing sites and production planning and scheduling, including aggregate and master scheduling and Gantt charts.",
+   "sections": [
+    {
+     "id": "loc1",
+     "title": "Factors in choosing a location",
+     "body": [
+      "**In simple words:** Location is where the business should be placed. Factors include nearness to raw materials, market, labour, power, transport and government policy.",
+      "Plant location is the choice of where to place a factory, office or outlet. The decision is long-term, costly and hard to reverse, so it must be made carefully. Good location lowers costs, serves customers well and supports growth.",
+      "Factors affecting the choice include: nearness to the market (important for perishable or bulky goods and for services); nearness to raw materials (important where materials lose weight in processing, such as cement, cocoa processing or mining); labour supply, cost and skills; transport facilities and costs; utilities such as electricity, water and communications; taxes, incentives and government policy, including industrial estates and free zones; land and site costs and room for expansion; environmental and legal regulations; the attitude of the community; climate; and security and living conditions for staff. The relative weight of each depends on the business: a factory processing heavy raw materials is material-oriented; a bakery or barber shop is market-oriented.",
+      "Comparing sites: the factor-rating method gives each factor a weight and a score for each site; the weighted totals are compared. The break-even method compares fixed and variable costs of different sites to see which is cheapest at the expected output. The centre-of-gravity method finds a site that minimises transport cost to several markets.",
+      "**Quick recap**",
+      "**Market, materials, labour, transport, utilities, taxes, site cost, legal and community factors.**",
+      "**Material-oriented** vs **market-oriented** firms.",
+      "**Methods:** factor rating, break-even, centre of gravity."
+     ],
+     "keyPoints": [
+      "Location is a long-term, costly decision.",
+      "Weights differ from business to business."
+     ],
+     "exercises": [
+      {
+       "prompt": "A cement factory is usually located near",
+       "options": [
+        "the largest market only",
+        "the airport",
+        "the stadium",
+        "limestone (raw materials)"
+       ],
+       "correctIndex": 3,
+       "explanation": "Cement materials are bulky and lose weight."
+      },
+      {
+       "prompt": "The factor-rating method",
+       "options": [
+        "counts the staff",
+        "prices stock",
+        "scores sites on weighted factors",
+        "measures noise"
+       ],
+       "correctIndex": 2,
+       "explanation": "Weighted totals are compared."
+      },
+      {
+       "prompt": "A barber shop is usually",
+       "options": [
+        "material-oriented",
+        "market-oriented",
+        "labour-oriented",
+        "none"
+       ],
+       "correctIndex": 1,
+       "explanation": "It must be near customers."
+      }
+     ]
+    },
+    {
+     "id": "loc2",
+     "title": "Production planning and scheduling",
+     "body": [
+      "Production planning and scheduling decides what to produce, how much, when and where. Aggregate planning sets overall output levels for the medium term by balancing demand and capacity using strategies such as changing inventory, overtime, subcontracting, hiring or laying off. The master production schedule states which specific products will be produced in each period. Detailed scheduling assigns jobs to machines and workers and sets start and finish times; loading assigns work to work centres. Gantt charts show tasks as bars against time and are widely used for scheduling and progress control. Sequencing rules, such as first-come-first-served, shortest processing time and earliest due date, decide the order of jobs.",
+      "Production control then follows up to ensure that schedules are met, by monitoring progress, expediting urgent jobs and revising plans when conditions change.",
+      "**Quick recap**",
+      "**Aggregate plan:** overall output in the medium term.",
+      "**Master schedule:** which products, how many and when.",
+      "**Scheduling:** assign jobs to machines and set times; Gantt charts help.",
+      "**Exam trap:** Weber and similar ideas: firms that lose weight in production locate near raw materials, and firms whose product is bulky or fragile locate near the market."
+     ],
+     "keyPoints": [
+      "Sequencing rules decide job order.",
+      "Control follows up and expedites urgent jobs."
+     ],
+     "exercises": [
+      {
+       "prompt": "A Gantt chart shows",
+       "options": [
+        "cash balances",
+        "tasks as bars against time",
+        "stock levels only",
+        "wages"
+       ],
+       "correctIndex": 1,
+       "explanation": "A scheduling tool."
+      },
+      {
+       "prompt": "The schedule that states specific products and quantities per period is the",
+       "options": [
+        "master production schedule",
+        "aggregate plan",
+        "budget",
+        "balance sheet"
+       ],
+       "correctIndex": 0,
+       "explanation": "It breaks down the aggregate plan."
+      },
+      {
+       "prompt": "Expediting means",
+       "options": [
+        "delaying jobs",
+        "cancelling jobs",
+        "storing jobs",
+        "speeding up urgent jobs"
+       ],
+       "correctIndex": 3,
+       "explanation": "A control action."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Location factors: market, raw materials, labour, transport, utilities, taxes and incentives, site cost, environment and law"
+  },
+  {
+   "id": "inventory",
+   "intro": "This topic explains inventory management (why stock is held, types and costs of inventory, EOQ, reorder level, ABC analysis, JIT), plant maintenance and how to deal with queuing problems.",
+   "sections": [
+    {
+     "id": "inv1",
+     "title": "Inventory costs, EOQ and control",
+     "body": [
+      "**In simple words:** Inventory is stock kept to keep work going. Too much stock wastes money; too little stops work. The economic order quantity finds the order size with the lowest total cost.",
+      "Inventory is the stock of materials, parts, work in progress and finished goods that a firm holds. Inventory control tries to hold enough stock to meet demand without tying up too much money.",
+      "Reasons for holding inventory: to meet expected demand and avoid stock-outs; to smooth production when demand or supply is uneven; to protect against delays in delivery and uncertainty of demand; to take advantage of quantity discounts; to hedge against expected price rises; and to keep production running. Types of inventory are raw materials, work in progress (WIP), finished goods and maintenance, repair and operating supplies (MRO).",
+      "Costs relevant to inventory decisions are holding or carrying costs (storage, insurance, security, spoilage, obsolescence and the interest lost on money tied up), ordering or set-up costs (clerical work, transport, receiving, inspection) and shortage or stock-out costs (lost sales, idle workers, loss of goodwill).",
+      "The economic order quantity (EOQ) is the order size that minimises the total of holding and ordering costs: EOQ = √(2DS ÷ H), where D is annual demand, S is the ordering cost per order and H is the holding cost per unit per year. Example: D = 1,600 units, S = ₦100, H = ₦2 gives EOQ = √(2 × 1,600 × 100 ÷ 2) = √160,000 = 400 units. At the EOQ, annual holding cost equals annual ordering cost. The reorder point is the stock level at which a new order is placed: average daily usage multiplied by lead time, plus safety stock. Safety stock is extra stock held to guard against uncertainty.",
+      "**Quick recap**",
+      "**Costs:** holding, ordering, shortage.",
+      "**EOQ = √(2DS ÷ H).**",
+      "**Reorder point** = daily usage × lead time + safety stock.",
+      "**ABC:** A = high value, tight control; C = low value, simple control."
+     ],
+     "keyPoints": [
+      "At EOQ, holding cost equals ordering cost.",
+      "JIT cuts stock but needs reliable suppliers."
+     ],
+     "exercises": [
+      {
+       "prompt": "If D = 1,600, S = ₦100 and H = ₦2, the EOQ is",
+       "options": [
+        "800 units",
+        "400 units",
+        "100 units",
+        "160 units"
+       ],
+       "correctIndex": 1,
+       "explanation": "√(2×1,600×100÷2) = 400."
+      },
+      {
+       "prompt": "Daily usage of 20 units and lead time of 5 days give a reorder point (no safety stock) of",
+       "options": [
+        "100 units",
+        "25 units",
+        "4 units",
+        "20 units"
+       ],
+       "correctIndex": 0,
+       "explanation": "20 × 5 = 100."
+      },
+      {
+       "prompt": "In ABC analysis, A items are",
+       "options": [
+        "few but high in value",
+        "many and cheap",
+        "worthless",
+        "not counted"
+       ],
+       "correctIndex": 0,
+       "explanation": "They need tight control."
+      }
+     ],
+     "figure": {
+      "file": "bua102-eoq.png",
+      "alt": "The economic order quantity is where total cost is lowest, at the crossing of holding and ordering cost.",
+      "caption": "The economic order quantity is where total cost is lowest, at the crossing of holding and ordering cost."
+     }
+    },
+    {
+     "id": "inv2",
+     "title": "Maintenance and queuing",
+     "body": [
+      "ABC analysis classifies items by value: A items are few but account for most of the money and get tight control; B items are moderate; C items are many but of low value and need simple control. Just-in-time (JIT) aims to receive materials just as they are needed, cutting stock to a minimum; it demands reliable suppliers and smooth flow.",
+      "Plant maintenance keeps equipment working. Breakdown (corrective) maintenance repairs equipment after it fails; preventive maintenance inspects, services and replaces parts on a schedule to avoid failure; predictive maintenance uses monitoring to forecast failure. Good maintenance lowers downtime, extends machine life and improves safety, but costs money, so a balance is needed.",
+      "Queuing (waiting-line) problems arise when customers or jobs arrive faster than they can be served. Waiting costs customers' time and may lose sales, while idle servers cost money. Solutions include adding servers, speeding up service, using appointment or booking systems, separating fast and slow customers, and managing arrivals with off-peak discounts. The aim is to balance the cost of waiting against the cost of extra service capacity.",
+      "**Quick recap**",
+      "**Maintenance:** breakdown, preventive, predictive.",
+      "**Queuing:** arrivals faster than service; balance waiting cost and capacity cost.",
+      "**Solutions:** more servers, faster service, appointments.",
+      "**Exam trap:** EOQ is where holding cost equals ordering cost. Check the formula before calculating, and do not forget the square root."
+     ],
+     "keyPoints": [
+      "Preventive maintenance is scheduled in advance.",
+      "Waiting costs customers' time and sales."
+     ],
+     "exercises": [
+      {
+       "prompt": "Servicing machines on a schedule to prevent breakdown is",
+       "options": [
+        "breakdown maintenance",
+        "queuing",
+        "JIT",
+        "preventive maintenance"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is planned."
+      },
+      {
+       "prompt": "Repairing a machine only after it fails is",
+       "options": [
+        "preventive maintenance",
+        "predictive maintenance",
+        "breakdown maintenance",
+        "ABC analysis"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is corrective."
+      },
+      {
+       "prompt": "A bank adds more tellers to shorten waiting lines. This is",
+       "options": [
+        "appointment system",
+        "adding servers",
+        "preventive maintenance",
+        "inventory control"
+       ],
+       "correctIndex": 1,
+       "explanation": "It raises service capacity."
+      }
+     ],
+     "figure": {
+      "file": "bua102-reorder.png",
+      "alt": "Stock falls until the reorder level is reached",
+      "caption": "Stock falls until the reorder level is reached; the new order arrives after the lead time, and safety stock covers delays."
+     }
+    }
+   ],
+   "keyFormula": "EOQ = √(2DS ÷ H); reorder point = demand per day × lead time (+ safety stock)"
+  },
+  {
+   "id": "quality",
+   "intro": "This topic explains quality and its dimensions, why quality matters, inspection and statistical quality control, total quality management (TQM), quality circles, ISO standards and ways of improving quality.",
+   "sections": [
+    {
+     "id": "qua1",
+     "title": "Meaning, dimensions and cost of quality",
+     "body": [
+      "**In simple words:** Quality means meeting what the customer needs. Quality control checks products; quality assurance builds quality into the whole process.",
+      "Quality means the ability of a good or service to satisfy the needs and expectations of the customer; a common definition is fitness for use. Different dimensions of quality for goods include performance (how well it works), features (extras), reliability (consistency over time), conformance (meeting the specification), durability (how long it lasts), serviceability (ease of repair), aesthetics (looks, feel) and perceived quality (reputation). For services, quality concerns reliability, responsiveness, assurance, empathy and the physical setting.",
+      "Quality is important because it satisfies customers and builds loyalty, protects the firm's reputation, reduces costs from waste, rework and returns, lowers the risk of liability and supports higher prices and higher market share. In Nigeria, quality is also a regulatory issue, with NAFDAC and the Standards Organisation of Nigeria setting and policing standards.",
+      "Costs of quality include prevention costs (training, design, planning), appraisal costs (inspection and testing), internal failure costs (scrap and rework found before delivery) and external failure costs (returns, warranty, lost customers and damage to reputation). Spending on prevention usually reduces total cost.",
+      "**Quick recap**",
+      "**Quality:** fitness for use; meeting customer requirements.",
+      "**Dimensions:** performance, features, reliability, conformance, durability, serviceability, aesthetics.",
+      "**Costs:** prevention, appraisal, internal failure, external failure."
+     ],
+     "keyPoints": [
+      "Prevention usually reduces total cost of quality.",
+      "Returned goods are an external failure cost."
+     ],
+     "exercises": [
+      {
+       "prompt": "Quality is often defined as",
+       "options": [
+        "lowest price",
+        "largest size",
+        "fitness for use",
+        "fastest making"
+       ],
+       "correctIndex": 2,
+       "explanation": "It means meeting customers' needs."
+      },
+      {
+       "prompt": "The cost of inspecting and testing products is",
+       "options": [
+        "prevention cost",
+        "appraisal cost",
+        "external failure cost",
+        "holding cost"
+       ],
+       "correctIndex": 1,
+       "explanation": "Checking costs."
+      },
+      {
+       "prompt": "Goods returned by customers cause",
+       "options": [
+        "external failure cost",
+        "prevention cost",
+        "appraisal cost",
+        "profit"
+       ],
+       "correctIndex": 0,
+       "explanation": "Failure after delivery."
+      }
+     ],
+     "figure": {
+      "file": "bua102-quality.png",
+      "alt": "The quality cycle",
+      "caption": "The quality cycle: plan, do, check, act."
+     }
+    },
+    {
+     "id": "qua2",
+     "title": "Control and improvement methods",
+     "body": [
+      "Quality control is the set of activities that make sure products meet standards. Inspection checks goods at points such as incoming materials, during production and at the end. Because inspecting every item is costly, firms often use statistical quality control (SQC): acceptance sampling checks a sample from a batch and accepts or rejects the batch; statistical process control uses control charts to see whether a process is stable and to spot problems before defective items are made.",
+      "Total quality management (TQM) is a philosophy in which everyone in the organisation is responsible for quality, the focus is on customer satisfaction and continuous improvement (kaizen), decisions use data and quality is built into the process rather than inspected in afterwards. Quality circles are small groups of employees who meet regularly to identify and solve quality problems. ISO 9000 is a family of international standards for quality management systems; certification shows that a firm follows recognised procedures.",
+      "Ways of improving quality: good product and process design; training and motivating staff; buying good materials and working with reliable suppliers; maintaining machines; using feedback and complaints from customers; measuring and setting standards; continuous improvement; and top management commitment.",
+      "**Quick recap**",
+      "**Inspection** and **SQC** (acceptance sampling, control charts).",
+      "**TQM:** customer focus, continuous improvement, everyone responsible.",
+      "**Quality circles, ISO 9000.**",
+      "**Exam trap:** Quality control finds defects after or during production, while quality assurance prevents them. Do not treat them as the same."
+     ],
+     "keyPoints": [
+      "Build quality in; do not just inspect it in.",
+      "Management commitment is essential."
+     ],
+     "exercises": [
+      {
+       "prompt": "Checking a sample from a batch to accept or reject the batch is",
+       "options": [
+        "acceptance sampling",
+        "full inspection",
+        "a quality circle",
+        "JIT"
+       ],
+       "correctIndex": 0,
+       "explanation": "Sampling saves cost."
+      },
+      {
+       "prompt": "A small group of employees meeting to solve quality problems is a",
+       "options": [
+        "board",
+        "trade union",
+        "committee of creditors",
+        "quality circle"
+       ],
+       "correctIndex": 3,
+       "explanation": "A TQM tool."
+      },
+      {
+       "prompt": "ISO 9000 is a set of",
+       "options": [
+        "tax rules",
+        "bank rules",
+        "international quality management standards",
+        "labour laws"
+       ],
+       "correctIndex": 2,
+       "explanation": "Certification shows a recognised system."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Quality = fitness for use / meeting customer requirements; TQM = quality is everyone's job"
+  },
+  {
+   "id": "finance",
+   "intro": "This topic explains the scope of finance, the goals of the firm (profit and wealth maximisation), the three financial decisions, financial forecasting and capital budgeting methods (payback, ARR, NPV, IRR and profitability index).",
+   "sections": [
+    {
+     "id": "fin1",
+     "title": "Scope and goals of finance",
+     "body": [
+      "**In simple words:** Business finance is about where to get money, what to invest it in and how much to pay out to owners. The best goal is to increase the value of the owners' wealth, not just profit this year.",
+      "Business finance is the management of money in a business: raising funds, investing them wisely and distributing the returns. The finance manager works closely with operations, marketing and human resources because every decision has a money effect.",
+      "The scope of finance covers three main decisions. The investment decision chooses which assets to acquire, both fixed assets and current assets (capital budgeting and working capital). The financing decision chooses how to raise funds (owners' equity, borrowing) and the best mix of them, called the capital structure. The dividend decision chooses how much profit to pay out to owners and how much to retain for growth. Financial planning and forecasting estimate future sales, costs, profits and cash needs so that the firm can plan funds in advance.",
+      "Goals of the firm: profit maximisation aims to make the largest possible profit, but it ignores the timing of profits, risk and the fact that profit is not the same as cash. The modern goal is wealth (shareholder value) maximisation, which aims to increase the market value of the owners' shares and takes account of risk and the time value of money. Other goals are survival, growth, social responsibility and customer satisfaction. Agency problems arise when managers pursue their own interests instead of the owners'.",
+      "Capital budgeting is the process of evaluating long-term investment projects. The main methods follow.",
+      "Payback period is the time needed to recover the initial investment from cash inflows: payback = investment ÷ annual cash inflow when inflows are equal. Example: ₦600,000 ÷ ₦150,000 = 4 years. It is simple and stresses liquidity, but it ignores cash flows after the payback period and ignores the time value of money.",
+      "**Quick recap**",
+      "**Three decisions:** investment, financing, dividend.",
+      "**Goals:** profit maximisation (narrow) versus wealth maximisation (better).",
+      "**Forecasting** plans funds in advance."
+     ],
+     "keyPoints": [
+      "Profit is not the same as cash.",
+      "Wealth maximisation considers risk and timing."
+     ],
+     "exercises": [
+      {
+       "prompt": "Choosing which assets to buy is the",
+       "options": [
+        "financing decision",
+        "dividend decision",
+        "tax decision",
+        "investment decision"
+       ],
+       "correctIndex": 3,
+       "explanation": "It decides where to put funds."
+      },
+      {
+       "prompt": "The better goal of the firm in modern finance is",
+       "options": [
+        "narrow profit only",
+        "lowest cost only",
+        "largest size only",
+        "wealth maximisation"
+       ],
+       "correctIndex": 3,
+       "explanation": "It includes risk and time."
+      },
+      {
+       "prompt": "Deciding how much profit to pay out to owners is the",
+       "options": [
+        "investment decision",
+        "financing decision",
+        "dividend decision",
+        "budgeting decision"
+       ],
+       "correctIndex": 2,
+       "explanation": "Payout versus retention."
+      }
+     ]
+    },
+    {
+     "id": "fin2",
+     "title": "Capital budgeting methods",
+     "body": [
+      "Accounting (average) rate of return (ARR) = average annual profit ÷ average (or initial) investment × 100. It uses profit rather than cash and ignores the time value of money.",
+      "Net present value (NPV) discounts all future cash inflows to present value at the required rate of return and subtracts the initial investment. A project is accepted if NPV is positive. The present value of a sum received in the future is lower than the sum itself: ₦1,100 received in one year at 10 percent is worth ₦1,000 today.",
+      "Internal rate of return (IRR) is the discount rate that makes NPV equal to zero. A project is accepted if its IRR exceeds the cost of capital.",
+      "Profitability index (PI) = present value of cash inflows ÷ initial investment. Accept if PI is greater than 1; it is useful for ranking projects when capital is limited.",
+      "Time value of money is the idea that money today is worth more than the same amount in the future because it can earn interest and because of inflation and risk. NPV, IRR and PI take account of it; payback and ARR in their simple forms do not.",
+      "**Quick recap**",
+      "**Payback** = investment ÷ annual inflow.",
+      "**NPV:** accept if positive.",
+      "**IRR:** accept if above cost of capital.",
+      "**PI** = PV inflows ÷ investment; accept if > 1.",
+      "**Exam trap:** A project with a positive NPV is accepted. Remember that payback ignores cash after the payback period and ignores the time value of money."
+     ],
+     "keyPoints": [
+      "Payback ignores cash flows after the payback period.",
+      "NPV, IRR and PI consider the time value of money."
+     ],
+     "exercises": [
+      {
+       "prompt": "A project costs ₦600,000 and gives ₦150,000 a year. Payback is",
+       "options": [
+        "6 years",
+        "4 years",
+        "3 years",
+        "0.25 years"
+       ],
+       "correctIndex": 1,
+       "explanation": "600,000 ÷ 150,000 = 4."
+      },
+      {
+       "prompt": "A project with positive NPV should be",
+       "options": [
+        "accepted",
+        "rejected",
+        "delayed forever",
+        "ignored"
+       ],
+       "correctIndex": 0,
+       "explanation": "It adds value."
+      },
+      {
+       "prompt": "A profitability index of 1.3 means",
+       "options": [
+        "PV of inflows is 1.3 times the investment",
+        "the project is rejected",
+        "the cost is 1.3",
+        "the tax is 1.3"
+       ],
+       "correctIndex": 0,
+       "explanation": "PI > 1 is acceptable."
+      }
+     ],
+     "figure": {
+      "file": "bua102-npv.png",
+      "alt": "Net present value falls as the discount rate rises",
+      "caption": "Net present value falls as the discount rate rises; the IRR is where it crosses zero."
+     }
+    }
+   ],
+   "keyFormula": "Payback = investment ÷ annual cash inflow; NPV = PV of inflows − investment; PI = PV of inflows ÷ investment"
+  },
+  {
+   "id": "sources",
+   "intro": "This topic describes the internal and external sources of funds, short-, medium- and long-term finance, and the factors a business considers in choosing among them.",
+   "sections": [
+    {
+     "id": "sou1",
+     "title": "Internal and short-term sources",
+     "body": [
+      "**In simple words:** Money for a business comes from inside (retained profit) or outside (shares, loans, overdrafts). Short-term needs should be matched with short-term money and long-term needs with long-term money.",
+      "Businesses need funds to start, to run day-to-day operations and to grow. Sources of funds are classified by origin (internal or external) and by period (short, medium and long term).",
+      "Internal sources come from within the business: retained earnings (profit ploughed back), provisions for depreciation (which keep cash in the business), proceeds from selling idle assets and more efficient working capital management. They are cheap and need no outsiders' approval, but they are limited by the level of profit.",
+      "External sources come from outside. Short-term finance (repayable within about one year) is used for working capital. Examples are trade credit from suppliers (buying now and paying later), bank overdrafts (an agreed ability to withdraw more than the account balance, with interest on the amount used), short-term bank loans, commercial paper (short-term notes sold by large creditworthy companies), bills of exchange and discounting, accrued expenses such as unpaid wages, and factoring (selling debts to a factor for quick cash).",
+      "Medium-term finance (one to five years) is used for machinery and vehicles. Examples are term loans from banks, hire purchase (the buyer uses the asset and pays by instalments, becoming owner after the last instalment) and leasing (the lessee pays rent for the use of the asset while the lessor keeps ownership; finance leases and operating leases).",
+      "**Quick recap**",
+      "**Internal:** retained earnings, depreciation provisions, asset sales.",
+      "**Short-term:** trade credit, overdraft, short-term loans, commercial paper, factoring, accrued expenses."
+     ],
+     "keyPoints": [
+      "Retained earnings are the cheapest source but limited by profit.",
+      "Factoring turns debtors into cash quickly."
+     ],
+     "exercises": [
+      {
+       "prompt": "Profit kept in the business is called",
+       "options": [
+        "overdraft",
+        "retained earnings",
+        "debenture",
+        "mortgage"
+       ],
+       "correctIndex": 1,
+       "explanation": "Internal source."
+      },
+      {
+       "prompt": "Buying goods now and paying the supplier later is",
+       "options": [
+        "trade credit",
+        "factoring",
+        "hire purchase",
+        "leasing"
+       ],
+       "correctIndex": 0,
+       "explanation": "Short-term finance."
+      },
+      {
+       "prompt": "Selling debts to a factor for immediate cash is",
+       "options": [
+        "leasing",
+        "venture capital",
+        "a mortgage",
+        "factoring"
+       ],
+       "correctIndex": 3,
+       "explanation": "It speeds cash receipts."
+      }
+     ],
+     "figure": {
+      "file": "bua102-sources.png",
+      "alt": "Sources of business finance, internal and external, by period.",
+      "caption": "Sources of business finance, internal and external, by period."
+     }
+    },
+    {
+     "id": "sou2",
+     "title": "Medium- and long-term sources and choice",
+     "body": [
+      "Long-term finance (over five years) is used for fixed assets and expansion. Examples are ordinary shares (equity), preference shares, debentures and long-term loans, mortgages, development bank loans and venture capital. Ordinary shares carry no fixed dividend and give voting rights; preference shares carry a fixed dividend; debentures are loans carrying fixed interest, often secured on assets.",
+      "Development finance institutions in Nigeria include the Bank of Industry, the Nigerian Agricultural, Co-operative and Rural Development Bank, and the Nigerian Export-Import Bank. Small firms also use co-operatives, microfinance banks, family and friends and government schemes.",
+      "Factors in choosing a source: cost (interest and fees), risk and repayment period, control (issuing shares dilutes control; loans do not), flexibility, security required, tax treatment (interest is tax-deductible, dividends are not), the firm's size and credit standing, and the purpose. The matching principle says to finance long-term assets with long-term funds and short-term needs with short-term funds; using short-term money for long-term assets risks a liquidity crisis.",
+      "**Quick recap**",
+      "**Medium:** term loans, hire purchase, leasing.",
+      "**Long:** ordinary shares, preference shares, debentures, long-term loans, venture capital.",
+      "**Choose by:** cost, risk, control, flexibility, tax, purpose.",
+      "**Exam trap:** Do not finance a long-term asset with a short-term overdraft. Interest is tax-deductible but dividends are not."
+     ],
+     "keyPoints": [
+      "Matching principle: long-term assets with long-term funds.",
+      "Interest is tax-deductible; dividends are not."
+     ],
+     "exercises": [
+      {
+       "prompt": "Paying rent for the use of equipment that the lessor owns is",
+       "options": [
+        "hire purchase",
+        "a debenture",
+        "a share",
+        "leasing"
+       ],
+       "correctIndex": 3,
+       "explanation": "The lessor retains ownership."
+      },
+      {
+       "prompt": "A loan to a company at fixed interest, often secured, is a",
+       "options": [
+        "ordinary share",
+        "preference share",
+        "debenture",
+        "retained profit"
+       ],
+       "correctIndex": 2,
+       "explanation": "Debentures are debt."
+      },
+      {
+       "prompt": "Issuing new ordinary shares may",
+       "options": [
+        "increase debt",
+        "dilute existing owners' control",
+        "raise interest",
+        "avoid dividends for ever"
+       ],
+       "correctIndex": 1,
+       "explanation": "New owners share control."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Internal sources: retained earnings, depreciation provisions, sale of assets; external: equity, loans, trade credit, overdrafts, leasing"
+  },
+  {
+   "id": "ratios",
+   "intro": "This topic explains how to analyse financial statements using ratios (liquidity, activity, leverage, profitability) and how to manage working capital: cash, inventories, receivables and marketable securities.",
+   "sections": [
+    {
+     "id": "rat1",
+     "title": "Ratio analysis",
+     "body": [
+      "**In simple words:** Ratios compare two figures so we can judge a business. Liquidity ratios check if it can pay soon-due bills, and profitability ratios check if it earns enough.",
+      "Financial analysis uses the income statement and balance sheet to judge a firm's performance and position. Ratios compare one figure with another and are easier to interpret than raw numbers. A ratio is useful only when compared with past years, with competitors and with industry norms.",
+      "Liquidity ratios show ability to pay short-term debts. Current ratio = current assets ÷ current liabilities; a ratio of about 2:1 was traditionally seen as healthy, though it varies by industry. Quick (acid-test) ratio = (current assets − inventory) ÷ current liabilities; it excludes stock, which is harder to turn into cash quickly; about 1:1 is usually satisfactory.",
+      "Activity (efficiency) ratios show how well assets are used. Inventory turnover = cost of goods sold ÷ average inventory; a higher figure means faster sales. Receivables turnover and collection period = receivables ÷ credit sales × 365 days show how quickly customers pay. Total asset turnover = sales ÷ total assets.",
+      "Leverage (gearing) ratios show how much of the business is financed by debt. Debt ratio = total debt ÷ total assets. Debt-equity ratio = debt ÷ equity. High debt raises risk because interest must be paid whether or not there is profit. Interest cover = profit before interest and tax ÷ interest.",
+      "**Quick recap**",
+      "**Liquidity:** current ratio, quick ratio.",
+      "**Activity:** inventory turnover, collection period.",
+      "**Leverage:** debt ratio, interest cover.",
+      "**Profitability:** gross and net margin, ROA, ROE, EPS."
+     ],
+     "keyPoints": [
+      "Compare ratios with past years and competitors.",
+      "Quick ratio excludes stock."
+     ],
+     "exercises": [
+      {
+       "prompt": "Current assets ₦600,000 and current liabilities ₦300,000 give a current ratio of",
+       "options": [
+        "0.5:1",
+        "2:1",
+        "3:1",
+        "1:1"
+       ],
+       "correctIndex": 1,
+       "explanation": "600 ÷ 300."
+      },
+      {
+       "prompt": "Sales ₦1,000,000 and gross profit ₦400,000 give a gross margin of",
+       "options": [
+        "40%",
+        "60%",
+        "4%",
+        "25%"
+       ],
+       "correctIndex": 0,
+       "explanation": "400 ÷ 1,000."
+      },
+      {
+       "prompt": "The ratio that excludes stock from current assets is the",
+       "options": [
+        "debt ratio",
+        "ROE",
+        "EPS",
+        "quick ratio"
+       ],
+       "correctIndex": 3,
+       "explanation": "Stock is the least liquid asset."
+      }
+     ]
+    },
+    {
+     "id": "rat2",
+     "title": "Working capital management",
+     "body": [
+      "Profitability ratios show returns. Gross profit margin = gross profit ÷ sales × 100. Net profit margin = net profit ÷ sales × 100. Return on assets (ROA) = net profit ÷ total assets. Return on equity (ROE) = net profit ÷ owners' equity. Earnings per share (EPS) = profit available to ordinary shareholders ÷ number of ordinary shares. Example: sales ₦1,000,000, cost of goods sold ₦600,000, net profit ₦100,000 gives gross margin 40 percent and net margin 10 percent. With current assets ₦600,000, current liabilities ₦300,000 and stock ₦200,000, the current ratio is 2:1 and the quick ratio is 1.33:1.",
+      "Limits of ratio analysis: based on historical cost accounts; different accounting policies make comparison hard; inflation distorts figures; window dressing can flatter results; and ratios give signals, not answers.",
+      "Working capital management: gross working capital is the total of current assets; net working capital (NWC) = current assets − current liabilities. Components are cash, inventories (stock), receivables (debtors) and marketable securities. The aim is to balance liquidity against profitability: too little working capital risks being unable to pay bills, while too much ties up funds that could earn a return. Cash management keeps enough cash for transactions, precautions and opportunities, forecasts cash flows and invests surplus in marketable securities. Inventory management avoids overstocking and stock-outs. Receivables management sets credit policy (terms, screening customers, collection). Overtrading happens when a firm expands sales faster than its working capital can support.",
+      "**Quick recap**",
+      "**NWC** = current assets − current liabilities.",
+      "**Components:** cash, inventories, receivables, marketable securities.",
+      "**Balance** liquidity against profitability.",
+      "**Exam trap:** The quick ratio excludes stock. Work out current ratio as current assets divided by current liabilities, not the other way round."
+     ],
+     "keyPoints": [
+      "Too much working capital ties up funds.",
+      "Overtrading: sales grow faster than working capital."
+     ],
+     "exercises": [
+      {
+       "prompt": "Current assets ₦500,000 and current liabilities ₦350,000 give net working capital of",
+       "options": [
+        "₦850,000",
+        "₦175,000",
+        "₦500,000",
+        "₦150,000"
+       ],
+       "correctIndex": 3,
+       "explanation": "500 − 350."
+      },
+      {
+       "prompt": "Amounts owed to the firm by customers are",
+       "options": [
+        "payables",
+        "inventory",
+        "receivables (debtors)",
+        "equity"
+       ],
+       "correctIndex": 2,
+       "explanation": "Money to be collected."
+      },
+      {
+       "prompt": "Surplus cash that is invested for a short time is put into",
+       "options": [
+        "fixed assets",
+        "marketable securities",
+        "debentures",
+        "shares of the firm"
+       ],
+       "correctIndex": 1,
+       "explanation": "Liquid short-term investments."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Current ratio = CA ÷ CL; quick ratio = (CA − stock) ÷ CL; net working capital = CA − CL"
+  },
+  {
+   "id": "capmarkets",
+   "intro": "This topic explains the financial system, the money market and the capital market, primary and secondary markets, the main institutions (CBN, banks, SEC, stock exchange) and the instruments traded.",
+   "sections": [
+    {
+     "id": "cap1",
+     "title": "Money market and capital market",
+     "body": [
+      "**In simple words:** Financial markets are where savers meet borrowers. The money market handles loans up to one year, and the capital market handles longer-term money such as shares and bonds.",
+      "The financial system links savers, who have surplus funds, with borrowers, who need funds. Financial markets are the places and arrangements where funds are raised and securities traded. They channel savings into investment, provide a way to convert securities into cash, set prices for securities and lower the cost of raising funds.",
+      "Financial markets are divided into the money market and the capital market. The money market deals in short-term funds, usually up to one year. Instruments include treasury bills (short-term government securities sold at a discount), commercial paper, bankers' acceptances, certificates of deposit and inter-bank (call) money. Institutions include the Central Bank of Nigeria (CBN), commercial banks, discount houses and merchant banks. The money market supplies working capital and lets government and banks manage liquidity.",
+      "The capital market deals in long-term funds, generally over one year. Instruments include ordinary and preference shares (equity), and bonds and debentures (debt), such as federal government bonds and corporate bonds. Institutions include the stock exchange (the Nigerian Stock Exchange, now NGX), stockbrokers, issuing houses, registrars, merchant banks and development banks, pension funds and insurance companies, with the Securities and Exchange Commission (SEC) as regulator.",
+      "**Quick recap**",
+      "**Money market:** short-term (≤ 1 year): treasury bills, commercial paper, bankers' acceptances, certificates of deposit.",
+      "**Capital market:** long-term: shares, bonds, debentures.",
+      "**Regulator:** SEC."
+     ],
+     "keyPoints": [
+      "The CBN runs monetary policy and supervises banks.",
+      "Treasury bills are sold at a discount."
+     ],
+     "exercises": [
+      {
+       "prompt": "A short-term government security sold at a discount is a",
+       "options": [
+        "debenture",
+        "treasury bill",
+        "ordinary share",
+        "mortgage"
+       ],
+       "correctIndex": 1,
+       "explanation": "Money market instrument."
+      },
+      {
+       "prompt": "Long-term funds are traded in the",
+       "options": [
+        "capital market",
+        "money market",
+        "local market",
+        "black market"
+       ],
+       "correctIndex": 0,
+       "explanation": "Over one year."
+      },
+      {
+       "prompt": "The regulator of the capital market in Nigeria is the",
+       "options": [
+        "NAFDAC",
+        "SON",
+        "NDIC",
+        "Securities and Exchange Commission"
+       ],
+       "correctIndex": 3,
+       "explanation": "SEC."
+      }
+     ],
+     "figure": {
+      "file": "bua102-markets.png",
+      "alt": "The money market deals in short-term funds, the capital market in long-term funds.",
+      "caption": "The money market deals in short-term funds, the capital market in long-term funds."
+     }
+    },
+    {
+     "id": "cap2",
+     "title": "Primary and secondary markets and institutions",
+     "body": [
+      "The capital market has two parts. The primary market is where new securities are issued for the first time and the company receives the money, for example through a public offer, offer for subscription, rights issue, private placement or initial public offering (IPO). The secondary market is where existing securities are traded among investors; the company does not receive the money. The stock exchange is the main secondary market and gives liquidity to investors, which makes investors more willing to buy new securities in the primary market.",
+      "Roles of the main institutions: the CBN issues currency, regulates banks, manages the exchange rate and conducts monetary policy, and is banker to government and banks. Commercial banks take deposits and lend to businesses and individuals. Merchant banks give advice, underwrite issues and arrange finance for companies. Development banks supply long-term finance for industry, agriculture and exports. The SEC registers securities and operators, protects investors and keeps the market fair. Stockbrokers buy and sell securities for clients. Issuing houses organise public issues.",
+      "Benefits of an efficient capital market: it mobilises savings for long-term investment, enables firms to raise equity and debt, spreads ownership (including through privatisation), supports economic growth and provides price information. Problems include low awareness among the public, low market capitalisation compared with large economies, weak corporate governance and vulnerability to shocks.",
+      "**Quick recap**",
+      "**Primary:** new issues; company gets the money (IPO, rights issue, placement).",
+      "**Secondary:** trading of existing securities; stock exchange.",
+      "**Institutions:** CBN, banks, merchant banks, development banks, stockbrokers, issuing houses.",
+      "**Exam trap:** In the primary market the company receives the money; in the secondary market investors trade among themselves and the company receives nothing."
+     ],
+     "keyPoints": [
+      "The secondary market gives liquidity to investors.",
+      "Merchant banks advise and underwrite issues."
+     ],
+     "exercises": [
+      {
+       "prompt": "When a company sells new shares to the public for the first time, this is the",
+       "options": [
+        "secondary market",
+        "money market only",
+        "black market",
+        "primary market"
+       ],
+       "correctIndex": 3,
+       "explanation": "It raises fresh funds."
+      },
+      {
+       "prompt": "Trading of existing shares between investors takes place in the",
+       "options": [
+        "primary market",
+        "bond market only",
+        "secondary market",
+        "insurance market"
+       ],
+       "correctIndex": 2,
+       "explanation": "The company receives nothing."
+      },
+      {
+       "prompt": "An investor who buys shares from another investor on the exchange is dealing in the",
+       "options": [
+        "primary market",
+        "secondary market",
+        "money market",
+        "grant market"
+       ],
+       "correctIndex": 1,
+       "explanation": "Existing securities."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Money market = short-term funds (up to one year); capital market = long-term funds (over one year)"
+  },
+  {
+   "id": "hrmintro",
+   "intro": "This topic explains what human resource management (HRM) is, how it differs from personnel management, its main activities, and the resourcing activities of human resource planning, recruitment, selection and induction.",
+   "sections": [
+    {
+     "id": "hrm1",
+     "title": "Concept of HRM and its activities",
+     "body": [
+      "**In simple words:** Human resource management is about getting the right people, keeping them motivated and developing them. It starts with planning how many and what kind of staff are needed.",
+      "Human resource management (HRM) is the strategic and coherent approach to managing an organisation's most valued assets: the people who work in it and contribute to its goals. Its aim is to get the right people, with the right skills, in the right jobs, at the right time, motivated and committed.",
+      "HRM and personnel management are related but different. Personnel management is traditionally seen as an administrative, record-keeping and welfare function carried out by a specialist department, treating labour as a cost. HRM is seen as strategic, linked to corporate objectives, treats employees as assets to be developed, stresses commitment and culture, and recognises that line managers share responsibility for managing people. Both recognise that line managers must be involved.",
+      "The main HRM activities are: human resource planning and resourcing (getting people in); human resource development (training and development); performance management (appraisal and feedback); reward management (pay and benefits); employee relations (industrial relations, discipline and grievance); and employee administration (records, health and safety, welfare, law). Job analysis and evaluation support all of these.",
+      "Resourcing begins with human resource planning: forecasting the organisation's future demand for people (using business plans, sales forecasts, labour turnover and productivity), analysing the supply (current staff, skills, retirements, resignations, labour market) and planning action to close gaps: recruitment, training, redeployment, retention or redundancy.",
+      "**Quick recap**",
+      "**HRM:** strategic management of people as assets.",
+      "**Activities:** resourcing, development, performance management, reward, employee relations.",
+      "**HRM vs personnel management:** strategic, asset view, line managers involved."
+     ],
+     "keyPoints": [
+      "Personnel management is more administrative.",
+      "HRM links people plans to business plans."
+     ],
+     "exercises": [
+      {
+       "prompt": "Treating employees as valuable assets to be developed is the view of",
+       "options": [
+        "narrow personnel administration only",
+        "no management",
+        "HRM",
+        "scientific management only"
+       ],
+       "correctIndex": 2,
+       "explanation": "HRM is strategic."
+      },
+      {
+       "prompt": "Which is a core HRM activity?",
+       "options": [
+        "Plant layout",
+        "Reward management",
+        "Stock control",
+        "Advertising"
+       ],
+       "correctIndex": 1,
+       "explanation": "Pay and benefits."
+      },
+      {
+       "prompt": "Human resource planning is mainly about",
+       "options": [
+        "forecasting people needs and supply",
+        "advertising goods",
+        "stock counting",
+        "paying tax"
+       ],
+       "correctIndex": 0,
+       "explanation": "It plans the workforce."
+      }
+     ],
+     "figure": {
+      "file": "bua102-hrm.png",
+      "alt": "The main activities of human resource management.",
+      "caption": "The main activities of human resource management."
+     }
+    },
+    {
+     "id": "hrm2",
+     "title": "Recruitment, selection and induction",
+     "body": [
+      "Recruitment is the process of attracting a pool of suitable applicants. Internal sources (promotion, transfer, staff referrals) are cheaper, faster and motivating, but limit new ideas. External sources include newspaper and online advertisements, employment agencies, educational institutions, professional bodies, walk-ins and recommendations. The steps are: identify the vacancy, prepare a job description and job specification, choose sources, advertise, and collect applications.",
+      "Selection is choosing the best candidate from the applicants. The steps usually include screening applications, shortlisting, tests (aptitude, skill, personality), interviews (structured, panel), checking references, medical examination and the job offer. Good selection should be valid, reliable, fair and legal. After selection comes induction (orientation): introducing the new employee to the organisation, its rules, culture and co-workers, so that he or she settles in quickly.",
+      "Challenges of HRM practice in Nigeria include pressure to hire by ethnic or political connection rather than merit (the federal character and nepotism problem), ghost workers in public payrolls, high unemployment giving poor quality applicants, weak HR information systems, low pay and poor welfare leading to brain drain, and the difficulty of testing and verifying certificates.",
+      "**Quick recap**",
+      "**Recruitment:** attract a pool of suitable applicants (internal and external sources).",
+      "**Selection:** choose the best (application, tests, interview, references, medical).",
+      "**Induction:** orient the new employee.",
+      "**Exam trap:** Recruitment attracts applicants; selection chooses among them. They are two different steps."
+     ],
+     "keyPoints": [
+      "Internal recruitment motivates staff.",
+      "Selection should be valid, reliable and fair."
+     ],
+     "exercises": [
+      {
+       "prompt": "Filling a vacancy by promoting a present employee is",
+       "options": [
+        "external recruitment",
+        "induction",
+        "selection only",
+        "internal recruitment"
+       ],
+       "correctIndex": 3,
+       "explanation": "It uses internal sources."
+      },
+      {
+       "prompt": "Choosing the best candidate from the applicants is",
+       "options": [
+        "recruitment",
+        "induction",
+        "appraisal",
+        "selection"
+       ],
+       "correctIndex": 3,
+       "explanation": "Selection follows recruitment."
+      },
+      {
+       "prompt": "Introducing a new employee to the organisation is",
+       "options": [
+        "recruitment",
+        "appraisal",
+        "induction",
+        "dismissal"
+       ],
+       "correctIndex": 2,
+       "explanation": "Orientation."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "HRM activities: resourcing, development, performance management, reward, employee relations"
+  },
+  {
+   "id": "hrdev",
+   "intro": "This topic explains training and development, performance management and appraisal, reward management, job analysis and job evaluation.",
+   "sections": [
+    {
+     "id": "hrd1",
+     "title": "Training, development and appraisal",
+     "body": [
+      "**In simple words:** This topic covers training staff, appraising their work and rewarding them fairly. Job analysis describes the job, and job evaluation decides what it is worth.",
+      "Human resource development (HRD) aims to improve the knowledge, skills and abilities of employees so that they can perform well now and in the future. Training is short-term and job-specific, preparing people for present tasks; development is longer-term and broader, preparing people for future responsibility. Training is needed because of new technology, new employees, performance gaps, promotion and changing laws.",
+      "Steps in training: identify needs (from performance appraisal, job analysis and organisational goals), design the programme, deliver it and evaluate results. On-the-job methods include induction, coaching, job rotation, understudy and delegation. Off-the-job methods include lectures, seminars and workshops, case studies, role play, simulation, vestibule training (a practice area that copies the workplace) and courses at outside institutions. Development methods include mentoring, planned career moves, study leave and management development programmes. Some Nigerian firms run student industrial training programmes (SIWES) and graduate trainee schemes.",
+      "Performance management is a continuing process of setting objectives, reviewing performance, giving feedback and planning improvement so that people and teams contribute to organisational goals. Performance appraisal is the formal assessment of an employee's job performance. Purposes include deciding pay, promotion and training needs, giving feedback and motivating staff. Methods include ranking, graphic rating scales, essay appraisal, critical incidents, management by objectives (MBO), behaviourally anchored rating scales (BARS) and 360-degree feedback from bosses, peers, subordinates and customers. Common errors are the halo effect, leniency or severity, central tendency and bias.",
+      "**Quick recap**",
+      "**Training:** short-term, job-specific; **development:** long-term, broader.",
+      "**On-the-job:** coaching, job rotation, understudy. **Off-the-job:** lectures, case studies, simulation.",
+      "**Appraisal methods:** ranking, rating scales, MBO, BARS, 360-degree."
+     ],
+     "keyPoints": [
+      "Training needs come from appraisal and job analysis.",
+      "The halo effect is a common rating error."
+     ],
+     "exercises": [
+      {
+       "prompt": "Learning while doing the job under supervision is",
+       "options": [
+        "off-the-job training",
+        "induction only",
+        "on-the-job training",
+        "appraisal"
+       ],
+       "correctIndex": 2,
+       "explanation": "Practical learning at work."
+      },
+      {
+       "prompt": "Feedback from bosses, peers, subordinates and customers is called",
+       "options": [
+        "ranking",
+        "360-degree appraisal",
+        "essay appraisal",
+        "critical incident"
+       ],
+       "correctIndex": 1,
+       "explanation": "Multi-source feedback."
+      },
+      {
+       "prompt": "Rating a worker high in everything because of one strong trait is the",
+       "options": [
+        "halo effect",
+        "central tendency",
+        "leniency only",
+        "severity"
+       ],
+       "correctIndex": 0,
+       "explanation": "A rating error."
+      }
+     ]
+    },
+    {
+     "id": "hrd2",
+     "title": "Reward, job analysis and job evaluation",
+     "body": [
+      "Reward management deals with pay and benefits. A reward system includes basic pay, incentives and bonuses, profit sharing, share schemes, fringe benefits (housing, transport, medical, pension, leave) and non-financial rewards such as recognition and promotion. Good pay systems are fair, competitive, consistent, legal and affordable.",
+      "Job analysis is the systematic study of a job to find its duties, skills and conditions. Methods include observation, interviews, questionnaires and work diaries. The results are the job description (what the job involves) and the job specification (the qualities needed in the job holder). Job evaluation ranks jobs by their worth to the organisation so that a fair pay structure can be built. Methods are job ranking, job classification (grading), the points method and factor comparison.",
+      "Challenges of HRM in Nigeria include weak training budgets, poor appraisal systems where scores are influenced by favouritism, low pay and delayed salaries, and the gap between graduate skills and employers' needs.",
+      "**Quick recap**",
+      "**Reward:** basic pay, bonuses, profit sharing, fringe benefits, recognition.",
+      "**Job analysis:** observation, interview, questionnaire → job description + specification.",
+      "**Job evaluation:** ranking, classification, points, factor comparison.",
+      "**Exam trap:** A job description states the duties; a job specification states the person required. Job evaluation rates the job, not the person."
+     ],
+     "keyPoints": [
+      "Job evaluation sets fair relative pay.",
+      "Non-financial rewards also motivate."
+     ],
+     "exercises": [
+      {
+       "prompt": "A written statement of the duties of a job is a",
+       "options": [
+        "job specification",
+        "budget",
+        "balance sheet",
+        "job description"
+       ],
+       "correctIndex": 3,
+       "explanation": "It describes the job."
+      },
+      {
+       "prompt": "Ranking jobs in order of importance is the",
+       "options": [
+        "points method",
+        "MBO",
+        "BARS",
+        "job ranking method"
+       ],
+       "correctIndex": 3,
+       "explanation": "A simple job evaluation method."
+      },
+      {
+       "prompt": "Housing and transport allowances are",
+       "options": [
+        "basic pay",
+        "taxes",
+        "fringe benefits",
+        "penalties"
+       ],
+       "correctIndex": 2,
+       "explanation": "They are part of the reward package."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Job analysis → job description and job specification; job evaluation → job grades and pay structure"
+  },
+  {
+   "id": "relations",
+   "intro": "This topic explains employee relations, trade unions, collective bargaining, grievance and discipline, industrial disputes and their settlement in Nigeria.",
+   "sections": [
+    {
+     "id": "rel1",
+     "title": "Unions, collective bargaining, grievance and discipline",
+     "body": [
+      "**In simple words:** Employee relations is about how employers and workers get along. Unions speak for workers, and when disputes happen they can be settled by talks, conciliation, mediation, arbitration or court.",
+      "Employee relations (industrial relations) is the management of the relationship between employers and employees, individually and collectively. Good relations lead to higher morale, less conflict and higher productivity.",
+      "A trade union is an organisation of workers formed to protect and advance their interests, especially pay, conditions and job security. In Nigeria trade unions are organised in industry or professional unions and federated under the Nigeria Labour Congress (NLC), the Trade Union Congress (TUC) and related bodies; employers are organised in bodies such as the Nigeria Employers' Consultative Association (NECA). The Trade Unions Act and the Labour Act govern the rights of workers and unions. Unions provide representation, collective bargaining, welfare services and a voice in policy.",
+      "Collective bargaining is negotiation between union representatives and employers or employers' associations about pay, hours, conditions and other terms. The outcome is a collective agreement that binds both sides. Advantages are stronger bargaining power for workers and orderly settlement for employers; a disadvantage is that failed negotiations can lead to disputes.",
+      "Grievances are complaints by employees about their treatment. A good grievance procedure lets the employee raise the problem first with the immediate supervisor, then with higher management, then with a union or HR official, and finally to arbitration if unresolved. Discipline is corrective action against misconduct or poor performance; it should be fair, consistent and follow steps such as an oral warning, a written warning, suspension and dismissal, with the employee given a hearing.",
+      "**Quick recap**",
+      "**Trade union:** workers' organisation (NLC, TUC).",
+      "**Collective bargaining:** union–employer negotiation → collective agreement.",
+      "**Discipline:** oral warning, written warning, suspension, dismissal; fair hearing."
+     ],
+     "keyPoints": [
+      "A grievance procedure moves up the management ladder.",
+      "NECA represents employers."
+     ],
+     "exercises": [
+      {
+       "prompt": "Negotiation between union and employers on pay and conditions is",
+       "options": [
+        "conciliation",
+        "arbitration",
+        "collective bargaining",
+        "a lockout"
+       ],
+       "correctIndex": 2,
+       "explanation": "The bargaining process."
+      },
+      {
+       "prompt": "The central federation of trade unions in Nigeria includes the",
+       "options": [
+        "NECA",
+        "Nigeria Labour Congress",
+        "SEC",
+        "NAFDAC"
+       ],
+       "correctIndex": 1,
+       "explanation": "NLC."
+      },
+      {
+       "prompt": "Which is usually the first step in discipline?",
+       "options": [
+        "An oral warning",
+        "Dismissal",
+        "Suspension",
+        "Court action"
+       ],
+       "correctIndex": 0,
+       "explanation": "Start with the mildest action."
+      }
+     ],
+     "figure": {
+      "file": "bua102-disputes.png",
+      "alt": "Ways of settling industrial disputes, from informal talks to court judgement.",
+      "caption": "Ways of settling industrial disputes, from informal talks to court judgement."
+     }
+    },
+    {
+     "id": "rel2",
+     "title": "Industrial action and settlement of disputes",
+     "body": [
+      "Industrial disputes are disagreements between employers and workers. Forms of industrial action by workers include strikes (withdrawal of labour), go-slows, work-to-rule, sit-ins and picketing. Employers may respond with lockouts (closing the workplace to prevent workers working) or dismissal. Causes include pay, conditions, redundancy, victimisation, recognition of unions and management style.",
+      "Settlement of disputes follows a ladder. Negotiation directly between the parties comes first. Conciliation uses a third party, such as the Ministry of Labour, to help the parties reach agreement. Mediation uses a neutral person who may suggest terms. Arbitration refers the dispute to an impartial arbitrator or to the Industrial Arbitration Panel whose award may be binding. Adjudication is a final decision by a court, in Nigeria the National Industrial Court, which has jurisdiction over labour matters.",
+      "Good employee relations are built by fair pay, open communication, joint consultation, safe conditions, clear rules, prompt handling of grievances and respect for workers' rights.",
+      "**Quick recap**",
+      "**Workers:** strike, go-slow, work-to-rule, picketing, sit-in.",
+      "**Employers:** lockout.",
+      "**Settlement:** negotiation, conciliation, mediation, arbitration, adjudication (National Industrial Court).",
+      "**Exam trap:** Know the order of settlement: negotiation, conciliation, mediation, arbitration, adjudication. A lockout is by employers; a strike is by workers."
+     ],
+     "keyPoints": [
+      "Arbitration awards may be binding.",
+      "Conciliation uses a third party to help reach agreement."
+     ],
+     "exercises": [
+      {
+       "prompt": "Withdrawal of labour by workers is a",
+       "options": [
+        "lockout",
+        "dismissal",
+        "promotion",
+        "strike"
+       ],
+       "correctIndex": 3,
+       "explanation": "Industrial action."
+      },
+      {
+       "prompt": "Closing the workplace to stop workers from working is a",
+       "options": [
+        "strike",
+        "go-slow",
+        "sit-in",
+        "lockout"
+       ],
+       "correctIndex": 3,
+       "explanation": "An employer's action."
+      },
+      {
+       "prompt": "A final decision on a labour dispute by the National Industrial Court is",
+       "options": [
+        "negotiation",
+        "conciliation",
+        "adjudication",
+        "mediation"
+       ],
+       "correctIndex": 2,
+       "explanation": "Court judgement."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Industrial dispute settlement: negotiation → conciliation → mediation → arbitration → adjudication"
+  },
+  {
+   "id": "mktintro",
+   "intro": "This topic explains what marketing is, the marketing concepts, its functions, the marketing information system and research process, and market segmentation, targeting and positioning.",
+   "sections": [
+    {
+     "id": "mki1",
+     "title": "Marketing concepts and research",
+     "body": [
+      "**In simple words:** Marketing means finding out what customers want and giving it to them at a profit. Good marketers first research the market, then divide it into groups and choose the ones to serve.",
+      "Marketing is the process of creating, communicating and delivering value to customers and managing customer relationships so that the organisation and its stakeholders benefit. It is not just selling or advertising: it starts with identifying customer needs and ends with satisfying them at a profit. A need is a basic requirement such as food; a want is a need shaped by culture and personality, such as a particular brand of food; demand is a want backed by ability to pay.",
+      "Marketing concepts (orientations) show how firms have thought about the market. The production concept holds that customers prefer products that are widely available and cheap, so the firm focuses on efficient production. The product concept holds that customers prefer the best quality, so the firm focuses on improving the product. The selling concept holds that customers will not buy enough unless the firm sells aggressively. The marketing concept holds that success comes from identifying and satisfying customer needs better than competitors: it focuses on the customer, uses integrated marketing and aims at profit through customer satisfaction. The societal marketing concept adds the long-term interest of society and the environment alongside customers and profit.",
+      "Functions of marketing include marketing research, product planning and development, pricing, distribution (physical distribution and channels), promotion, selling, branding, packaging, storage, transport, financing, risk-taking and after-sales service.",
+      "A marketing information system (MIS) collects, sorts, analyses and distributes timely information to marketing decision makers. Its parts are the internal records system (sales, orders, costs), the marketing intelligence system (everyday information about the environment), the marketing research system and the analytical marketing system.",
+      "**Quick recap**",
+      "**Concepts:** production, product, selling, marketing, societal.",
+      "**MIS:** internal records, intelligence, research, analytical systems.",
+      "**Research steps:** define problem, plan, implement, interpret and report."
+     ],
+     "keyPoints": [
+      "Marketing concept = satisfy customers at a profit.",
+      "Secondary data are cheaper but may be outdated."
+     ],
+     "exercises": [
+      {
+       "prompt": "The belief that success comes from satisfying customer needs better than competitors is the",
+       "options": [
+        "production concept",
+        "selling concept",
+        "marketing concept",
+        "product concept"
+       ],
+       "correctIndex": 2,
+       "explanation": "Customer focus."
+      },
+      {
+       "prompt": "Data collected fresh for the problem in hand are",
+       "options": [
+        "secondary data",
+        "old data",
+        "primary data",
+        "no data"
+       ],
+       "correctIndex": 2,
+       "explanation": "First-hand."
+      },
+      {
+       "prompt": "Which is the first step in the marketing research process?",
+       "options": [
+        "Report the findings",
+        "Define the problem and objectives",
+        "Collect data",
+        "Choose a sample"
+       ],
+       "correctIndex": 1,
+       "explanation": "You must know the question first."
+      }
+     ],
+     "figure": {
+      "file": "bua102-mix.png",
+      "alt": "The marketing mix of four Ps built around the target market.",
+      "caption": "The marketing mix of four Ps built around the target market."
+     }
+    },
+    {
+     "id": "mki2",
+     "title": "Segmentation, targeting and positioning",
+     "body": [
+      "Marketing research is the systematic design, collection, analysis and reporting of data about a marketing situation. The process has four main steps: define the problem and research objectives; develop the research plan (sources, methods, sample, instruments, budget); implement it (collect and analyse data); interpret and report the findings. Primary data are collected fresh for the problem at hand (surveys, interviews, observation, experiments); secondary data already exist (company records, government publications, trade journals, the internet). Advantages of secondary data are low cost and speed; limits are that it may be outdated or not fit the problem.",
+      "Market segmentation divides a market into distinct groups of buyers with similar needs who may need separate products or marketing mixes. Bases include geographic (region, urban or rural), demographic (age, gender, income, education), psychographic (lifestyle, personality) and behavioural (usage rate, loyalty, benefits sought). Good segments are measurable, accessible, substantial and actionable. Targeting means choosing which segments to serve: undifferentiated (mass) marketing, differentiated marketing (several segments, each with its own mix), concentrated (niche) marketing, or micromarketing. Positioning means arranging for the product to occupy a clear, distinctive and desirable place in the minds of target customers relative to competitors, for example a product positioned on quality, price or convenience. Segmentation, targeting and positioning (STP) is the core of marketing strategy.",
+      "Consumer behaviour is influenced by cultural, social (family, reference groups), personal (age, job, income) and psychological (motivation, perception, learning, attitudes) factors. The buying process has five stages: need recognition, information search, evaluation of alternatives, purchase decision and post-purchase behaviour.",
+      "**Quick recap**",
+      "**Segmentation bases:** geographic, demographic, psychographic, behavioural.",
+      "**Targeting:** mass, differentiated, concentrated.",
+      "**Positioning:** a clear place in customers' minds.",
+      "**Exam trap:** Marketing is not the same as selling. The marketing concept starts with the customer, while the selling concept starts with the product."
+     ],
+     "keyPoints": [
+      "STP is the core of marketing strategy.",
+      "Buying process: need, search, evaluate, purchase, post-purchase."
+     ],
+     "exercises": [
+      {
+       "prompt": "Dividing a market by age, gender and income is",
+       "options": [
+        "demographic segmentation",
+        "geographic segmentation",
+        "psychographic segmentation",
+        "behavioural segmentation"
+       ],
+       "correctIndex": 0,
+       "explanation": "Personal statistics."
+      },
+      {
+       "prompt": "Serving one small specialised segment is",
+       "options": [
+        "mass marketing",
+        "differentiated marketing",
+        "no marketing",
+        "concentrated (niche) marketing"
+       ],
+       "correctIndex": 3,
+       "explanation": "One focused segment."
+      },
+      {
+       "prompt": "Positioning a product as the cheapest in the market is based on",
+       "options": [
+        "quality only",
+        "colour only",
+        "tax",
+        "price"
+       ],
+       "correctIndex": 3,
+       "explanation": "It builds an image."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Marketing research steps: define the problem and objectives → develop the research plan → implement → interpret and report"
+  },
+  {
+   "id": "mktmix",
+   "intro": "This topic covers the marketing mix, the product (levels, classification, product life cycle, branding, packaging) and pricing (objectives, factors and methods).",
+   "sections": [
+    {
+     "id": "mkm1",
+     "title": "Product, life cycle, brand and packaging",
+     "body": [
+      "**In simple words:** The marketing mix is the product, its price, where it is sold and how it is promoted. This topic covers the product, its life cycle, branding and pricing.",
+      "The marketing mix is the set of controllable tools a firm combines to get the response it wants from its target market. The classic 4 Ps are product, price, place (distribution) and promotion; for services three more are often added: people, process and physical evidence.",
+      "A product is anything offered to a market to satisfy a want or need: goods, services, ideas, persons and places. Product levels: the core benefit (the basic need satisfied), the actual product (brand, quality, features, design, packaging) and the augmented product (warranty, delivery, installation, after-sales service). Classification: consumer goods are convenience goods (bought often with little effort such as sugar and soap), shopping goods (compared on price and quality such as furniture), speciality goods (unique, brand-loyal buyers) and unsought goods (such as insurance). Industrial goods include raw materials, components, capital goods and supplies.",
+      "The product life cycle (PLC) describes stages in a product's sales and profit over time: introduction (slow sales, high costs, losses), growth (rapid sales, rising profit, competitors enter), maturity (sales peak and then flatten, intense competition, profit begins to fall) and decline (falling sales and profit). Strategies change with the stage: in introduction build awareness; in growth improve quality and add features; in maturity modify the market, product or mix; in decline harvest, reduce cost or drop the product.",
+      "**Quick recap**",
+      "**Product levels:** core, actual, augmented.",
+      "**PLC:** introduction, growth, maturity, decline.",
+      "**Brand:** name/symbol identifying the seller's product.",
+      "**Packaging:** protect, contain, identify, inform, promote."
+     ],
+     "keyPoints": [
+      "Convenience, shopping, speciality, unsought goods.",
+      "New product stages end with commercialisation."
+     ],
+     "exercises": [
+      {
+       "prompt": "A warranty and after-sales service are part of the",
+       "options": [
+        "core product only",
+        "actual product only",
+        "price",
+        "augmented product"
+       ],
+       "correctIndex": 3,
+       "explanation": "Extra benefits."
+      },
+      {
+       "prompt": "The stage of the life cycle with rapid sales growth is",
+       "options": [
+        "introduction",
+        "maturity",
+        "decline",
+        "growth"
+       ],
+       "correctIndex": 3,
+       "explanation": "Sales rise fast."
+      },
+      {
+       "prompt": "Goods bought frequently with little effort are",
+       "options": [
+        "speciality goods",
+        "unsought goods",
+        "convenience goods",
+        "capital goods"
+       ],
+       "correctIndex": 2,
+       "explanation": "E.g. sugar."
+      }
+     ],
+     "figure": {
+      "file": "bua102-plc.png",
+      "alt": "The product life cycle",
+      "caption": "The product life cycle: sales and profit through four stages."
+     }
+    },
+    {
+     "id": "mkm2",
+     "title": "Pricing",
+     "body": [
+      "A brand is a name, term, sign, symbol or design that identifies a seller's product and differentiates it. Benefits of branding: easy recognition, loyalty, a premium price, legal protection (trademark) and easier promotion. Brand types include manufacturer's brands, private (distributor) brands and generic products. Packaging is the design and production of the container or wrapper. Its functions are protection, containment, identification, convenience, promotion and information. Labelling gives information such as contents, use and expiry date, and in Nigeria NAFDAC and SON set labelling standards. New product development stages: idea generation, screening, concept testing, business analysis, product development, test marketing, commercialisation.",
+      "Price is the amount of money charged for a product or service. It is the only element of the mix that produces revenue. Pricing objectives include survival, profit maximisation, market share, return on investment and image. Factors affecting price: costs, demand, competitors' prices, the product's stage in the life cycle, government regulation, and customer perception of value. Methods include cost-plus pricing (cost plus a markup), break-even or target return pricing, going-rate pricing (following competitors), perceived-value pricing, and tender pricing. Strategies include skimming (high initial price for new products, later lowered), penetration (low initial price to gain share quickly), psychological pricing (for example ₦999 instead of ₦1,000), discount pricing and price discrimination. Example of cost-plus pricing: a cost of ₦800 with a 25 percent markup on cost gives a price of ₦1,000.",
+      "**Quick recap**",
+      "**Objectives:** survival, profit, market share, ROI, image.",
+      "**Methods:** cost-plus, going-rate, perceived value, tender.",
+      "**Strategies:** skimming, penetration, psychological, discount.",
+      "**Exam trap:** Learn the four stages of the product life cycle in order: introduction, growth, maturity and decline. Skimming is a high starting price; penetration is a low one."
+     ],
+     "keyPoints": [
+      "Price is the only element that earns revenue.",
+      "Cost-plus: cost + markup."
+     ],
+     "exercises": [
+      {
+       "prompt": "A high initial price for a new product that is lowered later is",
+       "options": [
+        "penetration",
+        "skimming",
+        "going rate",
+        "cost-plus"
+       ],
+       "correctIndex": 1,
+       "explanation": "Taking the top of the market."
+      },
+      {
+       "prompt": "A cost of ₦800 with 25% markup on cost gives a price of",
+       "options": [
+        "₦1,000",
+        "₦1,025",
+        "₦825",
+        "₦200"
+       ],
+       "correctIndex": 0,
+       "explanation": "800 + 200."
+      },
+      {
+       "prompt": "A low initial price to win market share quickly is",
+       "options": [
+        "penetration pricing",
+        "skimming",
+        "tender pricing",
+        "going rate"
+       ],
+       "correctIndex": 0,
+       "explanation": "Fast entry."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Marketing mix (4 Ps): Product, Price, Place, Promotion"
+  },
+  {
+   "id": "mktpromo",
+   "intro": "This topic covers place (distribution channels and physical distribution), promotion (advertising, personal selling, sales promotion, publicity and public relations) and electronic marketing.",
+   "sections": [
+    {
+     "id": "mkp1",
+     "title": "Place and distribution channels",
+     "body": [
+      "**In simple words:** Place is how goods get to customers, and promotion is how we tell them about the goods. Promotion includes advertising, personal selling, sales promotion and publicity.",
+      "Place (distribution) is about making the product available to customers at the right place and time. A distribution channel is the set of intermediaries through which goods pass from producer to consumer. Intermediaries include wholesalers (buy in bulk from producers and sell to retailers), retailers (sell to final consumers), agents and brokers (bring buyers and sellers together without taking ownership) and distributors.",
+      "Common channels for consumer goods are: producer to consumer (direct selling, such as a farm shop or online), producer to retailer to consumer, producer to wholesaler to retailer to consumer (the longest, traditional channel), and producer to agent to wholesaler to retailer to consumer. Industrial goods often use shorter channels. Factors in choosing a channel: the product (perishable or bulky goods need short channels), the market (size and spread of customers), the producer (resources and control desired), the intermediaries available, and cost. Intensity of distribution can be intensive (as many outlets as possible, for convenience goods), selective (a limited number of outlets) or exclusive (a single outlet in an area, for luxury goods). Physical distribution covers transport, warehousing, inventory control and order processing. Modes of transport are road, rail, air, water and pipeline.",
+      "Promotion is communication aimed at informing, persuading and reminding customers. The promotion mix has four main tools.",
+      "Advertising is paid, non-personal presentation of ideas, goods or services by an identified sponsor through media such as television, radio, newspapers, billboards and the internet. It reaches many people at low cost per person but is impersonal.",
+      "Personal selling is a personal presentation by a salesperson to make a sale and build relationships. It allows two-way communication and closing the sale, but cost per contact is high. Steps: prospecting, approach, presentation and demonstration, handling objections, closing, and follow-up.",
+      "**Quick recap**",
+      "**Channels:** producer → consumer; → retailer; → wholesaler → retailer.",
+      "**Intensity:** intensive, selective, exclusive.",
+      "**Physical distribution:** transport, warehousing, inventory, order processing."
+     ],
+     "keyPoints": [
+      "Perishable goods need short channels.",
+      "Agents do not take ownership of goods."
+     ],
+     "exercises": [
+      {
+       "prompt": "A channel where a producer sells direct to consumers is a",
+       "options": [
+        "three-level channel",
+        "zero-level (direct) channel",
+        "wholesaler channel",
+        "agent channel"
+       ],
+       "correctIndex": 1,
+       "explanation": "No intermediaries."
+      },
+      {
+       "prompt": "Selling luxury goods through one outlet in an area is",
+       "options": [
+        "exclusive distribution",
+        "intensive distribution",
+        "selective distribution",
+        "none"
+       ],
+       "correctIndex": 0,
+       "explanation": "Limited outlets."
+      },
+      {
+       "prompt": "A middleman who buys in bulk and sells to retailers is a",
+       "options": [
+        "wholesaler",
+        "customer",
+        "agent only",
+        "consumer"
+       ],
+       "correctIndex": 0,
+       "explanation": "Bulk seller."
+      }
+     ],
+     "figure": {
+      "file": "bua102-channels.png",
+      "alt": "Distribution channels from producer to consumer.",
+      "caption": "Distribution channels from producer to consumer."
+     }
+    },
+    {
+     "id": "mkp2",
+     "title": "Promotion mix and e-marketing",
+     "body": [
+      "Sales promotion is short-term incentives to encourage purchase: samples, coupons, discounts, premiums, contests, free gifts and trade shows.",
+      "Publicity and public relations (PR) build a favourable image for the organisation through unpaid or earned media coverage, events, sponsorship and community projects. Publicity is not paid for directly and is often more credible.",
+      "Direct marketing (mail, telephone, SMS, email) is also used. Factors in choosing the promotion mix: the product, the stage in the life cycle, the target market, the budget, and the strategy (push or pull). A push strategy directs promotion at intermediaries to push the product through the channel; a pull strategy directs promotion at consumers so that they demand the product from the retailer.",
+      "Electronic marketing (e-marketing) uses the internet and digital media to market goods and services. Types include business-to-consumer (B2C), business-to-business (B2B) and consumer-to-business (C2B). Tools include websites, email, social media, search engine marketing, mobile marketing and online payment. Benefits are wide reach, low cost, round-the-clock access and easy measurement; challenges in Nigeria include poor internet access and electricity, low trust in online payment, fraud and weak delivery systems.",
+      "**Quick recap**",
+      "**Promotion mix:** advertising, personal selling, sales promotion, publicity and PR.",
+      "**Push vs pull** strategy.",
+      "**E-marketing:** B2C, B2B, C2B.",
+      "**Exam trap:** Advertising is paid and impersonal, while publicity is not directly paid for. Push strategy targets the trade; pull strategy targets consumers."
+     ],
+     "keyPoints": [
+      "Advertising is paid and non-personal.",
+      "Sales promotion gives short-term incentives."
+     ],
+     "exercises": [
+      {
+       "prompt": "Paid, non-personal presentation by an identified sponsor is",
+       "options": [
+        "publicity",
+        "personal selling",
+        "sponsorship only",
+        "advertising"
+       ],
+       "correctIndex": 3,
+       "explanation": "Uses media."
+      },
+      {
+       "prompt": "Free samples and coupons are examples of",
+       "options": [
+        "advertising",
+        "personal selling",
+        "sales promotion",
+        "PR"
+       ],
+       "correctIndex": 2,
+       "explanation": "Short-term incentives."
+      },
+      {
+       "prompt": "A company selling to consumers online is in",
+       "options": [
+        "B2B",
+        "B2C e-marketing",
+        "C2B",
+        "none"
+       ],
+       "correctIndex": 1,
+       "explanation": "Business to consumer."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Common channels: producer → consumer; producer → retailer → consumer; producer → wholesaler → retailer → consumer"
+  }
+ ]
+}

@@ -1,0 +1,1108 @@
+{
+ "courseCode": "ECO102",
+ "topics": [
+  {
+   "id": "foundations",
+   "intro": "This topic covers what economics is, scarcity and opportunity cost, the production possibilities curve, positive and normative economics, and the main economic systems and the role of government.",
+   "sections": [
+    {
+     "id": "fou1",
+     "title": "Scarcity, opportunity cost and the PPC",
+     "body": [
+      "**In simple words:** Macroeconomics looks at the whole economy: total output, jobs, prices and the government's role. Economic systems decide what, how and for whom.",
+      "Economics is the study of how society uses scarce resources to satisfy unlimited wants. The basic problem is scarcity, which forces choice, and every choice has an opportunity cost: the value of the next best alternative given up. Macroeconomics studies the economy as a whole (national output, employment, inflation, money, trade); microeconomics studies individual households, firms and markets.",
+      "Production possibilities curve (PPC): shows the maximum combinations of two goods an economy can produce with its resources and technology. Points on the curve are efficient; points inside mean unemployment or inefficiency; points outside are unattainable now. The curve is bowed outward because of increasing opportunity cost. Economic growth shifts it outward.",
+      "The three basic questions: what to produce, how to produce, and for whom to produce.",
+      "**Quick recap**",
+      "**Scarcity → choice → opportunity cost.**",
+      "**PPC:** on the curve = efficient; inside = unemployment; outside = unattainable.",
+      "**Growth** shifts the PPC outward."
+     ],
+     "keyPoints": [
+      "The PPC bows outward because opportunity cost rises.",
+      "Macro studies aggregates; micro studies individual units."
+     ],
+     "exercises": [
+      {
+       "prompt": "A point inside the PPC shows",
+       "options": [
+        "full employment",
+        "an unattainable output",
+        "economic growth",
+        "unemployed or inefficiently used resources"
+       ],
+       "correctIndex": 3,
+       "explanation": "Output is below potential."
+      },
+      {
+       "prompt": "The opportunity cost of a choice is",
+       "options": [
+        "its money price",
+        "the total of all alternatives",
+        "the next best alternative forgone",
+        "the tax paid"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is the cost of what is given up."
+      },
+      {
+       "prompt": "Economic growth is shown by",
+       "options": [
+        "a movement along the PPC",
+        "an outward shift of the PPC",
+        "an inward shift",
+        "a point inside the PPC"
+       ],
+       "correctIndex": 1,
+       "explanation": "Productive capacity rises."
+      }
+     ],
+     "figure": {
+      "file": "eco102-foundations.png",
+      "alt": "Production possibilities curve",
+      "caption": "Production possibilities curve: economic growth shifts it outwards."
+     }
+    },
+    {
+     "id": "fou2",
+     "title": "Methodology and economic systems",
+     "body": [
+      "Methodology: positive economics deals with facts and what is (testable statements, e.g. \"unemployment is 33%\"); normative economics deals with value judgements and what ought to be (e.g. \"the minimum wage should be raised\"). Economists use ceteris paribus (other things equal), models, and the inductive and deductive methods.",
+      "Economic systems: in a free market (capitalist) system resources are privately owned and allocated through prices; in a command (socialist) system the state owns resources and plans; in a mixed economy both the private and public sectors operate, as in Nigeria. Many countries have moved towards free markets through privatisation and deregulation.",
+      "Public goods (non-rival, non-excludable, e.g. defence) are provided by government; private goods are sold in markets. Functions of government: allocation (providing public goods and correcting externalities), distribution (reducing inequality) and stabilisation (controlling unemployment and inflation).",
+      "**Quick recap**",
+      "**Positive = what is; normative = what ought to be.**",
+      "**Mixed economy:** private and public sectors.",
+      "**Government functions:** allocation, distribution, stabilisation.",
+      "**Exam trap:** Separate macroeconomics from microeconomics: unemployment and inflation are macro; the price of one good is micro."
+     ],
+     "keyPoints": [
+      "Public goods are non-rival and non-excludable.",
+      "Ceteris paribus isolates one variable."
+     ],
+     "exercises": [
+      {
+       "prompt": "'The government should reduce the price of fuel' is a",
+       "options": [
+        "positive statement",
+        "normative statement",
+        "fact",
+        "definition"
+       ],
+       "correctIndex": 1,
+       "explanation": "It is a value judgement."
+      },
+      {
+       "prompt": "Nigeria's economy is best described as",
+       "options": [
+        "a mixed economy",
+        "a pure command economy",
+        "a pure free market",
+        "a barter economy"
+       ],
+       "correctIndex": 0,
+       "explanation": "Both sectors operate."
+      },
+      {
+       "prompt": "Providing defence is an example of the government's",
+       "options": [
+        "distribution function only",
+        "stabilisation function only",
+        "trade function",
+        "allocation function"
+       ],
+       "correctIndex": 3,
+       "explanation": "Public goods must be provided by government."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Opportunity cost = value of the next best alternative forgone"
+  },
+  {
+   "id": "natinc",
+   "intro": "This topic covers the circular flow of income, the three ways of measuring GDP, nominal and real GDP, per capita income, and the problems of national income accounting.",
+   "sections": [
+    {
+     "id": "nat1",
+     "title": "Circular flow and measuring GDP",
+     "body": [
+      "**In simple words:** National income measures the value of everything a country produces. Income flows in a circle: firms pay households, households spend on firms' goods. GDP can be counted by output, income or expenditure.",
+      "The circular flow of income shows how money moves between households and firms: households supply factors of production and receive income (wages, rent, interest, profit); firms supply goods and services and receive spending. Leakages (savings, taxes, imports) reduce the flow; injections (investment, government spending, exports) add to it. The economy is in equilibrium when leakages equal injections.",
+      "Gross domestic product (GDP) is the value of all final goods and services produced within a country in a year. Gross national product (GNP) = GDP + net factor income from abroad. Three approaches: the output (value added) approach, the income approach (sum of wages, rent, interest and profits) and the expenditure approach: Y = C + I + G + (X − M). Example: C = 600, I = 150, G = 200, X = 100, M = 120 gives GDP = 600 + 150 + 200 + (100 − 120) = 930.",
+      "Other measures: Net national product (NNP) = GNP − depreciation. National income (NNP at factor cost) = NNP − indirect taxes + subsidies. Personal income and disposable income = income − direct taxes.",
+      "Nominal GDP is measured at current prices; real GDP is adjusted for price changes: Real GDP = Nominal GDP ÷ deflator × 100. Example: nominal 1,200 and deflator 120 give real GDP = 1,000. Per capita income = GDP ÷ population; for instance ₦50 trillion ÷ 200 million people = ₦250,000.",
+      "Uses of national income accounts: measuring growth, comparing countries, planning and policy. Problems: the informal sector and non-market activity (housework) are omitted; double counting risk (only final goods counted); transfer payments and second-hand sales are excluded; inaccurate data; environmental damage and inequality are ignored; and price changes distort nominal values.",
+      "**Quick recap**",
+      "**Leakages:** savings, taxes, imports. **Injections:** investment, government spending, exports.",
+      "**Y = C + I + G + (X − M).**",
+      "**GNP = GDP + net factor income from abroad.**",
+      "**Exam trap:** GDP counts only final goods to avoid double counting. Do not add intermediate goods."
+     ],
+     "keyPoints": [
+      "Count only final goods to avoid double counting.",
+      "Transfer payments are excluded."
+     ],
+     "exercises": [
+      {
+       "prompt": "C = 600, I = 150, G = 200, X = 100, M = 120. GDP is",
+       "options": [
+        "1,170",
+        "1,050",
+        "950",
+        "930"
+       ],
+       "correctIndex": 3,
+       "explanation": "600 + 150 + 200 − 20."
+      },
+      {
+       "prompt": "Nominal GDP 1,200 and deflator 120 give real GDP of",
+       "options": [
+        "1,440",
+        "1,320",
+        "1,000",
+        "1,080"
+       ],
+       "correctIndex": 2,
+       "explanation": "1,200 ÷ 120 × 100."
+      },
+      {
+       "prompt": "GNP equals",
+       "options": [
+        "GDP minus taxes",
+        "GDP plus net factor income from abroad",
+        "GDP minus imports",
+        "GDP plus inflation"
+       ],
+       "correctIndex": 1,
+       "explanation": "It is based on nationality of owners."
+      }
+     ],
+     "figure": {
+      "file": "eco102-natinc.png",
+      "alt": "Income flows round between households and firms",
+      "caption": "Income flows round between households and firms; savings, taxes and imports leak out, investment, government spending and exports are injected."
+     }
+    }
+   ],
+   "keyFormula": "GDP (expenditure) = C + I + G + (X − M);  Real GDP = Nominal GDP ÷ GDP deflator × 100"
+  },
+  {
+   "id": "aggr",
+   "intro": "This topic covers the aggregate demand and supply curves, what shifts them, and how equilibrium output and the price level are determined.",
+   "sections": [
+    {
+     "id": "agg1",
+     "title": "AD, AS and equilibrium",
+     "body": [
+      "**In simple words:** Aggregate demand is total spending in the economy; aggregate supply is total output. Where they meet you get the price level and real output.",
+      "Aggregate demand (AD) is the total planned spending on the economy's output at each price level: AD = C + I + G + (X − M). The AD curve slopes downward for three reasons: the wealth effect (a lower price level raises the real value of wealth and spending), the interest rate effect (lower prices reduce money demand, lowering interest rates and raising investment) and the foreign trade effect (lower domestic prices make exports cheaper and imports dearer). AD shifts right when consumption, investment, government spending or exports rise (for example a tax cut, lower interest rates, or higher oil revenue) and left when they fall.",
+      "Aggregate supply (AS) is the total output firms will produce at each price level. The short-run AS curve slopes upward because some prices (such as wages) are sticky. The long-run AS curve is vertical at the full-employment (potential) output because output depends on resources and technology, not the price level. In the Keynesian view AS is horizontal (flat) when there is large unemployment, upward-sloping at intermediate levels, and vertical at full employment. AS shifts right with better technology, more resources or lower input costs (cost-push factors shift it left, such as higher oil prices or wages).",
+      "Macroeconomic equilibrium is where AD meets AS, giving the equilibrium price level and real output. A rise in AD raises output and prices in the short run (demand-pull); a fall in AS raises prices and lowers output (stagflation). An output below potential is a recessionary gap; an output above potential is an inflationary gap.",
+      "**Quick recap**",
+      "**AD slopes down:** wealth, interest rate and foreign trade effects.",
+      "**SRAS slopes up; LRAS vertical** at full employment.",
+      "**Equilibrium: AD = AS.**",
+      "**Exam trap:** A fall in the price level moves you along the AD curve. Other changes shift it."
+     ],
+     "keyPoints": [
+      "A cost-push shock shifts AS left (stagflation).",
+      "A tax cut shifts AD right."
+     ],
+     "exercises": [
+      {
+       "prompt": "A rise in government spending shifts",
+       "options": [
+        "AD to the left",
+        "AD to the right",
+        "LRAS to the right",
+        "SRAS to the left"
+       ],
+       "correctIndex": 1,
+       "explanation": "AD rises."
+      },
+      {
+       "prompt": "The long-run AS curve is vertical because",
+       "options": [
+        "output depends on resources and technology, not price",
+        "prices are fixed",
+        "demand is constant",
+        "wages are flexible only"
+       ],
+       "correctIndex": 0,
+       "explanation": "Potential output is fixed."
+      },
+      {
+       "prompt": "Rising oil prices raise costs and shift",
+       "options": [
+        "AD to the right",
+        "LRAS to the right",
+        "SRAS to the right",
+        "SRAS to the left"
+       ],
+       "correctIndex": 3,
+       "explanation": "Output falls and prices rise."
+      }
+     ],
+     "figure": {
+      "file": "eco102-aggr.png",
+      "alt": "Aggregate demand and supply set the price level and real output.",
+      "caption": "Aggregate demand and supply set the price level and real output."
+     }
+    }
+   ],
+   "keyFormula": "AD = C + I + G + (X − M);  equilibrium where AD = AS"
+  },
+  {
+   "id": "keynes",
+   "intro": "This topic covers the consumption function, the marginal propensities to consume and save, determination of equilibrium income and the multiplier.",
+   "sections": [
+    {
+     "id": "key1",
+     "title": "Consumption and equilibrium income",
+     "body": [
+      "**In simple words:** Keynes said spending drives output. People spend part of extra income (the MPC) and save the rest. Each round of spending creates income for someone else, so a small injection has a bigger effect: the multiplier.",
+      "Keynes argued that output in the short run is determined by aggregate demand, and that the economy can settle at an equilibrium below full employment. Prices and wages are assumed rigid.",
+      "Consumption function: C = a + bY, where a is autonomous consumption (spending even at zero income) and b is the marginal propensity to consume (MPC = ΔC ÷ ΔY). Average propensity to consume APC = C ÷ Y. Saving S = Y − C, with the marginal propensity to save MPS = 1 − MPC. Determinants of consumption: income, wealth, interest rate, expectations and credit.",
+      "Investment is influenced by interest rates and expected profit (the marginal efficiency of capital) and is often treated as autonomous.",
+      "Equilibrium income in a two-sector model: Y = C + I, or planned saving = planned investment (S = I). Example: C = 100 + 0.8Y and I = 50: Y = 100 + 0.8Y + 50, so 0.2Y = 150 and Y = 750.",
+      "**Quick recap**",
+      "**C = a + bY;** MPC = b.",
+      "**MPS = 1 − MPC.**",
+      "**Equilibrium:** Y = C + I or S = I."
+     ],
+     "keyPoints": [
+      "Autonomous consumption does not depend on income.",
+      "Y = (a + I) ÷ (1 − b)."
+     ],
+     "exercises": [
+      {
+       "prompt": "C = 100 + 0.8Y and I = 50. Equilibrium income is",
+       "options": [
+        "150",
+        "750",
+        "500",
+        "1,000"
+       ],
+       "correctIndex": 1,
+       "explanation": "(100 + 50) ÷ 0.2."
+      },
+      {
+       "prompt": "MPC = 0.75 gives MPS of",
+       "options": [
+        "0.25",
+        "0.75",
+        "1.75",
+        "0.5"
+       ],
+       "correctIndex": 0,
+       "explanation": "1 − 0.75."
+      },
+      {
+       "prompt": "At equilibrium in a two-sector model,",
+       "options": [
+        "saving exceeds investment",
+        "investment exceeds saving",
+        "consumption is zero",
+        "planned saving equals planned investment"
+       ],
+       "correctIndex": 3,
+       "explanation": "S = I."
+      }
+     ],
+     "figure": {
+      "file": "eco102-keynes.png",
+      "alt": "Equilibrium income is where planned expenditure equals income (AD meets the 45 degree line).",
+      "caption": "Equilibrium income is where planned expenditure equals income (AD meets the 45 degree line)."
+     }
+    },
+    {
+     "id": "key2",
+     "title": "The multiplier",
+     "body": [
+      "Multiplier: a change in autonomous spending changes income by a larger amount. k = 1 ÷ (1 − MPC) = 1 ÷ MPS. With MPC = 0.8, k = 5, so an increase in investment of 20 raises income by 100. With a proportional tax rate t, k = 1 ÷ [1 − MPC(1 − t)]: MPC 0.8 and t = 0.25 gives 1 ÷ (1 − 0.6) = 2.5. Government spending multiplier equals k; the tax multiplier = −MPC ÷ (1 − MPC) = −4 when MPC = 0.8; the balanced-budget multiplier = 1.",
+      "Three-sector equilibrium: Y = C + I + G with C = a + b(Y − T). Open economy: imports leak from the flow, so k = 1 ÷ (1 − MPC + MPM) where MPM is the marginal propensity to import.",
+      "Paradox of thrift: if everyone tries to save more, aggregate demand falls and total saving may not rise. The inflationary and deflationary (recessionary) gaps describe actual versus full-employment output.",
+      "**Quick recap**",
+      "**k = 1 ÷ (1 − MPC) = 1 ÷ MPS.**",
+      "**Tax multiplier = −MPC ÷ (1 − MPC).**",
+      "**Balanced-budget multiplier = 1.**",
+      "**Exam trap:** The multiplier is 1 divided by (1 - MPC), or 1 divided by MPS. Check you used the right one."
+     ],
+     "keyPoints": [
+      "Taxes and imports reduce the multiplier.",
+      "Paradox of thrift: more saving can lower income."
+     ],
+     "exercises": [
+      {
+       "prompt": "MPC = 0.8. The multiplier is",
+       "options": [
+        "4",
+        "0.2",
+        "1.25",
+        "5"
+       ],
+       "correctIndex": 3,
+       "explanation": "1 ÷ 0.2."
+      },
+      {
+       "prompt": "MPC = 0.8 and investment rises by 20. Income rises by",
+       "options": [
+        "20",
+        "25",
+        "100",
+        "5"
+       ],
+       "correctIndex": 2,
+       "explanation": "20 × 5."
+      },
+      {
+       "prompt": "MPC = 0.8 and t = 0.25. The multiplier is",
+       "options": [
+        "5",
+        "2.5",
+        "4",
+        "1.25"
+       ],
+       "correctIndex": 1,
+       "explanation": "1 ÷ (1 − 0.6)."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "C = a + bY;  Y = (a + I) ÷ (1 − b);  k = 1 ÷ (1 − MPC) = 1 ÷ MPS"
+  },
+  {
+   "id": "cycles",
+   "intro": "This topic covers the phases of the business cycle, its causes and theories, and policies for stabilisation.",
+   "sections": [
+    {
+     "id": "cyc1",
+     "title": "Phases and causes",
+     "body": [
+      "**In simple words:** Economies go up and down around their long-run trend, like a wave: expansion, peak, contraction, trough. A recession is a fall in real GDP for two or more quarters.",
+      "A business cycle is the recurrent fluctuation of real GDP around its long-run trend, with alternating periods of expansion and contraction. Phases: expansion (recovery) when output, employment and incomes rise; peak, the highest point of activity; contraction (recession) when output falls (a recession is often defined as two consecutive quarters of falling real GDP, a deep and prolonged one is a depression); and trough, the lowest point.",
+      "Features: cycles are irregular in length, affect most sectors, and investment and durable goods fluctuate more than consumption of non-durables. Unemployment rises in recessions and inflation tends to rise near peaks.",
+      "Causes and theories: (1) Keynesian: fluctuations in aggregate demand, especially investment, driven by changes in expectations ('animal spirits'); the multiplier magnifies these changes. (2) The accelerator: investment depends on the rate of change of output, so small changes in demand for goods cause large changes in investment. The multiplier-accelerator interaction can generate cycles. (3) Monetary theory: expansions and contractions of the money supply and credit cause cycles (monetarists). (4) Real business cycle theory: technology shocks and supply shocks cause fluctuations. (5) Political business cycle: governments stimulate the economy before elections. (6) External shocks such as oil prices, wars and weather.",
+      "Stabilisation: counter-cyclical fiscal policy (raise spending or cut taxes in a slump; do the opposite in a boom), monetary policy, and automatic stabilisers such as progressive taxes and unemployment benefits. In Nigeria, oil price swings are an important source of fluctuations.",
+      "**Quick recap**",
+      "**Phases:** expansion, peak, contraction, trough.",
+      "**Recession:** two consecutive quarters of falling real GDP.",
+      "**Accelerator:** investment depends on the change in output.",
+      "**Exam trap:** A trough is the lowest point; the recovery follows the trough. Do not confuse the peak with the trough."
+     ],
+     "keyPoints": [
+      "Investment fluctuates more than consumption.",
+      "Automatic stabilisers include progressive taxes."
+     ],
+     "exercises": [
+      {
+       "prompt": "The lowest point of a cycle is the",
+       "options": [
+        "peak",
+        "expansion",
+        "trough",
+        "recovery"
+       ],
+       "correctIndex": 2,
+       "explanation": "Output is at its minimum."
+      },
+      {
+       "prompt": "A recession is commonly defined as",
+       "options": [
+        "one month of inflation",
+        "a rise in exports",
+        "two consecutive quarters of falling real GDP",
+        "a fall in prices"
+       ],
+       "correctIndex": 2,
+       "explanation": "A contraction in output."
+      },
+      {
+       "prompt": "In a recession the government should",
+       "options": [
+        "cut spending",
+        "raise spending or cut taxes",
+        "raise taxes",
+        "freeze all activity"
+       ],
+       "correctIndex": 1,
+       "explanation": "Counter-cyclical policy."
+      }
+     ],
+     "figure": {
+      "file": "eco102-cycles.png",
+      "alt": "The business cycle",
+      "caption": "The business cycle: output rises and falls around a long-run growth trend."
+     }
+    }
+   ],
+   "keyFormula": "Phases: expansion → peak → contraction (recession) → trough"
+  },
+  {
+   "id": "unemployment",
+   "intro": "This topic covers how unemployment is measured, its types, its causes and costs, and policies to reduce it.",
+   "sections": [
+    {
+     "id": "une1",
+     "title": "Measuring and classifying unemployment",
+     "body": [
+      "**In simple words:** You are unemployed if you are able, willing and looking for work but cannot find any. A student or a retired person is not counted. Types include frictional, structural, cyclical and seasonal.",
+      "The labour force is everyone of working age who is employed or actively seeking work. The unemployed are those without work who are available and actively seeking it. Unemployment rate = unemployed ÷ labour force × 100. Example: 6 million unemployed and a labour force of 50 million give 12%. The labour force participation rate = labour force ÷ working-age population. Discouraged workers who stop looking are not counted, so the official rate understates the problem. Underemployment means people work fewer hours or in jobs below their skills.",
+      "Types: frictional (short-term, while changing or searching for jobs), structural (mismatch of skills or location with available jobs, due to technology or industry change), cyclical (demand-deficient, due to recessions), seasonal (agriculture, tourism) and classical or real-wage (wages above equilibrium, e.g. a minimum wage or union power). Disguised unemployment occurs when workers add nothing to output, as in overcrowded agriculture. The natural rate of unemployment is the rate consistent with full employment, including frictional and structural unemployment.",
+      "Causes in Nigeria: rapid population growth and a large youth population, skills mismatch, weak industrial base, poor infrastructure (power), rural-urban migration, and slow job creation.",
+      "Costs: lost output, lower incomes, poverty, crime, social unrest, loss of skills and lower tax revenue.",
+      "Policies: demand-side (expansionary fiscal and monetary policy for cyclical unemployment); supply-side (education and training, vocational and entrepreneurship programmes, better job information, labour-market reform, support for small businesses, agriculture and manufacturing, infrastructure investment); public works programmes.",
+      "**Quick recap**",
+      "**Rate = unemployed ÷ labour force × 100.**",
+      "**Types:** frictional, structural, cyclical, seasonal, classical.",
+      "**Discouraged workers** are not counted.",
+      "**Exam trap:** The unemployed are only part of the labour force. Children, retirees and full-time students are outside it."
+     ],
+     "keyPoints": [
+      "The natural rate includes frictional and structural unemployment.",
+      "Cyclical unemployment comes from weak demand."
+     ],
+     "exercises": [
+      {
+       "prompt": "6 million unemployed and a labour force of 50 million give a rate of",
+       "options": [
+        "8.3%",
+        "6%",
+        "30%",
+        "12%"
+       ],
+       "correctIndex": 3,
+       "explanation": "6 ÷ 50."
+      },
+      {
+       "prompt": "A graduate between jobs is in",
+       "options": [
+        "structural unemployment",
+        "cyclical unemployment",
+        "seasonal unemployment",
+        "frictional unemployment"
+       ],
+       "correctIndex": 3,
+       "explanation": "A short search period."
+      },
+      {
+       "prompt": "Unemployment caused by weak demand in a recession is",
+       "options": [
+        "frictional",
+        "structural",
+        "cyclical",
+        "seasonal"
+       ],
+       "correctIndex": 2,
+       "explanation": "Deficient aggregate demand."
+      }
+     ],
+     "figure": {
+      "file": "eco102-unemployment.png",
+      "alt": "Who counts as unemployed",
+      "caption": "Who counts as unemployed: only people of working age who are actively looking for work."
+     }
+    }
+   ],
+   "keyFormula": "Unemployment rate = (unemployed ÷ labour force) × 100"
+  },
+  {
+   "id": "inflation",
+   "intro": "This topic covers how inflation is measured, its types and causes, its effects on an economy, and the policies used to control it.",
+   "sections": [
+    {
+     "id": "inf1",
+     "title": "Measuring inflation and its causes",
+     "body": [
+      "**In simple words:** Inflation is a general rise in prices, so your naira buys less. It can be pulled by too much spending (demand-pull) or pushed by higher costs such as fuel (cost-push).",
+      "Inflation is a sustained rise in the general price level. Deflation is a sustained fall. Disinflation is a fall in the rate of inflation.",
+      "Measurement: the consumer price index (CPI) = cost of a basket in the current year ÷ cost in the base year × 100. Example: a basket costing ₦200 in the base year and ₦240 now gives CPI = 120. If CPI rises from 120 to 126, inflation = (126 − 120) ÷ 120 = 5%. The GDP deflator = nominal GDP ÷ real GDP × 100. Real interest rate ≈ nominal interest rate − inflation rate (15% − 10% = 5%).",
+      "Types by speed: creeping, galloping and hyperinflation. Causes: demand-pull (too much aggregate demand: excessive money supply, high government spending or credit); cost-push (rising wages, import prices, oil prices, exchange-rate depreciation); imported inflation; structural causes (supply bottlenecks, poor infrastructure, food shortages). Monetarists say inflation is always a monetary phenomenon: MV = PT (quantity theory).",
+      "**Quick recap**",
+      "**CPI = current cost ÷ base cost × 100.**",
+      "**Inflation = %Δ CPI.**",
+      "**Demand-pull vs cost-push.**"
+     ],
+     "keyPoints": [
+      "Quantity theory: MV = PT.",
+      "Real interest ≈ nominal − inflation."
+     ],
+     "exercises": [
+      {
+       "prompt": "CPI rises from 120 to 126. Inflation is",
+       "options": [
+        "6%",
+        "4.8%",
+        "1.05%",
+        "5%"
+       ],
+       "correctIndex": 3,
+       "explanation": "6 ÷ 120."
+      },
+      {
+       "prompt": "Nominal interest 15% and inflation 10% give a real rate of about",
+       "options": [
+        "25%",
+        "1.5%",
+        "5%",
+        "10%"
+       ],
+       "correctIndex": 2,
+       "explanation": "15 − 10."
+      },
+      {
+       "prompt": "Rising oil prices cause",
+       "options": [
+        "demand-pull inflation",
+        "cost-push inflation",
+        "deflation",
+        "disinflation"
+       ],
+       "correctIndex": 1,
+       "explanation": "Costs rise."
+      }
+     ]
+    },
+    {
+     "id": "inf2",
+     "title": "Effects and control",
+     "body": [
+      "Effects: redistribution from creditors and fixed-income earners to debtors; falling real incomes; higher uncertainty and lower investment; 'menu' and 'shoe-leather' costs; reduced competitiveness of exports if prices rise faster than abroad; encourages speculation. Mild inflation may stimulate investment.",
+      "Control: monetary policy (raise interest rates, reduce money supply, raise the cash reserve ratio), fiscal policy (cut spending, raise taxes), supply-side policies (improve productivity, infrastructure, food production), exchange-rate policy, and incomes policy (wage and price controls). Indexation (for example a cost-of-living allowance, COLA) protects incomes. The Phillips curve suggested a short-run trade-off between inflation and unemployment; stagflation showed it can break down.",
+      "**Quick recap**",
+      "Inflation **hurts creditors and fixed-income earners**.",
+      "**Control:** raise interest rates, cut spending, raise taxes, supply-side reform.",
+      "**Phillips curve:** short-run trade-off with unemployment.",
+      "**Exam trap:** Inflation is a rise in the general price level, not a rise in one price."
+     ],
+     "keyPoints": [
+      "Hyperinflation destroys confidence in money.",
+      "Indexation protects incomes."
+     ],
+     "exercises": [
+      {
+       "prompt": "Who gains from unexpected inflation?",
+       "options": [
+        "Creditors",
+        "Debtors",
+        "Fixed-income pensioners",
+        "Savers"
+       ],
+       "correctIndex": 1,
+       "explanation": "The real value of debt falls."
+      },
+      {
+       "prompt": "Raising interest rates is a tool of",
+       "options": [
+        "monetary policy",
+        "fiscal policy",
+        "trade policy",
+        "incomes policy only"
+       ],
+       "correctIndex": 0,
+       "explanation": "It reduces borrowing."
+      },
+      {
+       "prompt": "The Phillips curve shows",
+       "options": [
+        "a link between money and trade",
+        "a link between taxes and imports",
+        "no relationship",
+        "a trade-off between inflation and unemployment"
+       ],
+       "correctIndex": 3,
+       "explanation": "In the short run."
+      }
+     ],
+     "figure": {
+      "file": "eco102-inflation.png",
+      "alt": "The short-run Phillips curve",
+      "caption": "The short-run Phillips curve: lower unemployment goes with higher inflation; higher expected inflation shifts it out."
+     }
+    }
+   ],
+   "keyFormula": "Inflation rate = (CPI₁ − CPI₀) ÷ CPI₀ × 100;  real interest = nominal − inflation"
+  },
+  {
+   "id": "publicfin",
+   "intro": "This topic covers the structure of government spending and taxation, budget balances, and the causes and effects of public debt.",
+   "sections": [
+    {
+     "id": "pub1",
+     "title": "Taxes, budgets and debt",
+     "body": [
+      "**In simple words:** Government collects revenue mainly from taxes and oil, and spends on salaries, roads and debt payments. A deficit means spending exceeds revenue, and borrowing adds to public debt.",
+      "Government expenditure: recurrent expenditure (salaries, pensions, debt service, running costs) and capital expenditure (roads, power, schools, hospitals). Reasons for growth: rising population, urbanisation, demand for social services, defence and security, debt service and economic development. Wagner's law says public spending grows faster than national income as economies develop.",
+      "Government revenue: tax revenue (direct taxes on income and profits such as personal income tax and company income tax; indirect taxes on spending such as VAT and customs duties) and non-tax revenue (oil royalties, fees, fines, privatisation proceeds, grants). Nigeria depends heavily on oil revenue.",
+      "Principles of taxation (Adam Smith): equity, certainty, convenience, economy. A progressive tax takes a higher percentage from higher incomes; a regressive tax takes a higher percentage from lower incomes; a proportional tax takes the same percentage. Progressive taxes act as automatic stabilisers. The Laffer curve suggests that very high tax rates can reduce total revenue.",
+      "Budget: a statement of planned revenue and expenditure. Balanced budget: revenue = expenditure; surplus: revenue > expenditure; deficit: expenditure > revenue. Budget balance = revenue − expenditure: revenue ₦8 trillion and expenditure ₦11 trillion gives a deficit of ₦3 trillion. A deficit is financed by borrowing (domestic and external), drawing on reserves or printing money (inflationary).",
+      "Public debt is the accumulated past deficits. Effects: debt service uses revenue that could fund development; crowding out of private investment if the government borrows heavily from the domestic market (higher interest rates); a burden on future generations; exposure to exchange-rate risk for external debt; inflation if financed by money creation. Borrowing for productive capital projects with returns above the interest cost is sensible. Managing debt: keep borrowing sustainable (debt-to-GDP and debt service-to-revenue ratios), lengthen maturities, diversify revenue.",
+      "**Quick recap**",
+      "**Recurrent** vs **capital** expenditure.",
+      "**Progressive / regressive / proportional** taxes.",
+      "**Deficit = expenditure > revenue.**",
+      "**Exam trap:** A budget deficit is a yearly flow; public debt is the total stock built up over the years."
+     ],
+     "keyPoints": [
+      "Direct taxes on income; indirect on spending.",
+      "Heavy domestic borrowing can crowd out private investment."
+     ],
+     "exercises": [
+      {
+       "prompt": "Revenue ₦8 trillion and expenditure ₦11 trillion give",
+       "options": [
+        "a surplus of ₦3 trillion",
+        "a balanced budget",
+        "a deficit of ₦19 trillion",
+        "a deficit of ₦3 trillion"
+       ],
+       "correctIndex": 3,
+       "explanation": "11 − 8."
+      },
+      {
+       "prompt": "A tax that takes a higher percentage from higher incomes is",
+       "options": [
+        "regressive",
+        "proportional",
+        "progressive",
+        "indirect"
+       ],
+       "correctIndex": 2,
+       "explanation": "The rate rises with income."
+      },
+      {
+       "prompt": "Value added tax is an example of",
+       "options": [
+        "a direct tax",
+        "an indirect tax",
+        "a non-tax revenue",
+        "a grant"
+       ],
+       "correctIndex": 1,
+       "explanation": "It is charged on spending."
+      }
+     ],
+     "figure": {
+      "file": "eco102-publicfin.png",
+      "alt": "The Laffer curve",
+      "caption": "The Laffer curve: revenue rises with the tax rate up to a point, then falls."
+     }
+    }
+   ],
+   "keyFormula": "Budget balance = government revenue − government expenditure"
+  },
+  {
+   "id": "money",
+   "intro": "This topic covers the functions and types of money, the banking system, the role of the central bank, credit creation and the quantity theory of money.",
+   "sections": [
+    {
+     "id": "mon1",
+     "title": "Money, banks and credit creation",
+     "body": [
+      "**In simple words:** Money does four jobs: a means of payment, a measure of value, a store of value and a standard for later payments. Banks take deposits and lend part of them out, which creates more money.",
+      "Functions of money: medium of exchange, unit of account, store of value and standard of deferred payment. Barter needs a double coincidence of wants; money removes this. Qualities: acceptability, durability, portability, divisibility, scarcity and stability in value. Types: commodity money, fiat (legal tender) money, bank money (deposits), and near money (treasury bills, savings deposits). Money supply: M1 = currency in circulation + demand deposits; M2 = M1 + savings and time deposits.",
+      "Banking system: commercial banks accept deposits, give loans, and provide payment services; they create credit. Development banks and microfinance banks provide long-term or small-scale finance. The Central Bank (the CBN in Nigeria) issues currency, acts as banker to the government and banks, is the lender of last resort, regulates banks, manages foreign reserves and conducts monetary policy.",
+      "Credit creation: banks keep only a fraction (the reserve ratio) of deposits and lend the rest. The money multiplier = 1 ÷ reserve ratio. With a reserve ratio of 20% the multiplier is 5; a new deposit of ₦1,000 can support a maximum total of ₦5,000 in deposits (₦4,000 of new credit). The actual multiplier is smaller if banks hold excess reserves or the public holds cash.",
+      "Demand for money: transactions, precautionary and speculative motives (Keynes' liquidity preference). Interest rate is the price of holding money; demand for money falls as the interest rate rises. Equilibrium in the money market: money supply equals money demand.",
+      "Quantity theory: MV = PT (Fisher). With M = 100, V = 4 and T = 200: P = 400 ÷ 200 = 2. If V and T are stable, price level changes in proportion to money supply.",
+      "**Quick recap**",
+      "**Functions:** medium of exchange, unit of account, store of value, deferred payment.",
+      "**Money multiplier = 1 ÷ reserve ratio.**",
+      "**Central bank:** currency, banker to banks and government, lender of last resort.",
+      "**Exam trap:** The money multiplier is 1 divided by the reserve ratio. A higher reserve ratio means less lending."
+     ],
+     "keyPoints": [
+      "M1 = currency + demand deposits.",
+      "Demand for money falls as interest rates rise."
+     ],
+     "exercises": [
+      {
+       "prompt": "Reserve ratio 20% gives a multiplier of",
+       "options": [
+        "20",
+        "5",
+        "0.2",
+        "2"
+       ],
+       "correctIndex": 1,
+       "explanation": "1 ÷ 0.2."
+      },
+      {
+       "prompt": "A ₦1,000 deposit and a 20% reserve ratio can support total deposits of up to",
+       "options": [
+        "₦5,000",
+        "₦1,200",
+        "₦4,000",
+        "₦20,000"
+       ],
+       "correctIndex": 0,
+       "explanation": "1,000 × 5."
+      },
+      {
+       "prompt": "M = 100, V = 4, T = 200. The price level P is",
+       "options": [
+        "0.5",
+        "8",
+        "400",
+        "2"
+       ],
+       "correctIndex": 3,
+       "explanation": "MV ÷ T = 400 ÷ 200."
+      }
+     ],
+     "figure": {
+      "file": "eco102-money.png",
+      "alt": "Each bank lends out what it does not have to keep in reserve, so deposits multiply.",
+      "caption": "Each bank lends out what it does not have to keep in reserve, so deposits multiply."
+     }
+    }
+   ],
+   "keyFormula": "Money multiplier = 1 ÷ reserve ratio;  MV = PT"
+  },
+  {
+   "id": "policy",
+   "intro": "This topic covers the tools, aims and limits of monetary policy and fiscal policy, and how they are used to stabilise the economy.",
+   "sections": [
+    {
+     "id": "mpo1",
+     "title": "Tools of monetary and fiscal policy",
+     "body": [
+      "**In simple words:** Government can steer the economy in two ways: fiscal policy (taxes and spending) and monetary policy (interest rates and money supply, run by the CBN).",
+      "Monetary policy is the use of the money supply and interest rates to achieve macroeconomic goals (price stability, full employment, growth, a stable exchange rate). In Nigeria it is run by the Central Bank of Nigeria (CBN).",
+      "Tools: (1) Open market operations (OMO): buying securities injects money; selling securities withdraws money. (2) Monetary policy rate (MPR) or the discount rate: a higher rate raises the cost of borrowing. (3) Reserve requirements: the cash reserve ratio (CRR) and liquidity ratio; raising the CRR reduces banks' lending capacity. (4) Moral suasion and direct controls (credit ceilings, selective credit). Expansionary (easy) policy increases money supply and lowers interest rates to fight recession; contractionary (tight) policy does the reverse to fight inflation.",
+      "Limits of monetary policy: time lags; weak response to interest rates in a liquidity trap; a large informal sector outside the banking system; banks may not lend; and conflict with exchange-rate goals.",
+      "Fiscal policy is the use of government spending and taxation to influence the economy. Expansionary fiscal policy (more spending, lower taxes) raises aggregate demand and output and can increase the budget deficit. Contractionary fiscal policy (less spending, higher taxes) reduces demand and inflation. Discretionary policy means deliberate changes; automatic stabilisers (progressive taxes, unemployment benefits) work without new decisions.",
+      "Limits of fiscal policy: time lags, crowding out, political pressures, poor spending efficiency, debt burdens and the effects of the multiplier being smaller than expected. Supply-side policies (tax reform, education, infrastructure, deregulation) raise potential output.",
+      "Relative strength: monetarists favour monetary policy; Keynesians favour fiscal policy, especially in deep recessions; in practice both are coordinated.",
+      "**Quick recap**",
+      "**Monetary tools:** OMO, MPR, CRR/liquidity ratio, moral suasion.",
+      "**Expansionary:** more money, lower interest rates; **contractionary:** the reverse.",
+      "**Fiscal:** government spending and taxation.",
+      "**Exam trap:** Fiscal policy is done by government; monetary policy is done by the central bank. Do not swap them."
+     ],
+     "keyPoints": [
+      "Selling securities withdraws money.",
+      "A higher CRR reduces bank lending."
+     ],
+     "exercises": [
+      {
+       "prompt": "To reduce inflation, the CBN would",
+       "options": [
+        "cut the monetary policy rate",
+        "buy securities",
+        "raise the monetary policy rate",
+        "lower the CRR"
+       ],
+       "correctIndex": 2,
+       "explanation": "Borrowing becomes costlier."
+      },
+      {
+       "prompt": "Selling government securities in open market operations",
+       "options": [
+        "raises the money supply",
+        "reduces the money supply",
+        "cuts taxes",
+        "raises exports"
+       ],
+       "correctIndex": 1,
+       "explanation": "Money is withdrawn from banks."
+      },
+      {
+       "prompt": "Cutting taxes to raise demand is",
+       "options": [
+        "expansionary fiscal policy",
+        "contractionary fiscal policy",
+        "monetary policy",
+        "trade policy"
+       ],
+       "correctIndex": 0,
+       "explanation": "It raises disposable income."
+      }
+     ],
+     "figure": {
+      "file": "eco102-policy.png",
+      "alt": "How a fall in the interest rate works through to output and prices.",
+      "caption": "How a fall in the interest rate works through to output and prices."
+     }
+    }
+   ],
+   "keyFormula": "Expansionary: raise money supply, cut interest rates, raise spending or cut taxes"
+  },
+  {
+   "id": "islm",
+   "intro": "This topic explains the IS and LM curves, equilibrium in the goods and money markets, and the effects of fiscal and monetary policy.",
+   "sections": [
+    {
+     "id": "isl1",
+     "title": "IS and LM curves and policy",
+     "body": [
+      "**In simple words:** The IS curve shows the points where spending equals output; the LM curve shows where money demand equals money supply. Where they cross, both markets are in balance.",
+      "The IS-LM model shows simultaneous equilibrium in the goods (product) market and the money market, determining the interest rate (r) and national income (Y).",
+      "IS curve: combinations of r and Y at which planned investment equals saving (goods market in equilibrium). It slopes downward: a lower interest rate raises investment, so equilibrium income is higher. The IS curve shifts right with higher government spending, lower taxes, higher autonomous consumption or investment, or higher exports. It is steeper when investment is insensitive to interest rates, or the multiplier is small.",
+      "LM curve: combinations of r and Y at which money demand equals money supply. It slopes upward: higher income raises the transactions demand for money, so the interest rate must rise to keep the money market in equilibrium. The LM curve shifts right when the money supply increases and left when it falls. It is flat in the Keynesian liquidity-trap range and vertical in the classical range.",
+      "General equilibrium is where IS and LM intersect.",
+      "Policy effects: expansionary fiscal policy shifts IS right, so income and the interest rate both rise; crowding out occurs because the higher interest rate reduces private investment. Expansionary monetary policy shifts LM right, so income rises and the interest rate falls. Fiscal policy is very effective with a flat LM curve (no crowding out) and ineffective with a vertical LM curve (complete crowding out). Monetary policy is very effective when LM is steep and IS is flat, and ineffective when IS is vertical (investment trap) or LM is flat (liquidity trap).",
+      "**Quick recap**",
+      "**IS slopes down; LM slopes up.**",
+      "**Fiscal expansion → IS right;** monetary expansion → LM right.",
+      "**Crowding out** from higher interest rates.",
+      "**Exam trap:** IS slopes down and LM slopes up. Fiscal policy shifts IS; monetary policy shifts LM."
+     ],
+     "keyPoints": [
+      "Equilibrium is where IS meets LM.",
+      "A liquidity trap makes LM flat."
+     ],
+     "exercises": [
+      {
+       "prompt": "An increase in government spending shifts",
+       "options": [
+        "the LM curve to the right",
+        "the IS curve to the right",
+        "the IS curve to the left",
+        "the LM curve to the left"
+       ],
+       "correctIndex": 1,
+       "explanation": "Goods-market spending rises."
+      },
+      {
+       "prompt": "An increase in the money supply shifts",
+       "options": [
+        "the LM curve to the right",
+        "the IS curve to the right",
+        "the LM curve to the left",
+        "the IS curve to the left"
+       ],
+       "correctIndex": 0,
+       "explanation": "Interest rates fall at each income."
+      },
+      {
+       "prompt": "Expansionary fiscal policy raises income and",
+       "options": [
+        "lowers the interest rate",
+        "lowers the price",
+        "lowers exports only",
+        "the interest rate"
+       ],
+       "correctIndex": 3,
+       "explanation": "Money demand rises with income."
+      }
+     ],
+     "figure": {
+      "file": "eco102-islm.png",
+      "alt": "The IS and LM curves meet at the income and interest rate where both markets are in equilibrium.",
+      "caption": "The IS and LM curves meet at the income and interest rate where both markets are in equilibrium."
+     }
+    }
+   ],
+   "keyFormula": "IS: goods market equilibrium (slopes down);  LM: money market equilibrium (slopes up)"
+  },
+  {
+   "id": "trade",
+   "intro": "This topic covers the gains from trade, comparative advantage, the terms of trade, trade restrictions and economic integration.",
+   "sections": [
+    {
+     "id": "tra1",
+     "title": "Comparative advantage and trade policy",
+     "body": [
+      "**In simple words:** Countries gain by making what they are relatively best at and trading for the rest. Protection, like tariffs and quotas, helps local firms but makes consumers pay more.",
+      "International trade arises because countries differ in resources, technology and costs. Absolute advantage is the ability to produce more of a good with the same resources; comparative advantage is the ability to produce at a lower opportunity cost. Countries gain by specialising in goods where they have a comparative advantage and trading.",
+      "Example: Country A can produce 10 cloth or 20 wheat; Country B can produce 6 cloth or 6 wheat. Opportunity cost of 1 cloth: A = 2 wheat; B = 1 wheat. So B has the comparative advantage in cloth and A in wheat (A gives up 0.5 cloth per wheat; B gives up 1 cloth). Even though A is better at both goods, both gain by specialising and trading.",
+      "Gains from trade: wider choice, lower prices, larger markets and economies of scale, competition, technology transfer and higher living standards. Demerits: over-dependence on a few exports, competition that harms infant industries, dumping, loss of domestic jobs in some industries, depletion of resources, and exposure to external shocks.",
+      "Terms of trade = (index of export prices ÷ index of import prices) × 100. Example: export prices 120 and import prices 100 give 120; an improvement means each export buys more imports.",
+      "Trade restrictions: tariffs (taxes on imports), quotas (limits on quantity), embargoes, subsidies to domestic producers, exchange controls and non-tariff barriers. Arguments for protection: infant industries, national security, protection of employment, anti-dumping, balance-of-payments correction, and diversifying the economy. Against: higher prices for consumers, inefficiency, retaliation and reduced trade.",
+      "Economic integration: free trade area (no internal tariffs), customs union (common external tariff), common market (free movement of factors), economic union (common policies) and monetary union. Examples: ECOWAS, the AfCFTA, the EU.",
+      "**Quick recap**",
+      "**Comparative advantage = lowest opportunity cost.**",
+      "**Terms of trade = export price index ÷ import price index × 100.**",
+      "**Tariff = tax on imports; quota = limit.**",
+      "**Exam trap:** Comparative advantage is about lower opportunity cost, not about making more in total."
+     ],
+     "keyPoints": [
+      "Infant-industry protection is a common argument for tariffs.",
+      "Customs union = free trade plus a common external tariff."
+     ],
+     "exercises": [
+      {
+       "prompt": "A: 10 cloth or 20 wheat. B: 6 cloth or 6 wheat. The opportunity cost of cloth in B is",
+       "options": [
+        "2 wheat",
+        "1 wheat",
+        "0.5 wheat",
+        "6 wheat"
+       ],
+       "correctIndex": 1,
+       "explanation": "6 ÷ 6."
+      },
+      {
+       "prompt": "In that example, A has a comparative advantage in",
+       "options": [
+        "wheat",
+        "cloth",
+        "neither",
+        "both"
+       ],
+       "correctIndex": 0,
+       "explanation": "Cloth costs A 2 wheat against 1 in B."
+      },
+      {
+       "prompt": "Export prices 120 and import prices 100 give terms of trade of",
+       "options": [
+        "83",
+        "100",
+        "220",
+        "120"
+       ],
+       "correctIndex": 3,
+       "explanation": "120 ÷ 100 × 100."
+      }
+     ],
+     "figure": {
+      "file": "eco102-trade.png",
+      "alt": "Each country gains by specialising in the good with the lower opportunity cost.",
+      "caption": "Each country gains by specialising in the good with the lower opportunity cost."
+     }
+    }
+   ],
+   "keyFormula": "Comparative advantage: lowest opportunity cost;  terms of trade = export price index ÷ import price index × 100"
+  },
+  {
+   "id": "exchange",
+   "intro": "This topic covers exchange rate systems, the balance of payments accounts, causes of deficits and the effects of devaluation and depreciation.",
+   "sections": [
+    {
+     "id": "exc1",
+     "title": "Exchange rates and the balance of payments",
+     "body": [
+      "**In simple words:** The exchange rate is the price of one currency in another. Balance of payments records all money flowing in and out of a country. A weaker naira makes exports cheaper and imports dearer.",
+      "The exchange rate is the price of one currency in terms of another (for example ₦ per US dollar). Under a floating (flexible) exchange rate the rate is determined by demand and supply of currencies in the foreign exchange market; under a fixed rate the central bank keeps it at a set level by buying or selling foreign exchange; a managed float lies between. Depreciation (floating) or devaluation (deliberate, under a fixed rate) reduces the currency's value; appreciation or revaluation raises it.",
+      "Factors affecting the exchange rate: relative inflation, interest rates, exports (such as oil), capital flows, speculation and reserves. Higher demand for the naira raises its value.",
+      "Balance of payments (BoP): a record of all transactions between residents and the rest of the world. The current account covers trade in goods (visible trade balance), services, income and transfers (remittances). The capital and financial account covers investment and loans. The overall BoP always balances in accounting terms, but a deficit in the current account needs financing by capital inflows or reserves. Trade balance = exports − imports: exports of 500 and imports of 650 give −150 (a deficit).",
+      "Causes of BoP deficits: import dependence, falling export prices (oil), inflation, overvalued currency, capital flight and debt service. Corrections: expenditure-reducing policies (contractionary fiscal and monetary), expenditure-switching (devaluation, tariffs), export promotion, import substitution and exchange controls.",
+      "Effects of devaluation: exports become cheaper abroad and imports dearer, which improves the trade balance if the Marshall-Lerner condition holds (the sum of the price elasticities of demand for exports and imports exceeds 1). The J-curve shows that the balance may worsen first and improve later. Devaluation may raise import costs and inflation.",
+      "Open economy: exports and imports affect national income; exchange-rate changes interact with fiscal and monetary policy. Under fixed rates monetary policy is constrained; under floating rates monetary policy is more effective.",
+      "**Quick recap**",
+      "**Floating:** market-determined. **Fixed:** set by the central bank.",
+      "**Trade balance = X − M.**",
+      "**Marshall-Lerner:** |Ed(X)| + |Ed(M)| > 1.",
+      "**Exam trap:** Devaluation is a deliberate fall under a fixed system; depreciation is a market-driven fall. Use the right word."
+     ],
+     "keyPoints": [
+      "The current account includes trade, services, income and transfers.",
+      "J-curve: deficit worsens before improving."
+     ],
+     "exercises": [
+      {
+       "prompt": "Exports ₦500 and imports ₦650 give a trade balance of",
+       "options": [
+        "+₦150",
+        "₦1,150",
+        "₦0",
+        "−₦150"
+       ],
+       "correctIndex": 3,
+       "explanation": "500 − 650."
+      },
+      {
+       "prompt": "A deliberate reduction in a currency's value under a fixed system is",
+       "options": [
+        "depreciation",
+        "appreciation",
+        "devaluation",
+        "revaluation"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is a policy decision."
+      },
+      {
+       "prompt": "Devaluation improves the trade balance if",
+       "options": [
+        "demand is perfectly inelastic",
+        "the sum of the elasticities exceeds 1",
+        "exports fall",
+        "imports rise"
+       ],
+       "correctIndex": 1,
+       "explanation": "The Marshall-Lerner condition."
+      }
+     ],
+     "figure": {
+      "file": "eco102-exchange.png",
+      "alt": "After a devaluation the trade balance often worsens first and improves later (the J-curve).",
+      "caption": "After a devaluation the trade balance often worsens first and improves later (the J-curve)."
+     }
+    }
+   ],
+   "keyFormula": "Trade balance = exports − imports;  Marshall-Lerner: |Ed(exports)| + |Ed(imports)| > 1"
+  },
+  {
+   "id": "growth",
+   "intro": "This topic covers the measurement and theories of economic growth, characteristics of underdeveloped countries, theories of development and the role of aid and structural adjustment.",
+   "sections": [
+    {
+     "id": "gro1",
+     "title": "Growth theories and development",
+     "body": [
+      "**In simple words:** Growth means more output over time. Development is wider: health, education and living standards as well. Nigeria has growth but must also fight poverty and inequality.",
+      "Economic growth is a sustained increase in real GDP (or real GDP per capita) over time; it is shown by an outward shift of the PPC. Economic development is broader: growth plus improvements in living standards, health, education, reduced poverty and inequality, and structural change. Measures of development include the Human Development Index (HDI: life expectancy, education and income), per capita income, poverty rates and literacy.",
+      "Sources of growth: more or better factors of production (labour, capital, land), technological progress, education and skills (human capital), improved institutions and infrastructure, and trade.",
+      "Growth theories: (1) Classical (Smith, Ricardo, Malthus): capital accumulation, division of labour and population, with diminishing returns. (2) Harrod-Domar: growth depends on the savings rate and the capital-output ratio: g = s ÷ v. With s = 20% and v = 4: g = 5%. (3) Solow (neoclassical): growth comes from capital, labour and technology; capital has diminishing returns, so long-run growth needs technology. (4) Endogenous growth: human capital, innovation and R&D produce sustained growth. (5) Rostow's stages: traditional society, preconditions for take-off, take-off, drive to maturity and age of high mass consumption.",
+      "Desirability and limits: growth raises incomes and reduces poverty, but may cause pollution, resource depletion, inequality and loss of leisure; sustainable development meets present needs without harming future generations.",
+      "Characteristics of underdeveloped countries: low per capita income, high poverty and unemployment, heavy reliance on agriculture and primary exports, rapid population growth, low savings and investment, poor infrastructure, weak institutions, inequality, a dual economy, and debt.",
+      "Development approaches: the dependency theory, the big push (simultaneous investment in many sectors), balanced vs unbalanced growth, and Lewis's dual-sector model (surplus labour moves from agriculture to industry). Aid (grants, loans, technical assistance) can help but may create dependence. Structural adjustment programmes (SAP) in the 1980s promoted devaluation, trade liberalisation, privatisation and reducing subsidies; critics argue they hurt the poor. The East Asian miracle stressed high saving, education, export orientation and strong institutions. A New International Economic Order (NIEO) was proposed for fairer trade and aid for developing countries.",
+      "**Quick recap**",
+      "**Growth** = rise in real GDP; **development** = broader improvement in living standards.",
+      "**Harrod-Domar: g = s ÷ v.**",
+      "**HDI:** life expectancy, education, income.",
+      "**Exam trap:** Growth is not the same as development. Development includes quality of life, not just GDP."
+     ],
+     "keyPoints": [
+      "Solow: technology drives long-run growth.",
+      "Rostow's take-off follows the preconditions stage."
+     ],
+     "exercises": [
+      {
+       "prompt": "s = 20% and v = 4 give a growth rate of",
+       "options": [
+        "80%",
+        "5%",
+        "24%",
+        "0.8%"
+       ],
+       "correctIndex": 1,
+       "explanation": "0.2 ÷ 4."
+      },
+      {
+       "prompt": "The Human Development Index combines",
+       "options": [
+        "life expectancy, education and income",
+        "exports, imports and taxes",
+        "prices, wages and profit",
+        "land, labour and capital"
+       ],
+       "correctIndex": 0,
+       "explanation": "A broad development measure."
+      },
+      {
+       "prompt": "Structural adjustment programmes typically included",
+       "options": [
+        "price controls",
+        "higher tariffs",
+        "nationalisation",
+        "devaluation and privatisation"
+       ],
+       "correctIndex": 3,
+       "explanation": "Market-oriented reforms."
+      }
+     ],
+     "figure": {
+      "file": "eco102-growth.png",
+      "alt": "Rostow described five stages of growth, with take-off as the key turning point.",
+      "caption": "Rostow described five stages of growth, with take-off as the key turning point."
+     }
+    }
+   ],
+   "keyFormula": "Harrod-Domar: g = s ÷ v (saving rate ÷ capital-output ratio)"
+  }
+ ]
+}

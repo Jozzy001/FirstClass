@@ -1,0 +1,1800 @@
+{
+ "courseCode": "AMS102",
+ "topics": [
+  {
+   "id": "numbers",
+   "intro": "This topic covers the types of numbers, arithmetic with complex numbers, the Argand diagram, number bases and De Moivre's theorem.",
+   "sections": [
+    {
+     "id": "types-complex",
+     "title": "Types of numbers and complex arithmetic",
+     "body": [
+      "**In simple words:** Numbers come in families. Counting numbers sit inside whole numbers, which sit inside fractions, which sit inside real numbers. Complex numbers add i, where i squared is negative one.",
+      "Types of numbers: natural numbers (1, 2, 3, …), integers (… −2, −1, 0, 1, 2 …), rational numbers (p/q with q ≠ 0, including terminating and repeating decimals), irrational numbers (non-terminating, non-repeating decimals such as √2 and π), real numbers (rational and irrational together) and complex numbers (a + bi, where i = √−1 and i² = −1).",
+      "Complex arithmetic: add and subtract real with real and imaginary with imaginary. Multiply by expanding and replacing i² with −1. Divide by multiplying top and bottom by the conjugate of the denominator: (a + bi)(a − bi) = a² + b². Example: (1 + 2i)(3 + i) = 3 + i + 6i + 2i² = 1 + 7i.",
+      "Argand diagram: a + bi is plotted as the point (a, b); the horizontal axis is the real part and the vertical axis is the imaginary part. Modulus r = √(a² + b²).",
+      "**Quick recap**",
+      "Natural ⊂ integers ⊂ rational ⊂ real ⊂ complex.",
+      "**i² = −1**. Add like with like; multiply by expanding then replacing i² by −1.",
+      "Divide using the **conjugate**: (a + bi)(a − bi) = a² + b².",
+      "Modulus of a + bi is **√(a² + b²)**; it is plotted as the point (a, b)."
+     ],
+     "keyPoints": [
+      "−4 is an integer, rational and real, but not natural.",
+      "Conjugate of a + bi is a − bi."
+     ],
+     "exercises": [
+      {
+       "prompt": "(2 + 3i) + (4 − i) =",
+       "options": [
+        "6 + 4i",
+        "8 + 2i",
+        "6 − 2i",
+        "6 + 2i"
+       ],
+       "correctIndex": 3,
+       "explanation": "Real parts 2 + 4 = 6; imaginary parts 3 − 1 = 2."
+      },
+      {
+       "prompt": "(1 + 2i)(3 + i) =",
+       "options": [
+        "3 + 7i",
+        "5 + 7i",
+        "1 + 7i",
+        "1 + 5i"
+       ],
+       "correctIndex": 2,
+       "explanation": "3 + i + 6i + 2i² = 3 + 7i − 2 = 1 + 7i."
+      },
+      {
+       "prompt": "(3 + 2i)(3 − 2i) =",
+       "options": [
+        "5",
+        "13",
+        "9 − 4i",
+        "5 + 12i"
+       ],
+       "correctIndex": 1,
+       "explanation": "a² + b² = 9 + 4 = 13."
+      }
+     ],
+     "example": {
+      "problem": "Simplify (2 + i) ÷ (1 − i).",
+      "steps": [
+       "Multiply top and bottom by the conjugate 1 + i.",
+       "Top: (2 + i)(1 + i) = 2 + 2i + i + i² = 1 + 3i.",
+       "Bottom: (1 − i)(1 + i) = 1 + 1 = 2."
+      ],
+      "answer": "(1 + 3i)/2 = 0.5 + 1.5i"
+     },
+     "figure": {
+      "file": "ams102-numbers.png",
+      "alt": "Number sets are nested",
+      "caption": "Number sets are nested: natural numbers sit inside integers, inside rational numbers, inside real numbers."
+     }
+    },
+    {
+     "id": "bases-demoivre",
+     "title": "Number bases and De Moivre's theorem",
+     "body": [
+      "Number bases: a base tells you how many units make a bundle. 134 in base 5 = 1(25) + 3(5) + 4 = 44 in base 10. To convert from base 10 to another base, divide repeatedly by the new base and read the remainders from bottom to top. Digits after the point use negative powers. For an unknown base, convert both sides to base 10, solve, and reject any base that is not larger than every digit used.",
+      "De Moivre's theorem: for z = r(cos θ + i sin θ), zⁿ = rⁿ(cos nθ + i sin nθ). The n-th roots are z_k = r^(1/n)[cos((θ + 2πk)/n) + i sin((θ + 2πk)/n)] for k = 0, 1, …, n − 1, giving n distinct roots.",
+      "**Quick recap**",
+      "Base b: each place is a power of b. **134₅ = 25 + 15 + 4 = 44**.",
+      "Base 10 → base T: **repeated division by T**, read remainders upward.",
+      "Unknown base: equate in base 10, solve, and reject bases not bigger than every digit.",
+      "**De Moivre:** raise r to n and multiply the angle by n. There are **n** n-th roots.",
+      "**Exam trap:** Zero is a whole number but not a counting number. Also remember that a repeating decimal is rational, not irrational."
+     ],
+     "keyPoints": [
+      "Carry in bundles of the base: in base 5, 5 becomes 10₅.",
+      "Powers: zⁿ = rⁿ(cos nθ + i sin nθ)."
+     ],
+     "exercises": [
+      {
+       "prompt": "101₂ in base 10 is",
+       "options": [
+        "3",
+        "5",
+        "6",
+        "7"
+       ],
+       "correctIndex": 1,
+       "explanation": "1(4) + 0(2) + 1(1) = 5."
+      },
+      {
+       "prompt": "25 in base 10 written in base 2 is",
+       "options": [
+        "11001",
+        "10011",
+        "11010",
+        "10101"
+       ],
+       "correctIndex": 0,
+       "explanation": "16 + 8 + 1 = 25 gives 11001."
+      },
+      {
+       "prompt": "(1 + i)⁸ equals",
+       "options": [
+        "8",
+        "16i",
+        "256",
+        "16"
+       ],
+       "correctIndex": 3,
+       "explanation": "r = √2 and θ = 45°, so r⁸ = 16 and 8θ = 360°, giving 16(cos 360° + i sin 360°) = 16."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "i² = −1;  (a+bi)(a−bi) = a² + b²;  zⁿ = rⁿ(cos nθ + i sin nθ)"
+  },
+  {
+   "id": "indices",
+   "intro": "This topic covers the laws of indices, the laws of logarithms and how to simplify and rationalise surds.",
+   "sections": [
+    {
+     "id": "indices-logs",
+     "title": "Indices and logarithms",
+     "body": [
+      "**In simple words:** An index says how many times to multiply a number by itself. A logarithm asks the reverse question: what power gives me this number? A surd is a root that does not come out neatly, like the square root of 2.",
+      "Laws of indices: aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1 (a ≠ 0); a⁻ⁿ = 1/aⁿ; a^(1/n) = ⁿ√a; a^(m/n) = (ⁿ√a)ᵐ. Take the root first to keep numbers small: 8^(2/3) = (∛8)² = 4. Watch signs: −2⁴ = −16 but (−2)⁴ = 16.",
+      "Logarithms reverse indices: bˣ = y ⇔ log_b y = x. Laws: log(MN) = log M + log N; log(M/N) = log M − log N; log(Mᵏ) = k log M; log_b b = 1; log_b 1 = 0. Change of base: log_b a = log_c a ÷ log_c b. You cannot take the log of 0 or a negative number, and log(A + B) does not equal log A + log B. Always check answers of log equations.",
+      "**Quick recap**",
+      "**Multiply → add powers; divide → subtract; power of power → multiply.**",
+      "**a⁰ = 1; a⁻ⁿ = 1/aⁿ; a^(m/n) = (ⁿ√a)ᵐ.**",
+      "**bˣ = y ⇔ log_b y = x.** Logs turn products into sums and powers into multipliers.",
+      "log_b b = 1 and log_b 1 = 0. Never take the log of 0 or a negative."
+     ],
+     "keyPoints": [
+      "log(A + B) is not log A + log B.",
+      "Check every log equation answer in the original."
+     ],
+     "exercises": [
+      {
+       "prompt": "8^(2/3) =",
+       "options": [
+        "2",
+        "16/3",
+        "4",
+        "64"
+       ],
+       "correctIndex": 2,
+       "explanation": "(∛8)² = 2² = 4."
+      },
+      {
+       "prompt": "log₂ 8 =",
+       "options": [
+        "2",
+        "3",
+        "4",
+        "8"
+       ],
+       "correctIndex": 1,
+       "explanation": "2³ = 8."
+      },
+      {
+       "prompt": "log 2 + log 5 (base 10) =",
+       "options": [
+        "7",
+        "1",
+        "0.7",
+        "10"
+       ],
+       "correctIndex": 1,
+       "explanation": "log(2 × 5) = log 10 = 1."
+      }
+     ],
+     "example": {
+      "problem": "Solve log x + log(x − 3) = 1 (base 10).",
+      "steps": [
+       "Combine: log[x(x − 3)] = 1, so x(x − 3) = 10.",
+       "x² − 3x − 10 = 0, so (x − 5)(x + 2) = 0.",
+       "x = 5 or x = −2. Reject −2 because log of a negative is undefined."
+      ],
+      "answer": "x = 5"
+     },
+     "figure": {
+      "file": "ams102-indices.png",
+      "alt": "Exponential graphs pass through (0, 1)",
+      "caption": "Exponential graphs pass through (0, 1); the base decides growth or decay."
+     }
+    },
+    {
+     "id": "surds",
+     "title": "Surds",
+     "body": [
+      "Surds are roots that give irrational numbers and are kept exact. Simplify by taking out the largest perfect square: √50 = 5√2. Only like surds can be added: 3√2 + 4√2 = 7√2. √a × √b = √(ab) and √a × √a = a. Rationalise a single-term denominator by multiplying by the surd: 3/√2 = 3√2/2. Rationalise a two-term denominator using the conjugate: 1/(3 + √2) = (3 − √2)/7. Remember (a + b)² ≠ a² + b²: (2 + √3)² = 7 + 4√3.",
+      "**Quick recap**",
+      "**Simplify:** take out the largest perfect square, e.g. √50 = 5√2.",
+      "**Add/subtract** only like surds.",
+      "**Rationalise:** single term → multiply by the surd; two terms → multiply by the conjugate.",
+      "(a + b)² needs the middle term.",
+      "**Exam trap:** Rules like a^m times a^n = a^(m+n) only work with the same base. And log(a + b) is not log a + log b."
+     ],
+     "keyPoints": [
+      "√a × √a = a.",
+      "(√a + √b)(√a − √b) = a − b."
+     ],
+     "exercises": [
+      {
+       "prompt": "√18 =",
+       "options": [
+        "3√2",
+        "9√2",
+        "2√3",
+        "6√3"
+       ],
+       "correctIndex": 0,
+       "explanation": "18 = 9 × 2, and √9 = 3."
+      },
+      {
+       "prompt": "3/√2 =",
+       "options": [
+        "3√2",
+        "3/2",
+        "√6",
+        "3√2/2"
+       ],
+       "correctIndex": 3,
+       "explanation": "Multiply top and bottom by √2."
+      },
+      {
+       "prompt": "(2 + √3)² =",
+       "options": [
+        "7",
+        "4 + 3",
+        "7 + 4√3",
+        "4 + 2√3"
+       ],
+       "correctIndex": 2,
+       "explanation": "4 + 4√3 + 3 = 7 + 4√3."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "aᵐ·aⁿ = aᵐ⁺ⁿ;  log(MN) = log M + log N;  bˣ = y ⇔ log_b y = x"
+  },
+  {
+   "id": "polynomials",
+   "intro": "This topic covers polynomial operations, long division, the remainder and factor theorems and solving quadratic and cubic equations.",
+   "sections": [
+    {
+     "id": "operations-theorems",
+     "title": "Operations and the remainder and factor theorems",
+     "body": [
+      "**In simple words:** A polynomial is an expression with powers of x, like x squared plus 3x minus 4. We add, subtract, multiply, factorise and solve them. A quadratic has two roots.",
+      "A polynomial is an expression with whole-number powers of x: P(x) = aₙxⁿ + … + a₁x + a₀. Its degree is the highest power: 0 constant, 1 linear, 2 quadratic, 3 cubic. Terms with negative or fractional powers, or x in a denominator or root, are not polynomials.",
+      "Add and subtract by collecting like terms. Multiply by multiplying every term by every term. Division: P(x) = D(x) × Q(x) + R(x). In long division write terms in descending order, put in 0x² style placeholders for missing powers, and remember to change every sign when you subtract.",
+      "Remainder theorem: the remainder when P(x) is divided by (x − a) is P(a). For (x + 3) use x = −3. For (ax − b) use x = b/a.",
+      "Factor theorem: (x − a) is a factor of P(x) exactly when P(a) = 0. To factorise a cubic, test ±factors of the constant term until P(a) = 0, divide by (x − a) to get a quadratic, then factorise the quadratic.",
+      "**Quick recap**",
+      "**Degree** = highest power. Negative or fractional powers are not allowed.",
+      "**Remainder theorem:** remainder of P(x) ÷ (x − a) is **P(a)**.",
+      "**Factor theorem:** (x − a) is a factor ⇔ **P(a) = 0**.",
+      "Dividing by (x + 3) means using **x = −3**."
+     ],
+     "keyPoints": [
+      "Sign flip is the commonest slip.",
+      "Use 0x² for a missing power in long division."
+     ],
+     "exercises": [
+      {
+       "prompt": "Remainder when x³ − 2x + 5 is divided by (x − 2):",
+       "options": [
+        "5",
+        "13",
+        "9",
+        "−1"
+       ],
+       "correctIndex": 2,
+       "explanation": "P(2) = 8 − 4 + 5 = 9."
+      },
+      {
+       "prompt": "Is (x − 1) a factor of x³ − 7x + 6?",
+       "options": [
+        "No, because P(1) = 6",
+        "Yes, because P(1) = 0",
+        "Yes, because P(−1) = 0",
+        "No, because P(1) = −6"
+       ],
+       "correctIndex": 1,
+       "explanation": "1 − 7 + 6 = 0."
+      },
+      {
+       "prompt": "The degree of (x² + 1)(x³ − 2) is",
+       "options": [
+        "5",
+        "6",
+        "3",
+        "2"
+       ],
+       "correctIndex": 0,
+       "explanation": "The highest powers multiply to x⁵."
+      }
+     ],
+     "example": {
+      "problem": "Factorise x³ − 6x² + 11x − 6 and find its roots.",
+      "steps": [
+       "Test x = 1: 1 − 6 + 11 − 6 = 0, so (x − 1) is a factor.",
+       "Divide: x³ − 6x² + 11x − 6 = (x − 1)(x² − 5x + 6).",
+       "Factorise x² − 5x + 6 = (x − 2)(x − 3)."
+      ],
+      "answer": "(x − 1)(x − 2)(x − 3) = 0, so x = 1, 2, 3"
+     }
+    },
+    {
+     "id": "quadratics",
+     "title": "Quadratic equations",
+     "body": [
+      "Quadratic ax² + bx + c = 0: x = [−b ± √(b² − 4ac)] ÷ 2a. Discriminant b² − 4ac: positive gives two real roots, zero gives equal roots, negative gives no real roots. Sum of roots = −b/a and product = c/a.",
+      "Equal polynomials: if two polynomials are equal for all x, their coefficients match term by term.",
+      "PARTIAL FRACTIONS (textbook: rational functions and partial fractions). A rational function P(x)/Q(x) can be split into simpler fractions. If the top has degree equal to or higher than the bottom, divide first. Then factorise the bottom.",
+      "Distinct linear factors: (5x + 1)/[(x − 1)(x + 2)] = A/(x − 1) + B/(x + 2). Multiply through: 5x + 1 = A(x + 2) + B(x − 1). Put x = 1 to get A = 2; put x = −2 to get B = 3. Answer: 2/(x − 1) + 3/(x + 2).",
+      "**Quick recap**",
+      "**x = [−b ± √(b² − 4ac)] ÷ 2a.**",
+      "**Discriminant** b² − 4ac decides the number of real roots.",
+      "Sum of roots = **−b/a**; product = **c/a**."
+     ],
+     "keyPoints": [
+      "Negative discriminant: no real roots.",
+      "Zero discriminant: two equal roots."
+     ],
+     "exercises": [
+      {
+       "prompt": "The discriminant of x² + 2x + 5 is",
+       "options": [
+        "16",
+        "24",
+        "−24",
+        "−16"
+       ],
+       "correctIndex": 3,
+       "explanation": "4 − 20 = −16, so there are no real roots."
+      },
+      {
+       "prompt": "For 2x² − 8x + 6 = 0 the sum of the roots is",
+       "options": [
+        "−4",
+        "3",
+        "6",
+        "4"
+       ],
+       "correctIndex": 3,
+       "explanation": "−b/a = 8/2 = 4."
+      },
+      {
+       "prompt": "The roots of x² − 5x + 6 = 0 are",
+       "options": [
+        "−2 and −3",
+        "1 and 6",
+        "2 and 3",
+        "−1 and 6"
+       ],
+       "correctIndex": 2,
+       "explanation": "(x − 2)(x − 3) = 0."
+      }
+     ],
+     "figure": {
+      "file": "ams102-polynomials.png",
+      "alt": "A quadratic graph is a parabola",
+      "caption": "A quadratic graph is a parabola; the roots are where it crosses the x-axis."
+     }
+    },
+    {
+     "id": "partial-fractions",
+     "title": "Partial fractions",
+     "body": [
+      "Repeated factor (x + 1)²: A/(x + 1) + B/(x + 1)². Irreducible quadratic factor (x² + 1): (Ax + B)/(x² + 1).",
+      "Improper fraction: (x² + 1)/(x − 1) = x + 1 + 2/(x − 1).",
+      "**Quick recap**",
+      "**Divide first** if the top degree is equal to or higher than the bottom.",
+      "Each **distinct linear factor** (x − a) gives **A/(x − a)**.",
+      "A **repeated factor** (x + 1)² gives **A/(x + 1) + B/(x + 1)²**.",
+      "Find A and B by **substituting smart values of x** (the roots of the factors).",
+      "**Exam trap:** When solving ax squared + bx + c = 0, check the signs in the formula. A very common mistake is dropping the minus in -b."
+     ],
+     "keyPoints": [
+      "Check by recombining the fractions.",
+      "An irreducible quadratic factor gives (Ax + B) on top."
+     ],
+     "exercises": [
+      {
+       "prompt": "The partial fraction form of 1/[(x − 2)(x + 3)] is",
+       "options": [
+        "A/(x − 2)(x + 3)",
+        "A/(x − 2) + B/(x + 3)",
+        "(Ax + B)/(x − 2)",
+        "A/(x − 2) × B/(x + 3)"
+       ],
+       "correctIndex": 1,
+       "explanation": "Each distinct linear factor gets its own constant."
+      },
+      {
+       "prompt": "(5x + 1)/[(x − 1)(x + 2)] =",
+       "options": [
+        "2/(x − 1) + 3/(x + 2)",
+        "3/(x − 1) + 2/(x + 2)",
+        "2/(x − 1) − 3/(x + 2)",
+        "5/(x − 1) + 1/(x + 2)"
+       ],
+       "correctIndex": 0,
+       "explanation": "5x + 1 = A(x + 2) + B(x − 1); x = 1 gives A = 2 and x = −2 gives B = 3."
+      },
+      {
+       "prompt": "(x² + 1)/(x − 1) must first be",
+       "options": [
+        "split as A/(x − 1) only",
+        "left unchanged",
+        "factorised as (x + 1)²",
+        "divided, giving x + 1 + 2/(x − 1)"
+       ],
+       "correctIndex": 3,
+       "explanation": "The top has a higher degree than the bottom."
+      }
+     ],
+     "example": {
+      "problem": "Split (x + 7)/[(x + 1)(x − 2)] into partial fractions.",
+      "steps": [
+       "Write (x + 7) = A(x − 2) + B(x + 1).",
+       "Put x = −1: 6 = −3A, so A = −2.",
+       "Put x = 2: 9 = 3B, so B = 3."
+      ],
+      "answer": "−2/(x + 1) + 3/(x − 2)"
+     }
+    }
+   ],
+   "keyFormula": "Remainder of P(x) ÷ (x − a) = P(a);  (x − a) is a factor ⇔ P(a) = 0"
+  },
+  {
+   "id": "counting",
+   "intro": "This topic covers factorials, permutations, combinations and the basic rules of probability.",
+   "sections": [
+    {
+     "id": "counting-rules",
+     "title": "Factorials, permutations and combinations",
+     "body": [
+      "**In simple words:** Permutation means order matters, like arranging 3 students in a queue. Combination means order does not matter, like choosing 3 students for a team. Probability is the part that is wanted over the total.",
+      "Factorial: n! = n × (n − 1) × … × 1, and 0! = 1. Example: 5! = 120.",
+      "Permutation (order matters): ⁿPᵣ = n!/(n − r)!. Combination (order does not matter): ⁿCᵣ = n!/[r!(n − r)!]. Also ⁿCᵣ = ⁿCₙ₋ᵣ and ⁿPᵣ ≥ ⁿCᵣ. Keywords: arrange, line up, code, first/second/third suggest permutation; committee, select, choose, team suggest combination.",
+      "Arrangements: n different items in a row: n!. With repeated items divide by the factorial of each repeat: BOOK has 4!/2! = 12 arrangements. Around a circle: (n − 1)!.",
+      "**Quick recap**",
+      "**n! = n(n − 1)…1; 0! = 1.**",
+      "**Permutation:** order matters, ⁿPᵣ = n!/(n − r)!.",
+      "**Combination:** order does not matter, ⁿCᵣ = n!/[r!(n − r)!].",
+      "Repeated items: divide by factorials. Circle: **(n − 1)!**."
+     ],
+     "keyPoints": [
+      "ⁿCᵣ = ⁿCₙ₋ᵣ.",
+      "Committee → combination; line up → permutation."
+     ],
+     "exercises": [
+      {
+       "prompt": "¹⁰C₃ =",
+       "options": [
+        "720",
+        "30",
+        "360",
+        "120"
+       ],
+       "correctIndex": 3,
+       "explanation": "10 × 9 × 8 ÷ 6 = 120."
+      },
+      {
+       "prompt": "¹⁰P₃ =",
+       "options": [
+        "120",
+        "30",
+        "720",
+        "1000"
+       ],
+       "correctIndex": 2,
+       "explanation": "10 × 9 × 8 = 720."
+      },
+      {
+       "prompt": "Arrangements of the letters of BOOK:",
+       "options": [
+        "24",
+        "6",
+        "12",
+        "8"
+       ],
+       "correctIndex": 2,
+       "explanation": "4!/2! = 12."
+      }
+     ],
+     "figure": {
+      "file": "ams102-counting.png",
+      "alt": "A tree diagram lists every outcome",
+      "caption": "A tree diagram lists every outcome; multiply the branches to count them."
+     }
+    },
+    {
+     "id": "probability-rules",
+     "title": "Probability rules",
+     "body": [
+      "Probability: P(A) = favourable outcomes ÷ total outcomes, between 0 and 1. Complement: P(A′) = 1 − P(A); for \"at least one\", calculate 1 − P(none).",
+      "OR rule: P(A ∪ B) = P(A) + P(B) − P(A ∩ B). For mutually exclusive events the last term is 0. AND rule: independent events P(A ∩ B) = P(A) × P(B); dependent events P(A ∩ B) = P(A) × P(B ∣ A). Without replacement the denominator drops after each draw. King or heart from a pack: 4/52 + 13/52 − 1/52 = 16/52 = 4/13.",
+      "**Quick recap**",
+      "**P(A) = favourable ÷ total; 0 ≤ P ≤ 1.**",
+      "**P(A′) = 1 − P(A).**",
+      "**OR:** add and subtract the overlap. **AND:** multiply (independent) or use P(B | A) (dependent).",
+      "**Exam trap:** Read whether order matters. Choosing a committee is a combination; choosing a president and secretary is a permutation."
+     ],
+     "keyPoints": [
+      "At least one: 1 − P(none).",
+      "Mutually exclusive: P(A and B) = 0."
+     ],
+     "exercises": [
+      {
+       "prompt": "P(at least one head in 3 fair coin tosses) =",
+       "options": [
+        "1/8",
+        "7/8",
+        "3/8",
+        "1/2"
+       ],
+       "correctIndex": 1,
+       "explanation": "1 − (1/2)³ = 7/8."
+      },
+      {
+       "prompt": "P(both cards are aces, two cards drawn without replacement) =",
+       "options": [
+        "1/221",
+        "1/169",
+        "1/13",
+        "4/52"
+       ],
+       "correctIndex": 0,
+       "explanation": "4/52 × 3/51 = 12/2652 = 1/221."
+      },
+      {
+       "prompt": "If P(A) = 0.5, P(B) = 0.4 and P(A ∩ B) = 0.2, then P(A ∪ B) =",
+       "options": [
+        "0.9",
+        "0.5",
+        "0.2",
+        "0.7"
+       ],
+       "correctIndex": 3,
+       "explanation": "0.5 + 0.4 − 0.2 = 0.7."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "ⁿPᵣ = n!/(n − r)!;  ⁿCᵣ = n!/[r!(n − r)!];  P(A or B) = P(A) + P(B) − P(A and B)"
+  },
+  {
+   "id": "sequences",
+   "intro": "This topic covers arithmetic and geometric progressions, their sums, the sum to infinity and sigma notation.",
+   "sections": [
+    {
+     "id": "ap",
+     "title": "Arithmetic progressions",
+     "body": [
+      "**In simple words:** An arithmetic progression adds the same amount each time, like saving 500 naira more every week. A geometric progression multiplies by the same amount each time, like money growing with compound interest.",
+      "A sequence is an ordered list following a rule; a series is the sum of the terms.",
+      "Arithmetic progression (AP): add a constant common difference d each time. nth term Tₙ = a + (n − 1)d. Sum of n terms Sₙ = (n/2)[2a + (n − 1)d] = (n/2)(a + l), where l is the last term. Arithmetic mean of x and y is (x + y)/2. Example: 3, 7, 11, … has T₁₀ = 3 + 9 × 4 = 39 and S₁₀ = 5(6 + 36) = 210.",
+      "Geometric progression (GP): multiply by a constant common ratio r each time. Tₙ = arⁿ⁻¹. Sₙ = a(rⁿ − 1)/(r − 1) (best when r > 1) or a(1 − rⁿ)/(1 − r) (best when r < 1). Sum to infinity S∞ = a/(1 − r), which exists only when |r| < 1. Geometric mean of x and y is √(xy).",
+      "**Quick recap**",
+      "**Tₙ = a + (n − 1)d.**",
+      "**Sₙ = n/2 [2a + (n − 1)d] = n/2 (a + l).**",
+      "Arithmetic mean of x and y is **(x + y)/2**.",
+      "Shrinking AP: d is negative."
+     ],
+     "keyPoints": [
+      "n − 1 steps separate the first and nth terms.",
+      "Tₙ means one term; Sₙ means the sum."
+     ],
+     "exercises": [
+      {
+       "prompt": "AP 3, 7, 11, …: the 10th term is",
+       "options": [
+        "43",
+        "39",
+        "40",
+        "36"
+       ],
+       "correctIndex": 1,
+       "explanation": "3 + 9 × 4 = 39."
+      },
+      {
+       "prompt": "AP 3, 7, 11, …: the sum of the first 10 terms is",
+       "options": [
+        "210",
+        "195",
+        "420",
+        "105"
+       ],
+       "correctIndex": 0,
+       "explanation": "5[6 + 36] = 210."
+      },
+      {
+       "prompt": "Which term of 2, 5, 8, … equals 50?",
+       "options": [
+        "16th",
+        "18th",
+        "15th",
+        "17th"
+       ],
+       "correctIndex": 3,
+       "explanation": "2 + (n − 1)3 = 50 gives n = 17."
+      }
+     ],
+     "figure": {
+      "file": "ams102-sequences.png",
+      "alt": "An AP adds the same number each time",
+      "caption": "An AP adds the same number each time; a GP multiplies by the same number."
+     }
+    },
+    {
+     "id": "gp",
+     "title": "Geometric progressions and sigma notation",
+     "body": [
+      "Sigma notation: Σ means add up. Σ from k = 1 to 4 of (2k + 1) = 3 + 5 + 7 + 9 = 24.",
+      "Exam traps: Tₙ is a single term, Sₙ is a sum. A shrinking AP has negative d; an alternating GP has negative r. S∞ cannot be used when |r| ≥ 1.",
+      "**Quick recap**",
+      "**Tₙ = arⁿ⁻¹.**",
+      "**Sₙ = a(rⁿ − 1)/(r − 1)**.",
+      "**S∞ = a/(1 − r)** only if |r| < 1.",
+      "**Σ** means add up the terms given by the rule.",
+      "**Exam trap:** Do not mix the formulas. Arithmetic uses a + (n - 1)d; geometric uses a times r to the power (n - 1)."
+     ],
+     "keyPoints": [
+      "Geometric mean of x and y is √(xy).",
+      "Alternating signs mean r is negative."
+     ],
+     "exercises": [
+      {
+       "prompt": "GP 2, 6, 18, …: the 5th term is",
+       "options": [
+        "486",
+        "54",
+        "162",
+        "108"
+       ],
+       "correctIndex": 2,
+       "explanation": "2 × 3⁴ = 162."
+      },
+      {
+       "prompt": "S∞ of 8 + 4 + 2 + … is",
+       "options": [
+        "12",
+        "8",
+        "16",
+        "∞"
+       ],
+       "correctIndex": 2,
+       "explanation": "a/(1 − r) = 8/(1 − 1/2) = 16."
+      },
+      {
+       "prompt": "The sum Σ (2k + 1) for k = 1 to 4 is",
+       "options": [
+        "16",
+        "24",
+        "20",
+        "28"
+       ],
+       "correctIndex": 1,
+       "explanation": "3 + 5 + 7 + 9 = 24."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "AP: Tₙ = a + (n−1)d, Sₙ = n/2[2a + (n−1)d];  GP: Tₙ = arⁿ⁻¹, S∞ = a/(1−r)"
+  },
+  {
+   "id": "trigonometry",
+   "intro": "This topic covers SOH-CAH-TOA, special angles, radians, the signs of ratios in the four quadrants, identities and the sine and cosine rules.",
+   "sections": [
+    {
+     "id": "ratios",
+     "title": "Ratios, special angles and radians",
+     "body": [
+      "**In simple words:** Trigonometry links the angles and sides of a right-angled triangle. Remember SOH CAH TOA: sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, tangent is opposite over adjacent.",
+      "Right-angled triangles: sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent (SOH-CAH-TOA). Reciprocals: cosec θ = 1/sin θ, sec θ = 1/cos θ, cot θ = 1/tan θ.",
+      "Degrees and radians: 180° = π radians. Degrees to radians: multiply by π/180. Radians to degrees: multiply by 180/π. So 60° = π/3 and π/4 = 45°.",
+      "Special angles: sin 30° = 1/2, cos 30° = √3/2, tan 30° = 1/√3; sin 45° = cos 45° = √2/2 and tan 45° = 1; sin 60° = √3/2, cos 60° = 1/2, tan 60° = √3.",
+      "Quadrants (ASTC): All positive in I, Sin in II, Tan in III, Cos in IV. Example: sin θ = 0.5 between 0° and 360° gives 30° and 150°.",
+      "**Quick recap**",
+      "**SOH-CAH-TOA.** cosec, sec and cot are the reciprocals of sin, cos and tan.",
+      "**180° = π rad.**",
+      "30°: sin 1/2, cos √3/2. 45°: sin = cos = √2/2, tan 1. 60°: sin √3/2, cos 1/2."
+     ],
+     "keyPoints": [
+      "tan θ = sin θ / cos θ.",
+      "sin⁻¹ x is not 1/sin x."
+     ],
+     "exercises": [
+      {
+       "prompt": "sin 30° =",
+       "options": [
+        "1/2",
+        "√3/2",
+        "1",
+        "√2/2"
+       ],
+       "correctIndex": 0,
+       "explanation": "Special angle."
+      },
+      {
+       "prompt": "60° in radians is",
+       "options": [
+        "π/6",
+        "π/2",
+        "2π/3",
+        "π/3"
+       ],
+       "correctIndex": 3,
+       "explanation": "60 × π/180."
+      },
+      {
+       "prompt": "If sin θ = 3/5 with θ acute, cos θ =",
+       "options": [
+        "3/4",
+        "5/4",
+        "4/5",
+        "2/5"
+       ],
+       "correctIndex": 2,
+       "explanation": "A 3-4-5 triangle."
+      }
+     ],
+     "figure": {
+      "file": "ams102-trigonometry.png",
+      "alt": "On the unit circle the point is (cos θ, sin θ)",
+      "caption": "On the unit circle the point is (cos θ, sin θ); ASTC shows which ratios are positive."
+     }
+    },
+    {
+     "id": "identities-rules",
+     "title": "Quadrants, identities and triangle rules",
+     "body": [
+      "Identities: tan θ = sin θ/cos θ; sin²θ + cos²θ = 1; 1 + tan²θ = sec²θ; 1 + cot²θ = cosec²θ; sin 2θ = 2 sin θ cos θ; cos 2θ = cos²θ − sin²θ = 2cos²θ − 1 = 1 − 2sin²θ.",
+      "Non-right triangles: sine rule a/sin A = b/sin B = c/sin C (use with a matching angle-side pair). Cosine rule a² = b² + c² − 2bc cos A (use with three sides or two sides and the included angle).",
+      "Traps: check DEG or RAD mode; sin⁻¹x means the inverse function, not 1/sin x; remember the second solution.",
+      "**Quick recap**",
+      "**ASTC:** All, Sin, Tan, Cos positive in quadrants I, II, III, IV.",
+      "**sin²θ + cos²θ = 1**; **sin 2θ = 2 sin θ cos θ**.",
+      "**Sine rule** for matching pairs; **cosine rule** for SAS or SSS.",
+      "**Exam trap:** Check that your calculator is in degree mode, not radian mode, unless the question uses radians."
+     ],
+     "keyPoints": [
+      "sin is positive in quadrants I and II.",
+      "Second solution of sin θ = k is 180° − θ."
+     ],
+     "exercises": [
+      {
+       "prompt": "sin θ = 0.5 for 0° ≤ θ ≤ 360° gives",
+       "options": [
+        "30° and 330°",
+        "30° and 150°",
+        "30° and 210°",
+        "60° and 120°"
+       ],
+       "correctIndex": 1,
+       "explanation": "Sine is positive in quadrants I and II."
+      },
+      {
+       "prompt": "In a triangle with b = 5, c = 8 and A = 60°, a =",
+       "options": [
+        "√89",
+        "7",
+        "13",
+        "√39"
+       ],
+       "correctIndex": 1,
+       "explanation": "a² = 25 + 64 − 40 = 49."
+      },
+      {
+       "prompt": "cos 2θ is equal to",
+       "options": [
+        "1 − 2 sin²θ",
+        "2 sin θ cos θ",
+        "1 + 2 sin²θ",
+        "sin²θ − cos²θ"
+       ],
+       "correctIndex": 0,
+       "explanation": "One of the three forms of the double-angle formula."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "sin²θ + cos²θ = 1;  a/sin A = b/sin B;  a² = b² + c² − 2bc cos A"
+  },
+  {
+   "id": "sets",
+   "intro": "This topic covers set notation, the operations of union, intersection, complement and difference, Venn diagram word problems and De Morgan's laws.",
+   "sections": [
+    {
+     "id": "set-ops",
+     "title": "Set notation and operations",
+     "body": [
+      "**In simple words:** A set is a collection of things, for example the students in your class who play football. We use diagrams to show what is in one set, the other, both, or neither.",
+      "A set is a well-defined collection of distinct objects called elements, written in curly braces. Symbols: x ∈ A (x belongs to A), x ∉ A, ∅ or { } (empty set), U (universal set), n(A) (number of elements), A ⊆ B (A is a subset of B).",
+      "Operations (for U = {1, 2, 3, 4, 5, 6}, A = {1, 2, 3}, B = {3, 4, 5}): union A ∪ B = {1, 2, 3, 4, 5}; intersection A ∩ B = {3}; complement A′ = {4, 5, 6}; difference A − B = {1, 2}.",
+      "A set with n elements has 2ⁿ subsets, and 2ⁿ − 1 proper subsets (every subset except the set itself). Two sets are disjoint if A ∩ B = ∅.",
+      "**Quick recap**",
+      "**∈, ∉, ⊆, ∅, U, n(A)** are the basic symbols.",
+      "**Union:** in A or B. **Intersection:** in both. **Complement:** not in A. **Difference:** in A but not B.",
+      "A set with **n elements has 2ⁿ subsets**."
+     ],
+     "keyPoints": [
+      "Disjoint sets have an empty intersection.",
+      "{∅} has one element; ∅ has none."
+     ],
+     "exercises": [
+      {
+       "prompt": "If A = {1, 2, 3} and B = {3, 4, 5}, A ∩ B =",
+       "options": [
+        "{3}",
+        "{1, 2, 3, 4, 5}",
+        "{1, 2}",
+        "{4, 5}"
+       ],
+       "correctIndex": 0,
+       "explanation": "Only 3 is in both."
+      },
+      {
+       "prompt": "With U = {1, …, 6} and A = {1, 2, 3}, A′ =",
+       "options": [
+        "{1, 2, 3}",
+        "{3, 4, 5}",
+        "{6}",
+        "{4, 5, 6}"
+       ],
+       "correctIndex": 3,
+       "explanation": "Everything in U not in A."
+      },
+      {
+       "prompt": "The number of subsets of a set with 3 elements is",
+       "options": [
+        "6",
+        "9",
+        "8",
+        "3"
+       ],
+       "correctIndex": 2,
+       "explanation": "2³ = 8."
+      }
+     ]
+    },
+    {
+     "id": "venn",
+     "title": "Venn diagrams and De Morgan's laws",
+     "body": [
+      "Counting formula: n(A ∪ B) = n(A) + n(B) − n(A ∩ B). Also n(A′) = n(U) − n(A). For Venn word problems fill in the overlap first, then subtract it from each circle to get the \"only\" regions, and do not forget the \"neither\" region outside the circles.",
+      "De Morgan's laws: (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′. Trap: ∅ has 0 elements but {∅} has 1 element.",
+      "**Quick recap**",
+      "**n(A ∪ B) = n(A) + n(B) − n(A ∩ B).**",
+      "Fill the **overlap first**, then find the 'only' regions.",
+      "**(A ∪ B)′ = A′ ∩ B′** and **(A ∩ B)′ = A′ ∪ B′**.",
+      "**Exam trap:** Do not count the overlap twice. Use n(A or B) = n(A) + n(B) - n(A and B)."
+     ],
+     "keyPoints": [
+      "Include the 'neither' group.",
+      "De Morgan: distribute the complement and flip the symbol."
+     ],
+     "exercises": [
+      {
+       "prompt": "40 take Maths, 30 take Economics and 10 take both. How many take at least one?",
+       "options": [
+        "70",
+        "80",
+        "60",
+        "50"
+       ],
+       "correctIndex": 2,
+       "explanation": "40 + 30 − 10 = 60."
+      },
+      {
+       "prompt": "(A ∪ B)′ equals",
+       "options": [
+        "A′ ∪ B′",
+        "A′ ∩ B′",
+        "A ∩ B",
+        "A ∪ B′"
+       ],
+       "correctIndex": 1,
+       "explanation": "De Morgan's first law."
+      },
+      {
+       "prompt": "Of 100 students, 60 take Maths, 50 take Economics and 20 take both. How many take neither?",
+       "options": [
+        "10",
+        "20",
+        "30",
+        "0"
+       ],
+       "correctIndex": 0,
+       "explanation": "Union = 60 + 50 − 20 = 90, so 100 − 90 = 10."
+      }
+     ],
+     "figure": {
+      "file": "ams102-sets.png",
+      "alt": "A Venn diagram shows how sets overlap.",
+      "caption": "A Venn diagram shows how sets overlap."
+     }
+    }
+   ],
+   "keyFormula": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B);  (A ∪ B)′ = A′ ∩ B′"
+  },
+  {
+   "id": "functions",
+   "intro": "This topic covers domain and range, composite and inverse functions, evaluating limits, continuity and the shapes and asymptotes of common graphs.",
+   "sections": [
+    {
+     "id": "functions-inverse",
+     "title": "Functions, composites and inverses",
+     "body": [
+      "**In simple words:** A function is a machine: you put in x and get out exactly one y. Limits ask what value a function is heading towards, and a continuous graph can be drawn without lifting your pen.",
+      "A function gives exactly one output for each input. The domain is the set of allowed inputs and the range is the set of outputs. Exclude values that make a denominator zero or give the square root of a negative number. Vertical line test: if a vertical line cuts a curve more than once, it is not a function.",
+      "Composite function f(g(x)): work from the inside out. If f(x) = 2x + 1 and g(x) = x², then f(g(3)) = f(9) = 19 and g(f(3)) = g(7) = 49, so f(g(x)) ≠ g(f(x)) in general. Inverse function f⁻¹: write y = f(x), swap x and y, solve for y. For f(x) = 2x + 1, f⁻¹(x) = (x − 1)/2. Note f⁻¹(x) is not 1/f(x).",
+      "Limits: lim x→a f(x) = L means f(x) approaches L as x approaches a. Step 1 substitute. Step 2 if you get 0/0, factorise and cancel, then substitute. Example: lim x→3 (x² − 9)/(x − 3) = lim (x + 3) = 6. As x → ∞ for a ratio of polynomials compare the highest powers: denominator bigger gives 0; equal powers give the ratio of leading coefficients; numerator bigger gives ±∞. A limit exists only if the left and right limits are equal.",
+      "**Quick recap**",
+      "**Domain:** no division by zero and no square roots of negatives.",
+      "**f(g(x)):** do g first, then f.",
+      "**Inverse:** replace f(x) by y, **swap x and y**, solve for y.",
+      "**Vertical line test** checks for a function."
+     ],
+     "keyPoints": [
+      "f⁻¹(x) is not 1/f(x).",
+      "f(g(x)) is usually different from g(f(x))."
+     ],
+     "exercises": [
+      {
+       "prompt": "Domain of f(x) = 1/(x − 2):",
+       "options": [
+        "all real x",
+        "x > 2 only",
+        "x ≠ 0",
+        "all real x except 2"
+       ],
+       "correctIndex": 3,
+       "explanation": "The denominator cannot be zero."
+      },
+      {
+       "prompt": "f(x) = 2x + 1 and g(x) = x². f(g(3)) =",
+       "options": [
+        "49",
+        "13",
+        "19",
+        "7"
+       ],
+       "correctIndex": 2,
+       "explanation": "g(3) = 9 and f(9) = 19."
+      },
+      {
+       "prompt": "The inverse of f(x) = 2x + 1 is",
+       "options": [
+        "1/(2x + 1)",
+        "(x − 1)/2",
+        "2x − 1",
+        "(x + 1)/2"
+       ],
+       "correctIndex": 1,
+       "explanation": "Swap x and y: x = 2y + 1 so y = (x − 1)/2."
+      }
+     ],
+     "figure": {
+      "file": "ams102-functions.png",
+      "alt": "Linear, quadratic and cubic functions have different shapes.",
+      "caption": "Linear, quadratic and cubic functions have different shapes."
+     }
+    },
+    {
+     "id": "limits-continuity",
+     "title": "Limits, continuity and asymptotes",
+     "body": [
+      "Continuity at x = a: f(a) exists, the limit exists and the limit equals f(a). There must be no hole, jump or vertical break.",
+      "Graphs: linear y = mx + c (m is the slope, c the y-intercept); quadratic is a parabola opening up if a > 0 and down if a < 0; cubic is S-shaped. A vertical asymptote occurs where the denominator is zero (after cancelling); a horizontal asymptote is the value y approaches as x → ∞.",
+      "COST, REVENUE AND PROFIT FUNCTIONS (business use). Total cost C(x) = cx + F (variable cost c per unit plus fixed cost F). Revenue R(x) = Sx (selling price S per unit). Profit P(x) = R(x) − C(x). Break-even is where R = C, so x = F ÷ (S − c). Example: c = 40, F = 20,000, S = 60: P(x) = 20x − 20,000, break-even at 1,000 units, and at 10,000 units the profit is 180,000.",
+      "**Quick recap**",
+      "**Substitute first.** If you get 0/0, **factorise and cancel**.",
+      "At ∞ compare **highest powers**.",
+      "**Continuity** needs f(a), the limit, and the two equal.",
+      "**Vertical asymptote:** denominator zero. **Horizontal:** value at ∞."
+     ],
+     "keyPoints": [
+      "A limit exists only if left and right limits agree.",
+      "0/0 means there is a hidden common factor."
+     ],
+     "exercises": [
+      {
+       "prompt": "lim x→3 (x² − 9)/(x − 3) =",
+       "options": [
+        "0",
+        "6",
+        "3",
+        "does not exist"
+       ],
+       "correctIndex": 1,
+       "explanation": "Cancel (x − 3) to get x + 3 = 6."
+      },
+      {
+       "prompt": "lim x→∞ (3x² + 1)/(x² − 5) =",
+       "options": [
+        "3",
+        "0",
+        "∞",
+        "1/5"
+       ],
+       "correctIndex": 0,
+       "explanation": "Equal powers: ratio of leading coefficients 3/1."
+      },
+      {
+       "prompt": "The graph of y = (x + 1)/(x − 4) has a vertical asymptote at",
+       "options": [
+        "x = −1",
+        "x = 1",
+        "y = 4",
+        "x = 4"
+       ],
+       "correctIndex": 3,
+       "explanation": "The denominator is zero at x = 4."
+      }
+     ]
+    },
+    {
+     "id": "cost-revenue",
+     "title": "Cost, revenue, profit and break-even",
+     "body": [
+      "PIECEWISE FUNCTIONS have different rules on different intervals: f(x) = x + 1 for x < 2 and f(x) = 2x for x ≥ 2 gives f(1) = 2, f(2) = 4 and f(3) = 6. Pick the rule that matches the input.",
+      "EXPONENTIAL AND LOGARITHMIC FUNCTIONS: y = aˣ (a > 0) has range y > 0. The natural base is e ≈ 2.718; ln x is the inverse of eˣ, so ln e = 1, ln 1 = 0, e^(ln 5) = 5. The domain of ln x is x > 0.",
+      "**Quick recap**",
+      "**C(x) = cx + F**; **R(x) = Sx**; **P(x) = R(x) − C(x)**.",
+      "**Break-even:** R = C, so **x = F ÷ (S − c)**.",
+      "**Piecewise:** use the rule for the interval the input lies in.",
+      "**ln x** has domain x > 0; **eˣ** has range y > 0.",
+      "**Exam trap:** A graph that fails the vertical line test is not a function, because one x would have two y values."
+     ],
+     "keyPoints": [
+      "Fixed cost does not change with output.",
+      "Above break-even the profit is positive."
+     ],
+     "exercises": [
+      {
+       "prompt": "C(x) = 5x + 600 and R(x) = 8x. The break-even quantity is",
+       "options": [
+        "75 units",
+        "120 units",
+        "600 units",
+        "200 units"
+       ],
+       "correctIndex": 3,
+       "explanation": "600 ÷ (8 − 5) = 200."
+      },
+      {
+       "prompt": "If c = 40, F = 20,000 and S = 60, the profit at 10,000 units is",
+       "options": [
+        "200,000",
+        "580,000",
+        "180,000",
+        "20,000"
+       ],
+       "correctIndex": 2,
+       "explanation": "P = 20 × 10,000 − 20,000 = 180,000."
+      },
+      {
+       "prompt": "If f(x) = x + 1 for x < 2 and 2x for x ≥ 2, then f(2) =",
+       "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+       ],
+       "correctIndex": 2,
+       "explanation": "x = 2 uses the rule 2x."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "f(g(x)): work inside out;  inverse: swap x and y, solve for y;  limit 0/0: factorise and cancel"
+  },
+  {
+   "id": "differentiation",
+   "intro": "This topic covers the rules of differentiation, turning points and simple applications to cost and revenue.",
+   "sections": [
+    {
+     "id": "rules",
+     "title": "Rules of differentiation",
+     "body": [
+      "**In simple words:** Differentiation finds how fast something changes, the slope of a curve at a point. If distance is given, the derivative is the speed. The power rule: bring the power down and reduce it by one.",
+      "The derivative dy/dx (or f′(x)) gives the slope (rate of change) of a curve at any x.",
+      "Rules: the derivative of a constant is 0. Power rule: if y = axⁿ then dy/dx = anxⁿ⁻¹. Rewrite roots and fractions as powers first: √x = x^(1/2) and 1/x² = x⁻². Differentiate sums and differences term by term: y = 3x² + 5x − 2 gives dy/dx = 6x + 5.",
+      "Product rule (y = uv): dy/dx = u(dv/dx) + v(du/dx). Quotient rule (y = u/v): dy/dx = [v(du/dx) − u(dv/dx)] ÷ v². Chain rule (function of a function): dy/dx = dy/du × du/dx. Example: y = (3x + 1)⁵ gives dy/dx = 5(3x + 1)⁴ × 3 = 15(3x + 1)⁴.",
+      "**Quick recap**",
+      "**Power rule:** bring the power down, subtract 1.",
+      "**Product:** uv′ + vu′. **Quotient:** (vu′ − uv′)/v². **Chain:** outer derivative × inner derivative.",
+      "Constants differentiate to 0."
+     ],
+     "keyPoints": [
+      "In the quotient rule the order in the numerator matters.",
+      "Do not forget the chain-rule multiplier."
+     ],
+     "exercises": [
+      {
+       "prompt": "d/dx (4x³) =",
+       "options": [
+        "12x²",
+        "4x²",
+        "12x³",
+        "3x²"
+       ],
+       "correctIndex": 0,
+       "explanation": "Bring down 3 and multiply by 4."
+      },
+      {
+       "prompt": "d/dx (3x² + 5x − 2) =",
+       "options": [
+        "6x + 5",
+        "6x + 5x",
+        "3x + 5",
+        "6x − 2"
+       ],
+       "correctIndex": 0,
+       "explanation": "The constant disappears."
+      },
+      {
+       "prompt": "d/dx (2x + 5)⁴ =",
+       "options": [
+        "4(2x + 5)³",
+        "(2x + 5)³",
+        "8(2x + 5)⁴",
+        "8(2x + 5)³"
+       ],
+       "correctIndex": 3,
+       "explanation": "4(2x + 5)³ × 2."
+      }
+     ],
+     "figure": {
+      "file": "ams102-differentiation.png",
+      "alt": "The derivative is the slope of the tangent at a point.",
+      "caption": "The derivative is the slope of the tangent at a point."
+     }
+    },
+    {
+     "id": "turning",
+     "title": "Turning points and business applications",
+     "body": [
+      "Turning points: set dy/dx = 0 and solve for x. Use the second derivative: d²y/dx² < 0 gives a maximum and d²y/dx² > 0 gives a minimum. Substitute x into the original y to find the value.",
+      "Business use: marginal cost is the derivative of the cost function and marginal revenue is the derivative of the revenue function. Profit or revenue is at its maximum where the derivative is zero and the second derivative is negative.",
+      "EXPONENTIAL AND LOGARITHMIC RULES: d/dx (eˣ) = eˣ; d/dx (e^(kx)) = k e^(kx); d/dx (aˣ) = aˣ ln a; d/dx (ln x) = 1/x; d/dx [ln f(x)] = f′(x)/f(x). Example: d/dx ln(2x + 1) = 2/(2x + 1); d/dx (x eˣ) = eˣ(1 + x) by the product rule.",
+      "**Quick recap**",
+      "**dy/dx = 0** at turning points.",
+      "**d²y/dx² < 0 → maximum;** **> 0 → minimum.**",
+      "Put x back into the **original y** for the value.",
+      "**Marginal cost** = derivative of cost."
+     ],
+     "keyPoints": [
+      "A maximum is shaped like ∩; a minimum like ∪.",
+      "Never substitute into dy/dx for the value."
+     ],
+     "exercises": [
+      {
+       "prompt": "The turning point of y = x² − 6x + 5 is",
+       "options": [
+        "a maximum at (3, −4)",
+        "a minimum at (−3, 4)",
+        "a minimum at (3, −4)",
+        "a maximum at (3, 4)"
+       ],
+       "correctIndex": 2,
+       "explanation": "dy/dx = 2x − 6 = 0 gives x = 3, y = 9 − 18 + 5 = −4, and d²y/dx² = 2 > 0."
+      },
+      {
+       "prompt": "Revenue R = 50x − x² is greatest when x =",
+       "options": [
+        "50",
+        "25",
+        "10",
+        "50/3"
+       ],
+       "correctIndex": 1,
+       "explanation": "R′ = 50 − 2x = 0."
+      },
+      {
+       "prompt": "If C = x² + 5x, marginal cost at x = 10 is",
+       "options": [
+        "150",
+        "25",
+        "15",
+        "2x"
+       ],
+       "correctIndex": 1,
+       "explanation": "C′ = 2x + 5 = 25."
+      }
+     ]
+    },
+    {
+     "id": "exp-log-applications",
+     "title": "Exponential and log rules, higher derivatives and profit maximisation",
+     "body": [
+      "HIGHER-ORDER DERIVATIVES: differentiate again. For y = x⁴: y′ = 4x³, y″ = 12x², y‴ = 24x.",
+      "INVERSE FUNCTION RULE: dx/dy = 1 ÷ (dy/dx). For y = x³, dy/dx = 3x², so at x = 2, dx/dy = 1/12.",
+      "BUSINESS APPLICATION: profit is greatest where MR = MC (and the second derivative is negative). With R = 50x − x² and C = 10x + 100: MR = 50 − 2x and MC = 10, so 50 − 2x = 10 and x = 20. For P = −x² + 40x − 300: P′ = −2x + 40 = 0 gives x = 20 and P = 100.",
+      "**Quick recap**",
+      "**d/dx eˣ = eˣ; d/dx e^(kx) = k e^(kx).**",
+      "**d/dx ln x = 1/x; d/dx ln f = f′/f.**",
+      "**Higher derivatives:** differentiate again.",
+      "**Profit is maximum where MR = MC** and the second derivative is negative.",
+      "**Exam trap:** Do not forget the chain rule for brackets, and remember the derivative of a constant is zero."
+     ],
+     "keyPoints": [
+      "d/dx aˣ = aˣ ln a.",
+      "Always check the second derivative for max or min."
+     ],
+     "exercises": [
+      {
+       "prompt": "d/dx e^(3x) =",
+       "options": [
+        "3e^(3x)",
+        "e^(3x)",
+        "3x e^(3x)",
+        "e^(3)"
+       ],
+       "correctIndex": 0,
+       "explanation": "Multiply by the derivative of the power."
+      },
+      {
+       "prompt": "d/dx ln(2x + 1) =",
+       "options": [
+        "1/(2x + 1)",
+        "2x/(2x + 1)",
+        "ln 2",
+        "2/(2x + 1)"
+       ],
+       "correctIndex": 3,
+       "explanation": "f′/f."
+      },
+      {
+       "prompt": "P = −x² + 40x − 300 is greatest at x =",
+       "options": [
+        "40",
+        "10",
+        "300",
+        "20"
+       ],
+       "correctIndex": 3,
+       "explanation": "P′ = −2x + 40 = 0."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "d/dx(axⁿ) = anxⁿ⁻¹;  (uv)′ = uv′ + vu′;  (u/v)′ = (vu′ − uv′)/v²;  dy/dx = dy/du × du/dx"
+  },
+  {
+   "id": "integration",
+   "intro": "This topic covers indefinite and definite integration, area under a curve, area between curves and substitution.",
+   "sections": [
+    {
+     "id": "indefinite-definite",
+     "title": "Indefinite and definite integrals",
+     "body": [
+      "**In simple words:** Integration is the opposite of differentiation and also finds the area under a curve. It adds up many tiny slices. The power rule: add one to the power, then divide by the new power.",
+      "Integration is reverse differentiation and also finds the area under a curve.",
+      "Power rule: ∫axⁿ dx = axⁿ⁺¹/(n + 1) + C for n ≠ −1. Add 1 to the power and divide by the new power. Always add the constant of integration + C in an indefinite integral, because differentiating a constant gives 0. Special case: ∫(1/x) dx = ln|x| + C. Check by differentiating your answer. Example: ∫6x² dx = 2x³ + C.",
+      "Definite integral: ∫ from a to b of f(x) dx = F(b) − F(a) (upper minus lower). No + C is needed. Example: ∫ from 1 to 3 of 2x dx = [x²] = 9 − 1 = 8.",
+      "**Quick recap**",
+      "**Add 1 to the power, divide by the new power, add C.**",
+      "**∫1/x dx = ln|x| + C.**",
+      "**Definite integral = F(upper) − F(lower)**, with no C."
+     ],
+     "keyPoints": [
+      "Differentiate to check an answer.",
+      "Upper limit minus lower limit, never the reverse."
+     ],
+     "exercises": [
+      {
+       "prompt": "∫6x² dx =",
+       "options": [
+        "3x³ + C",
+        "2x³ + C",
+        "12x + C",
+        "2x³"
+       ],
+       "correctIndex": 1,
+       "explanation": "6x³/3 = 2x³, and add C."
+      },
+      {
+       "prompt": "∫ from 1 to 3 of 2x dx =",
+       "options": [
+        "8",
+        "9",
+        "6",
+        "4"
+       ],
+       "correctIndex": 0,
+       "explanation": "[x²] from 1 to 3 = 9 − 1."
+      },
+      {
+       "prompt": "∫ from 0 to 2 of x² dx =",
+       "options": [
+        "8/3",
+        "4",
+        "8",
+        "2/3"
+       ],
+       "correctIndex": 0,
+       "explanation": "[x³/3] = 8/3."
+      }
+     ],
+     "figure": {
+      "file": "ams102-integration.png",
+      "alt": "A definite integral is the area under the curve between two limits.",
+      "caption": "A definite integral is the area under the curve between two limits."
+     }
+    },
+    {
+     "id": "area-sub",
+     "title": "Area and substitution",
+     "body": [
+      "Area: above the x-axis the definite integral gives the area directly. Below the axis it is negative, so for total area split at the x-intercepts and take absolute values. Area between two curves = ∫(top − bottom) dx between the intersection points.",
+      "Substitution: let u be the inside expression, find du/dx, replace dx, integrate in u and substitute back. It is the chain rule in reverse. Example: ∫(2x + 1)³ dx = (2x + 1)⁴/8 + C.",
+      "Business use: if marginal cost is given, integrate to get the cost function and use the fixed cost to find the constant.",
+      "**Quick recap**",
+      "**Area between curves = ∫(top − bottom) dx.**",
+      "Area below the axis is **negative**; split at intercepts.",
+      "**Substitution:** u = inside expression."
+     ],
+     "keyPoints": [
+      "∫ from −2 to 2 of x dx is 0 because positive and negative parts cancel.",
+      "Integration by substitution reverses the chain rule."
+     ],
+     "exercises": [
+      {
+       "prompt": "The area under y = x from x = 0 to x = 4 is",
+       "options": [
+        "16",
+        "4",
+        "2",
+        "8"
+       ],
+       "correctIndex": 3,
+       "explanation": "[x²/2] = 8."
+      },
+      {
+       "prompt": "The area between y = x and y = x² from 0 to 1 is",
+       "options": [
+        "1/2",
+        "1/3",
+        "1/6",
+        "5/6"
+       ],
+       "correctIndex": 2,
+       "explanation": "∫(x − x²) = 1/2 − 1/3 = 1/6."
+      },
+      {
+       "prompt": "∫(2x + 1)³ dx =",
+       "options": [
+        "(2x + 1)⁴/4 + C",
+        "(2x + 1)⁴/8 + C",
+        "3(2x + 1)² + C",
+        "(2x + 1)⁴ + C"
+       ],
+       "correctIndex": 1,
+       "explanation": "Divide by the new power 4 and by the inner derivative 2."
+      }
+     ]
+    },
+    {
+     "id": "exp-parts",
+     "title": "Exponentials and integration by parts",
+     "body": [
+      "EXPONENTIAL AND LOGARITHMIC INTEGRALS: ∫eˣ dx = eˣ + C; ∫e^(kx) dx = e^(kx)/k + C; ∫aˣ dx = aˣ/ln a + C; ∫(1/x) dx = ln|x| + C. Example: ∫ from 0 to 1 of eˣ dx = e − 1.",
+      "INTEGRATION BY PARTS (for a product of functions): ∫u dv = uv − ∫v du. Choose u as the function that becomes simpler when differentiated, and dv as the part you can integrate easily. Example: ∫x eˣ dx: u = x, dv = eˣ dx gives xeˣ − ∫eˣ dx = xeˣ − eˣ + C. Also ∫ln x dx = x ln x − x + C.",
+      "SUBSTITUTION recap: ∫2x(x² + 1)³ dx: let u = x² + 1 so du = 2x dx, giving (x² + 1)⁴/4 + C.",
+      "**Quick recap**",
+      "**∫eˣ dx = eˣ + C; ∫e^(kx) dx = e^(kx)/k + C.**",
+      "**By parts: ∫u dv = uv − ∫v du.**",
+      "Pick **u** as the function that **simplifies when differentiated**.",
+      "**∫ln x dx = x ln x − x + C.**",
+      "**Exam trap:** Never forget + C in an indefinite integral. For a definite integral there is no C, but substitute both limits: top minus bottom."
+     ],
+     "keyPoints": [
+      "Use substitution when an inside function and its derivative are present.",
+      "Use parts for a product of unrelated functions."
+     ],
+     "exercises": [
+      {
+       "prompt": "∫e^(2x) dx =",
+       "options": [
+        "2e^(2x) + C",
+        "e^(2x) + C",
+        "e^(2x)/x + C",
+        "e^(2x)/2 + C"
+       ],
+       "correctIndex": 3,
+       "explanation": "Divide by the coefficient of x."
+      },
+      {
+       "prompt": "∫x eˣ dx =",
+       "options": [
+        "xeˣ + C",
+        "eˣ + C",
+        "x²eˣ/2 + C",
+        "xeˣ − eˣ + C"
+       ],
+       "correctIndex": 3,
+       "explanation": "u = x, dv = eˣ dx."
+      },
+      {
+       "prompt": "∫ from 0 to 1 of eˣ dx =",
+       "options": [
+        "e",
+        "1",
+        "e − 1",
+        "e + 1"
+       ],
+       "correctIndex": 2,
+       "explanation": "[eˣ] = e − 1."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "∫axⁿ dx = axⁿ⁺¹/(n+1) + C;  ∫ₐᵇ f(x) dx = F(b) − F(a)"
+  },
+  {
+   "id": "vectors",
+   "intro": "This topic covers vector operations, the dot product, matrix operations, determinants, inverses and solving simultaneous equations with matrices.",
+   "sections": [
+    {
+     "id": "vectors-sec",
+     "title": "Vectors",
+     "body": [
+      "**In simple words:** A vector has size and direction, like walking 5 km north. A matrix is a table of numbers used to organise and solve many equations at once.",
+      "Vectors have magnitude and direction; scalars have magnitude only. A 2D vector is written a = a₁i + a₂j or as a column (a₁, a₂). Add and subtract matching components. Scalar multiplication multiplies every component. Magnitude |a| = √(a₁² + a₂²), so |(3, 4)| = 5. Dot product a·b = a₁b₁ + a₂b₂ = |a||b| cos θ, and it is a number. If a·b = 0 the vectors are perpendicular.",
+      "A matrix is a rectangular array. Its order is rows × columns: a 2 × 3 matrix has 2 rows and 3 columns. Add or subtract only matrices of the same order, entry by entry. Scalar multiplication multiplies every entry.",
+      "Matrix multiplication is row × column and is possible only if the number of columns of the first equals the number of rows of the second: (m × n)(n × p) gives m × p. In general AB ≠ BA.",
+      "**Quick recap**",
+      "Add/subtract **matching components**; scalar multiplication scales every component.",
+      "**|a| = √(a₁² + a₂²).**",
+      "**Dot product** = a₁b₁ + a₂b₂ (a number). **Zero means perpendicular.**"
+     ],
+     "keyPoints": [
+      "A scalar has size only; a vector has size and direction.",
+      "The dot product is not a vector."
+     ],
+     "exercises": [
+      {
+       "prompt": "(2, 3) + (4, −1) =",
+       "options": [
+        "(6, 2)",
+        "(8, 3)",
+        "(6, 4)",
+        "(2, 4)"
+       ],
+       "correctIndex": 0,
+       "explanation": "Add matching components."
+      },
+      {
+       "prompt": "|(3, 4)| =",
+       "options": [
+        "7",
+        "25",
+        "1",
+        "5"
+       ],
+       "correctIndex": 3,
+       "explanation": "√(9 + 16)."
+      },
+      {
+       "prompt": "(2, 3)·(3, −2) =",
+       "options": [
+        "12",
+        "5",
+        "1",
+        "0, so the vectors are perpendicular"
+       ],
+       "correctIndex": 3,
+       "explanation": "6 − 6 = 0."
+      }
+     ],
+     "figure": {
+      "file": "ams102-vectors.png",
+      "alt": "To add vectors, join them head to tail",
+      "caption": "To add vectors, join them head to tail; the sum goes from the first tail to the last head."
+     }
+    },
+    {
+     "id": "matrices-sec",
+     "title": "Matrices",
+     "body": [
+      "For A = [[a, b], [c, d]]: determinant |A| = ad − bc. If |A| = 0 the matrix is singular and has no inverse. Inverse A⁻¹ = (1/(ad − bc)) [[d, −b], [−c, a]]: swap a and d and change the signs of b and c. The identity matrix I = [[1, 0], [0, 1]] satisfies AI = IA = A and A A⁻¹ = I.",
+      "Simultaneous equations: write AX = B and solve X = A⁻¹B. For 2x + y = 5 and x + y = 3: A = [[2, 1], [1, 1]] has determinant 1 and A⁻¹ = [[1, −1], [−1, 2]], so x = 2 and y = 1.",
+      "TRANSPOSE: Aᵀ swaps rows and columns. If A = [[1, 2, 3], [4, 5, 6]] then Aᵀ = [[1, 4], [2, 5], [3, 6]]. Rules: (Aᵀ)ᵀ = A, (A + B)ᵀ = Aᵀ + Bᵀ and (AB)ᵀ = BᵀAᵀ (order reverses). A matrix with A = Aᵀ is symmetric. A square matrix has the same number of rows and columns.",
+      "**Quick recap**",
+      "**Order = rows × columns.**",
+      "Multiply **row × column**; inner orders must match; **AB ≠ BA** generally.",
+      "**det = ad − bc**; zero means singular.",
+      "**Inverse:** swap a and d, negate b and c, divide by the determinant."
+     ],
+     "keyPoints": [
+      "Do not multiply matching entries for matrix multiplication.",
+      "Swap a and d; negate b and c."
+     ],
+     "exercises": [
+      {
+       "prompt": "det [[3, 1], [2, 4]] =",
+       "options": [
+        "14",
+        "−10",
+        "10",
+        "12"
+       ],
+       "correctIndex": 2,
+       "explanation": "3 × 4 − 1 × 2."
+      },
+      {
+       "prompt": "The inverse of [[2, 1], [1, 1]] is",
+       "options": [
+        "[[1, 1], [1, 2]]",
+        "[[1, −1], [−1, 2]]",
+        "[[2, −1], [−1, 1]]",
+        "[[1, −1], [1, 2]]"
+       ],
+       "correctIndex": 1,
+       "explanation": "det = 1; swap the diagonal and negate the others."
+      },
+      {
+       "prompt": "Solving 2x + y = 5, x + y = 3 gives",
+       "options": [
+        "x = 2, y = 1",
+        "x = 1, y = 2",
+        "x = 3, y = 0",
+        "x = 2, y = 3"
+       ],
+       "correctIndex": 0,
+       "explanation": "X = A⁻¹B."
+      }
+     ]
+    },
+    {
+     "id": "transpose-cramer",
+     "title": "Transpose, cofactors and Cramer's rule",
+     "body": [
+      "MINORS, COFACTORS AND 3 × 3 DETERMINANTS: the minor Mᵢⱼ is the determinant left after deleting row i and column j. The cofactor is Cᵢⱼ = (−1)^(i + j) Mᵢⱼ, with the sign pattern + − + / − + − / + − +. Determinant = sum of (entry × cofactor) along any row or column. Example: det [[1, 2, 3], [0, 1, 4], [5, 6, 0]] = 1(0 − 24) − 2(0 − 20) + 3(0 − 5) = −24 + 40 − 15 = 1. A determinant is 0 if two rows are equal or a row is all zeros. det(AB) = det A × det B.",
+      "INVERSE BY ADJOINT: A⁻¹ = (1/det A) × adj A, where adj A is the transpose of the cofactor matrix. Steps: find the cofactor matrix, transpose it, divide by the determinant.",
+      "CRAMER'S RULE: for a system with determinant D ≠ 0, x = Dₓ/D and y = D_y/D, where Dₓ replaces the x-column with the constants. Example: 2x + y = 5 and x + y = 3: D = 1, Dₓ = 2, D_y = 1, so x = 2 and y = 1.",
+      "**Quick recap**",
+      "**Transpose:** swap rows and columns; **(AB)ᵀ = BᵀAᵀ**.",
+      "**Cofactor:** **(−1)^(i + j) × minor.** Signs: + − + / − + − / + − +.",
+      "**Inverse = adjoint ÷ determinant**; adjoint = transposed cofactor matrix.",
+      "**Cramer's rule:** x = Dₓ/D, y = D_y/D (D ≠ 0).",
+      "**Exam trap:** Matrix multiplication is not commutative: AB is usually not equal to BA. Also check the sizes before multiplying."
+     ],
+     "keyPoints": [
+      "A zero determinant means no inverse and no unique solution.",
+      "Replace the column of the variable by the constants for Dₓ."
+     ],
+     "exercises": [
+      {
+       "prompt": "The transpose of [[1, 2, 3], [4, 5, 6]] is",
+       "options": [
+        "[[1, 4], [2, 5], [3, 6]]",
+        "[[4, 5, 6], [1, 2, 3]]",
+        "[[1, 2, 3], [4, 5, 6]]",
+        "[[6, 5, 4], [3, 2, 1]]"
+       ],
+       "correctIndex": 0,
+       "explanation": "Rows become columns."
+      },
+      {
+       "prompt": "det [[1, 2, 3], [0, 1, 4], [5, 6, 0]] =",
+       "options": [
+        "−1",
+        "0",
+        "25",
+        "1"
+       ],
+       "correctIndex": 3,
+       "explanation": "1(0 − 24) − 2(0 − 20) + 3(0 − 5) = 1."
+      },
+      {
+       "prompt": "By Cramer's rule, x + y = 3 and x − y = 1 give",
+       "options": [
+        "x = 1, y = 2",
+        "x = 3, y = 0",
+        "x = 0, y = 3",
+        "x = 2, y = 1"
+       ],
+       "correctIndex": 3,
+       "explanation": "D = −2, Dₓ = −4, D_y = −2."
+      }
+     ],
+     "example": {
+      "problem": "Use Cramer's rule to solve 2x + y = 5 and x + y = 3.",
+      "steps": [
+       "D = 2(1) − 1(1) = 1.",
+       "Dₓ = 5(1) − 1(3) = 2, so x = 2/1 = 2.",
+       "D_y = 2(3) − 5(1) = 1, so y = 1/1 = 1."
+      ],
+      "answer": "x = 2, y = 1"
+     }
+    }
+   ],
+   "keyFormula": "|a| = √(a₁² + a₂²);  det = ad − bc;  A⁻¹ = (1/det)[[d, −b], [−c, a]]"
+  },
+  {
+   "id": "correlation",
+   "intro": "This topic covers scatter diagrams, Pearson's and Spearman's correlation coefficients, and the least squares regression line.",
+   "sections": [
+    {
+     "id": "pearson-spearman",
+     "title": "Correlation",
+     "body": [
+      "**In simple words:** Correlation tells you whether two things move together and how strongly, for example study hours and exam scores. Regression gives the best straight line to predict one from the other.",
+      "Correlation measures how strongly two variables are linearly related; regression fits a line to predict y from x.",
+      "A scatter diagram shows positive correlation (y rises as x rises), negative correlation (y falls as x rises) or none. Pearson's coefficient r always lies between −1 and +1: +1 is a perfect positive line, 0 is no linear relationship and −1 is a perfect negative line. About ±0.8 or more is strong. Formula: r = [nΣxy − (Σx)(Σy)] ÷ √{[nΣx² − (Σx)²][nΣy² − (Σy)²]}. Use a five-column table for x, y, x², y² and xy. Correlation does not prove causation.",
+      "Spearman's rank correlation for ranked data: rₛ = 1 − 6Σd² ÷ [n(n² − 1)], where d is the difference between paired ranks and n is the number of pairs.",
+      "**Quick recap**",
+      "**−1 ≤ r ≤ 1.** ±1 perfect, 0 none.",
+      "**Pearson:** needs Σx, Σy, Σxy, Σx², Σy².",
+      "**Spearman:** rₛ = 1 − 6Σd²/[n(n² − 1)] for ranks.",
+      "**Correlation is not causation.**"
+     ],
+     "keyPoints": [
+      "Σx² ≠ (Σx)².",
+      "r outside [−1, 1] is an error."
+     ],
+     "exercises": [
+      {
+       "prompt": "Spearman with n = 5 and Σd² = 4 gives",
+       "options": [
+        "0.2",
+        "0.8",
+        "0.96",
+        "−0.8"
+       ],
+       "correctIndex": 1,
+       "explanation": "1 − 24/(5 × 24) = 0.8."
+      },
+      {
+       "prompt": "Spearman with n = 6 and Σd² = 14 gives",
+       "options": [
+        "0.6",
+        "0.4",
+        "0.8",
+        "0.14"
+       ],
+       "correctIndex": 0,
+       "explanation": "1 − 84/210 = 0.6."
+      },
+      {
+       "prompt": "For x = 1, 2, 3, Σx² and (Σx)² are",
+       "options": [
+        "36 and 14",
+        "6 and 14",
+        "14 and 14",
+        "14 and 36"
+       ],
+       "correctIndex": 3,
+       "explanation": "1 + 4 + 9 = 14 and 6² = 36."
+      }
+     ],
+     "figure": {
+      "file": "ams102-correlation.png",
+      "alt": "Scatter diagrams show the direction and strength of correlation.",
+      "caption": "Scatter diagrams show the direction and strength of correlation."
+     }
+    },
+    {
+     "id": "regression-sec",
+     "title": "Regression",
+     "body": [
+      "Least squares regression line ŷ = a + bx. Slope b = [nΣxy − ΣxΣy] ÷ [nΣx² − (Σx)²]. Intercept a = ȳ − b x̄. The line passes through (x̄, ȳ). The numerator of b is the same as the numerator of r.",
+      "Worked data: x = 1, 2, 3, 4, 5 and y = 2, 4, 5, 4, 5. n = 5, Σx = 15, Σy = 20, Σxy = 66, Σx² = 55, Σy² = 86. b = (330 − 300)/(275 − 225) = 0.6, a = 4 − 0.6 × 3 = 2.2, so ŷ = 2.2 + 0.6x, and r = 30/√(50 × 30) ≈ 0.77.",
+      "Traps: Σx² (square first, then add) is not (Σx)² (add first, then square). If r is outside [−1, 1] there is an arithmetic error. Do not extrapolate far outside the data range.",
+      "**Quick recap**",
+      "**ŷ = a + bx; b = slope; a = ȳ − b x̄.**",
+      "Least squares **minimises vertical errors**.",
+      "Predict only **inside the data range**."
+     ],
+     "keyPoints": [
+      "The line passes through (x̄, ȳ).",
+      "Extrapolation can give nonsense."
+     ],
+     "exercises": [
+      {
+       "prompt": "For x = 1…5, y = 2, 4, 5, 4, 5 the slope b is",
+       "options": [
+        "0.5",
+        "1.2",
+        "0.3",
+        "0.6"
+       ],
+       "correctIndex": 3,
+       "explanation": "(5 × 66 − 15 × 20)/(5 × 55 − 225) = 30/50."
+      },
+      {
+       "prompt": "For the same data the intercept a is",
+       "options": [
+        "4",
+        "3",
+        "2.2",
+        "1.8"
+       ],
+       "correctIndex": 2,
+       "explanation": "ȳ − b x̄ = 4 − 0.6 × 3."
+      },
+      {
+       "prompt": "Using ŷ = 2.2 + 0.6x, the prediction at x = 6 is",
+       "options": [
+        "6.0",
+        "5.8",
+        "3.6",
+        "5.2"
+       ],
+       "correctIndex": 1,
+       "explanation": "2.2 + 3.6."
+      }
+     ],
+     "example": {
+      "problem": "Find the regression line for x = 1, 2, 3, 4, 5 and y = 2, 4, 5, 4, 5.",
+      "steps": [
+       "n = 5, Σx = 15, Σy = 20, Σxy = 66, Σx² = 55.",
+       "b = (5 × 66 − 15 × 20)/(5 × 55 − 15²) = 30/50 = 0.6.",
+       "a = ȳ − b x̄ = 4 − 0.6 × 3 = 2.2."
+      ],
+      "answer": "ŷ = 2.2 + 0.6x"
+     }
+    },
+    {
+     "id": "r-squared-curve",
+     "title": "r², normal equations and curved relationships",
+     "body": [
+      "COEFFICIENT OF DETERMINATION: r² shows the proportion of the variation in y explained by x. If r = 0.8 then r² = 0.64, meaning 64% of the variation in y is explained by x. It is always between 0 and 1.",
+      "NORMAL EQUATIONS for the least squares line ŷ = a + bx: Σy = na + bΣx and Σxy = aΣx + bΣx². For the data x = 1 to 5, y = 2, 4, 5, 4, 5: 20 = 5a + 15b and 66 = 15a + 55b, giving a = 2.2 and b = 0.6.",
+      "CURVE-LINEAR RELATIONSHIPS: when the scatter is a curve rather than a line, transform the data. For y = abˣ take logs: log y = log a + x log b, which is linear in x. Fit the straight line to (x, log y), then convert back. Correlation measures linear association, so a low r does not rule out a curved relationship.",
+      "**Quick recap**",
+      "**r² = proportion of variation in y explained by x.**",
+      "**Normal equations:** Σy = na + bΣx; Σxy = aΣx + bΣx².",
+      "**Curved data:** take logs for y = abˣ to get a straight line.",
+      "Low r does not rule out a **non-linear** relationship.",
+      "**Exam trap:** Correlation does not prove cause. And r is always between -1 and +1; if you get a value outside, you have made an arithmetic error."
+     ],
+     "keyPoints": [
+      "r² is between 0 and 1.",
+      "r = 0.8 gives r² = 0.64."
+     ],
+     "exercises": [
+      {
+       "prompt": "If r = −0.9, then r² =",
+       "options": [
+        "−0.81",
+        "0.9",
+        "1.8",
+        "0.81"
+       ],
+       "correctIndex": 3,
+       "explanation": "(−0.9)² = 0.81, so 81% of the variation is explained."
+      },
+      {
+       "prompt": "The normal equation for Σy is",
+       "options": [
+        "Σy = a + bx",
+        "Σy = nb + aΣx²",
+        "Σy = na + bΣx",
+        "Σy = abΣx"
+       ],
+       "correctIndex": 2,
+       "explanation": "It comes from minimising the squared errors."
+      },
+      {
+       "prompt": "To fit y = abˣ by least squares you should",
+       "options": [
+        "square y",
+        "take logs of y and fit a straight line",
+        "ignore x",
+        "use Spearman's rank only"
+       ],
+       "correctIndex": 1,
+       "explanation": "log y = log a + x log b is linear."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "r = [nΣxy − ΣxΣy] / √{[nΣx² − (Σx)²][nΣy² − (Σy)²]};  rₛ = 1 − 6Σd²/[n(n²−1)];  ŷ = a + bx"
+  }
+ ]
+}

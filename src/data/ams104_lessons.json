@@ -1,0 +1,1571 @@
+{
+ "courseCode": "AMS104",
+ "topics": [
+  {
+   "id": "introduction",
+   "intro": "This topic explains what a project is, the main definitions given by different authors, the key characteristics of a project, the difference between efficiency and effectiveness, and how project management developed.",
+   "sections": [
+    {
+     "id": "what-is-a-project",
+     "title": "What is a project?",
+     "body": [
+      "**In simple words:** A project is a one-time job with a start, an end and a goal, like building a new hostel block at your school. Running the canteen every day is not a project because it never ends.",
+      "Project (general): a planned and coordinated set of interrelated tasks aimed at achieving a specific objective, within a defined timeframe, budget and resource allocation, resulting in a unique deliverable or outcome.",
+      "Author definitions: PMI (2021) says a project is a temporary endeavor undertaken to create a unique product, service, or result. Harold Kerzner (2017) says it is a series of activities and tasks that have a specific objective to be completed within certain specifications, have defined start and end dates, funding limits, and consume human and nonhuman resources. Meredith and Mantel (2014) say it is an organized set of related tasks directed toward a major output. PRINCE2 / AXELOS (2017) says it is a temporary organization created to deliver one or more business products according to an agreed business case.",
+      "Project management (PMI, PMBOK Guide): the application of knowledge, skills, tools, and techniques to project activities to meet the project requirements.",
+      "**Quick recap**",
+      "A **project** is a planned and coordinated set of interrelated tasks aimed at a specific objective, within a defined **timeframe, budget and resource allocation**, producing a **unique deliverable**.",
+      "**PMI (2021):** a **temporary endeavor** undertaken to create a **unique product, service, or result**. **Kerzner (2017):** activities with a specific objective, **defined start and end dates**, **funding limits**, using human and nonhuman resources. **Meredith and Mantel (2014):** an **organized set of related tasks directed toward a major output**. **PRINCE2/AXELOS (2017):** a **temporary organization** created to deliver business products against an **agreed business case**.",
+      "Unlike routine operations (which repeat and go on), a project has a **clear start and end**."
+     ],
+     "keyPoints": [
+      "Every definition stresses something that is temporary, has an objective and produces a deliverable.",
+      "PRINCE2 calls a project a temporary organization working to a business case.",
+      "Projects are unique; operations are repetitive."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which author defines a project as 'an organized set of related tasks directed toward a major output'?",
+       "options": [
+        "Harold Kerzner",
+        "PMI",
+        "Henry Gantt",
+        "Meredith and Mantel"
+       ],
+       "correctIndex": 3,
+       "explanation": "That wording belongs to Meredith and Mantel (2014)."
+      },
+      {
+       "prompt": "According to PRINCE2, a project is",
+       "options": [
+        "a permanent department for routine work",
+        "any task that lasts longer than a year",
+        "a temporary organization created to deliver business products according to an agreed business case",
+        "a budget approved by the sponsor"
+       ],
+       "correctIndex": 2,
+       "explanation": "PRINCE2 (AXELOS, 2017) defines a project as a temporary organization working to a business case."
+      },
+      {
+       "prompt": "Which feature separates a project from routine operations?",
+       "options": [
+        "It uses money",
+        "It has a defined start and end",
+        "It involves people",
+        "It produces reports"
+       ],
+       "correctIndex": 1,
+       "explanation": "Operations are ongoing and repetitive; a project is temporary with a clear start and end."
+      }
+     ],
+     "figure": {
+      "file": "ams104-introduction.png",
+      "alt": "The project triangle",
+      "caption": "The project triangle: scope and quality, time and cost are linked, so changing one affects the others."
+     }
+    },
+    {
+     "id": "characteristics",
+     "title": "Characteristics, constraints and the efficiency idea",
+     "body": [
+      "Characteristics of a project: temporariness (defined start and end), uniqueness (a distinct deliverable), defined objectives, constraints, progressive elaboration (details become clearer as the project moves on) and cross-functional collaboration. A project differs from routine operations, which are ongoing and repetitive.",
+      "Constraints: the triple constraint is scope, time and cost. It is often extended to include quality and risk. Scope creep (uncontrolled growth of scope) is one of the leading causes of project failure.",
+      "Efficiency means doing things right (little waste, good use of resources). Effectiveness means doing the right things (aligning the work with strategic goals).",
+      "**Quick recap**",
+      "A project is **temporary**, **unique**, has **defined objectives**, works under **constraints**, shows **progressive elaboration** and needs **cross-functional collaboration**.",
+      "The **triple constraint** is **scope, time and cost**. It is often extended to **quality** and **risk**. Changing one changes the others.",
+      "**Scope creep** (uncontrolled additions without changing time, cost or resources) is a leading cause of project failure.",
+      "**Efficiency** is doing things **right** (less waste). **Effectiveness** is doing the **right things** (meeting real goals). A cheap road to a place nobody uses is efficient but not effective."
+     ],
+     "keyPoints": [
+      "Six characteristics: temporary, unique, objectives, constraints, progressive elaboration, cross-functional teams.",
+      "Triple constraint: scope, time, cost (quality and risk are extensions).",
+      "Efficiency = right way; effectiveness = right goal."
+     ],
+     "exercises": [
+      {
+       "prompt": "Progressive elaboration means",
+       "options": [
+        "the project gets more expensive each month",
+        "project details become clearer as the project moves forward",
+        "the team grows over time",
+        "the scope is fixed at the start"
+       ],
+       "correctIndex": 1,
+       "explanation": "Details start broad and are refined as more information becomes available."
+      },
+      {
+       "prompt": "A bridge is built cheaply and early, but in a place nobody drives. This is",
+       "options": [
+        "efficient but not effective",
+        "effective but not efficient",
+        "both efficient and effective",
+        "neither efficient nor effective"
+       ],
+       "correctIndex": 0,
+       "explanation": "The work was done right (efficient) but it was not the right thing to do (not effective)."
+      },
+      {
+       "prompt": "Which is NOT part of the basic triple constraint?",
+       "options": [
+        "Scope",
+        "Time",
+        "Cost",
+        "Communication"
+       ],
+       "correctIndex": 3,
+       "explanation": "The triple constraint is scope, time and cost."
+      }
+     ]
+    },
+    {
+     "id": "history",
+     "title": "How project management developed",
+     "body": [
+      "History: Gantt charts (1910s, Henry L. Gantt); CPM (DuPont) and PERT (U.S. Navy) in the 1950s; PMI founded 1969 with the PMBOK Guide and PMP certification; Agile Manifesto 2001; digital tools such as MS Project, Asana, Trello and Jira from the 2000s.",
+      "**Quick recap**",
+      "**1910s:** Henry L. Gantt's **Gantt chart** gave a visual timeline of tasks.",
+      "**1950s:** **CPM** (Critical Path Method, DuPont) and **PERT** (U.S. Navy, Polaris missile) handled complex schedules.",
+      "**1969:** **PMI** was founded, leading to the **PMBOK Guide** and **PMP** certification.",
+      "**2001:** the **Agile Manifesto** shifted thinking from rigid, linear plans to flexible, iterative work.",
+      "**2000s onward:** digital tools such as **MS Project, Asana, Trello, Jira** and AI analytics.",
+      "**Exam trap:** Do not call routine, repeated work a project. Examiners want the three features: temporary, unique, and aimed at a defined result."
+     ],
+     "keyPoints": [
+      "Gantt (1910s) → CPM and PERT (1950s) → PMI (1969) → Agile (2001) → digital tools.",
+      "PERT was developed by the U.S. Navy; CPM by DuPont."
+     ],
+     "exercises": [
+      {
+       "prompt": "Who developed the Gantt chart?",
+       "options": [
+        "Harold Kerzner",
+        "Frederick Taylor",
+        "Henry L. Gantt",
+        "Henri Fayol"
+       ],
+       "correctIndex": 2,
+       "explanation": "Henry L. Gantt created the chart in the 1910s."
+      },
+      {
+       "prompt": "The Agile Manifesto was published in",
+       "options": [
+        "1969",
+        "1910",
+        "2001",
+        "1958"
+       ],
+       "correctIndex": 2,
+       "explanation": "It marked the move from rigid linear planning to flexible, iterative delivery."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Project = temporary + unique + defined objectives;  Triple constraint = Scope, Time, Cost;  Efficiency = doing things right, Effectiveness = doing the right things"
+  },
+  {
+   "id": "processes",
+   "intro": "This topic covers the five interconnected process groups (initiation, planning, execution, monitoring and controlling, closure), what each one delivers and how quality is checked at each stage.",
+   "sections": [
+    {
+     "id": "five-groups",
+     "title": "The five process groups",
+     "body": [
+      "**In simple words:** Every project moves through five steps: start it, plan it, do it, watch and correct it, then close it. Think of organising a wedding: approve the idea, plan, hold the event, check the budget as you go, then settle the bills.",
+      "Every project moves through five interconnected process groups.",
+      "Initiation defines the purpose and viability of the project. Key deliverables: feasibility study, project charter (authorises the project and gives the project manager authority to use organisational resources) and stakeholder list.",
+      "Planning turns the vision into an executable blueprint. Key deliverables: the project plan, work breakdown structure (WBS), budget and risk management plan.",
+      "Execution is where the work happens: teams are mobilised and deliverables are built. Deliverables: work-in-progress outputs and status reports.",
+      "**Quick recap**",
+      "**Initiation** defines purpose and viability. Deliverables: **feasibility study, project charter, stakeholder list**. The charter **authorises the project** and gives the project manager authority.",
+      "**Planning** builds the blueprint: **project plan, WBS, budget, risk management plan**.",
+      "**Execution** is the actual work: teams are mobilised and deliverables are built; **status reports** are produced.",
+      "**Monitoring and controlling** compares performance with the plan and applies **corrective actions**. It **runs alongside execution**. Tools: KPIs, risk and issue logs, variance analysis.",
+      "**Closure** hands over deliverables, **releases resources** and records **lessons learned**."
+     ],
+     "keyPoints": [
+      "Five groups: initiation, planning, execution, monitoring and controlling, closure.",
+      "Monitoring and controlling runs throughout, not after execution.",
+      "The project charter authorises the project."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which document authorises a project and gives the project manager authority?",
+       "options": [
+        "Project charter",
+        "Work breakdown structure",
+        "Risk register",
+        "Status report"
+       ],
+       "correctIndex": 0,
+       "explanation": "The charter is produced at initiation."
+      },
+      {
+       "prompt": "Which process group runs alongside execution?",
+       "options": [
+        "Initiation",
+        "Closure",
+        "Planning only",
+        "Monitoring and controlling"
+       ],
+       "correctIndex": 3,
+       "explanation": "It tracks performance while work is carried out."
+      },
+      {
+       "prompt": "Lessons learned are recorded mainly during",
+       "options": [
+        "initiation",
+        "planning",
+        "closure",
+        "execution"
+       ],
+       "correctIndex": 2,
+       "explanation": "Closure includes a post-project evaluation and lessons learned."
+      }
+     ],
+     "figure": {
+      "file": "ams104-processes.png",
+      "alt": "The five process groups",
+      "caption": "The five process groups; monitoring and controlling runs through the whole project."
+     }
+    },
+    {
+     "id": "quality-checks",
+     "title": "Deliverables and quality checks",
+     "body": [
+      "Monitoring and controlling tracks performance against the plan, spots deviations early and applies corrective actions. It runs alongside execution. Deliverables: performance reports (KPIs), risk and issue logs and variance analysis.",
+      "Closure formally ends the project: deliverables are handed over, resources are released and lessons learned are recorded. Deliverables: final project report, handover documentation and post-project evaluation.",
+      "Quality checks across the stages include peer reviews, code or document audits, user acceptance testing (UAT), control charts, phase-gate reviews, formal sign-offs and release of resources at closure.",
+      "**Quick recap**",
+      "Each stage ends with checks. Common ones are **peer reviews**, **code or document audits**, **user acceptance testing (UAT)**, **control charts**, **phase-gate reviews** and **formal sign-offs**.",
+      "At closure the team gets **client acceptance**, finishes contracts, **releases resources** and prepares **handover documentation**.",
+      "**Exam trap:** Monitoring and controlling is not a single stage at the end. It runs alongside planning and executing."
+     ],
+     "keyPoints": [
+      "Phase-gate reviews decide whether the project may move to the next phase.",
+      "UAT lets the client test whether the product meets requirements."
+     ],
+     "exercises": [
+      {
+       "prompt": "A review at the end of a phase that decides whether to continue is called a",
+       "options": [
+        "peer review",
+        "phase-gate review",
+        "control chart",
+        "status report"
+       ],
+       "correctIndex": 1,
+       "explanation": "Phase gates are decision points between phases."
+      },
+      {
+       "prompt": "User acceptance testing (UAT) is carried out to",
+       "options": [
+        "calculate the budget",
+        "confirm the deliverable meets the client's requirements",
+        "select team members",
+        "write the charter"
+       ],
+       "correctIndex": 1,
+       "explanation": "The client checks that the product works as needed."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Initiation → Planning → Execution → Closure, with Monitoring and Controlling running alongside Execution"
+  },
+  {
+   "id": "actors",
+   "intro": "This topic covers the four main stakeholders in a project and compares functional, matrix and projectized organisations, including the weak, balanced and strong matrix and the governance bodies that oversee projects.",
+   "sections": [
+    {
+     "id": "stakeholders",
+     "title": "The four main stakeholders",
+     "body": [
+      "**In simple words:** Many people affect a project: the sponsor who pays, the manager who leads, the team who works, and stakeholders who are affected. How the company is organised decides who gives orders to whom.",
+      "The four main project stakeholders are the project manager, team members, clients and sponsors. The project manager is the central leader responsible for planning, executing, monitoring and closing the project. Team members are the specialists (engineers, developers, marketers) who do the tasks. Clients are the beneficiaries who define requirements and approve deliverables. Sponsors are senior executives, investors or governments who provide funding, champion the project and approve major changes.",
+      "The organisational structure decides how much authority the project manager has.",
+      "Functional: staff report to functional managers only; the project manager has limited authority (a coordinator). Strength: deep departmental expertise. Weakness: siloed thinking and slow communication. Best for routine work.",
+      "**Quick recap**",
+      "The **project manager** leads planning, execution, monitoring and closure.",
+      "**Team members** are the specialists who carry out the tasks.",
+      "**Clients** are the beneficiaries: they set requirements and approve final deliverables.",
+      "**Sponsors** are executives, investors or governments who provide **funding**, champion the project and **approve major changes**."
+     ],
+     "keyPoints": [
+      "PM = leader, team = doers, client = user, sponsor = funder and champion.",
+      "Sponsors approve major changes."
+     ],
+     "exercises": [
+      {
+       "prompt": "Who provides funding and approves major changes?",
+       "options": [
+        "The team member",
+        "The supplier",
+        "The sponsor",
+        "The auditor"
+       ],
+       "correctIndex": 2,
+       "explanation": "Sponsors fund and champion the project."
+      },
+      {
+       "prompt": "Who defines the requirements and approves final deliverables?",
+       "options": [
+        "The sponsor only",
+        "The client",
+        "The team member",
+        "The regulator"
+       ],
+       "correctIndex": 1,
+       "explanation": "Clients are the beneficiaries for whom the project is built."
+      }
+     ],
+     "figure": {
+      "file": "ams104-actors.png",
+      "alt": "Stakeholders are managed according to their power and interest.",
+      "caption": "Stakeholders are managed according to their power and interest."
+     }
+    },
+    {
+     "id": "structures",
+     "title": "Functional, matrix and projectized organisations",
+     "body": [
+      "Matrix: staff report to two bosses (functional manager and project manager); authority is shared. Strength: efficient sharing of resources. Weakness: conflicting priorities. Matrix types are weak, balanced and strong depending on the project manager's authority: in a weak matrix the functional manager holds most power, in a strong matrix the project manager does.",
+      "Projectized: staff work full-time on the project and report to the project manager, who has full control. Strength: strong focus and fast decisions. Weakness: resource duplication and job uncertainty when the project ends. Best for construction and events.",
+      "Governance bodies such as steering committees, project boards and the Project Management Office (PMO) oversee projects and support decisions.",
+      "**Quick recap**",
+      "**Functional:** one boss (functional manager); PM authority **limited**; strength **expertise**; weakness **silos**.",
+      "**Matrix:** **two bosses**; authority **shared**; strength **resource sharing**; weakness **conflicting priorities**. Types: **weak, balanced, strong**.",
+      "**Projectized:** staff 100% on the project; PM has **full authority**; strength **focus and speed**; weakness **duplication and job insecurity** when the project ends.",
+      "Governance: **steering committees, project boards and the PMO**.",
+      "**Exam trap:** Mixing up stakeholder (anyone affected) with sponsor (the one who funds and backs the project) loses easy marks."
+     ],
+     "keyPoints": [
+      "Matrix = two bosses.",
+      "Projectized = full PM authority; functional = least.",
+      "Strong matrix gives the PM more power than a weak matrix."
+     ],
+     "exercises": [
+      {
+       "prompt": "In which structure do staff report to two bosses?",
+       "options": [
+        "Matrix",
+        "Functional",
+        "Projectized",
+        "Divisional"
+       ],
+       "correctIndex": 0,
+       "explanation": "Matrix staff answer to both a functional manager and a project manager."
+      },
+      {
+       "prompt": "Which structure gives the project manager the most authority?",
+       "options": [
+        "Projectized",
+        "Functional",
+        "Weak matrix",
+        "Balanced matrix"
+       ],
+       "correctIndex": 0,
+       "explanation": "In a projectized structure the PM has complete control."
+      },
+      {
+       "prompt": "A weakness of the projectized structure is",
+       "options": [
+        "siloed thinking",
+        "conflicting priorities from two bosses",
+        "lack of project focus",
+        "resource duplication and job uncertainty at project end"
+       ],
+       "correctIndex": 3,
+       "explanation": "Teams are dedicated, so resources are duplicated and jobs end with the project."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "PM authority: Functional (low) < Matrix (shared) < Projectized (full)"
+  },
+  {
+   "id": "tools",
+   "intro": "This topic covers planning tools (Gantt chart, WBS, schedule), monitoring tools (Earned Value Management with its formulas), the risk register and common software.",
+   "sections": [
+    {
+     "id": "planning-tools",
+     "title": "Planning tools and software",
+     "body": [
+      "**In simple words:** Tools are simply ways to plan and track. A Gantt chart shows tasks as bars over time, like a school timetable for the project. Earned value compares the work done with the money spent.",
+      "Planning tools: the Gantt chart is a horizontal bar chart showing task timelines, durations and dependencies. The Work Breakdown Structure (WBS) breaks a large project into smaller hierarchical work packages. The project schedule is a time-based roadmap of task order, deadlines, milestones and resource assignments.",
+      "Earned Value Management (EVM) combines scope, schedule and cost. PV (planned value) is the authorised budget for the work scheduled to be done by now. EV (earned value) is the budgeted value of the work actually completed. AC (actual cost) is the money actually spent.",
+      "Formulas: SV = EV − PV (negative means behind schedule, positive means ahead). CV = EV − AC (negative means over budget, positive means under budget). SPI = EV ÷ PV (below 1.0 means behind schedule, above 1.0 means ahead). CPI = EV ÷ AC (below 1.0 means over budget, above 1.0 means under budget). Memory trick: EV comes first in all four formulas.",
+      "**Quick recap**",
+      "The **Gantt chart** is a horizontal bar chart of **task timelines, durations and dependencies**.",
+      "The **WBS** breaks the project into smaller, hierarchical **work packages**. Example: Mobile banking app → App development (backend, API integration) and Testing (unit testing, UAT).",
+      "The **project schedule** is a time-based roadmap with **task order, deadlines, milestones and resources**.",
+      "The **risk register** logs each risk's **description, probability, impact, owner, mitigation and status**.",
+      "Software: **MS Project** (scheduling, Gantt), **Asana** (tracking, dashboards), **Trello** (Kanban)."
+     ],
+     "keyPoints": [
+      "Gantt = timeline bars; WBS = hierarchy of work packages.",
+      "Risk register columns: probability, impact, owner, mitigation, status.",
+      "Trello = Kanban cards."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which tool breaks a project into smaller hierarchical work packages?",
+       "options": [
+        "Gantt chart",
+        "Work Breakdown Structure",
+        "Risk register",
+        "Fishbone diagram"
+       ],
+       "correctIndex": 1,
+       "explanation": "The WBS divides deliverables into manageable pieces."
+      },
+      {
+       "prompt": "A horizontal bar chart showing task durations and dependencies is a",
+       "options": [
+        "Gantt chart",
+        "WBS",
+        "RACI chart",
+        "Control chart"
+       ],
+       "correctIndex": 0,
+       "explanation": "It shows the schedule visually."
+      },
+      {
+       "prompt": "A risk register records",
+       "options": [
+        "only the project budget",
+        "only team attendance",
+        "only final deliverables",
+        "each risk with probability, impact, owner and mitigation"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is a central log of risks."
+      }
+     ],
+     "figure": {
+      "file": "ams104-tools.png",
+      "alt": "A Gantt chart shows each task as a bar against time.",
+      "caption": "A Gantt chart shows each task as a bar against time."
+     }
+    },
+    {
+     "id": "evm",
+     "title": "Earned Value Management (EVM)",
+     "body": [
+      "Worked example: PV = N120 billion, EV = N100 billion, AC = N130 billion. SV = 100 − 120 = −N20 billion (behind schedule). CV = 100 − 130 = −N30 billion (over budget). SPI = 100 ÷ 120 = 0.83. CPI = 100 ÷ 130 = 0.77.",
+      "Risk register: a central log of risk descriptions, probability, impact, risk owner, mitigation actions and status.",
+      "Software: Microsoft Project (complex scheduling and Gantt charts), Asana (task tracking and dashboards), Trello (Kanban boards with To Do, In Progress and Done cards).",
+      "**Quick recap**",
+      "**PV** = planned value (budget for work scheduled by now). **EV** = earned value (budgeted value of work actually done). **AC** = actual cost.",
+      "**SV = EV − PV** and **CV = EV − AC**. Negative means **behind schedule** or **over budget**.",
+      "**SPI = EV ÷ PV** and **CPI = EV ÷ AC**. Below **1.0** is trouble; above **1.0** is good.",
+      "**EV comes first** in all four formulas.",
+      "**Exam trap:** In earned value, a negative variance means trouble: behind schedule or over budget. Check the sign before you write the answer."
+     ],
+     "keyPoints": [
+      "SV and CV are differences; SPI and CPI are ratios.",
+      "Negative variance or index below 1 = behind schedule (SV, SPI) or over budget (CV, CPI)."
+     ],
+     "exercises": [
+      {
+       "prompt": "If EV = 100 and PV = 120, what is the schedule variance?",
+       "options": [
+        "+20",
+        "−30",
+        "0.83",
+        "−20"
+       ],
+       "correctIndex": 3,
+       "explanation": "SV = EV − PV = 100 − 120 = −20, so the project is behind schedule."
+      },
+      {
+       "prompt": "If EV = 100 and AC = 130, the cost performance index is about",
+       "options": [
+        "1.30",
+        "0.83",
+        "0.77",
+        "−30"
+       ],
+       "correctIndex": 2,
+       "explanation": "CPI = 100 ÷ 130 = 0.77, so the project is over budget."
+      },
+      {
+       "prompt": "A CPI greater than 1.0 means the project is",
+       "options": [
+        "over budget",
+        "under budget",
+        "behind schedule",
+        "ahead of schedule"
+       ],
+       "correctIndex": 1,
+       "explanation": "You are earning more value than you spend."
+      }
+     ],
+     "example": {
+      "problem": "At a checkpoint a project has PV = N120 billion, EV = N100 billion and AC = N130 billion. Find SV, CV, SPI and CPI and explain.",
+      "steps": [
+       "SV = EV − PV = 100 − 120 = −N20 billion.",
+       "CV = EV − AC = 100 − 130 = −N30 billion.",
+       "SPI = EV ÷ PV = 100 ÷ 120 = 0.83.",
+       "CPI = EV ÷ AC = 100 ÷ 130 = 0.77."
+      ],
+      "answer": "SV = −N20B (behind schedule), CV = −N30B (over budget), SPI = 0.83, CPI = 0.77. The project is both late and over budget."
+     }
+    }
+   ],
+   "keyFormula": "SV = EV − PV;  CV = EV − AC;  SPI = EV ÷ PV;  CPI = EV ÷ AC"
+  },
+  {
+   "id": "methods",
+   "intro": "This topic compares traditional methods (Waterfall, CPM, PERT, PRINCE2) with contemporary ones (Agile, Scrum, Lean) and hybrid approaches.",
+   "sections": [
+    {
+     "id": "traditional",
+     "title": "Traditional methods",
+     "body": [
+      "**In simple words:** A method is a style of running a project. The traditional way finishes each step before starting the next, like building a house. Contemporary ways such as agile work in short rounds and adjust as they go.",
+      "Traditional (linear, plan-driven) methods suit construction and manufacturing, where scope is fixed and changes are costly. Waterfall is sequential: one phase must be finished before the next starts. The Critical Path Method (CPM) identifies the longest chain of dependent tasks from start to finish, which has zero slack; any delay on the critical path delays the whole project. PERT (Program Evaluation and Review Technique) was developed by the U.S. Navy for the Polaris missile project and uses probabilistic time estimates to handle uncertainty. PRINCE2 stresses strict governance, structured reporting, accountability and delivering outputs against a business case.",
+      "Contemporary (adaptive, iterative) methods suit software, IT and start-ups, where requirements change often. Agile divides work into short cycles called sprints (2 to 4 weeks) with continuous customer feedback. Scrum is an Agile framework with three roles (Product Owner, Scrum Master, Development Team) and ceremonies such as the daily stand-up and the sprint retrospective. Lean began at Toyota and focuses on eliminating waste and keeping only value-adding steps.",
+      "**Quick recap**",
+      "**Waterfall:** sequential phases; you cannot move on until the current phase is finished. Good when **scope is fixed** and changes are costly (construction, manufacturing).",
+      "**CPM:** finds the **longest chain of dependent tasks** (the **critical path**, zero slack). A delay on it **delays the whole project**.",
+      "**PERT:** from the **U.S. Navy** (Polaris missile); uses **probabilistic time estimates** for uncertain timelines.",
+      "**PRINCE2:** strict **governance, structured reporting and accountability**, working to a **business case**."
+     ],
+     "keyPoints": [
+      "Critical path = longest path = zero slack.",
+      "PERT handles uncertainty with probabilistic estimates.",
+      "Waterfall is good for fixed scope, bad when requirements change."
+     ],
+     "exercises": [
+      {
+       "prompt": "The critical path is",
+       "options": [
+        "the shortest path of tasks",
+        "the longest chain of dependent tasks with zero slack",
+        "the cheapest set of tasks",
+        "the set of tasks done by the sponsor"
+       ],
+       "correctIndex": 1,
+       "explanation": "Any delay on it delays the entire project."
+      },
+      {
+       "prompt": "PERT was developed by the",
+       "options": [
+        "U.S. Navy",
+        "Toyota",
+        "DuPont",
+        "PMI"
+       ],
+       "correctIndex": 0,
+       "explanation": "It was first used on the Polaris missile project."
+      },
+      {
+       "prompt": "Waterfall is weak when",
+       "options": [
+        "scope is fixed",
+        "phases are clear",
+        "the budget is approved",
+        "requirements change frequently"
+       ],
+       "correctIndex": 3,
+       "explanation": "You cannot easily go back to an earlier phase."
+      }
+     ],
+     "figure": {
+      "file": "ams104-methods.png",
+      "alt": "An activity network shows the order of tasks",
+      "caption": "An activity network shows the order of tasks; the longest path is the critical path."
+     }
+    },
+    {
+     "id": "contemporary",
+     "title": "Contemporary and hybrid methods",
+     "body": [
+      "Hybrid combines the two, for example Waterfall for upfront budgeting and planning and Agile for flexible execution.",
+      "**Quick recap**",
+      "**Agile:** short cycles called **sprints (2 to 4 weeks)** with constant customer feedback.",
+      "**Scrum:** roles are **Product Owner, Scrum Master, Development Team**; ceremonies include **daily stand-ups** and **sprint retrospectives**.",
+      "**Lean:** from **Toyota**; **eliminate waste**, keep only value-adding steps.",
+      "**Hybrid:** for example **Waterfall for planning and budgeting, Agile for execution**.",
+      "**Exam trap:** Do not say one method is always best. Say which fits the situation, for example fixed requirements suit traditional and changing requirements suit agile."
+     ],
+     "keyPoints": [
+      "Scrum has three roles.",
+      "Sprints last 2 to 4 weeks.",
+      "Lean = eliminate waste (Toyota)."
+     ],
+     "exercises": [
+      {
+       "prompt": "A Scrum team has the roles",
+       "options": [
+        "Sponsor, Client and Auditor",
+        "Planner, Tester and Director",
+        "Owner, Manager and Supplier",
+        "Product Owner, Scrum Master and Development Team"
+       ],
+       "correctIndex": 3,
+       "explanation": "These are the three Scrum roles."
+      },
+      {
+       "prompt": "Lean originated from",
+       "options": [
+        "DuPont",
+        "the U.S. Navy",
+        "Toyota",
+        "Microsoft"
+       ],
+       "correctIndex": 2,
+       "explanation": "Lean focuses on eliminating waste."
+      },
+      {
+       "prompt": "Which method suits software projects with changing requirements?",
+       "options": [
+        "Waterfall",
+        "Agile",
+        "CPM",
+        "Functional method"
+       ],
+       "correctIndex": 1,
+       "explanation": "Agile uses short iterations with feedback."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Traditional = plan-driven (Waterfall, CPM);  Contemporary = adaptive (Agile, Scrum, Lean);  Hybrid = a blend"
+  },
+  {
+   "id": "bottlenecks",
+   "intro": "This topic covers common project bottlenecks, root cause analysis (5 Whys and the fishbone diagram) and the difference between risk mitigation and contingency planning.",
+   "sections": [
+    {
+     "id": "bottlenecks-list",
+     "title": "Four common bottlenecks",
+     "body": [
+      "**In simple words:** A bottleneck is the narrow neck of a bottle: a point that slows the whole project, such as a late approval or a missing machine. Find the real cause, not just the symptom, then fix it.",
+      "Common bottlenecks: (1) resource constraints, meaning shortages of skilled labour, materials or equipment; (2) scope creep, the uncontrolled addition of features or tasks without adjusting time, cost or resources; (3) timeline delays caused by poor estimates, weather or bureaucracy; (4) budget problems, where actual spending exceeds the approved budget because of inflation or poor estimating.",
+      "Root cause analysis (RCA) finds the real cause of a problem. The 5 Whys technique asks \"Why?\" repeatedly, usually five times, to reach the fundamental cause. The fishbone (Ishikawa) diagram groups possible causes of a problem into six categories that feed into the main effect: people, processes, equipment, materials, environment and management.",
+      "**Quick recap**",
+      "**Resource constraints:** shortage of skilled labour, materials or equipment.",
+      "**Scope creep:** uncontrolled additions **without adjusting time, cost or resources**.",
+      "**Timeline delays:** bad estimates, weather, red tape.",
+      "**Budget issues:** spending above the approved budget (inflation, poor estimating)."
+     ],
+     "keyPoints": [
+      "Scope creep changes scope without changing time, cost or resources.",
+      "Causes of delay: estimates, weather, bureaucracy."
+     ],
+     "exercises": [
+      {
+       "prompt": "Uncontrolled addition of features without adjusting time, cost or resources is",
+       "options": [
+        "risk mitigation",
+        "progressive elaboration",
+        "scope creep",
+        "baselining"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is a leading cause of failure."
+      },
+      {
+       "prompt": "Shortage of skilled labour or equipment is a",
+       "options": [
+        "scope creep",
+        "budget variance",
+        "resource constraint",
+        "quality audit"
+       ],
+       "correctIndex": 2,
+       "explanation": "Resources limit what the team can do."
+      }
+     ]
+    },
+    {
+     "id": "rca",
+     "title": "Root cause analysis and risk responses",
+     "body": [
+      "Risk mitigation tries to reduce the likelihood or impact of a risk before it happens. Contingency planning creates backup plans and reserves in case the risk happens anyway.",
+      "Case: Crossrail (Elizabeth Line) is studied as a major bottleneck and integration case. Solutions included phased testing, a Project Representative Office and an acceleration task force.",
+      "**Quick recap**",
+      "**5 Whys:** ask 'Why?' about five times to reach the **fundamental cause**.",
+      "**Fishbone (Ishikawa):** six categories: **people, processes, equipment, materials, environment, management**.",
+      "**Mitigation** reduces the **likelihood or impact before** the risk happens; **contingency planning** is the **backup plan and reserves** if it happens anyway.",
+      "**Exam trap:** Listing the problem is not enough. Always add the cause and a practical solution for each bottleneck."
+     ],
+     "keyPoints": [
+      "Fishbone has six cause categories.",
+      "Mitigation = prevent or reduce; contingency = backup."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which technique asks 'Why?' repeatedly to find the root cause?",
+       "options": [
+        "Gantt chart",
+        "5 Whys",
+        "RACI chart",
+        "PERT"
+       ],
+       "correctIndex": 1,
+       "explanation": "Asking about five times often reaches the root cause."
+      },
+      {
+       "prompt": "Submitting permits early to avoid approval delays is",
+       "options": [
+        "risk mitigation",
+        "contingency planning",
+        "scope creep",
+        "procurement"
+       ],
+       "correctIndex": 0,
+       "explanation": "It reduces the chance of delay before it happens."
+      },
+      {
+       "prompt": "Preparing a backup supplier in case the main supplier fails is",
+       "options": [
+        "risk mitigation",
+        "scope creep",
+        "closure",
+        "contingency planning"
+       ],
+       "correctIndex": 3,
+       "explanation": "It is a Plan B for when the risk occurs."
+      }
+     ],
+     "figure": {
+      "file": "ams104-bottlenecks.png",
+      "alt": "A fishbone diagram groups the causes of a problem.",
+      "caption": "A fishbone diagram groups the causes of a problem."
+     }
+    }
+   ],
+   "keyFormula": "Bottlenecks: resources, scope creep, delays, budget;  RCA: 5 Whys, Fishbone (6 categories)"
+  },
+  {
+   "id": "lifecycle",
+   "intro": "This topic explains the phases a project passes through from start to finish, what happens in each phase and why phase gates matter. The textbook presents a four-phase model (Concept, Design, Implementation, Closeout) and also notes the common five-phase version.",
+   "sections": [
+    {
+     "id": "phases",
+     "title": "The phases",
+     "body": [
+      "**In simple words:** A project has life stages, like a person: it is born (initiation), grows up (planning), works (execution) and retires (closure). Gates are checkpoints where managers decide to continue or stop.",
+      "The project life cycle is the series of phases a project passes through from start to finish. It gives structure, shows where decisions are needed and lets management review the project before committing more resources.",
+      "Phases: (1) Initiation: the idea is defined, a feasibility study is done, the charter is approved and stakeholders are identified. (2) Planning: scope, WBS, schedule, budget, quality, risk and communication plans are prepared. (3) Execution: the team builds the deliverables and coordinates resources. (4) Monitoring and controlling: progress is measured against the baseline and corrective action is taken. (5) Closure: deliverables are handed over, contracts are closed, resources are released and lessons learned are recorded.",
+      "Effort and spending are low at the start, peak during execution and fall at closure. The ability to influence cost and scope is highest at the start and falls as the project advances, so early decisions matter most. The cost of making changes rises over time.",
+      "A phase gate (stage gate) is a review at the end of a phase. The sponsor or steering committee decides whether to continue, change direction or stop the project.",
+      "**Quick recap**",
+      "**Initiation:** define the idea, **feasibility study**, **charter**, identify stakeholders.",
+      "**Planning:** scope, WBS, schedule, budget, quality, risk and communication plans.",
+      "**Execution:** build the deliverables and coordinate resources.",
+      "**Monitoring and controlling:** compare with the **baseline**, take corrective action.",
+      "**Closure:** hand over, close contracts, **release resources**, record **lessons learned**."
+     ],
+     "keyPoints": [
+      "Five phases from initiation to closure.",
+      "A baseline is the approved plan against which progress is measured."
+     ],
+     "exercises": [
+      {
+       "prompt": "Feasibility study and charter belong to",
+       "options": [
+        "closure",
+        "initiation",
+        "execution",
+        "monitoring"
+       ],
+       "correctIndex": 1,
+       "explanation": "They show whether the project is worth starting."
+      },
+      {
+       "prompt": "Comparing progress with the baseline is done in",
+       "options": [
+        "initiation",
+        "monitoring and controlling",
+        "closure",
+        "concept design"
+       ],
+       "correctIndex": 1,
+       "explanation": "It identifies variance from the approved plan."
+      },
+      {
+       "prompt": "Releasing resources and recording lessons learned happen at",
+       "options": [
+        "closure",
+        "planning",
+        "execution",
+        "initiation"
+       ],
+       "correctIndex": 0,
+       "explanation": "Closure formally ends the project."
+      }
+     ],
+     "figure": {
+      "file": "ams104-lifecycle.png",
+      "alt": "Effort and spending rise to a peak in execution and fall at closure.",
+      "caption": "Effort and spending rise to a peak in execution and fall at closure."
+     }
+    },
+    {
+     "id": "gates",
+     "title": "Effort, influence and phase gates",
+     "body": [
+      "The life cycle is not the same as the process groups: the life cycle describes time phases, while the process groups are sets of activities that may be repeated in every phase.",
+      "TEXTBOOK FOUR-PHASE MODEL (Chapter 7): Concept, Design, Implementation and Closeout.",
+      "Concept phase (also called initiation): the idea is explored, feasibility is assessed, the purpose and objectives are defined and a project charter is often developed. Example: the Abuja-Kaduna Railway involved feasibility studies, with funding from the Nigerian government and China's Export-Import Bank. Crossrail (Elizabeth Line, UK) developed a business case and was authorised by the Crossrail Act 2008.",
+      "Design phase (often called planning): the WBS, schedule, resources, risks and budget are set. Deliverables: project management plan, risk register, resource allocation, communication and stakeholder engagement plan. Examples: the Dangote Refinery project; the Sydney Metro used Building Information Modelling (BIM) to cut rework.",
+      "**Quick recap**",
+      "Effort and spending are **low at the start, highest during execution, low at closure**.",
+      "The ability to **influence cost and scope is highest at the start**; the **cost of change rises** over time.",
+      "A **phase gate** is a review at the end of a phase to **continue, change or stop**."
+     ],
+     "keyPoints": [
+      "Early decisions have the greatest influence.",
+      "Changes get more expensive as the project advances."
+     ],
+     "exercises": [
+      {
+       "prompt": "When is the ability to influence project cost and scope highest?",
+       "options": [
+        "At execution peak",
+        "At closure",
+        "After handover",
+        "At the start"
+       ],
+       "correctIndex": 3,
+       "explanation": "Early decisions shape everything that follows."
+      },
+      {
+       "prompt": "The cost of making a change to a project",
+       "options": [
+        "falls as the project advances",
+        "is constant",
+        "rises as the project advances",
+        "is zero after planning"
+       ],
+       "correctIndex": 2,
+       "explanation": "Late changes cause rework."
+      },
+      {
+       "prompt": "At a phase gate the sponsor may",
+       "options": [
+        "only approve the budget",
+        "only hire staff",
+        "continue, change direction or stop the project",
+        "only close the accounts"
+       ],
+       "correctIndex": 2,
+       "explanation": "It is a decision point."
+      }
+     ]
+    },
+    {
+     "id": "book-four-phases",
+     "title": "The textbook's four-phase model",
+     "body": [
+      "Implementation phase (also called execution): teams and equipment are mobilised, tasks are carried out, progress is monitored, risks handled and quality controlled. Example: Eko Atlantic City (land reclamation, drainage, roads and utilities).",
+      "Closeout phase: confirm deliverables and contractual obligations are complete, release resources, finish documentation, and hold a post-project review. Example: Lagos-Ibadan Expressway final safety inspections and handover of completed road segments; Sydney Opera House renewal final review.",
+      "Best practices: Concept: feasibility and risk studies, early stakeholder engagement, a clear project charter. Each phase's output becomes the input for the next.",
+      "**Quick recap**",
+      "**Concept → Design → Implementation → Closeout.** The output of one phase is the input of the next.",
+      "**Concept** = initiation: feasibility, purpose, charter. **Design** = planning: WBS, schedule, budget, risk register. **Implementation** = execution. **Closeout** = handover, release of resources, post-project review.",
+      "Examples: **Abuja-Kaduna Railway** (concept), **Eko Atlantic City** (implementation), **Lagos-Ibadan Expressway** (closeout), **Crossrail Act 2008** (concept).",
+      "**Exam trap:** Know the order of phases exactly and remember that most cost and effort come in the execution phase."
+     ],
+     "keyPoints": [
+      "Design is often called the planning phase; implementation the execution phase.",
+      "The common five-phase version adds monitoring and control."
+     ],
+     "exercises": [
+      {
+       "prompt": "In the textbook's four-phase model, the planning phase is called the",
+       "options": [
+        "concept phase",
+        "design phase",
+        "implementation phase",
+        "closeout phase"
+       ],
+       "correctIndex": 1,
+       "explanation": "The Design Phase is often referred to as the Planning Phase."
+      },
+      {
+       "prompt": "The Abuja-Kaduna Railway feasibility studies are an example of the",
+       "options": [
+        "concept phase",
+        "design phase",
+        "closeout phase",
+        "implementation phase"
+       ],
+       "correctIndex": 0,
+       "explanation": "Feasibility and funding arrangements belong to the concept phase."
+      },
+      {
+       "prompt": "Coastal land reclamation and utilities installation at Eko Atlantic City illustrate the",
+       "options": [
+        "concept phase",
+        "design phase",
+        "closeout phase",
+        "implementation phase"
+       ],
+       "correctIndex": 3,
+       "explanation": "This is the construction work itself."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Initiation → Planning → Execution → Monitoring & Control → Closure"
+  },
+  {
+   "id": "core",
+   "intro": "This topic explains the nine elements of project management in the textbook (scope, time, cost, quality, resources, risk, communication, procurement and integration), how they interact, and the tools used to manage them, including the RACI chart.",
+   "sections": [
+    {
+     "id": "triple",
+     "title": "Scope, time, cost and their links",
+     "body": [
+      "**In simple words:** Every project is held up by scope, time and cost, with quality and risk around them. Change one and the others move: adding rooms to a building adds both time and money.",
+      "Scope defines what the project will and will not deliver. The scope statement sets boundaries and the WBS breaks it down. Scope creep must be controlled through change control.",
+      "Time is the schedule: the duration of tasks, dependencies, milestones and deadlines, shown through Gantt charts and the critical path.",
+      "Cost is the budget: estimates, cost baseline, contingency reserves and cost control. Tools include EVM.",
+      "**Quick recap**",
+      "**Scope:** what the project will and will not deliver; controlled by **change control**.",
+      "**Time:** schedule, dependencies, milestones, critical path.",
+      "**Cost:** budget, **cost baseline**, contingency reserves.",
+      "A change in one of these affects the others. **Quality** sits at the centre; **risk** affects all."
+     ],
+     "keyPoints": [
+      "Scope, time and cost are interdependent.",
+      "Adding scope normally needs more time or money."
+     ],
+     "exercises": [
+      {
+       "prompt": "If the client adds new features without extra time or money, quality is likely to",
+       "options": [
+        "suffer",
+        "improve automatically",
+        "stay unchanged",
+        "become irrelevant"
+       ],
+       "correctIndex": 0,
+       "explanation": "The triple constraint is under strain."
+      },
+      {
+       "prompt": "The main tool to control uncontrolled additions to scope is",
+       "options": [
+        "feasibility study",
+        "risk transfer",
+        "lessons learned",
+        "change control"
+       ],
+       "correctIndex": 3,
+       "explanation": "Changes must be evaluated and approved."
+      },
+      {
+       "prompt": "A risk that may benefit the project is",
+       "options": [
+        "a threat",
+        "a constraint",
+        "an opportunity",
+        "a deliverable"
+       ],
+       "correctIndex": 2,
+       "explanation": "Risk can be positive or negative."
+      }
+     ]
+    },
+    {
+     "id": "raci",
+     "title": "The RACI chart",
+     "body": [
+      "These three form the triple constraint: a change in one affects the others. For example, adding scope usually needs more time or cost; cutting time usually needs more cost or less scope. Quality is often treated as the centre of the triangle affected by all three.",
+      "Quality is meeting agreed requirements and fitness for use. Risk is an uncertain event that may affect objectives positively (opportunity) or negatively (threat). Resources are people, materials, equipment and money. Stakeholders are the people affected by or able to affect the project.",
+      "RACI chart: a responsibility matrix. R = Responsible (does the work), A = Accountable (final answer, approves; only one person per task), C = Consulted (gives input, two-way), I = Informed (kept updated, one-way).",
+      "**Quick recap**",
+      "**R (Responsible):** does the work.",
+      "**A (Accountable):** final authority and approval; **only one per task**.",
+      "**C (Consulted):** gives input; **two-way** communication.",
+      "**I (Informed):** kept updated; **one-way** communication."
+     ],
+     "keyPoints": [
+      "Only one person is Accountable for each task.",
+      "Consulted = two-way; Informed = one-way."
+     ],
+     "exercises": [
+      {
+       "prompt": "In a RACI chart, the person who has final approval for a task is",
+       "options": [
+        "Consulted",
+        "Accountable",
+        "Informed",
+        "Responsible"
+       ],
+       "correctIndex": 1,
+       "explanation": "Only one person should be accountable."
+      },
+      {
+       "prompt": "Someone who only receives updates is",
+       "options": [
+        "Responsible",
+        "Informed",
+        "Consulted",
+        "Accountable"
+       ],
+       "correctIndex": 1,
+       "explanation": "It is one-way communication."
+      },
+      {
+       "prompt": "R in RACI stands for",
+       "options": [
+        "Responsible",
+        "Reviewed",
+        "Required",
+        "Reported"
+       ],
+       "correctIndex": 0,
+       "explanation": "The person who does the work."
+      }
+     ]
+    },
+    {
+     "id": "nine-elements",
+     "title": "The nine elements of project management",
+     "body": [
+      "TEXTBOOK NINE ELEMENTS (Chapter 8): scope (boundaries, deliverables and exclusions), time (schedules, timelines and milestone planning), cost (budgeting, cost estimation and financial control), quality (standards, quality assurance and control measures), resources (human, material and financial), risk (identifying, analysing and mitigating risks), communication (stakeholder engagement and information flow), procurement (acquiring goods and services from external sources) and integration (aligning all elements to achieve project coherence).",
+      "The elements are interrelated, not isolated: a change in one affects the others, so holistic management is essential.",
+      "Tools: MS Project and Gantt charts (time), risk registers (risk), quality checklists (quality), RACI charts (roles), WBS (scope), earned value management (cost and schedule), communication plans and procurement management systems.",
+      "**Quick recap**",
+      "**Scope** (what is in and out), **Time** (schedule, milestones), **Cost** (budget, estimating, control).",
+      "**Quality** (standards, assurance, control), **Resources** (people, materials, money), **Risk** (identify, analyse, mitigate).",
+      "**Communication** (stakeholder engagement, information flow), **Procurement** (buying goods and services from outside), **Integration** (aligning all elements).",
+      "The elements are **interrelated**; a change in one affects the others.",
+      "**Exam trap:** The triple constraint is scope, time and cost. Quality sits at the centre; do not list quality as one of the three corners unless the question does."
+     ],
+     "keyPoints": [
+      "Integration ties everything together.",
+      "Procurement means acquiring goods and services from external sources."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which element covers acquiring goods and services from external suppliers?",
+       "options": [
+        "Integration",
+        "Scope",
+        "Quality",
+        "Procurement"
+       ],
+       "correctIndex": 3,
+       "explanation": "Procurement is buying from outside the organisation."
+      },
+      {
+       "prompt": "Which element aligns all other elements so the project is coherent?",
+       "options": [
+        "Communication",
+        "Cost",
+        "Integration",
+        "Risk"
+       ],
+       "correctIndex": 2,
+       "explanation": "Integration is the unifying element."
+      },
+      {
+       "prompt": "Quality checklists are used to",
+       "options": [
+        "estimate costs",
+        "assign roles",
+        "check that deliverables meet predefined standards",
+        "schedule tasks"
+       ],
+       "correctIndex": 2,
+       "explanation": "They support inspections, reviews and audits."
+      }
+     ],
+     "figure": {
+      "file": "ams104-core.png",
+      "alt": "A work breakdown structure splits the project into manageable parts.",
+      "caption": "A work breakdown structure splits the project into manageable parts."
+     }
+    }
+   ],
+   "keyFormula": "9 elements: Scope, Time, Cost, Quality, Resources, Risk, Communication, Procurement, Integration;  RACI = Responsible, Accountable, Consulted, Informed"
+  },
+  {
+   "id": "environment",
+   "intro": "This topic covers the internal and external environment of projects, the PESTEL factors, cultural differences and governance.",
+   "sections": [
+    {
+     "id": "pestel",
+     "title": "PESTEL and the wider environment",
+     "body": [
+      "**In simple words:** A project does not happen in a bubble. Politics, the economy, society, technology, law and culture all affect it, for example fuel price rises or a change of government.",
+      "Projects operate inside an environment that influences them. Internal factors include organisational culture, structure, processes, resources and leadership. External factors include the economy, laws, competitors, technology and society.",
+      "PESTEL analysis is used to scan the external environment: Political (government stability, policy, corruption), Economic (inflation, exchange rates, interest rates), Social (demographics, attitudes, education), Technological (innovation, digital tools), Environmental (climate, sustainability, waste) and Legal (contracts, employment, health and safety, permits).",
+      "**Quick recap**",
+      "**Internal:** culture, structure, processes, resources, leadership. **External:** economy, laws, competitors, technology, society.",
+      "**PESTEL:** **Political, Economic, Social, Technological, Environmental, Legal**.",
+      "Example: a change in **exchange rate** is **economic**; a new **building permit law** is **legal**; a **data-privacy law** is also **legal**."
+     ],
+     "keyPoints": [
+      "PESTEL scans the external environment.",
+      "Inflation and exchange rates are economic factors."
+     ],
+     "exercises": [
+      {
+       "prompt": "Inflation and exchange rates are",
+       "options": [
+        "social factors",
+        "legal factors",
+        "political factors",
+        "economic factors"
+       ],
+       "correctIndex": 3,
+       "explanation": "They belong to the E in PESTEL."
+      },
+      {
+       "prompt": "A change in building permit rules is a",
+       "options": [
+        "social factor",
+        "technological factor",
+        "legal factor",
+        "economic factor"
+       ],
+       "correctIndex": 2,
+       "explanation": "Permits and contracts are legal matters."
+      },
+      {
+       "prompt": "PESTEL is used to analyse",
+       "options": [
+        "the internal budget",
+        "the external environment",
+        "the team's skills",
+        "the critical path"
+       ],
+       "correctIndex": 1,
+       "explanation": "It scans outside influences."
+      }
+     ],
+     "figure": {
+      "file": "ams104-environment.png",
+      "alt": "The project is affected by political, economic, social, technical and market factors.",
+      "caption": "The project is affected by political, economic, social, technical and market factors."
+     }
+    },
+    {
+     "id": "culture",
+     "title": "Culture and governance",
+     "body": [
+      "Culture affects how projects are managed. Examples: in Japan, ringi is a consensus process in which proposals circulate for approval before action; in China, guanxi means networks of personal relationships and trust that help business and approvals. National and organisational culture change communication style, decision making, attitude to hierarchy and to time.",
+      "Governance is the framework of authority, roles, policies and decision rights used to direct a project. Governance bodies include steering committees, project boards and a PMO. Good governance supports transparency, accountability and alignment with strategy.",
+      "**Quick recap**",
+      "**Ringi** (Japan): a **consensus** process where proposals circulate for approval before action.",
+      "**Guanxi** (China): **networks of personal relationships and trust**.",
+      "**Governance:** authority, roles, policies and **decision rights**; bodies: **steering committee, project board, PMO**.",
+      "**Exam trap:** PESTEL factors are outside the project's control. Do not confuse them with internal factors like the team's skills."
+     ],
+     "keyPoints": [
+      "Ringi = consensus; guanxi = relationships.",
+      "Governance gives transparency and accountability."
+     ],
+     "exercises": [
+      {
+       "prompt": "Ringi is associated with",
+       "options": [
+        "Japan",
+        "China",
+        "Nigeria",
+        "Germany"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is a consensus decision practice."
+      },
+      {
+       "prompt": "Guanxi refers to",
+       "options": [
+        "networks of personal relationships and trust",
+        "a type of contract",
+        "a scheduling tool",
+        "a quality audit"
+       ],
+       "correctIndex": 0,
+       "explanation": "It is important in Chinese business culture."
+      },
+      {
+       "prompt": "Governance in projects provides",
+       "options": [
+        "only the budget",
+        "only the schedule",
+        "only marketing",
+        "authority, roles and decision rights"
+       ],
+       "correctIndex": 3,
+       "explanation": "It directs and controls the project."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "PESTEL = Political, Economic, Social, Technological, Environmental, Legal"
+  },
+  {
+   "id": "cost",
+   "intro": "This topic covers cost types and estimating, cost-benefit tools (NPV, BCR, IRR), value for money, shadow pricing, sensitivity analysis, lifecycle cost and output-based contracting.",
+   "sections": [
+    {
+     "id": "costs",
+     "title": "Cost types and estimating",
+     "body": [
+      "**In simple words:** Cost-benefit analysis asks a simple question: are the benefits worth the cost? We compare money spent now with benefits that come later, and later money is worth less.",
+      "Cost types: direct costs are tied directly to the project (labour, materials, equipment); indirect costs are shared overheads (management, utilities, insurance). Fixed costs do not change with output; variable costs do.",
+      "Estimating methods: analogous (from similar past projects), parametric (unit rate × quantity), bottom-up (sum the parts) and three-point estimates.",
+      "**Quick recap**",
+      "**Direct costs:** tied to the project (labour, materials, equipment). **Indirect costs:** shared overheads (management, utilities, insurance).",
+      "**Fixed** costs do not change with output; **variable** costs do.",
+      "Estimating: **analogous**, **parametric** (rate × quantity), **bottom-up**, **three-point**."
+     ],
+     "keyPoints": [
+      "Direct = traceable to the project; indirect = shared overhead.",
+      "Bottom-up sums the smallest parts."
+     ],
+     "exercises": [
+      {
+       "prompt": "Site labour and materials are",
+       "options": [
+        "indirect costs",
+        "sunk costs only",
+        "direct costs",
+        "fixed overheads"
+       ],
+       "correctIndex": 2,
+       "explanation": "They are tied directly to the project."
+      },
+      {
+       "prompt": "Estimating by adding up the cost of each small work package is",
+       "options": [
+        "analogous estimating",
+        "parametric estimating",
+        "bottom-up estimating",
+        "three-point estimating"
+       ],
+       "correctIndex": 2,
+       "explanation": "Bottom-up sums the parts."
+      },
+      {
+       "prompt": "Estimating from a similar past project is",
+       "options": [
+        "bottom-up estimating",
+        "analogous estimating",
+        "parametric estimating",
+        "sensitivity analysis"
+       ],
+       "correctIndex": 1,
+       "explanation": "It uses earlier projects as a guide."
+      }
+     ],
+     "figure": {
+      "file": "ams104-cost.png",
+      "alt": "Planned cumulative cost follows an S-curve",
+      "caption": "Planned cumulative cost follows an S-curve; comparing actual cost shows overruns."
+     }
+    },
+    {
+     "id": "cba",
+     "title": "NPV, BCR and IRR",
+     "body": [
+      "Cost-benefit analysis compares the costs and benefits of a project in money terms, using discounting because money today is worth more than money later. NPV (net present value) is the present value of benefits minus the present value of costs: accept if NPV > 0. BCR (benefit-cost ratio) is PV of benefits ÷ PV of costs: accept if BCR > 1. IRR (internal rate of return) is the discount rate at which NPV = 0: accept if IRR is above the required rate or cost of capital.",
+      "Value for money (VfM) is judged by the three Es: economy (lowest cost for the right quality inputs), efficiency (best output for inputs) and effectiveness (outputs achieving the intended outcomes).",
+      "**Quick recap**",
+      "**Discounting:** money today is worth more than money later.",
+      "**NPV** = PV benefits − PV costs: accept if **> 0**.",
+      "**BCR** = PV benefits ÷ PV costs: accept if **> 1**.",
+      "**IRR** = the discount rate where **NPV = 0**: accept if it is **above the required rate**."
+     ],
+     "keyPoints": [
+      "NPV > 0, BCR > 1 means accept.",
+      "IRR is the rate at which NPV is zero."
+     ],
+     "exercises": [
+      {
+       "prompt": "A project has PV of benefits N600m and PV of costs N500m. The NPV is",
+       "options": [
+        "N100m",
+        "N1,100m",
+        "N0",
+        "−N100m"
+       ],
+       "correctIndex": 0,
+       "explanation": "600 − 500 = 100."
+      },
+      {
+       "prompt": "For the same project the BCR is",
+       "options": [
+        "0.83",
+        "1.0",
+        "100",
+        "1.2"
+       ],
+       "correctIndex": 3,
+       "explanation": "600 ÷ 500 = 1.2, which is above 1."
+      },
+      {
+       "prompt": "IRR is the discount rate at which",
+       "options": [
+        "BCR equals two",
+        "costs equal zero",
+        "benefits equal the budget",
+        "NPV equals zero"
+       ],
+       "correctIndex": 3,
+       "explanation": "That is its definition."
+      }
+     ],
+     "example": {
+      "problem": "Project X: PV of benefits = N600 million and PV of costs = N500 million. Calculate NPV and BCR and decide.",
+      "steps": [
+       "NPV = 600 − 500 = N100 million.",
+       "BCR = 600 ÷ 500 = 1.2.",
+       "NPV is positive and BCR is above 1."
+      ],
+      "answer": "NPV = N100m and BCR = 1.2, so the project should be accepted."
+     }
+    },
+    {
+     "id": "vfm",
+     "title": "VfM, shadow pricing, sensitivity and lifecycle cost",
+     "body": [
+      "Shadow pricing replaces distorted market prices with prices that show the true economic value or opportunity cost (for example, a shadow wage for labour in high unemployment). Sensitivity analysis changes key assumptions (costs, benefits, discount rate) one at a time to see how results change and which variables matter most. Lifecycle cost includes acquisition, operation, maintenance and disposal, not only the building cost. Output-based contracting pays the contractor for defined outputs or results rather than inputs.",
+      "**Quick recap**",
+      "**Value for money:** three Es: **economy, efficiency, effectiveness**.",
+      "**Shadow pricing:** uses a price that reflects **true economic value or opportunity cost** when market prices are distorted.",
+      "**Sensitivity analysis:** change key assumptions to see the effect on results.",
+      "**Lifecycle cost:** **acquisition, operation, maintenance, disposal**.",
+      "**Output-based contracting:** pay for **defined outputs or results**, not inputs.",
+      "**Exam trap:** Use the correct formula: net benefit is benefits minus costs. A benefit-cost ratio above 1 means accept."
+     ],
+     "keyPoints": [
+      "Economy = lowest cost for quality inputs; efficiency = output per input; effectiveness = achieving outcomes.",
+      "Lifecycle cost is more than the build cost."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which of these is NOT one of the three Es of value for money?",
+       "options": [
+        "Economy",
+        "Efficiency",
+        "Equity",
+        "Effectiveness"
+       ],
+       "correctIndex": 2,
+       "explanation": "The three Es are economy, efficiency and effectiveness."
+      },
+      {
+       "prompt": "Sensitivity analysis is used to",
+       "options": [
+        "calculate the critical path",
+        "test how results change when assumptions change",
+        "assign RACI roles",
+        "sign the charter"
+       ],
+       "correctIndex": 1,
+       "explanation": "It shows which variables matter most."
+      },
+      {
+       "prompt": "Lifecycle cost includes",
+       "options": [
+        "acquisition, operation, maintenance and disposal",
+        "only the purchase price",
+        "only construction",
+        "only the design fee"
+       ],
+       "correctIndex": 0,
+       "explanation": "Total cost covers the whole life."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "NPV = Σ (Net cash flow ÷ (1+r)^t);  BCR = PV benefits ÷ PV costs;  accept if NPV > 0, BCR > 1, IRR > discount rate"
+  },
+  {
+   "id": "cases",
+   "intro": "This topic covers the real projects the textbook uses as case studies: Eko Atlantic City, the Dangote Refinery, Crossrail (Elizabeth Line), the Abuja-Kaduna Railway and the Lagos BRT, with the bottlenecks, solutions and lessons in each.",
+   "sections": [
+    {
+     "id": "bottleneck-cases",
+     "title": "Bottleneck case studies",
+     "body": [
+      "**In simple words:** These cases show real projects that went wrong or right, such as bus rapid transit in Lagos. Learn the lesson from each, not the story.",
+      "Chapter 6 case studies (bottlenecks and solutions)",
+      "1. Eko Atlantic City (Lagos, Nigeria): land reclamation, infrastructure and real estate on the Atlantic coast. Bottlenecks: budget constraints (coastal defence, dredging and infrastructure costs above estimates) and timeline delays (importing specialised equipment, exchange rate swings, coordination among government agencies). Solutions: securing additional private investment; prioritising high-impact activities; cost optimisation through value engineering and the use of local materials and labour to reduce dependence on foreign exchange; agile scheduling adjustment (float time and reassigning crews). Lesson: financial planning combined with agile scheduling keeps large projects moving.",
+      "2. Dangote Refinery (Lekki Free Zone, Lagos): aimed to reduce reliance on imported petroleum products. Bottlenecks: skilled labour shortages, and materials and equipment supply delays. Contingency measures: a secondary supply network of alternative suppliers; local workforce development with Nigerian technical institutions plus short-term contracts for specialists from other African countries; buffer resources and schedules using slack analysis, and contingency funds for emergency procurement. Lesson: early investment in contingency planning, especially supply chains and workforce, builds resilience.",
+      "3. Crossrail / Elizabeth Line (UK): connects East and West London. Bottlenecks: complex system integration (signalling, rolling stock, platforms), timeline delays from dependencies between construction and testing, and stakeholder misalignment. Solutions: phased testing and commissioning by section; a Project Representative Office as a neutral coordinator (Transport for London, Network Rail, contractors); a task force to review critical paths and reallocate resources; independent risk reviews. Opened in May 2022, later than planned. Lesson: start technical integration planning early; stakeholder coordination is crucial.",
+      "**Quick recap**",
+      "**Eko Atlantic City:** budget constraints and delays; fixed with **private investment, prioritisation, value engineering and local materials, agile scheduling**.",
+      "**Dangote Refinery:** skilled labour and supply shortages; fixed with a **secondary supply network, local workforce training and buffers**.",
+      "**Crossrail:** integration and delays; **phased testing, Project Representative Office, task force**.",
+      "**Abuja-Kaduna Railway:** regulatory delays; **dedicated regulatory team and an updated risk register**."
+     ],
+     "keyPoints": [
+      "Match each project with its main bottleneck.",
+      "Lessons: plan early, manage resources flexibly, communicate with stakeholders, prioritise."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which project is the textbook's example of resource constraints and contingency planning?",
+       "options": [
+        "Crossrail",
+        "Abuja-Kaduna Railway",
+        "Dangote Refinery",
+        "Lagos BRT"
+       ],
+       "correctIndex": 2,
+       "explanation": "It faced skilled labour and supply shortages."
+      },
+      {
+       "prompt": "A Project Representative Office was created to coordinate stakeholders in",
+       "options": [
+        "Eko Atlantic City",
+        "Crossrail",
+        "the Dangote Refinery",
+        "Lagos BRT"
+       ],
+       "correctIndex": 1,
+       "explanation": "It acted as a neutral party."
+      },
+      {
+       "prompt": "Using local materials and labour to reduce dependence on foreign exchange was done at",
+       "options": [
+        "Eko Atlantic City",
+        "Crossrail",
+        "Abuja-Kaduna Railway",
+        "the Sydney Metro"
+       ],
+       "correctIndex": 0,
+       "explanation": "It was part of cost optimisation."
+      }
+     ]
+    },
+    {
+     "id": "lagos-brt",
+     "title": "The Lagos BRT project",
+     "body": [
+      "4. Abuja-Kaduna Railway: delays caused by regulatory approvals were managed through risk mitigation: proactive engagement with regulators, a dedicated regulatory team, and a risk register that was continually updated. Lesson: risk mitigation is pre-emptive, not reactive.",
+      "Key lessons (Section 6.4): proactive planning; flexible resource management; clear stakeholder communication; prioritisation.",
+      "Chapter 9 case study: the Lagos BRT (Bus Rapid Transit), introduced in 2008, was one of the first BRT systems in sub-Saharan Africa, created to tackle severe congestion in Lagos. It required alignment among several agencies, including the Lagos Metropolitan Area Transport Authority (LAMATA); funding and support came from bodies including the World Bank. A major challenge was informal minibus (\"danfo\") operators, handled through engagement, retraining and integration into the new system. The project used dedicated lanes, modern ticketing and standardised buses, adapted to local road conditions. Lesson: adapt to the project environment and engage stakeholders early.",
+      "**Quick recap**",
+      "Introduced in **2008** to tackle severe traffic congestion in Lagos.",
+      "Needed alignment among several agencies, including **LAMATA**; supported by funders including the **World Bank**.",
+      "Informal **danfo** operators were engaged, retrained and integrated into the new system.",
+      "Used **dedicated lanes, modern ticketing and standardised buses**, adapted to local road conditions.",
+      "**Exam trap:** When a case asks what went wrong, answer with the cause (for example poor planning or weak stakeholder support), then the fix."
+     ],
+     "keyPoints": [
+      "The project shows how to adapt to a complex project environment.",
+      "Early stakeholder engagement reduced resistance."
+     ],
+     "exercises": [
+      {
+       "prompt": "The Lagos BRT was introduced in",
+       "options": [
+        "1998",
+        "2015",
+        "2020",
+        "2008"
+       ],
+       "correctIndex": 3,
+       "explanation": "It was one of the first BRT systems in sub-Saharan Africa."
+      },
+      {
+       "prompt": "The informal bus operators affected by the Lagos BRT are known as",
+       "options": [
+        "okada riders",
+        "keke riders",
+        "BRT drivers",
+        "danfo operators"
+       ],
+       "correctIndex": 3,
+       "explanation": "They were engaged, retrained and integrated."
+      },
+      {
+       "prompt": "The Lagos BRT project shows the importance of",
+       "options": [
+        "ignoring local conditions",
+        "cutting stakeholder engagement",
+        "adapting to the project environment and engaging stakeholders early",
+        "avoiding government agencies"
+       ],
+       "correctIndex": 2,
+       "explanation": "This is the case's lesson."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Eko Atlantic = budget and delays;  Dangote = resource constraints;  Crossrail = integration and delays;  Abuja-Kaduna = regulatory delays;  Lagos BRT = project environment"
+  },
+  {
+   "id": "exam",
+   "intro": "This topic turns the textbook's own review questions into model answer outlines and practice questions, so you can write short answers and essays the way the lecturer expects.",
+   "sections": [
+    {
+     "id": "answer-patterns",
+     "title": "How to write a good answer",
+     "body": [
+      "**In simple words:** This section shows how to write answers that score: define, explain, give an example, then conclude. Practise the model answers in your own words.",
+      "HOW TO ANSWER: define the term, give the key points (use the book's lists), give one example (Nigerian examples score well), then close with one sentence on why it matters.",
+      "Chapter 1. Milestones: Gantt charts (1910s, Henry Gantt), CPM and PERT (1950s, U.S. Navy), PMI (1969, PMBOK and certification), Agile Manifesto (2001), project management software (2000s, MS Project and Asana). Example of failure from poor scope and planning: the Sydney Opera House, which was planned at about $7 million and 4 years but cost about $102 million and took 14 years.",
+      "Chapter 2. Initiation: establishes purpose, objectives and feasibility (charter, feasibility study); example Dangote Refinery. Planning: turns vision into tasks, timelines, resources and risk management (project plan, WBS, cost estimates, risk management plan); example Lagos-Ibadan Expressway. Execution: coordinate resources, regular communication, status reports and quality checks; example a fintech mobile banking app. Monitoring: measure against KPIs; tools Gantt charts, performance reports, variance analysis, risk logs; example Abuja-Kaduna Railway. Closure: handover, release resources, finalise documents, post-project evaluation; example the 2012 London Olympics.",
+      "Chapter 3. Project manager: plans, coordinates, communicates, solves problems. Main stakeholders: project manager, team members, clients, sponsors (Eko Atlantic City: Lagos State Government as client, private investors as sponsors). Three structures: functional, matrix, projectized. Sponsors fund the project, set high-level objectives and support major decisions (Abuja-Kaduna Railway: Nigerian government and investors).",
+      "Chapter 4. Gantt chart: shows tasks on a timeline with start and end dates, duration and dependencies. WBS: breaks the project into smaller tasks so nothing is missed. EVM compares planned with actual cost and schedule using PV, EV and AC, with CPI and SPI (below 1 means over budget or behind schedule). Tools: MS Project, Asana, Trello.",
+      "Chapter 5. Waterfall: strengths clear structure, documentation, predictability; weakness is low flexibility. Agile improves responsiveness through sprints and feedback. Lean maximises value and reduces waste (Toyota Production System). CPM finds the critical path and the minimum project time. Hybrid combines Agile flexibility with traditional structure.",
+      "Chapter 6. Resource constraints (Dangote Refinery). Scope creep managed by change control. RCA: 5 Whys and the fishbone. Contingency planning: reserve budget, alternative suppliers, backup plans.",
+      "Chapter 7. Concept phase (Abuja-Kaduna Railway feasibility), Design phase (Dangote Refinery plan), Implementation (Eko Atlantic City), Closeout (Lagos-Ibadan Expressway).",
+      "Chapter 8. Scope (Boston Big Dig suffered scope creep); time and cost (Sydney Opera House poor control; Burj Khalifa good control); communication (Denver airport baggage system problems); risk (Niger Delta oil projects; Qatar World Cup heat risks); integration (Crossrail; Berlin Brandenburg Airport lacked integration).",
+      "Chapter 9. Internal factors: structure, culture, resources, governance. External: political and legal, economic, socio-cultural, technological, environmental. Examples: Nigeria's Federal Ministry of Works (functional structure), Japanese consensus culture, Lagos BRT, rural India solar projects (community engagement).",
+      "Chapter 10. Direct versus indirect costs (direct: labour, materials; indirect: admin salaries, rent, utilities; example Delhi Metro). Estimating: analogous (Ghana's National Identification System), parametric (Dubai Smart City per square metre), bottom-up (Crossrail).",
+      "**Quick recap**",
+      "Use **Definition → Key points → Example → Conclusion**.",
+      "Use the **book's own lists** (five process groups, four stakeholders, nine elements).",
+      "Add a **Nigerian example** where you can.",
+      "Give **numbers** for famous failures, e.g. **Sydney Opera House: planned $7m and 4 years; actual $102m and 14 years**.",
+      "**Exam trap:** Read the command word. Define means give the meaning; discuss means give both sides; list means short points only."
+     ],
+     "keyPoints": [
+      "Examiners reward examples.",
+      "Know one failure and one success per topic."
+     ],
+     "exercises": [
+      {
+       "prompt": "A good exam answer follows which pattern?",
+       "options": [
+        "Definition, key points, example, conclusion",
+        "Example only",
+        "Conclusion only",
+        "Key points without a definition"
+       ],
+       "correctIndex": 0,
+       "explanation": "It gives structure and marks for each part."
+      },
+      {
+       "prompt": "The Sydney Opera House is the book's example of",
+       "options": [
+        "poor time and cost control",
+        "good cost control",
+        "agile delivery",
+        "a hybrid method"
+       ],
+       "correctIndex": 0,
+       "explanation": "It took about 14 years and cost about $102 million."
+      },
+      {
+       "prompt": "Which project is the book's example of good time and cost control?",
+       "options": [
+        "Boston Big Dig",
+        "Sydney Opera House",
+        "Berlin Brandenburg Airport",
+        "Burj Khalifa"
+       ],
+       "correctIndex": 3,
+       "explanation": "It was completed relatively close to budget and on time."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Answer pattern: Definition → Key points → Nigerian or global example → Conclusion"
+  }
+ ]
+}

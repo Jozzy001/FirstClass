@@ -83,6 +83,55 @@ const META = {
   PIRK: { code: 'PIRK', title: 'Islamic Religious Knowledge', faculty: 'Post-UTME', track: 'jamb' },
   PVAR: { code: 'PVAR', title: 'Visual Arts', faculty: 'Post-UTME', track: 'jamb' },
   PCUR: { code: 'PCUR', title: 'Current Affairs', faculty: 'Post-UTME', track: 'jamb' },
+  AMS102: {
+    code: 'AMS102',
+    title: 'Basic Mathematics',
+    faculty: 'Management Sciences',
+    creditUnits: 2
+  },
+  AMS104: {
+    code: 'AMS104',
+    title: 'Principles of Project Management',
+    faculty: 'Management Sciences',
+    // code is from the department list; confirm against the handbook
+    creditUnits: 2
+  },
+  ECO101: {
+    code: 'ECO101',
+    title: 'Principles of Economics I',
+    faculty: 'Management Sciences',
+    creditUnits: 2
+  },
+  AMS201: {
+    code: 'AMS201',
+    title: 'Project Analysis and Evaluation',
+    faculty: 'Management Sciences',
+    creditUnits: 2
+  },
+  ECO102: {
+    code: 'ECO102',
+    title: 'Principles of Economics II',
+    faculty: 'Management Sciences',
+    creditUnits: 2
+  },
+  AMS101: {
+    code: 'AMS101',
+    title: 'Principles of Management',
+    faculty: 'Management Sciences',
+    creditUnits: 2
+  },
+  BUA101: {
+    code: 'BUA101',
+    title: 'Introduction to Business I',
+    faculty: 'Management Sciences',
+    creditUnits: 2
+  },
+  BUA102: {
+    code: 'BUA102',
+    title: 'Introduction to Business II',
+    faculty: 'Management Sciences',
+    creditUnits: 2
+  },
   PHY101: {
     code: 'PHY101',
     title: 'General Physics I',

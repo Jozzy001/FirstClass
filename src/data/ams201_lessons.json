@@ -1,0 +1,952 @@
+{
+ "courseCode": "AMS201",
+ "topics": [
+  {
+   "id": "nature",
+   "intro": "This topic explains what a project is, how projects are classified, the project life cycle, the difference between project, programme and portfolio, and common challenges of projects in Nigeria.",
+   "sections": [
+    {
+     "id": "nat1",
+     "title": "Project basics and life cycle",
+     "body": [
+      "**In simple words:** Project analysis asks whether a project is worth doing before money is spent. We look at the market, technical, financial, economic and social sides.",
+      "A project is a temporary, unique undertaking with a defined start and end, specific objectives, and limited resources, carried out to create a product, service or result. Project analysis and evaluation is the systematic study of a project's technical, economic, financial, social and environmental merits to decide whether to accept it.",
+      "Characteristics: a clear objective; a defined life span; uniqueness; a budget and resource limits; interrelated activities; a degree of risk and uncertainty; and a need for coordination among stakeholders.",
+      "Classification: by sector (agriculture, manufacturing, infrastructure), by ownership (public, private, public-private partnership), by size (small, medium, large), by purpose (commercial or social), and by relationship with other projects (independent, mutually exclusive, complementary or contingent).",
+      "Project life cycle: identification (idea generation), preparation and appraisal (feasibility), approval and financing, implementation, operation, and evaluation (monitoring, ex-post review).",
+      "A project is a single temporary effort; a programme is a group of related projects managed together for combined benefits; a portfolio is a collection of projects and programmes grouped to meet strategic objectives, whether related or not.",
+      "Challenges in Nigeria: unstable funding, poor planning and feasibility studies, corruption, cost overruns and delays, political interference and abandonment when governments change, weak infrastructure, foreign-exchange instability, and weak monitoring.",
+      "**Quick recap**",
+      "A **project** is **temporary and unique** with a start, end and budget.",
+      "**Life cycle:** identification → preparation/appraisal → approval/financing → implementation → operation → evaluation.",
+      "**Programme** = related projects; **portfolio** = any grouping toward strategy.",
+      "**Exam trap:** Financial analysis (profit to the firm) and economic analysis (benefit to the whole country) are different; do not mix them."
+     ],
+     "keyPoints": [
+      "Projects have limited resources and some risk.",
+      "Appraisal is done before approval."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which feature best defines a project?",
+       "options": [
+        "It runs forever",
+        "It has no budget",
+        "It repeats daily",
+        "It is temporary and has a specific objective"
+       ],
+       "correctIndex": 3,
+       "explanation": "Projects have a defined start and end."
+      },
+      {
+       "prompt": "A group of related projects managed together is a",
+       "options": [
+        "portfolio of unrelated items",
+        "task",
+        "programme",
+        "milestone"
+       ],
+       "correctIndex": 2,
+       "explanation": "Programmes co-ordinate related projects."
+      },
+      {
+       "prompt": "Project appraisal is done",
+       "options": [
+        "after completion only",
+        "before the project is approved",
+        "never",
+        "only by contractors"
+       ],
+       "correctIndex": 1,
+       "explanation": "It informs the go/no-go decision."
+      }
+     ],
+     "figure": {
+      "file": "ams201-nature.png",
+      "alt": "A project passes through identification, preparation, appraisal, implementation and evaluation.",
+      "caption": "A project passes through identification, preparation, appraisal, implementation and evaluation."
+     }
+    }
+   ],
+   "keyFormula": "Project = temporary, unique, goal-directed undertaking with a start, end and budget"
+  },
+  {
+   "id": "econtech",
+   "intro": "This topic covers demand and supply analysis, the marketing and competition plan, technical feasibility, and human resource planning for a project.",
+   "sections": [
+    {
+     "id": "econ1",
+     "title": "Market and technical analysis",
+     "body": [
+      "**In simple words:** We check if the project can be built with the available technology and whether its benefits to the economy exceed its costs. A road may lose money but still help farmers reach markets.",
+      "Economic (market) analysis estimates whether there is enough demand for the project's output. Demand analysis studies current consumption, population, income, prices of the product and substitutes, and consumer tastes, then forecasts future demand using methods such as trend extrapolation, regression, surveys, and the consumption-level method. Supply analysis studies existing producers, capacity, imports and expected entrants. Demand-supply gap = forecast demand − expected supply; a positive gap means market opportunity.",
+      "Marketing and competition plan: uses the marketing mix (product, price, place, promotion), a SWOT analysis, market segmentation, a market-share target, and a competitor analysis (Porter's five forces: rivalry, threat of entry, threat of substitutes, buyer power, supplier power).",
+      "Technical analysis examines whether the project can be built and operated: choice of technology, plant capacity, location (nearness to raw materials and markets, infrastructure, labour, cost), site, layout, raw material supply, utilities, and the implementation schedule. Capacity choices consider economies of scale and demand forecasts.",
+      "Human resource planning: estimating the number and skills of staff needed at each phase, recruiting and training, organisation structure, job descriptions, and labour costs. Good HR planning reduces delays and cost.",
+      "**Quick recap**",
+      "**Gap = forecast demand − expected supply.**",
+      "**Marketing mix:** product, price, place, promotion.",
+      "**Technical analysis:** technology, capacity, location, materials, utilities.",
+      "**Exam trap:** Technical feasibility asks 'can we do it?' and economic feasibility asks 'is it worth it for the country?'"
+     ],
+     "keyPoints": [
+      "Demand can be forecast by trend, regression or surveys.",
+      "Porter's five forces assesses competition."
+     ],
+     "exercises": [
+      {
+       "prompt": "Forecast demand 1,000 units and expected supply 700. The demand-supply gap is",
+       "options": [
+        "1,700 units",
+        "700 units",
+        "−300 units",
+        "300 units"
+       ],
+       "correctIndex": 3,
+       "explanation": "1,000 − 700."
+      },
+      {
+       "prompt": "The four Ps are",
+       "options": [
+        "people, profit, plan, power",
+        "product, profit, plan, place",
+        "product, price, place, promotion",
+        "price, people, plant, process"
+       ],
+       "correctIndex": 2,
+       "explanation": "They form the marketing mix."
+      },
+      {
+       "prompt": "Choosing a site near raw materials is part of",
+       "options": [
+        "financial analysis only",
+        "social analysis",
+        "technical analysis",
+        "valuation of shadow prices"
+       ],
+       "correctIndex": 2,
+       "explanation": "Location is a technical issue."
+      }
+     ],
+     "figure": {
+      "file": "ams201-econtech.png",
+      "alt": "Cost-benefit analysis follows six steps.",
+      "caption": "Cost-benefit analysis follows six steps."
+     }
+    }
+   ],
+   "keyFormula": "Market analysis: demand, supply, gap; marketing mix: product, price, place, promotion"
+  },
+  {
+   "id": "finance",
+   "intro": "This topic covers the time value of money, payback, accounting rate of return, net present value, internal rate of return and the profitability index.",
+   "sections": [
+    {
+     "id": "fin1",
+     "title": "Time value of money, payback and ARR",
+     "body": [
+      "**In simple words:** Money today is worth more than money next year, so we discount future amounts. NPV adds discounted benefits and subtracts discounted costs. If NPV is positive, the project is worth doing.",
+      "Financial analysis checks whether a project produces enough cash to justify the investment. It starts from a resource statement (cost of the project and how it is financed) and projected cash flows. Cash flow (not accounting profit) is used for appraisal, and depreciation is not a cash flow but matters for tax.",
+      "Time value of money: a naira today is worth more than a naira tomorrow. Future value FV = PV × (1 + r)ⁿ; present value PV = FV ÷ (1 + r)ⁿ. Example: ₦1,000 at 10% for 2 years grows to ₦1,210; the PV of ₦1,210 received in 2 years is ₦1,000. A perpetuity of C per year has PV = C ÷ r (₦100 at 10% = ₦1,000).",
+      "Payback period: the time to recover the initial outlay. Outlay 1,000 with inflows of 400 a year gives 1,000 ÷ 400 = 2.5 years. It ignores the time value of money and cash flows after payback. Accept if less than the target period.",
+      "Accounting rate of return (ARR) = average annual accounting profit ÷ investment (initial or average). Outlay 1,000, inflows 400 for 3 years: total profit = 1,200 − 1,000 = 200; average profit = 66.67; ARR on initial investment = 6.67%; on average investment (500) = 13.33%. It ignores time value.",
+      "**Quick recap**",
+      "**PV = FV ÷ (1+r)ⁿ.**",
+      "**Payback** = outlay ÷ annual inflow (even flows); ignores time value.",
+      "**ARR** = average profit ÷ investment."
+     ],
+     "keyPoints": [
+      "₦1,000 at 10% for 2 years = ₦1,210.",
+      "Perpetuity PV = C ÷ r."
+     ],
+     "exercises": [
+      {
+       "prompt": "₦1,210 received in 2 years at 10% has a present value of",
+       "options": [
+        "₦1,331",
+        "₦1,100",
+        "₦968",
+        "₦1,000"
+       ],
+       "correctIndex": 3,
+       "explanation": "1,210 ÷ 1.21."
+      },
+      {
+       "prompt": "Outlay ₦1,000 and inflows ₦400 a year. Payback is",
+       "options": [
+        "2.0 years",
+        "3.0 years",
+        "0.4 years",
+        "2.5 years"
+       ],
+       "correctIndex": 3,
+       "explanation": "1,000 ÷ 400."
+      },
+      {
+       "prompt": "A perpetuity of ₦100 at 10% has PV of",
+       "options": [
+        "₦10",
+        "₦110",
+        "₦1,000",
+        "₦100"
+       ],
+       "correctIndex": 2,
+       "explanation": "100 ÷ 0.10."
+      }
+     ],
+     "figure": {
+      "file": "ams201-finance.png",
+      "alt": "Net present value falls as the discount rate rises",
+      "caption": "Net present value falls as the discount rate rises; the IRR is the rate at which NPV is zero."
+     }
+    },
+    {
+     "id": "fin2",
+     "title": "NPV, IRR and the profitability index",
+     "body": [
+      "Net present value (NPV) = present value of inflows − initial outlay. Accept if NPV > 0. Example: outlay 1,000; inflows 600 in year 1 and 600 in year 2 at 10%: PV = 545.45 + 495.87 = 1,041.32; NPV = +41.32, so accept.",
+      "Internal rate of return (IRR) is the discount rate that makes NPV zero. Accept if IRR > cost of capital. Outlay 1,000 and one inflow of 1,210 in year 2 gives IRR = 10%.",
+      "Profitability index (PI) = PV of inflows ÷ initial outlay. Accept if PI > 1. With the above, PI = 1,041.32 ÷ 1,000 = 1.04.",
+      "NPV is preferred because it uses all cash flows, accounts for the time value of money and gives the absolute gain in value. For mutually exclusive projects choose the highest NPV.",
+      "**Quick recap**",
+      "**NPV = PV of inflows − outlay; accept if > 0.**",
+      "**IRR** makes NPV = 0; accept if IRR > cost of capital.",
+      "**PI = PV of inflows ÷ outlay; accept if > 1.**",
+      "**Exam trap:** Use the right discount rate and year. IRR is the rate that makes NPV zero, and you accept if IRR is above the cost of capital."
+     ],
+     "keyPoints": [
+      "NPV is preferred for mutually exclusive projects.",
+      "NPV uses all cash flows and the time value of money."
+     ],
+     "exercises": [
+      {
+       "prompt": "Outlay 1,000; inflows 600 in years 1 and 2; r = 10%. NPV is about",
+       "options": [
+        "−41.32",
+        "+41.32",
+        "+200",
+        "0"
+       ],
+       "correctIndex": 1,
+       "explanation": "545.45 + 495.87 − 1,000."
+      },
+      {
+       "prompt": "Outlay 1,000 and one inflow 1,210 in year 2 gives an IRR of",
+       "options": [
+        "10%",
+        "21%",
+        "5%",
+        "12.1%"
+       ],
+       "correctIndex": 0,
+       "explanation": "1,000 × (1 + r)² = 1,210."
+      },
+      {
+       "prompt": "If PI = 1.04, the project should be",
+       "options": [
+        "accepted",
+        "rejected",
+        "delayed",
+        "doubled"
+       ],
+       "correctIndex": 0,
+       "explanation": "PI > 1 means NPV > 0."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "PV = FV ÷ (1 + r)ⁿ;  NPV = Σ PV of inflows − outlay;  PI = PV of inflows ÷ outlay"
+  },
+  {
+   "id": "rationing",
+   "intro": "This topic explains hard and soft capital rationing and how to choose projects when funds are limited, using the profitability index and linear programming.",
+   "sections": [
+    {
+     "id": "rat1",
+     "title": "Choosing projects under a budget",
+     "body": [
+      "**In simple words:** Capital rationing means you have more good projects than money. Rank them, for example by profitability index, and fund the best ones until the money is finished.",
+      "Capital rationing occurs when a firm cannot invest in all projects with a positive NPV because capital is limited. Hard rationing is imposed externally (lenders will not lend more). Soft rationing is imposed internally by management (budget caps). Rationing may be single-period (limits in one year only) or multi-period (limits in several years).",
+      "If projects are divisible (can be done in part), rank by the profitability index (NPV per naira of outlay) and fund the highest until the budget is used; the last project may be partly funded. If projects are indivisible, test feasible combinations and pick the one with the highest total NPV within the budget.",
+      "Example: budget ₦100. Project A outlay 50, NPV 20 (PI of NPV per naira 0.40); B outlay 40, NPV 15 (0.375); C outlay 30, NPV 14 (0.467). Divisible: rank C, A, B. Fund C (30) and A (50) = 80; 20 remains for B, half of B, giving NPV 7.5. Total NPV = 14 + 20 + 7.5 = 41.5. Indivisible: A + B = 90, NPV 35; A + C = 80, NPV 34; B + C = 70, NPV 29; all three need 120 (not feasible). Best: A + B with NPV 35.",
+      "Delaying projects: a project can sometimes be postponed to a year when funds are available, and the loss from delay is compared across projects. For multi-period rationing and complex constraints, linear programming maximises total NPV subject to the budget constraints.",
+      "**Quick recap**",
+      "**Hard rationing:** external. **Soft:** internal.",
+      "**Divisible:** rank by NPV per naira; **indivisible:** test combinations.",
+      "**Multi-period** problems use **linear programming**.",
+      "**Exam trap:** Rank by profitability index, not simply NPV, when money is limited."
+     ],
+     "keyPoints": [
+      "Capital rationing means not all positive-NPV projects can be funded.",
+      "Delaying a project is one response."
+     ],
+     "exercises": [
+      {
+       "prompt": "Budget 100: A (outlay 50, NPV 20), B (40, 15), C (30, 14). If indivisible, the best combination is",
+       "options": [
+        "A and C",
+        "B and C",
+        "A, B and C",
+        "A and B"
+       ],
+       "correctIndex": 3,
+       "explanation": "A + B = 90 with NPV 35."
+      },
+      {
+       "prompt": "Projects can be done in part. The ranking basis is",
+       "options": [
+        "outlay size",
+        "payback",
+        "project name",
+        "NPV per naira of outlay"
+       ],
+       "correctIndex": 3,
+       "explanation": "Highest return per naira first."
+      },
+      {
+       "prompt": "Limits set by lenders are",
+       "options": [
+        "soft capital rationing",
+        "no rationing",
+        "hard capital rationing",
+        "a subsidy"
+       ],
+       "correctIndex": 2,
+       "explanation": "Externally imposed."
+      }
+     ],
+     "figure": {
+      "file": "ams201-rationing.png",
+      "alt": "When money is limited, fund the best projects that fit the budget.",
+      "caption": "When money is limited, fund the best projects that fit the budget."
+     }
+    }
+   ],
+   "keyFormula": "Divisible projects: rank by PI;  indivisible projects: test combinations for the highest total NPV"
+  },
+  {
+   "id": "social",
+   "intro": "This topic covers social cost-benefit analysis, externalities, social profitability and environmental impact assessment.",
+   "sections": [
+    {
+     "id": "soc1",
+     "title": "Social cost-benefit analysis and EIA",
+     "body": [
+      "**In simple words:** A project may earn money but harm people or the environment, such as a factory polluting a river. Social analysis counts these effects and who gains and who loses.",
+      "Social cost-benefit analysis (SCBA) appraises a project from the viewpoint of society, not just the owner. Private (financial) analysis counts only cash to the firm; social analysis counts all benefits and costs to society, including those not paid for in markets, and values them at shadow (social) prices where market prices are distorted.",
+      "Benefits: direct (output value), indirect and external (jobs, skills, spillovers), and intangible (health, safety). Costs: direct costs, external costs (pollution, congestion, displacement) and opportunity costs. Transfer payments (taxes, subsidies) are not real resource costs or benefits in social analysis; they only move money between groups.",
+      "Social profitability is judged by social NPV, the social benefit-cost ratio (PV of benefits ÷ PV of costs > 1), and the economic internal rate of return. A project can be privately profitable but socially undesirable (a polluting factory) or privately unprofitable but socially worthwhile (a rural road).",
+      "Environmental impact assessment (EIA) is a systematic process to identify, predict and evaluate the environmental effects of a project before approval, and to propose measures to reduce harm (mitigation) and monitor results. Stages: screening, scoping, impact analysis, mitigation, reporting and review, decision, and monitoring. In Nigeria, the EIA Act requires assessment for major projects.",
+      "**Quick recap**",
+      "**SCBA** counts all costs and benefits to society.",
+      "**Transfers** (taxes, subsidies) are not real costs or benefits.",
+      "**EIA** is done **before approval**.",
+      "**Exam trap:** Include external costs and benefits. Financial profit alone is not the decision rule."
+     ],
+     "keyPoints": [
+      "Social B/C ratio > 1 means accept.",
+      "Externalities belong in social analysis."
+     ],
+     "exercises": [
+      {
+       "prompt": "Which is a transfer payment and excluded from social cost?",
+       "options": [
+        "Company income tax",
+        "Wages paid",
+        "Cost of cement",
+        "Land cost"
+       ],
+       "correctIndex": 0,
+       "explanation": "It only shifts money."
+      },
+      {
+       "prompt": "A social benefit-cost ratio above 1 means the project is",
+       "options": [
+        "socially worthwhile",
+        "socially harmful",
+        "free",
+        "risky"
+       ],
+       "correctIndex": 0,
+       "explanation": "Benefits exceed costs."
+      },
+      {
+       "prompt": "EIA is carried out",
+       "options": [
+        "after closure",
+        "only after complaints",
+        "never",
+        "before the project is approved"
+       ],
+       "correctIndex": 3,
+       "explanation": "It informs the decision."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Social NPV = PV of social benefits − PV of social costs"
+  },
+  {
+   "id": "risk",
+   "intro": "This topic covers expected value, variance, standard deviation, coefficient of variation, sensitivity analysis and decision rules under risk and uncertainty.",
+   "sections": [
+    {
+     "id": "risk1",
+     "title": "Measuring risk",
+     "body": [
+      "**In simple words:** Risk means we know the chances of different results; uncertainty means we do not. We test with scenarios and sensitivity analysis: what if sales fall 20 percent?",
+      "Risk exists when the possible outcomes and their probabilities are known; uncertainty exists when the probabilities are unknown.",
+      "Expected value (EV) = sum of each outcome times its probability. Example: outcomes 100 (p = 0.3), 200 (p = 0.5), 300 (p = 0.2): EV = 30 + 100 + 60 = 190.",
+      "Variance = Σ p × (x − EV)²: (100 − 190)² × 0.3 = 2,430; (200 − 190)² × 0.5 = 50; (300 − 190)² × 0.2 = 2,420. Variance = 4,900. Standard deviation = √4,900 = 70. A larger SD means more risk.",
+      "Coefficient of variation (CV) = SD ÷ EV = 70 ÷ 190 = 0.368. It measures risk per unit of return and allows comparison of projects of different size; a lower CV is better.",
+      "**Quick recap**",
+      "**EV = Σ p·x.**",
+      "**Variance = Σ p(x − EV)²; SD = √Var.**",
+      "**CV = SD ÷ EV;** lower is better."
+     ],
+     "keyPoints": [
+      "Risk has known probabilities; uncertainty does not.",
+      "A larger SD means more risk."
+     ],
+     "exercises": [
+      {
+       "prompt": "Outcomes 100 (0.3), 200 (0.5), 300 (0.2). EV is",
+       "options": [
+        "200",
+        "190",
+        "180",
+        "600"
+       ],
+       "correctIndex": 1,
+       "explanation": "30 + 100 + 60."
+      },
+      {
+       "prompt": "Variance 4,900 means SD is",
+       "options": [
+        "70",
+        "4,900",
+        "490",
+        "7"
+       ],
+       "correctIndex": 0,
+       "explanation": "√4,900."
+      },
+      {
+       "prompt": "SD 70 and EV 190 give a CV of about",
+       "options": [
+        "2.7",
+        "0.70",
+        "0.19",
+        "0.37"
+       ],
+       "correctIndex": 3,
+       "explanation": "70 ÷ 190."
+      }
+     ],
+     "figure": {
+      "file": "ams201-risk.png",
+      "alt": "A riskier project has a wider spread of possible returns.",
+      "caption": "A riskier project has a wider spread of possible returns."
+     }
+    },
+    {
+     "id": "risk2",
+     "title": "Sensitivity, scenarios and decision rules",
+     "body": [
+      "Portfolio return = weighted average of returns: 60% in a project returning 10% and 40% in one returning 20% gives 0.6 × 10 + 0.4 × 20 = 14%.",
+      "Sensitivity analysis changes one variable at a time (price, cost, volume) to see the effect on NPV. Scenario analysis changes several variables together (best, base and worst cases). Break-even analysis finds the level of a variable where NPV = 0. Risk-adjusted discount rate: add a risk premium to the discount rate. Certainty equivalent: replace uncertain cash flows with their certain equivalents.",
+      "Decision rules under uncertainty: maximin (pessimist: choose the best of the worst outcomes), maximax (optimist: the best of the best outcomes), minimax regret (minimise the largest regret) and the Laplace criterion (equal probabilities).",
+      "**Quick recap**",
+      "**Sensitivity:** change one variable at a time.",
+      "**Scenario:** change several together.",
+      "**Maximin:** best of the worst; **maximax:** best of the best.",
+      "**Exam trap:** Risk has known probabilities; uncertainty does not. Do not use the two words as if they mean the same."
+     ],
+     "keyPoints": [
+      "A risk-adjusted discount rate adds a premium.",
+      "Minimax regret minimises the largest regret."
+     ],
+     "exercises": [
+      {
+       "prompt": "Changing only the selling price to see the effect on NPV is",
+       "options": [
+        "scenario analysis",
+        "payback",
+        "sensitivity analysis",
+        "EIA"
+       ],
+       "correctIndex": 2,
+       "explanation": "One variable at a time."
+      },
+      {
+       "prompt": "A pessimist choosing the best of the worst outcomes uses",
+       "options": [
+        "maximax",
+        "Laplace",
+        "maximin",
+        "EV"
+       ],
+       "correctIndex": 2,
+       "explanation": "Maximin."
+      },
+      {
+       "prompt": "Adding a premium to the discount rate for a risky project is a",
+       "options": [
+        "subsidy",
+        "risk-adjusted discount rate",
+        "tax",
+        "regression"
+       ],
+       "correctIndex": 1,
+       "explanation": "The higher rate penalises risk."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "EV = Σ(p × x);  Var = Σp(x − EV)²;  SD = √Var;  CV = SD ÷ EV"
+  },
+  {
+   "id": "portfolio",
+   "intro": "This topic explains portfolio return and risk, diversification, correlation, and project portfolio management.",
+   "sections": [
+    {
+     "id": "port1",
+     "title": "Portfolio return, risk and diversification",
+     "body": [
+      "**In simple words:** Do not put all your eggs in one basket. Holding several investments reduces risk because they do not all fail together.",
+      "A portfolio is a combination of assets or projects. Portfolio return is the weighted average of the individual returns: Rp = Σ wᵢ × rᵢ, where the weights sum to 1. Example: 50% in A (12%) and 50% in B (8%) gives 10%.",
+      "Portfolio risk is not just a weighted average of individual risks; it depends on the correlation between the returns. Correlation ranges from +1 (move together perfectly) to −1 (move in opposite directions). The lower (or more negative) the correlation, the more risk is reduced by combining assets. Perfect negative correlation can remove risk entirely; perfect positive correlation gives no diversification benefit.",
+      "Diversification spreads investment across different projects or sectors. It removes unsystematic (specific or diversifiable) risk, such as a strike at one firm. Systematic (market) risk, such as inflation, recession or exchange-rate shocks, cannot be removed by diversification. Total risk = systematic + unsystematic.",
+      "Project portfolio management (PPM) selects, prioritises and balances projects to meet organisational strategy within limited resources, considering risk, return, resource availability and interdependencies. Key steps: define strategic criteria, rank projects, balance the portfolio by risk and time horizon, allocate resources, and monitor and review regularly.",
+      "**Quick recap**",
+      "**Portfolio return = Σ weight × return.**",
+      "**Lower correlation → more risk reduction.**",
+      "Diversification removes **unsystematic** risk only.",
+      "**Exam trap:** Diversification reduces risk but does not remove all risk; market-wide risk remains."
+     ],
+     "keyPoints": [
+      "Correlation +1 gives no diversification benefit.",
+      "Correlation −1 can remove risk."
+     ],
+     "exercises": [
+      {
+       "prompt": "50% in A (12%) and 50% in B (8%) gives a portfolio return of",
+       "options": [
+        "20%",
+        "10%",
+        "12%",
+        "8%"
+       ],
+       "correctIndex": 1,
+       "explanation": "6 + 4."
+      },
+      {
+       "prompt": "Risk that cannot be removed by diversification is",
+       "options": [
+        "systematic risk",
+        "unsystematic risk",
+        "specific risk",
+        "project risk only"
+       ],
+       "correctIndex": 0,
+       "explanation": "Market-wide risk remains."
+      },
+      {
+       "prompt": "The best diversification benefit comes from assets with correlation of",
+       "options": [
+        "−1",
+        "+1",
+        "0.5",
+        "+0.9"
+       ],
+       "correctIndex": 0,
+       "explanation": "They move in opposite directions."
+      }
+     ],
+     "figure": {
+      "file": "ams201-portfolio.png",
+      "alt": "Only portfolios on the efficient frontier give the most return for their risk.",
+      "caption": "Only portfolios on the efficient frontier give the most return for their risk."
+     }
+    }
+   ],
+   "keyFormula": "Portfolio return = Σ wᵢ × rᵢ;  diversification lowers unsystematic risk"
+  },
+  {
+   "id": "network",
+   "intro": "This topic covers project scheduling with the critical path method, PERT time estimates, float and Gantt charts.",
+   "sections": [
+    {
+     "id": "net1",
+     "title": "CPM and float",
+     "body": [
+      "**In simple words:** Network analysis draws the order of activities as arrows. The longest path is the critical path and decides the fastest finish time. Activities off it have float, meaning spare time.",
+      "Network analysis plans and controls a project by showing activities, their durations and their dependencies. Tools include CPM (Critical Path Method, deterministic durations), PERT (Program Evaluation and Review Technique, probabilistic durations) and Gantt charts (bar charts against time).",
+      "Critical path: the longest path through the network; it gives the shortest possible project duration. Activities on it have zero float; any delay delays the project. Forward pass: compute earliest start (ES) and earliest finish (EF = ES + duration); at a merge take the largest EF. Backward pass: compute latest finish (LF) and latest start (LS = LF − duration); at a split take the smallest LS. Total float = LS − ES (= LF − EF). Free float is the delay possible without delaying the next activity's earliest start.",
+      "Example: A (3 days, no predecessor); B (4, after A); C (2, after A); D (5, after B and C). Path A-B-D = 3 + 4 + 5 = 12; path A-C-D = 3 + 2 + 5 = 10. The critical path is A-B-D with duration 12 days. Float of C = 12 − 10 = 2 days.",
+      "**Quick recap**",
+      "**Critical path = longest path;** zero float.",
+      "**ES/EF** forward pass; **LS/LF** backward pass.",
+      "**Float = LS − ES.**"
+     ],
+     "keyPoints": [
+      "Crashing shortens critical activities.",
+      "A delay on a critical activity delays the project."
+     ],
+     "exercises": [
+      {
+       "prompt": "A(3); B(4) after A; C(2) after A; D(5) after B and C. The project duration is",
+       "options": [
+        "10 days",
+        "14 days",
+        "12 days",
+        "9 days"
+       ],
+       "correctIndex": 2,
+       "explanation": "A-B-D = 12."
+      },
+      {
+       "prompt": "In that network the float of C is",
+       "options": [
+        "0 days",
+        "2 days",
+        "4 days",
+        "12 days"
+       ],
+       "correctIndex": 1,
+       "explanation": "12 − 10."
+      },
+      {
+       "prompt": "Activities on the critical path have",
+       "options": [
+        "positive float",
+        "zero total float",
+        "negative duration",
+        "no cost"
+       ],
+       "correctIndex": 1,
+       "explanation": "They cannot be delayed."
+      }
+     ],
+     "figure": {
+      "file": "ams201-network.png",
+      "alt": "The critical path is the longest path through the network.",
+      "caption": "The critical path is the longest path through the network."
+     }
+    },
+    {
+     "id": "net2",
+     "title": "PERT and Gantt charts",
+     "body": [
+      "PERT uses three estimates: optimistic (a), most likely (m) and pessimistic (b). Expected time te = (a + 4m + b) ÷ 6. Standard deviation σ = (b − a) ÷ 6; variance = σ². Example: a = 2, m = 5, b = 8: te = (2 + 20 + 8) ÷ 6 = 5, σ = 1. Another: a = 4, m = 6, b = 14: te = (4 + 24 + 14) ÷ 6 = 7, σ = 10 ÷ 6 = 1.67. Project variance is the sum of the variances along the critical path.",
+      "A Gantt chart shows activities as bars along a time axis, helping to track progress, but shows dependencies less clearly than a network diagram. Crashing shortens the project by adding resources to critical activities at the lowest extra cost.",
+      "**Quick recap**",
+      "**te = (a + 4m + b) ÷ 6.**",
+      "**σ = (b − a) ÷ 6.**",
+      "**Gantt charts** show activities as bars against time.",
+      "**Exam trap:** Critical path activities have zero float. The critical path is the longest path, not the shortest."
+     ],
+     "keyPoints": [
+      "Project variance = sum of variances on the critical path.",
+      "PERT is used when durations are uncertain."
+     ],
+     "exercises": [
+      {
+       "prompt": "a = 2, m = 5, b = 8. Expected time is",
+       "options": [
+        "5",
+        "4",
+        "6",
+        "7"
+       ],
+       "correctIndex": 0,
+       "explanation": "(2 + 20 + 8) ÷ 6."
+      },
+      {
+       "prompt": "a = 4, m = 6, b = 14. Expected time is",
+       "options": [
+        "6",
+        "8",
+        "9",
+        "7"
+       ],
+       "correctIndex": 3,
+       "explanation": "(4 + 24 + 14) ÷ 6."
+      },
+      {
+       "prompt": "a = 4, m = 6, b = 14. The standard deviation is about",
+       "options": [
+        "10",
+        "6",
+        "1.67",
+        "0.67"
+       ],
+       "correctIndex": 2,
+       "explanation": "10 ÷ 6."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "PERT: te = (a + 4m + b) ÷ 6;  σ = (b − a) ÷ 6;  Float = LS − ES"
+  },
+  {
+   "id": "income",
+   "intro": "This topic covers how project appraisal accounts for who gains and who loses, including the Lorenz curve, the Gini coefficient, poverty measures and distributional weights.",
+   "sections": [
+    {
+     "id": "inc1",
+     "title": "Equity and poverty in appraisal",
+     "body": [
+      "**In simple words:** Projects change who gets money. A project that mainly helps the poor may be worth more to society than one of equal cost that helps the rich, so we can give different weights to different groups.",
+      "Efficiency asks whether total benefits exceed total costs. Equity asks who receives the benefits and who bears the costs. A project that raises national income but benefits only the rich may be less desirable than one that helps the poor. Appraisal therefore considers income distribution.",
+      "The Lorenz curve plots the cumulative share of income against the cumulative share of population, from the poorest. The straight 45° line is perfect equality. The further the curve bows below it, the more unequal the distribution. The Gini coefficient measures the area between the line of equality and the Lorenz curve as a share of the area under the line: 0 means perfect equality and 1 means perfect inequality.",
+      "Poverty: the poverty line is the income needed to meet basic needs. The headcount ratio is the share of the population below it; the poverty gap is how far below the line the poor are on average. Causes in Nigeria include unemployment, low productivity, poor infrastructure and unequal access to education and health.",
+      "Distributional (social) weights give more weight to benefits received by low-income groups. Weighted net benefit = Σ weight × net benefit. Example: the poor (weight 2) gain 100 and the rich (weight 0.5) gain 100: weighted benefit = 200 + 50 = 250, versus an unweighted 200. Savings weights may also value the extra saving and investment that a project creates.",
+      "Tools for reducing poverty through projects: labour-intensive methods, rural and agricultural projects, basic services (water, health, schools) and targeted transfers.",
+      "**Quick recap**",
+      "**Lorenz curve** bowing further = **more inequality.**",
+      "**Gini** 0 = equality; 1 = inequality.",
+      "**Distributional weights** favour the poor.",
+      "**Exam trap:** Growth and distribution are different goals; do not assume that a growing economy automatically reduces poverty."
+     ],
+     "keyPoints": [
+      "Efficiency versus equity is a trade-off in appraisal.",
+      "Headcount ratio = share of the population below the poverty line."
+     ],
+     "exercises": [
+      {
+       "prompt": "A Gini coefficient of 0 means",
+       "options": [
+        "perfect equality",
+        "perfect inequality",
+        "high poverty",
+        "no income"
+       ],
+       "correctIndex": 0,
+       "explanation": "Everyone has the same income."
+      },
+      {
+       "prompt": "Poor (weight 2) gain 100 and rich (weight 0.5) gain 100. The weighted benefit is",
+       "options": [
+        "250",
+        "200",
+        "150",
+        "100"
+       ],
+       "correctIndex": 0,
+       "explanation": "200 + 50."
+      },
+      {
+       "prompt": "The headcount ratio measures",
+       "options": [
+        "average income",
+        "the poverty gap",
+        "inflation",
+        "the share of people below the poverty line"
+       ],
+       "correctIndex": 3,
+       "explanation": "A count of the poor."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "Weighted net benefit = Σ (distributional weight × net benefit of group)"
+  },
+  {
+   "id": "nontraded",
+   "intro": "This topic covers how to value benefits that are not sold in markets, using willingness to pay, consumer surplus and indirect methods.",
+   "sections": [
+    {
+     "id": "non1",
+     "title": "Willingness to pay and consumer surplus",
+     "body": [
+      "**In simple words:** Some outputs, like a clean environment or saved travel time, are not sold in the market, so they have no price. We estimate a value for them, for example by asking how much people would pay.",
+      "Some project outputs (roads, health, clean water, recreation, time saved) have no market price. Their benefit is valued by what people would be willing to pay (WTP) for them. Total benefit to consumers is the area under the demand curve up to the quantity consumed: price paid plus consumer surplus.",
+      "Consumer surplus is the difference between WTP and the price actually paid. Example: demand P = 100 − Q; price 40 gives Q = 60. Consumer surplus = ½ × base × height = ½ × 60 × (100 − 40) = ½ × 60 × 60 = 1,800. Total WTP = 1,800 + 40 × 60 = 4,200.",
+      "Methods for valuing non-traded outputs: (1) Market-based proxies: value at the price of a similar traded good. (2) Cost savings: e.g. a road saves vehicle operating costs and travel time. (3) Revealed preference: hedonic pricing (property price differences reflect noise, clean air or access) and the travel cost method (travel cost shows the value of a recreation site). (4) Stated preference: contingent valuation (surveying people on what they would pay) and choice experiments. (5) Avoided costs or damages (health savings from clean water).",
+      "Value of time: travel time saved is valued using wage rates (often a fraction of the wage for non-work trips). Value of life or health: human capital (lost earnings), or WTP for small risk reductions.",
+      "Problems: survey bias, free-riding, the difficulty of valuing intangible benefits, and double counting.",
+      "**Quick recap**",
+      "**Benefit = WTP** = area under the demand curve.",
+      "**Consumer surplus = WTP − price paid.**",
+      "**Methods:** proxies, cost savings, hedonic, travel cost, contingent valuation.",
+      "**Exam trap:** State the method used and the reason. A made-up number with no method earns no marks."
+     ],
+     "keyPoints": [
+      "Time saved is valued with wage rates.",
+      "Avoid double counting."
+     ],
+     "exercises": [
+      {
+       "prompt": "Demand P = 100 − Q and price 40. Q is",
+       "options": [
+        "40",
+        "60",
+        "100",
+        "140"
+       ],
+       "correctIndex": 1,
+       "explanation": "100 − 40."
+      },
+      {
+       "prompt": "The consumer surplus in that case is",
+       "options": [
+        "2,400",
+        "1,800",
+        "3,600",
+        "900"
+       ],
+       "correctIndex": 1,
+       "explanation": "½ × 60 × 60."
+      },
+      {
+       "prompt": "Asking people in a survey what they would pay for a park is",
+       "options": [
+        "contingent valuation",
+        "hedonic pricing",
+        "the travel cost method",
+        "payback"
+       ],
+       "correctIndex": 0,
+       "explanation": "A stated preference method."
+      }
+     ],
+     "figure": {
+      "file": "ams201-nontraded.png",
+      "alt": "The shadow wage reflects the true opportunity cost of labour, not the market wage.",
+      "caption": "The shadow wage reflects the true opportunity cost of labour, not the market wage."
+     }
+    }
+   ],
+   "keyFormula": "Benefit = willingness to pay;  consumer surplus = willingness to pay − price paid"
+  },
+  {
+   "id": "domestic",
+   "intro": "This topic covers shadow prices, the shadow exchange rate, the shadow wage rate and conversion factors used to value project inputs and outputs at their true social value.",
+   "sections": [
+    {
+     "id": "dom1",
+     "title": "Shadow prices, SER and SCF",
+     "body": [
+      "**In simple words:** Market prices can be distorted by taxes, subsidies and monopoly. A shadow price is the price that shows the real cost to the economy, such as a lower wage for labour when many people are unemployed.",
+      "Market prices may not reflect social value because of taxes, subsidies, controls, monopolies and exchange-rate distortions. Shadow prices (accounting prices) are estimates of the true social opportunity cost or value of a good or factor. Projects are appraised at shadow prices.",
+      "Shadow exchange rate (SER): the value of foreign exchange to the economy, usually higher than the official exchange rate (OER) when the currency is overvalued or trade is restricted. SER = OER × SERF, where SERF is the shadow exchange rate factor (premium on foreign exchange). Example: OER = ₦400/$ and SERF = 1.25 give SER = ₦500/$.",
+      "Standard conversion factor (SCF) = OER ÷ SER. With OER 400 and SER 500, SCF = 0.80. Domestic (non-traded) costs in naira are multiplied by the SCF to convert to border (foreign-exchange) values. A ₦1,000 non-traded cost at a 0.8 conversion factor has a shadow value of ₦800.",
+      "Shadow wage rate (SWR): the opportunity cost of labour. Where there is unemployment, the SWR is below the market wage (the social cost of hiring a worker is low because the person would otherwise produce little). SWR = market wage × labour conversion factor. Example: wage ₦50,000 and conversion factor 0.6 give SWR = ₦30,000. Skilled labour in short supply has an SWR close to or above the market wage.",
+      "Shadow interest rate (social discount rate): reflects the social opportunity cost of capital and the social time preference.",
+      "Procedure: identify distorted prices, estimate conversion factors, adjust project inputs and outputs, then compute social NPV.",
+      "**Quick recap**",
+      "**Shadow price** = true social value.",
+      "**SER = OER × SERF.**",
+      "**SCF = OER ÷ SER**; it is usually below 1.",
+      "**Exam trap:** A shadow price replaces a market price. It is not added to it."
+     ],
+     "keyPoints": [
+      "Shadow wage rate is below the market wage when there is unemployment.",
+      "Convert non-traded costs by multiplying by SCF."
+     ],
+     "exercises": [
+      {
+       "prompt": "OER = ₦400 and SERF = 1.25. The SER is",
+       "options": [
+        "₦320",
+        "₦400",
+        "₦500",
+        "₦525"
+       ],
+       "correctIndex": 2,
+       "explanation": "400 × 1.25."
+      },
+      {
+       "prompt": "OER 400 and SER 500 give an SCF of",
+       "options": [
+        "1.25",
+        "0.50",
+        "0.80",
+        "1.00"
+       ],
+       "correctIndex": 2,
+       "explanation": "400 ÷ 500."
+      },
+      {
+       "prompt": "Wage ₦50,000 and labour conversion factor 0.6 give a shadow wage of",
+       "options": [
+        "₦83,333",
+        "₦30,000",
+        "₦50,000",
+        "₦20,000"
+       ],
+       "correctIndex": 1,
+       "explanation": "50,000 × 0.6."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "SER = OER × SERF;  SCF = OER ÷ SER;  shadow wage = wage × conversion factor"
+  },
+  {
+   "id": "world",
+   "intro": "This topic covers border (world) prices, CIF and FOB, import and export parity pricing and the standard conversion factor formula used in the UNIDO and Little-Mirrlees approaches.",
+   "sections": [
+    {
+     "id": "wor1",
+     "title": "Border prices and conversion",
+     "body": [
+      "**In simple words:** For goods traded across borders, the world price is the true value to the country. We use border prices (import or export prices at the border) instead of local prices.",
+      "The world price (border price) approach values traded goods at the prices at which they can be bought or sold in the world market, converted at the shadow exchange rate. The reason: a traded good's true social cost or benefit to the economy is the foreign exchange gained or lost.",
+      "CIF (cost, insurance and freight) is the import price at the border or port, including insurance and shipping. FOB (free on board) is the export price at the border before international freight. Importable goods are valued at CIF; exportable goods at FOB. Domestic transport, handling and distribution costs are then added or subtracted to get the value at the project site (import parity and export parity prices).",
+      "Example: a machine has a CIF price of $1,000 and the SER is ₦500/$. Its border value is ₦500,000. If the official rate is ₦400 the market value would be ₦400,000, so the shadow price is higher by ₦100,000.",
+      "Standard conversion factor (another formula): SCF = (M + X) ÷ (M + Tm + X − Tx), where M is the value of imports, X the value of exports, Tm import taxes and Tx export taxes (subsidies). Example: M = 800, X = 700, Tm = 100, Tx = 0: SCF = 1,500 ÷ 1,600 = 0.9375. An SCF below 1 means trade taxes raise domestic prices above border prices.",
+      "Non-traded goods: their value is decomposed into traded and non-traded components, or valued by a conversion factor. Goods that could be traded are called tradable goods and are valued at border prices even if the project uses local sources.",
+      "Steps: classify inputs and outputs (tradable or non-traded), value tradables at border prices, apply conversion factors to non-tradables, and compute the social NPV in border prices.",
+      "**Quick recap**",
+      "**Imports: CIF. Exports: FOB.**",
+      "**Border value = $ price × SER.**",
+      "**SCF = (M + X) ÷ (M + Tm + X − Tx).**",
+      "**Exam trap:** Use CIF for imports and FOB for exports, and convert at the correct exchange rate."
+     ],
+     "keyPoints": [
+      "Import parity adds domestic transport and handling.",
+      "Tradable goods are valued at border prices."
+     ],
+     "exercises": [
+      {
+       "prompt": "CIF price $1,000 and SER ₦500/$. Border value is",
+       "options": [
+        "₦400,000",
+        "₦1,500",
+        "₦50,000",
+        "₦500,000"
+       ],
+       "correctIndex": 3,
+       "explanation": "1,000 × 500."
+      },
+      {
+       "prompt": "M = 800, X = 700, Tm = 100, Tx = 0. The SCF is",
+       "options": [
+        "1.0667",
+        "0.80",
+        "1.25",
+        "0.9375"
+       ],
+       "correctIndex": 3,
+       "explanation": "1,500 ÷ 1,600."
+      },
+      {
+       "prompt": "Exported goods are valued at",
+       "options": [
+        "CIF",
+        "retail price",
+        "FOB",
+        "cost only"
+       ],
+       "correctIndex": 2,
+       "explanation": "The border price before international freight."
+      }
+     ]
+    }
+   ],
+   "keyFormula": "SCF = (M + X) ÷ (M + Tm + X − Tx);  imports valued at CIF, exports at FOB"
+  }
+ ]
+}
