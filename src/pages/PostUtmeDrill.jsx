@@ -1,3 +1,4 @@
+import { SolutionBox, answerLine } from '../components/QA.jsx'
 import React, { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { getCourse } from '../data/courseData.js'
@@ -167,9 +168,7 @@ export default function PostUtmeDrill() {
         </div>
         {picked !== null && (
           <>
-            <div className="feedback-in mt-5 bg-paper-2 rounded-lg px-4 py-3.5 text-[14px] text-graphite/80 leading-relaxed" data-testid="drill-explanation">
-              <strong className="text-graphite">{picked === q.correctIndex ? 'Correct. ' : 'Not quite. '}</strong>{q.explanation}
-            </div>
+            <SolutionBox ok={picked === q.correctIndex} answer={answerLine(q.options, q.correctIndex)} explanation={q.explanation} testId="drill-explanation" />
             <button onClick={next} data-testid="drill-next" className="press mt-4 w-full bg-cobalt text-white py-3.5 rounded-xl font-bold text-sm">{i + 1 < questions.length ? 'Next question' : 'See my results'}</button>
           </>
         )}

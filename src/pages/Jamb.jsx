@@ -4,6 +4,7 @@ import { useAuth } from '../context/AuthContext.jsx'
 import { getCourse } from '../data/courseData.js'
 import { JAMB_SUBJECTS, subjectLook } from '../data/jambSubjects.js'
 import JambCountdown from '../components/JambCountdown.jsx'
+import CompeteCard from '../components/CompeteCard.jsx'
 import { saveTrack } from '../lib/track.js'
 import { useReport } from './PostUtmeProgress.jsx'
 import { nextFocus } from '../lib/postUtmeProgress.js'
@@ -42,18 +43,19 @@ export default function Jamb() {
       </div>
 
       <JambCountdown />
+      <CompeteCard />
 
       <div className="text-[12px] font-bold uppercase tracking-wider text-graphite/45 mb-3">Jump into</div>
-      <Link to="/jamb/cbt" data-testid="jamb-cbt-card" className="press lift block hero-glow rounded-3xl p-5 text-white relative overflow-hidden mb-3">
+      <Link to="/jamb/mocks" data-testid="jamb-cbt-card" className="press lift block hero-glow rounded-3xl p-5 text-white relative overflow-hidden mb-3">
         <div className="flex items-center gap-4 relative">
           <div className="w-16 h-16 rounded-2xl bg-white/20 flex items-center justify-center text-[34px] shrink-0" aria-hidden="true">🧪</div>
-          <div className="min-w-0 flex-1"><div className="font-display text-[24px] font-extrabold leading-tight">CBT Mode</div><div className="text-[14px] text-white/80 leading-snug">Full timed UTME simulation, scored out of 400</div></div>
+          <div className="min-w-0 flex-1"><div className="font-display text-[24px] font-extrabold leading-tight">Mock Exams</div><div className="text-[14px] text-white/80 leading-snug">General UTME mock out of 400, subject mocks and topic mocks</div></div>
           <span className="bg-white text-cobalt font-bold rounded-full px-5 py-2.5 text-sm shrink-0">Start</span>
         </div>
       </Link>
       <div className="grid grid-cols-2 gap-3 mb-3">
         {[
-          { to: '/jamb/past', icon: '📄', bg: 'bg-cobalt-pale', title: 'Past Questions', text: 'Browse by subject, then by year', id: 'past' },
+          { to: '/jamb/past', icon: '📄', bg: 'bg-cobalt-pale', title: 'Past Questions', text: 'By subject, then by year (1983 to 2026)', id: 'past' },
           { to: '#subjects', icon: '📚', bg: 'bg-flame-pale', title: 'Study Mode', text: 'Lessons and practice by topic', id: 'study' },
           { to: '/jamb/progress', icon: '🎯', bg: 'bg-rose-pale', title: 'Weak Areas', text: "Fix what's holding you back", id: 'weak' },
           { to: '/jamb/progress', icon: '📈', bg: 'bg-mint-pale', title: 'My Progress', text: 'See your scores improve', id: 'progress' }

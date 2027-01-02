@@ -1,5 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
+import { useAuth } from '../context/AuthContext.jsx'
+import { isExam } from '../lib/stage.js'
 
 const GROUPS = [
   {
@@ -25,11 +27,13 @@ const GROUPS = [
 ]
 
 export default function Tools() {
+  const { profile } = useAuth()
+  const exam = isExam(profile)
   return (
     <div className="max-w-[860px] mx-auto px-5 sm:px-7 py-8 sm:py-12" data-testid="tools-page">
       <h1 className="font-display text-2xl font-semibold mb-2">Study tools</h1>
       <p className="text-sm text-graphite/65 mb-8">Calculators, references and study helpers, all in one place.</p>
-      {GROUPS.map((g) => (
+      {GROUPS.map((g) => ({ ...g, tools: g.tools.filter((t) => !(exam && (t.id === 'gpa'))) })).map((g) => (
         <section key={g.title} className="mb-9">
           <h2 className="font-display text-base font-semibold mb-3">{g.title}</h2>
           <div className="grid gap-3 sm:grid-cols-2">

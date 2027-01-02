@@ -146,3 +146,34 @@ input, select, textarea { border-radius: 12px; }
 .splash-meter i:nth-child(4) { animation-delay: 0.36s; }
 .splash-meter i:nth-child(5) { animation-delay: 0.48s; }
 html[data-motion="reduced"] .splash-meter i { opacity: 0.8; }
+
+/* ---- Leaderboard, avatars and extra motion ---- */
+@keyframes skeleton { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+html[data-motion="full"] .skeleton { animation: skeleton 1.3s ease-in-out infinite; }
+@keyframes row-in { from { opacity: 0; transform: translateX(-18px); } to { opacity: 1; transform: none; } }
+html[data-motion="full"] .board-row { animation: row-in 0.45s var(--ease-out) backwards; animation-delay: calc(var(--i, 0) * 45ms); }
+@keyframes me-glow { 0%, 100% { box-shadow: 0 0 0 0 rgba(13, 168, 119, 0.0); } 50% { box-shadow: 0 0 0 5px rgba(13, 168, 119, 0.22); } }
+html[data-motion="full"] .board-row.me { animation: row-in 0.45s var(--ease-out) backwards, me-glow 2.2s ease-in-out 0.6s infinite; animation-delay: calc(var(--i, 0) * 45ms), 0.6s; }
+@keyframes avatar-pop { 0% { transform: scale(0.6) rotate(-8deg); } 60% { transform: scale(1.1) rotate(3deg); } 100% { transform: scale(1) rotate(0); } }
+html[data-motion="full"] .avatar-pop { animation: avatar-pop 0.5s var(--ease-out) both; }
+html[data-motion="full"] .avatar-tile:hover svg { transform: translateY(-3px) scale(1.06); }
+.avatar-tile svg { transition: transform 0.25s var(--ease-out); }
+@keyframes compete-in { from { opacity: 0; transform: translateY(14px) scale(0.98); } to { opacity: 1; transform: none; } }
+html[data-motion="full"] .compete-card { animation: compete-in 0.55s var(--ease-out) both; }
+html[data-motion="full"] .compete-card[data-kind="passed"] { animation: compete-in 0.55s var(--ease-out) both, urgent 1.6s ease-in-out 0.7s 3; }
+@keyframes wiggle { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-6deg); } 75% { transform: rotate(6deg); } }
+html[data-motion="full"] .wiggle:hover { animation: wiggle 0.5s ease-in-out; }
+@keyframes banner-float { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-6px) rotate(2deg); } }
+html[data-motion="full"] .banner-float { animation: banner-float 4.2s ease-in-out infinite; }
+@keyframes shine-sweep { from { background-position: -200% 0; } to { background-position: 200% 0; } }
+html[data-motion="full"] .shine-text { background: linear-gradient(100deg, currentColor 40%, #CBF33C 50%, currentColor 60%); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; animation: shine-sweep 3.2s linear infinite; }
+@keyframes tile-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.04); } }
+html[data-motion="full"] .tile-pulse { animation: tile-pulse 2.4s ease-in-out infinite; }
+@keyframes confetti-ring { from { transform: scale(0.6); opacity: 0.9; } to { transform: scale(2.2); opacity: 0; } }
+html[data-motion="full"] .ping-ring::after { content: ''; position: absolute; inset: 0; border-radius: inherit; border: 3px solid currentColor; animation: confetti-ring 1.4s ease-out infinite; }
+html[data-motion="full"] .lift:hover .bounce-on-hover { animation: float 0.9s ease-in-out infinite; }
+html[data-motion="full"] .solution-in { animation: feedback-in 0.4s var(--ease-out) both; }
+@keyframes step-in { from { opacity: 0; transform: translateX(-10px); } to { opacity: 1; transform: none; } }
+html[data-motion="full"] .step-in { animation: step-in 0.4s var(--ease-out) backwards; animation-delay: calc(var(--i, 0) * 90ms + 120ms); }
+@keyframes sheet-up { from { transform: translateY(40px); opacity: 0; } to { transform: none; opacity: 1; } }
+html[data-motion="full"] .sheet-up { animation: sheet-up 0.4s var(--ease-out) both; }

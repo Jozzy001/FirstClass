@@ -149,3 +149,10 @@ Written by the student's own app session (the existing rules already allow this;
 | `levelHistory` | array | One entry per promotion: `{ level, gpa, promotedAt, courses:[{code, score}] }`. |
 
 Rules in `src/lib/campus.js`: a topic is passed at 50% on its topic test; a course exam is passed at 40/100; promotion needs every course that has notes passed.
+
+## Leaderboards (added Jan 2027)
+- `lb_uni`, `lb_exam`: overall board. Doc id = uid. Fields: u (username), a (avatar id), p (tiny photo data URL), xp, wk (week id), wb (XP at week start), wx (XP this week), t.
+- `lbw_uni_<monday>`, `lbw_exam_<monday>`: one collection per week. Fields: u, a, p, x (XP this week), t.
+- Anyone signed in can read; a student can write only their own doc. XP is reported by the app, so it is not tamper-proof.
+- `users/{uid}` gains `avatar` (avatar id) and `photo` (96x96 JPEG data URL).
+- Re-publish `firestore.rules` after this update.

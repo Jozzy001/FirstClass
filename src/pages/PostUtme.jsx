@@ -6,6 +6,7 @@ import { POSTUTME_SUBJECTS, POSTUTME_FACULTIES, subjectLook } from '../data/jamb
 import { saveTrack } from '../lib/track.js'
 import { doc, setDoc } from 'firebase/firestore'
 import { db } from '../lib/firebase.js'
+import CompeteCard from '../components/CompeteCard.jsx'
 import UniversityField from '../components/UniversityField.jsx'
 import { useReport } from './PostUtmeProgress.jsx'
 import { nextFocus } from '../lib/postUtmeProgress.js'
@@ -100,12 +101,13 @@ export default function PostUtme() {
         )}
       </div>
 
+      <CompeteCard />
       <div className="text-[12px] font-bold uppercase tracking-wider text-graphite/45 mb-3">Jump into</div>
       <div className="space-y-3 mb-3">
-        <Link to="/postutme/cbt" data-testid="pu-cbt-card" className="press lift block hero-glow rounded-3xl p-5 text-white relative overflow-hidden">
+        <Link to="/postutme/mocks" data-testid="pu-cbt-card" className="press lift block hero-glow rounded-3xl p-5 text-white relative overflow-hidden">
           <div className="flex items-center gap-4 relative">
             <div className="w-16 h-16 rounded-2xl bg-white/20 flex items-center justify-center text-[34px] shrink-0" aria-hidden="true">🧪</div>
-            <div className="min-w-0 flex-1"><div className="font-display text-[24px] font-extrabold leading-tight">CBT Mode</div><div className="text-[14px] text-white/80 leading-snug">Full timed exam simulation</div></div>
+            <div className="min-w-0 flex-1"><div className="font-display text-[24px] font-extrabold leading-tight">Mock Exams</div><div className="text-[14px] text-white/80 leading-snug">Full timed exam simulation</div></div>
             <span className="bg-white text-cobalt font-bold rounded-full px-5 py-2.5 text-sm shrink-0">Start</span>
           </div>
         </Link>

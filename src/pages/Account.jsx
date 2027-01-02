@@ -1,3 +1,4 @@
+import AvatarPicker from '../components/AvatarPicker.jsx'
 import DepartmentNote from '../components/DepartmentNote.jsx'
 import { matchEngineeringDepartment } from '../data/engineeringDepartments.js'
 import { CgpaCard } from '../components/CampusCards.jsx'
@@ -161,6 +162,19 @@ export default function Account() {
           <> · <Link to="/unlock" className="text-cobalt font-medium" data-testid="account-unlock">{isPaidProfile(profile) ? 'Add time' : 'Unlock everything'}</Link></>
         )}
       </p>
+
+      <section className="bg-white border border-line rounded-2xl p-6 mb-5" data-testid="picture-card">
+        <h2 className="font-display text-lg font-semibold mb-3">Your picture</h2>
+        <AvatarPicker />
+      </section>
+
+      <section className="bg-white border border-line rounded-2xl p-6 mb-5" data-testid="track-card">
+        <h2 className="font-display text-lg font-semibold mb-1">What you are studying for</h2>
+        <p className="text-sm text-graphite/65 mb-3">
+          Right now: <strong>{profile?.track === 'jamb' ? 'JAMB (UTME)' : profile?.track === 'postutme' ? 'Post-UTME' : 'University'}</strong>. You only see the tools for what you picked. Moving on to the next stage? Change it here and your picture, XP and badges come with you.
+        </p>
+        <Link to="/pick-track" className="press inline-block border-2 border-cobalt/30 text-cobalt-deep bg-cobalt-pale font-bold rounded-full px-5 py-2.5 text-sm" data-testid="change-track">Change it</Link>
+      </section>
 
       <LateReferral />
 

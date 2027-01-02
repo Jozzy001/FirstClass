@@ -1,3 +1,4 @@
+import CompeteCard from '../components/CompeteCard.jsx'
 import ExamCountdown from '../components/ExamCountdown.jsx'
 import { CgpaReminder, StudyPlanCard, PromotionCard, ToolsCard } from '../components/CampusCards.jsx'
 import InstallCard from '../components/InstallCard.jsx'
@@ -334,11 +335,7 @@ export default function Dashboard() {
         </div>
       </section>
 
-      <Link to="/jamb" className="press lift mb-5 flex items-center gap-4 hero-glow text-white rounded-2xl p-4 sm:p-5 shadow-pop relative overflow-hidden" data-testid="jamb-entry">
-        <span className="w-12 h-12 rounded-2xl bg-zest text-night flex items-center justify-center text-[24px] flex-shrink-0" aria-hidden="true">🎯</span>
-        <span className="flex-1 text-[14px] leading-snug"><span className="block font-display font-extrabold text-[17px]">JAMB and Post-UTME</span>Countdown to UTME 2027, past questions and timed mocks in all 11 subjects.</span>
-        <span className="chip bg-white text-night font-extrabold">Open</span>
-      </Link>
+      <CompeteCard />
       {/* Set-up nudges and extras, after the main study actions */}
       <CgpaReminder />
       <DepartmentPrompt profile={profile} />

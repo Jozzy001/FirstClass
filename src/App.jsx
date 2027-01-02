@@ -26,6 +26,10 @@ import GpaPlanner from './pages/GpaPlanner.jsx'
 import Timetable from './pages/Timetable.jsx'
 import Challenge from './pages/Challenge.jsx'
 import { effectiveLevel } from './lib/campus.js'
+import { homeFor, isExam } from './lib/stage.js'
+import Leaderboard from './pages/Leaderboard.jsx'
+import MockHub from './pages/MockHub.jsx'
+import PicturePrompt from './components/PicturePrompt.jsx'
 import { programmesFor } from './data/programmes.js'
 import CourseTopics from './pages/CourseTopics.jsx'
 import Reader from './pages/Reader.jsx'
@@ -64,6 +68,17 @@ function RequireAuth({ children }) {
   const { user } = useAuth()
   const location = useLocation()
   if (!user) return <Navigate to="/login" replace state={{ from: location.pathname }} />
+  return children
+}
+
+// JAMB and Post-UTME candidates see the exam side only; university students see their courses only.
+//   group="exam"  -> only for exam candidates;   group="uni" -> only for university students.
+function OnlyFor({ group, children }) {
+  const { profile } = useAuth()
+  if (profile === undefined) return <Splash />
+  const exam = isExam(profile)
+  if (group === 'exam' && !exam) return <Navigate to="/" replace />
+  if (group === 'uni' && exam) return <Navigate to={homeFor(profile)} replace />
   return children
 }
 
@@ -106,8 +121,8 @@ function Root() {
     )
   }
   if (profile === undefined) return <Splash />
-  if (profile?.track === 'jamb' && !profile?.faculty) return <Navigate to="/jamb" replace />
-  if (profile?.track === 'postutme' && !profile?.faculty) return <Navigate to="/postutme" replace />
+  if (profile?.track === 'jamb') return <Navigate to="/jamb" replace />
+  if (profile?.track === 'postutme') return <Navigate to="/postutme" replace />
   if (!profile?.faculty) return <Navigate to={profile?.level ? '/pick-faculty' : '/pick-level'} replace />
   if (!profile.courses?.length) {
     // Only 100 level has courses so far; higher levels wait on a short notice page.
@@ -127,6 +142,7 @@ export default function App() {
     <>
     <AppHeader />
     <UpdatePrompt />
+    <PicturePrompt />
     <PasswordBanner />
     <PreviewBanner />
     <div key={location.pathname} className="page-in">
@@ -135,9 +151,9 @@ export default function App() {
       <Route path="/login" element={<Login />} />
       <Route path="/signup" element={<SignUp />} />
       <Route path="/pick-track" element={<RequireAuth><PickTrack /></RequireAuth>} />
-      <Route path="/pick-level" element={<RequireAuth><PickLevel /></RequireAuth>} />
-      <Route path="/pick-pace" element={<RequireAuth><PickPace /></RequireAuth>} />
-      <Route path="/level-soon" element={<RequireAuth><LevelSoon /></RequireAuth>} />
+      <Route path="/pick-level" element={<RequireAuth><OnlyFor group="uni"><PickLevel /></OnlyFor></RequireAuth>} />
+      <Route path="/pick-pace" element={<RequireAuth><OnlyFor group="uni"><PickPace /></OnlyFor></RequireAuth>} />
+      <Route path="/level-soon" element={<RequireAuth><OnlyFor group="uni"><LevelSoon /></OnlyFor></RequireAuth>} />
       <Route path="/tools" element={<RequireAuth><Tools /></RequireAuth>} />
       <Route path="/tools/calculator" element={<RequireAuth><Calculator /></RequireAuth>} />
       <Route path="/tools/converter" element={<RequireAuth><Converter /></RequireAuth>} />
@@ -145,36 +161,39 @@ export default function App() {
       <Route path="/tools/periodic-table" element={<RequireAuth><PeriodicTable /></RequireAuth>} />
       <Route path="/tools/constants" element={<RequireAuth><Constants /></RequireAuth>} />
       <Route path="/tools/flashcards" element={<RequireAuth><Flashcards /></RequireAuth>} />
-      <Route path="/tools/gpa" element={<RequireAuth><GpaPlanner /></RequireAuth>} />
+      <Route path="/tools/gpa" element={<RequireAuth><OnlyFor group="uni"><GpaPlanner /></OnlyFor></RequireAuth>} />
       <Route path="/tools/timetable" element={<RequireAuth><Timetable /></RequireAuth>} />
       {/* open to everyone, so a friend can play straight from a link before signing up */}
       <Route path="/challenge" element={<Challenge />} />
       <Route path="/challenge/:code/:seed?" element={<Challenge />} />
-      <Route path="/promotion" element={<RequireAuth><Promotion /></RequireAuth>} />
-      <Route path="/pick-faculty" element={<RequireAuth><PickFaculty /></RequireAuth>} />
-      <Route path="/pick-department" element={<RequireAuth><PickDepartment /></RequireAuth>} />
-      <Route path="/pick-programme" element={<RequireAuth><PickProgramme /></RequireAuth>} />
-      <Route path="/add-courses" element={<RequireAuth><AddCourses /></RequireAuth>} />
-      <Route path="/jamb" element={<RequireAuth><Jamb /></RequireAuth>} />
-      <Route path="/postutme" element={<RequireAuth><PostUtme /></RequireAuth>} />
-      <Route path="/postutme/cbt" element={<RequireAuth><CbtMode track="postutme" /></RequireAuth>} />
-      <Route path="/postutme/fresh" element={<RequireAuth><PostUtmeFresh /></RequireAuth>} />
-      <Route path="/postutme/progress" element={<RequireAuth><PostUtmeProgress /></RequireAuth>} />
-      <Route path="/postutme/drill/:code/:topicId" element={<RequireAuth><PostUtmeDrill /></RequireAuth>} />
-      <Route path="/jamb/cbt" element={<RequireAuth><CbtMode track="jamb" /></RequireAuth>} />
-      <Route path="/jamb/progress" element={<RequireAuth><PostUtmeProgress track="jamb" /></RequireAuth>} />
-      <Route path="/jamb/past" element={<RequireAuth><JambPast /></RequireAuth>} />
-      <Route path="/jamb/past/:code" element={<RequireAuth><JambPast /></RequireAuth>} />
-      <Route path="/jamb/past/:code/:year" element={<RequireAuth><JambPastYear /></RequireAuth>} />
-      <Route path="/jamb/subject/:code" element={<RequireAuth><JambSubject /></RequireAuth>} />
-      <Route path="/jamb/mock" element={<RequireAuth><JambMock /></RequireAuth>} />
+      <Route path="/promotion" element={<RequireAuth><OnlyFor group="uni"><Promotion /></OnlyFor></RequireAuth>} />
+      <Route path="/pick-faculty" element={<RequireAuth><OnlyFor group="uni"><PickFaculty /></OnlyFor></RequireAuth>} />
+      <Route path="/pick-department" element={<RequireAuth><OnlyFor group="uni"><PickDepartment /></OnlyFor></RequireAuth>} />
+      <Route path="/pick-programme" element={<RequireAuth><OnlyFor group="uni"><PickProgramme /></OnlyFor></RequireAuth>} />
+      <Route path="/add-courses" element={<RequireAuth><OnlyFor group="uni"><AddCourses /></OnlyFor></RequireAuth>} />
+      <Route path="/leaderboard" element={<RequireAuth><Leaderboard /></RequireAuth>} />
+      <Route path="/jamb/mocks" element={<RequireAuth><OnlyFor group="exam"><MockHub track="jamb" /></OnlyFor></RequireAuth>} />
+      <Route path="/postutme/mocks" element={<RequireAuth><OnlyFor group="exam"><MockHub track="postutme" /></OnlyFor></RequireAuth>} />
+      <Route path="/jamb" element={<RequireAuth><OnlyFor group="exam"><Jamb /></OnlyFor></RequireAuth>} />
+      <Route path="/postutme" element={<RequireAuth><OnlyFor group="exam"><PostUtme /></OnlyFor></RequireAuth>} />
+      <Route path="/postutme/cbt" element={<RequireAuth><OnlyFor group="exam"><CbtMode track="postutme" /></OnlyFor></RequireAuth>} />
+      <Route path="/postutme/fresh" element={<RequireAuth><OnlyFor group="exam"><PostUtmeFresh /></OnlyFor></RequireAuth>} />
+      <Route path="/postutme/progress" element={<RequireAuth><OnlyFor group="exam"><PostUtmeProgress /></OnlyFor></RequireAuth>} />
+      <Route path="/postutme/drill/:code/:topicId" element={<RequireAuth><OnlyFor group="exam"><PostUtmeDrill /></OnlyFor></RequireAuth>} />
+      <Route path="/jamb/cbt" element={<RequireAuth><OnlyFor group="exam"><CbtMode track="jamb" /></OnlyFor></RequireAuth>} />
+      <Route path="/jamb/progress" element={<RequireAuth><OnlyFor group="exam"><PostUtmeProgress track="jamb" /></OnlyFor></RequireAuth>} />
+      <Route path="/jamb/past" element={<RequireAuth><OnlyFor group="exam"><JambPast /></OnlyFor></RequireAuth>} />
+      <Route path="/jamb/past/:code" element={<RequireAuth><OnlyFor group="exam"><JambPast /></OnlyFor></RequireAuth>} />
+      <Route path="/jamb/past/:code/:year" element={<RequireAuth><OnlyFor group="exam"><JambPastYear /></OnlyFor></RequireAuth>} />
+      <Route path="/jamb/subject/:code" element={<RequireAuth><OnlyFor group="exam"><JambSubject /></OnlyFor></RequireAuth>} />
+      <Route path="/jamb/mock" element={<RequireAuth><OnlyFor group="exam"><JambMock /></OnlyFor></RequireAuth>} />
       <Route path="/course/:code" element={<RequireAuth><CourseTopics /></RequireAuth>} />
       <Route path="/course/:code/read/:topicId" element={<RequireAuth><TopicGate><Reader /></TopicGate></RequireAuth>} />
       <Route path="/course/:code/practice/:topicId" element={<RequireAuth><TopicGate><Practice /></TopicGate></RequireAuth>} />
       <Route path="/course/:code/test" element={<RequireAuth><ExamGate><TestGate><Test /></TestGate></ExamGate></RequireAuth>} />
       <Route path="/unlock" element={<RequireAuth><Unlock /></RequireAuth>} />
       <Route path="/payment/done" element={<RequireAuth><PaymentDone /></RequireAuth>} />
-      <Route path="/results" element={<RequireAuth><Results /></RequireAuth>} />
+      <Route path="/results" element={<RequireAuth><OnlyFor group="uni"><Results /></OnlyFor></RequireAuth>} />
       <Route path="/daily" element={<RequireAuth><DailyChallenge /></RequireAuth>} />
       <Route path="/achievements" element={<RequireAuth><Achievements /></RequireAuth>} />
       <Route path="/account" element={<RequireAuth><Account /></RequireAuth>} />

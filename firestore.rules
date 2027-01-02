@@ -16,9 +16,11 @@ service cloud.firestore {
     match /users/{uid} {
       allow read: if request.auth != null && (request.auth.uid == uid || isAdmin());
       allow create: if request.auth != null && request.auth.uid == uid
-        && !request.resource.data.keys().hasAny(['plan', 'planUntil', 'planSetAt', 'disabled', 'referredBy', 'referralCode', 'referredAt']);
+        && !request.resource.data.keys().hasAny(['plan', 'planUntil', 'planSetAt', 'disabled', 'referredBy', 'referralCode', 'referredAt'])
+        && (request.resource.data.get('avatar', null) != 'crown' || isAdmin());
       allow update: if request.auth != null && request.auth.uid == uid
-        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['plan', 'planUntil', 'planSetAt', 'disabled', 'referredBy', 'referralCode', 'referredAt']);
+        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['plan', 'planUntil', 'planSetAt', 'disabled', 'referredBy', 'referralCode', 'referredAt'])
+        && (request.resource.data.get('avatar', null) != 'crown' || isAdmin());
       allow delete: if false;
     }
 
@@ -82,6 +84,28 @@ service cloud.firestore {
     match /adminLog/{id} {
       allow read: if isAdmin();
       allow write: if false;
+    }
+
+    // Leaderboards. Anyone signed in can read them; each student can write ONLY their own row.
+    // Names are "lb_uni" / "lb_exam" (overall) and "lbw_uni_2027-01-04" / "lbw_exam_2027-01-04" (one per week).
+    function isBoard(name) {
+      return name.matches('lb_(uni|exam)') || name.matches('lbw_(uni|exam)_[0-9]{4}-[0-9]{2}-[0-9]{2}');
+    }
+    function validBoard(d) {
+      return d.keys().hasOnly(['u', 'a', 'p', 'x', 'xp', 'wk', 'wb', 'wx', 't'])
+        && d.u is string && d.u.size() > 0 && d.u.size() <= 40
+        && (!('a' in d) || d.a == null || (d.a is string && d.a.size() <= 40))
+        && (!('p' in d) || d.p == null || (d.p is string && d.p.size() <= 12000))
+        && (!('xp' in d) || (d.xp is int && d.xp >= 0 && d.xp <= 10000000))
+        && (!('x' in d) || (d.x is int && d.x >= 0 && d.x <= 10000000))
+        && (!('wx' in d) || (d.wx is int && d.wx >= 0 && d.wx <= 10000000))
+        && (!('wb' in d) || (d.wb is int && d.wb >= 0 && d.wb <= 10000000));
+    }
+    match /{board}/{uid} {
+      allow read: if request.auth != null && isBoard(board);
+      allow create, update: if request.auth != null && request.auth.uid == uid && isBoard(board) && validBoard(request.resource.data)
+        && (request.resource.data.get('a', null) != 'crown' || isAdmin());
+      allow delete: if false;
     }
   }
 }

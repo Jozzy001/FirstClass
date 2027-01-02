@@ -1,3 +1,4 @@
+import { SolutionBox, answerLine } from '../components/QA.jsx'
 import React, { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext.jsx'
@@ -150,10 +151,7 @@ export default function DailyChallenge() {
           })}
         </div>
         {selected !== null && (
-          <div className="feedback-in mt-5 bg-paper-2 rounded-lg px-5 py-4 text-[13.5px] text-graphite/70">
-            <strong className="text-graphite">{selected === q.correctIndex ? 'Correct. ' : 'Not quite. '}</strong>
-            {q.explanation}
-          </div>
+          <SolutionBox ok={selected === q.correctIndex} answer={answerLine(q.options, q.correctIndex)} explanation={q.explanation} />
         )}
         {selected !== null && (
           <button onClick={next} className="press mt-5 w-full bg-flame text-white py-3.5 rounded font-medium text-sm">

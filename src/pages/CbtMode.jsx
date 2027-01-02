@@ -1,8 +1,8 @@
 import React, { useEffect, useRef, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { getCourse, loadCourseQuestions } from '../data/courseData.js'
 import { POSTUTME_SUBJECTS, POSTUTME_FACULTIES, JAMB_SUBJECTS, subjectLook } from '../data/jambSubjects.js'
-import { buildMock, scoreUtme, bandFor, mockMinutes } from '../lib/jambMock.js'
+import { buildMock, buildGenericMock, scoreUtme, bandFor, mockMinutes } from '../lib/jambMock.js'
 import { saveDraft, loadDraft, clearDraft, recordTopicPractice, recordCbt, getCbtHistory } from '../lib/store.js'
 import { useCountUp } from '../lib/useMotion.js'
 import { QuestionImage, QuestionPassage, OptionBody } from '../components/QuestionMedia.jsx'
@@ -16,12 +16,14 @@ function clock(ms) {
   const s = Math.max(0, Math.ceil(ms / 1000)); const h = Math.floor(s / 3600); const m = Math.floor((s % 3600) / 60)
   return `${h ? h + ':' : ''}${String(m).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`
 }
-function availableFor(code) { const c = getCourse(code); return c ? c.topics.reduce((n, t) => n + t.questionCount, 0) : 0 }
+function availableFor(code, ids) { const c = getCourse(code); return c ? c.topics.filter((t) => !ids || ids.includes(t.id)).reduce((n, t) => n + t.questionCount, 0) : 0 }
+const SUBJECT_TIMES = [[20, '20 mins'], [30, '30 mins'], [45, '45 mins'], [60, '1 hour']]
+const TOPIC_TIMES = [[10, '10 mins'], [15, '15 mins'], [20, '20 mins'], [30, '30 mins']]
 
 // Everything that differs between the two exams lives here.
 const CONFIG = {
   postutme: {
-    draft: 'PU-CBT', subjects: POSTUTME_SUBJECTS, compulsory: [], home: '/postutme', progress: '/postutme/progress', max: () => 50,
+    draft: 'PU-CBT', subjects: POSTUTME_SUBJECTS, compulsory: [], standard: [], home: '/postutme', progress: '/postutme/progress', max: () => 100,
     defaultCount: (code) => (code === 'PENG' ? 50 : 40),
     start() {
       let id = ''
@@ -29,14 +31,14 @@ const CONFIG = {
       const f = POSTUTME_FACULTIES.find((x) => x.id === id)
       return f ? f.subjects.filter((c) => c !== 'PCUR').slice(0, 4) : ['PENG']
     },
-    tip: 'Pick the subjects your school tests. If you are not sure, English plus the three subjects for your course is the usual mix.',
+    tip: 'Standard: English plus the subjects your school tests, about 40 to 50 questions each. It is only a guide. You choose the subjects, how many questions and how much time.',
     title: 'CBT paper'
   },
   jamb: {
-    draft: 'JAMB-CBT', subjects: JAMB_SUBJECTS, compulsory: ['JENG'], home: '/jamb', progress: '/jamb/progress', max: (code) => (code === 'JENG' ? 60 : 50),
+    draft: 'JAMB-CBT', subjects: JAMB_SUBJECTS, compulsory: [], standard: ['JENG'], home: '/jamb', progress: '/jamb/progress', max: () => 100,
     defaultCount: (code) => (code === 'JENG' ? 60 : 40),
     start: () => ['JENG'],
-    tip: 'The UTME is four subjects: Use of English plus three more. Pick your three and the paper is built like the real one. With all four you get a score out of 400.',
+    tip: 'Standard UTME: Use of English (60 questions) plus three subjects (40 each), 180 questions in 2 hours, scored out of 400. It is only a guide. You choose the subjects, how many questions and how much time.',
     title: 'UTME CBT paper'
   }
 }
@@ -44,13 +46,18 @@ const CONFIG = {
 export default function CbtMode({ track = 'postutme' }) {
   const cfg = CONFIG[track]
   const DRAFT = cfg.draft
+  // Mock types: ?mode=general (full paper), ?mode=subject&s=CODE (one subject), ?mode=topic&s=CODE&t=id,id&n=20 (chosen topics)
+  const [params] = useSearchParams()
+  const codeOk = (c) => cfg.subjects.some((x) => x.code === c)
+  const mode = ['general', 'subject', 'topic'].includes(params.get('mode')) && (params.get('mode') === 'general' || codeOk(params.get('s'))) ? params.get('mode') : 'free'
+  const topicIds = mode === 'topic' ? (params.get('t') || '').split(',').filter(Boolean) : null
   const nameOf = (code) => cfg.subjects.find((s) => s.code === code)?.name || code
-  const capFor = (code) => Math.min(cfg.max(code), availableFor(code))
-  const [step, setStep] = useState('pick') // pick | setup | running | done
-  const [selected, setSelected] = useState(cfg.start)
-  const [counts, setCounts] = useState({})
+  const capFor = (code) => Math.min(cfg.max(code), availableFor(code, topicIds))
+  const [step, setStep] = useState(mode === 'subject' || mode === 'topic' ? 'setup' : 'pick') // pick | setup | running | done
+  const [selected, setSelected] = useState(() => (mode === 'subject' || mode === 'topic' ? [params.get('s')] : cfg.start()))
+  const [counts, setCounts] = useState(() => (mode === 'topic' ? { [params.get('s')]: Number(params.get('n')) || 20 } : {}))
   const [sheet, setSheet] = useState(false)
-  const [minutes, setMinutes] = useState(60)
+  const [minutes, setMinutes] = useState(() => (mode === 'general' && track === 'jamb' ? 120 : mode === 'topic' ? 20 : mode === 'subject' ? 45 : 60))
   const [questions, setQuestions] = useState([])
   const [answers, setAnswers] = useState([])
   const [flags, setFlags] = useState([])
@@ -98,7 +105,9 @@ export default function CbtMode({ track = 'postutme' }) {
     setBusy(true); setError(null)
     try {
       const loaded = await Promise.all(selected.map((c) => loadCourseQuestions(c)))
-      const qs = selected.flatMap((c, i) => buildMock(c, loaded[i], countOf(c)))
+      const qs = selected.flatMap((c, i) => (mode === 'topic'
+        ? buildGenericMock({ ...loaded[i], topics: loaded[i].topics.filter((t) => topicIds.includes(t.id)) }, countOf(c)).map((q) => ({ ...q, subject: c }))
+        : buildMock(c, loaded[i], countOf(c))))
       begin(qs, new Array(qs.length).fill(null), new Array(qs.length).fill(false), 0, Date.now(), minutes * 60000)
     } catch { setError('We could not load the questions. Check your internet connection and try again.') } finally { setBusy(false) }
   }
@@ -132,6 +141,8 @@ export default function CbtMode({ track = 'postutme' }) {
   }
 
   const toggle = (code) => cfg.compulsory.includes(code) ? null : setSelected((p) => (p.includes(code) ? p.filter((c) => c !== code) : [...p, code]))
+  const setCount = (code, v) => setCounts((c) => ({ ...c, [code]: Math.max(CBT_MIN, Math.min(capFor(code), Math.round(Number(v) || CBT_MIN))) }))
+  const setMins = (v) => setMinutes(Math.max(5, Math.min(240, Math.round(Number(v) || 5))))
   const bump = (code, d) => setCounts((c) => ({ ...c, [code]: Math.max(CBT_MIN, Math.min(capFor(code), countOf(code) + d)) }))
 
   // ---------- pick subjects ----------
@@ -140,7 +151,7 @@ export default function CbtMode({ track = 'postutme' }) {
       <div className="max-w-[640px] mx-auto px-5 sm:px-7 pt-6 pb-40" data-testid="cbt-pick">
         <div className="flex items-center gap-3 mb-4"><Link to={cfg.home} className="text-sm text-graphite/60 font-medium">← Back</Link><div className="font-display font-bold mx-auto pr-10">CBT Mode</div></div>
         <h1 className="font-display text-[28px] font-extrabold mb-3">Pick your subjects</h1>
-        <div className="bg-white border-2 border-line rounded-2xl px-4 py-3 text-[14px] mb-4" data-testid="cbt-tip"><strong>Computer-based test.</strong> {cfg.tip}</div>
+        <div className="bg-white border-2 border-line rounded-2xl px-4 py-3 text-[14px] mb-4" data-testid="cbt-tip"><strong>{mode === 'general' ? 'General mock.' : 'Computer-based test.'}</strong> {mode === 'general' ? (track === 'jamb' ? 'Standard UTME: Use of English (60) plus three subjects (40 each), 180 questions, 2 hours, out of 400. That is just a guide: pick any subjects, set your own number of questions and your own time.' : cfg.tip) : cfg.tip}</div>
         {resumable && (
           <div className="bg-flame-pale border border-flame/30 rounded-2xl p-4 mb-4 flex flex-wrap items-center justify-between gap-3" data-testid="cbt-resume">
             <div className="text-sm"><strong>You have an unfinished paper.</strong> {clock(resumable.limitMs - (Date.now() - resumable.startedAt))} left.</div>
@@ -154,7 +165,7 @@ export default function CbtMode({ track = 'postutme' }) {
             return (
               <button key={s.code} onClick={() => toggle(s.code)} aria-pressed={on} data-testid={`cbt-subject-${s.code}`} className={`press w-full flex items-center gap-4 text-left border-2 rounded-2xl p-4 transition-colors ${on ? 'border-cobalt bg-cobalt-pale' : 'border-line bg-white'}`}>
                 <span className="w-12 h-12 rounded-xl flex items-center justify-center text-[24px] shrink-0" style={{ backgroundImage: `linear-gradient(135deg, ${look.from}, ${look.to})` }} aria-hidden="true">{look.icon}</span>
-                <span className="min-w-0 flex-1"><span className="block font-display font-bold text-[17px]">{s.name}{cfg.compulsory.includes(s.code) && <span className="chip bg-cobalt text-white ml-2 align-middle">Compulsory</span>}</span><span className="block text-[13px] text-graphite/60 truncate">{c ? c.topics.slice(0, 3).map((t) => t.title).join(', ') : ''}</span></span>
+                <span className="min-w-0 flex-1"><span className="block font-display font-bold text-[17px]">{s.name}{cfg.standard.includes(s.code) && <span className="chip bg-cobalt-pale text-cobalt-deep ml-2 align-middle">In the standard paper</span>}</span><span className="block text-[13px] text-graphite/60 truncate">{c ? c.topics.slice(0, 3).map((t) => t.title).join(', ') : ''}</span></span>
                 <span className={`w-7 h-7 rounded-full border-2 flex items-center justify-center text-sm font-bold shrink-0 ${on ? 'bg-cobalt border-cobalt text-white' : 'border-line'}`} aria-hidden="true">{on ? '✓' : ''}</span>
               </button>
             )
@@ -170,7 +181,7 @@ export default function CbtMode({ track = 'postutme' }) {
           <div className="fixed inset-0 z-20 bg-graphite/50 flex items-end justify-center" role="dialog" aria-modal="true" aria-label="Customise questions" data-testid="cbt-sheet">
             <div className="bg-white rounded-t-3xl p-6 w-full max-w-[640px] pb-[max(24px,env(safe-area-inset-bottom))]">
               <div className="flex justify-between items-center mb-1"><h2 className="font-display text-xl font-extrabold">Customise questions</h2><button onClick={() => setSheet(false)} aria-label="Close" className="w-9 h-9 rounded-full bg-paper-2 font-bold">✕</button></div>
-              <p className="text-sm text-graphite/60 mb-4">Set how many questions per subject. Min {CBT_MIN}, max {cfg.max(selected[0])}.</p>
+              <p className="text-sm text-graphite/60 mb-4">Set how many questions you want per subject. Minimum {CBT_MIN}.</p>
               <div className="divide-y divide-line">
                 {selected.map((c) => (
                   <div key={c} className="flex items-center justify-between py-3" data-testid={`cbt-count-${c}`}>
@@ -196,21 +207,42 @@ export default function CbtMode({ track = 'postutme' }) {
   if (step === 'setup') {
     return (
       <div className="max-w-[560px] mx-auto px-5 sm:px-7 py-6" data-testid="cbt-setup">
-        <div className="flex items-center gap-3 mb-4"><button onClick={() => setStep('pick')} className="text-sm text-graphite/60 font-medium">← Back</button><div className="font-display font-bold mx-auto pr-10">CBT Setup</div></div>
+        <div className="flex items-center gap-3 mb-4">{mode === 'subject' || mode === 'topic' ? <Link to={cfg.home + '/mocks'} className="text-sm text-graphite/60 font-medium">← Back</Link> : <button onClick={() => setStep('pick')} className="text-sm text-graphite/60 font-medium">← Back</button>}<div className="font-display font-bold mx-auto pr-10">{mode === 'topic' ? 'Topic mock' : mode === 'subject' ? 'Subject mock' : mode === 'general' ? 'General mock' : 'CBT Setup'}</div></div>
         <div className="hero-glow text-white rounded-3xl p-7 text-center mb-5">
           <div className="text-[44px] leading-none mb-2" aria-hidden="true">🧪</div>
           <div className="font-display text-[40px] font-extrabold leading-none" data-testid="cbt-total">{total} Questions</div>
           <div className="font-display text-lg text-zest mt-2 num">{clock(minutes * 60000)}</div>
         </div>
         <div className="space-y-2 mb-5">
-          {selected.map((c) => (<div key={c} className="bg-white border-2 border-line rounded-2xl px-4 py-3 flex justify-between"><span className="font-semibold">{nameOf(c)}</span><span className="font-bold text-cobalt">{countOf(c)} questions</span></div>))}
+          {selected.map((c) => (
+            <div key={c} className="bg-white border-2 border-line rounded-2xl px-4 py-3 flex items-center justify-between gap-3" data-testid={`cbt-row-${c}`}>
+              <div className="min-w-0"><div className="font-semibold leading-tight">{nameOf(c)}</div><div className="text-[12px] text-graphite/50">{availableFor(c, topicIds)} available</div></div>
+              <div className="flex items-center gap-2 shrink-0">
+                <button type="button" onClick={() => bump(c, -5)} aria-label={`Fewer ${nameOf(c)} questions`} className="press w-9 h-9 rounded-full border-2 border-cobalt text-cobalt font-bold">−</button>
+                <input type="number" inputMode="numeric" min={CBT_MIN} max={capFor(c)} value={countOf(c)} onChange={(e) => setCount(c, e.target.value)} aria-label={`${nameOf(c)} questions`} data-testid={`cbt-input-${c}`} className="w-14 text-center font-display font-extrabold text-lg border-2 border-line rounded-xl py-1 num" />
+                <button type="button" onClick={() => bump(c, 5)} aria-label={`More ${nameOf(c)} questions`} className="press w-9 h-9 rounded-full bg-cobalt text-white font-bold">+</button>
+              </div>
+            </div>
+          ))}
         </div>
         <div className="text-[12px] font-bold uppercase tracking-wide text-graphite/50 mb-2">Time limit</div>
         <div className="grid grid-cols-4 gap-2 mb-5" role="radiogroup" aria-label="Time limit">
-          {TIMES.map(([m, label]) => (
+          {(mode === 'topic' ? TOPIC_TIMES : mode === 'subject' ? SUBJECT_TIMES : TIMES).map(([m, label]) => (
             <button key={m} role="radio" aria-checked={minutes === m} onClick={() => setMinutes(m)} data-testid={`cbt-time-${m}`} className={`press rounded-2xl py-3 text-[14px] font-semibold border-2 ${minutes === m ? 'border-cobalt bg-cobalt-pale text-cobalt-deep' : 'border-line bg-white'}`}>{label}</button>
           ))}
         </div>
+        <div className="flex items-center justify-between bg-white border-2 border-line rounded-2xl px-4 py-3 mb-2" data-testid="cbt-custom-time">
+          <span className="font-semibold text-[14px]">Or set your own time</span>
+          <div className="flex items-center gap-2">
+            <button type="button" onClick={() => setMins(minutes - 5)} aria-label="Less time" className="press w-9 h-9 rounded-full border-2 border-cobalt text-cobalt font-bold">−</button>
+            <input type="number" inputMode="numeric" min={5} max={240} value={minutes} onChange={(e) => setMins(e.target.value)} aria-label="Minutes" data-testid="cbt-minutes" className="w-16 text-center font-display font-extrabold text-lg border-2 border-line rounded-xl py-1 num" />
+            <span className="text-[13px] text-graphite/55">min</span>
+            <button type="button" onClick={() => setMins(minutes + 5)} aria-label="More time" className="press w-9 h-9 rounded-full bg-cobalt text-white font-bold">+</button>
+          </div>
+        </div>
+        <p className="text-[13px] text-graphite/60 mb-5" data-testid="cbt-standard">
+          {track === 'jamb' ? 'Standard UTME: 180 questions in 120 minutes.' : 'Standard: about 40 to 50 questions per subject.'} At the real exam pace, {total} questions take about {mockMinutes(total)} minutes. You decide.
+        </p>
         <ul className="bg-white border-2 border-line rounded-2xl p-4 text-[14px] space-y-1.5 mb-5 text-graphite/75">
           <li>✅ Questions grouped by subject</li><li>✅ Move freely between questions and flag any to revisit</li><li>✅ Green = answered, Red = unanswered</li><li>🧮 Calculator available during the exam</li><li>🎯 Afterwards: your weak topics, with a lesson and new questions for each</li>
         </ul>

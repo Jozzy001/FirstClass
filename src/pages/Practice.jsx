@@ -1,3 +1,4 @@
+import { SolutionBox, answerLine } from '../components/QA.jsx'
 import React, { useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
 import { getCourse, loadCourseQuestions } from '../data/courseData.js'
@@ -152,12 +153,7 @@ export default function Practice() {
         </div>
 
         {selected !== null && (
-          <div className="feedback-in mt-5 bg-paper-2 rounded-lg px-5 py-4 text-[13.5px] text-graphite/70">
-            <strong className="text-graphite">
-              {selected === question.correctIndex ? 'Correct. ' : 'Not quite. '}
-            </strong>
-            {question.explanation}
-          </div>
+          <SolutionBox ok={selected === question.correctIndex} answer={answerLine(question.options, question.correctIndex)} explanation={question.explanation} />
         )}
 
         {selected !== null && (

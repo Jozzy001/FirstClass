@@ -2,6 +2,8 @@ import React, { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { getLessonAnswers, markStudied, recordExercise } from '../lib/store.js'
 import Confetti from './Confetti.jsx'
+import TopicBanner from './TopicBanner.jsx'
+import { QuestionBox, SolutionBox } from './QA.jsx'
 
 // **bold** inside lesson text
 function Rich({ text }) {
@@ -117,6 +119,8 @@ export default function LessonReader({ course, topic, lesson, prevTopic, nextTop
           )}
           <h1 className="font-display text-xl sm:text-2xl font-semibold mb-5 -tracking-wide">{section.title}</h1>
 
+          <TopicBanner code={course.code} title={section.title} figure={section.figure} index={idx} />
+
           {groupBody(section.body).map((b, i) =>
             b.table ? (
               <div key={i} className="overflow-x-auto mb-5 rounded-lg border border-line" data-testid="lesson-table">
@@ -140,17 +144,6 @@ export default function LessonReader({ course, topic, lesson, prevTopic, nextTop
             )
           )}
 
-          {section.figure && (
-            <figure className="my-6" data-testid="lesson-figure">
-              <div className="overflow-x-auto rounded-lg border border-line bg-white" data-testid="figure-scroll">
-                <img src={`${import.meta.env.BASE_URL}figures/${section.figure.file}`} alt={section.figure.alt}
-                     loading="lazy" className="block w-full min-w-[640px] sm:min-w-0 sm:max-w-xl sm:mx-auto" />
-              </div>
-              <p className="text-[12px] text-graphite/50 text-center mt-1.5 sm:hidden">Swipe sideways to see the whole diagram</p>
-              {section.figure.caption && <figcaption className="text-[13px] text-graphite/60 text-center mt-1">{section.figure.caption}</figcaption>}
-            </figure>
-          )}
-
           {section.keyPoints?.length > 0 && (
             <div className="bg-cobalt-pale border border-cobalt/15 rounded-lg px-5 py-4 my-6">
               <div className="font-mono text-[11px] text-cobalt-deep uppercase tracking-wide mb-2">Remember</div>
@@ -163,18 +156,19 @@ export default function LessonReader({ course, topic, lesson, prevTopic, nextTop
           )}
 
           {section.example && (
-            <div className="bg-paper-2 border border-line rounded-lg px-5 py-5 my-6" data-testid="worked-example">
+            <div className="my-6" data-testid="worked-example">
               <div className="font-mono text-[11px] text-flame uppercase tracking-wide mb-2">Worked example</div>
-              <p className="text-[15px] font-medium mb-3 leading-relaxed"><Rich text={section.example.problem} /></p>
-              <ol className="space-y-2 mb-3">
-                {section.example.steps.map((st, i) => (
-                  <li key={i} className="text-[14.5px] leading-relaxed flex gap-2.5">
-                    <span className="font-mono text-xs text-graphite/40 mt-0.5 shrink-0">{i + 1}.</span>
-                    <span><Rich text={st} /></span>
-                  </li>
-                ))}
-              </ol>
-              <div className="text-[14.5px] font-semibold text-mint border-t border-line pt-3">Answer: <Rich text={section.example.answer} /></div>
+              <QuestionBox label="Question"><Rich text={section.example.problem} /></QuestionBox>
+              <SolutionBox answer={section.example.answer} testId="example-solution">
+                <ol className="space-y-2">
+                  {section.example.steps.map((st, i) => (
+                    <li key={i} className="step-in text-[14.5px] leading-relaxed flex gap-2.5" style={{ '--i': i }}>
+                      <span className="font-mono text-xs text-graphite/40 mt-0.5 shrink-0 w-4 text-right">{i + 1}.</span>
+                      <span><Rich text={st} /></span>
+                    </li>
+                  ))}
+                </ol>
+              </SolutionBox>
             </div>
           )}
 
@@ -187,7 +181,7 @@ export default function LessonReader({ course, topic, lesson, prevTopic, nextTop
               const r = rec[ei]
               return (
                 <div key={ei} className="mb-7 last:mb-0" data-testid={`exercise-${ei}`}>
-                  <p className="text-[15px] font-medium mb-3 leading-relaxed whitespace-pre-wrap">{ei + 1}. <Rich text={ex.prompt} /></p>
+                  <QuestionBox n={ei + 1}><Rich text={ex.prompt} /></QuestionBox>
                   <div className="space-y-2">
                     {ex.options.map((o, oi) => {
                       let cls = 'border-line bg-white hover:border-cobalt/60'
@@ -221,10 +215,9 @@ export default function LessonReader({ course, topic, lesson, prevTopic, nextTop
                     </div>
                   )}
                   {r && (
-                    <div className={`feedback-in mt-3 rounded-lg px-4 py-3 text-[14px] leading-relaxed ${r.ok ? 'bg-mint-pale' : 'bg-rose-pale'}`}>
-                      <div className={`font-semibold mb-1 ${r.ok ? 'text-mint' : 'text-rose'}`}>{r.ok ? 'Correct' : `Not quite. The answer is ${LETTERS[ex.correctIndex]}.`}</div>
-                      <Rich text={ex.explanation} />
-                    </div>
+                    <SolutionBox ok={r.ok} answer={`${LETTERS[ex.correctIndex]}. ${ex.options[ex.correctIndex]}`}>
+                      <p className="text-[14.5px] leading-relaxed"><Rich text={ex.explanation} /></p>
+                    </SolutionBox>
                   )}
                 </div>
               )

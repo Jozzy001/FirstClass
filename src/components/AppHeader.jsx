@@ -4,6 +4,8 @@ import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext.jsx'
 import { PAYWALL_ON, previewingAsStudent } from '../data/plans.js'
 import { isPaidProfile } from '../lib/admin.js'
+import { isExam } from '../lib/stage.js'
+import Avatar from './Avatar.jsx'
 
 export default function AppHeader() {
   const { user, profile, isAdmin, promoter, unread, appConfig, logOut } = useAuth()
@@ -37,6 +39,7 @@ export default function AppHeader() {
   }
 
   const paid = isPaidProfile(profile)
+  const exam = isExam(profile)
 
   return (
     <header className="no-print sticky top-0 z-30 bg-night/95 text-white backdrop-blur border-b border-white/10 [&_.text-flame]:text-zest" style={{ paddingTop: 'env(safe-area-inset-top)' }}>
@@ -50,15 +53,16 @@ export default function AppHeader() {
             {/* Wide screens: links across the top */}
             <nav className="hidden sm:flex items-center gap-1" aria-label="Main">
               <NavLink to="/" end className={link}>Dashboard</NavLink>
+              <NavLink to="/leaderboard" className={link} data-testid="nav-board">Leaderboard</NavLink>
               <NavLink to="/tools" className={link} data-testid="nav-tools">Tools</NavLink>
-              <NavLink to="/results" className={link}>Results</NavLink>
+              {!exam && <NavLink to="/results" className={link}>Results</NavLink>}
               {promoter && <NavLink to="/promoter" className={link} data-testid="nav-promoter">Promoter</NavLink>}
               {!isAdmin && (
                 <NavLink to="/messages" className={link} data-testid="nav-messages">
                   Messages{unread > 0 && <span className="ml-1.5 inline-block w-2 h-2 rounded-full bg-flame align-middle" aria-label="new message" data-testid="messages-dot" />}
                 </NavLink>
               )}
-              <NavLink to="/account" className={link} data-testid="nav-account">Account</NavLink>
+              <NavLink to="/account" className={link} data-testid="nav-account"><span className="inline-flex items-center gap-2"><Avatar profile={profile} size={26} />Account</span></NavLink>
               {isAdmin && (
                 <NavLink to="/admin" className={link} data-testid="admin-link">
                   Admin{unread > 0 && <span className="ml-1.5 bg-flame text-white text-[10px] font-mono rounded-full px-1.5 py-0.5 align-middle" aria-label={`${unread} unread`}>{unread}</span>}
@@ -68,7 +72,8 @@ export default function AppHeader() {
             </nav>
 
             {/* Phones: one menu button */}
-            <div className="sm:hidden relative" ref={box}>
+            <div className="sm:hidden relative flex items-center gap-1" ref={box}>
+              <Link to="/account" aria-label="Your account" className="press"><Avatar profile={profile} size={32} /></Link>
               <button
                 onClick={() => setOpen((o) => !o)}
                 className="press w-11 h-11 -mr-2 flex items-center justify-center rounded-full"
@@ -85,8 +90,9 @@ export default function AppHeader() {
               {open && (
                 <nav id="mobile-menu" aria-label="Main" className="absolute right-0 top-full mt-1 w-56 bg-white text-graphite border border-line rounded-2xl shadow-pop overflow-hidden py-1" data-testid="mobile-menu">
                   <NavLink to="/" end className={row}>Dashboard</NavLink>
+                  <NavLink to="/leaderboard" className={row} data-testid="menu-board">Leaderboard</NavLink>
                   <NavLink to="/tools" className={row} data-testid="menu-tools">Study tools</NavLink>
-                  <NavLink to="/results" className={row}>Results</NavLink>
+                  {!exam && <NavLink to="/results" className={row}>Results</NavLink>}
                   <NavLink to="/achievements" className={row}>Badges and rank</NavLink>
                   {promoter && <NavLink to="/promoter" className={row} data-testid="menu-promoter">Promoter</NavLink>}
                   {!isAdmin && (

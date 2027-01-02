@@ -9,6 +9,7 @@
 import { doc, getDoc, updateDoc } from 'firebase/firestore'
 import { db } from './firebase.js'
 import { exportProgress, hasProgress, mergeProgress, onStoreChange } from './store.js'
+import { pushBoard } from './board.js'
 
 const PUSH_DELAY_MS = 2500
 const PULL_TIMEOUT_MS = 4000
@@ -70,6 +71,7 @@ async function push(uid) {
   try {
     await remote().set(uid, JSON.parse(JSON.stringify(exportProgress())))
     setStatus('synced')
+    pushBoard() // refresh this student's leaderboard entry; quiet if it fails
   } catch {
     setStatus('offline')
   }

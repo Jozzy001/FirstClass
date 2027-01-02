@@ -59,6 +59,8 @@ export default defineConfig({
         // Cache course notes/questions data so students can keep reading
         // material they've already opened even when their data runs out.
         runtimeCaching: [
+          // Avatar pictures: saved the first time they are seen, so students do not download them again.
+          { urlPattern: /\/avatars\/[\w-]+\.webp$/i, handler: 'CacheFirst', options: { cacheName: 'avatars', expiration: { maxEntries: 120, maxAgeSeconds: 60 * 60 * 24 * 90 } } },
           {
             urlPattern: /\/assets\/[a-z0-9~_-]+_(questions|lessons|notes)-[\w-]+\.js$/i,
             handler: 'CacheFirst',

@@ -10,6 +10,7 @@ import { collection, doc, setDoc, getDoc, onSnapshot, query, where } from 'fireb
 import { auth, db } from '../lib/firebase.js'
 import { setStoreUser } from '../lib/store.js'
 import { startAutoSync, stopAutoSync, syncDown } from '../lib/sync.js'
+import { pushBoard, setBoardUser } from '../lib/board.js'
 import { checkIsAdmin, claimAdminIfListed } from '../lib/admin.js'
 import { getAppConfig, startAppConfig } from '../lib/appConfig.js'
 import { tryPendingReferral } from '../lib/referral.js'
@@ -147,6 +148,12 @@ export function AuthProvider({ children }) {
     }
     return () => stops.forEach((stop) => stop())
   }, [uid, isAdmin])
+
+  // The leaderboard needs to know who is signed in (username, picture, which board) to keep their entry fresh.
+  useEffect(() => {
+    setBoardUser(uid, profile || null)
+    if (uid && profile) pushBoard()
+  }, [uid, profile]) // eslint-disable-line react-hooks/exhaustive-deps
 
   // A referral code typed at sign-up that could not be sent (for example, no signal) is retried quietly after login.
   useEffect(() => {
